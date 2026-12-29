@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-377 open jobs · 230 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+378 open jobs · 230 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Brigáda pre mladých, starších, pracujúcich aj študentov (m/ž) - Letisko - skúšanie autosedačiek](https://haszno.com/hu/allasok/kulso/774127) – Manuvia, a. s. – Košice · **76** · 🆕
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – INDEX NOSLUŠ s.r.o. – Banská Bystrica · **80** · 🆕
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 
@@ -834,10 +835,11 @@ Haszno Score: **72**/100
 - [Brigáda - Balenie objednávok z eshopu](https://haszno.com/hu/allasok/kulso/595320) – Senec · **66**
 - [Brigáda v Pezinku pre manuálne zručných \| Možnosť dlhodobej spolupráce na TPP](https://haszno.com/hu/allasok/kulso/587184) – Pezinok · **77**
 
-## Manuvia, a. s. (3)
+## Manuvia, a. s. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Brigáda pre mladých, starších, pracujúcich aj študentov (m/ž) - Letisko - skúšanie autosedačiek](https://haszno.com/hu/allasok/kulso/774127) – Košice · **76** · 🆕
 - [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/582254) – Košice · **73**
 - [Dlhodobá a stabilná brigáda v pekárni pre m/ž - možnosť výberu ľubovoľných prac. zmien! Aj počas vianočných sviatkov!](https://haszno.com/hu/allasok/kulso/567104) – Lubina 1, Nad jazerom · **71**
 - [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/548027) – Košice · **73**

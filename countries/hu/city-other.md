@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-987 open jobs
+988 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -291,8 +291,9 @@
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **79**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77**
 
-## Budapest Metropolitan Area (8)
+## Budapest Metropolitan Area (9)
 
+- [IRÁNYÍTÁSTECHNIKAI RENDSZERMÉRNÖK](https://haszno.com/hu/allasok/kulso/774542) – SCADA GROUP – Budapest Metropolitan Area · **70**
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – MOL Group – Budapest Metropolitan Area · **84**
 - [Social Media &amp; Digital Marketing Manager – Automotive New Brand Launch (Hungarian speaking)](https://haszno.com/hu/allasok/kulso/703484) – MOBILIZE Talent Acquisition – Budapest Metropolitan Area · **73**
 - [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **75**
@@ -479,7 +480,7 @@
 ## Debrecen Metropolitan Area (2)
 
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
-- [privát bank regionális vezető - (Eger, Miskolc, Nyíregyháza, Debrecen)](https://haszno.com/hu/allasok/kulso/673589) – K&amp;H Csoport – Debrecen Metropolitan Area · **75**
+- [privát bank regionális vezető - (Eger, Miskolc, Nyíregyháza, Debrecen)](https://haszno.com/hu/allasok/kulso/673589) – K&amp;H Csoport – Debrecen Metropolitan Area · **70**
 
 ## Deg (1)
 
@@ -515,8 +516,8 @@
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88**
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Veolia – Dorog · **82**
 - [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Richter Gedeon Nyrt. – Dorog · **81**
-- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Veolia – Dorog · **85**
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Veolia – Dorog · **89**
+- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Veolia – Dorog · **82**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Veolia – Dorog · **86**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Richter Gedeon Nyrt. – Dorog · **83**
 
 ## Dömös (7)
@@ -724,7 +725,7 @@
 
 ## Gardony (1)
 
-- [Postavezető III.](https://haszno.com/hu/allasok/kulso/619787) – Magyar Posta Zrt. – Gardony · **85**
+- [Postavezető III.](https://haszno.com/hu/allasok/kulso/619787) – Magyar Posta Zrt. – Gardony · **83**
 
 ## Gomba (1)
 
@@ -1537,8 +1538,8 @@
 
 ## Pest (10)
 
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88**
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **86**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88**
 - [Patikalátogató területi képviselő (Pest Vármegye)](https://haszno.com/hu/allasok/kulso/619649) – Profession Services – Pest · **77**
 - [TERÜLETI KÉPVISELŐ (ISASZEG – PÉCEL – GYÖMRŐ – MONOR)](https://haszno.com/hu/allasok/kulso/635300) – SZENTKIRÁLYI MAGYARORSZÁG – Pest · **63**
 - [Éld meg másképp a munkát a Dunakeszi, Nádas utcai dm üzletben!](https://haszno.com/hu/allasok/kulso/639144) – Diákmunka \| euDiákok Iskolaszövetkezet – Pest · **70**

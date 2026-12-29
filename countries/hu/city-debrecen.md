@@ -1,17 +1,16 @@
 # Debrecen · Hungary – Magyarország
 
-111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/760987) – Dp World Logistics Hungary Kft. – Debrecen · **83** · 🆕
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Reformatus Szeretetszolgalat – Debrecen · **75** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -275,9 +274,9 @@ Haszno Score: **78**/100
 
 ## Lvc Diamond Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **73**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **71**
 
 ## Magyar Allamkincstar (1)
 
@@ -401,7 +400,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Debrecen · **75** · 🆕
+- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Debrecen · **75**
 
 ## Schaeffler (4)
 

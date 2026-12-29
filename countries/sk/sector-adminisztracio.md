@@ -1,11 +1,13 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-558 open jobs · 423 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+560 open jobs · 424 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Asistent/asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/774124) – SLOVAK PROPERTY GROUP a.s. – Roveň 215, Podtureň · **84** · 🆕
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – TESCO STORES SR, a.s. – Trenčín · **74** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -941,10 +943,10 @@ Haszno Score: **73**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Specialist GBS HR with German language (1-year contract) m/f](https://haszno.com/hu/allasok/kulso/557748) – Bratislava · **69**
-- [System Engineer HR IT Operations – Workday (2-year contract) (m/f)](https://haszno.com/hu/allasok/kulso/555071) – Bratislava · **73**
+- [System Engineer HR IT Operations – Workday (2-year contract) (m/f)](https://haszno.com/hu/allasok/kulso/555071) – Bratislava · **78**
 - [System Engineer HR IT Operations - Saas (2-year contract) (m/f)](https://haszno.com/hu/allasok/kulso/549135) – Bratislava · **74**
 
 ## HIGA, s.r.o. (1)
@@ -2094,6 +2096,12 @@ Haszno Score: **54**/100
 
 - [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
 
+## SLOVAK PROPERTY GROUP a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Asistent/asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/774124) – Roveň 215, Podtureň · **84** · 🆕
+
 ## Slovak Universal Studio s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -2361,10 +2369,11 @@ Haszno Score: **76**/100
 
 - [Asistent predaja - TERRANOVA, Nitra](https://haszno.com/hu/allasok/kulso/574877) – Mlyny, Štefánikova trieda, Nitra · **76**
 
-## TESCO STORES SR, a.s. (17)
+## TESCO STORES SR, a.s. (18)
 
 Haszno Score: **70**/100
 
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – Trenčín · **74** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – Bratislava · **74** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **78**
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – Bratislava · **74**

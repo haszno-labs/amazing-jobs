@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-494 open jobs · 251 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+496 open jobs · 252 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1650 EUR mesačne](https://haszno.com/hu/allasok/kulso/774129) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Palárikovo · **76** · 🆕
+- [Asistent/ka predaja do predajne GANT, Aupark, Košice](https://haszno.com/hu/allasok/kulso/774128) – VERMONT Services Slovakia s. r. o. – Košice · **76** · 🆕
 - [Predajca ( m/ž) v špecial. predajni Super zoo - BA Pod.Biskupice](https://haszno.com/hu/allasok/kulso/772026) – SUPER ZOO – Bratislava · **72** · 🆕
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - BA Slnečnice](https://haszno.com/hu/allasok/kulso/772025) – SUPER ZOO – Bratislava · **72** · 🆕
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
@@ -205,10 +207,11 @@ Haszno Score: **76**/100
 
 - [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **76**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (3)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1650 EUR mesačne](https://haszno.com/hu/allasok/kulso/774129) – Palárikovo · **76** · 🆕
 - [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **67**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **67**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
@@ -1682,6 +1685,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [International Sales &amp; Business Development Manager (all genders)](https://haszno.com/hu/allasok/kulso/594605) – Remote work · **70**
+
+## VERMONT Services Slovakia s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Asistent/ka predaja do predajne GANT, Aupark, Košice](https://haszno.com/hu/allasok/kulso/774128) – Košice · **76** · 🆕
 
 ## Vertiv (1)
 

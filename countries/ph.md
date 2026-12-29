@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-178 open jobs · 104 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+178 open jobs · 104 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **70** · 🆕
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
@@ -21,8 +21,6 @@
 - [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Phil-Am Insurance LLC – Philippines · **78** · 🆕
 - [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 - [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
-- [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Palmetto Clean Technology – Philippines · remote · **71** · 🆕
-- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Kinsta – Philippines · remote · **80** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -353,7 +351,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **80** · 🆕
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **80**
 
 ## LEVEL (2)
 
@@ -445,7 +443,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Philippines · remote · **71** · 🆕
+- [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Philippines · remote · **71**
 
 ## Phil-Am Insurance LLC (1)
 

@@ -707,17 +707,17 @@ Haszno Score: **76**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (9)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Digital Reporting Analyst with Power BI (m/f)](https://haszno.com/hu/allasok/kulso/574502) – Bratislava · **78**
 - [IT Consultant Record-to-Report (m/f)](https://haszno.com/hu/allasok/kulso/574501) – Bratislava · **78**
 - [Expert Data Engineer (m/f)](https://haszno.com/hu/allasok/kulso/567093) – Bratislava · **71**
 - [SAP FI consultant (m/f)](https://haszno.com/hu/allasok/kulso/567007) – Bratislava · **75**
-- [Senior Pricing Data Analyst (m/f)](https://haszno.com/hu/allasok/kulso/562252) – Bratislava · **71**
-- [Software Developer SAP Platform (m/f)](https://haszno.com/hu/allasok/kulso/556470) – Bratislava · **69**
+- [Senior Pricing Data Analyst (m/f)](https://haszno.com/hu/allasok/kulso/562252) – Bratislava · **76**
+- [Software Developer SAP Platform (m/f)](https://haszno.com/hu/allasok/kulso/556470) – Bratislava · **74**
 - [Senior SAP Consultant OtC (m/f)](https://haszno.com/hu/allasok/kulso/550031) – Bratislava · **78**
 - [Senior Data Engineer / Solutions Architect (m/f)](https://haszno.com/hu/allasok/kulso/549723) – Bratislava · **76**
-- [Sr BI Developer (m/f)](https://haszno.com/hu/allasok/kulso/548771) – Bratislava · **75**
+- [Sr BI Developer (m/f)](https://haszno.com/hu/allasok/kulso/548771) – Bratislava · **80**
 
 ## I.D.C. Holding, a.s. (1)
 

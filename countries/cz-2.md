@@ -1,10 +1,25 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDC CEMA s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
+
+## IDEAL UK, družstvo (4)
+
+Haszno Score: **50**/100
+
+- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
+- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
 
 ## IDIGO s.r.o. (1)
 
@@ -4384,11 +4399,11 @@ Haszno Score: **67**/100
 
 ## Mancala Gaming s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Paralegal / Legal Specialist](https://haszno.com/hu/allasok/kulso/544383) – Praha · **77**
 - [Account Manager (Thailand/China/Philippines)](https://haszno.com/hu/allasok/kulso/543280) – Czechia · remote · **77**
-- [Office IT Administrator / L1 IT Support Specialist](https://haszno.com/hu/allasok/kulso/542142) – Praha · **82**
+- [Office IT Administrator / L1 IT Support Specialist](https://haszno.com/hu/allasok/kulso/542142) – Praha · **79**
 - [Promo Manager](https://haszno.com/hu/allasok/kulso/540879) – Praha · **84**
 
 ## MANDÍK, a.s. (1)
@@ -6265,11 +6280,12 @@ Haszno Score: **55**/100
 
 - [Řidiči MKD](https://haszno.com/hu/allasok/kulso/563376) – Praha · **55**
 
-## MKLuzkoviny.cz (1)
+## MKLuzkoviny.cz (2)
 
-Haszno Score: **57**/100
+Haszno Score: **67**/100
 
-- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **57**
+- [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – Praha · **74** · 🆕
+- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **60**
 
 ## MKM Family Holding s.r.o. (2)
 
@@ -9471,6 +9487,12 @@ Haszno Score: **64**/100
 
 - [MASÉŘI](https://haszno.com/hu/allasok/kulso/560368) – Praha · **64**
 
+## PPG INDUSTRIES CZECH REPUBLIC, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [HR Support Specialist with German and English](https://haszno.com/hu/allasok/kulso/774109) – Holandská 879, Brno-střed-Štýřice, Czechia · **79** · 🆕
+
 ## PPS, společnost s ručením omezeným (1)
 
 Haszno Score: **52**/100
@@ -9570,10 +9592,11 @@ Haszno Score: **64**/100
 
 - [Obsluha strojů na výrobu výrobků z cementu, kamene a ost. nerostů (m+ž)](https://haszno.com/hu/allasok/kulso/559079) – Sluštice · **64**
 
-## PŘEDVÝBĚR.CZ a.s. (108)
+## PŘEDVÝBĚR.CZ a.s. (109)
 
 Haszno Score: **77**/100
 
+- [Seřizovač obráběcích strojů – soustruh/frézka (m/ž) s náborovým příspěvkem 50 000 Kč](https://haszno.com/hu/allasok/kulso/773978) – Chotěboř, Okres Havlíčkův Brod · **86** · 🆕
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/758075) – Praha · **84**
 - [Technický konzultant PLM](https://haszno.com/hu/allasok/kulso/549567) – Okres Liberec · **70**
 - [IT Specialista – správce systémů a sítí](https://haszno.com/hu/allasok/kulso/549566) – Liberecký kraj · **70**
@@ -10358,29 +10381,3 @@ Haszno Score: **72**/100
 Haszno Score: **56**/100
 
 - [Zedníci](https://haszno.com/hu/allasok/kulso/562127) – Czechia · **56**
-
-## RAPA, s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [zpracovatelé ovoce, zeleniny a příbuzných produktů M/Ž](https://haszno.com/hu/allasok/kulso/560846) – Bzenec · **64**
-
-## Rapasol CZ s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
-- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
-
-## RAPO BRNO, s.r.o. (2)
-
-Haszno Score: **74**/100
-
-- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
-- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**
-
-## Raurica-Dent zubní keramika, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Pomocný technik v zubní laboratoři ( m/ž )](https://haszno.com/hu/allasok/kulso/561370) – Jihlava · **67**

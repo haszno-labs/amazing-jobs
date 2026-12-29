@@ -81,9 +81,9 @@ Haszno Score: **74**/100
 
 ## DS Smith (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **82**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 

@@ -1,14 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 113 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+168 open jobs · 113 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Dhl Supply Chain Magyarország Kft. – Budapest · **88** · 🆕
-- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -106,7 +104,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Pécs · remote · **80** · 🆕
+- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Pécs · remote · **80**
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **76**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Pécs · **84**
@@ -138,7 +136,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **88**/100
 
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Budapest · **88** · 🆕
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Budapest · **88**
 
 ## Doktor Domus Kft. (1)
 
@@ -346,9 +344,9 @@ Haszno Score: **78**/100
 
 ## Lvc Diamond Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **73**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **71**
 
 ## Magyar Posta Zrt. (1)
 

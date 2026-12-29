@@ -1,11 +1,13 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-470 open jobs · 273 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+473 open jobs · 274 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO ZABEZPEČENÁ!](https://haszno.com/hu/allasok/kulso/774116) – DEKRA kvalifikácia a poradenstvo s.r.o. – Košice - okolie · **84** · 🆕
+- [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Generali Poisťovňa, pobočka poisťovne z iného členského štátu – Bratislavský kraj · **56** · 🆕
 - [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/772027) – COOP Jednota – Bratislava · **66** · 🆕
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 
@@ -278,10 +280,11 @@ Haszno Score: **71**/100
 
 - [Operátor / Operátorka výroby](https://haszno.com/hu/allasok/kulso/565672) – CTPark Prešov North, Vranovská, Prešov · **71**
 
-## DEKRA kvalifikácia a poradenstvo s.r.o. (2)
+## DEKRA kvalifikácia a poradenstvo s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO ZABEZPEČENÁ!](https://haszno.com/hu/allasok/kulso/774116) – Košice - okolie · **84** · 🆕
 - [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO zabezpečená!](https://haszno.com/hu/allasok/kulso/588453) – Košice - okolie · **79**
 - [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/585147) – Malý Krtíš · **79**
 
@@ -489,10 +492,11 @@ Haszno Score: **60**/100
 - [Pekár/ pekárka](https://haszno.com/hu/allasok/kulso/595041) – Bratislava · **60**
 - [Pekár/ pekárka](https://haszno.com/hu/allasok/kulso/549373) – Bratislava · **60**
 
-## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (2)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
+- [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Bratislavský kraj · **56** · 🆕
 - [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **61**
 
 ## GERGONNE SLOVENSKO s.r.o. (1)
@@ -556,6 +560,12 @@ Haszno Score: **76**/100
 - [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **75**
 - [CNC servisný inžinier](https://haszno.com/hu/allasok/kulso/565542) – Bratislava · **79**
 
+## GymBeam s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor Výroby](https://haszno.com/hu/allasok/kulso/774174) – Košice · **77**
+
 ## Haleon (1)
 
 Haszno Score: **61**/100
@@ -577,9 +587,9 @@ Haszno Score: **70**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Gépkezelő Operátor - 3 műszakos munkarend (m/f)](https://haszno.com/hu/allasok/kulso/564289) – Környe · **77**
+- [Gépkezelő Operátor - 3 műszakos munkarend (m/f)](https://haszno.com/hu/allasok/kulso/564289) – Környe · **82**
 
 ## HERN s.r.o. (3)
 

@@ -73,9 +73,9 @@ Haszno Score: **57**/100
 
 ## ENERGA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **77**
+- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **82**
 
 ## J.Ch. real invest s.r.o. (1)
 

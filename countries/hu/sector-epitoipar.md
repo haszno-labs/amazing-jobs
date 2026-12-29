@@ -381,9 +381,9 @@ Haszno Score: **73**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **65**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **60**
 
 ## Ferropharma Kft. (1)
 
@@ -1179,10 +1179,10 @@ Haszno Score: **71**/100
 
 ## Top-Estate Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
-- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **73**
+- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **68**
 
 ## Trendo Corner Kft. (1)
 
@@ -1231,9 +1231,9 @@ Haszno Score: **78**/100
 
 ## Városgazda XVIII. kerület Nonprofit Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Villanyszerelő (Budapest 18. kerület)](https://haszno.com/hu/allasok/kulso/492137) – Budapest · **76**
+- [Villanyszerelő (Budapest 18. kerület)](https://haszno.com/hu/allasok/kulso/492137) – Budapest · **71**
 
 ## Varosi Ingatlaniroda Kft. (1)
 
@@ -1243,11 +1243,11 @@ Haszno Score: **78**/100
 
 ## Veolia (3)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **95**
-- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **95**
+- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **92**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

@@ -1,13 +1,16 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
+- [HR Support Specialist with German and English](https://haszno.com/hu/allasok/kulso/774109) – PPG INDUSTRIES CZECH REPUBLIC, s.r.o. – Holandská 879, Brno-střed-Štýřice, Czechia · **79** · 🆕
+- [Seřizovač obráběcích strojů – soustruh/frézka (m/ž) s náborovým příspěvkem 50 000 Kč](https://haszno.com/hu/allasok/kulso/773978) – PŘEDVÝBĚR.CZ a.s. – Chotěboř, Okres Havlíčkův Brod · **86** · 🆕
 - [Operátor/ka výroby Kopřivnice](https://haszno.com/hu/allasok/kulso/771886) – HOFMANN WIZARD s.r.o. – Kopřivnice · **84** · 🆕
 - [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/771885) – HOFMANN WIZARD s.r.o. – Znojmo, Okres Znojmo · **86** · 🆕
 - [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **86** · 🆕
@@ -3686,9 +3689,9 @@ Haszno Score: **70**/100
 
 ## CDN77 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **69**
+- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **67**
 
 ## CDS holding s.r.o. (1)
 
@@ -10631,18 +10634,3 @@ Haszno Score: **64**/100
 Haszno Score: **66**/100
 
 - [Řidič kamionu MKD (M/Ž)](https://haszno.com/hu/allasok/kulso/561850) – Czechia · **66**
-
-## IDC CEMA s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
-
-## IDEAL UK, družstvo (4)
-
-Haszno Score: **50**/100
-
-- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
-- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**

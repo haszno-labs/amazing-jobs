@@ -1,17 +1,16 @@
 # Singapore – Szingapúr
 
-84 open jobs · 55 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+84 open jobs · 55 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Echodyne – Singapore · remote · **71** · 🆕
 - [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – SAP – Singapore · **68** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Binance – Singapore · remote · **82** · 🆕
 - [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
 - [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Filigran – Singapore · remote · **80** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -364,7 +363,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Singapore · **72** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Singapore · **72**
 
 ## Zscaler (1)
 

@@ -11,10 +11,10 @@
 
 ## Abacus Medicine Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78**
-- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **69**
+- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **80**
+- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **71**
 
 ## ABBYY (2)
 
@@ -303,9 +303,9 @@ Haszno Score: **80**/100
 
 ## Veolia (1)
 
-Haszno Score: **93**/100
+Haszno Score: **90**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **90**
 
 ## Veolia Energia Magyarország Zrt. (1)
 
@@ -327,9 +327,9 @@ Haszno Score: **67**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75**
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **78**
 
 ## Yadimen Consulting Limited (1)
 

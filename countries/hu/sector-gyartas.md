@@ -13,7 +13,7 @@
 - [Minőségbiztosítási mérnök (Quality Engineer)](https://haszno.com/hu/allasok/kulso/760818) – Prysmian Mkm Magyar Kabel Muvek Kft. – Kistelek · **81** · 🆕
 - [Fémipari Betanított Munkatárs](https://haszno.com/hu/allasok/kulso/760989) – Hefal Kft. – Budapest · **78** · 🆕
 - [Gépmester (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760992) – Schott Hungary Kft. – Lukacshaza · **88** · 🆕
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **82** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -29,9 +29,9 @@ Haszno Score: **62**/100
 
 ## Abacus Medicine Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **80** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **82** · 🆕
 
 ## Adecco Kft. (5)
 
@@ -225,9 +225,9 @@ Haszno Score: **81**/100
 
 ## Cnc Partner Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **73**
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **71**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
@@ -776,10 +776,10 @@ Haszno Score: **84**/100
 
 ## Opus Cégcsoport (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **62**
 
 ## Opus Titasz Zrt. (4)
 
@@ -836,9 +836,9 @@ Haszno Score: **78**/100
 
 ## Prec Tech Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **73**
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **71**
 
 ## Premium Parts Design Kft. (1)
 
@@ -1113,9 +1113,9 @@ Haszno Score: **78**/100
 
 ## Veolia (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Dorog · **89**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Dorog · **86**
 
 ## Veolia Water Hungary Kft. (2)
 

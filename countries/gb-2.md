@@ -1,15 +1,17 @@
 # United Kingdom – Egyesült Királyság
 
-4,624 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+4,645 open jobs · 1,088 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
 
-## Reed (269)
+## Reed (271)
 
 Haszno Score: **77**/100
 
+- [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **80**
+- [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **80**
 - [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **76**
 - [Customer Services Temporary - 6 Months](https://haszno.com/hu/allasok/kulso/753938) – Crawley · **80**
 - [School Administrator Temporary](https://haszno.com/hu/allasok/kulso/753937) – Crawley · **76**
@@ -2064,11 +2066,12 @@ Haszno Score: **71**/100
 
 - [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **71**
 
-## Uxbridge Employment Agency (1)
+## Uxbridge Employment Agency (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Temporary Reception cover](https://haszno.com/hu/allasok/kulso/734013) – City of London · **71**
+- [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/774159) – Uxbridge · **72**
+- [Temporary Reception cover](https://haszno.com/hu/allasok/kulso/734013) – City of London · **74**
 
 ## Valsoft Corporation (1)
 
@@ -2302,6 +2305,13 @@ Haszno Score: **75**/100
 - [Senior Analytical Scientist – GC-MS (Environmental)](https://haszno.com/hu/allasok/kulso/618312) – Bedford · **74**
 - [Graduate Field Service Engineer](https://haszno.com/hu/allasok/kulso/616334) – Henfield · **78**
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/557554) – High Wycombe · **74**
+
+## Wade Macdonald (2)
+
+Haszno Score: **74**/100
+
+- [Temporary Administrator](https://haszno.com/hu/allasok/kulso/774168) – Slough · **74**
+- [Temporary PA/Team Administrator](https://haszno.com/hu/allasok/kulso/774167) – Slough · **74**
 
 ## Warner Recruitment Limited (1)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,9 +72,9 @@ Haszno Score: **68**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **73**
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
 
 ## Johnson &amp; Johnson MedTech (1)
 

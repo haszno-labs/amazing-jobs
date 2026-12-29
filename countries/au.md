@@ -1,14 +1,13 @@
 # Australia – Ausztrália
 
-101 open jobs · 62 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+101 open jobs · 62 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – GitLab – Australia · remote · **83** · 🆕
 - [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Language Trainers – Australia · **73** · 🆕
-- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – FullStory – Australia · remote · **73** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -168,7 +167,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **73** · 🆕
+- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **73**
 
 ## GitLab (4)
 

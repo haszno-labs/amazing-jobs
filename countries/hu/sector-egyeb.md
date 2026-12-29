@@ -1,17 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-185 open jobs · 112 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+185 open jobs · 112 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
-- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Everbridge – Hungary · remote · **87** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -287,7 +285,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **78** · 🆕
+- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **78**
 - [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **78**
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **78**
 - [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **78**
@@ -297,7 +295,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **87**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **87** · 🆕
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **87**
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
@@ -313,9 +311,9 @@ Haszno Score: **79**/100
 
 ## FrieslandCampina (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Internal Control Specialist](https://haszno.com/hu/allasok/kulso/673586) – Budapest · **82**
+- [Internal Control Specialist](https://haszno.com/hu/allasok/kulso/673586) – Budapest · **77**
 
 ## Generali (1)
 

@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-71 open jobs · 44 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+71 open jobs · 44 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **71** · 🆕
 - [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Unit4 – Portugal · **70** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -222,7 +221,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77**
 
 ## NOS (1)
 

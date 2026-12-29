@@ -1,11 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-147 open jobs · 91 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+148 open jobs · 91 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Generali Poisťovňa, pobočka poisťovne z iného členského štátu – Bratislavský kraj · **56** · 🆕
 - [Inštruktor / Inštruktorka v autoškole](https://haszno.com/hu/allasok/kulso/772034) – Carvard, s. r. o. – Bratislavský kraj · **67** · 🆕
 
 ## AGEL SK a.s. (1)
@@ -188,10 +189,11 @@ Haszno Score: **77**/100
 
 - [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/588481) – Bratislavský kraj · **77**
 
-## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (2)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
+- [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Bratislavský kraj · **56** · 🆕
 - [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **61**
 
 ## HEADSCOUT s.r.o. (1)

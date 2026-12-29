@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-48 open jobs · 35 companies · Haszno Score 75/100
+49 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,6 +72,12 @@ Haszno Score: **76**/100
 Haszno Score: **82**/100
 
 - [Customer service manager](https://haszno.com/hu/allasok/kulso/609073) – Bratislava · **82**
+
+## HENKEL SLOVENSKO, spol. s r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Customer Service Experience Specialist (m/f)](https://haszno.com/hu/allasok/kulso/774123) – Bratislava · **77**
 
 ## Herbal Life s.r.o. (1)
 

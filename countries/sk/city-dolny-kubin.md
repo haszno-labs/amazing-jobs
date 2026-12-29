@@ -1,11 +1,12 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+40 open jobs · 24 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Pomocná sila v kuchyni](https://haszno.com/hu/allasok/kulso/774179) – Kubínska Resorts - ORAVA SKIPARK, a.s. – Kubínska hoľa, Dolný Kubín · **77** · 🆕
 - [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/772018) – ČSOB Finančná skupina – Dolný Kubín · **76** · 🆕
 
 ## ARBET - WORKS, s. r. o. (1)
@@ -83,6 +84,12 @@ Haszno Score: **78**/100
 - [Práškový/-á metalurg/-ička](https://haszno.com/hu/allasok/kulso/566311) – Nábrežie Oravy, Mokraď, Dolný Kubín · **77**
 - [Prevádzkový/á zámočník/čka](https://haszno.com/hu/allasok/kulso/566300) – Kovohuty Dolný Kubín, Dolný Kubín · **79**
 - [Prevádzkový/-á elektrikár/-ka](https://haszno.com/hu/allasok/kulso/566296) – Dolný Kubín · **77**
+
+## Kubínska Resorts - ORAVA SKIPARK, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Pomocná sila v kuchyni](https://haszno.com/hu/allasok/kulso/774179) – Kubínska hoľa, Dolný Kubín · **77** · 🆕
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 

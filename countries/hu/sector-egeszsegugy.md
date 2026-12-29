@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-167 open jobs · 103 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+167 open jobs · 103 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/774550) – W Hotels – Budapest · remote · **78** · 🆕
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
@@ -21,9 +22,6 @@
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Parodontológus szakorvos a Czinkóczky Implant Központban](https://haszno.com/hu/allasok/kulso/760797) – Czinkóczky Implant Központ – 13th district of Budapest · **75** · 🆕
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/760794) – W Hotels – Budapest · remote · **75** · 🆕
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Reformatus Szeretetszolgalat – Debrecen · **75** · 🆕
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760880) – Reformatus Szeretetszolgalat – Budapest · **75** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -65,9 +63,9 @@ Haszno Score: **71**/100
 
 ## B Braun Avitum Hungary Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
+- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **76**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
@@ -549,8 +547,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760880) – Budapest · **75** · 🆕
-- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Debrecen · **75** · 🆕
+- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760880) – Budapest · **75**
+- [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Debrecen · **75**
 
 ## Richter Gedeon Nyrt. (5)
 
@@ -697,9 +695,9 @@ Haszno Score: **72**/100
 
 ## W Hotels (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/760794) – Budapest · remote · **75** · 🆕
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/774550) – Budapest · remote · **78** · 🆕
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)
 

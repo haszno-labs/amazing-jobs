@@ -1,8 +1,12 @@
 # Malacky · Slovakia – Szlovákia
 
-67 open jobs · 42 companies · Haszno Score 72/100
+68 open jobs · 43 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Kaufland Slovenská republika v.o.s. – Malacky · **78** · 🆕
 
 ## A-Centrum (1)
 
@@ -128,6 +132,12 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Technical Manager](https://haszno.com/hu/allasok/kulso/556701) – Malacky · **74**
+
+## Kaufland Slovenská republika v.o.s. (1)
+
+Haszno Score: **78**/100
+
+- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Malacky · **78** · 🆕
 
 ## Lepšia Práca (1)
 

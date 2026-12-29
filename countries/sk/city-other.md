@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,667 open jobs
+1,673 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1149,8 +1149,9 @@
 - [Zubný lekár / lekárka - AllDente Košice](https://haszno.com/hu/allasok/kulso/594660) – All Dente s.r.o. – Výstavby 3, Košice - mestská časť Západ · **70**
 - [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/594942) – "MULTIPHARM s.r.o." – Lekáreň Toryská, Poliklinika Terasa, Toryská, Košice - mestská časť Západ · **65**
 
-## Košice - okolie (5)
+## Košice - okolie (6)
 
+- [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO ZABEZPEČENÁ!](https://haszno.com/hu/allasok/kulso/774116) – DEKRA kvalifikácia a poradenstvo s.r.o. – Košice - okolie · **84** · 🆕
 - [Prémium bankár/ka - Košice](https://haszno.com/hu/allasok/kulso/566374) – Penta Bank, a. s. – Košice - okolie · **79**
 - [Privátny bankár/ka \| Košice](https://haszno.com/hu/allasok/kulso/566370) – Penta Bank, a. s. – Košice - okolie · **79**
 - [Vodár/ Inštalatér](https://haszno.com/hu/allasok/kulso/585734) – EUCOS SK s.r.o. – Košice - okolie · **77**
@@ -1206,7 +1207,7 @@
 
 ## Környe (1)
 
-- [Gépkezelő Operátor - 3 műszakos munkarend (m/f)](https://haszno.com/hu/allasok/kulso/564289) – HENKEL SLOVENSKO, spol. s r.o. – Környe · **77**
+- [Gépkezelő Operátor - 3 műszakos munkarend (m/f)](https://haszno.com/hu/allasok/kulso/564289) – HENKEL SLOVENSKO, spol. s r.o. – Környe · **82**
 
 ## Kračúnovce (2)
 
@@ -2081,8 +2082,10 @@
 
 - [Chovateľ / chovateľka hydiny](https://haszno.com/hu/allasok/kulso/594907) – Farma HYZA a.s. – Padáň · **61**
 
-## Palárikovo (2)
+## Palárikovo (4)
 
+- [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/774130) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Palárikovo · **74** · 🆕
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1650 EUR mesačne](https://haszno.com/hu/allasok/kulso/774129) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Palárikovo · **76** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – 1.day s.r.o. – Palárikovo · **86**
 - [Farmaceut/farmaceutka](https://haszno.com/hu/allasok/kulso/595079) – M &amp; P med., s.r.o. – Štúrova 89, Palárikovo · **61**
 
@@ -2149,6 +2152,10 @@
 - [Farmaceutický laborant/laborantka v Podolínci (okres Stará Ľubovňa) s náborovým bonusom 3000 EUR. Práca možná aj na skrátený úväzok.](https://haszno.com/hu/allasok/kulso/575234) – Slofit, s.r.o. – Podolínec · **76**
 - [Hľadáme skúseného maséra alebo masérku do nášho tímu](https://haszno.com/hu/allasok/kulso/585102) – AliCare Team s. r. o. – Podolínec · **66**
 - [Lekár/lekárka - pediatrická ambulancia](https://haszno.com/hu/allasok/kulso/592572) – KAMIMEDICAL, s.r.o. – Sv. Anny 13, Podolínec · **68**
+
+## Podtureň (1)
+
+- [Asistent/asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/774124) – SLOVAK PROPERTY GROUP a.s. – Roveň 215, Podtureň · **84** · 🆕
 
 ## Podunajské Biskupice (4)
 
@@ -2782,15 +2789,16 @@
 - [Farmaceut/ka - Svidník](https://haszno.com/hu/allasok/kulso/576404) – Lekárne Dr.Max – Svidník · **73**
 - [Klientsky pracovník pre Poštovú banku - Svidník (M/Ž)](https://haszno.com/hu/allasok/kulso/576715) – ČSOB Finančná skupina – Svidník · **68**
 
-## Svit (8)
+## Svit (9)
 
+- [Technologička / Technológ výroby textilných Vlákien](https://haszno.com/hu/allasok/kulso/774173) – CHEMOSVIT, a.s. – Svit · **84** · 🆕
 - [Samostatný referent / referentka referátu finančného a účtovníctva](https://haszno.com/hu/allasok/kulso/546921) – Mesto Svit – Mestský úrad Svit, Hviezdoslavova, Svit · **71**
 - [Zoraďovač vstrekolisov](https://haszno.com/hu/allasok/kulso/576606) – DIZETA Slovakia, s.r.o. – Štúrova, Svit · **74**
 - [Research and Development Manager](https://haszno.com/hu/allasok/kulso/585279) – Terichem Tervakoski, a.s. – Štúrova 101, Svit · **76**
-- [Senior finančný analytik/Senior finančná analytička](https://haszno.com/hu/allasok/kulso/585089) – CHEMOSVIT, a.s. – CHEMOSVIT FOLIE, s.r.o., Štúrova, Svit · **75**
+- [Senior finančný analytik/Senior finančná analytička](https://haszno.com/hu/allasok/kulso/585089) – CHEMOSVIT, a.s. – CHEMOSVIT FOLIE, s.r.o., Štúrova, Svit · **77**
 - [Operátor výrobnej linky](https://haszno.com/hu/allasok/kulso/585739) – Výskumný ústav chemických vlákien, a. s. – Výskumný Ústav Chemických Vlákien, a.s., Štúrova, Svit · **64**
 - [Administrátor/ka výrobných systémov](https://haszno.com/hu/allasok/kulso/587943) – FALKE Slovakia s.r.o. – Mierová 1, Svit · **74**
-- [Tlačiar/tlačiarka](https://haszno.com/hu/allasok/kulso/592293) – CHEMOSVIT, a.s. – CHEMOSVIT FOLIE, s.r.o., Štúrova, Svit · **73**
+- [Tlačiar/tlačiarka](https://haszno.com/hu/allasok/kulso/592293) – CHEMOSVIT, a.s. – CHEMOSVIT FOLIE, s.r.o., Štúrova, Svit · **75**
 - [Tlačiar/tlačiarka (CHEMOSVIT, a.s.)](https://haszno.com/hu/allasok/kulso/594612) – Lepšia Práca – Štúrova 101, Svit · **69**
 
 ## T-Podunajské Biskupice (1)
@@ -2897,8 +2905,9 @@
 - [Pracovná príležitosť pre manuálne zručných operátorov/operátorky výroby](https://haszno.com/hu/allasok/kulso/555336) – KMF (Precision Sheet Metal) s.r.o. – KMF Precision Sheet Metal s.r.o., Trenčianske Stankovce · **79**
 - [Senior Group Production Engineer - temporary contract](https://haszno.com/hu/allasok/kulso/592630) – Vaillant Industrial Slovakia s.r.o. – Trenčianske Stankovce · **79**
 
-## Trenčianske Teplice (4)
+## Trenčianske Teplice (5)
 
+- [Zubný lekár/zubná lekárka](https://haszno.com/hu/allasok/kulso/774122) – SIT IN zubná klinika s.r.o. – SIT IN zubná klinika, Štvrť SNP, Trenčianske Teplice · **73** · 🆕
 - [Lekár/ka](https://haszno.com/hu/allasok/kulso/578929) – Kúpele Trenčianske Teplice, a.s. – Trenčianske Teplice · **77**
 - [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Mesto Trenčianske Teplice – Trenčianske Teplice · **58**
 - [Riaditeľ / Riaditeľka hotela](https://haszno.com/hu/allasok/kulso/595021) – HOTEL MOST SLÁVY s.r.o. – Hotel Most Slávy, 17. novembra, Trenčianske Teplice · **65**

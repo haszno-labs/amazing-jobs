@@ -1,10 +1,10 @@
 # India
 
-319 open jobs · 216 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+319 open jobs · 216 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Globex Digital – Hyderabad, Telangana, India · **69** · 🆕
 - [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – Customertimes – India · **80** · 🆕
@@ -25,7 +25,6 @@
 - [Principal Consultant - Supply Chain Planning](https://haszno.com/hu/allasok/kulso/757657) – Simbus Technologies Pvt Ltd – India · **78** · 🆕
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – BrowserStack – India · **73** · 🆕
 - [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – Red Hat – India · **73** · 🆕
-- [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – EXL – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -448,7 +447,7 @@ Haszno Score: **73**/100
 - [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **76**
 - [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **72**
 - [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **69**
-- [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **77** · 🆕
+- [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **77**
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73**
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78**
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76**
@@ -850,9 +849,9 @@ Haszno Score: **68**/100
 
 ## MUFG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI/ GenAi Engineer](https://haszno.com/hu/allasok/kulso/673600) – Greater Bengaluru Area · **73**
+- [Senior AI/ GenAi Engineer](https://haszno.com/hu/allasok/kulso/673600) – Greater Bengaluru Area · **68**
 
 ## Nestifytech Solutions Private Limited (1)
 
@@ -1313,9 +1312,9 @@ Haszno Score: **75**/100
 
 ## UST (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://haszno.com/hu/allasok/kulso/673599) – Kochi, Kerala, India · **69**
+- [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://haszno.com/hu/allasok/kulso/673599) – Kochi, Kerala, India · **64**
 
 ## Veeva Systems (1)
 

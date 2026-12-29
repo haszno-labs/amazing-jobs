@@ -1,8 +1,12 @@
 # Komárno · Slovakia – Szlovákia
 
-42 open jobs · 30 companies · Haszno Score 75/100
+43 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – INLEA-SK s.r.o. – Komárno · **77** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -80,6 +84,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **65**
+
+## INLEA-SK s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – Komárno · **77** · 🆕
 
 ## Lekárne Dr.Max (2)
 

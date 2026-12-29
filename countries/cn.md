@@ -1,17 +1,18 @@
 # China – Kína
 
-93 open jobs · 53 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+95 open jobs · 54 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **69** · 🆕
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 - [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
-- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – BJAK – China · remote · **76** · 🆕
 
 ## ABB (2)
 
@@ -78,7 +79,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76** · 🆕
+- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76**
@@ -155,6 +156,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **70**
+
+## Crown Bioscience (1)
+
+Haszno Score: **69**/100
+
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **69** · 🆕
 
 ## Cummins (1)
 
@@ -347,11 +354,12 @@ Haszno Score: **59**/100
 
 - [AI 应用开发工程师-校招](https://haszno.com/hu/allasok/kulso/751461) – Beijing, China · **59**
 
-## 立邦中国 (1)
+## 立邦中国 (2)
 
-Haszno Score: **64**/100
+Haszno Score: **71**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **64**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **74** · 🆕
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **67**
 
 ## 纬创软件有限公司 (1)
 

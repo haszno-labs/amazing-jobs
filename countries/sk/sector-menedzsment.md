@@ -1,11 +1,16 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,089 open jobs · 549 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+1,089 open jobs · 549 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/774117) – INDEX NOSLUŠ s.r.o. – Žilina · **84** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Lepšia Práca – Trnavská 11, Senec · **78** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774112) – Lepšia Práca – Družby 14, Banská Bystrica · **78** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774111) – Lepšia Práca – Vysokoškolákov 6, Trenčín · **78** · 🆕
+- [Manažér / Manažérka stratégie](https://haszno.com/hu/allasok/kulso/774108) – Železnice Slovenskej republiky – Bratislava · **78** · 🆕
 - [Projektový manažér stavby](https://haszno.com/hu/allasok/kulso/772303) – Skymat s. r. o. – Polus Tower 1, Vajnorská, Bratislava · **72** · 🆕
 
 ## + AN CARGO s.r.o. (1)
@@ -1016,9 +1021,9 @@ Haszno Score: **79**/100
 
 ## ENERGA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **77**
+- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **82**
 
 ## Energie2, a.s. (1)
 
@@ -1558,14 +1563,14 @@ Haszno Score: **72**/100
 
 ## INDEX NOSLUŠ s.r.o. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/774117) – Žilina · **84** · 🆕
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – Zavar · **82**
 - [Poď pracovať ako teamleader do modernej výroby v Zavare pri Trnave so skvelou mzdou 1798€!](https://haszno.com/hu/allasok/kulso/579020) – Zavar · **79**
 - [Pracuj ako teamleader pri výmene foriem v Zavare so skvelou mzdou 1750€.](https://haszno.com/hu/allasok/kulso/574996) – Zavar · **75**
 - [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **77**
 - [Projektový inžinier - rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/557281) – Žilina · **82**
-- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/549344) – Žilina · **70**
 
 ## Inditex Slovakia, s. r. o. (4)
 
@@ -1874,12 +1879,12 @@ Haszno Score: **81**/100
 
 ## Lepšia Práca (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Trnavská 11, Senec · **78** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774112) – Družby 14, Banská Bystrica · **78** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774111) – Vysokoškolákov 6, Trenčín · **78** · 🆕
 - [Majster, stavbyvedúci, stavebný koordinátor (LUKOTECH,s.r.o.)](https://haszno.com/hu/allasok/kulso/639161) – Slovakia · **70**
-- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/610866) – Trnavská 11, Senec · **76**
-- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Vysokoškolákov 6, Trenčín · **76**
-- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608467) – Družby 14, Banská Bystrica · **76**
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Trenčiansky kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/574748) – Bratislavská 31, Zlatovce, Trenčín · **73**
 
 ## LG Tech Services, s.r.o. (1)
@@ -3782,9 +3787,9 @@ Haszno Score: **81**/100
 
 ## Železnice Slovenskej republiky (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Manažér / Manažérka stratégie](https://haszno.com/hu/allasok/kulso/578255) – Bratislava · **76**
+- [Manažér / Manažérka stratégie](https://haszno.com/hu/allasok/kulso/774108) – Bratislava · **78** · 🆕
 
 ## Železničné opravovne a strojárne Zvolen, a.s. (1)
 

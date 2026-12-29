@@ -1,8 +1,12 @@
 # Kysucké Nové Mesto · Slovakia – Szlovákia
 
-22 open jobs · 12 companies · Haszno Score 74/100
+23 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – DOMATOS s.r.o. – Kysucké Nové Mesto · **79** · 🆕
 
 ## ALFINANCE s.r.o. (1)
 
@@ -22,6 +26,12 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Administratívny pracovník pre objednávky](https://haszno.com/hu/allasok/kulso/566351) – Belanského 2725, Kysucké Nové Mesto · **76**
+
+## DOMATOS s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – Kysucké Nové Mesto · **79** · 🆕
 
 ## Ellye s.r.o. (1)
 

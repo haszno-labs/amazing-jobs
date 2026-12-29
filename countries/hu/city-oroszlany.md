@@ -35,18 +35,18 @@ Haszno Score: **83**/100
 
 ## Veolia (10)
 
-Haszno Score: **94**/100
+Haszno Score: **93**/100
 
 - [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **95**
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **95**
+- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **92**
 - [Műszakvezető-laboráns](https://haszno.com/hu/allasok/kulso/583617) – Oroszlány · **91**
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **95**
 - [Product Stewardship Specialist](https://haszno.com/hu/allasok/kulso/583614) – Oroszlány · **93**
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **95**
 - [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **95**
-- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **95**
-- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **95**
-- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
+- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **92**
+- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **92**
+- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **92**
 
 ## Veolia Water Hungary Kft. (2)
 

@@ -1,11 +1,16 @@
 # Slovenia – Szlovénia
 
-1,044 open jobs · 145 companies · Haszno Score 62/100 · 🆕 6 new in 24 h
+1,049 open jobs · 145 companies · Haszno Score 62/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Prodajalec na oddelku neživil (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773802) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
+- [Prodajalec (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773801) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
+- [Kuhar I (m/ž)](https://haszno.com/hu/allasok/kulso/773800) – Novo investicije d.o.o. – Spodnje Škofije, Lokacija dela\: Casino &amp;amp; Hotel Admiral Škofije · **64** · 🆕
+- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773799) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **66** · 🆕
+- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773798) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **66** · 🆕
 - [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/772014) – DS SMITH SLOVENIJA d.o.o. – Logatec, Rakek · **64** · 🆕
 - [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – DS SMITH SLOVENIJA d.o.o. – Rakek · **64** · 🆕
 - [BLAGOVNI MANIPULANT (m/ž) v Kranju](https://haszno.com/hu/allasok/kulso/772012) – Poslovni sistem Mercator d.o.o. – Kranj · **66** · 🆕
@@ -846,10 +851,11 @@ Haszno Score: **59**/100
 - [Delavec v živilski proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/546110) – Maribor, Miklavčeva ulica 5, Maribor · **59**
 - [Tehtalec/Skladiščnik v živilski proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/545702) – Maribor · **59**
 
-## Novo investicije d.o.o. (3)
+## Novo investicije d.o.o. (4)
 
 Haszno Score: **63**/100
 
+- [Kuhar I (m/ž)](https://haszno.com/hu/allasok/kulso/773800) – Spodnje Škofije, Lokacija dela\: Casino &amp;amp; Hotel Admiral Škofije · **64** · 🆕
 - [Receptor (m/ž)](https://haszno.com/hu/allasok/kulso/755522) – Ljubljana, Casino ADMIRAL Ljubljana Center · **64**
 - [Receptor (m/ž)](https://haszno.com/hu/allasok/kulso/543481) – Kozina, Lokacija dela\: Casino &amp;amp; Hotel Admiral Kozina · **62**
 - [Blagajnik (m/ž)](https://haszno.com/hu/allasok/kulso/541917) – Grosuplje, Lokacija dela\: Casino Admiral Grosuplje · **62**
@@ -1211,10 +1217,12 @@ Haszno Score: **62**/100
 - [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **62**
 - [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **62**
 
-## Spar Slovenija d.o.o. (40)
+## Spar Slovenija d.o.o. (42)
 
 Haszno Score: **64**/100
 
+- [Prodajalec na oddelku neživil (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773802) – Kranj · **66** · 🆕
+- [Prodajalec (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773801) – Kranj · **66** · 🆕
 - [Vzdrževalec objektov in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/759489) – Osrednjeslovenska in Gorenjska regija · **66**
 - [Prodajalec (m/ž) SPAR Kranj Zoisova](https://haszno.com/hu/allasok/kulso/759488) – Kranj · **66**
 - [Samostojni strokovni sodelavec za gospodarjenje s prodajnimi policami (m/ž)](https://haszno.com/hu/allasok/kulso/656014) – Uprava družbe SPAR v Ljubljani · **66**
@@ -1329,10 +1337,12 @@ Haszno Score: **62**/100
 - [CNC operater (m/ž)](https://haszno.com/hu/allasok/kulso/545482) – Vir, Domžale · **61**
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545481) – Vir, Domžale · **61**
 
-## Trenkwalder kadrovske storitve d.o.o. (173)
+## Trenkwalder kadrovske storitve d.o.o. (175)
 
 Haszno Score: **61**/100
 
+- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773799) – Ljubljana · **66** · 🆕
+- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773798) – Ljubljana · **66** · 🆕
 - [Lažja dela v proizvodnji (m/ž) v Tržiču](https://haszno.com/hu/allasok/kulso/656012) – Tržič · **66**
 - [Operater na robotski liniji (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/641160) – Slovenske Konjice · **66**
 - [Strojni vzdrževalec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/641159) – Slovenske Konjice · **66**

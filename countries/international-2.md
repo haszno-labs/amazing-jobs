@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,031 open jobs · 1,573 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
+5,032 open jobs · 1,574 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -550,13 +550,13 @@ Haszno Score: **72**/100
 
 ## Oakode (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Robotics and Software Engineering Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605703) – remote · **74**
-- [Educational Content and Curriculum Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605701) – remote · **74**
-- [Marketing and Social Media Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605700) – remote · **74**
-- [Business Development and Sales Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605699) – remote · **74**
-- [Graphic Design and Content Creation Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605698) – remote · **74**
+- [Robotics and Software Engineering Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605703) – remote · **76**
+- [Educational Content and Curriculum Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605701) – remote · **76**
+- [Marketing and Social Media Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605700) – remote · **76**
+- [Business Development and Sales Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605699) – remote · **76**
+- [Graphic Design and Content Creation Intern (remote position) - Fortune 100 brand](https://haszno.com/hu/allasok/kulso/605698) – remote · **76**
 
 ## OCCRP (1)
 
@@ -1134,9 +1134,9 @@ Haszno Score: **62**/100
 
 ## Planet A Ventures (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Brand &amp; Storytelling Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/623412) – remote · **74**
+- [Brand &amp; Storytelling Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/623412) – remote · **76**
 
 ## PlanetScale (1)
 
@@ -1364,11 +1364,12 @@ Haszno Score: **79**/100
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243442) – remote · **78**
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243392) – remote · **78**
 
-## Precoro Inc (1)
+## Precoro Inc (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/631927) – remote · **81**
+- [Senior Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/774784) – remote · **84** · 🆕
+- [Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/631927) – remote · **84**
 
 ## PriceLabs (3)
 
@@ -1458,10 +1459,10 @@ Haszno Score: **78**/100
 
 ## Proton (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **74**
-- [Senior Data Engineer (AI-Native) — Data Layer](https://haszno.com/hu/allasok/kulso/603644) – remote · **74**
+- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **76**
+- [Senior Data Engineer (AI-Native) — Data Layer](https://haszno.com/hu/allasok/kulso/603644) – remote · **76**
 
 ## ProudZone (1)
 
@@ -2404,9 +2405,9 @@ Haszno Score: **75**/100
 
 ## Seidor Gesein (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Desarrollador/a Full Stack Angular y .NET](https://haszno.com/hu/allasok/kulso/604721) – remote · **70**
+- [Desarrollador/a Full Stack Angular y .NET](https://haszno.com/hu/allasok/kulso/604721) – remote · **72**
 
 ## Sekoia (3)
 
@@ -3004,12 +3005,6 @@ Haszno Score: **70**/100
 
 - [Remote Customer Service](https://haszno.com/hu/allasok/kulso/423476) – remote · **70**
 
-## Stibo Systems (1)
-
-Haszno Score: **66**/100
-
-- [Senior Specialist, Digital Copywriter](https://haszno.com/hu/allasok/kulso/466898) – remote · **66**
-
 ## Stillfront (1)
 
 Haszno Score: **67**/100
@@ -3507,9 +3502,9 @@ Haszno Score: **68**/100
 
 ## Tech In A Tux (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Lead Generation Specialist – Web Solutions (Commission-Only)](https://haszno.com/hu/allasok/kulso/654615) – remote · **73**
+- [Lead Generation Specialist – Web Solutions (Commission-Only)](https://haszno.com/hu/allasok/kulso/654615) – remote · **70**
 
 ## TechBiz Global (3)
 
@@ -3669,10 +3664,10 @@ Haszno Score: **64**/100
 
 ## The Emmes Company, LLC (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **84**
-- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **84**
+- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **81**
 - [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **81**
 
@@ -4501,6 +4496,12 @@ Haszno Score: **75**/100
 
 - [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **78**
 - [Senior Director – HR COEs, Global Talent Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/1940) – remote · **72**
+
+## Vicarius (1)
+
+Haszno Score: **74**/100
+
+- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74** · 🆕
 
 ## Victoria Metrics Inc (6)
 

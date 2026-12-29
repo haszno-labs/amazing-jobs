@@ -551,6 +551,12 @@ Haszno Score: **65**/100
 
 - [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **65**
 
+## GE HealthCare (1)
+
+Haszno Score: **83**/100
+
+- [HR Manager - Fixed term contract](https://haszno.com/hu/allasok/kulso/774545) – Budapest · **83**
+
 ## GE Vernova (1)
 
 Haszno Score: **80**/100
@@ -1549,9 +1555,3 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **78**
-
-## Zocks (1)
-
-Haszno Score: **75**/100
-
-- [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **75**

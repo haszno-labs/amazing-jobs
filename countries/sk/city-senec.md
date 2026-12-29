@@ -1,8 +1,12 @@
 # Senec · Slovakia – Szlovákia
 
-87 open jobs · 61 companies · Haszno Score 73/100
+87 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Lepšia Práca – Trnavská 11, Senec · **78** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -198,9 +202,9 @@ Haszno Score: **64**/100
 
 ## Lepšia Práca (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/610866) – Trnavská 11, Senec · **76**
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Trnavská 11, Senec · **78** · 🆕
 - [Opatrovateľka (Dom Seniorov n.o.)](https://haszno.com/hu/allasok/kulso/585574) – Bratislavská 67, Senec · **69**
 
 ## Logiscool Senec (1)

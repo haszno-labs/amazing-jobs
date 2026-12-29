@@ -1,11 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-868 open jobs · 506 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+870 open jobs · 508 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Brand Manager/Buyer značiek z portfólia Vermontu](https://haszno.com/hu/allasok/kulso/774175) – VERMONT Services Slovakia s. r. o. – Vlčie hrdlo, Bratislava · **74** · 🆕
+- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – INLEA-SK s.r.o. – Komárno · **77** · 🆕
 - [Právnik/právnička - oddelenie právnej podpory a súdnej agendy II, odbor právnej agendy, sekcia právna a analytických činností](https://haszno.com/hu/allasok/kulso/772037) – Finančné riaditeľstvo SR – Bratislava · **74** · 🆕
 - [Prémiový bankár - ČSOB Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772023) – ČSOB Finančná skupina – Košice · **78** · 🆕
 
@@ -1108,9 +1110,9 @@ Haszno Score: **80**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Packaging Designer for Laundry and Home Care (m/f)](https://haszno.com/hu/allasok/kulso/566480) – Bratislava · **70**
+- [Packaging Designer for Laundry and Home Care (m/f)](https://haszno.com/hu/allasok/kulso/566480) – Bratislava · **75**
 
 ## Herplast, s.r.o. (1)
 
@@ -1246,6 +1248,12 @@ Haszno Score: **74**/100
 Haszno Score: **29**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **29**
+
+## INLEA-SK s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – Komárno · **77** · 🆕
 
 ## Inšpektorát práce Banská Bystrica (1)
 
@@ -3170,6 +3178,12 @@ Haszno Score: **75**/100
 
 - [Špecialist(k)a marketingu a komunikácie](https://haszno.com/hu/allasok/kulso/608798) – Bratislava, Einsteinova, Petržalka · **73**
 - [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **76**
+
+## VERMONT Services Slovakia s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Brand Manager/Buyer značiek z portfólia Vermontu](https://haszno.com/hu/allasok/kulso/774175) – Vlčie hrdlo, Bratislava · **74** · 🆕
 
 ## Vicente Torns Slovakia, a.s. (3)
 

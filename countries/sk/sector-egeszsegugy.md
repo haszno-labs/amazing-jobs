@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-245 open jobs · 166 companies · Haszno Score 72/100
+246 open jobs · 167 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Ambasádor/ka duševného zdravia. Staň sa súčasťou tímu \#radípsychologička® a projektu MentaraCare®](https://haszno.com/hu/allasok/kulso/774176) – MMT Consulting PRO, s.r.o. – Slovakia · remote · **77** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -605,6 +609,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Učiteľ/ka Materská škola Röntgenova 16 - zástup počas dlhodobej PN](https://haszno.com/hu/allasok/kulso/651037) – Petržalka · **76**
+
+## MMT Consulting PRO, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Ambasádor/ka duševného zdravia. Staň sa súčasťou tímu \#radípsychologička® a projektu MentaraCare®](https://haszno.com/hu/allasok/kulso/774176) – Slovakia · remote · **77** · 🆕
 
 ## Národný ústav detských chorôb (1)
 

@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-351 open jobs · 227 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+350 open jobs · 226 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Beszerzési és árazási specialista](https://haszno.com/hu/allasok/kulso/773091) – Petranyi Auto Kft. – Budapest · **77** · 🆕
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Trenkwalder – Hungary · **69** · 🆕
@@ -17,8 +17,6 @@
 - [Alapanyag raktáros](https://haszno.com/hu/allasok/kulso/769770) – Fornetti Kft. – Kiskunfélegyháza · **81** · 🆕
 - [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Futar Hr Kft. – Székesfehérvár · **81** · 🆕
 - [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Futar Hr Kft. – Pécs · **73** · 🆕
-- [Stratégiai beszerző és beszállítói kapcsolattartó](https://haszno.com/hu/allasok/kulso/769773) – Poliext Kft. – Kecskemét · **78** · 🆕
-- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Mind-Diák Iskolaszövetkezet – Kecskemét · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -185,7 +183,7 @@ Haszno Score: **86**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/599238) – Budapest · **93**
 - [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
-- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **88**
+- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
 - [Line Planner for Power Module Area](https://haszno.com/hu/allasok/kulso/599223) – Hatvan · **88**
 - [Line Planner](https://haszno.com/hu/allasok/kulso/599221) – Hatvan · **88**
 - [Műszakvezető-Logisztika területre (Export)](https://haszno.com/hu/allasok/kulso/599218) – Maklár · **88**
@@ -372,9 +370,9 @@ Haszno Score: **64**/100
 
 ## DS Smith (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **82**
 
 ## Duvenbeck Immo Kft. (1)
 
@@ -517,12 +515,6 @@ Haszno Score: **83**/100
 
 - [Global Customs Classification Specialist](https://haszno.com/hu/allasok/kulso/727285) – Budapest · **85**
 - [Customs Classification Leader](https://haszno.com/hu/allasok/kulso/279968) – Hungary · remote · **80**
-
-## GE Vernova (1)
-
-Haszno Score: **72**/100
-
-- [Lean Sourcing Specialist](https://haszno.com/hu/allasok/kulso/311906) – Hungary · remote · **72**
 
 ## Geodis Hungary Logistics Kft. (2)
 
@@ -961,7 +953,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85** · 🆕
+- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77**
 - [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Budapest I. kerület · **88**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Budapest XVII. · **80**
@@ -1132,7 +1124,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Stratégiai beszerző és beszállítói kapcsolattartó](https://haszno.com/hu/allasok/kulso/769773) – Kecskemét · **78** · 🆕
+- [Stratégiai beszerző és beszállítói kapcsolattartó](https://haszno.com/hu/allasok/kulso/769773) – Kecskemét · **78**
 
 ## Poppe Potthoff Hungaria Kft. (1)
 
@@ -1419,10 +1411,10 @@ Haszno Score: **81**/100
 
 ## Veolia (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **95**
-- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
+- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **92**
+- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **92**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **69**
 
 ## Villeroy Boch Magyarország Kft. (2)

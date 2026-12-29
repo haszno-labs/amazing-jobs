@@ -6,9 +6,9 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
-- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Mind-Diák Iskolaszövetkezet – Kecskemét · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -421,12 +421,6 @@ Haszno Score: **70**/100
 
 - [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **70**
 
-## GoTo (1)
-
-Haszno Score: **66**/100
-
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **66**
-
 ## Groupama (2)
 
 Haszno Score: **77**/100
@@ -802,7 +796,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85** · 🆕
+- [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/758074) – Budapest · **82**
@@ -1422,6 +1416,12 @@ Haszno Score: **81**/100
 - [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **77**
 - [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
 - [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **75**
+
+## WHC Ltd (1)
+
+Haszno Score: **86**/100
+
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **86** · 🆕
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

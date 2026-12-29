@@ -382,9 +382,9 @@ Haszno Score: **80**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **75**
+- [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **70**
 
 ## Gold Standard Diagnostics Budapest Kft. (1)
 
@@ -1077,13 +1077,13 @@ Haszno Score: **87**/100
 
 ## Veolia (5)
 
-Haszno Score: **93**/100
+Haszno Score: **92**/100
 
 - [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **95**
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **95**
+- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **92**
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **95**
 - [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **95**
-- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
+- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **82**
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 

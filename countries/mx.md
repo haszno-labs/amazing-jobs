@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-144 open jobs · 94 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+144 open jobs · 94 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **74** · 🆕
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
@@ -14,7 +14,6 @@
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Codekeeper – Mexico · **77** · 🆕
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Sezzle – Mexico · **75** · 🆕
 - [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Legion – Mexico · remote · **78** · 🆕
-- [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Kinsta – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -312,7 +311,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Mexico · remote · **80** · 🆕
+- [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Mexico · remote · **80**
 
 ## Legion (1)
 

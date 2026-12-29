@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-389 open jobs · 239 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+390 open jobs · 240 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
 - [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78** · 🆕
 - [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Coplanet AG – Hungary · **70** · 🆕
@@ -22,7 +23,6 @@
 - [Group Downstream Trading Finance Senior Business Partner](https://haszno.com/hu/allasok/kulso/761003) – Mol Nyrt. – Budapest · **85** · 🆕
 - [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/761004) – Ilogistic Kft. – Biatorbágy · **78** · 🆕
 - [Night Auditor](https://haszno.com/hu/allasok/kulso/769635) – Fmmd Kft. – Budapest · **83** · 🆕
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/760919) – Griffsoft Zrt. – Budapest · **83** · 🆕
 
 ## ABBYY (15)
 
@@ -363,9 +363,9 @@ Haszno Score: **78**/100
 
 ## Diageo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **78**
+- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **80**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (2)
 
@@ -376,9 +376,9 @@ Haszno Score: **65**/100
 
 ## DS Smith (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **67**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **69**
 
 ## Duna Aszfalt Zrt. (2)
 
@@ -478,11 +478,11 @@ Haszno Score: **78**/100
 
 ## EY (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Senior Swiss Payroll Specialist](https://haszno.com/hu/allasok/kulso/760795) – Budapest · **84** · 🆕
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **82**
-- [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **82**
+- [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **77**
 - [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **77**
 
 ## Fgsz Foldgazszallito Zrt. (1)
@@ -555,9 +555,9 @@ Haszno Score: **75**/100
 
 ## FrieslandCampina (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Reporting &amp; Accounting Manager - Direct Tax and Statutory](https://haszno.com/hu/allasok/kulso/673587) – Budapest · **78**
+- [Reporting &amp; Accounting Manager - Direct Tax and Statutory](https://haszno.com/hu/allasok/kulso/673587) – Budapest · **73**
 
 ## Galla és Társa Kereskedohaz Zrt. (1)
 
@@ -607,7 +607,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/760919) – Budapest · **83** · 🆕
+- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/760919) – Budapest · **83**
 
 ## Groupama Biztosito Zrt. (1)
 
@@ -1140,9 +1140,9 @@ Haszno Score: **74**/100
 
 ## Pannonjob Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **88**
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **86**
 
 ## Patika Profi Kft. (1)
 
@@ -1554,6 +1554,12 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **83**
+
+## WHC Ltd (1)
+
+Haszno Score: **86**/100
+
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **86** · 🆕
 
 ## wherewework Jobs (3)
 

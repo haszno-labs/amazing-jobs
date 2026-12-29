@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 36 new in 24 h
+695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
 - [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – RubyPlay – Poland · **73** · 🆕
 - [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – PKO Bank Polski – Polonia · **84** · 🆕
@@ -41,7 +41,6 @@
 - [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Samsara – Poland · **77** · 🆕
 - [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Navro – Poland · **70** · 🆕
 - [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Moniepoint – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -756,7 +755,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **77** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **77**
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Poland · **70**
 
 ## myPOS (1)

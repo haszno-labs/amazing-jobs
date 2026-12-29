@@ -1,11 +1,23 @@
 # Estonia – Észtország
 
-1,064 open jobs · 352 companies · Haszno Score 56/100 · 🆕 10 new in 24 h
+1,076 open jobs · 352 companies · Haszno Score 57/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Lasteaia asendusõpetaja](https://haszno.com/hu/allasok/kulso/774105) – Tallinna Mustakivi Lasteaed – Estonia · **54** · 🆕
+- [Tallinna Mustakivi Lasteaia eripedagoogi](https://haszno.com/hu/allasok/kulso/774104) – Tallinna Mustakivi Lasteaed – Estonia · **54** · 🆕
+- [Kaubakategooriajuht (kauba tellija) Peetri Selveris](https://haszno.com/hu/allasok/kulso/774103) – Selver AS – Estonia · **66** · 🆕
+- [Letimeister Anne Selveris](https://haszno.com/hu/allasok/kulso/774102) – Selver AS – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Keila Selveris](https://haszno.com/hu/allasok/kulso/774101) – Selver AS – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Sepapaja Selver ABC-s](https://haszno.com/hu/allasok/kulso/774100) – Selver AS – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/774099) – Selver AS – Estonia · **66** · 🆕
+- [Teenindaja Kurna Selveris](https://haszno.com/hu/allasok/kulso/774098) – Selver AS – Estonia · **66** · 🆕
+- [Hommikune puhastusteenindaja Järvakandi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/774097) – SOL Baltics OÜ – Estonia · **58** · 🆕
+- [Kohalike omavalitsuste nõunik](https://haszno.com/hu/allasok/kulso/774096) – Regionaal- ja Põllumajandusministeerium – Tallinn · remote · **62** · 🆕
+- [Teenindaja (osaline koormus) - Uku Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774095) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Teenindaja - Viimsi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774094) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Teenindaja - Põhja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772080) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Komplekteerija](https://haszno.com/hu/allasok/kulso/772079) – Sanitex OÜ – Estonia · **58** · 🆕
 - [Teenindaja - Tartu Rebase Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772078) – Rimi Eesti Food AS – Estonia · **74** · 🆕
@@ -1669,10 +1681,11 @@ Haszno Score: **70**/100
 - [Internal Projects Lead](https://haszno.com/hu/allasok/kulso/662128) – Estonia · **70**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/662123) – Estonia · **70**
 
-## Regionaal- ja Põllumajandusministeerium (2)
+## Regionaal- ja Põllumajandusministeerium (3)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
+- [Kohalike omavalitsuste nõunik](https://haszno.com/hu/allasok/kulso/774096) – Tallinn · remote · **62** · 🆕
 - [Õigusosakonna peaspetsialist](https://haszno.com/hu/allasok/kulso/615971) – Tallinn · remote · **60**
 - [Toiduosakonna turukorralduse valdkonna nõunik](https://haszno.com/hu/allasok/kulso/611211) – Estonia · remote · **57**
 
@@ -1744,10 +1757,12 @@ Haszno Score: **57**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **57**
 
-## Rimi Eesti Food AS (62)
+## Rimi Eesti Food AS (64)
 
 Haszno Score: **71**/100
 
+- [Teenindaja (osaline koormus) - Uku Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774095) – Estonia · **74** · 🆕
+- [Teenindaja - Viimsi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774094) – Estonia · **74** · 🆕
 - [Teenindaja - Põhja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772080) – Estonia · **74** · 🆕
 - [Teenindaja - Tartu Rebase Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772078) – Estonia · **74** · 🆕
 - [Teenindaja - Järveküla Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772076) – Estonia · **74** · 🆕
@@ -1958,10 +1973,16 @@ Haszno Score: **53**/100
 - [Aktiivmüügi nõustaja \| SEB Life &amp; Pension, Tallinn](https://haszno.com/hu/allasok/kulso/591842) – Estonia · **54**
 - [Engineering Manager for IT Service Quality Management at Baltic IT Services \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/590273) – Estonia · **54**
 
-## Selver AS (47)
+## Selver AS (53)
 
 Haszno Score: **63**/100
 
+- [Kaubakategooriajuht (kauba tellija) Peetri Selveris](https://haszno.com/hu/allasok/kulso/774103) – Estonia · **66** · 🆕
+- [Letimeister Anne Selveris](https://haszno.com/hu/allasok/kulso/774102) – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Keila Selveris](https://haszno.com/hu/allasok/kulso/774101) – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Sepapaja Selver ABC-s](https://haszno.com/hu/allasok/kulso/774100) – Estonia · **66** · 🆕
+- [Pagar-küpsetaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/774099) – Estonia · **66** · 🆕
+- [Teenindaja Kurna Selveris](https://haszno.com/hu/allasok/kulso/774098) – Estonia · **66** · 🆕
 - [Letimeister Laagri Selveris](https://haszno.com/hu/allasok/kulso/772075) – Estonia · **66** · 🆕
 - [Teenindaja Peetri Selveris](https://haszno.com/hu/allasok/kulso/772074) – Estonia · **66** · 🆕
 - [Teenindaja Tallinna Selverites (Haabersti, Kristiine, Laagri, Mustamäe, Nõmme)](https://haszno.com/hu/allasok/kulso/772073) – Estonia · **66** · 🆕
@@ -2112,24 +2133,25 @@ Haszno Score: **46**/100
 
 - [Komplekteerija - andmesisestaja](https://haszno.com/hu/allasok/kulso/612630) – Estonia · **46**
 
-## SOL Baltics OÜ (14)
+## SOL Baltics OÜ (15)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Hommikune puhastusteenindaja Tori kauplusesse](https://haszno.com/hu/allasok/kulso/612530) – Estonia · **51**
-- [Päevane puhastusteenindaja Viimsi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/612051) – Estonia · **51**
-- [Õhtune puhastusteenindaja Peetri autoesindusse](https://haszno.com/hu/allasok/kulso/592423) – Estonia · **51**
-- [Otsime puhastusteenindajaid Viljandi Linnavalitsuse erinevatesse hoonetesse](https://haszno.com/hu/allasok/kulso/592419) – Estonia · **51**
-- [Elektrik - Tartumaa objektidele](https://haszno.com/hu/allasok/kulso/592409) – Estonia · **51**
-- [Tehnosüsteemide hooldustehnik Tartumaal](https://haszno.com/hu/allasok/kulso/592407) – Estonia · **51**
-- [Kutsetunnistusega puhastusteenindaja riigiasutusse](https://haszno.com/hu/allasok/kulso/592076) – Estonia · **51**
-- [Puhastusteenindaja panga peakontorisse](https://haszno.com/hu/allasok/kulso/591932) – Estonia · **54**
-- [Õhtune puhastusteenindaja Laagri autoesindusse](https://haszno.com/hu/allasok/kulso/591618) – Estonia · **54**
-- [Puhastusteenindaja Haabersti autoesindusse](https://haszno.com/hu/allasok/kulso/591612) – Estonia · **54**
-- [Valvepuhastusteenindaja Port Arturisse](https://haszno.com/hu/allasok/kulso/590332) – Estonia · **54**
-- [Päevane puhastusteenidaja laeval (sadamas)](https://haszno.com/hu/allasok/kulso/590281) – Estonia · **54**
-- [Mobiilne heakorratööline Pärnus](https://haszno.com/hu/allasok/kulso/590279) – Estonia · **54**
-- [Õhtune puhastusteenindaja Rakvere kontorisse](https://haszno.com/hu/allasok/kulso/590275) – Estonia · **54**
+- [Hommikune puhastusteenindaja Järvakandi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/774097) – Estonia · **58** · 🆕
+- [Hommikune puhastusteenindaja Tori kauplusesse](https://haszno.com/hu/allasok/kulso/612530) – Estonia · **53**
+- [Päevane puhastusteenindaja Viimsi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/612051) – Estonia · **53**
+- [Õhtune puhastusteenindaja Peetri autoesindusse](https://haszno.com/hu/allasok/kulso/592423) – Estonia · **53**
+- [Otsime puhastusteenindajaid Viljandi Linnavalitsuse erinevatesse hoonetesse](https://haszno.com/hu/allasok/kulso/592419) – Estonia · **53**
+- [Elektrik - Tartumaa objektidele](https://haszno.com/hu/allasok/kulso/592409) – Estonia · **53**
+- [Tehnosüsteemide hooldustehnik Tartumaal](https://haszno.com/hu/allasok/kulso/592407) – Estonia · **53**
+- [Kutsetunnistusega puhastusteenindaja riigiasutusse](https://haszno.com/hu/allasok/kulso/592076) – Estonia · **53**
+- [Puhastusteenindaja panga peakontorisse](https://haszno.com/hu/allasok/kulso/591932) – Estonia · **56**
+- [Õhtune puhastusteenindaja Laagri autoesindusse](https://haszno.com/hu/allasok/kulso/591618) – Estonia · **56**
+- [Puhastusteenindaja Haabersti autoesindusse](https://haszno.com/hu/allasok/kulso/591612) – Estonia · **56**
+- [Valvepuhastusteenindaja Port Arturisse](https://haszno.com/hu/allasok/kulso/590332) – Estonia · **56**
+- [Päevane puhastusteenidaja laeval (sadamas)](https://haszno.com/hu/allasok/kulso/590281) – Estonia · **56**
+- [Mobiilne heakorratööline Pärnus](https://haszno.com/hu/allasok/kulso/590279) – Estonia · **56**
+- [Õhtune puhastusteenindaja Rakvere kontorisse](https://haszno.com/hu/allasok/kulso/590275) – Estonia · **56**
 
 ## Speero (1)
 
@@ -2487,11 +2509,13 @@ Haszno Score: **52**/100
 - [Vaneminspektor (menetlussektor)](https://haszno.com/hu/allasok/kulso/636395) – Estonia · **54**
 - [Inspektor](https://haszno.com/hu/allasok/kulso/592467) – Estonia · **49**
 
-## Tallinna Mustakivi Lasteaed (1)
+## Tallinna Mustakivi Lasteaed (3)
 
-Haszno Score: **46**/100
+Haszno Score: **52**/100
 
-- [Majahoidja](https://haszno.com/hu/allasok/kulso/612243) – Estonia · **46**
+- [Lasteaia asendusõpetaja](https://haszno.com/hu/allasok/kulso/774105) – Estonia · **54** · 🆕
+- [Tallinna Mustakivi Lasteaia eripedagoogi](https://haszno.com/hu/allasok/kulso/774104) – Estonia · **54** · 🆕
+- [Majahoidja](https://haszno.com/hu/allasok/kulso/612243) – Estonia · **49**
 
 ## Tallinna Mustamäe Gümnaasium (4)
 

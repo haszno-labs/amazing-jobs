@@ -1,11 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-729 open jobs · 374 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+731 open jobs · 375 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – ENERGA s.r.o. – Slovakia · **76** · 🆕
+- [Technik/ skúšobný technik/-čka](https://haszno.com/hu/allasok/kulso/774126) – ENERGA s.r.o. – Slovakia · **76** · 🆕
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
@@ -603,6 +605,13 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [Aplikačný a implementačný technik/technička FindEMM](https://haszno.com/hu/allasok/kulso/585715) – Bratislavský kraj · **64**
+
+## ENERGA s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – Slovakia · **76** · 🆕
+- [Technik/ skúšobný technik/-čka](https://haszno.com/hu/allasok/kulso/774126) – Slovakia · **76** · 🆕
 
 ## Energetická Agentúra Smart Regiónu PSK (1)
 

@@ -412,6 +412,15 @@ Haszno Score: **66**/100
 
 - [Obchodník / obchodníčka pre inovatívne platobné riešenia pre mestá a firmy](https://haszno.com/hu/allasok/kulso/588339) – Slovakia · **66**
 
+## ENERGA s.r.o. (4)
+
+Haszno Score: **76**/100
+
+- [Elektromontér](https://haszno.com/hu/allasok/kulso/774178) – Slovakia · **76** · 🆕
+- [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – Slovakia · **76** · 🆕
+- [Technik/ skúšobný technik/-čka](https://haszno.com/hu/allasok/kulso/774126) – Slovakia · **76** · 🆕
+- [Vodič/-ka, strojník/-čka](https://haszno.com/hu/allasok/kulso/774125) – Slovakia · **76** · 🆕
+
 ## Energie2, a.s. (1)
 
 Haszno Score: **64**/100
@@ -910,6 +919,12 @@ Haszno Score: **62**/100
 Haszno Score: **66**/100
 
 - [Obchodný manažér/ka Slovensko – západ / východ](https://haszno.com/hu/allasok/kulso/587212) – Slovakia · **66**
+
+## MMT Consulting PRO, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Ambasádor/ka duševného zdravia. Staň sa súčasťou tímu \#radípsychologička® a projektu MentaraCare®](https://haszno.com/hu/allasok/kulso/774176) – Slovakia · remote · **77** · 🆕
 
 ## MNB s. r. o. (1)
 

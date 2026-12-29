@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-144 open jobs · 93 companies · Haszno Score 73/100
+145 open jobs · 94 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodno-technický poradca / poradkyňa pre FUJIFILM – servis a predaj](https://haszno.com/hu/allasok/kulso/774118) – IMEDEX SLOVAKIA s.r.o. – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -250,6 +254,12 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Sales manager - obchodný zástupca](https://haszno.com/hu/allasok/kulso/594582) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **70**
+
+## IMEDEX SLOVAKIA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodno-technický poradca / poradkyňa pre FUJIFILM – servis a predaj](https://haszno.com/hu/allasok/kulso/774118) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77** · 🆕
 
 ## INCAR, s.r.o. (1)
 

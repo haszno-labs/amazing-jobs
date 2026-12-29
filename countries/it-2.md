@@ -1,10 +1,21 @@
 # Italy – Olaszország
 
-4,206 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,223 open jobs · 1,095 companies · Haszno Score 67/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[A–R](it.md) · **R–Z**
+[A–Q](it.md) · **R–Z**
+
+## Randstad Central Delivery Agenti (6)
+
+Haszno Score: **75**/100
+
+- [Team Leader settore ristorazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/618295) – provincia di Trieste · **74**
+- [Team Leader settore ristorazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/618290) – provincia di Udine · **74**
+- [Commerciale - settore B2B](https://haszno.com/hu/allasok/kulso/617663) – provincia di Bergamo · **76**
+- [Commerciale - settore B2B](https://haszno.com/hu/allasok/kulso/617248) – provincia di Verona · **76**
+- [Capo reparto Libero Servizio GDO (M/F/NB)](https://haszno.com/hu/allasok/kulso/555943) – provincia di Novara · **74**
+- [Capo reparto macelleria GDO (M/F/NB)](https://haszno.com/hu/allasok/kulso/555935) – provincia di Novara · **74**
 
 ## Randstad Divisione E-Search (114)
 
@@ -434,10 +445,11 @@ Haszno Score: **72**/100
 - [GASTRONOMO](https://haszno.com/hu/allasok/kulso/555938) – provincia di Novara · **72**
 - [Magazziniere a giornata](https://haszno.com/hu/allasok/kulso/546644) – provincia di Bergamo · **72**
 
-## Randstad Filiale di Empoli (3)
+## Randstad Filiale di Empoli (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Barista Part-Time - ideale per studenti (f/m/nb)](https://haszno.com/hu/allasok/kulso/774143) – provincia di Firenze · **67**
 - [OPERAIO DI PRODUZIONE ALIMENTARE - ideale per studenti (F/M/NB)](https://haszno.com/hu/allasok/kulso/618428) – provincia di Firenze · **72**
 - [ADDETTO RISTORAZIONE - ideale per studenti (F/M/NB)](https://haszno.com/hu/allasok/kulso/555937) – provincia di Firenze · **72**
 - [CAMERIERE - ideale per studenti (F/M/NB)](https://haszno.com/hu/allasok/kulso/549627) – provincia di Firenze · **72**
@@ -579,6 +591,12 @@ Haszno Score: **70**/100
 - [CUOCO PART-TIME (f/m/nb)](https://haszno.com/hu/allasok/kulso/612866) – provincia di Lecco · **68**
 - [ASSISTENTE TECNICO DI SITO (f/m/nb)](https://haszno.com/hu/allasok/kulso/612775) – provincia di Monza e della Brianza · **70**
 
+## Randstad Filiale di Mestre (1)
+
+Haszno Score: **64**/100
+
+- [addetto produzione picco stagionale (M/F/NB)](https://haszno.com/hu/allasok/kulso/774146) – provincia di Venezia · **64**
+
 ## Randstad Filiale di Milano Construction (2)
 
 Haszno Score: **70**/100
@@ -651,10 +669,11 @@ Haszno Score: **62**/100
 - [PROGRAMMATORE/ ATTREZZISTA CNC](https://haszno.com/hu/allasok/kulso/654866) – provincia di Vicenza · **62**
 - [TECNICO SERVICE TRASFERTISTA](https://haszno.com/hu/allasok/kulso/654865) – provincia di Vicenza · **62**
 
-## Randstad Filiale di Monza (10)
+## Randstad Filiale di Monza (11)
 
 Haszno Score: **70**/100
 
+- [TEMPORARY Accountant](https://haszno.com/hu/allasok/kulso/774142) – provincia di Bergamo · **73**
 - [OPERAIO RETTIFICATORE E LEVIGATORE (F/M/NB)](https://haszno.com/hu/allasok/kulso/614041) – provincia di Monza e della Brianza · **64**
 - [OPERAIO ADDETTO MONTAGGIO (F/M/NB)](https://haszno.com/hu/allasok/kulso/614023) – provincia di Monza e della Brianza · **64**
 - [Impiegato shipping specialist](https://haszno.com/hu/allasok/kulso/555941) – provincia di Monza e della Brianza · **74**
@@ -1715,10 +1734,11 @@ Haszno Score: **67**/100
 - [Addetto/a al Portierato – Rho (MI)](https://haszno.com/hu/allasok/kulso/549213) – Rho (MI) · **67**
 - [Addetto/a alla Security – Pieve Emanuele](https://haszno.com/hu/allasok/kulso/549212) – Pieve Emanuele (MI) · **67**
 
-## Smart Skills Center Agenzia per il Lavoro Filiale di Ancona (5)
+## Smart Skills Center Agenzia per il Lavoro Filiale di Ancona (6)
 
 Haszno Score: **63**/100
 
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/774149) – Loreto · **64** · 🆕
 - [ADDETTO/A ALL'OSSITAGLIO](https://haszno.com/hu/allasok/kulso/621517) – Ostra Vetere · **64**
 - [MAGAZZINIERE - CATEGORIE PROTETTE LG.68/99](https://haszno.com/hu/allasok/kulso/621454) – Castelfidardo · **64**
 - [OPERATORE DI PRODUZIONE/ADDETTO PREPARAZIONE](https://haszno.com/hu/allasok/kulso/621447) – Belvedere Ostrense · **62**

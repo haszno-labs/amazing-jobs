@@ -829,7 +829,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **87** · 🆕
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **87**
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716902) – Hungary · remote · **83**
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716740) – Hungary · **75**
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **82**
@@ -869,9 +869,9 @@ Haszno Score: **62**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **65**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **60**
 
 ## Fagron Magyarország Kft. (1)
 
@@ -1005,14 +1005,13 @@ Haszno Score: **80**/100
 
 - [Customs Classification Leader](https://haszno.com/hu/allasok/kulso/279968) – Hungary · remote · **80**
 
-## GE Vernova (4)
+## GE Vernova (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
 - [Termeléstervező](https://haszno.com/hu/allasok/kulso/523527) – Hungary · **67**
-- [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **75**
-- [Lean Sourcing Specialist](https://haszno.com/hu/allasok/kulso/311906) – Hungary · remote · **72**
+- [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **70**
 
 ## General Building Ingatlanforgalmazo Építőipari Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1050,12 +1049,6 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **67**
-
-## GoTo (1)
-
-Haszno Score: **66**/100
-
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **66**
 
 ## Gr Ka Financial Kft. (4)
 
@@ -1305,12 +1298,6 @@ Haszno Score: **70**/100
 - [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Hungary · **68**
 - [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **68**
 - [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Hungary · **68**
-
-## IRIUM Portugal (1)
-
-Haszno Score: **76**/100
-
-- [SAP HANA Cloud Developer – UI5 &amp; CAP](https://haszno.com/hu/allasok/kulso/767451) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **76** · 🆕
 
 ## Istroseed Zrt. (2)
 
@@ -2014,9 +2001,9 @@ Haszno Score: **70**/100
 
 ## Opus Cégcsoport (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **62**
 
 ## P &amp; P Pékáru Kft. (1)
 
@@ -2727,9 +2714,9 @@ Haszno Score: **71**/100
 
 ## Top-Estate Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **73**
+- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **68**
 
 ## TransPerfect (3)
 
@@ -2824,7 +2811,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/769774) – Hungary · **70** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/769774) – Hungary · **70**
 
 ## Vat Vakuumventile AG (2)
 
@@ -2958,9 +2945,9 @@ Haszno Score: **64**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75**
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **78**
 
 ## wherewework Jobs (1)
 

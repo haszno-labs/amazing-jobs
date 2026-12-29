@@ -1,13 +1,14 @@
 # Austria – Ausztria
 
-373 open jobs · 51 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
+374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
+- [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Sport &amp; Mode-Treff GmbH – Coburgstraße 53, 8970 Schladming, Österreich · **78** · 🆕
 - [Weinverantwortlicher (m/w/d), 30 - 38,5 Std./Woche, IM40](https://haszno.com/hu/allasok/kulso/764542) – SPAR Österreich – Austria · **76** · 🆕
 - [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1110 Wien, Guglgasse](https://haszno.com/hu/allasok/kulso/764543) – SPAR Österreich – Austria · **78** · 🆕
 - [Mitarbeiter Lager (m/w/d), 20 Std./Woche, IM80](https://haszno.com/hu/allasok/kulso/764551) – SPAR Österreich – Austria · **78** · 🆕
@@ -559,11 +560,12 @@ Haszno Score: **76**/100
 - [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **74**
 - [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **76**
 
-## Sport &amp; Mode-Treff GmbH (1)
+## Sport &amp; Mode-Treff GmbH (2)
 
-Haszno Score: **59**/100
+Haszno Score: **71**/100
 
-- [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **59**
+- [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Coburgstraße 53, 8970 Schladming, Österreich · **78** · 🆕
+- [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
 
 ## SSP Österreich GmbH (2)
 

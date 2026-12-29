@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,206 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,223 open jobs · 1,095 companies · Haszno Score 67/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-**A–R** · [R–Z](it-2.md)
+**A–Q** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/774149) – Smart Skills Center Agenzia per il Lavoro Filiale di Ancona – Loreto · **64** · 🆕
 - [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Hays – Monza, Lombardy, Italy · **74** · 🆕
 
 ## AB Lavoro (12)
@@ -273,10 +274,11 @@ Haszno Score: **69**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (459)
+## Adecco Talent Attraction (460)
 
 Haszno Score: **72**/100
 
+- [Receptionist Part Time a chiamata](https://haszno.com/hu/allasok/kulso/774147) – provincia di Reggio Emilia · **69**
 - [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/761103) – provincia di Messina · **59**
 - [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759515) – provincia di Firenze · **59**
 - [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759513) – provincia di Brescia · **59**
@@ -2075,6 +2077,12 @@ Haszno Score: **65**/100
 - [OPERATORI SOCIO SANITARI (OSS) e AUSILIARI SOCIO ASSISTENZIALI (ASA) - FULL TIME E PART TIME](https://haszno.com/hu/allasok/kulso/617168) – Villa Carcina (BS) · **72**
 - [UN/A PROGRAMMATORE/TRICE DELLA PRODUZIONE](https://haszno.com/hu/allasok/kulso/555265) – Saronno (VA) · **62**
 
+## During S.p.A. Filiale di Busto Arsizio (1)
+
+Haszno Score: **44**/100
+
+- [MONTATORE MECCANICO - STAGE EXTRA CURRICOLARE](https://haszno.com/hu/allasok/kulso/774134) – Cassano Magnago (VA) · **44**
+
 ## During S.p.A. Filiale di Curtatone (MN) (2)
 
 Haszno Score: **67**/100
@@ -3114,10 +3122,12 @@ Haszno Score: **59**/100
 
 - [TECNICO SENIOR CONTROLLO QUALITA' E LABORATORIO](https://haszno.com/hu/allasok/kulso/549805) – provincia di Como · **59**
 
-## Gi Group SpA Filiale di Firenze Pertini (10)
+## Gi Group SpA Filiale di Firenze Pertini (12)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [Seasonal Sales Assistant \_ Luxury Home Decor](https://haszno.com/hu/allasok/kulso/774145) – provincia di Firenze · **71**
+- [PERSONALE A CHIAMATA PER EVENTI/FESTIVITA'](https://haszno.com/hu/allasok/kulso/774140) – provincia di Firenze · **61**
 - [PERSONALE A CHIAMATA PER EVENTI/FESTIVITA' NATALIZIE-CAPODANNO](https://haszno.com/hu/allasok/kulso/759516) – provincia di Firenze · **61**
 - [AGENTE DI COMMERCIO](https://haszno.com/hu/allasok/kulso/618876) – provincia di Firenze · **64**
 - [Tecnico di Assistenza Field Service](https://haszno.com/hu/allasok/kulso/617886) – provincia di Firenze · **74**
@@ -3269,14 +3279,15 @@ Haszno Score: **70**/100
 - [Geometra tecnico](https://haszno.com/hu/allasok/kulso/614263) – provincia di Brescia · **70**
 - [ARC MANAGER - centrale operativa](https://haszno.com/hu/allasok/kulso/613713) – provincia di Brescia · **70**
 
-## Gi Group SpA Filiale di Milano Filzi (4)
+## Gi Group SpA Filiale di Milano Filzi (5)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – provincia di Milano · **62**
-- [Stock Keeper\_ Luxury Boutique](https://haszno.com/hu/allasok/kulso/619984) – provincia di Milano · **74**
-- [Boutique Manager \_ High Watches Luxury Boutique](https://haszno.com/hu/allasok/kulso/612679) – provincia di Milano · **72**
-- [Customer Care SPAGNOLO](https://haszno.com/hu/allasok/kulso/556084) – provincia di Milano · **72**
+- [Seasonal Sales Assistant \_ Luxury Corner Jewellery](https://haszno.com/hu/allasok/kulso/774144) – provincia di Milano · **73**
+- [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – provincia di Milano · **64**
+- [Stock Keeper\_ Luxury Boutique](https://haszno.com/hu/allasok/kulso/619984) – provincia di Milano · **76**
+- [Boutique Manager \_ High Watches Luxury Boutique](https://haszno.com/hu/allasok/kulso/612679) – provincia di Milano · **74**
+- [Customer Care SPAGNOLO](https://haszno.com/hu/allasok/kulso/556084) – provincia di Milano · **74**
 
 ## Gi Group SpA Filiale di Milano IV Novembre (18)
 
@@ -3840,10 +3851,16 @@ Haszno Score: **57**/100
 
 - [IT SPECIALIST L.68/99](https://haszno.com/hu/allasok/kulso/580004) – Cernusco sul Naviglio (MI) · **57**
 
-## Hosco.com (29)
+## Hosco.com (35)
 
 Haszno Score: **74**/100
 
+- [Chef de Rang \| Seasonal](https://haszno.com/hu/allasok/kulso/774141) – Firenze (FI) · **71**
+- [Commis de Rang \| Seasonal](https://haszno.com/hu/allasok/kulso/774139) – Firenze (FI) · **71**
+- [In Room Dining Chef de Rang \| Seasonal](https://haszno.com/hu/allasok/kulso/774138) – Firenze (FI) · **71**
+- [Housekeeping Supervisor \| Seasonal](https://haszno.com/hu/allasok/kulso/774137) – Firenze (FI) · **71**
+- [Pizza Specialist \| Seasonal](https://haszno.com/hu/allasok/kulso/774136) – Firenze (FI) · **71**
+- [Bell Attendant \| Seasonal](https://haszno.com/hu/allasok/kulso/774135) – Firenze (FI) · **71**
 - [Manutentore – Settore Hospitality (Extra a chiamata)](https://haszno.com/hu/allasok/kulso/755426) – Roma (RM) · **71**
 - [Concierge - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753840) – Firenze (FI) · **74**
 - [Guest Relations Agent - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753839) – Firenze (FI) · **74**
@@ -5580,6 +5597,12 @@ Haszno Score: **60**/100
 - [RESPONSABILE DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/616434) – Fiorano al Serio (BG) · **60**
 - [MANUTENTORE MECCANICO](https://haszno.com/hu/allasok/kulso/616433) – Palosco (BG) · **60**
 
+## Maw Filiale di Brescia (1)
+
+Haszno Score: **52**/100
+
+- [TEMPORARY LEAD GENERATION SPECIALIST](https://haszno.com/hu/allasok/kulso/774133) – Azzano Mella (BS) · **52**
+
 ## Maw Filiale di Capriolo (1)
 
 Haszno Score: **57**/100
@@ -6659,6 +6682,12 @@ Haszno Score: **69**/100
 - [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **65**
 - [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **65**
 
+## Orienta Filiale di Roma Schiavonetti (1)
+
+Haszno Score: **50**/100
+
+- [BABY-SITTER A CHIAMATA](https://haszno.com/hu/allasok/kulso/774148) – Vercelli (VC) · **50**
+
 ## Orienta Filiale di Rovereto (7)
 
 Haszno Score: **63**/100
@@ -6862,14 +6891,3 @@ Haszno Score: **69**/100
 - [Addetto/a reparto pescheria supermercato – zona EUR](https://haszno.com/hu/allasok/kulso/566069) – Roma (RM) · **74**
 - [Addetto/a banco pesce in supermercato – Roma Val Melaina](https://haszno.com/hu/allasok/kulso/566067) – Roma (RM) · **74**
 - [Personale supermercato – diversi reparti \| Roma EUR](https://haszno.com/hu/allasok/kulso/565772) – Roma (RM) · **72**
-
-## Randstad Central Delivery Agenti (6)
-
-Haszno Score: **75**/100
-
-- [Team Leader settore ristorazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/618295) – provincia di Trieste · **74**
-- [Team Leader settore ristorazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/618290) – provincia di Udine · **74**
-- [Commerciale - settore B2B](https://haszno.com/hu/allasok/kulso/617663) – provincia di Bergamo · **76**
-- [Commerciale - settore B2B](https://haszno.com/hu/allasok/kulso/617248) – provincia di Verona · **76**
-- [Capo reparto Libero Servizio GDO (M/F/NB)](https://haszno.com/hu/allasok/kulso/555943) – provincia di Novara · **74**
-- [Capo reparto macelleria GDO (M/F/NB)](https://haszno.com/hu/allasok/kulso/555935) – provincia di Novara · **74**

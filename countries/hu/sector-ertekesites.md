@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-436 open jobs · 252 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+437 open jobs · 253 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
 - [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
@@ -23,7 +23,12 @@
 - [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Lpp Hungary Kft. – Kecskemét · **88** · 🆕
 - [Groups &amp; Events Sales Manager](https://haszno.com/hu/allasok/kulso/769628) – Ihi Magyarország Zrt. – Budapest · **86** · 🆕
 - [Telefonos értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/761013) – Natural Pharmaceuticals Kft. – Budapest · **78** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/769774) – Varda Drink Zrt. – Hungary · **70** · 🆕
+
+## Abacus Medicine Group (1)
+
+Haszno Score: **80**/100
+
+- [Sales Order Assistant](https://haszno.com/hu/allasok/kulso/774544) – Budapest · **80**
 
 ## ABB (2)
 
@@ -386,7 +391,7 @@ Haszno Score: **87**/100
 - [Bolti Munkatárs](https://haszno.com/hu/allasok/kulso/563894) – Budapest · **90**
 - [Head of Sales](https://haszno.com/hu/allasok/kulso/563890) – Budapest · **86**
 - [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/563882) – Budapest · **90**
-- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **89**
+- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **86**
 - [Quick Commerce Marketplace Experience Lead](https://haszno.com/hu/allasok/kulso/563857) – Budapest · **84**
 
 ## Delta Group Nyrt. (1)
@@ -604,9 +609,9 @@ Haszno Score: **78**/100
 
 ## Future Electronics (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/673585) – Budapest · **75**
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/673585) – Budapest · **70**
 
 ## Galla és Társa Kereskedohaz Zrt. (1)
 
@@ -1616,7 +1621,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/769774) – Hungary · **70** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/769774) – Hungary · **70**
 
 ## Varga Akku Kft. (1)
 
