@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,715 open jobs · 724 companies · Haszno Score 78/100 · 🆕 52 new in 24 h
+1,715 open jobs · 724 companies · Haszno Score 78/100 · 🆕 49 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (52)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [IT Infrastructure Manager](https://haszno.com/hu/allasok/kulso/777039) – Processhunt Kft. – Budapest · **88** · 🆕
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Processhunt Kft. – Budapest · **90** · 🆕
-- … 12 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 4flow (1)
 
@@ -994,7 +994,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/764417) – Budapest · **82** · 🆕
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/764417) – Budapest · **82**
 
 ## Cognizant (8)
 
@@ -2754,7 +2754,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Budapest · **73** · 🆕
+- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Budapest · **73**
 
 ## Kormanyzati Szolgáltató Központ Nonprofit Korlátolt Felelősségű Társaság (1)
 
@@ -2867,7 +2867,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **92**/100
 
-- [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95** · 🆕
+- [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95**
 - [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95** · 🆕
 - [MLOps Engineer](https://haszno.com/hu/allasok/kulso/778055) – Budapest, Hungary · **95** · 🆕
 - [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **82**

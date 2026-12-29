@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Capital One – Cambridge, MA · **80** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – UBS – London, England, UK · **78** · 🆕
@@ -35,7 +35,6 @@
 - [Director, Strategy &amp; Development](https://haszno.com/hu/allasok/kulso/770435) – Affirm – United Kingdom · remote · **80** · 🆕
 - [Supplier Success Professional (B2B Customer Support) - Bilingual Norwegian/English](https://haszno.com/hu/allasok/kulso/770436) – Avetta, LLC – United Kingdom · remote · **86** · 🆕
 - [Associate Education Monitoring Analyst - Shift 2-1030pm](https://haszno.com/hu/allasok/kulso/767361) – Qoria – United Kingdom · **73** · 🆕
-- [Senior Solutions Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/766135) – Grafana Labs – United Kingdom · remote · **80** · 🆕
 
 ## 1Password (1)
 
@@ -3506,7 +3505,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Senior Solutions Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/766135) – United Kingdom · remote · **80** · 🆕
+- [Senior Solutions Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/766135) – United Kingdom · remote · **80**
 - [Senior Business Value Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/756412) – United Kingdom · remote · **80**
 - [Senior Observability Architect \| UK \| Remote](https://haszno.com/hu/allasok/kulso/591148) – United Kingdom · remote · **76**
 - [Staff AI Engineer, Grafana AI/ML \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/591140) – United Kingdom · remote · **76**

@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,436 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+3,436 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TRB Executive Search Limited (1)
-
-Haszno Score: **79**/100
-
-- [Senior React Native Developer - Remote - Europe or APAC - Trading](https://haszno.com/hu/allasok/kulso/1696) – remote · **79**
 
 ## Trek Travel (1)
 

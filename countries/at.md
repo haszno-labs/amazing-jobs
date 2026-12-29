@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
@@ -16,7 +16,6 @@
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/764553) – SPAR Österreich – Austria · **78** · 🆕
 - [Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/764554) – SPAR Österreich – Austria · **78** · 🆕
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – SPAR Österreich – Austria · **78** · 🆕
-- [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – SPAR Österreich – Austria · **78** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -414,7 +413,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78** · 🆕
+- [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – Austria · **78** · 🆕
 - [Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/764554) – Austria · **78** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/764553) – Austria · **78** · 🆕

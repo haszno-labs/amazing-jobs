@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-327 open jobs · 197 companies · Haszno Score 71/100 · 🆕 66 new in 24 h
+327 open jobs · 197 companies · Haszno Score 71/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
 
 - [Principal AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783077) – BairesDev – Minas Gerais, Brazil · remote · **80** · 🆕
 - [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – CI&amp;T – Brazil · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/771675) – Caveo – Brazil · **73** · 🆕
 - [\[Performance\] Especialista de Inteligência de Negócios](https://haszno.com/hu/allasok/kulso/771677) – Contabilizei – Brazil · **77** · 🆕
 - [Pessoa Desenvolvedora FullStack SR \| Foco em Automações](https://haszno.com/hu/allasok/kulso/771682) – MadeinWeb – Brazil · **70** · 🆕
-- … 26 more, marked 🆕 in the company list (all parts)
+- … 25 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -1079,7 +1079,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **75** · 🆕
+- [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **75**
 - [Senior Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/767317) – Brazil · **75** · 🆕
 
 ## Sicredi (2)

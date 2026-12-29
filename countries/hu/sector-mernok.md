@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-258 open jobs · 181 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+258 open jobs · 181 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/781680) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **78** · 🆕
@@ -18,7 +18,6 @@
 - [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/782645) – EUROAPI – Budapest · **82** · 🆕
 - [Műszaki Vezető](https://haszno.com/hu/allasok/kulso/779495) – gumimax – Dunaújváros · **67** · 🆕
-- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Kodesage – Budapest · **73** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -566,7 +565,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Budapest · **73** · 🆕
+- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Budapest · **73**
 
 ## Korber Group (1)
 

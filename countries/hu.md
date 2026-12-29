@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,694 open jobs · 1,885 companies · Haszno Score 77/100 · 🆕 245 new in 24 h
+4,694 open jobs · 1,885 companies · Haszno Score 77/100 · 🆕 242 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,715 | 52 |
+| [Budapest](hu/city-budapest.md) | 1,715 | 49 |
 | [Debrecen](hu/city-debrecen.md) | 117 | 6 |
 | [Miskolc](hu/city-miskolc.md) | 80 | 10 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 8 |
@@ -54,15 +54,15 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 615 | 12 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 611 | 23 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 611 | 22 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 454 | 28 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 401 | 12 |
-| [IT](hu/sector-it.md) | 395 | 18 |
+| [IT](hu/sector-it.md) | 395 | 17 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 373 | 24 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 339 | 5 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 29 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 18 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 13 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 12 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 204 | 22 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 189 | 6 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 182 | 27 |
@@ -76,7 +76,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 5 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (245)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (242)
 
 - [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
@@ -118,4 +118,4 @@
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 - [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78** · 🆕
 - [Hegesztőtechnológus / hegesztőmérnök](https://haszno.com/hu/allasok/kulso/781616) – Ferro Press Femipari Szolgáltató Kft. – Jászberény · **78** · 🆕
-- … 205 more, marked 🆕 in [the company list](hu/companies.md)
+- … 202 more, marked 🆕 in [the company list](hu/companies.md)

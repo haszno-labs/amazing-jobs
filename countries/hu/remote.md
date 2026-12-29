@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,436 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+3,436 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/782107) – Lingokids – remote · **74** · 🆕
 - [Offensive Security Manager (Hive Leader) - UK / Europe](https://haszno.com/hu/allasok/kulso/782108) – CovertSwarm – remote · **74** · 🆕
@@ -31,7 +31,6 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Senior Mechanical Design Engineer, Humanoid, Industrial &amp; Home Robotics (Machine](https://haszno.com/hu/allasok/kulso/766732) – micro1 – remote · **81** · 🆕
 - [Integrations Support Engineer \[Remote \| EMEA\]](https://haszno.com/hu/allasok/kulso/779460) – MoneyHash – remote · **80** · 🆕
 - [SAP HANA Cloud Developer – UI5 &amp; CAP](https://haszno.com/hu/allasok/kulso/774799) – IRIUM Portugal – remote · **79** · 🆕
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/766915) – SGS – remote · **80** · 🆕
 
 ## 2trde (1)
 
@@ -7568,7 +7567,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/766915) – remote · **80** · 🆕
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/766915) – remote · **80**
 - [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – remote · **84**
 - [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **75**
 
@@ -8638,3 +8637,9 @@ Haszno Score: **70**/100
 - [Data Architect](https://haszno.com/hu/allasok/kulso/107996) – remote · **70**
 - [Principal Engineer](https://haszno.com/hu/allasok/kulso/103603) – remote · **68**
 - [Product Manager, Transformation](https://haszno.com/hu/allasok/kulso/100944) – remote · **72**
+
+## TRB Executive Search Limited (1)
+
+Haszno Score: **79**/100
+
+- [Senior React Native Developer - Remote - Europe or APAC - Trading](https://haszno.com/hu/allasok/kulso/1696) – remote · **79**

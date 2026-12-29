@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 38 new in 24 h
+705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Lux Med – Polonia · **78** · 🆕
 - [Lekarz Dyżurujący / Lekarz Internista / Lekarz Onkolog /…](https://haszno.com/hu/allasok/kulso/783396) – Lux Med – Polonia · **76** · 🆕
@@ -43,7 +43,6 @@
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Affirm – Poland · remote · **82** · 🆕
 - [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Affirm – Poland · remote · **82** · 🆕
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Akamai Technologies – Poland · **77** · 🆕
-- [Software Verification Specialist](https://haszno.com/hu/allasok/kulso/767454) – Codekeeper – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -253,7 +252,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Software Verification Specialist](https://haszno.com/hu/allasok/kulso/767454) – Poland · **77** · 🆕
+- [Software Verification Specialist](https://haszno.com/hu/allasok/kulso/767454) – Poland · **77**
 
 ## Codest Ltd. Company No. 12590542, VAT number\: GB363431020 (1)
 

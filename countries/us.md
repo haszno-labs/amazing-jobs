@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 427 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (434)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (427)
 
 - [Senior Applied AI Engineer, Agentic Systems](https://haszno.com/hu/allasok/kulso/783409) – Thresh Consulting – Greater Chicago Area · **75** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783078) – Capital Group – Los Angeles, CA · **72** · 🆕
@@ -48,7 +48,7 @@
 - [Group Director, Product Management - Delivery Excellence](https://haszno.com/hu/allasok/kulso/782929) – Walmart - Internal – United States · **77** · 🆕
 - [Referral Specialist - Remote](https://haszno.com/hu/allasok/kulso/782933) – Valley Medical Center – United States · **70** · 🆕
 - [Data Quality and Integrity Lead](https://haszno.com/hu/allasok/kulso/782932) – Humana – United States · **77** · 🆕
-- … 394 more, marked 🆕 in the company list (all parts)
+- … 387 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 

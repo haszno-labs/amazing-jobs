@@ -1,14 +1,13 @@
 # Switzerland – Svájc
 
-246 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+246 open jobs · 36 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
 - [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
-- [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – PSI CRO – Switzerland · **80** · 🆕
 
 ## ABB (21)
 
@@ -194,7 +193,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – Switzerland · **80** · 🆕
+- [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – Switzerland · **80**
 
 ## Roche (70)
 

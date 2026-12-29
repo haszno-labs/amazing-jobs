@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-146 open jobs · 96 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+146 open jobs · 96 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mitek Systems – Mexico · **75** · 🆕
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Concentrix – Mexico · **77** · 🆕
@@ -17,7 +17,6 @@
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **73** · 🆕
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Codekeeper – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -119,7 +118,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **77**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Mexico · **77** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Mexico · **77**
 
 ## CommandLink (1)
 

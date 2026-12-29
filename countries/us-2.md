@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 427 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6076,7 +6076,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Electrical Estimator - Industrial](https://haszno.com/hu/allasok/kulso/771658) – United States · **73** · 🆕
-- [Electrical Estimator - Commercial](https://haszno.com/hu/allasok/kulso/767462) – United States · **73** · 🆕
+- [Electrical Estimator - Commercial](https://haszno.com/hu/allasok/kulso/767462) – United States · **73**
 
 ## Hazel Health (1)
 

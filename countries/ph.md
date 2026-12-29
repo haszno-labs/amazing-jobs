@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-182 open jobs · 104 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+182 open jobs · 104 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Real Estate Executive VA - Compass CRM, Admin Operations &amp; Lead Management](https://haszno.com/hu/allasok/kulso/782874) – Scale Virtually – Philippines · **70** · 🆕
 - [Executive/Admin Assistant](https://haszno.com/hu/allasok/kulso/782876) – ASG Company – Philippines · **73** · 🆕
@@ -21,8 +21,6 @@
 - [AI Safety Evaluator – Japanese](https://haszno.com/hu/allasok/kulso/766727) – Deccan AI – Philippines · remote · **78** · 🆕
 - [AI Safety Evaluator – Taiwan Mandarin](https://haszno.com/hu/allasok/kulso/766726) – Deccan AI – Philippines · remote · **78** · 🆕
 - [AI Safety Evaluator – Indonesian](https://haszno.com/hu/allasok/kulso/766728) – Deccan AI – Philippines · remote · **78** · 🆕
-- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Codekeeper – Philippines · **77** · 🆕
-- [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Fresh Prints – Philippines · remote · **80** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -150,7 +148,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **77** · 🆕
+- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **77**
 
 ## Cognizant (2)
 
@@ -269,7 +267,7 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Philippines · **77** · 🆕
-- [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80** · 🆕
+- [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80**
 - [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80**
 - [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78**
 - [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80**

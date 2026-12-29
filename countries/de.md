@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,417 open jobs · 902 companies · Haszno Score 75/100 · 🆕 150 new in 24 h
+2,417 open jobs · 902 companies · Haszno Score 75/100 · 🆕 148 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (148)
 
 - [Mitarbeiter Küche/Service Restaurant Experimenta (m/w/d)](https://haszno.com/hu/allasok/kulso/783393) – STACKIT – Germania · **76** · 🆕
 - [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/783394) – STACKIT – Germania · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Integration Consultant (m/f/d)](https://haszno.com/hu/allasok/kulso/782688) – soficonv – München, Bavaria · **80** · 🆕
 - [Werkstudent\:in – Account Management &amp; Kundensupport (m/w/d)](https://haszno.com/hu/allasok/kulso/782691) – idealo internet GmbH – Berlin, Berlin, Deutschland · **80** · 🆕
 - [Senior Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/782690) – Chaos – Karlsruhe, Baden-Württemberg, Germany · **78** · 🆕
-- … 110 more, marked 🆕 in the company list (all parts)
+- … 108 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -4612,7 +4612,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Data Protection &amp; Quality Management Officer](https://haszno.com/hu/allasok/kulso/770441) – Germany · remote · **77** · 🆕
+- [Data Protection &amp; Quality Management Officer](https://haszno.com/hu/allasok/kulso/770441) – Germany · remote · **77**
 
 ## Orrön Energieprojekte GmbH (1)
 
@@ -6201,7 +6201,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **69**/100
 
-- [Account Manager / Customer Success (m/w/d) \| Psychologie &amp; Bildung \| Vollzeit \| remote](https://haszno.com/hu/allasok/kulso/767125) – Berlin, Remote · **69** · 🆕
+- [Account Manager / Customer Success (m/w/d) \| Psychologie &amp; Bildung \| Vollzeit \| remote](https://haszno.com/hu/allasok/kulso/767125) – Berlin, Remote · **69**
 
 ## team KRAFT GmbH (10)
 
