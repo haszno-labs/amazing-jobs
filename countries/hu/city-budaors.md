@@ -6,8 +6,8 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
-- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Decathlon – Budaörs · **75** · 🆕
-- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Decathlon – Budaörs · **75** · 🆕
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Decathlon – Budaörs · **82** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Decathlon – Budaörs · **82** · 🆕
 - [Eladó munkatárs (újrahasznosítás) - Budaörs](https://haszno.com/hu/allasok/kulso/779492) – IKEA – Budaörs · **82** · 🆕
 - [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – IKEA – Budaörs · **80** · 🆕
 
@@ -37,10 +37,10 @@ Haszno Score: **71**/100
 
 ## Decathlon (2)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
-- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Budaörs · **75** · 🆕
-- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **75** · 🆕
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Budaörs · **82** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82** · 🆕
 
 ## Envirotis Holding Zrt. (1)
 
@@ -81,10 +81,10 @@ Haszno Score: **77**/100
 
 ## Kfc (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **67**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **67**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **72**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **72**
 
 ## Kontron Hungary (1)
 
@@ -126,10 +126,10 @@ Haszno Score: **86**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Budaörs · **85**
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **78**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -145,12 +145,12 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
-- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**
+- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **73**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

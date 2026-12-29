@@ -12,14 +12,14 @@ Haszno Score: **70**/100
 
 ## Datacom (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **76**
 - [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **75**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **71**
-- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **63**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **65**
+- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **58**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **60**
 
 ## Everlab (1)
 

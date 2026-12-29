@@ -211,10 +211,10 @@ Haszno Score: **77**/100
 
 ## Domingo Alonso Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **69**
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **64**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **74**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **67**
 
 ## Exoticca (1)
 
@@ -439,9 +439,9 @@ Haszno Score: **65**/100
 
 ## OCX (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **60**
+- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **55**
 
 ## OGA.ai (1)
 

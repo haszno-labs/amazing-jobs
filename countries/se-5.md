@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-14,798 open jobs · 3,029 companies · Haszno Score 75/100 · 🆕 1,415 new in 24 h
+14,798 open jobs · 3,029 companies · Haszno Score 75/100 · 🆕 1,364 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · **5**
-
-## Strömsunds kommun (1)
-
-Haszno Score: **69**/100
-
-- [Vaktmästare](https://haszno.com/hu/allasok/kulso/778274) – Strömsund · **69** · 🆕
 
 ## Strukton Rail Aktiebolag (6)
 
@@ -75,10 +69,10 @@ Haszno Score: **80**/100
 - [CE-chaufförer sökes för sommarjobb 2027 – natt i Norrköping!](https://haszno.com/hu/allasok/kulso/632682) – Norrköping · **84**
 - [C-chaufförer sökes för sommarjobb 2027 – natt i Linköping!](https://haszno.com/hu/allasok/kulso/632679) – Linköping · **84**
 - [Vi söker en registrator till heltidstjänst i Hässleholm](https://haszno.com/hu/allasok/kulso/632520) – Hässleholm · **84**
-- [Logistikplanerare i sommar – Lantmännen Biorefineries, Kimstad 2027](https://haszno.com/hu/allasok/kulso/619893) – Norrköping · **84**
-- [Sommarjobba som laboratorietekniker – Lantmännen Kimstad!](https://haszno.com/hu/allasok/kulso/619892) – Norrköping · **84**
-- [Sommarjobb som Lageroperatör – Lantmännen i Kimstad 2027](https://haszno.com/hu/allasok/kulso/619891) – Norrköping · **84**
-- [Ramirent söker en erfaren och mångsidig mekaniker till Karlstad!](https://haszno.com/hu/allasok/kulso/619889) – Karlstad · **79**
+- [Logistikplanerare i sommar – Lantmännen Biorefineries, Kimstad 2027](https://haszno.com/hu/allasok/kulso/619893) – Norrköping · **82**
+- [Sommarjobba som laboratorietekniker – Lantmännen Kimstad!](https://haszno.com/hu/allasok/kulso/619892) – Norrköping · **82**
+- [Sommarjobb som Lageroperatör – Lantmännen i Kimstad 2027](https://haszno.com/hu/allasok/kulso/619891) – Norrköping · **82**
+- [Ramirent söker en erfaren och mångsidig mekaniker till Karlstad!](https://haszno.com/hu/allasok/kulso/619889) – Karlstad · **77**
 - [Pressansvarig till Luleå kommun](https://haszno.com/hu/allasok/kulso/615934) – Luleå · **77**
 - [CE-chaufförer sökes till Jönköping!](https://haszno.com/hu/allasok/kulso/615519) – Jönköping · **77**
 - [Sektionschef Park och natur](https://haszno.com/hu/allasok/kulso/615448) – Luleå · **77**
@@ -1833,7 +1827,7 @@ Haszno Score: **78**/100
 
 - [Sommarjobb tjänstemän](https://haszno.com/hu/allasok/kulso/701019) – Mjölby · **79**
 - [Sommarjobb svetsare](https://haszno.com/hu/allasok/kulso/700437) – Mjölby · **82**
-- [Manager - Battery Technology and Performance](https://haszno.com/hu/allasok/kulso/619896) – Mjölby · **81**
+- [Manager - Battery Technology and Performance](https://haszno.com/hu/allasok/kulso/619896) – Mjölby · **79**
 - [Battery Performance Engineer](https://haszno.com/hu/allasok/kulso/615387) – Mjölby · **81**
 - [Är du vår nästa mekanikkonstruktör inom produktutveckling?](https://haszno.com/hu/allasok/kulso/610504) – Mjölby · **77**
 - [Group Manager Software Development](https://haszno.com/hu/allasok/kulso/605874) – Mjölby · **77**
@@ -1959,8 +1953,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Extra jobb som Operatör i Vänersborg för studerande](https://haszno.com/hu/allasok/kulso/761117) – Trollhättan · **82** · 🆕
-- [Truckförare Norrköping](https://haszno.com/hu/allasok/kulso/619867) – Norrköping · **77**
+- [Extra jobb som Operatör i Vänersborg för studerande](https://haszno.com/hu/allasok/kulso/761117) – Trollhättan · **82**
+- [Truckförare Norrköping](https://haszno.com/hu/allasok/kulso/619867) – Norrköping · **75**
 - [Robotunderhållstekniker till tillverkningsindustrin](https://haszno.com/hu/allasok/kulso/541284) – Skara · **75**
 - [Underhållstekniker sökes till kund](https://haszno.com/hu/allasok/kulso/541280) – Skara · **75**
 
@@ -2482,7 +2476,7 @@ Haszno Score: **78**/100
 
 - [Verksamhetschef sökes till Unika LSS Skarpnäcks avtalsområde](https://haszno.com/hu/allasok/kulso/779954) – Stockholm · **80** · 🆕
 - [Unikas nystartade boende för Prader-Willis syndrom söker Stödassistenter](https://haszno.com/hu/allasok/kulso/774355) – Enköping · **80** · 🆕
-- [Verksamhetschef sökes till Unikas LSS-boenden](https://haszno.com/hu/allasok/kulso/619857) – Linköping · **75**
+- [Verksamhetschef sökes till Unikas LSS-boenden](https://haszno.com/hu/allasok/kulso/619857) – Linköping · **73**
 
 ## Unilabs AB (5)
 
@@ -2582,7 +2576,7 @@ Haszno Score: **71**/100
 - [Projektledare Nyfiket Uppsala kommun](https://haszno.com/hu/allasok/kulso/639063) – Uppsala · **76**
 - [Stödassistent till Åriket och Mumindalens korttidsboende](https://haszno.com/hu/allasok/kulso/633080) – Uppsala · **71**
 - [Kock (ambulerande) till Måltidsservice](https://haszno.com/hu/allasok/kulso/623099) – Uppsala · **71**
-- [Controller Miljö och hälsoskyddsnämnden och fastighetsavdelningen](https://haszno.com/hu/allasok/kulso/619866) – Uppsala · **71**
+- [Controller Miljö och hälsoskyddsnämnden och fastighetsavdelningen](https://haszno.com/hu/allasok/kulso/619866) – Uppsala · **69**
 - [Undersköterska med teamombudsansvar till Stenhagens vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/615896) – Uppsala · **69**
 - [Processamordnare med inriktning mot skoladministrativa system](https://haszno.com/hu/allasok/kulso/615872) – Uppsala · **69**
 - [Processamordnare med inriktning mot skolklagomål](https://haszno.com/hu/allasok/kulso/615836) – Uppsala · **69**
@@ -2670,10 +2664,10 @@ Haszno Score: **68**/100
 
 ## Uppvidinge kommun (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [1\:e socialsekreterare till individ- och familjeomsorg](https://haszno.com/hu/allasok/kulso/775866) – Uppvidinge · **72** · 🆕
-- [Projektledare - Omställning enligt nya socialtjänstlagen](https://haszno.com/hu/allasok/kulso/619901) – Uppvidinge · **67**
+- [Projektledare - Omställning enligt nya socialtjänstlagen](https://haszno.com/hu/allasok/kulso/619901) – Uppvidinge · **65**
 
 ## Upzone AB (6)
 
@@ -2697,7 +2691,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Vårdenhetschef](https://haszno.com/hu/allasok/kulso/761159) – Stockholm · **77** · 🆕
+- [Vårdenhetschef](https://haszno.com/hu/allasok/kulso/761159) – Stockholm · **77**
 
 ## USM Uppsala Sales &amp; Marketing AB (2)
 
@@ -3298,7 +3292,7 @@ Haszno Score: **72**/100
 - [Kontaktsjuksköterska Onkologimottagning 1](https://haszno.com/hu/allasok/kulso/632588) – Göteborg · **76**
 - [Läkarchef till läkarenhet kardiologi](https://haszno.com/hu/allasok/kulso/632582) – Borås · **76**
 - [Enhetschef, Närhälsan Skogslyckan vårdcentral](https://haszno.com/hu/allasok/kulso/632487) – Uddevalla · **76**
-- [Sjuksköterska - välkommen till onkologen avdelning 54!](https://haszno.com/hu/allasok/kulso/619855) – Göteborg · **71**
+- [Sjuksköterska - välkommen till onkologen avdelning 54!](https://haszno.com/hu/allasok/kulso/619855) – Göteborg · **69**
 - [Sjuksköterska till Reumatologmottagningen Sahlgrenska och Mölndal! vikariat](https://haszno.com/hu/allasok/kulso/615814) – Göteborg · **69**
 - [Psykolog LARO, Kungälvs sjukhus](https://haszno.com/hu/allasok/kulso/615769) – Kungälv · **69**
 - [Servicearbetare](https://haszno.com/hu/allasok/kulso/615666) – Trollhättan · **69**
@@ -4562,10 +4556,10 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [QC Steel - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761163) – Lysekil · **80** · 🆕
-- [QC Piping - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761162) – Lysekil · **80** · 🆕
-- [Steel Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761161) – Lysekil · **80** · 🆕
-- [Arbetsledare Rör/ Piping Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761160) – Lysekil · **80** · 🆕
+- [QC Steel - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761163) – Lysekil · **80**
+- [QC Piping - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761162) – Lysekil · **80**
+- [Steel Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761161) – Lysekil · **80**
+- [Arbetsledare Rör/ Piping Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761160) – Lysekil · **80**
 
 ## Wrknest AB (3)
 
@@ -4789,7 +4783,7 @@ Haszno Score: **62**/100
 Haszno Score: **82**/100
 
 - [Zeppelin CAT söker Mekaniker till Landvetter](https://haszno.com/hu/allasok/kulso/774352) – Härryda · **84** · 🆕
-- [Produktionschef till Göteborg](https://haszno.com/hu/allasok/kulso/761152) – Härryda · **84** · 🆕
+- [Produktionschef till Göteborg](https://haszno.com/hu/allasok/kulso/761152) – Härryda · **84**
 - [Zeppelin söker Mekaniker till Boden](https://haszno.com/hu/allasok/kulso/754141) – Boden · **84**
 - [Zeppelin Cat söker lagermedarbetare under sommaren!](https://haszno.com/hu/allasok/kulso/636233) – Boden · **84**
 - [Zeppelin Cat söker sommarvikarier till Boden!](https://haszno.com/hu/allasok/kulso/636232) – Boden · **84**

@@ -40,9 +40,9 @@ Haszno Score: **77**/100
 
 ## Cityfood Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78**
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **73**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **67**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **72**
 
 ## Lidl (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Menzies Aviation Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **75**
+- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **70**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **78**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **83**
 
 ## Trenkwalder (3)
 

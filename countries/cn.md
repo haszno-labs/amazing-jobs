@@ -222,9 +222,9 @@ Haszno Score: **70**/100
 
 ## Orange Connex (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **56**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **51**
 
 ## PeopleScope (Asia) (1)
 

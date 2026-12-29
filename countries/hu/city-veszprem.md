@@ -24,9 +24,9 @@ Haszno Score: **75**/100
 
 ## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **78**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **73**
 
 ## Cib Bank Zrt. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **81**/100
 
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78**
+- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **73**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **73**/100
 
 ## Kfc (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **67**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **72**
 
 ## Komfort Bazis Kft. (1)
 
@@ -114,9 +114,9 @@ Haszno Score: **78**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **88**/100
 
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **88**
 
 ## Menton Jobs Kft. (1)
 

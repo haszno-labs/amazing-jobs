@@ -1,13 +1,13 @@
 # Mexico – Mexikó
 
-143 open jobs · 93 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+143 open jobs · 93 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mission Inbox – Mexico · **73** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **74** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **76** · 🆕
 - [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Smile Train – Mexico · **73** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Samsara – Mexico · remote · **80** · 🆕
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
@@ -16,7 +16,6 @@
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **73** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Codekeeper – Mexico · **77** · 🆕
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Sezzle – Mexico · **75** · 🆕
-- [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Legion – Mexico · remote · **78** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -122,9 +121,9 @@ Haszno Score: **77**/100
 
 ## CommandLink (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **74** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **76** · 🆕
 
 ## Consultec-TI (2)
 
@@ -320,7 +319,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Mexico · remote · **78** · 🆕
+- [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Mexico · remote · **78**
 
 ## Lideres en Ventas (1)
 

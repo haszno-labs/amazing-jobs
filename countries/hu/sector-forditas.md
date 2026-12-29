@@ -110,9 +110,9 @@ Haszno Score: **73**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **78**
+- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **73**
 
 ## SME Careers (1)
 

@@ -98,7 +98,7 @@ Haszno Score: **78**/100
 
 ## Allegro (57)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Polonia · **76**
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Polonia · **80**
@@ -143,8 +143,8 @@ Haszno Score: **75**/100
 - [Senior Manager, Customer Lifetime Value / Consumer Strategy](https://haszno.com/hu/allasok/kulso/557214) – Polonia · **75**
 - [Manager, Customer Lifetime Value (CLV) Strategy](https://haszno.com/hu/allasok/kulso/557210) – Polonia · **73**
 - [Senior Manager, Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/557208) – Polonia · **73**
-- [Partner Support Specialist](https://haszno.com/hu/allasok/kulso/555514) – Polonia · **80**
-- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/555058) – Polonia · **80**
+- [Partner Support Specialist](https://haszno.com/hu/allasok/kulso/555514) – Polonia · **77**
+- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/555058) – Polonia · **77**
 - [Revenue &amp; Pricing Manager](https://haszno.com/hu/allasok/kulso/552603) – Polonia · **78**
 - [Senior Program Manager (Selection Management)](https://haszno.com/hu/allasok/kulso/549662) – Polonia · **76**
 - [Senior Value Proposition Specialist (Ecosystem Network)](https://haszno.com/hu/allasok/kulso/548696) – Polonia · **76**
@@ -577,12 +577,12 @@ Haszno Score: **72**/100
 - [Sprzedawca – Sprzedawczyni 0,75/0,5/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612027) – Polonia · **74**
 - [Specjalista / Specjalistka ds. generowania obrazów AI](https://haszno.com/hu/allasok/kulso/612026) – Polonia · **74**
 - [Lider – Liderka Zmiany / Sinsay / Galeria Renova / Warszawa](https://haszno.com/hu/allasok/kulso/612025) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni / Sinsay / Park Handlowy Aviator…](https://haszno.com/hu/allasok/kulso/555804) – Polonia · **69**
-- [Visual Merchandising Specialist](https://haszno.com/hu/allasok/kulso/555803) – Polonia · **74**
-- [Lider – Liderka Zmiany / Sinsay / Europa Centralna / Gliwice](https://haszno.com/hu/allasok/kulso/555790) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,5/0,25 etatu / Sinsay / Power…](https://haszno.com/hu/allasok/kulso/555235) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Mohito / Reduta /…](https://haszno.com/hu/allasok/kulso/555233) – Polonia · **69**
-- [Lider – Liderka Zmiany / Sinsay / Blue City / Warszawa](https://haszno.com/hu/allasok/kulso/555232) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni / Sinsay / Park Handlowy Aviator…](https://haszno.com/hu/allasok/kulso/555804) – Polonia · **66**
+- [Visual Merchandising Specialist](https://haszno.com/hu/allasok/kulso/555803) – Polonia · **71**
+- [Lider – Liderka Zmiany / Sinsay / Europa Centralna / Gliwice](https://haszno.com/hu/allasok/kulso/555790) – Polonia · **71**
+- [Sprzedawca - Sprzedawczyni 0,5/0,25 etatu / Sinsay / Power…](https://haszno.com/hu/allasok/kulso/555235) – Polonia · **71**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Mohito / Reduta /…](https://haszno.com/hu/allasok/kulso/555233) – Polonia · **66**
+- [Lider – Liderka Zmiany / Sinsay / Blue City / Warszawa](https://haszno.com/hu/allasok/kulso/555232) – Polonia · **71**
 - [Sprzedawca – Sprzedawczyni 0,38 etatu / Reserved / Platan…](https://haszno.com/hu/allasok/kulso/554752) – Polonia · **69**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Era Park…](https://haszno.com/hu/allasok/kulso/554751) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,25 etatu / Cropp / Bonarka…](https://haszno.com/hu/allasok/kulso/554750) – Polonia · **69**
@@ -817,7 +817,7 @@ Haszno Score: **72**/100
 - [Konsultant / Konsultantka Orange - salon firmowy w Bytomiu…](https://haszno.com/hu/allasok/kulso/557215) – Polonia · **71**
 - [Konsultantka / Konsultant Orange - Smart Store (Galeria…](https://haszno.com/hu/allasok/kulso/557213) – Polonia · **71**
 - [Konsultant / Konsultantka Orange - salon firmowy w Zabrzu…](https://haszno.com/hu/allasok/kulso/557211) – Polonia · **71**
-- [Director of IT Architecture and Quality Engineering](https://haszno.com/hu/allasok/kulso/555649) – Polonia · **76**
+- [Director of IT Architecture and Quality Engineering](https://haszno.com/hu/allasok/kulso/555649) – Polonia · **73**
 - [Senior Product Manager/Managerka](https://haszno.com/hu/allasok/kulso/553955) – Polonia · **69**
 - [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **76**
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/548508) – Polonia · **74**
@@ -906,19 +906,19 @@ Haszno Score: **82**/100
 - [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/557571) – Polonia · **81**
 - [Specjalistka/Specjalista ds. wniosków cenowych i wsparcia…](https://haszno.com/hu/allasok/kulso/556273) – Polonia · **81**
 - [Stażystka/Stażysta - cyfryzacja procesów bankowości…](https://haszno.com/hu/allasok/kulso/556272) – Polonia · **81**
-- [Specjalistka/Specjalista ds. analiz sprzedaży](https://haszno.com/hu/allasok/kulso/555965) – Polonia · **84**
-- [Product Owner ds. cyfrowej sprzedaży produktów…](https://haszno.com/hu/allasok/kulso/555963) – Polonia · **82**
-- [Starsza specjalistka/Starszy specjalista ds. analiz…](https://haszno.com/hu/allasok/kulso/555962) – Polonia · **84**
-- [Specjalistka/Specjalista ds. projektów, inwestycji i…](https://haszno.com/hu/allasok/kulso/555961) – Polonia · **79**
-- [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/555536) – Polonia · **84**
-- [Radca prawny/Adwokat - wsparcie prawne sieci detalicznej…](https://haszno.com/hu/allasok/kulso/555529) – Polonia · **79**
-- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/555527) – Polonia · **84**
-- [Ekspertka/ Ekspert ds. rozwoju produktów i procesów](https://haszno.com/hu/allasok/kulso/555524) – Polonia · **84**
-- [Specjalistka/Specjalista ds. BHP](https://haszno.com/hu/allasok/kulso/555519) – Polonia · **80**
-- [Stażystka/Stażysta - systemy Microsoft](https://haszno.com/hu/allasok/kulso/555056) – Polonia · **84**
-- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/555055) – Polonia · **84**
-- [Kierowniczka/Kierownik sekcji sortowni w Centrum…](https://haszno.com/hu/allasok/kulso/555043) – Polonia · **77**
-- [Inżynierka/Inżynier Platformy MLOps](https://haszno.com/hu/allasok/kulso/555039) – Polonia · **77**
+- [Specjalistka/Specjalista ds. analiz sprzedaży](https://haszno.com/hu/allasok/kulso/555965) – Polonia · **81**
+- [Product Owner ds. cyfrowej sprzedaży produktów…](https://haszno.com/hu/allasok/kulso/555963) – Polonia · **79**
+- [Starsza specjalistka/Starszy specjalista ds. analiz…](https://haszno.com/hu/allasok/kulso/555962) – Polonia · **81**
+- [Specjalistka/Specjalista ds. projektów, inwestycji i…](https://haszno.com/hu/allasok/kulso/555961) – Polonia · **76**
+- [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/555536) – Polonia · **81**
+- [Radca prawny/Adwokat - wsparcie prawne sieci detalicznej…](https://haszno.com/hu/allasok/kulso/555529) – Polonia · **76**
+- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/555527) – Polonia · **81**
+- [Ekspertka/ Ekspert ds. rozwoju produktów i procesów](https://haszno.com/hu/allasok/kulso/555524) – Polonia · **81**
+- [Specjalistka/Specjalista ds. BHP](https://haszno.com/hu/allasok/kulso/555519) – Polonia · **77**
+- [Stażystka/Stażysta - systemy Microsoft](https://haszno.com/hu/allasok/kulso/555056) – Polonia · **81**
+- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/555055) – Polonia · **81**
+- [Kierowniczka/Kierownik sekcji sortowni w Centrum…](https://haszno.com/hu/allasok/kulso/555043) – Polonia · **74**
+- [Inżynierka/Inżynier Platformy MLOps](https://haszno.com/hu/allasok/kulso/555039) – Polonia · **74**
 - [Menedżerka/Menedżer ds. Koordynacji Inicjatyw Strategicznych](https://haszno.com/hu/allasok/kulso/554905) – Polonia · **82**
 - [Doradczyni/Doradca klientów indywidulanych](https://haszno.com/hu/allasok/kulso/554901) – Polonia · **84**
 - [Specjalistka/Specjalista ds. postępowań sądowych](https://haszno.com/hu/allasok/kulso/554895) – Polonia · **84**

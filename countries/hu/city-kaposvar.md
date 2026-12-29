@@ -1,14 +1,14 @@
 # Kaposvár · Hungary – Magyarország
 
-15 open jobs · 13 companies · Haszno Score 76/100
+17 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **73**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -25,9 +25,9 @@ Haszno Score: **76**/100
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **70**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **75**
 
 ## Job Force Iskolaszövetkezet (1)
 
@@ -48,10 +48,11 @@ Haszno Score: **72**/100
 
 - [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **72**
 
-## Kite Zrt. (1)
+## Kite Zrt. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Szervizszerelő](https://haszno.com/hu/allasok/kulso/781678) – Kaposvár · **78**
 - [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **70**
 
 ## Koto Autohaz Kft. (1)
@@ -71,6 +72,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **78**
+
+## Pepco Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Eladó-pénztáros (Kaposvár)](https://haszno.com/hu/allasok/kulso/781675) – Kaposvár · **78**
 
 ## Trenkwalder (1)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 54 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+65 open jobs · 54 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -209,9 +209,9 @@ Haszno Score: **75**/100
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **75**
+- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **70**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -221,9 +221,9 @@ Haszno Score: **74**/100
 
 ## Merkbau Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **70**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **65**
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -260,21 +260,21 @@ Haszno Score: **83**/100
 
 ## Predl Ugyvedi Iroda (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **75**
+- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **70**
 
 ## Randstad Hungary (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **69**
+- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **64**
 
 ## Rendszerinformatika Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **69**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **64**
 
 ## Rheinmetall (1)
 
@@ -297,9 +297,9 @@ Haszno Score: **78**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **80**
+- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **75**
 
 ## Veolia (1)
 

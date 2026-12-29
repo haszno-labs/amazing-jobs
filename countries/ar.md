@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **73** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **73** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
 - [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
@@ -63,9 +63,9 @@ Haszno Score: **77**/100
 
 ## CommandLink (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **73** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75** · 🆕
 
 ## Consultec-TI (1)
 

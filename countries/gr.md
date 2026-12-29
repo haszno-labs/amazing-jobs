@@ -1,14 +1,14 @@
 # Greece – Görögország
 
-22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+23 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
 - [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Lifted (an Upwork Company) – Greece · **80** · 🆕
-- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 
 ## 3Y Health (1)
 
@@ -39,7 +39,7 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74** · 🆕
-- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **74** · 🆕
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **74**
 
 ## Deloitte (2)
 
@@ -88,10 +88,11 @@ Haszno Score: **70**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **70**
 
-## Netcompany (2)
+## Netcompany (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76** · 🆕
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 

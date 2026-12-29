@@ -1,8 +1,12 @@
 # Vác · Hungary – Magyarország
 
-19 open jobs · 10 companies · Haszno Score 72/100
+20 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 
 ## Action Gérontologique (2)
 
@@ -42,6 +46,12 @@ Haszno Score: **72**/100
 
 - [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Vác · **71**
 - [Nyugdíjas árufeltöltő](https://haszno.com/hu/allasok/kulso/560340) – Vác · **72**
+
+## Maslen Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78** · 🆕
 
 ## Mbh Bank Nyrt. (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 367 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3486,7 +3486,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Lead AI Experience Architect](https://haszno.com/hu/allasok/kulso/763064) – United States · **73** · 🆕
+- [Lead AI Experience Architect](https://haszno.com/hu/allasok/kulso/763064) – United States · **73**
 - [Senior Consultant, Healthcare](https://haszno.com/hu/allasok/kulso/738396) – United States · **73**
 
 ## NBA Harvesting LLC (1)

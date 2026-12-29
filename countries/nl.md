@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **73** · 🆕
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/774120) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/773979) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 
@@ -115,9 +115,9 @@ Haszno Score: **77**/100
 
 ## Deloitte (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **73** · 🆕
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
 

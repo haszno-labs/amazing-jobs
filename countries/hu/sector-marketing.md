@@ -91,9 +91,9 @@ Haszno Score: **78**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Marketing Officer (part-time)](https://haszno.com/hu/allasok/kulso/157198) – Budapest · **72**
+- [Marketing Officer (part-time)](https://haszno.com/hu/allasok/kulso/157198) – Budapest · **67**
 
 ## Canonical (1)
 
@@ -134,10 +134,10 @@ Haszno Score: **79**/100
 
 ## Coca Cola Hbc Magyarország Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [External Communication Specialist](https://haszno.com/hu/allasok/kulso/426201) – Dunaharaszti · **75**
-- [Communication Administrator](https://haszno.com/hu/allasok/kulso/426200) – Dunaharaszti · **75**
+- [External Communication Specialist](https://haszno.com/hu/allasok/kulso/426201) – Dunaharaszti · **70**
+- [Communication Administrator](https://haszno.com/hu/allasok/kulso/426200) – Dunaharaszti · **70**
 
 ## Dana Limited (1)
 
@@ -238,9 +238,9 @@ Haszno Score: **72**/100
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **73**
 
 ## Grafton Recruitment (2)
 
@@ -279,17 +279,17 @@ Haszno Score: **75**/100
 
 - [Senior Slot Game Designer](https://haszno.com/hu/allasok/kulso/243345) – Hungary · remote · **75**
 
-## Horvath (1)
+## Horvath Jozsef (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **65**
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **70**
 
 ## Hungaropharma Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **75**
+- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **70**
 
 ## Infineon Technologies Bipolaris Kft. (1)
 
@@ -311,9 +311,9 @@ Haszno Score: **70**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **81**
+- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **76**
 
 ## Janus Henderson Investors (3)
 
@@ -331,9 +331,9 @@ Haszno Score: **80**/100
 
 ## Keskeny és Tarsai Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **78**
+- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **73**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -375,9 +375,9 @@ Haszno Score: **73**/100
 
 ## Longevity Property Group Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **73**
+- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **68**
 
 ## Lpp Hungary Kft. (1)
 
@@ -387,9 +387,9 @@ Haszno Score: **81**/100
 
 ## Luxoya Paris Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **75**
+- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **70**
 
 ## MailerLite (1)
 
@@ -444,7 +444,7 @@ Haszno Score: **79**/100
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **82**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Budapest XII. · **75**
-- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**
+- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **73**
 
 ## MOBILFOX (1)
 
@@ -466,9 +466,9 @@ Haszno Score: **81**/100
 
 ## Mokeropt Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **78**
+- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **73**
 
 ## MOL Group (2)
 
@@ -479,9 +479,9 @@ Haszno Score: **82**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **78**
+- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **73**
 
 ## MŰISZ Iskolaszövetkezet (4)
 
@@ -677,9 +677,9 @@ Haszno Score: **76**/100
 
 ## Tessero (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [International Brand Management Team Lead](https://haszno.com/hu/allasok/kulso/524044) – Hungary · **63**
+- [International Brand Management Team Lead](https://haszno.com/hu/allasok/kulso/524044) – Hungary · **58**
 
 ## TransPerfect (1)
 

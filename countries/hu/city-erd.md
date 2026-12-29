@@ -1,6 +1,6 @@
 # Érd · Hungary – Magyarország
 
-17 open jobs · 12 companies · Haszno Score 76/100
+17 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,23 +38,23 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **67**
+- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
 
 ## Koncz Medikids Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **70**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **65**
 
 ## Medi Radiopharma Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **83**
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **81**
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **81**
+- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **78**
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **76**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **76**
 
 ## Microse Kft (1)
 

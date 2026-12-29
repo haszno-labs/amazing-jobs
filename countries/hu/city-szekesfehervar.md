@@ -1,8 +1,18 @@
 # Székesfehérvár · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 77/100
+79 open jobs · 53 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
+- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Korona Zrt. – Székesfehérvár · **78** · 🆕
+- [Karbantartó munkatárs](https://haszno.com/hu/allasok/kulso/781565) – Oerlikon Eldim Hu Kft. – Székesfehérvár · **78** · 🆕
+- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/781568) – Trimetrik Kft. – Székesfehérvár · **78** · 🆕
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -93,9 +103,9 @@ Haszno Score: **81**/100
 
 ## Garzon Butor Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **70**
+- [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **75**
 
 ## Grundfos Pumps (1)
 
@@ -105,9 +115,9 @@ Haszno Score: **78**/100
 
 ## Harman Becker Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **78**
+- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **73**
 - [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **78**
 
 ## Howmet Aerospace (3)
@@ -117,6 +127,12 @@ Haszno Score: **72**/100
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **67**
+
+## Howmet Kofem Kft. Kerektermekgyar (1)
+
+Haszno Score: **78**/100
+
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78** · 🆕
 
 ## Hydro Extrusion Hungary Kft. (1)
 
@@ -144,15 +160,21 @@ Haszno Score: **83**/100
 
 ## Kfc (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **67**
+- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **72**
 
 ## Ki Takarit Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Székesfehérvár · **73**
+
+## Korona Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Székesfehérvár · **78** · 🆕
 
 ## Kyndryl (1)
 
@@ -168,9 +190,9 @@ Haszno Score: **77**/100
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **80**
+- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **75**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -186,10 +208,10 @@ Haszno Score: **86**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **86**
-- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **81**
+- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
 
 ## METRO Magyarország (1)
 
@@ -206,23 +228,32 @@ Haszno Score: **78**/100
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
 
-## Ozon Kft. (2)
+## Oerlikon Eldim Hu Kft. (1)
 
 Haszno Score: **78**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83**
+- [Karbantartó munkatárs](https://haszno.com/hu/allasok/kulso/781565) – Székesfehérvár · **78** · 🆕
+
+## Ozon Kft. (2)
+
+Haszno Score: **76**/100
+
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **78**
 - [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **73**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **80**
 
-## Pannonjob Kft. (8)
+## Pannonjob Kft. (11)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Székesfehérvár · **78** · 🆕
+- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **78** · 🆕
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **78** · 🆕
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **90**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **86**
@@ -234,16 +265,16 @@ Haszno Score: **85**/100
 
 ## Patika Profi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/524152) – Székesfehérvár · **73**
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/524152) – Székesfehérvár · **68**
 
 ## Profession Services (2)
 
 Haszno Score: **69**/100
 
-- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
-- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **67**
+- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **65**
+- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -277,9 +308,9 @@ Haszno Score: **73**/100
 
 ## Supratec Membrane Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78**
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **73**
 
 ## Teya (2)
 
@@ -294,18 +325,19 @@ Haszno Score: **76**/100
 
 - [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **76**
 
-## Trimetrik Kft. (2)
+## Trimetrik Kft. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **73**
-- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **73**
+- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/781568) – Székesfehérvár · **78** · 🆕
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **78**
+- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **78**
 
 ## Videoton Eas Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **69**
+- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **64**
 
 ## Vm Car Mobility Kft. (1)
 

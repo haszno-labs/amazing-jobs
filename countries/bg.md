@@ -1,10 +1,10 @@
 # Bulgaria – Bulgária
 
-1,205 open jobs · 431 companies · Haszno Score 60/100 · 🆕 65 new in 24 h
+1,205 open jobs · 431 companies · Haszno Score 60/100 · 🆕 64 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – MariaDB – Bulgaria · **78** · 🆕
 - [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – ВАЯНА ЕООД – Нова Загора · **59** · 🆕
@@ -46,7 +46,7 @@
 - [СПЕЦИАЛИСТ ПРОИЗВОДСТВЕНО ПЛАНИРАНЕ](https://haszno.com/hu/allasok/kulso/774189) – Крос соурс ЕООД – Ботевград · **56** · 🆕
 - [QA engineer in Virtualization](https://haszno.com/hu/allasok/kulso/774188) – Крос соурс ЕООД – София · **66** · 🆕
 - [Международен шофьор](https://haszno.com/hu/allasok/kulso/774187) – Лис Мари ООД – Пловдив · **59** · 🆕
-- … 25 more, marked 🆕 in the company list (all parts)
+- … 24 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -58,7 +58,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **75**/100
 
-- [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/766139) – Bulgaria · remote · **78** · 🆕
+- [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/766139) – Bulgaria · remote · **78**
 - [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78**
 - [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **73**
 - [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**

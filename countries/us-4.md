@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 367 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5954,7 +5954,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [IT Operations Manager](https://haszno.com/hu/allasok/kulso/763059) – United States · **70** · 🆕
+- [IT Operations Manager](https://haszno.com/hu/allasok/kulso/763059) – United States · **70**
 
 ## Wellstar Health System (1)
 

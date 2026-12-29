@@ -1,14 +1,14 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 15 companies · Haszno Score 78/100
+18 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adval Tech Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **70**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **75**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
@@ -57,6 +57,12 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78**
+
+## Obi Hungary Retail Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **78**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 

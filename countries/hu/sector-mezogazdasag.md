@@ -1,12 +1,14 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 23 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Grano Invest Kft. – Hungary · **70** · 🆕
 - [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Algyo · **81** · 🆕
+- [Erdészeti gép értékesítő](https://haszno.com/hu/allasok/kulso/781747) – Royal Traktor Zrt. – Kecskemét · **90** · 🆕
 - [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Royal Traktor Zrt. – Mátészalka · **88** · 🆕
 - [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 
@@ -18,9 +20,9 @@ Haszno Score: **68**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **68**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **73**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -57,6 +59,12 @@ Haszno Score: **75**/100
 Haszno Score: **81**/100
 
 - [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Algyo · **81** · 🆕
+
+## Grano Invest Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Hungary · **70** · 🆕
 
 ## Gyhg Nonprofit Kft. (1)
 
@@ -109,10 +117,11 @@ Haszno Score: **86**/100
 - [hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754811) – Budapest · **86**
 - [határállomási hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754810) – Budapest · **86**
 
-## Royal Traktor Zrt. (1)
+## Royal Traktor Zrt. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **89**/100
 
+- [Erdészeti gép értékesítő](https://haszno.com/hu/allasok/kulso/781747) – Kecskemét · **90** · 🆕
 - [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Mátészalka · **88** · 🆕
 
 ## Staphyt Hungary Kft. (1)

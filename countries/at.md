@@ -40,7 +40,7 @@ Haszno Score: **75**/100
 - [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – Austria · **76**
 - [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – Austria · **78**
 - [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – Austria · **76**
-- [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **76**
+- [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **73**
 - [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **69**
 
 ## AMEOS (2)
@@ -67,7 +67,7 @@ Haszno Score: **72**/100
 - [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Austria · **74**
 - [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **73**
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **71**
-- [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **76**
+- [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **73**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **74**
 - [Support Engineer für SCADA- und OT-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/548298) – Austria · **69**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **76**
@@ -333,7 +333,7 @@ Haszno Score: **73**/100
 - [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **71**
 - [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **71**
 - [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **71**
-- [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **74**
+- [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **71**
 - [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **74**
 - [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **74**
 - [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **74**
@@ -619,8 +619,8 @@ Haszno Score: **73**/100
 - [SAP Authorization Expert (m/w/d)](https://haszno.com/hu/allasok/kulso/617944) – Austria · **73**
 - [Global Master Data Manager for BP Supplier &amp; Material…](https://haszno.com/hu/allasok/kulso/617943) – Austria · **71**
 - [Prozess- und IT-Berater\:in](https://haszno.com/hu/allasok/kulso/617942) – Austria · **73**
-- [Elektrobetriebs- und Steuerungstechniker\:in](https://haszno.com/hu/allasok/kulso/555646) – Austria · **74**
-- [SAP SuccessFactors Learning (LMS) Support Specialist 2nd…](https://haszno.com/hu/allasok/kulso/555645) – Austria · **74**
+- [Elektrobetriebs- und Steuerungstechniker\:in](https://haszno.com/hu/allasok/kulso/555646) – Austria · **71**
+- [SAP SuccessFactors Learning (LMS) Support Specialist 2nd…](https://haszno.com/hu/allasok/kulso/555645) – Austria · **71**
 - [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **74**
 - [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **69**
 - [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **74**

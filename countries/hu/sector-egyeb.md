@@ -1,20 +1,27 @@
 # Other – Egyéb · Hungary – Magyarország
 
-193 open jobs · 114 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+200 open jobs · 118 companies · Haszno Score 75/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Randstad Hungary – Budapest · **82** · 🆕
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
+- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
+- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78** · 🆕
 - [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Acronis – Hungary · **72** · 🆕
+- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Mav Palyamukodtetesi Zrt. – Hungary · **70** · 🆕
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Decathlon – Dunakeszi · **73** · 🆕
-- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Decathlon – Eger · **73** · 🆕
-- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Decathlon – Eger · **75** · 🆕
-- [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Decathlon – Budapest · **75** · 🆕
-- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Decathlon – Budaörs · **75** · 🆕
+- [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Decathlon – Dunakeszi · **80** · 🆕
+- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Decathlon – Eger · **80** · 🆕
+- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Decathlon – Eger · **82** · 🆕
+- [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Decathlon – Budapest · **82** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Decathlon – Budaörs · **82** · 🆕
 - [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Mind-Diák Iskolaszövetkezet – Budapest V. · **82** · 🆕
 - [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – DHL – Budapest · **84** · 🆕
 
@@ -209,13 +216,13 @@ Haszno Score: **78**/100
 
 ## Decathlon (8)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Dunakeszi · **73** · 🆕
-- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **73** · 🆕
-- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **75** · 🆕
-- [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Budapest · **75** · 🆕
-- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **75** · 🆕
+- [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Dunakeszi · **80** · 🆕
+- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80** · 🆕
+- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **82** · 🆕
+- [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Budapest · **82** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82** · 🆕
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
@@ -267,9 +274,9 @@ Haszno Score: **69**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **65**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
 
 ## DP World (2)
 
@@ -364,6 +371,12 @@ Haszno Score: **73**/100
 
 - [Kármenedzser (utasbiztosítás)](https://haszno.com/hu/allasok/kulso/659292) – Budapest · **73**
 
+## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
+
+Haszno Score: **70**/100
+
+- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **70** · 🆕
+
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
 Haszno Score: **75**/100
@@ -381,6 +394,12 @@ Haszno Score: **77**/100
 Haszno Score: **83**/100
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+
+## Hotel Ozon Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Gyöngyös · **78** · 🆕
 
 ## Howmet Aerospace (2)
 
@@ -476,10 +495,11 @@ Haszno Score: **87**/100
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
 
-## Mav Palyamukodtetesi Zrt. (3)
+## Mav Palyamukodtetesi Zrt. (4)
 
-Haszno Score: **88**/100
+Haszno Score: **84**/100
 
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **70** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **88**
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **88**
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **88**
@@ -594,6 +614,13 @@ Haszno Score: **81**/100
 
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **81**
 
+## Pannonjob Kft. (2)
+
+Haszno Score: **78**/100
+
+- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **78** · 🆕
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **78** · 🆕
+
 ## Photon Energy Group (1)
 
 Haszno Score: **75**/100
@@ -626,10 +653,11 @@ Haszno Score: **67**/100
 
 - [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **67**
 
-## Randstad Hungary (2)
+## Randstad Hungary (3)
 
 Haszno Score: **80**/100
 
+- [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82** · 🆕
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **84**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 
@@ -669,6 +697,12 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763241) – Lukácsháza · **78**
+
+## Schott Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78** · 🆕
 
 ## Semmelweis University (1)
 

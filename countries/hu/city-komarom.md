@@ -1,8 +1,12 @@
 # Komárom · Hungary – Magyarország
 
-15 open jobs · 8 companies · Haszno Score 80/100
+16 open jobs · 8 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Cloud Network Technology Kft. – Komárom · **78** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -10,21 +14,22 @@ Haszno Score: **83**/100
 
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 
-## Cloud Network Technology Kft. (5)
+## Cloud Network Technology Kft. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Komárom · **78** · 🆕
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **80**
-- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **75**
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **75**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **80**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **80**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **80**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **72**
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**
 
 ## Mav Palyamukodtetesi Zrt. (2)
 

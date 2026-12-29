@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 367 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7218,7 +7218,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/766391) – United States · remote · **76** · 🆕
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/766391) – United States · remote · **76**
 - [National Real Estate Practice Leader](https://haszno.com/hu/allasok/kulso/742035) – United States · remote · **76**
 - [Personal Lines Account Manager](https://haszno.com/hu/allasok/kulso/742032) – United States · remote · **76**
 - [Account Executive (Underwriter)](https://haszno.com/hu/allasok/kulso/679564) – United States · remote · **76**
@@ -7368,7 +7368,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **71**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/763063) – United States · **73** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/763063) – United States · **73**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/675560) – United States · **68**
 
 ## Infinity Landscape &amp; Associates Inc (1)

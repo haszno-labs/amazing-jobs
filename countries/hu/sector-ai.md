@@ -49,9 +49,9 @@ Haszno Score: **76**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **69**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **64**
 
 ## DATAPAO (1)
 

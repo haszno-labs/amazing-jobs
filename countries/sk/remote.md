@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,223 open jobs · 1,213 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+3,220 open jobs · 1,213 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
 - [GERMAN-SPEAKING SERVICE DELIVERY MANAGER (EU ONLY)](https://haszno.com/hu/allasok/kulso/777059) – REIZ TECH UAB – remote · **70** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – Wintermeyer Ventures – remote · **80** · 🆕
@@ -45,9 +45,6 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/763551) – bunny.net – remote · **83** · 🆕
 - [Creative Advertising Strategist (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/764559) – NATURTREU – remote · **74** · 🆕
 - [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/764560) – Mercor – remote · **61** · 🆕
-- [Site Engagement &amp; Operations Specialist, Healthcare Research](https://haszno.com/hu/allasok/kulso/763796) – BC Platforms – remote · **74** · 🆕
-- [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – SGS – remote · **84** · 🆕
-- [Director, Support Engineering](https://haszno.com/hu/allasok/kulso/766014) – Sanity – remote · **72** · 🆕
 
 ## 2trde (1)
 
@@ -968,7 +965,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Site Engagement &amp; Operations Specialist, Healthcare Research](https://haszno.com/hu/allasok/kulso/763796) – remote · **74** · 🆕
+- [Site Engagement &amp; Operations Specialist, Healthcare Research](https://haszno.com/hu/allasok/kulso/763796) – remote · **74**
 
 ## BCD Travel (4)
 
@@ -979,15 +976,12 @@ Haszno Score: **76**/100
 - [Engineering manager](https://haszno.com/hu/allasok/kulso/319229) – remote · **73**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/305339) – remote · **73**
 
-## Beffio (16)
+## Beffio (13)
 
 Haszno Score: **77**/100
 
 - [Principal / Senior Environment Artist (Unannounced AAA Title \| Remote) Europe](https://haszno.com/hu/allasok/kulso/507801) – remote · **83**
 - [VFX Director (Unannounced Title \| Unity3D) \| North America, Remote](https://haszno.com/hu/allasok/kulso/507800) – remote · **81**
-- [Senior Environment Artist (Stylized Games \| Real-Time) Europe](https://haszno.com/hu/allasok/kulso/2441) – remote · **76**
-- [Talent Acquisition Specialist (Gamedev) / Europe · Remote](https://haszno.com/hu/allasok/kulso/2440) – remote · **76**
-- [Senior Voxel Artist (Stylized Games \| Creative Development) Europe](https://haszno.com/hu/allasok/kulso/2439) – remote · **76**
 - [Senior Technical Artist (Houdini \| Procedural Game Art) Europe](https://haszno.com/hu/allasok/kulso/2435) – remote · **76**
 - [Senior VFX Artist (Stylized Games \| Unity3D) Europe](https://haszno.com/hu/allasok/kulso/2434) – remote · **74**
 - [Senior 3D Character Artist (Stylized Games \| Unity3D) Europe](https://haszno.com/hu/allasok/kulso/2429) – remote · **76**
@@ -2472,9 +2466,9 @@ Haszno Score: **80**/100
 
 ## eBay (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Tech Solutions Specialist](https://haszno.com/hu/allasok/kulso/654142) – Europe · remote · **71**
+- [Tech Solutions Specialist](https://haszno.com/hu/allasok/kulso/654142) – Europe · remote · **69**
 
 ## EBU (1)
 
@@ -4203,9 +4197,9 @@ Haszno Score: **84**/100
 
 ## Kaleidos (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Software Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/442243) – remote · **71**
+- [Software Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/442243) – remote · **66**
 - [Performance &amp; Rendering Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/53221) – remote · **70**
 
 ## Kapres Technology, S.L. (4)
@@ -6996,12 +6990,12 @@ Haszno Score: **59**/100
 
 ## Risk.Inc (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Lead Tax Lawyer](https://haszno.com/hu/allasok/kulso/172955) – remote · **81**
 - [Marketing Analyst](https://haszno.com/hu/allasok/kulso/61668) – remote · **84**
 - [Senior Performance Analyst](https://haszno.com/hu/allasok/kulso/49330) – remote · **84**
-- [CRM Manager](https://haszno.com/hu/allasok/kulso/1785) – remote · **79**
+- [CRM Manager](https://haszno.com/hu/allasok/kulso/1785) – remote · **74**
 
 ## RMG Talent (3)
 
@@ -7134,7 +7128,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Director, Support Engineering](https://haszno.com/hu/allasok/kulso/766014) – remote · **72** · 🆕
+- [Director, Support Engineering](https://haszno.com/hu/allasok/kulso/766014) – remote · **72**
 
 ## Saphly Books (1)
 
@@ -7290,7 +7284,7 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/766915) – remote · **80** · 🆕
-- [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – remote · **84** · 🆕
+- [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – remote · **84**
 - [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **75**
 
 ## shopware AG (1)
@@ -8592,9 +8586,9 @@ Haszno Score: **82**/100
 
 ## VB Spine, LLC (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
+- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **78**
 
 ## vCluster Labs (1)
 

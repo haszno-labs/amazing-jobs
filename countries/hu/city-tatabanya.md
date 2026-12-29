@@ -1,8 +1,13 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 78/100
+23 open jobs · 22 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Operátor](https://haszno.com/hu/allasok/kulso/781632) – Veh Mfg Hungary Kft. – Tatabánya · **78** · 🆕
+- [Villamosrendszer-üzemeltető](https://haszno.com/hu/allasok/kulso/781634) – Tatabanya Eromu Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto (1)
 
@@ -54,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **81**
+- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **86**
 
 ## Menton Jobs Kft. (1)
 
@@ -90,27 +95,33 @@ Haszno Score: **81**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **83**
+- [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **78**
 
 ## Sinbon Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **70**
+- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **75**
 
-## Tatabanyai Szakkepzesi Centrum (1)
+## Tatabanya Eromu Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78**
+- [Villamosrendszer-üzemeltető](https://haszno.com/hu/allasok/kulso/781634) – Tatabánya · **78** · 🆕
+
+## Tatabanyai Szakkepzesi Centrum (1)
+
+Haszno Score: **73**/100
+
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **73**
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **76**
+- [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **81**
 
 ## Unicredit Bank Zrt. (1)
 
@@ -118,9 +129,15 @@ Haszno Score: **85**/100
 
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85**
 
+## Veh Mfg Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Operátor](https://haszno.com/hu/allasok/kulso/781632) – Tatabánya · **78** · 🆕
+
 ## Vertes Ker Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Tatabánya · **76**
-- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **76**
+- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **81**

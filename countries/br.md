@@ -346,10 +346,10 @@ Haszno Score: **72**/100
 
 ## Codex (2)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Executivo(a) de Negócios com Foco em Infraestrutura](https://haszno.com/hu/allasok/kulso/660440) – Porto Alegre, Rio Grande do Sul, Brazil · **67**
-- [Desenvolvedor(a) Back-end Sênior](https://haszno.com/hu/allasok/kulso/524059) – Brazil · **59**
+- [Desenvolvedor(a) Back-end Sênior](https://haszno.com/hu/allasok/kulso/524059) – Brazil · **54**
 
 ## Combine Global Recruitment (1)
 

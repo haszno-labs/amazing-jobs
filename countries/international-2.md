@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,986 open jobs · 1,579 companies · Haszno Score 73/100 · 🆕 74 new in 24 h
+4,985 open jobs · 1,581 companies · Haszno Score 73/100 · 🆕 71 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -833,7 +833,7 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY](https://haszno.com/hu/allasok/kulso/706674) – Hungary, Poland, Serbia · remote · **85**
-- [Site Payment Lead - Clinical Research](https://haszno.com/hu/allasok/kulso/622537) – Hungary, Poland, Serbia · remote · **85**
+- [Site Payment Lead - Clinical Research](https://haszno.com/hu/allasok/kulso/622537) – Hungary, Poland, Serbia · remote · **83**
 - [Senior Regulatory Affairs Associate - CMC biologics/vaccines (home or office bas](https://haszno.com/hu/allasok/kulso/601706) – remote · **83**
 - [Research Collaboration Project Manager - FSP](https://haszno.com/hu/allasok/kulso/525839) – Hungary, United Kingdom · remote · **83**
 - [Site Activation Leader](https://haszno.com/hu/allasok/kulso/525838) – remote · **83**
@@ -1947,12 +1947,12 @@ Haszno Score: **75**/100
 
 ## Risk.Inc (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Lead Tax Lawyer](https://haszno.com/hu/allasok/kulso/172955) – remote · **81**
 - [Marketing Analyst](https://haszno.com/hu/allasok/kulso/61668) – remote · **84**
 - [Senior Performance Analyst](https://haszno.com/hu/allasok/kulso/49330) – remote · **84**
-- [CRM Manager](https://haszno.com/hu/allasok/kulso/1785) – remote · **79**
+- [CRM Manager](https://haszno.com/hu/allasok/kulso/1785) – remote · **74**
 
 ## RMG Talent (3)
 
@@ -2141,8 +2141,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Sales Development Representative (German Speaking)](https://haszno.com/hu/allasok/kulso/766141) – Germany, United Kingdom · remote · **74** · 🆕
-- [Director, Support Engineering](https://haszno.com/hu/allasok/kulso/766014) – remote · **72** · 🆕
+- [Sales Development Representative (German Speaking)](https://haszno.com/hu/allasok/kulso/766141) – Germany, United Kingdom · remote · **74**
+- [Director, Support Engineering](https://haszno.com/hu/allasok/kulso/766014) – remote · **72**
 - [Senior Growth Engineer, Acquisitions](https://haszno.com/hu/allasok/kulso/670069) – remote · **72**
 
 ## Saphly Books (1)
@@ -2373,7 +2373,7 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/766915) – remote · **80** · 🆕
-- [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – remote · **84** · 🆕
+- [Quality Assurance Officer (1 year maternity cover)](https://haszno.com/hu/allasok/kulso/762392) – remote · **84**
 - [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **75**
 
 ## Shamil Translation (1)
@@ -4176,9 +4176,9 @@ Haszno Score: **82**/100
 
 ## VB Spine, LLC (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
+- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **78**
 
 ## vCluster Labs (4)
 
@@ -4955,7 +4955,7 @@ Haszno Score: **72**/100
 - [Senior Fire Officer and Pre-Incident Plan Reviewer, Remote- Contract](https://haszno.com/hu/allasok/kulso/266737) – remote · **76**
 - [Rust Architect / Backend Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/236682) – remote · **78**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **76**
-- [Rust Architect / Backend Developer, Remote - Contract](https://haszno.com/hu/allasok/kulso/214252) – remote · **78**
+- [Rust Architect / Backend Developer, Remote - Contract](https://haszno.com/hu/allasok/kulso/214252) – remote · **74**
 - [Mathematics Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214192) – remote · **78**
 - [Mechanical Engineering Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214189) – remote · **78**
 - [Autodesk Fusion CAM Expert, Remote](https://haszno.com/hu/allasok/kulso/214185) – remote · **74**

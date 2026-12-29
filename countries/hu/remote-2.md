@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,436 open jobs · 1,248 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+3,433 open jobs · 1,248 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -358,9 +358,9 @@ Haszno Score: **82**/100
 
 ## VB Spine, LLC (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
+- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **78**
 
 ## vCluster Labs (1)
 

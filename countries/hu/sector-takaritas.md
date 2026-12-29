@@ -25,9 +25,9 @@ Haszno Score: **72**/100
 
 ## B N Magyarország Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **73**
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **68**
 - [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **76**
 
 ## B+N Referencia Zrt. (2)
@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## Dome Facility Services Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **81**
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **76**
 
 ## Elmu Halozati Eloszto Kft. (1)
 

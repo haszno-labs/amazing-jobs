@@ -81,9 +81,9 @@ Haszno Score: **72**/100
 - [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **71**
 - [Boucher Lokeren](https://haszno.com/hu/allasok/kulso/556133) – Belgia · **71**
 - [Treasury &amp; Working Capital Analyst](https://haszno.com/hu/allasok/kulso/556132) – Belgia · **71**
-- [Head of Marketing](https://haszno.com/hu/allasok/kulso/555637) – Belgia · **74**
-- [Boucher Sint-Niklaas](https://haszno.com/hu/allasok/kulso/555045) – Belgia · **74**
-- [Boucher Temse](https://haszno.com/hu/allasok/kulso/555044) – Belgia · **74**
+- [Head of Marketing](https://haszno.com/hu/allasok/kulso/555637) – Belgia · **71**
+- [Boucher Sint-Niklaas](https://haszno.com/hu/allasok/kulso/555045) – Belgia · **71**
+- [Boucher Temse](https://haszno.com/hu/allasok/kulso/555044) – Belgia · **71**
 - [Chef d'équipe](https://haszno.com/hu/allasok/kulso/552768) – Belgia · **67**
 - [Technicien de maintenance en chauffage](https://haszno.com/hu/allasok/kulso/552767) – Belgia · **74**
 - [Property Manager](https://haszno.com/hu/allasok/kulso/552764) – Belgia · **74**
@@ -218,8 +218,8 @@ Haszno Score: **74**/100
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **69**
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **68**
 - [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **66**
-- [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **73**
-- [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **69**
+- [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
+- [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **71**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **74**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **71**
@@ -365,13 +365,13 @@ Haszno Score: **77**/100
 
 ## Syensqo (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Change Management Commercial Excellence - Business Analyst…](https://haszno.com/hu/allasok/kulso/618090) – Belgia · **73**
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Belgia · **76**
 - [Maintenance](https://haszno.com/hu/allasok/kulso/610971) – Belgia · **78**
-- [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555639) – Belgia · **74**
-- [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555638) – Belgia · **78**
+- [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555639) – Belgia · **71**
+- [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555638) – Belgia · **75**
 - [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Belgia · **80**
 
 ## Talent Quanta (4)
@@ -408,7 +408,7 @@ Haszno Score: **73**/100
 - [Mechanisch Onderhoudstechnicus - meerdere plaatsen](https://haszno.com/hu/allasok/kulso/614224) – Belgia · **71**
 - [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **71**
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
-- [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **76**
+- [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **73**
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
 - [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**

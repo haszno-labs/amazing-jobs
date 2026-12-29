@@ -1,16 +1,15 @@
 # Japan – Japán
 
-48 open jobs · 29 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Celebal Technologies – Tokyo, Japan · **77** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Binance – Japan · remote · **80** · 🆕
-- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Keywords Studios Plc – Japan · **85** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -75,11 +74,12 @@ Haszno Score: **73**/100
 
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **73**
 
-## Colt Technology Services (1)
+## Colt Technology Services (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **76**
+- [Customer Solution Team (CST) Manager](https://haszno.com/hu/allasok/kulso/781547) – Roppongi, Tokyo, Japan · remote · **82**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **80**
 
 ## Cresta (1)
 
@@ -133,7 +133,7 @@ Haszno Score: **85**/100
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85** · 🆕
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85**
-- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85** · 🆕
+- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85**
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85**
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85**
 

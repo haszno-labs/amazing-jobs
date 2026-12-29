@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-176 open jobs · 102 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
+176 open jobs · 102 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **70** · 🆕
@@ -18,7 +18,6 @@
 - [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Codekeeper – Philippines · **77** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – AtlasBrands – Philippines · **73** · 🆕
-- [Senior Five9 Telephony Admin](https://haszno.com/hu/allasok/kulso/766392) – Inizio Medical – Philippines · remote · **75** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -301,7 +300,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Five9 Telephony Admin](https://haszno.com/hu/allasok/kulso/766392) – Philippines · remote · **75** · 🆕
+- [Senior Five9 Telephony Admin](https://haszno.com/hu/allasok/kulso/766392) – Philippines · remote · **75**
 
 ## Innovative Restorations (1)
 

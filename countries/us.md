@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 367 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (373)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (367)
 
 - [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/777785) – Rise8 – United States · **75** · 🆕
 - [Copywriter, Commerce](https://haszno.com/hu/allasok/kulso/777793) – Homestead Studio – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/777858) – Sherpa 6 – United States · **70** · 🆕
 - [Robotics Data Collection Specialist (CA, U.S)](https://haszno.com/hu/allasok/kulso/777859) – micro1 – United States · **80** · 🆕
 - [Robotics Data Collection Specialist (California)](https://haszno.com/hu/allasok/kulso/777860) – micro1 – United States · **80** · 🆕
-- … 333 more, marked 🆕 in the company list (all parts)
+- … 327 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -8911,9 +8911,9 @@ Haszno Score: **70**/100
 
 ## CommandLink (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771614) – United States · **73** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771614) – United States · **75** · 🆕
 
 ## Commercial Land Management Systems LLC (1)
 
@@ -9083,7 +9083,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **67**/100
 
-- [Dot Net Developer](https://haszno.com/hu/allasok/kulso/760809) – Chicago, IL · **67** · 🆕
+- [Dot Net Developer](https://haszno.com/hu/allasok/kulso/760809) – Chicago, IL · **67**
 
 ## Connexus Credit Union (1)
 
@@ -9214,7 +9214,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/763056) – United States · **73** · 🆕
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/763056) – United States · **73**
 - [Director, Cash Management and Corporate Liquidity](https://haszno.com/hu/allasok/kulso/737489) – United States · remote · **76**
 - [Senior Manager – Software Engineering (REF\# ME0826)](https://haszno.com/hu/allasok/kulso/737485) – United States · remote · **78**
 - [Senior Key Account Manager (Financial Institutions) – North America](https://haszno.com/hu/allasok/kulso/626863) – United States · **68**

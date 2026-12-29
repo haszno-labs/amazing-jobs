@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
-- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Deloitte – Boise, ID · **71** · 🆕
+- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Deloitte – Boise, ID · **78** · 🆕
 - [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/778941) – Berkadia – Midvale, UT · **73** · 🆕
 - [Senior Software Engineer - AI, CoCounsel International](https://haszno.com/hu/allasok/kulso/777996) – Thomson Reuters – Eagan, MN · **82** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/777994) – Next Engineering – Lisbon Metropolitan Area · **71** · 🆕
@@ -1358,7 +1358,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Boise, ID · **71** · 🆕
+- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Boise, ID · **78** · 🆕
 - [Senior Forward Deployed Engineer, Frontier GenAI](https://haszno.com/hu/allasok/kulso/760273) – Atlanta, GA · **82**
 - [Cyber - AI Cloud Security Engineer - Manager](https://haszno.com/hu/allasok/kulso/760264) – El Segundo, CA · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/754781) – Nashville, TN · **78**
@@ -2024,10 +2024,10 @@ Haszno Score: **80**/100
 
 ## Herself Health (2)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Healthcare Recruiter (Provider / Corporate)](https://haszno.com/hu/allasok/kulso/771790) – Remote - Anywhere in US · **91** · 🆕
-- [Senior Associate, Brand, Content and Insights](https://haszno.com/hu/allasok/kulso/631903) – Remote - Anywhere in US · **87**
+- [Senior Associate, Brand, Content and Insights](https://haszno.com/hu/allasok/kulso/631903) – Remote - Anywhere in US · **85**
 
 ## Hespress (1)
 
@@ -2468,7 +2468,7 @@ Haszno Score: **65**/100
 - [Stage Platform IP&amp;C - Data &amp; Technology](https://haszno.com/hu/allasok/kulso/556419) · **63**
 - [business product analyst level 3](https://haszno.com/hu/allasok/kulso/556287) · **63**
 - [Production Preparation Engineer (PPE)](https://haszno.com/hu/allasok/kulso/556286) · **63**
-- [Adviseur Compliance](https://haszno.com/hu/allasok/kulso/555533) · **66**
+- [Adviseur Compliance](https://haszno.com/hu/allasok/kulso/555533) · **63**
 - [Fuel Operator C-module – KLM Tankdienst Schiphol](https://haszno.com/hu/allasok/kulso/547277) · **68**
 - [Business Product Analyst](https://haszno.com/hu/allasok/kulso/547276) · **66**
 - [Employee Operational Assignment PS](https://haszno.com/hu/allasok/kulso/547275) · **66**
@@ -4016,10 +4016,10 @@ Haszno Score: **71**/100
 
 ## SkelTech GmbH (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/657171) – Frechen · **84**
-- [Werkstudent Digital Marketing, Web &amp; Design (m/w/d) – inklusive Masterförderung](https://haszno.com/hu/allasok/kulso/622222) – Frechen · **79**
+- [Werkstudent Digital Marketing, Web &amp; Design (m/w/d) – inklusive Masterförderung](https://haszno.com/hu/allasok/kulso/622222) – Frechen · **77**
 
 ## Skillbourg (73)
 

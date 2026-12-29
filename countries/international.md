@@ -1,13 +1,14 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,986 open jobs · 1,579 companies · Haszno Score 73/100 · 🆕 74 new in 24 h
+4,985 open jobs · 1,581 companies · Haszno Score 73/100 · 🆕 71 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (71)
 
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/781553) – CommandLink – Garabito, Puntarenas, Costa Rica · remote · **76** · 🆕
 - [GERMAN-SPEAKING SERVICE DELIVERY MANAGER (EU ONLY)](https://haszno.com/hu/allasok/kulso/777059) – REIZ TECH UAB – remote · **70** · 🆕
 - [Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)](https://haszno.com/hu/allasok/kulso/775540) – Hausverwalter.ai – Morocco · remote · **73** · 🆕
 - [Senior Medical School Admissions Consultant](https://haszno.com/hu/allasok/kulso/776765) – Inspira Education – Canada, United States · remote · **80** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Mechanical Design Engineer, Humanoid, Industrial &amp; Home Robotics (Machine](https://haszno.com/hu/allasok/kulso/766732) – micro1 – remote · **81** · 🆕
 - [Integrations Support Engineer \[Remote \| EMEA\]](https://haszno.com/hu/allasok/kulso/779460) – MoneyHash – remote · **80** · 🆕
 - [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://haszno.com/hu/allasok/kulso/770683) – Neuron7.ai – remote · **80** · 🆕
-- [Partnerships Operations Associate](https://haszno.com/hu/allasok/kulso/770439) – TRM Labs – Ireland, United Kingdom, United States · remote · **80** · 🆕
-- … 34 more, marked 🆕 in the company list (all parts)
+- … 31 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (6)
 
@@ -1257,7 +1257,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Site Engagement &amp; Operations Specialist, Healthcare Research](https://haszno.com/hu/allasok/kulso/763796) – remote · **74** · 🆕
+- [Site Engagement &amp; Operations Specialist, Healthcare Research](https://haszno.com/hu/allasok/kulso/763796) – remote · **74**
 
 ## BCD Travel (4)
 
@@ -1268,15 +1268,12 @@ Haszno Score: **76**/100
 - [Engineering manager](https://haszno.com/hu/allasok/kulso/319229) – remote · **73**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/305339) – remote · **73**
 
-## Beffio (16)
+## Beffio (13)
 
 Haszno Score: **77**/100
 
 - [Principal / Senior Environment Artist (Unannounced AAA Title \| Remote) Europe](https://haszno.com/hu/allasok/kulso/507801) – remote · **83**
 - [VFX Director (Unannounced Title \| Unity3D) \| North America, Remote](https://haszno.com/hu/allasok/kulso/507800) – remote · **81**
-- [Senior Environment Artist (Stylized Games \| Real-Time) Europe](https://haszno.com/hu/allasok/kulso/2441) – remote · **76**
-- [Talent Acquisition Specialist (Gamedev) / Europe · Remote](https://haszno.com/hu/allasok/kulso/2440) – remote · **76**
-- [Senior Voxel Artist (Stylized Games \| Creative Development) Europe](https://haszno.com/hu/allasok/kulso/2439) – remote · **76**
 - [Senior Technical Artist (Houdini \| Procedural Game Art) Europe](https://haszno.com/hu/allasok/kulso/2435) – remote · **76**
 - [Senior VFX Artist (Stylized Games \| Unity3D) Europe](https://haszno.com/hu/allasok/kulso/2434) – remote · **74**
 - [Senior 3D Character Artist (Stylized Games \| Unity3D) Europe](https://haszno.com/hu/allasok/kulso/2429) – remote · **76**
@@ -2297,6 +2294,12 @@ Haszno Score: **62**/100
 
 - [Systems Analyst](https://haszno.com/hu/allasok/kulso/89161) – remote · **62**
 
+## Code Compass 🧭 (1)
+
+Haszno Score: **76**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/781549) – Zürich Metropolitan Area · remote · **76**
+
 ## Codekeeper (1)
 
 Haszno Score: **60**/100
@@ -2380,6 +2383,12 @@ Haszno Score: **67**/100
 Haszno Score: **81**/100
 
 - [Vodič/ka MKD C+E \| Slovensko – Nemecko/Benelux - Slovensko](https://haszno.com/hu/allasok/kulso/574912) – Nemecko, Belgicko · **81**
+
+## CommandLink (1)
+
+Haszno Score: **76**/100
+
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/781553) – Garabito, Puntarenas, Costa Rica · remote · **76** · 🆕
 
 ## CommScope (1)
 
@@ -3267,9 +3276,9 @@ Haszno Score: **80**/100
 
 ## eBay (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Tech Solutions Specialist](https://haszno.com/hu/allasok/kulso/654142) – Europe · remote · **71**
+- [Tech Solutions Specialist](https://haszno.com/hu/allasok/kulso/654142) – Europe · remote · **69**
 
 ## EBU (1)
 
@@ -5858,9 +5867,9 @@ Haszno Score: **76**/100
 
 ## Kaleidos (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Software Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/442243) – remote · **71**
+- [Software Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/442243) – remote · **66**
 - [Performance &amp; Rendering Engineer - Penpot by Kaleidos](https://haszno.com/hu/allasok/kulso/53221) – remote · **70**
 
 ## Kallis, s.r.o. (3)

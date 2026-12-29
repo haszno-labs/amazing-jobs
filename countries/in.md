@@ -1,11 +1,13 @@
 # India
 
-336 open jobs · 221 companies · Haszno Score 72/100 · 🆕 38 new in 24 h
+339 open jobs · 222 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
+- [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Globex Digital – Hyderabad, Telangana, India · **72** · 🆕
+- [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – Xloud Technologies – New Delhi, Delhi, India · **71** · 🆕
 - [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Connect Career – Bengaluru, Karnataka, India · **71** · 🆕
 - [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/777995) – Deloitte – Chennai, Tamil Nadu, India · **78** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/777992) – Infosys – Bengaluru East, Karnataka, India · **74** · 🆕
@@ -30,7 +32,7 @@
 - [QA Testing Intern](https://haszno.com/hu/allasok/kulso/777940) – Rezifi – India · **75** · 🆕
 - [SEO and Marketing Intern](https://haszno.com/hu/allasok/kulso/777941) – Rezifi – India · **75** · 🆕
 - [AI Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/777957) – Acclaro – India · **70** · 🆕
-- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Globex Digital – Hyderabad, Telangana, India · **69** · 🆕
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Globex Digital – Hyderabad, Telangana, India · **72** · 🆕
 - [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – Customertimes – India · **80** · 🆕
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – Syneos Health India Private Limited – India · **88** · 🆕
 - [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – phData – India · **70** · 🆕
@@ -387,9 +389,9 @@ Haszno Score: **75**/100
 
 ## Datacolor (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **71**
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **69**
 
 ## Datamark, Inc. (1)
 
@@ -488,10 +490,11 @@ Haszno Score: **80**/100
 
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **80**
 
-## EXL (17)
+## EXL (18)
 
 Haszno Score: **73**/100
 
+- [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **73**
 - [CAT Modeler](https://haszno.com/hu/allasok/kulso/773654) – Gurugram, Haryana, India · **73**
 - [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **76**
 - [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **72**
@@ -613,11 +616,12 @@ Haszno Score: **70**/100
 
 - [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **70**
 
-## Globex Digital (1)
+## Globex Digital (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **69** · 🆕
+- [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Hyderabad, Telangana, India · **72** · 🆕
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **72** · 🆕
 
 ## Gold Standard (1)
 
@@ -1473,6 +1477,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – India · **73**
+
+## Xloud Technologies (1)
+
+Haszno Score: **71**/100
+
+- [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – New Delhi, Delhi, India · **71** · 🆕
 
 ## YCP (1)
 

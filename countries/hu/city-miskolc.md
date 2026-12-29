@@ -119,13 +119,13 @@ Haszno Score: **76**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **83**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **83**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **83**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
 
 ## Hell Energy Magyarország Kft. (1)
 
