@@ -1011,9 +1011,9 @@ Haszno Score: **80**/100
 
 ## INDEX NOSLUŠ s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **77**
+- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **72**
 - [Elektrotechnik údržby s vyhláškou - moderná automatizácia aj bez praxe (priamo do kmeňa)](https://haszno.com/hu/allasok/kulso/582317) – Košice · **81**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **76**
 - [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **73**
@@ -1178,9 +1178,9 @@ Haszno Score: **68**/100
 
 ## localhost s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **77**
+- [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **72**
 
 ## Lucron Group, a. s. (2)
 
@@ -1198,10 +1198,10 @@ Haszno Score: **71**/100
 - [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **62**
 - [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **62**
 - [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **64**
-- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **67**
+- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **62**
 - [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **62**
 - [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **67**
-- [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **67**
+- [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **62**
 - [Elektrotechnický/á Inžinier/ka](https://haszno.com/hu/allasok/kulso/544171) – Žilina · **71**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **71**
 - [Junior automatizér/ka](https://haszno.com/hu/allasok/kulso/543932) – Nitriansky kraj · **71**

@@ -47,9 +47,9 @@ Haszno Score: **70**/100
 
 ## MASCOT® WORKWEAR (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Junior AI &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/671703) – Engesvang, Central Denmark Region, Denmark · **67**
+- [Junior AI &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/671703) – Engesvang, Central Denmark Region, Denmark · **62**
 
 ## MegaGroup Tradeholding B.V. (1)
 

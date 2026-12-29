@@ -1,12 +1,8 @@
 # Žilina · Slovakia – Szlovákia
 
-261 open jobs · 157 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+261 open jobs · 157 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -359,10 +355,10 @@ Haszno Score: **77**/100
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Projektový inžinier - rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/557281) – Žilina · **82**
-- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/549344) – Žilina · **75**
+- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/549344) – Žilina · **70**
 
 ## IWG Management Services (Slovakia) s. r. o. (1)
 
@@ -783,7 +779,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80** · 🆕
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80**
 
 ## Siemens Slovensko (18)
 

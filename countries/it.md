@@ -1,15 +1,14 @@
 # Italy – Olaszország
 
-4,205 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 2 new in 24 h
+4,205 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Hays – Monza, Lombardy, Italy · **74** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **75** · 🆕
 
 ## AB Lavoro (12)
 
@@ -2362,7 +2361,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Italy · **75** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Italy · **75**
 
 ## Etjca SpA Alessandria (2)
 
@@ -4602,12 +4601,12 @@ Haszno Score: **52**/100
 
 ## LeTueLezioni (9)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
-- [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
-- [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**
+- [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **72**
+- [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **72**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **72**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **72**
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **70**

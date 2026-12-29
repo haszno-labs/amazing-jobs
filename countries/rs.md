@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,731 open jobs · 1,051 companies · Haszno Score 61/100
+1,729 open jobs · 1,050 companies · Haszno Score 60/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2018,12 +2018,11 @@ Haszno Score: **59**/100
 
 - [Magacioner sa vozačkom dozvolom B...](https://haszno.com/hu/allasok/kulso/687798) – Beograd · **59**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
 - [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **83**
-- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/517191) – Serbia · **73**
 
 ## Evropa Lek Pharma d.o.o. (1)
 
@@ -5737,12 +5736,6 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Administrativni radnik (osoba sa...](https://haszno.com/hu/allasok/kulso/546064) – Beograd · **59**
-
-## Smartcat (1)
-
-Haszno Score: **73**/100
-
-- [Senior/Principal Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/517234) – Serbia · **73**
 
 ## SmartX3M - Icrom Logistics (1)
 

@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-25 open jobs · 16 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – GE Vernova – Thailand · **77** · 🆕
 - [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – NOUS AI, Inc. – Thailand · **83** · 🆕
 - [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Binance – Thailand · remote · **80** · 🆕
 - [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Seagate Technology, LLC – Thailand · **78** · 🆕
@@ -55,6 +56,12 @@ Haszno Score: **73**/100
 
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **73**
 
+## GE Vernova (1)
+
+Haszno Score: **77**/100
+
+- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – Thailand · **77** · 🆕
+
 ## GSG Impact (1)
 
 Haszno Score: **70**/100
@@ -73,12 +80,11 @@ Haszno Score: **83**/100
 
 - [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **83** · 🆕
 
-## Osotspa (2)
+## Osotspa (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **70**
-- [Customer Network Executive](https://haszno.com/hu/allasok/kulso/517152) – Thailand · **68**
 
 ## Recruitment CoSourcing (1)
 

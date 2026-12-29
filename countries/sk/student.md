@@ -614,8 +614,8 @@ Haszno Score: **74**/100
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **70**
 - [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **72**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **70**
-- [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **75**
-- [Hľadáme detailistov \| Kontrola kvality Košice \| Mzda 6,30€/hod. (m,ž)](https://haszno.com/hu/allasok/kulso/575081) – Košice · **75**
+- [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **70**
+- [Hľadáme detailistov \| Kontrola kvality Košice \| Mzda 6,30€/hod. (m,ž)](https://haszno.com/hu/allasok/kulso/575081) – Košice · **70**
 - [Tvoja vysnívaná brigáda\: Balenie kníh a vychystávanie objednávok. Výplata každý týždeň!](https://haszno.com/hu/allasok/kulso/557389) – na Pantoch, Bratislava, Bratislava · **80**
 - [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **78**
 - [Vianočná brigáda\: Ľahké balenie kníh a hračiek s poobednou zmenou (15\:00 – 21\:45) \| Výplata každý týždeň!](https://haszno.com/hu/allasok/kulso/553757) – na Pantoch, Bratislava, Bratislava · **80**

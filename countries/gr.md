@@ -54,10 +54,10 @@ Haszno Score: **83**/100
 
 ## iKnowHow S.A. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **73**
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **73**
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **68**
 
 ## IQVIA (1)
 

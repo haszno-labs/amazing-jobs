@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,625 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1482,9 +1482,9 @@ Haszno Score: **64**/100
 
 ## Journi (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **70**
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **65**
 
 ## Jozef Sochuĺák Autodoprava (3)
 
@@ -1850,9 +1850,9 @@ Haszno Score: **80**/100
 
 ## KARDI AI Technologies s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/544639) – Praha · **72**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/544639) – Praha · **67**
 
 ## Karel Chládek (1)
 
@@ -2050,9 +2050,9 @@ Haszno Score: **58**/100
 
 ## Kentico Software (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Cloud Security Engineer.](https://haszno.com/hu/allasok/kulso/544872) – Praha · **69**
+- [Cloud Security Engineer.](https://haszno.com/hu/allasok/kulso/544872) – Praha · **64**
 - [Senior Software Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544137) – Brno · **69**
 - [Senior DevOps Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544136) – Brno · **69**
 
@@ -4489,7 +4489,7 @@ Haszno Score: **79**/100
 - [Manažer/ka gastronomických konceptů - síť rychlého občerstvení](https://haszno.com/hu/allasok/kulso/544809) – Praha · **70**
 - [Obchodní ředitel - hojení ran](https://haszno.com/hu/allasok/kulso/544808) – Czechia · **62**
 - [Spěchá! Pracovník expedice / skladník VZV - Uherské Hradiště](https://haszno.com/hu/allasok/kulso/544807) – Zlínský kraj · **70**
-- [Senior finanční účetní \| mezinárodní společnost](https://haszno.com/hu/allasok/kulso/544806) – Moravskoslezský kraj · **79**
+- [Senior finanční účetní \| mezinárodní společnost](https://haszno.com/hu/allasok/kulso/544806) – Moravskoslezský kraj · **74**
 - [Mistr tisku](https://haszno.com/hu/allasok/kulso/544805) – Ústecký kraj · **75**
 - [Projektový Manager](https://haszno.com/hu/allasok/kulso/544804) – Ústecký kraj · **75**
 - [Obsluha velínu výroby](https://haszno.com/hu/allasok/kulso/544803) – Ústecký kraj · **77**
@@ -5970,10 +5970,10 @@ Haszno Score: **55**/100
 
 ## Michal Vyskočil (2)
 
-Haszno Score: **52**/100
+Haszno Score: **47**/100
 
-- [Řidiči plachtové dodávky](https://haszno.com/hu/allasok/kulso/615274) – Czechia · **52**
-- [Řidiči plachtové dodávky](https://haszno.com/hu/allasok/kulso/615273) – Czechia · **52**
+- [Řidiči plachtové dodávky](https://haszno.com/hu/allasok/kulso/615274) – Czechia · **47**
+- [Řidiči plachtové dodávky](https://haszno.com/hu/allasok/kulso/615273) – Czechia · **47**
 
 ## MICRO-EPSILON Czech Republic, spol. s r.o. (1)
 
@@ -7951,9 +7951,9 @@ Haszno Score: **69**/100
 
 ## OKTAGON MMA (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/544873) – Praha · **62**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/544873) – Praha · **57**
 
 ## OKULA Nýrsko a.s. (3)
 
@@ -8602,9 +8602,9 @@ Haszno Score: **77**/100
 
 ## Pears Health Cyber s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Marketing Manager pro e-commerce a výkonnostní marketing](https://haszno.com/hu/allasok/kulso/544643) – Praha · **72**
+- [Senior Marketing Manager pro e-commerce a výkonnostní marketing](https://haszno.com/hu/allasok/kulso/544643) – Praha · **67**
 
 ## Pečivo MALINOVÁ s.r.o. (1)
 

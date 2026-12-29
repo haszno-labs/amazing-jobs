@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,625 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1644,10 +1644,10 @@ Haszno Score: **64**/100
 
 ## Shoptet (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Inbound Sales Consultant](https://haszno.com/hu/allasok/kulso/545243) – Praha · **69**
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **67**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **62**
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/543795) – Czechia · remote · **71**
 - [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **71**
 
@@ -5086,10 +5086,10 @@ Haszno Score: **60**/100
 
 ## Trezor (2)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/544871) – Praha · **67**
-- [IT Security Lead](https://haszno.com/hu/allasok/kulso/544870) – Praha · **65**
+- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/544871) – Praha · **62**
+- [IT Security Lead](https://haszno.com/hu/allasok/kulso/544870) – Praha · **60**
 
 ## Triangle Recruitment CZ s.r.o. (2)
 
@@ -6299,9 +6299,9 @@ Haszno Score: **52**/100
 
 ## Vilgain (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Performance Manager](https://haszno.com/hu/allasok/kulso/544641) – Praha · **71**
+- [Performance Manager](https://haszno.com/hu/allasok/kulso/544641) – Praha · **66**
 
 ## VIN - CORFU company s.r.o. (1)
 

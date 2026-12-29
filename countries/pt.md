@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-70 open jobs · 44 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+71 open jobs · 44 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **71** · 🆕
 - [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Unit4 – Portugal · **70** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
@@ -150,10 +151,11 @@ Haszno Score: **72**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **72**
 
-## Fusion Consulting (3)
+## Fusion Consulting (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **72**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **70**
@@ -250,9 +252,9 @@ Haszno Score: **68**/100
 
 ## Speechify (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **68**
+- [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **70**
 
 ## Staq.io (1)
 

@@ -388,10 +388,10 @@ Haszno Score: **81**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **78**
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **78**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **73**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **73**
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 
@@ -420,7 +420,7 @@ Haszno Score: **75**/100
 - [Accounts Payable Accountant SAP GUI/SAP 4 HANA](https://haszno.com/hu/allasok/kulso/582051) – Bratislava · **77**
 - [Accountant – SAP S/4HANA](https://haszno.com/hu/allasok/kulso/566486) – Bratislava · **75**
 
-## Kpmg (3)
+## KPMG (3)
 
 Haszno Score: **76**/100
 
@@ -430,9 +430,9 @@ Haszno Score: **76**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **67**
+- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **62**
 - [Senior Audítor/Audítorka](https://haszno.com/hu/allasok/kulso/544170) – Banská Bystrica · **71**
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (1)

@@ -6,9 +6,9 @@
 
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **73**
 
 ## BMW Group (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **72**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **67**
 
 ## Lidl (1)
 
@@ -90,9 +90,9 @@ Haszno Score: **87**/100
 
 ## Novotransz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **73**
 
 ## Prohuman Zrt. (1)
 

@@ -1,8 +1,12 @@
 # Kiskunfélegyháza · Hungary – Magyarország
 
-15 open jobs · 10 companies · Haszno Score 76/100
+16 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Alapanyag raktáros](https://haszno.com/hu/allasok/kulso/769770) – Fornetti Kft. – Kiskunfélegyháza · **81** · 🆕
 
 ## Felegyhazi Pekseg Kft. (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – Kiskunfélegyháza · **78**
+
+## Fornetti Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Alapanyag raktáros](https://haszno.com/hu/allasok/kulso/769770) – Kiskunfélegyháza · **81** · 🆕
 
 ## Ibv Hungaria Kft. (1)
 
@@ -65,6 +75,6 @@ Haszno Score: **78**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **73**
+- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **75**

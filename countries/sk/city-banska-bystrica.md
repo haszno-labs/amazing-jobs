@@ -315,10 +315,10 @@ Haszno Score: **68**/100
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **77**
-- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **77**
+- [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **72**
+- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **72**
 
 ## Inšpektorát práce Banská Bystrica (1)
 

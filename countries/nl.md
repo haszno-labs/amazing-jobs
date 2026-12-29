@@ -76,9 +76,9 @@ Haszno Score: **73**/100
 
 ## BJAK (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **69**
 
 ## Chainguard (4)
@@ -173,10 +173,10 @@ Haszno Score: **70**/100
 
 ## GitLab (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81**
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **81**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **73**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **79**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
@@ -199,10 +199,10 @@ Haszno Score: **63**/100
 
 ## Horizon3.ai (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
-- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
+- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **80**
 
 ## Igepa Nederland B.V. (1)
 
@@ -399,9 +399,9 @@ Haszno Score: **72**/100
 
 ## Speechify (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **68**
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **70**
 
 ## Syneos Health India Private Limited (1)
 

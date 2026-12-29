@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+15 open jobs · 12 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **88**
+- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **90**
 
 ## Eventus Sopron Kft. (1)
 

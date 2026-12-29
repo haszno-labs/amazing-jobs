@@ -1,18 +1,19 @@
 # Szeged · Hungary – Magyarország
 
-52 open jobs · 44 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Szeged · **81** · 🆕
 - [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
 
 ## Alarm Trade Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **70**
+- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **75**
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
@@ -88,6 +89,12 @@ Haszno Score: **76**/100
 
 - [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **76**
 
+## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **81** · 🆕
+
 ## Griffsoft Zrt. (1)
 
 Haszno Score: **73**/100
@@ -126,10 +133,10 @@ Haszno Score: **70**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **81**
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **81**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **86**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
@@ -164,9 +171,9 @@ Haszno Score: **73**/100
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85**
+- [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **80**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **79**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **77**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **78**
@@ -219,12 +226,6 @@ Haszno Score: **92**/100
 
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
 
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **78**
-
 ## Sherry Tavasz Kft. (1)
 
 Haszno Score: **70**/100
@@ -254,12 +255,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Vízmérő szerelő](https://haszno.com/hu/allasok/kulso/532556) – Szeged · **73**
-
-## Szent Gyorgyi Albert Agora (1)
-
-Haszno Score: **65**/100
-
-- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **65**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (2)
 

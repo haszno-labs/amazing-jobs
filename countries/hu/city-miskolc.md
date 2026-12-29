@@ -1,8 +1,19 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 28 companies · Haszno Score 81/100
+78 open jobs · 29 companies · Haszno Score 81/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -21,6 +32,19 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **80**
+
+## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (8)
+
+Haszno Score: **83**/100
+
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Miskolc · **83** · 🆕
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Miskolc · **83** · 🆕
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Miskolc · **83** · 🆕
+- [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Miskolc · **83** · 🆕
+- [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Miskolc · **83** · 🆕
+- [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Miskolc · **83** · 🆕
+- [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Miskolc · **83** · 🆕
+- [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Miskolc · **83** · 🆕
 
 ## Bosch (19)
 
@@ -54,9 +78,9 @@ Haszno Score: **70**/100
 
 ## Continental Dohanyipari Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **78**
+- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **73**
 
 ## Dauch (3)
 

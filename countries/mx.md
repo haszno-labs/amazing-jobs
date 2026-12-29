@@ -1,19 +1,19 @@
 # Mexico – Mexikó
 
-143 open jobs · 94 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+143 open jobs · 93 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
-- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **70** · 🆕
+- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **73** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Codekeeper – Mexico · **77** · 🆕
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Sezzle – Mexico · **75** · 🆕
 - [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Legion – Mexico · remote · **78** · 🆕
 - [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Kinsta – Mexico · remote · **80** · 🆕
-- [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Dropbox – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -26,12 +26,6 @@ Haszno Score: **76**/100
 Haszno Score: **76**/100
 
 - [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **76**
-
-## AIT Worldwide Logistics (1)
-
-Haszno Score: **68**/100
-
-- [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/517263) – Mexico · **68**
 
 ## AlertMedia (3)
 
@@ -165,7 +159,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80** · 🆕
+- [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80**
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **73**
 
@@ -199,9 +193,9 @@ Haszno Score: **70**/100
 
 ## Five9 (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **75**
+- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **73**
 
 ## Fortive (1)
 
@@ -327,9 +321,9 @@ Haszno Score: **70**/100
 
 ## Lingaro (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **73**
+- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **71**
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **75**
 
 ## MaxiSend (3)
@@ -465,11 +459,12 @@ Haszno Score: **75**/100
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Mexico · **75** · 🆕
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Mexico · **75** · 🆕
 
-## Smile Train (1)
+## Smile Train (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **70** · 🆕
+- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73** · 🆕
+- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73** · 🆕
 
 ## Softtek (4)
 
@@ -565,9 +560,9 @@ Haszno Score: **65**/100
 
 ## Virtual Construction Assistants (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **73**
+- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **68**
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **68**
 
 ## Volga Partners (1)

@@ -1,17 +1,16 @@
 # Argentina – Argentína
 
-64 open jobs · 48 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+63 open jobs · 47 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **73** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **75** · 🆕
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
 - [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Codekeeper – Argentina · **77** · 🆕
 - [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Cashea – Argentina · **70** · 🆕
-- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Veolia – Argentina · **77** · 🆕
-- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Relm Insurance – Argentina · **70** · 🆕
 
 ## Allata (1)
 
@@ -179,17 +178,11 @@ Haszno Score: **64**/100
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
 
-## Quality Ai (1)
-
-Haszno Score: **68**/100
-
-- [Cyber Security Automation Test Engineer (Buenos Aires, AR, C1057AAE)](https://haszno.com/hu/allasok/kulso/517117) – Argentina · **68**
-
 ## R/GA (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **78**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **73**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
 
 ## R/GA Careers Page (1)
@@ -208,7 +201,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **70** · 🆕
+- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **70**
 
 ## Sezzle (1)
 
@@ -245,9 +238,9 @@ Haszno Score: **80**/100
 
 ## Stefanini (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **75** · 🆕
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77** · 🆕
 
 ## Superside (1)
 
@@ -257,9 +250,9 @@ Haszno Score: **81**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75**
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **70**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
@@ -281,17 +274,11 @@ Haszno Score: **70**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70**
 
-## Transvolando SL (1)
-
-Haszno Score: **65**/100
-
-- [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **65**
-
 ## Veolia (1)
 
 Haszno Score: **77**/100
 
-- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Argentina · **77** · 🆕
+- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Argentina · **77**
 
 ## Viasano Salud (1)
 
@@ -310,6 +297,12 @@ Haszno Score: **78**/100
 Haszno Score: **56**/100
 
 - [Ads Quality Rater - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/79671) – Argentina · remote · **56**
+
+## WRS Health (1)
+
+Haszno Score: **73**/100
+
+- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **73** · 🆕
 
 ## Youtooz (1)
 

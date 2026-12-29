@@ -1,8 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-74 open jobs · 51 companies · Haszno Score 77/100
+72 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Futar Hr Kft. – Székesfehérvár · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -24,9 +28,9 @@ Haszno Score: **73**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **73**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
 
 ## ASSA ABLOY Group (2)
 
@@ -85,11 +89,17 @@ Haszno Score: **71**/100
 
 - [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **71**
 
+## Futar Hr Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Székesfehérvár · **81** · 🆕
+
 ## Garzon Butor Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **75**
+- [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **70**
 
 ## Grundfos Pumps (1)
 
@@ -111,13 +121,6 @@ Haszno Score: **72**/100
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **67**
-
-## Howmet Kofem Kft. Shared Services (2)
-
-Haszno Score: **72**/100
-
-- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **72**
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **72**
 
 ## Hydro Extrusion Hungary Kft. (1)
 
@@ -145,9 +148,9 @@ Haszno Score: **83**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **72**
+- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **67**
 
 ## Ki Takarit Kft. (1)
 
@@ -157,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Kyndryl (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **68**
+- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **71**
 
 ## Lidl (1)
 
@@ -194,9 +197,9 @@ Haszno Score: **85**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **80**
+- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **75**
 
 ## Norsk Hydro (4)
 
@@ -222,11 +225,11 @@ Haszno Score: **85**/100
 
 ## Pannonjob Kft. (8)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
-- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **83**
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **88**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **88**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
@@ -241,10 +244,10 @@ Haszno Score: **73**/100
 
 ## Profession Services (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
-- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
+- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **67**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -257,12 +260,6 @@ Haszno Score: **86**/100
 Haszno Score: **78**/100
 
 - [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **78**
-
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **78**
 
 ## Smart Grid Solutions Kft. (1)
 
@@ -322,9 +319,9 @@ Haszno Score: **73**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **78**
+- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
 
 ## Wk Hu Kft. (2)
 

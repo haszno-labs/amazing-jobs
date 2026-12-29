@@ -144,9 +144,9 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Priemyselný/á geodet/-ka](https://haszno.com/hu/allasok/kulso/544187) – Piešťany · **67**
+- [Priemyselný/á geodet/-ka](https://haszno.com/hu/allasok/kulso/544187) – Piešťany · **62**
 - [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **67**
 - [Špecialista/špecialistka CNC obrábania – programovanie a obsluha strojov](https://haszno.com/hu/allasok/kulso/543316) – Piešťany · **69**
 

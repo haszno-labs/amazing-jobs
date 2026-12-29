@@ -1,10 +1,10 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 24 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+36 open jobs · 24 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – Codekeeper – South Africa · **77** · 🆕
 - [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – Codekeeper – South Africa · **77** · 🆕
@@ -14,10 +14,6 @@
 - [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – Bateman Collective – South Africa · **70** · 🆕
 - [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – World Fuel Services – South Africa · **75** · 🆕
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – ReWorks Solutions – South Africa · **75** · 🆕
-- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – Veolia – South Africa · **77** · 🆕
-- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – 2U – South Africa · **73** · 🆕
-- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – Mediboost – South Africa · **70** · 🆕
-- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – Exclusively Remote – South Africa · **73** · 🆕
 
 ## 1Nebula (1)
 
@@ -29,7 +25,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **73** · 🆕
+- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **73**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -63,7 +59,7 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73**
-- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73** · 🆕
+- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73**
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**
 
 ## Flight Centre Travel Group (1)
@@ -100,7 +96,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70** · 🆕
+- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70**
 
 ## Mindrift (4)
 
@@ -166,7 +162,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **77** · 🆕
+- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **77**
 
 ## World Fuel Services (2)
 

@@ -6,9 +6,9 @@
 
 ## FYUL (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **80**
+- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **75**
 
 ## Productive Playhouse (1)
 

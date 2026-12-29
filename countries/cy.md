@@ -38,9 +38,9 @@ Haszno Score: **65**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Non-Executive Director (Cyprus)](https://haszno.com/hu/allasok/kulso/737175) – Cyprus · remote · **80**
+- [Non-Executive Director (Cyprus)](https://haszno.com/hu/allasok/kulso/737175) – Cyprus · remote · **82**
 
 ## SATUR TRAVEL a.s. (5)
 

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **65**/100
 
 ## AutoLeap (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **70**
+- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **65**
 
 ## B2B Realty (3)
 
@@ -125,9 +125,3 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **65**
-
-## Zikra Infotech LLC (1)
-
-Haszno Score: **73**/100
-
-- [Paid Marketing Specialist](https://haszno.com/hu/allasok/kulso/517134) – Pakistan · **73**

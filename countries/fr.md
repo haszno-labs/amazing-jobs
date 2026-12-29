@@ -1,11 +1,14 @@
 # France – Franciaország
 
-713 open jobs · 89 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+714 open jobs · 89 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – niederwieser – France · **75** · 🆕
+- [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – Tusclasesparticulares – France · **77** · 🆕
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – LegalPlace – France · **70** · 🆕
 - [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – Intetics – France · **75** · 🆕
 - [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **74** · 🆕
@@ -202,9 +205,9 @@ Haszno Score: **69**/100
 
 ## DSM (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **70**
+- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **65**
 
 ## Dust (9)
 
@@ -246,12 +249,12 @@ Haszno Score: **68**/100
 
 ## Filigran (5)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78** · 🆕
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
-- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **76**
-- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **76**
+- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
+- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **75**
 
 ## Fusion Consulting (1)
@@ -586,12 +589,6 @@ Haszno Score: **62**/100
 
 - [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **62**
 
-## Max Piccinini (1)
-
-Haszno Score: **65**/100
-
-- [Coach Implémentation - H/F](https://haszno.com/hu/allasok/kulso/517239) – France · **65**
-
 ## Medisup Group (1)
 
 Haszno Score: **71**/100
@@ -649,6 +646,12 @@ Haszno Score: **85**/100
 - [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **87**
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **84**
 
+## niederwieser (1)
+
+Haszno Score: **75**/100
+
+- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – France · **75** · 🆕
+
 ## NVIDIA (2)
 
 Haszno Score: **70**/100
@@ -661,12 +664,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **70**
-
-## Orange Business (1)
-
-Haszno Score: **65**/100
-
-- [Responsable Achats F/H](https://haszno.com/hu/allasok/kulso/517188) – France · **65**
 
 ## Orange S.A. France (254)
 
@@ -1031,10 +1028,11 @@ Haszno Score: **78**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **78**
 
-## Samsara (3)
+## Samsara (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77**
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
@@ -1053,10 +1051,10 @@ Haszno Score: **73**/100
 
 ## Semperis (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **70**
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **78**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **72**
 
 ## Septeo (1)
 
@@ -1107,10 +1105,10 @@ Haszno Score: **76**/100
 
 ## Speechify (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **68**
-- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **68**
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **70**
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **70**
 
 ## SproClub (1)
 
@@ -1138,6 +1136,12 @@ Haszno Score: **73**/100
 
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **73**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **73**
+
+## Tusclasesparticulares (1)
+
+Haszno Score: **77**/100
+
+- [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – France · **77** · 🆕
 
 ## Waat (1)
 

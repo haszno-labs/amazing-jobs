@@ -3611,7 +3611,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84** · 🆕
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84**
 - [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **84**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **64**

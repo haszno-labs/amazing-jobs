@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-90 open jobs · 64 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+88 open jobs · 62 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,15 +66,9 @@ Haszno Score: **79**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **84**
-
-## British International School (1)
-
-Haszno Score: **65**/100
-
-- [Mathematics Teacher](https://haszno.com/hu/allasok/kulso/499364) – Alapitvany · **65**
+- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **79**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -221,9 +215,9 @@ Haszno Score: **78**/100
 
 ## International Testing Agency Sportfioktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **78**
+- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **73**
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
@@ -249,12 +243,6 @@ Haszno Score: **73**/100
 Haszno Score: **85**/100
 
 - [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **85**
-
-## Krka Magyarország Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
 ## Kucko (2)
 
@@ -283,9 +271,9 @@ Haszno Score: **64**/100
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **78**
+- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **73**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Kollegium (1)
 

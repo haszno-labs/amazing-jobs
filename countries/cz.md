@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,625 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2853,9 +2853,9 @@ Haszno Score: **67**/100
 
 ## BigHub s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Data Engineer / Data Engineering Lead](https://haszno.com/hu/allasok/kulso/544642) – Czechia · remote · **73**
+- [Senior Data Engineer / Data Engineering Lead](https://haszno.com/hu/allasok/kulso/544642) – Czechia · remote · **68**
 - [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/544133) – Praha · **77**
 
 ## Bílek Filtry s.r.o. (1)
@@ -7606,12 +7606,11 @@ Haszno Score: **55**/100
 
 - [Pracovník/pracovnice v zemědělství, traktorista/traktoristka](https://haszno.com/hu/allasok/kulso/564964) – Kunčice pod Ondřejníkem · **55**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
 - [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **83**
-- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/517186) – Czechia · **73**
 
 ## EVEREST GULMI s.r.o. (1)
 
@@ -7769,9 +7768,9 @@ Haszno Score: **75**/100
 
 ## Factorio Solutions (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Servisní technik pro autonomní mobilní roboty (AGV/AMR)](https://haszno.com/hu/allasok/kulso/545513) – Praha · **57**
+- [Servisní technik pro autonomní mobilní roboty (AGV/AMR)](https://haszno.com/hu/allasok/kulso/545513) – Praha · **52**
 
 ## FAIR COMPANY s.r.o. (1)
 
@@ -9950,9 +9949,9 @@ Haszno Score: **80**/100
 - [Obchodník/ice ve stavebnictví na HPP, náb. příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546889) – Jihlava, Okres Jihlava · **74**
 - [️ Strojní zámečník/ice \| 2 směny \| 13. mzda \| možnost ubytování](https://haszno.com/hu/allasok/kulso/546888) – Jihlava · **70**
 - [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **72**
-- [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **77**
-- [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **77**
-- [Technik chladících okruhů / Pájení](https://haszno.com/hu/allasok/kulso/546708) – Hostomice, Okres Příbram · **75**
+- [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **72**
+- [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **72**
+- [Technik chladících okruhů / Pájení](https://haszno.com/hu/allasok/kulso/546708) – Hostomice, Okres Příbram · **70**
 - [Soustružník \| 1 směna \| Brno - Královo pole \| mzda 46 240 Kč](https://haszno.com/hu/allasok/kulso/546705) – Brno · **75**
 - [Automechanik/čka, autoelektrikář/ka \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546704) – Brno, Okres Zlín · **70**
 - [Obchodní zástupce \| fixní mzda 45 000 Kč + provize](https://haszno.com/hu/allasok/kulso/546703) – Brno · **77**

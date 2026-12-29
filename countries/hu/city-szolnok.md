@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-28 open jobs · 21 companies · Haszno Score 79/100
+29 open jobs · 21 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **84**/100
 
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
-
-## Aranyablak Kft. (1)
-
-Haszno Score: **76**/100
-
-- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
 
 ## B+N Referencia Zrt. (1)
 
@@ -41,10 +35,11 @@ Haszno Score: **75**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **75**
 
-## Humán Centrum Kft. (1)
+## Humán Centrum Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
+- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/771808) – Szolnok · **88**
 - [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Szolnok · **86**
 
 ## Kaiser Food Kft. (1)
@@ -73,9 +68,9 @@ Haszno Score: **72**/100
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **75**
+- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **70**
 
 ## Magyar Vagon Vasuti Kft. (4)
 
@@ -85,6 +80,12 @@ Haszno Score: **81**/100
 - [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **83**
 - [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **83**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
+
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
+
+Haszno Score: **92**/100
+
+- [Biztosítóberendezési lakatos](https://haszno.com/hu/allasok/kulso/771848) – Szolnok · **92**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

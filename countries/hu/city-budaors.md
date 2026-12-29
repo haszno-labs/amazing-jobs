@@ -1,19 +1,20 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 32 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Adok Kft. – Budaörs · **78** · 🆕
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Veolia Energia Magyarország Zrt. – Budaörs · **86** · 🆕
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Veolia – Budaörs · **93** · 🆕
 
-## Adecco Kft. (1)
+## Adok Kft. (1)
 
 Haszno Score: **78**/100
 
-- [HR Service Advisor](https://haszno.com/hu/allasok/kulso/507784) – Budaörs · **78**
+- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Budaörs · **78** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -65,10 +66,10 @@ Haszno Score: **77**/100
 
 ## Kfc (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **72**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **72**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **67**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **67**
 
 ## Kontron Hungary (1)
 
@@ -78,9 +79,9 @@ Haszno Score: **72**/100
 
 ## Lagermax Autotranszport Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **78**
+- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **73**
 
 ## Lagermax Hungaria Kft. (1)
 
@@ -88,19 +89,11 @@ Haszno Score: **75**/100
 
 - [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **75**
 
-## Mads Marton Aron Iskolaszövetkezet (2)
+## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **85**
-- [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **78**
-
-## Magnaindustrial Építő és Szereloipari Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -162,12 +155,6 @@ Haszno Score: **88**/100
 
 - [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **88**
 
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **78**
-
 ## Tchibo Budapest Kft. (1)
 
 Haszno Score: **78**/100
@@ -176,11 +163,11 @@ Haszno Score: **78**/100
 
 ## Tesco Global Zrt. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **78**
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **81**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **81**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **76**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **76**
 
 ## Tesco Magyarország (2)
 
@@ -213,8 +200,8 @@ Haszno Score: **90**/100
 
 ## Veolia Energia Magyarország Zrt. (3)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **86** · 🆕
 - [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **84**
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **84**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**

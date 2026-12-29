@@ -1,16 +1,17 @@
 # Singapore – Szingapúr
 
-81 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+83 open jobs · 55 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Echodyne – Singapore · remote · **71** · 🆕
 - [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – SAP – Singapore · **68** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Binance – Singapore · remote · **82** · 🆕
 - [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
 - [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Filigran – Singapore · remote · **80** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
-- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -23,6 +24,12 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
+
+## Binance (1)
+
+Haszno Score: **82**/100
+
+- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82** · 🆕
 
 ## BJAK (7)
 
@@ -88,6 +95,12 @@ Haszno Score: **76**/100
 
 - [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Singapore · remote · **76**
 
+## Echodyne (1)
+
+Haszno Score: **71**/100
+
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **71** · 🆕
+
 ## Elliott Moss Consulting (1)
 
 Haszno Score: **60**/100
@@ -122,10 +135,10 @@ Haszno Score: **74**/100
 
 ## GitLab (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83**
-- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **78**
+- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **76**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **76**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **74**
 
@@ -174,9 +187,9 @@ Haszno Score: **65**/100
 
 ## Michael Page (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **66**
+- [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **61**
 
 ## Microsoft (1)
 
@@ -307,7 +320,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82** · 🆕
+- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82**
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
 
 ## TikTok (4)

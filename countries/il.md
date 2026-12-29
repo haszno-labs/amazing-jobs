@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 72/100
+15 open jobs · 11 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,9 +27,9 @@ Haszno Score: **73**/100
 
 ## LightForce (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **70**
+- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **65**
 
 ## Nebius (1)
 
@@ -51,15 +51,15 @@ Haszno Score: **70**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **80**
+- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **75**
 
 ## Sweetcarolinatravels (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **75**
+- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **70**
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **70**
 
 ## team.blue (1)

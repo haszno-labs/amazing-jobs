@@ -1,8 +1,13 @@
 # Békéscsaba · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 76/100
+22 open jobs · 15 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **85** · 🆕
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Mbh Bank Nyrt. – Békéscsaba · **88** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -18,9 +23,9 @@ Haszno Score: **69**/100
 
 ## Hirschmann Car Communication Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **78**
 
 ## Hovany Csoport (2)
 
@@ -47,24 +52,27 @@ Haszno Score: **78**/100
 
 - [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **78**
 
-## Mbh Bank Nyrt. (3)
+## Mbh Bank Nyrt. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Békéscsaba · **88** · 🆕
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **81**
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **74**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **74**
 
-## Mind-Diák Iskolaszövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
+- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84**
 
-## Mlr Studio Tervezo és Lebonyolito Kft. (1)
+## Mlr Studio Tervezo és Lebonyolito Kft. (2)
 
 Haszno Score: **81**/100
 
+- [Generál/építész tervező munkatárs](https://haszno.com/hu/allasok/kulso/769797) – Békéscsaba · **81**
 - [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81**
 
 ## Mvm Demasz Aramhalozati Kft. (1)

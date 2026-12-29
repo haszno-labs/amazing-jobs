@@ -1,16 +1,14 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,498 open jobs · 966 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+2,498 open jobs · 966 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1531,7 +1529,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73**
 
 ## DaneTax, s.r.o. (1)
 
@@ -3193,10 +3191,10 @@ Haszno Score: **77**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **78**
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **78**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **73**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **73**
 
 ## Kanadevia Inova Slovensko s.r.o. (15)
 
@@ -3433,7 +3431,7 @@ Haszno Score: **75**/100
 
 - [Specialist for Marketing &amp; Trade](https://haszno.com/hu/allasok/kulso/554769) – Bratislava · **75**
 
-## Kpmg (4)
+## KPMG (4)
 
 Haszno Score: **76**/100
 
@@ -3513,7 +3511,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **76**
 
 ## Legendhotels Slovakia, s.r.o. (3)
@@ -3666,10 +3664,10 @@ Haszno Score: **71**/100
 
 - [Junior projektant/-ka -mosty/cesty](https://haszno.com/hu/allasok/kulso/544418) – Bratislava · **71**
 - [Produktový/á manažér/ka](https://haszno.com/hu/allasok/kulso/544404) – Bratislava · **66**
-- [Senior interný právnik/právnička](https://haszno.com/hu/allasok/kulso/544398) – Bratislava · **71**
+- [Senior interný právnik/právnička](https://haszno.com/hu/allasok/kulso/544398) – Bratislava · **66**
 - [Manažér/ka kľúčových zákazníkov](https://haszno.com/hu/allasok/kulso/544190) – Bratislava · **62**
 - [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/544188) – Bratislava · **62**
-- [Junior Projektant / Projektantka – nosné konštrukcie a statika](https://haszno.com/hu/allasok/kulso/544184) – Bratislava · **67**
+- [Junior Projektant / Projektantka – nosné konštrukcie a statika](https://haszno.com/hu/allasok/kulso/544184) – Bratislava · **62**
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **71**
 - [Stavbyvedúci / Stavbyvedúca](https://haszno.com/hu/allasok/kulso/543930) – Bratislava · **73**
 - [Vedúci/a stavebnej divízie - železobetónové stavby](https://haszno.com/hu/allasok/kulso/543929) – Bratislava · **73**

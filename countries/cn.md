@@ -1,11 +1,12 @@
 # China – Kína
 
-92 open jobs · 52 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+93 open jobs · 53 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
@@ -101,6 +102,12 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **77** · 🆕
+
+## Bracco (1)
+
+Haszno Score: **60**/100
+
+- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – China · **60** · 🆕
 
 ## Canonical (1)
 

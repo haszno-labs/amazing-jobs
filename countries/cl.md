@@ -37,9 +37,9 @@ Haszno Score: **61**/100
 
 ## GEA Internacional (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **77**
+- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **75**
 
 ## Imagemaker (3)
 

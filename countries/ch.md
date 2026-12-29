@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+243 open jobs · 34 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -344,9 +344,9 @@ Haszno Score: **73**/100
 
 ## Speechify (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **68**
+- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **70**
 
 ## TEAM PARTNERS (1)
 
@@ -359,12 +359,6 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **71**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **81**/100
-
-- [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **81**
 
 ## TT Transport AG (1)
 

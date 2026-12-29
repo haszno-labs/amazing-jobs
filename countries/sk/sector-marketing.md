@@ -1174,7 +1174,7 @@ Haszno Score: **70**/100
 
 ## INDEX NOSLUŠ s.r.o. (27)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – Prešov · **84**
 - [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – Prešov · **86**
@@ -1193,8 +1193,8 @@ Haszno Score: **80**/100
 - [Príležitosť pre CNC špecialistu (m/ž) v Kechneci\: Výborná mzda + doprava zdarma](https://haszno.com/hu/allasok/kulso/578307) – Kechnec, Košice · **82**
 - [Poď pracovať ako operátor/ka v automotive v Nitre\: Práca bez víkendov so stabilným príjmom!](https://haszno.com/hu/allasok/kulso/578306) – Nitra - Dolné Krškany, Nitra · **82**
 - [Systémový inžinier audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/576666) – Bratislava · **79**
-- [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **79**
-- [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **75**
+- [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **74**
+- [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **70**
 - [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – Záborské · **79**
 - [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **79**
 - [Práca v stabilnej spoločnosti v Hlohovci na 12-hodinové zmeny, prax nie je potrebná.](https://haszno.com/hu/allasok/kulso/574994) – Hlohovec · **75**
@@ -1213,9 +1213,9 @@ Haszno Score: **74**/100
 
 ## INFUSE (1)
 
-Haszno Score: **31**/100
+Haszno Score: **29**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **31**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **29**
 
 ## Inšpektorát práce Banská Bystrica (1)
 
@@ -1594,10 +1594,10 @@ Haszno Score: **65**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Koordinátorka / koordinátor marketingových aktivít a eventov](https://haszno.com/hu/allasok/kulso/584238) – Bratislavský kraj · **76**
-- [Senior interný právnik/právnička](https://haszno.com/hu/allasok/kulso/544398) – Bratislava · **71**
+- [Senior interný právnik/právnička](https://haszno.com/hu/allasok/kulso/544398) – Bratislava · **66**
 - [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **71**
 - [Prípravár/prípravárka](https://haszno.com/hu/allasok/kulso/543524) – Bratislava · **71**
 
@@ -3023,9 +3023,9 @@ Haszno Score: **66**/100
 
 ## TV JOJ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [DATA ANALYST \| Objavujte príbehy ukryté v dátach JOJ GROUP](https://haszno.com/hu/allasok/kulso/640297) – Bratislava Metropolitan Area · **69**
+- [DATA ANALYST \| Objavujte príbehy ukryté v dátach JOJ GROUP](https://haszno.com/hu/allasok/kulso/640297) – Bratislava Metropolitan Area · **64**
 
 ## TWF Consulting, s.r.o. (2)
 

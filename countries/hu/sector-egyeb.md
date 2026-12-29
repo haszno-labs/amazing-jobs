@@ -1,14 +1,18 @@
 # Other – Egyéb · Hungary – Magyarország
 
-177 open jobs · 107 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+184 open jobs · 111 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Everbridge – Hungary · remote · **87** · 🆕
+- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Decathlon – Pécs · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -29,12 +33,11 @@ Haszno Score: **58**/100
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
 
-## Adecco Kft. (2)
+## Adecco Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **77**
-- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **78**
 
 ## Agromilk Co. ltd. (1)
 
@@ -152,6 +155,12 @@ Haszno Score: **74**/100
 
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **74**
 
+## Centre technique Municipal (1)
+
+Haszno Score: **65**/100
+
+- [Agent d'entretien d'équipements sportifs - CDD (H/F)](https://haszno.com/hu/allasok/kulso/771819) – Vác · **65**
+
 ## Commsignia (1)
 
 Haszno Score: **67**/100
@@ -182,12 +191,13 @@ Haszno Score: **76**/100
 
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debrecen Metropolitan Area · **76** · 🆕
 
-## Decathlon (2)
+## Decathlon (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **75**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **75**
+- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77** · 🆕
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Deutsche Telekom (1)
 
@@ -246,6 +256,14 @@ Haszno Score: **77**/100
 Haszno Score: **52**/100
 
 - [Obsluha dřevoobráběcích strojů](https://haszno.com/hu/allasok/kulso/564674) – Buk · **52**
+
+## education (3)
+
+Haszno Score: **68**/100
+
+- [Directeurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771853) – Vác · **70**
+- [Animateurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771850) – Vác · **72**
+- [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **62**
 
 ## Egis Pharmaceuticals PLC (2)
 
@@ -491,6 +509,12 @@ Haszno Score: **78**/100
 
 - [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monor · **78**
 
+## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (1)
+
+Haszno Score: **73**/100
+
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73** · 🆕
+
 ## MŰISZ Iskolaszövetkezet (2)
 
 Haszno Score: **89**/100
@@ -560,6 +584,13 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
+
+## Puppetworks Budapest Produkcios Kft. (2)
+
+Haszno Score: **75**/100
+
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75** · 🆕
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75** · 🆕
 
 ## Rail clinic s.r.o. (1)
 

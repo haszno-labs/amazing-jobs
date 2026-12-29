@@ -1,14 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-484 open jobs · 249 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+484 open jobs · 249 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
 - [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – NATEK – Kosice · remote · **78** · 🆕
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 
 ## 1.day s.r.o. (6)
 
@@ -383,7 +382,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **73**/100
 
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73**
 
 ## De Jong Slovakia, s. r. o. (1)
 

@@ -31,9 +31,9 @@ Haszno Score: **70**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **83**
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **78**
 
 ## Kaposvári Tankerületi Központ (2)
 

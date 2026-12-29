@@ -1,13 +1,13 @@
 # Belgium
 
-250 open jobs · 40 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+250 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Altia – Belgium · **73** · 🆕
 - [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Welo Global – Belgium, Morocco · **80** · 🆕
-- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Veolia – Belgium · **77** · 🆕
 
 ## AB InBev (12)
 
@@ -34,11 +34,12 @@ Haszno Score: **69**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 
-## Altia (3)
+## Altia (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **73**
+- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73** · 🆕
+- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **68**
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **68**
 
@@ -168,9 +169,9 @@ Haszno Score: **72**/100
 
 ## imec (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **73**
+- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **68**
 
 ## Jan De Nul Group (12)
 
@@ -306,12 +307,6 @@ Haszno Score: **71**/100
 - [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74**
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
-
-## SEIDOR (1)
-
-Haszno Score: **70**/100
-
-- [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
 
 ## Skillbourg (43)
 
@@ -450,7 +445,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **77** · 🆕
+- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **77**
 
 ## Welo Global (2)
 

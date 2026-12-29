@@ -794,9 +794,9 @@ Haszno Score: **69**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **78**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **73**
 
 ## Kanadevia Inova Slovensko s.r.o. (4)
 

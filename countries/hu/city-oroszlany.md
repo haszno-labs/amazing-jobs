@@ -1,8 +1,12 @@
 # Oroszlány · Hungary – Magyarország
 
-16 open jobs · 5 companies · Haszno Score 89/100
+17 open jobs · 6 companies · Haszno Score 88/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Humán Navigátor Kft. – Oroszlány · **83** · 🆕
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **68**
+
+## Humán Navigátor Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Oroszlány · **83** · 🆕
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

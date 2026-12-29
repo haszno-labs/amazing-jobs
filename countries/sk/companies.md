@@ -5406,7 +5406,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73**
 
 ## DAMANY s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Érd · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 76/100
+17 open jobs · 12 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **65**/100
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **78**
+- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **73**
 
 ## Érdi Tankerületi Központ (3)
 
@@ -32,15 +32,15 @@ Haszno Score: **78**/100
 
 ## Gasztvital Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **73**
+- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **78**
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
+- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **67**
 
 ## Koncz Medikids Kft. (1)
 
@@ -61,12 +61,6 @@ Haszno Score: **82**/100
 Haszno Score: **85**/100
 
 - [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **85**
-
-## Modern Alomhazak Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Érd · **69**
 
 ## Prohuman Zrt. (1)
 

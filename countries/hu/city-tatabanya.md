@@ -48,9 +48,9 @@ Haszno Score: **73**/100
 
 ## Lipoti Sutoipari Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
 ## Medicare Zrt. (1)
 

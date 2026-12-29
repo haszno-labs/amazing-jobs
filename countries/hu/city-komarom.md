@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-16 open jobs · 8 companies · Haszno Score 81/100
+15 open jobs · 8 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,22 +10,21 @@ Haszno Score: **83**/100
 
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 
-## Cloud Network Technology Kft. (6)
+## Cloud Network Technology Kft. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **83**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **78**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **78**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **74**
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **72**
 
 ## Mav Palyamukodtetesi Zrt. (2)
 

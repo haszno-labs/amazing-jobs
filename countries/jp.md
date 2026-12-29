@@ -1,11 +1,12 @@
 # Japan – Japán
 
-48 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Binance – Japan · remote · **80** · 🆕
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Keywords Studios Plc – Japan · **85** · 🆕
@@ -13,7 +14,6 @@
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Keywords Studios Plc – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
-- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Grafana Labs – Japan · remote · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -122,7 +122,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **80** · 🆕
+- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **80**
 
 ## Hyred (1)
 
@@ -136,10 +136,11 @@ Haszno Score: **68**/100
 
 - [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
-## Keywords Studios Plc (5)
+## Keywords Studios Plc (6)
 
 Haszno Score: **85**/100
 
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85** · 🆕
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85** · 🆕
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85** · 🆕

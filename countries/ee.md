@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,053 open jobs · 353 companies · Haszno Score 56/100
+1,052 open jobs · 352 companies · Haszno Score 56/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -830,12 +830,6 @@ Haszno Score: **54**/100
 Haszno Score: **54**/100
 
 - [Backend Software Engineer (Go / Python / Linux) — Estonia](https://haszno.com/hu/allasok/kulso/592074) – Estonia · remote · **54**
-
-## Innovative Trials (1)
-
-Haszno Score: **65**/100
-
-- [Patient Navigator - 0.1 FTE\* Estonia (Russian Speaking)](https://haszno.com/hu/allasok/kulso/517224) – Estonia · **65**
 
 ## INTERCONNECT PRODUCT ASSEMBLY AS (1)
 

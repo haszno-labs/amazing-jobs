@@ -7,8 +7,8 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **75** · 🆕
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Fmmd Kft. – Budapest · **81** · 🆕
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapesti Gazdaságtudományi Egyetem – Budapest · **78** · 🆕
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Fmmd Kft. – Budapest · **83** · 🆕
+- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapesti Gazdasagtudomanyi Egyetem – Budapest · **81** · 🆕
 
 ## Accor (1)
 
@@ -55,11 +55,11 @@ Haszno Score: **83**/100
 
 - [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **83**
 
-## Budapesti Gazdaságtudományi Egyetem (1)
+## Budapesti Gazdasagtudomanyi Egyetem (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **78** · 🆕
+- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **81** · 🆕
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -120,9 +120,9 @@ Haszno Score: **70**/100
 
 ## Fmmd Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **81** · 🆕
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **83** · 🆕
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
@@ -182,9 +182,9 @@ Haszno Score: **75**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
+- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **80**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
@@ -213,9 +213,9 @@ Haszno Score: **81**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **73**
+- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **78**
 
 ## Securitas (5)
 

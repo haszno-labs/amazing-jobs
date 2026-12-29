@@ -1,6 +1,6 @@
 # Üllő · Hungary – Magyarország
 
-21 open jobs · 6 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+22 open jobs · 6 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,10 +29,11 @@ Haszno Score: **73**/100
 
 - [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **73**
 
-## Rossmann HU (4)
+## Rossmann HU (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Projektiroda vezető, Informatika](https://haszno.com/hu/allasok/kulso/771846) – Üllő · **84**
 - [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84**
 - [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **75**
@@ -47,7 +48,7 @@ Haszno Score: **83**/100
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85** · 🆕
 - [Projektiroda vezető](https://haszno.com/hu/allasok/kulso/760923) – Üllő · **85** · 🆕
 - [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **85**
-- [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **85**
+- [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **80**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **83**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **83**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**

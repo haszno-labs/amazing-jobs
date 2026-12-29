@@ -1,6 +1,6 @@
 # Bolivia – Bolívia
 
-11 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+11 open jobs · 4 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,6 +35,6 @@ Haszno Score: **75**/100
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **75**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **70**

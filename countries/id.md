@@ -1,14 +1,21 @@
 # Indonesia – Indonézia
 
-20 open jobs · 17 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+21 open jobs · 18 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **73** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **73** · 🆕
 - [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – NOUS AI, Inc. – Indonesia · **83** · 🆕
+
+## AccorHotel (1)
+
+Haszno Score: **70**/100
+
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – Indonesia · **70** · 🆕
 
 ## AXA Mandiri Financial Services (1)
 

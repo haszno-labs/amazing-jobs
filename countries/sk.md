@@ -1,21 +1,21 @@
 # Slovakia – Szlovákia
 
-10,490 open jobs · 3,611 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+10,490 open jobs · 3,611 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,258)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,233)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,498 | 5 |
+| [Bratislava](sk/city-bratislava.md) | 2,498 | 3 |
 | [Košice](sk/city-kosice.md) | 527 | 2 |
 | [Nitra](sk/city-nitra.md) | 367 |  |
 | [Trnava](sk/city-trnava.md) | 276 |  |
-| [Žilina](sk/city-zilina.md) | 261 | 1 |
+| [Žilina](sk/city-zilina.md) | 261 |  |
 | [Prešov](sk/city-presov.md) | 189 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 185 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
@@ -69,7 +69,7 @@
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 30 |  |
 | [Lučenec](sk/city-lucenec.md) | 30 |  |
 | [Skalica](sk/city-skalica.md) | 30 |  |
-| [Lozorno](sk/city-lozorno.md) | 29 | 1 |
+| [Lozorno](sk/city-lozorno.md) | 29 |  |
 | [Vysoké Tatry](sk/city-vysoke-tatry.md) | 29 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 27 |  |
 | [Veľký Meder](sk/city-velky-meder.md) | 27 |  |
@@ -113,16 +113,16 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 | 1 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,627 | 1 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,079 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,079 |  |
 | [Marketing](sk/sector-marketing.md) | 858 |  |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 725 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 547 |  |
 | [IT](sk/sector-it.md) | 534 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 484 | 3 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 484 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 468 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 289 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 242 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 144 | 1 |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 144 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 129 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 59 |  |
@@ -134,7 +134,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
@@ -143,7 +143,3 @@
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
-- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – OPmobility – Lozorno · remote · **84** · 🆕
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕

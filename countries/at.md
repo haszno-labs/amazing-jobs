@@ -72,14 +72,14 @@ Haszno Score: **72**/100
 
 ## BJAK (6)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **76**
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **69**
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **71**
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **69**
 
 ## Blackshark.ai (1)
 
@@ -212,9 +212,9 @@ Haszno Score: **74**/100
 
 ## hello again GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **81**
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **76**
 
 ## Helvetia Insurance Austria (1)
 

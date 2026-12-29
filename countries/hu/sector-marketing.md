@@ -1,11 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-169 open jobs · 109 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+171 open jobs · 110 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Hanza Team Kft. – Debrecen · **78** · 🆕
 
 ## ADAMA Ltd. (1)
@@ -276,9 +279,9 @@ Haszno Score: **75**/100
 
 ## Horvath (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **70**
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **65**
 
 ## Hungaropharma Zrt. (1)
 
@@ -364,9 +367,9 @@ Haszno Score: **78**/100
 
 ## Lipoti Sutoipari Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
 ## Longevity Property Group Limited (1)
 
@@ -394,9 +397,9 @@ Haszno Score: **78**/100
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makó · **70**
+- [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makó · **75**
 
 ## Malom Kft. (1)
 
@@ -477,13 +480,12 @@ Haszno Score: **78**/100
 
 - [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (5)
+## MŰISZ Iskolaszövetkezet (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **85**
-- [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – Budapest · **85**
-- [Diákmunka - Communications &amp; Brand Operations Intern](https://haszno.com/hu/allasok/kulso/515923) – Budapest · **78**
+- [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **80**
+- [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – Budapest · **80**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **81**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **83**
 
@@ -562,17 +564,19 @@ Haszno Score: **76**/100
 
 - [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **76**
 
-## Porsche Hungaria Kereskedelmi Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/316033) – Budapest · **70**
-
 ## Prosec Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/499361) – Budapest · **78**
+- [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/499361) – Budapest · **73**
+
+## Puppetworks Budapest Produkcios Kft. (3)
+
+Haszno Score: **75**/100
+
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75** · 🆕
+- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75** · 🆕
+- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75** · 🆕
 
 ## Radelit Kft. (1)
 
@@ -582,9 +586,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **88**
+- [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **83**
 - [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **86**
 
 ## Rich Mind Universe Kft. (1)
@@ -595,9 +599,9 @@ Haszno Score: **78**/100
 
 ## Richter Gedeon Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **88**
+- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **83**
 
 ## Roche (3)
 
@@ -621,9 +625,9 @@ Haszno Score: **78**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **80**
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **82**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
@@ -658,9 +662,9 @@ Haszno Score: **78**/100
 
 ## Tesco Global Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **81**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **76**
 
 ## Tessero (1)
 
@@ -685,6 +689,12 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **76**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **82**/100
+
+- [Marketing gyakornok (WHC024173)](https://haszno.com/hu/allasok/kulso/771849) – Budapest · **82**
 
 ## WHC Reloc (1)
 

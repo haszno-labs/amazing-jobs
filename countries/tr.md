@@ -1,11 +1,12 @@
 # Türkiye – Törökország
 
-21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+21 open jobs · 14 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Viatris – Turkey · **80** · 🆕
 - [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Sezzle – Turkey · **75** · 🆕
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Manay CPA Inc. – Turkey · **83** · 🆕
 - [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – SOTI – Turkey · **70** · 🆕
@@ -34,18 +35,17 @@ Haszno Score: **73**/100
 
 - [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **78**
-- [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/517282) – Turkey · **73**
 
 ## GE Vernova (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77**
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **72**
 
 ## Kake (1)
 
@@ -88,6 +88,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – Turkey · **70** · 🆕
+
+## Viatris (1)
+
+Haszno Score: **80**/100
+
+- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **80** · 🆕
 
 ## Welo Global (2)
 

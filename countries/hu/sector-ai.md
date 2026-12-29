@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-54 open jobs · 34 companies · Haszno Score 78/100
+53 open jobs · 33 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **86**/100
 
 ## Cast AI (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Senior Software Engineer \| Release Quality (AI-Native)](https://haszno.com/hu/allasok/kulso/603514) – Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine · **81**
+- [Senior Software Engineer \| Release Quality (AI-Native)](https://haszno.com/hu/allasok/kulso/603514) – Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine · **83**
 
 ## Cheppers Szolgáltató Zrt. (1)
 
@@ -54,7 +54,7 @@ Haszno Score: **86**/100
 
 - [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **86**
 
-## Deloitte AG (2)
+## Deloitte (2)
 
 Haszno Score: **74**/100
 
@@ -111,9 +111,9 @@ Haszno Score: **72**/100
 
 ## Idak Food Group AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **70**
+- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **65**
 
 ## Lifelancer (1)
 
@@ -185,12 +185,6 @@ Haszno Score: **85**/100
 Haszno Score: **79**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/44101) – Budapest, Budapest, Hungary · **79**
-
-## Snapsoft Informatikai és Szolgáltató Kft. (1)
-
-Haszno Score: **70**/100
-
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **70**
 
 ## Sogelink Group (1)
 

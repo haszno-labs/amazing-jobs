@@ -1,12 +1,8 @@
 # Ireland – Írország
 
-49 open jobs · 37 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+49 open jobs · 37 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Veolia – Ireland · **77** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **65**/100
 
 ## Action1 (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **73**
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **73**
 
 ## AlertMedia (1)
@@ -41,9 +37,9 @@ Haszno Score: **76**/100
 
 ## Astronomer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **76**
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **74**
 
 ## BJAK (2)
 
@@ -60,9 +56,9 @@ Haszno Score: **78**/100
 
 ## ClickUp (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80**
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **82**
 - [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **76**
 - [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **76**
 
@@ -137,12 +133,12 @@ Haszno Score: **65**/100
 
 ## Huntress (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Ireland · remote · **80**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **84**
-- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
-- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
+- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Ireland · remote · **78**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **82**
+- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **76**
+- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **76**
 
 ## OpenText (3)
 
@@ -184,9 +180,9 @@ Haszno Score: **64**/100
 
 ## Speechify (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **68**
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **70**
 
 ## The Clorox Company (1)
 
@@ -222,7 +218,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Ireland · **77** · 🆕
+- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Ireland · **77**
 
 ## Workday (1)
 

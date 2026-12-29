@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-104 open jobs · 51 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+105 open jobs · 51 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
 - [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Codekeeper – Colombia · **77** · 🆕
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Abbott – Colombia · **67** · 🆕
@@ -273,14 +274,15 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **75** · 🆕
 
-## Siigo (4)
+## Siigo (5)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **75**
-- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **75**
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **70**
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
+- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **77** · 🆕
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **77**
+- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **77**
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **72**
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **70**
 
 ## SnappyCX (1)
 
@@ -296,9 +298,9 @@ Haszno Score: **70**/100
 
 ## Stefanini (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **70**
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
 
 ## Sweetcarolinatravels (3)
 
@@ -340,9 +342,9 @@ Haszno Score: **65**/100
 
 ## The Ward Law Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75**
+- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **70**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **70**
 
 ## TripleTen (1)

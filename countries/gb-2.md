@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,607 open jobs · 1,079 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+4,613 open jobs · 1,078 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -289,13 +289,13 @@ Haszno Score: **73**/100
 
 ## Reed Talent Solutions (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Customer Journey Manager](https://haszno.com/hu/allasok/kulso/618761) – Bedford · **74**
 - [Recruitment/Onboarding Administrator - Sheffield (Hybrid)](https://haszno.com/hu/allasok/kulso/614060) – Sheffield · **76**
 - [Registration &amp; Event Support Executive](https://haszno.com/hu/allasok/kulso/610882) – London · **80**
 - [Customer Service Advisor](https://haszno.com/hu/allasok/kulso/557816) – Warrington · **74**
-- [Procurement Administrator](https://haszno.com/hu/allasok/kulso/557300) – Warrington · **78**
+- [Procurement Administrator](https://haszno.com/hu/allasok/kulso/557300) – Warrington · **73**
 
 ## Regal Brooke Limited (1)
 
@@ -670,7 +670,7 @@ Haszno Score: **74**/100
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77**
-- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77**
+- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **72**
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **72**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **72**
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **72**
@@ -997,10 +997,10 @@ Haszno Score: **73**/100
 
 ## Speechify (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **68**
-- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **68**
+- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **70**
+- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **70**
 
 ## Spencer Clarke Group (1)
 
@@ -1230,12 +1230,12 @@ Haszno Score: **70**/100
 
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75**
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75**
-- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75**
-- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75**
+- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **70**
+- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **70**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **70**
@@ -1282,12 +1282,12 @@ Haszno Score: **77**/100
 
 ## Tailscale (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80**
 - [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82**
-- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82**
-- [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80**
+- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **80**
+- [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **78**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **70**
 - [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **73**
 - [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/468239) – United Kingdom · remote · **71**
@@ -1482,16 +1482,16 @@ Haszno Score: **76**/100
 
 ## The Big Table (8)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Chef](https://haszno.com/hu/allasok/kulso/651003) – London · **78**
 - [Junior Sous Chef](https://haszno.com/hu/allasok/kulso/633270) – Inverness · **82**
-- [Kitchen Assistant](https://haszno.com/hu/allasok/kulso/618993) – Rochester · **80**
-- [Server](https://haszno.com/hu/allasok/kulso/618992) – Nottingham · **80**
+- [Kitchen Assistant](https://haszno.com/hu/allasok/kulso/618993) – Rochester · **75**
+- [Server](https://haszno.com/hu/allasok/kulso/618992) – Nottingham · **75**
 - [Supervisor](https://haszno.com/hu/allasok/kulso/618991) – Renfrew · **80**
 - [Chef](https://haszno.com/hu/allasok/kulso/618990) – Oxford · **80**
 - [Sous Chef](https://haszno.com/hu/allasok/kulso/613302) – Bath · **76**
-- [Restaurant Team Leader](https://haszno.com/hu/allasok/kulso/557294) – Oxford · **76**
+- [Restaurant Team Leader](https://haszno.com/hu/allasok/kulso/557294) – Oxford · **71**
 
 ## The Clancy Group (7)
 
@@ -1939,15 +1939,15 @@ Haszno Score: **69**/100
 
 ## Trident (7)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Financial Accountant – Real Estate](https://haszno.com/hu/allasok/kulso/612202) – London · **74**
-- [Portfolio Finance Manager – Real Estate](https://haszno.com/hu/allasok/kulso/612199) – London · **74**
-- [Residential Client Accountant](https://haszno.com/hu/allasok/kulso/612105) – London · **80**
-- [Senior Income Manager](https://haszno.com/hu/allasok/kulso/612100) – Central London · **76**
-- [Income Collection Officer](https://haszno.com/hu/allasok/kulso/612098) – London · **76**
-- [Income Manager](https://haszno.com/hu/allasok/kulso/612092) – London · **76**
-- [Credit Controller Social Housing (Contract)](https://haszno.com/hu/allasok/kulso/612089) – London · **80**
+- [Financial Accountant – Real Estate](https://haszno.com/hu/allasok/kulso/612202) – London · **69**
+- [Portfolio Finance Manager – Real Estate](https://haszno.com/hu/allasok/kulso/612199) – London · **69**
+- [Residential Client Accountant](https://haszno.com/hu/allasok/kulso/612105) – London · **75**
+- [Senior Income Manager](https://haszno.com/hu/allasok/kulso/612100) – Central London · **71**
+- [Income Collection Officer](https://haszno.com/hu/allasok/kulso/612098) – London · **71**
+- [Income Manager](https://haszno.com/hu/allasok/kulso/612092) – London · **71**
+- [Credit Controller Social Housing (Contract)](https://haszno.com/hu/allasok/kulso/612089) – London · **75**
 
 ## Trinity House Group (4)
 
@@ -2065,11 +2065,11 @@ Haszno Score: **71**/100
 
 ## Valsoft Corporation (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **73**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/470062) – UK Only · remote · **75**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **76**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **73**
 
 ## Vanden Recycling (1)
 
@@ -2092,9 +2092,9 @@ Haszno Score: **71**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – United Kingdom · **80**
+- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – United Kingdom · **75**
 
 ## Vendavo (1)
 
@@ -2559,9 +2559,9 @@ Haszno Score: **74**/100
 
 ## WSP Africa (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **70**
+- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **65**
 
 ## WTW (1)
 

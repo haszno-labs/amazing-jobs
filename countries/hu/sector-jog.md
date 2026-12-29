@@ -1,11 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 56 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+64 open jobs · 54 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Compliance Manager](https://haszno.com/hu/allasok/kulso/769740) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 
 ## Abacus Medicine Group (2)
@@ -58,6 +59,12 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **78**
+
+## Borsodi Sorgyar Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Compliance Manager](https://haszno.com/hu/allasok/kulso/769740) – Bocs · **83** · 🆕
 
 ## Bosch (2)
 
@@ -151,12 +158,6 @@ Haszno Score: **81**/100
 
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **81**
 
-## Howmet Kofem Kft. Shared Services (1)
-
-Haszno Score: **72**/100
-
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **72**
-
 ## HSP Group (1)
 
 Haszno Score: **81**/100
@@ -174,12 +175,6 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **69**
-
-## Kav Nonprofit Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **69**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
@@ -306,12 +301,6 @@ Haszno Score: **80**/100
 
 - [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **80**
 
-## Vbu Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Jogász (közbeszerzési terület)](https://haszno.com/hu/allasok/kulso/226405) – Budapest · **70**
-
 ## Veolia (1)
 
 Haszno Score: **93**/100
@@ -320,9 +309,9 @@ Haszno Score: **93**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **84**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**
 
 ## Vodafone (1)
 
