@@ -27,11 +27,11 @@ Haszno Score: **73**/100
 
 - [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **73**
 
-## databricks (1)
+## Databricks (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **78**
+- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80**
 
 ## Deloitte (1)
 
@@ -47,9 +47,9 @@ Haszno Score: **70**/100
 
 ## MASCOT® WORKWEAR (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Junior AI &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/671703) – Engesvang, Central Denmark Region, Denmark · **69**
+- [Junior AI &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/671703) – Engesvang, Central Denmark Region, Denmark · **67**
 
 ## MegaGroup Tradeholding B.V. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Tryg (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Ballerup, Capital Region of Denmark, Denmark · **69**
+- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Ballerup, Capital Region of Denmark, Denmark · **67**
 
 ## TSMG (1)
 

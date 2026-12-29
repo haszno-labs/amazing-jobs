@@ -12,9 +12,9 @@ Haszno Score: **65**/100
 
 ## ARRIVA (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Opravár motorových vozidiel - Autoelektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/566024) – Dolný Kubín · **76**
+- [Opravár motorových vozidiel - Autoelektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/566024) – Dolný Kubín · **73**
 
 ## AZ CAR, s.r.o. (1)
 
@@ -24,9 +24,9 @@ Haszno Score: **79**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – Dolný Kubín · **84**
+- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – Dolný Kubín · **82**
 
 ## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (5)
 
@@ -47,9 +47,9 @@ Haszno Score: **61**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **78**
+- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
 
 ## FONTANA, a.s. (2)
@@ -74,11 +74,11 @@ Haszno Score: **73**/100
 
 ## KOVOHUTY Dolný Kubín, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Práškový/-á metalurg/-ička](https://haszno.com/hu/allasok/kulso/566311) – Nábrežie Oravy, Mokraď, Dolný Kubín · **80**
-- [Prevádzkový/á zámočník/čka](https://haszno.com/hu/allasok/kulso/566300) – Kovohuty Dolný Kubín, Dolný Kubín · **82**
-- [Prevádzkový/-á elektrikár/-ka](https://haszno.com/hu/allasok/kulso/566296) – Dolný Kubín · **80**
+- [Práškový/-á metalurg/-ička](https://haszno.com/hu/allasok/kulso/566311) – Nábrežie Oravy, Mokraď, Dolný Kubín · **77**
+- [Prevádzkový/á zámočník/čka](https://haszno.com/hu/allasok/kulso/566300) – Kovohuty Dolný Kubín, Dolný Kubín · **79**
+- [Prevádzkový/-á elektrikár/-ka](https://haszno.com/hu/allasok/kulso/566296) – Dolný Kubín · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -121,9 +121,9 @@ Haszno Score: **81**/100
 
 ## SEZ DK a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **82**
+- [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **80**
 - [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **81**
 
 ## Štátny veterinárny a potravinový ústav (1)

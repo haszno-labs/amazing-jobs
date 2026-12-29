@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-128 open jobs · 82 companies · Haszno Score 73/100
+128 open jobs · 82 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,10 +31,10 @@ Haszno Score: **66**/100
 
 ## ATALIAN SK s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Vodár / Kúrenár / Inštalatér - Bratislava](https://haszno.com/hu/allasok/kulso/576817) – Einsteinova, Petržalka · **71**
-- [Upratovač - Bratislava](https://haszno.com/hu/allasok/kulso/565657) – Einsteinova, Petržalka · **72**
+- [Upratovač - Bratislava](https://haszno.com/hu/allasok/kulso/565657) – Einsteinova, Petržalka · **69**
 
 ## ATRON s.r.o. (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **66**/100
 
 ## Boataround.com, a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/566115) – Aupark Tower, Einsteinova, Petržalka · **81**
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/566115) – Aupark Tower, Einsteinova, Petržalka · **78**
 
 ## Bystrá škôlka s. r. o. (1)
 
@@ -160,9 +160,9 @@ Haszno Score: **73**/100
 
 ## EU Poultry s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Špecialista/Špecialistka pre dovoz a licencie (Import &amp; Licenses Špecialista/ka)](https://haszno.com/hu/allasok/kulso/608869) – Digital Park II, Einsteinova, Petržalka · **82**
+- [Špecialista/Špecialistka pre dovoz a licencie (Import &amp; Licenses Špecialista/ka)](https://haszno.com/hu/allasok/kulso/608869) – Digital Park II, Einsteinova, Petržalka · **80**
 - [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **75**
 - [Sales Manager / Obchodný manažér / Key Account Manager](https://haszno.com/hu/allasok/kulso/582033) – Digital Park II, Einsteinova, Petržalka · **77**
 
@@ -180,9 +180,9 @@ Haszno Score: **80**/100
 
 ## GQsystems, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **80**
+- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **77**
 
 ## GYNEKOLOGIA (1)
 
@@ -246,9 +246,9 @@ Haszno Score: **77**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **75**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **73**
 
 ## Kanal1 Group s. r. o. (1)
 
@@ -294,9 +294,9 @@ Haszno Score: **66**/100
 
 ## Mercedes-Benz Slovakia / Mercedes-Benz Financial Services Slovakia s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **81**
+- [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **79**
 
 ## Mercurius Pro, o. c. p., a. s. (4)
 
@@ -305,7 +305,7 @@ Haszno Score: **78**/100
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **78**
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **78**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **78**
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **78**
+- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
 
 ## Mestská časť Bratislava-Petržalka (8)
 
@@ -383,16 +383,16 @@ Haszno Score: **72**/100
 
 ## REHAU Industries s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **80**
-- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **84**
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **82**
 
 ## SALESIANER MIETTEX s. r. o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Údržbár/ka v modernej prevádzke](https://haszno.com/hu/allasok/kulso/608884) – Panónska cesta 3943, Petržalka · **78**
+- [Údržbár/ka v modernej prevádzke](https://haszno.com/hu/allasok/kulso/608884) – Panónska cesta 3943, Petržalka · **76**
 - [Hľadáme šikovného pracovníka na obsluhu práčok (m/ž)](https://haszno.com/hu/allasok/kulso/588295) – Panónska cesta, Petržalka · **71**
 - [Senior účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/581956) – Panónska cesta 3943, Petržalka · **73**
 - [Team Leader/ka v práčovni](https://haszno.com/hu/allasok/kulso/574531) – Panónska cesta, Petržalka · **76**
@@ -505,9 +505,9 @@ Haszno Score: **74**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **78**
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
 
 ## Veolia Energia Slovensko, a. s. (3)
 

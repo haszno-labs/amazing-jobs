@@ -12,14 +12,14 @@ Haszno Score: **75**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (6)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **52**
 - [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **61**
 - [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **61**
 - [Vedúci zmeny - oddelenie mäsa (m/ž)](https://haszno.com/hu/allasok/kulso/576762) – Ivanka pri Dunaji · **61**
 - [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/574785) – Ivanka pri Dunaji · **52**
-- [Senior Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/566313) – Ivanka pri Dunaji · **64**
+- [Senior Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/566313) – Ivanka pri Dunaji · **61**
 
 ## MIMI trans, s.r.o. (1)
 
@@ -71,10 +71,10 @@ Haszno Score: **81**/100
 
 ## Todos Panónska s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Autolakovník/prípravár (Ž/M) - nové karosárske a lakovnícke centrum Todos Ivanka pri Dunaji](https://haszno.com/hu/allasok/kulso/576328) – Ivanka pri Dunaji · **71**
-- [Rozširujeme tím o pozíciu skladník, predajca náhradných dielov a príslušenstva pre motorové vozidlá (M/Ž)](https://haszno.com/hu/allasok/kulso/566021) – Todos Ivanka - karosárske a lakovnícke centrum, Nádražná, Ivanka pri Dunaji · **74**
+- [Rozširujeme tím o pozíciu skladník, predajca náhradných dielov a príslušenstva pre motorové vozidlá (M/Ž)](https://haszno.com/hu/allasok/kulso/566021) – Todos Ivanka - karosárske a lakovnícke centrum, Nádražná, Ivanka pri Dunaji · **71**
 
 ## United Industries a.s. (1)
 

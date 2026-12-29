@@ -1,13 +1,8 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-35 open jobs · 19 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+35 open jobs · 19 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – JYSK – Zalaegerszeg · **82** · 🆕
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – POSTAAUTÓ DUNA ZRT. – Zalaegerszeg · **84** · 🆕
 
 ## Anton Paar (1)
 
@@ -79,7 +74,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – Zalaegerszeg · **82** · 🆕
+- [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – Zalaegerszeg · **82**
 
 ## Lidl (1)
 
@@ -97,7 +92,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **84**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84** · 🆕
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84**
 
 ## Praktiker (1)
 

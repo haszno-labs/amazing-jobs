@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-104 open jobs · 65 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,12 +61,6 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **68**
-
-## Australian Broadcasting Corporation (1)
-
-Haszno Score: **65**/100
-
-- [Android Engineer](https://haszno.com/hu/allasok/kulso/513189) – Australia · **65**
 
 ## Axon (1)
 
@@ -335,9 +329,9 @@ Haszno Score: **65**/100
 
 ## Shura (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **63**
 
 ## Socket (1)
 
@@ -353,9 +347,9 @@ Haszno Score: **70**/100
 
 ## Spill (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **70**
+- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **65**
 
 ## SS&amp;C Technologies (1)
 
@@ -365,17 +359,17 @@ Haszno Score: **68**/100
 
 ## St Trinity \| Liviti (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
+- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **66**
 - [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **66**
 
 ## StackAdapt (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **76**
-- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **71**
+- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **69**
 
 ## Syneos Health India Private Limited (2)
 

@@ -54,10 +54,10 @@ Haszno Score: **66**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **69**
-- [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
+- [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **69**
 
 ## DS-CAR s.r.o. (1)
 
@@ -142,9 +142,9 @@ Haszno Score: **74**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/545048) – Dunajská Streda · **76**
+- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/545048) – Dunajská Streda · **73**
 
 ## Lekárne Dr.Max (2)
 
@@ -167,9 +167,9 @@ Haszno Score: **77**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **88**
+- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **86**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/556705) – Dunajská Streda · **84**
 
 ## Manuvia, a. s. (1)
@@ -229,9 +229,9 @@ Haszno Score: **69**/100
 
 ## PERSONALITY, s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Senior účtovník / účtovníčka pre slovenskú obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/633660) – Dunajská Streda · **86**
+- [Senior účtovník / účtovníčka pre slovenskú obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/633660) – Dunajská Streda · **84**
 - [Chief Accoutant pre výrobno - obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/585073) – Dunajská Streda · **81**
 
 ## Primelex s.r.o. (1)
@@ -255,15 +255,15 @@ Haszno Score: **69**/100
 
 ## Schindler Dunajská Streda a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **76**
+- [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **73**
 
 ## SCHINDLER ESKALÁTORY, s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – Viedenska Cesta 1, Dunajská Streda · **84**
+- [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – Viedenska Cesta 1, Dunajská Streda · **82**
 - [Software Engineer- Sales f/m](https://haszno.com/hu/allasok/kulso/585701) – Dunajská Streda · **77**
 - [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **81**
 - [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **81**
@@ -284,12 +284,12 @@ Haszno Score: **72**/100
 
 ## Stavebniny DEK s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Špecialista/ka predaja - Dunajská Streda](https://haszno.com/hu/allasok/kulso/591969) – Kračanská cesta 1249, Dunajská Streda · **79**
-- [Špecialista/ka požičovne – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591968) – Kračanská cesta, Dunajská Streda · **79**
-- [Skladník/skladníčka – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591967) – Kračanská cesta 1249, Dunajská Streda · **77**
-- [Oblastný/á zástupca/zástupkyňa – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591960) – Kračanská cesta 42, Dunajská Streda · **79**
+- [Špecialista/ka predaja - Dunajská Streda](https://haszno.com/hu/allasok/kulso/591969) – Kračanská cesta 1249, Dunajská Streda · **75**
+- [Špecialista/ka požičovne – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591968) – Kračanská cesta, Dunajská Streda · **75**
+- [Skladník/skladníčka – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591967) – Kračanská cesta 1249, Dunajská Streda · **73**
+- [Oblastný/á zástupca/zástupkyňa – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591960) – Kračanská cesta 42, Dunajská Streda · **75**
 
 ## STOXH s.r.o. (1)
 

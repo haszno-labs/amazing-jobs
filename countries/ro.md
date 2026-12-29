@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,008 open jobs · 547 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+2,008 open jobs · 548 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Codekeeper – Romania · **77** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/763002) – HyPlus Technology GmbH – Romania · **83** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/763006) – HyPlus Technology GmbH – Romania · **83** · 🆕
 - [REFERENT COMERT EXTERIOR](https://haszno.com/hu/allasok/kulso/758111) – SC INFOMED FLUIDS SRL – București · **77** · 🆕
@@ -144,9 +145,9 @@ Haszno Score: **65**/100
 
 ## AGRICOVER DISTRIBUTION (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [REPREZENTANT TEHNIC ZONAL BANAT](https://haszno.com/hu/allasok/kulso/611266) – Arad · **59**
+- [REPREZENTANT TEHNIC ZONAL BANAT](https://haszno.com/hu/allasok/kulso/611266) – Arad · **57**
 
 ## AGRIMOL TRADE SRL (1)
 
@@ -876,6 +877,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Business Developer](https://haszno.com/hu/allasok/kulso/555968) – Alexandria · **69**
+
+## Codekeeper (1)
+
+Haszno Score: **77**/100
+
+- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **77** · 🆕
 
 ## Cognizant (4)
 
@@ -1671,12 +1678,11 @@ Haszno Score: **77**/100
 
 - [Tehnician Chimist – Laborator Vitamine \| HPLC](https://haszno.com/hu/allasok/kulso/616076) – București · **77**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **83**
-- [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **78**
 
 ## Eviden (1)
 
@@ -2218,9 +2224,9 @@ Haszno Score: **77**/100
 
 ## ICON plc (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **72**
+- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **70**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **76**
 
 ## ID INTELLIGENCE SRL (5)
@@ -4173,10 +4179,10 @@ Haszno Score: **71**/100
 
 ## Speechify (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **70**
-- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **70**
+- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **68**
+- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **68**
 
 ## STABILUS ROMANIA S.R.L (1)
 
@@ -4616,9 +4622,9 @@ Haszno Score: **81**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Romania · **55**
+- [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Romania · **57**
 
 ## Wipro (59)
 

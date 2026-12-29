@@ -1,11 +1,12 @@
 # Vietnam – Vietnám
 
-16 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+17 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Binance – Vietnam · remote · **78** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – BJAK – Vietnam · remote · **76** · 🆕
 
 ## Aghanim (1)
@@ -13,6 +14,12 @@
 Haszno Score: **80**/100
 
 - [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **80**
+
+## Binance (1)
+
+Haszno Score: **78**/100
+
+- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Vietnam · remote · **78** · 🆕
 
 ## BIOCODEX (2)
 
@@ -51,9 +58,9 @@ Haszno Score: **70**/100
 
 ## ITR VN (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **70**
+- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **68**
 
 ## Rebootmonkey (1)
 

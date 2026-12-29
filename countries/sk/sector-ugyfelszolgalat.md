@@ -100,11 +100,11 @@ Haszno Score: **78**/100
 
 ## KLARSTEIN (Berlin Brands Group) (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **78**
 - [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **73**
-- [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **76**
+- [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **73**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 
 ## LEGRAND Slovensko, s.r.o. (1)
@@ -143,9 +143,9 @@ Haszno Score: **78**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **72**
+- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **69**
 
 ## Persona Grata HR s.r.o. (1)
 

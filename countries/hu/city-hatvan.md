@@ -1,12 +1,8 @@
 # Hatvan · Hungary – Magyarország
 
-31 open jobs · 9 companies · Haszno Score 84/100 · 🆕 1 new in 24 h
+31 open jobs · 9 companies · Haszno Score 84/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Bolti dolgozó - Hatvan, Radnóti tér 19.(8,6 órás munkarend)](https://haszno.com/hu/allasok/kulso/761017) – Lidl – Hatvan · **84** · 🆕
 
 ## Bosch (16)
 
@@ -45,7 +41,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **84**/100
 
-- [Bolti dolgozó - Hatvan, Radnóti tér 19.(8,6 órás munkarend)](https://haszno.com/hu/allasok/kulso/761017) – Hatvan · **84** · 🆕
+- [Bolti dolgozó - Hatvan, Radnóti tér 19.(8,6 órás munkarend)](https://haszno.com/hu/allasok/kulso/761017) – Hatvan · **84**
 
 ## Lkh Leoni Kft. (1)
 

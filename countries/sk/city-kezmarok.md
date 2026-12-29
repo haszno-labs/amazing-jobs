@@ -25,9 +25,9 @@ Haszno Score: **62**/100
 
 ## Hengstler, s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **88**
+- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **86**
 - [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **70**
 - [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **70**
 - [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **83**

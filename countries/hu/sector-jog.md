@@ -10,10 +10,10 @@
 
 ## Abacus Medicine Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78**
-- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **71**
+- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **69**
 
 ## ABBYY (2)
 
@@ -30,9 +30,9 @@ Haszno Score: **75**/100
 
 ## Atlas HXM (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Senior Counsel, Employment Law](https://haszno.com/hu/allasok/kulso/599777) – Hungary; Poland; Portugal; South Africa · **84**
+- [Senior Counsel, Employment Law](https://haszno.com/hu/allasok/kulso/599777) – Hungary; Poland; Portugal; South Africa · **86**
 
 ## Baker Mckenzie Switzerland AG (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **64**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **83**
+- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **80**
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 

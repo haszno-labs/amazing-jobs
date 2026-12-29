@@ -1,13 +1,8 @@
 # Piešťany · Slovakia – Szlovákia
 
-100 open jobs · 44 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+100 open jobs · 44 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – TRANSFER \| Personálna agentúra – Piešťany · **76** · 🆕
-- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Dr. Martin - Zubná klinika – Piešťany · **74** · 🆕
 
 ## A R A V E R a. s. (4)
 
@@ -57,11 +52,11 @@ Haszno Score: **73**/100
 
 ## Bytový podnik Piešťany, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Energetik / energetička – tepelné hospodárstvo](https://haszno.com/hu/allasok/kulso/633489) – Piešťany · **84**
+- [Energetik / energetička – tepelné hospodárstvo](https://haszno.com/hu/allasok/kulso/633489) – Piešťany · **82**
 - [Hlavný účtovník / ekonóm (m/ž)](https://haszno.com/hu/allasok/kulso/575175) – Školská 19, Piešťany · **77**
-- [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **82**
+- [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **79**
 
 ## DIPLOMAT DENTAL s.r.o. (6)
 
@@ -78,7 +73,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **74** · 🆕
+- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **74**
 
 ## ECOKLIMA s.r.o. (1)
 
@@ -202,9 +197,9 @@ Haszno Score: **69**/100
 
 ## ON Semiconductor Slovakia, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **84**
+- [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **81**
 
 ## P&amp;P Construction s.r.o. (2)
 
@@ -310,8 +305,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76** · 🆕
-- [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **76**
+- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76**
+- [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
 - [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **60**
 - [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **67**
 - [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **69**
@@ -325,6 +320,6 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **74**
+- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **72**

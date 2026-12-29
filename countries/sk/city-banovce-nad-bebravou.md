@@ -22,7 +22,7 @@ Haszno Score: **74**/100
 - [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **73**
 - [Nákupca/Nákupkyňa granulátu a plastových dielov](https://haszno.com/hu/allasok/kulso/576421) – Bánovce nad Bebravou · **73**
 - [Tím líder/ka - R2 oprava lakovaných dielov](https://haszno.com/hu/allasok/kulso/575758) – Bánovce nad Bebravou · **73**
-- [Operátor/Operátorka výroby - práca na 3 zmeny](https://haszno.com/hu/allasok/kulso/567028) – Bánovce nad Bebravou · **76**
+- [Operátor/Operátorka výroby - práca na 3 zmeny](https://haszno.com/hu/allasok/kulso/567028) – Bánovce nad Bebravou · **73**
 - [IT špecialista/špecialistka, ERP a Business Intelligence](https://haszno.com/hu/allasok/kulso/565012) – Bánovce nad Bebravou · **76**
 
 ## BENU / PHOENIX (1)

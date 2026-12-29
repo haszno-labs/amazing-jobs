@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-155 open jobs · 101 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+153 open jobs · 99 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,12 +145,6 @@ Haszno Score: **73**/100
 
 - [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Üllő · **73**
 
-## Clario (1)
-
-Haszno Score: **69**/100
-
-- [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **69**
-
 ## Cognizant (5)
 
 Haszno Score: **70**/100
@@ -200,16 +194,16 @@ Haszno Score: **76**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **85**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **83**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/639783) – Budapest · **88**
-- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **88**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/639783) – Budapest · **86**
+- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **86**
 
 ## Eurofins Medserv Kft. (1)
 
@@ -284,12 +278,6 @@ Haszno Score: **81**/100
 
 - [Egészségügyi asszisztens (határozott időre)](https://haszno.com/hu/allasok/kulso/678575) – Budapest · **83**
 - [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **78**
-
-## Humán Centrum Kft. (1)
-
-Haszno Score: **81**/100
-
-- [Gyógyszergyártó-csomagoló](https://haszno.com/hu/allasok/kulso/559994) – Miskolc · **81**
 
 ## Humanfield Kft. (1)
 
@@ -415,9 +403,9 @@ Haszno Score: **83**/100
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **85**
+- [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **83**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -521,7 +509,7 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **88**
-- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **80**
+- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **78**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **70**
 - [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **74**
@@ -622,9 +610,9 @@ Haszno Score: **76**/100
 
 ## University of Debrecen (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **80**
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **78**
 
 ## Vakok Allami Intezete (2)
 

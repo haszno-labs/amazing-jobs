@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/co.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T20:11:44.947Z</updated>
+  <updated>2026-12-29T04:55:18.595Z</updated>
+  <entry>
+    <title>Senior Software Engineer (Colombia) – Sezzle</title>
+    <id>https://haszno.com/hu/allasok/kulso/767315</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767315"/>
+    <published>2026-12-29T00:57:08.000Z</published>
+    <updated>2026-12-29T00:57:08.000Z</updated>
+    <summary>Colombia · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Success Specialist (LegalTech) – Codekeeper</title>
+    <id>https://haszno.com/hu/allasok/kulso/767440</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767440"/>
+    <published>2026-12-28T21:39:26.000Z</published>
+    <updated>2026-12-28T21:39:26.000Z</updated>
+    <summary>Colombia · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>ESPECIALISTA DE SOPORTE CLINICO – Abbott</title>
     <id>https://haszno.com/hu/allasok/kulso/763108</id>
@@ -389,21 +405,5 @@
     <published>2026-12-26T11:58:18.000Z</published>
     <updated>2026-12-26T11:58:18.000Z</updated>
     <summary>Colombia · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Healthcare Compliance Onboarding Specialist – SnappyCX</title>
-    <id>https://haszno.com/hu/allasok/kulso/684401</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684401"/>
-    <published>2026-12-25T22:49:35.000Z</published>
-    <updated>2026-12-25T22:49:35.000Z</updated>
-    <summary>Colombia · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Media Planner – RAB2B</title>
-    <id>https://haszno.com/hu/allasok/kulso/684577</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684577"/>
-    <published>2026-12-25T21:31:11.000Z</published>
-    <updated>2026-12-25T21:31:11.000Z</updated>
-    <summary>Colombia · Haszno Score 73/100</summary>
   </entry>
 </feed>

@@ -99,7 +99,7 @@ Haszno Score: **76**/100
 
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**
 - [Technik/technička automatizovaných skladových systémov na víkendovej zmene](https://haszno.com/hu/allasok/kulso/574558) – Priemyselná 1, Šulekovo, Hlohovec · **76**
-- [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **78**
+- [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **75**
 - [Inžinier/ka vývoja vstrekovacích foriem a nástrojov (m/ž)](https://haszno.com/hu/allasok/kulso/557758) – Hlohovec · **71**
 - [Production Operator (m/f)](https://haszno.com/hu/allasok/kulso/556024) – Hlohovec · **78**
 - [Оператор производства (м/ж)](https://haszno.com/hu/allasok/kulso/555721) – Hlohovec · **78**
@@ -107,9 +107,9 @@ Haszno Score: **76**/100
 
 ## Panonia Winery, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Expedient/ka, predavač/ka](https://haszno.com/hu/allasok/kulso/566305) – Dukelská 21, Hlohovec · **77**
+- [Expedient/ka, predavač/ka](https://haszno.com/hu/allasok/kulso/566305) – Dukelská 21, Hlohovec · **74**
 
 ## Psychopulz, s.r.o. (1)
 

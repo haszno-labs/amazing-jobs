@@ -1,12 +1,8 @@
 # Sereď · Slovakia – Szlovákia
 
-58 open jobs · 28 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+58 open jobs · 28 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – TRANSFER \| Personálna agentúra – Sereď · **66** · 🆕
 
 ## Amazon Europe (1)
 
@@ -49,13 +45,13 @@ Haszno Score: **77**/100
 
 ## FM SLOVENSKÁ, s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Plánovač - junior v logistike (Sereď) - Pracujte pre medzinárodnú spoločnosť so stabilnými zázemím. (m/ž/x)](https://haszno.com/hu/allasok/kulso/595267) – Priemyselná 1, Sereď · **72**
 - [Hľadáme koordinátora dopravy pre efektívne sledovanie zásielok](https://haszno.com/hu/allasok/kulso/594577) – Sereď · **77**
 - [Pridajte sa k nám ako Koordinátor výroby](https://haszno.com/hu/allasok/kulso/582299) – Sereď · **81**
 - [Zaujíma ťa optimalizácia procesov v sklade? Rozširujeme tím! (m/ž/x)](https://haszno.com/hu/allasok/kulso/579053) – Priemyselná 1, Sereď · **83**
-- [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **86**
+- [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **83**
 
 ## I.D.C. Holding, a.s. (10)
 
@@ -126,10 +122,10 @@ Haszno Score: **82**/100
 
 ## Penta Hospitals SK, a. s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Lekár (špecialista) - Neurológ - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567070) – Sereď · **76**
-- [Lekár (špecialista) - Ortopéd - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567053) – Sereď · **76**
+- [Lekár (špecialista) - Neurológ - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567070) – Sereď · **73**
+- [Lekár (špecialista) - Ortopéd - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567053) – Sereď · **73**
 
 ## SLOVATYS, spol. s r. o. (2)
 
@@ -140,9 +136,9 @@ Haszno Score: **65**/100
 
 ## SLOVCLEAN a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vykonny pracovník/čka exteriérista](https://haszno.com/hu/allasok/kulso/566009) – Sereď · **82**
+- [Vykonny pracovník/čka exteriérista](https://haszno.com/hu/allasok/kulso/566009) – Sereď · **79**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -159,18 +155,18 @@ Haszno Score: **73**/100
 
 ## SOLID LIGAS s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pracovník/pracovníčka bezpečnostnej služby v Seredi](https://haszno.com/hu/allasok/kulso/633375) – Sereď · **80**
+- [Pracovník/pracovníčka bezpečnostnej služby v Seredi](https://haszno.com/hu/allasok/kulso/633375) – Sereď · **78**
 
 ## STRABAG (5)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Majster výroby prefabrikátov m/ž](https://haszno.com/hu/allasok/kulso/565799) – Sereď · **74**
-- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **76**
-- [Žeriavnik - obsluha žeriavu s diaľkovým ovládaním m/ž](https://haszno.com/hu/allasok/kulso/565775) – Sereď · **76**
-- [Kalkulant - rozpočtár m/ž](https://haszno.com/hu/allasok/kulso/565665) – Sereď · **74**
+- [Majster výroby prefabrikátov m/ž](https://haszno.com/hu/allasok/kulso/565799) – Sereď · **71**
+- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **73**
+- [Žeriavnik - obsluha žeriavu s diaľkovým ovládaním m/ž](https://haszno.com/hu/allasok/kulso/565775) – Sereď · **73**
+- [Kalkulant - rozpočtár m/ž](https://haszno.com/hu/allasok/kulso/565665) – Sereď · **71**
 - [Stavebný technik - projektový manažér m/ž](https://haszno.com/hu/allasok/kulso/549533) – Sereď · **74**
 
 ## Talent Solutions, s.r.o. (1)
@@ -183,7 +179,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **69**/100
 
-- [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – Sereď · **66** · 🆕
+- [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – Sereď · **66**
 - [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **67**
 - [Poď si na pár týždňov privyrobiť do skladu so sladkosťami v Seredi, doprava TT GA SA zabezpečená ! !](https://haszno.com/hu/allasok/kulso/547325) – Sereď · **74**
 

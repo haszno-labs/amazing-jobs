@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+21 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Lifted (an Upwork Company) – Greece · **80** · 🆕
 - [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Capture One – Athens, Attiki, Greece · **71** · 🆕
 
 ## 3Y Health (1)
@@ -45,12 +46,11 @@ Haszno Score: **81**/100
 - [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **82**
 - [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **80**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **83**
-- [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **78**
 
 ## iKnowHow S.A. (2)
 
@@ -73,6 +73,12 @@ Haszno Score: **73**/100
 - [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **73**
 - [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **73**
 
+## Lifted (an Upwork Company) (1)
+
+Haszno Score: **80**/100
+
+- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **80** · 🆕
+
 ## Mindrift (2)
 
 Haszno Score: **70**/100
@@ -92,12 +98,6 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77**
-
-## TELEKOM HELLENIC BUSINESS SOLUTIONS SA (1)
-
-Haszno Score: **73**/100
-
-- [Senior Cloud Platform Security Specialist](https://haszno.com/hu/allasok/kulso/513196) – Greece · **73**
 
 ## Μητροπολιτικό Κολλέγιο (1)
 

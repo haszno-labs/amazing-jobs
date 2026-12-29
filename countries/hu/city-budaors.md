@@ -1,14 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 32 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+50 open jobs · 32 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Veolia Energia Magyarország Zrt. – Budaörs · **86** · 🆕
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Veolia – Budaörs · **93** · 🆕
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Mercarius Kft. – Budaörs · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -121,7 +120,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **82**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Budaörs · **85** · 🆕
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Budaörs · **85**
 - [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **78**
 
 ## Metro Kereskedelmi Kft. (1)
@@ -138,10 +137,10 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
-- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **80**
+- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**
 

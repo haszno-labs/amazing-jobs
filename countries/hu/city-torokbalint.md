@@ -30,16 +30,16 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **78**
-- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **80**
+- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **77**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Pályaorientációs tanácsadó](https://haszno.com/hu/allasok/kulso/601368) – Törökbálint · **70**
+- [Pályaorientációs tanácsadó](https://haszno.com/hu/allasok/kulso/601368) – Törökbálint · **68**
 
 ## Plantart Kft. (1)
 
@@ -55,20 +55,20 @@ Haszno Score: **78**/100
 
 ## wherewework Jobs (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **77**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **80**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **73**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **75**
+- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **73**
 
 ## Yettel Hungary (9)
 
 Haszno Score: **72**/100
 
 - [People &amp; Organizational Transformation Senior Expert](https://haszno.com/hu/allasok/kulso/660396) – Törökbálint · **71**
-- [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **73**
+- [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **71**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **73**
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **69**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **70**

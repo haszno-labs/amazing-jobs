@@ -18,9 +18,9 @@ Haszno Score: **55**/100
 
 ## ARRIVA (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Opravár motorových vozidiel (M/Ž)](https://haszno.com/hu/allasok/kulso/565532) – Zlaté Moravce · **76**
+- [Opravár motorových vozidiel (M/Ž)](https://haszno.com/hu/allasok/kulso/565532) – Zlaté Moravce · **73**
 
 ## AUTO EXTRA (2)
 
@@ -100,10 +100,10 @@ Haszno Score: **82**/100
 
 ## MAS express s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [dispečer MKD](https://haszno.com/hu/allasok/kulso/565529) – Továrenská 60, Zlaté Moravce · **82**
-- [dispečer MKD](https://haszno.com/hu/allasok/kulso/547498) – Továrenská 60, Zlaté Moravce · **82**
+- [dispečer MKD](https://haszno.com/hu/allasok/kulso/565529) – Továrenská 60, Zlaté Moravce · **79**
+- [dispečer MKD](https://haszno.com/hu/allasok/kulso/547498) – Továrenská 60, Zlaté Moravce · **79**
 
 ## NOVOPRINT SLOVENSKO s.r.o. (1)
 

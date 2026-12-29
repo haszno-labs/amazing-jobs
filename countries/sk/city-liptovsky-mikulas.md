@@ -1,12 +1,8 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-75 open jobs · 46 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+75 open jobs · 46 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – UniCredit Bank Czech Republic and Slovakia, a. s. – Liptovský Mikuláš · **84** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -22,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Albín Ligas (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Barman - barmanka , čašník - čašníčka](https://haszno.com/hu/allasok/kulso/566179) – Pavla Vilikovského, Pavla Vilikovského, Palúdzka, Liptovský Mikuláš · **71**
+- [Barman - barmanka , čašník - čašníčka](https://haszno.com/hu/allasok/kulso/566179) – Pavla Vilikovského, Pavla Vilikovského, Palúdzka, Liptovský Mikuláš · **68**
 
 ## Alexia creative Liptov s.r.o. (1)
 
@@ -60,11 +56,11 @@ Haszno Score: **79**/100
 
 ## CD - profil s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Lisovač/ka - operátor/ka pri lisovacej linke](https://haszno.com/hu/allasok/kulso/587761) – Liptovský Mikuláš · **79**
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/576503) – Liptovský Mikuláš · **77**
-- [Hlavný/á účtovník/čka](https://haszno.com/hu/allasok/kulso/565890) – 1. mája, Liptovský Mikuláš · **82**
+- [Hlavný/á účtovník/čka](https://haszno.com/hu/allasok/kulso/565890) – 1. mája, Liptovský Mikuláš · **79**
 
 ## COOP Jednota (1)
 
@@ -177,9 +173,9 @@ Haszno Score: **79**/100
 
 ## MERKURY SHOP s.r.o. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Pokladník/Pokladníčka - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/566489) – Liptovský Mikuláš · **84**
+- [Pokladník/Pokladníčka - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/566489) – Liptovský Mikuláš · **81**
 - [Predajca/Predajkyňa - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/556341) – Liptovský Mikuláš · **82**
 
 ## Mesto Liptovský Mikuláš (3)
@@ -277,9 +273,9 @@ Haszno Score: **62**/100
 
 ## SNICO, s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Pracovník recepčnej a informátorskej služby](https://haszno.com/hu/allasok/kulso/633640) – Družstevná 8, Liptovský Mikuláš · **82**
+- [Pracovník recepčnej a informátorskej služby](https://haszno.com/hu/allasok/kulso/633640) – Družstevná 8, Liptovský Mikuláš · **80**
 - [Skladník, vodič VZV](https://haszno.com/hu/allasok/kulso/557289) – Liptovský Mikuláš · **82**
 - [Robotník na plniacej linke](https://haszno.com/hu/allasok/kulso/557288) – Liptovský Mikuláš · **82**
 
@@ -291,21 +287,21 @@ Haszno Score: **80**/100
 
 ## Stavebniny DEK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Skladník/skladníčka - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/591949) – Liptovský Mikuláš · **77**
+- [Skladník/skladníčka - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/591949) – Liptovský Mikuláš · **73**
 
 ## T&amp;T Family,s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **72**
+- [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **68**
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
 Haszno Score: **84**/100
 
-- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – Liptovský Mikuláš · **84** · 🆕
+- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – Liptovský Mikuláš · **84**
 
 ## Zifix Group s. r. o. (1)
 

@@ -1,12 +1,8 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-93 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+93 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Greg Hamm, s. r. o. – Trenčiansky kraj · **76** · 🆕
 
 ## 3zone s. r. o. (2)
 
@@ -41,9 +37,9 @@ Haszno Score: **77**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **82**
+- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **79**
 
 ## BILLA s.r.o. (1)
 
@@ -122,7 +118,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Trenčiansky kraj · **76** · 🆕
+- [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Trenčiansky kraj · **76**
 - [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Región Trenčín - Prievidza a okolie)](https://haszno.com/hu/allasok/kulso/548096) – Trenčiansky kraj · **76**
 
 ## KM BETA, spol. s r.o. (1)
@@ -328,10 +324,10 @@ Haszno Score: **79**/100
 
 ## Vertiv Slovakia, a. s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
-- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
+- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **73**
+- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **73**
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 

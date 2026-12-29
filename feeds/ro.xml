@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T20:11:44.947Z</updated>
+  <updated>2026-12-29T04:55:18.595Z</updated>
+  <entry>
+    <title>Software Verification Engineer – Codekeeper</title>
+    <id>https://haszno.com/hu/allasok/kulso/767439</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767439"/>
+    <published>2026-12-28T21:39:26.000Z</published>
+    <updated>2026-12-28T21:39:26.000Z</updated>
+    <summary>Romania · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Senior Data Engineer – HyPlus Technology GmbH</title>
     <id>https://haszno.com/hu/allasok/kulso/763002</id>
@@ -387,8 +395,8 @@
     <id>https://haszno.com/hu/allasok/kulso/742931</id>
     <link href="https://haszno.com/hu/allasok/kulso/742931"/>
     <published>2026-12-27T13:39:33.000Z</published>
-    <updated>2026-12-27T13:39:33.000Z</updated>
-    <summary>Romania · Haszno Score 55/100</summary>
+    <updated>2026-12-29T04:55:18.595Z</updated>
+    <summary>Romania · Haszno Score 57/100</summary>
   </entry>
   <entry>
     <title>Trade Activator - Philip Morris - Targoviste – Interbrands</title>
@@ -397,13 +405,5 @@
     <published>2026-12-27T13:15:23.000Z</published>
     <updated>2026-12-27T23:11:35.683Z</updated>
     <summary>Târgoviște (Dâmbovița) · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Trade Activator - Philip Morris - Brasov – Interbrands</title>
-    <id>https://haszno.com/hu/allasok/kulso/744369</id>
-    <link href="https://haszno.com/hu/allasok/kulso/744369"/>
-    <published>2026-12-27T13:14:20.000Z</published>
-    <updated>2026-12-27T13:14:20.000Z</updated>
-    <summary>Brașov · Haszno Score 72/100</summary>
   </entry>
 </feed>

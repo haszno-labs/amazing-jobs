@@ -1,8 +1,12 @@
 # Georgia – Grúzia
 
-8 open jobs · 6 companies · Haszno Score 75/100
+9 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Scalify – Georgia · **75** · 🆕
 
 ## Crystalia Glass (1)
 
@@ -35,6 +39,12 @@ Haszno Score: **76**/100
 
 - [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **76**
 - [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **76**
+
+## Scalify (1)
+
+Haszno Score: **75**/100
+
+- [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Georgia · **75** · 🆕
 
 ## Tether Operations Limited (1)
 

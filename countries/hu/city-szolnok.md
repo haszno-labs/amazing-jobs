@@ -1,19 +1,14 @@
 # Szolnok · Hungary – Magyarország
 
-28 open jobs · 21 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+28 open jobs · 21 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – ALDI – Szolnok · **84** · 🆕
-- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Humán Centrum Kft. – Szolnok · **86** · 🆕
 
 ## ALDI (1)
 
 Haszno Score: **84**/100
 
-- [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84** · 🆕
+- [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
 
 ## Aranyablak Kft. (1)
 
@@ -50,7 +45,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **86**/100
 
-- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Szolnok · **86** · 🆕
+- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Szolnok · **86**
 
 ## Kaiser Food Kft. (1)
 

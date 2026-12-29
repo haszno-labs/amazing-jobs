@@ -1,12 +1,8 @@
 # Kechnec · Slovakia – Szlovákia
 
-48 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+48 open jobs · 15 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Začni nový rok s top benefitmi! Operátor/ka výroby v Kechneci – nástup od januára!](https://haszno.com/hu/allasok/kulso/752466) – INDEX NOSLUŠ s.r.o. – Kechnec · **84** · 🆕
 
 ## Clean space s. r. o. (3)
 
@@ -42,20 +38,20 @@ Haszno Score: **77**/100
 
 ## Handtmann (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **71**
+- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **69**
 
 ## INDEX NOSLUŠ s.r.o. (6)
 
 Haszno Score: **81**/100
 
-- [Začni nový rok s top benefitmi! Operátor/ka výroby v Kechneci – nástup od januára!](https://haszno.com/hu/allasok/kulso/752466) – Kechnec · **84** · 🆕
+- [Začni nový rok s top benefitmi! Operátor/ka výroby v Kechneci – nástup od januára!](https://haszno.com/hu/allasok/kulso/752466) – Kechnec · **84**
 - [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – Kechnec · **84**
 - [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **84**
 - [Máš preukaz na VZV? Pridaj sa k nám! Stabilná práca v Kechneci priamo do kmeňa! (m,ž)](https://haszno.com/hu/allasok/kulso/581786) – Kechnec · **76**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **76**
-- [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **82**
+- [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **79**
 
 ## LEGRO Slovakia s.r.o. (1)
 
@@ -100,7 +96,7 @@ Haszno Score: **73**/100
 
 - [Skladník - picker (m,ž) - 12 hod-](https://haszno.com/hu/allasok/kulso/636609) – Kechnec, okres Košice - okolie · **78**
 - [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **73**
-- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **71**
+- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **68**
 - [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **71**
 
 ## Marelli Kechnec Slovakia s.r.o. (2)
@@ -112,10 +108,10 @@ Haszno Score: **72**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Hľadáme šikovných operátorov na testovanie výrobkov v Kechneci (P1049)](https://haszno.com/hu/allasok/kulso/567202) – Kechnec · **79**
-- [Hľadáme pickerov do skladu- Kechnec - (P1090)](https://haszno.com/hu/allasok/kulso/566269) – Kechnec · **82**
+- [Hľadáme pickerov do skladu- Kechnec - (P1090)](https://haszno.com/hu/allasok/kulso/566269) – Kechnec · **79**
 
 ## MC POWER, s.r.o. (1)
 
@@ -125,8 +121,8 @@ Haszno Score: **68**/100
 
 ## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Opravár/Opravárka plošných spojov](https://haszno.com/hu/allasok/kulso/608471) – Kechnec · **84**
-- [Inžinier/Inžinierka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/608469) – Kechnec · **86**
+- [Opravár/Opravárka plošných spojov](https://haszno.com/hu/allasok/kulso/608471) – Kechnec · **82**
+- [Inžinier/Inžinierka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/608469) – Kechnec · **84**
 - [Pracuj v elektro výrobe senzorov pre autonómne vozidlá! Práca na 12tky a mesačné bonusy!](https://haszno.com/hu/allasok/kulso/594862) – Kechnec · **72**

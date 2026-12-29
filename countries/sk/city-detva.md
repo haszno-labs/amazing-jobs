@@ -37,9 +37,9 @@ Haszno Score: **77**/100
 
 ## JOB FARM s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/633645) – Detva · **80**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/633645) – Detva · **78**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 

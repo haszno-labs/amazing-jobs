@@ -18,9 +18,9 @@ Haszno Score: **74**/100
 
 ## Global App Testing (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **70**
+- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **68**
 
 ## Mindrift (2)
 

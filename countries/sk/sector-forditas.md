@@ -1,12 +1,8 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-37 open jobs · 24 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+37 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Logiscool Senec – Vajanského 57, Senec · **69** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -76,7 +72,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Vajanského 57, Senec · **69** · 🆕
+- [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Vajanského 57, Senec · **69**
 
 ## Mindrift (4)
 

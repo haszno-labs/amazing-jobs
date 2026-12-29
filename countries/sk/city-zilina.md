@@ -1,15 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-261 open jobs · 157 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+261 open jobs · 157 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
-- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – EL PATRON, s. r. o. – Žilina · **71** · 🆕
-- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
-- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -21,9 +18,9 @@ Haszno Score: **74**/100
 
 ## Adient Slovakia s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/633555) – Adient Slovakia, s.r.o. OZ Žilina, Kysucká, Žilina · **86**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/633555) – Adient Slovakia, s.r.o. OZ Žilina, Kysucká, Žilina · **84**
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -89,16 +86,16 @@ Haszno Score: **73**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **74**
+- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **72**
 - [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **67**
 
 ## BILLA s.r.o. (6)
 
 Haszno Score: **78**/100
 
-- [Špecialista oddelenia (ž/m) - Žilina](https://haszno.com/hu/allasok/kulso/607517) – Žilina · **84**
+- [Špecialista oddelenia (ž/m) - Žilina](https://haszno.com/hu/allasok/kulso/607517) – Žilina · **82**
 - [Obchodný pracovník (m/ž) - Žilina, Mirage](https://haszno.com/hu/allasok/kulso/592775) – Žilina · **75**
 - [Obchodný pracovník (m/ž) - Žilina, Vlčince](https://haszno.com/hu/allasok/kulso/592725) – Žilina · **75**
 - [Brigádnik (ž/m) - Žilina, Vlčince - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/592723) – Žilina · **75**
@@ -119,9 +116,9 @@ Haszno Score: **64**/100
 
 ## BONATO s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Obchodník / Expert na nový život – Žilina a home office](https://haszno.com/hu/allasok/kulso/566417) – Dolné Rudiny 1740/10, Žilina · **79**
+- [Obchodník / Expert na nový život – Žilina a home office](https://haszno.com/hu/allasok/kulso/566417) – Dolné Rudiny 1740/10, Žilina · **76**
 
 ## Bowling Academy, s.r.o. (1)
 
@@ -157,9 +154,9 @@ Haszno Score: **74**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **78**
+- [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/547118) – Žilina · **74**
 
 ## CURADEN Slovakia s.r.o. (1)
@@ -233,19 +230,19 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71** · 🆕
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71**
 
 ## Elektrovod Slovakia, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Do tímu Elektrovod Slovakia hľadáme referenta/-tku TES (Technická správa a údržba budov a strojov)](https://haszno.com/hu/allasok/kulso/565795) – Elektrovod Slovakia, s.r.o., Bytčická 4, Žilina · **79**
+- [Do tímu Elektrovod Slovakia hľadáme referenta/-tku TES (Technická správa a údržba budov a strojov)](https://haszno.com/hu/allasok/kulso/565795) – Elektrovod Slovakia, s.r.o., Bytčická 4, Žilina · **76**
 
 ## EMPIRIA Maráček s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Žilina - jedna zmena](https://haszno.com/hu/allasok/kulso/557519) – M. R. Štefánika, Žilina · **74**
+- [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Žilina - jedna zmena](https://haszno.com/hu/allasok/kulso/557519) – M. R. Štefánika, Žilina · **71**
 
 ## ESET, spol. s r.o. (1)
 
@@ -330,9 +327,9 @@ Haszno Score: **74**/100
 
 ## HSF System SK, s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Prípravár/prípravárka a koordinátor/koordinátorka TZB](https://haszno.com/hu/allasok/kulso/633591) – Žilina · **86**
+- [Prípravár/prípravárka a koordinátor/koordinátorka TZB](https://haszno.com/hu/allasok/kulso/633591) – Žilina · **84**
 - [Príprava stavebnej výroby](https://haszno.com/hu/allasok/kulso/574755) – Žilina · **81**
 
 ## Hyperia s.r.o. (1)
@@ -405,16 +402,16 @@ Haszno Score: **79**/100
 
 ## Krajský súd v Žiline (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Štátny radca/štátna radkyňa - probačný a mediačný úradník/probačná a mediačná úradníčka Krajského súdu v Žiline](https://haszno.com/hu/allasok/kulso/566182) – Okresný súd Žilina, Murgašova, Žilina · **71**
+- [Štátny radca/štátna radkyňa - probačný a mediačný úradník/probačná a mediačná úradníčka Krajského súdu v Žiline](https://haszno.com/hu/allasok/kulso/566182) – Okresný súd Žilina, Murgašova, Žilina · **68**
 
 ## KROS a.s. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Špecialista/ka zákazníckej podpory účtovného programu OMEGA](https://haszno.com/hu/allasok/kulso/608892) – Bytčická, Žilina · **82**
-- [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – Bytčická, Žilina · **82**
+- [Špecialista/ka zákazníckej podpory účtovného programu OMEGA](https://haszno.com/hu/allasok/kulso/608892) – Bytčická, Žilina · **80**
+- [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – Bytčická, Žilina · **80**
 - [Business Owner pre KROS stavebné riešenia](https://haszno.com/hu/allasok/kulso/592566) – Bytčická, Žilina · **71**
 
 ## LCH &amp; LO s.r.o. (1)
@@ -433,8 +430,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82** · 🆕
-- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82**
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82**
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
@@ -444,9 +441,9 @@ Haszno Score: **67**/100
 
 ## Lindex Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **79**
+- [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -475,9 +472,9 @@ Haszno Score: **76**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – Žilina · **86**
+- [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – Žilina · **84**
 
 ## Manuvia, a. s. (5)
 
@@ -554,9 +551,9 @@ Haszno Score: **76**/100
 
 ## Modivo Slovakia, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Hľadáme Team Leadera pre HalfPrice v OC Mirage (m/ž)](https://haszno.com/hu/allasok/kulso/565662) – Žilina · **74**
+- [Hľadáme Team Leadera pre HalfPrice v OC Mirage (m/ž)](https://haszno.com/hu/allasok/kulso/565662) – Žilina · **71**
 
 ## MORE architects s. r. o. (1)
 
@@ -574,10 +571,10 @@ Haszno Score: **65**/100
 
 ## MOZOLANI TRAININGS , s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Grafik/čka / content creator - social media](https://haszno.com/hu/allasok/kulso/595001) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **64**
-- [Upratovanie vo fitness centre Mozolani ZOC MAX](https://haszno.com/hu/allasok/kulso/565546) – Žilina · **70**
+- [Upratovanie vo fitness centre Mozolani ZOC MAX](https://haszno.com/hu/allasok/kulso/565546) – Žilina · **67**
 
 ## Národná transfúzna služba SR (1)
 
@@ -669,9 +666,9 @@ Haszno Score: **59**/100
 
 ## Pomoc Motoristom, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Špecialista správy pohľadávok a fakturácie](https://haszno.com/hu/allasok/kulso/566015) – Žilina · **79**
+- [Špecialista správy pohľadávok a fakturácie](https://haszno.com/hu/allasok/kulso/566015) – Žilina · **76**
 
 ## PosAm spol. s r.o. (1)
 
@@ -693,9 +690,9 @@ Haszno Score: **72**/100
 
 ## Prima banka Slovensko, a.s. (14)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Posudzovateľ nehnuteľností - junior (M/Ž)](https://haszno.com/hu/allasok/kulso/608896) – Žilina · **86**
+- [Posudzovateľ nehnuteľností - junior (M/Ž)](https://haszno.com/hu/allasok/kulso/608896) – Žilina · **84**
 - [Špecialista daní (M/Ž)](https://haszno.com/hu/allasok/kulso/582181) – Žilina · **76**
 - [Osobný bankár - Žilina OC MAX (M/Ž)](https://haszno.com/hu/allasok/kulso/580679) – Žilina · **76**
 - [Programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576443) – Žilina · **81**
@@ -703,7 +700,7 @@ Haszno Score: **82**/100
 - [Skúsený programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576439) – Žilina · **81**
 - [Špecialista IT bezpečnosti (M/Ž)](https://haszno.com/hu/allasok/kulso/576346) – Žilina · **81**
 - [Riaditeľ odboru IT bezpečnosti /CISO/ (M/Ž)](https://haszno.com/hu/allasok/kulso/576339) – Žilina · **79**
-- [Administratívny pracovník na centrálu banky (M/Ž)](https://haszno.com/hu/allasok/kulso/566446) – Žilina · **84**
+- [Administratívny pracovník na centrálu banky (M/Ž)](https://haszno.com/hu/allasok/kulso/566446) – Žilina · **81**
 - [Telefonický operátor – iba denná 8 hod. zmena pondelok-piatok (nie predaj)](https://haszno.com/hu/allasok/kulso/556928) – Žilina · **84**
 - [MS SQL databázový programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/552565) – Žilina · **84**
 - [IT Podpora (M/Ž)](https://haszno.com/hu/allasok/kulso/549878) – Žilina · **84**
@@ -724,9 +721,9 @@ Haszno Score: **76**/100
 
 ## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **78**
+- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **76**
 - [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **71**
 
 ## PSK elektro s.r.o. (1)
@@ -743,9 +740,9 @@ Haszno Score: **61**/100
 
 ## Regus (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **72**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **70**
 
 ## Renovo Group s. r. o. (1)
 
@@ -755,15 +752,15 @@ Haszno Score: **66**/100
 
 ## Rubix Slovakia s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Admin – pomocná sila v učtárni](https://haszno.com/hu/allasok/kulso/566362) – Bánovská cesta 13, Žilina · **73**
+- [Admin – pomocná sila v učtárni](https://haszno.com/hu/allasok/kulso/566362) – Bánovská cesta 13, Žilina · **70**
 
 ## Schaeffler (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Referent / referentka účtovania s anglickým jazykom pre oddelenie Intercompany](https://haszno.com/hu/allasok/kulso/607511) – Žilina · **80**
+- [Referent / referentka účtovania s anglickým jazykom pre oddelenie Intercompany](https://haszno.com/hu/allasok/kulso/607511) – Žilina · **78**
 - [Pracovník/pracovníčka finančného oddelenia investičného majetku](https://haszno.com/hu/allasok/kulso/548604) – Žilina · **78**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (5)
@@ -832,10 +829,10 @@ Haszno Score: **73**/100
 
 ## Slovexperta, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Senior analytik/čka](https://haszno.com/hu/allasok/kulso/564285) – Žilina · **80**
-- [Technik/ Technička pre obhliadky motorových vozidiel Žilina](https://haszno.com/hu/allasok/kulso/557624) – Žilina · **82**
+- [Technik/ Technička pre obhliadky motorových vozidiel Žilina](https://haszno.com/hu/allasok/kulso/557624) – Žilina · **79**
 
 ## SLOVNORMAL, s.r.o. (1)
 
@@ -857,10 +854,10 @@ Haszno Score: **69**/100
 
 ## Spojená škola Kráľovnej pokoja (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Upratovač](https://haszno.com/hu/allasok/kulso/566263) – Na Závaží, Žilina · **72**
-- [Učiteľka v materskej škole](https://haszno.com/hu/allasok/kulso/565541) – Na Závaží, Žilina · **72**
+- [Upratovač](https://haszno.com/hu/allasok/kulso/566263) – Na Závaží, Žilina · **69**
+- [Učiteľka v materskej škole](https://haszno.com/hu/allasok/kulso/565541) – Na Závaží, Žilina · **69**
 
 ## SPORTISIMO s.r.o. (2)
 
@@ -924,9 +921,9 @@ Haszno Score: **78**/100
 
 ## SYNERGIE (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Hlavný fyzioterapeut](https://haszno.com/hu/allasok/kulso/610850) – Žilina · **74**
+- [Hlavný fyzioterapeut](https://haszno.com/hu/allasok/kulso/610850) – Žilina · **72**
 - [Fyzioterapeut v modernej súkromnej klinike](https://haszno.com/hu/allasok/kulso/556586) – Žilina · **67**
 
 ## Takko Fashion Slovakia s. r. o. (1)
@@ -943,9 +940,9 @@ Haszno Score: **79**/100
 
 ## teamative Slovakia s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Hľadáme spoľahlivých dodávateľov na kontrolu kvality produktov v Žiline](https://haszno.com/hu/allasok/kulso/633658) – Žilina · **72**
+- [Hľadáme spoľahlivých dodávateľov na kontrolu kvality produktov v Žiline](https://haszno.com/hu/allasok/kulso/633658) – Žilina · **70**
 
 ## Teraz a. s. (1)
 
@@ -1044,9 +1041,9 @@ Haszno Score: **79**/100
 
 ## Zbor väzenskej a justičnej stráže (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Samostatný strážny úseku eskortnej a špeciálnej činnosti oddelenia ochrany](https://haszno.com/hu/allasok/kulso/633556) – Žilina · **66**
+- [Samostatný strážny úseku eskortnej a špeciálnej činnosti oddelenia ochrany](https://haszno.com/hu/allasok/kulso/633556) – Žilina · **64**
 
 ## Žilinský samosprávny kraj (4)
 
@@ -1055,4 +1052,4 @@ Haszno Score: **73**/100
 - [Riaditeľ/ka odboru informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609054) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/IT analytička pre ekonomické informačné systémy, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609023) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
-- [Informátor/ - ka, zástup počas materskej a rodičovskej dovolenky, Úrad Žilinského samosprávneho kraja](https://haszno.com/hu/allasok/kulso/566458) – Komenského, Žilina · **71**
+- [Informátor/ - ka, zástup počas materskej a rodičovskej dovolenky, Úrad Žilinského samosprávneho kraja](https://haszno.com/hu/allasok/kulso/566458) – Komenského, Žilina · **68**

@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+31 open jobs · 28 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – Binance – United Arab Emirates · remote · **84** · 🆕
 - [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – Corpay – United Arab Emirates · **75** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – BRD Holding – United Arab Emirates · **73** · 🆕
 - [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – dell – United Arab Emirates · **75** · 🆕
@@ -29,6 +30,12 @@ Haszno Score: **71**/100
 
 - [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
 
+## Binance (1)
+
+Haszno Score: **84**/100
+
+- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – United Arab Emirates · remote · **84** · 🆕
+
 ## BlackStone eIT (1)
 
 Haszno Score: **70**/100
@@ -49,9 +56,9 @@ Haszno Score: **73**/100
 
 ## Core42 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **68**
+- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **66**
 
 ## Corpay (1)
 
@@ -61,12 +68,12 @@ Haszno Score: **75**/100
 
 ## CPX (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
 - [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **72**
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **72**
-- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
+- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
 ## Dalil Information Technology \| UAE (1)
 
@@ -74,11 +81,11 @@ Haszno Score: **66**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **66**
 
-## databricks (1)
+## Databricks (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **71**
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **73**
 
 ## DataRobot (1)
 

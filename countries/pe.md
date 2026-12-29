@@ -1,11 +1,13 @@
 # Peru
 
-72 open jobs · 21 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+67 open jobs · 20 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – MDY – Peru · **75** · 🆕
+- [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Atento – Peru · **77** · 🆕
 - [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – BairesDev – Peru · remote · **80** · 🆕
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – MDY – Peru · **75** · 🆕
 - [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – MDY – Peru · **75** · 🆕
@@ -13,9 +15,6 @@
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – MDY – Peru · **75** · 🆕
 - [¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones](https://haszno.com/hu/allasok/kulso/757786) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Partner Service SAC – Peru · **85** · 🆕
-- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Blacksmith Agency – Peru · remote · **74** · 🆕
-- [Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de](https://haszno.com/hu/allasok/kulso/747589) – Partner Service SAC – Peru · **75** · 🆕
-- [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Partner Service SAC – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -37,28 +36,28 @@ Haszno Score: **70**/100
 
 ## Atento (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **77** · 🆕
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Peru · **77** · 🆕
 - [Trabaja desde casa/Atención al cliente/Planilla Completa + Comisiones](https://haszno.com/hu/allasok/kulso/738412) – Peru · **77**
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **72**
 - [Ventas call gestion remoto de lunes a sabado horario ful time/ planilla completa](https://haszno.com/hu/allasok/kulso/517198) – Peru · **70**
-- [Trabaja desde casa/ Portabilidad / Comisiones Ilimitadas / con o sin Experiencia](https://haszno.com/hu/allasok/kulso/513210) – Peru · **70**
 
 ## BairesDev (3)
 
 Haszno Score: **78**/100
 
 - [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80** · 🆕
-- [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **75**
+- [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **73**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **80**
 
 ## Blacksmith Agency (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Peru · remote · **74** · 🆕
-- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **69**
+- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Peru · remote · **74**
+- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **67**
 
 ## Chamba Talent Sociedad Anonima Cerrada (1)
 
@@ -78,18 +77,16 @@ Haszno Score: **78**/100
 
 - [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Peru · **78**
 
-## GEA Internacional (6)
+## GEA Internacional (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **77**
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **72**
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **72**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **72**
-- [Trabaja desde casa/ Horario de oficina 9am a 6pm/ Descansa Domingos/ Asesor Come](https://haszno.com/hu/allasok/kulso/513244) – Peru · **70**
-- [Trabaja desde casa/ Horario 9 a 6/ Descansa Domingos/ Asesor Comercial Claro Per](https://haszno.com/hu/allasok/kulso/513225) – Peru · **70**
 
-## Konecta Brasil (7)
+## Konecta Brasil (4)
 
 Haszno Score: **68**/100
 
@@ -97,9 +94,6 @@ Haszno Score: **68**/100
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **62**
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **72**
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **72**
-- [Piura/ Trabaja Remoto!!/ Full time 10am a 7pm/Asesor al comercial/Planilla Compl](https://haszno.com/hu/allasok/kulso/513342) – Peru · **60**
-- [Asesor de Ventas /Trabajo Remoto/Full Time Tarde/Planilla/ Sueldo Fijo + variabl](https://haszno.com/hu/allasok/kulso/513336) – Peru · **70**
-- [Trabaja con los mejores! Asesor de ventas / Trujillo/ Remoto/ Full time / Turno](https://haszno.com/hu/allasok/kulso/513333) – Peru · **70**
 
 ## Marketeros Agencia (1)
 
@@ -107,10 +101,11 @@ Haszno Score: **68**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **68**
 
-## MDY (8)
+## MDY (9)
 
 Haszno Score: **75**/100
 
+- [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – Peru · **75** · 🆕
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – Peru · **75** · 🆕
 - [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – Peru · **75** · 🆕
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – Peru · **75** · 🆕
@@ -132,13 +127,13 @@ Haszno Score: **74**/100
 
 ## NetPartners International (5)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **70**
-- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **60**
-- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **60**
-- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
-- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
+- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **68**
+- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **58**
+- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **58**
+- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **58**
+- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **68**
 
 ## Partner Service SAC (16)
 
@@ -146,12 +141,12 @@ Haszno Score: **80**/100
 
 - [¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones](https://haszno.com/hu/allasok/kulso/757786) – Peru · **85** · 🆕
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Peru · **85** · 🆕
-- [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Peru · **75** · 🆕
-- [Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de](https://haszno.com/hu/allasok/kulso/747589) – Peru · **75** · 🆕
+- [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Peru · **75**
+- [Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de](https://haszno.com/hu/allasok/kulso/747589) – Peru · **75**
 - [Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados](https://haszno.com/hu/allasok/kulso/742926) – Peru · **85**
 - [Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y](https://haszno.com/hu/allasok/kulso/738475) – Peru · **85**
-- [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **85**
-- [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **85**
+- [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **80**
+- [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **80**
 - [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **80**
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **80**
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **80**
@@ -169,11 +164,11 @@ Haszno Score: **71**/100
 
 ## Publicis Groupe (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **72**
-- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **72**
-- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **72**
+- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **70**
+- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **70**
+- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **70**
 
 ## SGS (1)
 
@@ -187,9 +182,3 @@ Haszno Score: **76**/100
 
 - [Reclutador Freelance – Perfiles HVAC y Electricistas.](https://haszno.com/hu/allasok/kulso/521381) – Peru · **76**
 - [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/517220) – Peru · **76**
-
-## Teleperformance (1)
-
-Haszno Score: **68**/100
-
-- [Buscamos Intérpretes inglés/español I 24,30,36,40 o 48 horas - Trabajo Remoto](https://haszno.com/hu/allasok/kulso/513357) – Peru · **68**

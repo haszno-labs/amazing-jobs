@@ -42,9 +42,9 @@ Haszno Score: **81**/100
 
 ## Praktiker (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Vác · **76**
+- [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Vác · **74**
 
 ## Ressources Numériques (1)
 

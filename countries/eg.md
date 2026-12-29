@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-25 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,6 @@ Haszno Score: **65**/100
 
 - [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **65**
 
-## BlackStone eIT (1)
-
-Haszno Score: **68**/100
-
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/513365) – Egypt · **68**
-
 ## Borders &amp; Gates (1)
 
 Haszno Score: **70**/100
@@ -33,12 +27,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **73** · 🆕
-
-## Community Phone (1)
-
-Haszno Score: **65**/100
-
-- [Customer Support Representative - Egypt](https://haszno.com/hu/allasok/kulso/513260) – Egypt · **65**
 
 ## Dawam Business Solutions (1)
 
@@ -52,7 +40,7 @@ Haszno Score: **79**/100
 
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80** · 🆕
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
-- [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **78**
+- [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **76**
 
 ## Dentsply Sirona (1)
 
@@ -68,10 +56,10 @@ Haszno Score: **68**/100
 
 ## Docusign (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Egypt · **68**
-- [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Egypt · **68**
+- [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Egypt · **66**
+- [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Egypt · **66**
 
 ## FullStack (1)
 

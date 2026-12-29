@@ -46,9 +46,9 @@ Haszno Score: **74**/100
 
 ## Erste Digital GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **72**
+- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **69**
 
 ## JEDEN RODIČ, n.o. (1)
 
@@ -58,9 +58,9 @@ Haszno Score: **72**/100
 
 ## Komunita Kráľovnej pokoja (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **72**
+- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **69**
 
 ## Mestská časť Bratislava-Petržalka (1)
 
@@ -82,15 +82,15 @@ Haszno Score: **60**/100
 
 ## Mušla eu s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **76**
 
 ## SPEAK International School of Slovakia s. r. o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **75**
+- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **72**
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (1)
 

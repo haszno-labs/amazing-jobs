@@ -1,12 +1,8 @@
 # Cyprus – Ciprus
 
-16 open jobs · 10 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+15 open jobs · 9 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Foundever – Cyprus · **80** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -16,21 +12,15 @@ Haszno Score: **81**/100
 
 ## Citrus Systems (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **65**
-
-## EverAI (1)
-
-Haszno Score: **78**/100
-
-- [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **78**
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **63**
 
 ## Foundever (1)
 
 Haszno Score: **80**/100
 
-- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **80** · 🆕
+- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **80**
 
 ## HyperHug (3)
 

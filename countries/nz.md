@@ -64,6 +64,6 @@ Haszno Score: **70**/100
 
 ## Xe.com (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **76**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **74**

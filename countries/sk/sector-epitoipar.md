@@ -6,16 +6,16 @@
 
 ## A3 Soft s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Servisný technik/servisná technička](https://haszno.com/hu/allasok/kulso/585061) – Prešov · **79**
-- [Servisný technik/servisná technička](https://haszno.com/hu/allasok/kulso/566243) – Bratislava · **82**
+- [Servisný technik/servisná technička](https://haszno.com/hu/allasok/kulso/566243) – Bratislava · **79**
 
 ## ABB (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **79**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **77**
 
 ## ABB Robotics Slovakia s. r. o. (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **64**/100
 
 ## Atlas Copco s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Servisný technik/technička pre lepiacu techniku s vyhláškou §21, 22 alebo 23](https://haszno.com/hu/allasok/kulso/562249) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **74**
+- [Servisný technik/technička pre lepiacu techniku s vyhláškou §21, 22 alebo 23](https://haszno.com/hu/allasok/kulso/562249) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71**
 
 ## AUTO POLA, s. r. o. (1)
 
@@ -180,9 +180,9 @@ Haszno Score: **77**/100
 
 ## ELIMER, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Servisný technik/servisná technička slaboprúdových elektroinštalácií](https://haszno.com/hu/allasok/kulso/566301) – Trenčiansky kraj, Košický kraj · **82**
+- [Servisný technik/servisná technička slaboprúdových elektroinštalácií](https://haszno.com/hu/allasok/kulso/566301) – Trenčiansky kraj, Košický kraj · **79**
 
 ## EMPARK s.r.o. (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **54**/100
 
 ## JobWave s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Pracovná ponuka - Brúsič betónu](https://haszno.com/hu/allasok/kulso/566164) – Dunajská Lužná · **76**
+- [Pracovná ponuka - Brúsič betónu](https://haszno.com/hu/allasok/kulso/566164) – Dunajská Lužná · **73**
 
 ## JOHNNY SERVIS s.r.o. (2)
 
@@ -316,7 +316,7 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **78**
-- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **78**
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76**
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **73**
 - [Elektroúdržbár m,ž – údržba a opravy zariadení až po 2000 Eur](https://haszno.com/hu/allasok/kulso/545384) – Košice · **68**
 
@@ -340,9 +340,9 @@ Haszno Score: **72**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **84**
+- [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **81**
 
 ## NEW VELO s. r. o. (1)
 
@@ -382,9 +382,9 @@ Haszno Score: **79**/100
 
 ## PPA CONTROLL, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Servisný technik pre batériové úložiská a FVE (m/ž)](https://haszno.com/hu/allasok/kulso/565790) – Trnava · **84**
+- [Servisný technik pre batériové úložiská a FVE (m/ž)](https://haszno.com/hu/allasok/kulso/565790) – Trnava · **81**
 
 ## PREFA invest, a.s. (1)
 
@@ -490,9 +490,9 @@ Haszno Score: **68**/100
 
 ## STRABAG (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **76**
+- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **73**
 
 ## TechMan s. r. o. (1)
 
@@ -508,9 +508,9 @@ Haszno Score: **59**/100
 
 ## TM Sport s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Predajca / servisný technik v športovej predajni](https://haszno.com/hu/allasok/kulso/585686) – Mallého 57, Skalica · **72**
+- [Predajca / servisný technik v športovej predajni](https://haszno.com/hu/allasok/kulso/585686) – Mallého 57, Skalica · **68**
 
 ## TOBI TEAN s.r.o. (1)
 

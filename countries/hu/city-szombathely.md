@@ -64,9 +64,9 @@ Haszno Score: **78**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
-- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **92**
+- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **90**
 
 ## Rapko Door Kft. (1)
 

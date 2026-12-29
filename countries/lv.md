@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-869 open jobs · 238 companies · Haszno Score 59/100
+838 open jobs · 232 companies · Haszno Score 58/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,7 +32,7 @@ Haszno Score: **50**/100
 
 Haszno Score: **60**/100
 
-- [Risku vadības speciālists](https://haszno.com/hu/allasok/kulso/635943) – Rīga · **64**
+- [Risku vadības speciālists](https://haszno.com/hu/allasok/kulso/635943) – Rīga · **62**
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589841) – Rīga · **59**
 - [Jurists](https://haszno.com/hu/allasok/kulso/589840) – Rīga · **59**
 - [Būvniecības projektu VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589760) – Rīga · **59**
@@ -56,8 +56,8 @@ Haszno Score: **60**/100
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589640) – Rīga · **59**
 - [Finanšu direktors](https://haszno.com/hu/allasok/kulso/589585) – Lidosta "Rīga" · **54**
 - [Skaitļošanas sistēmu analītiķis](https://haszno.com/hu/allasok/kulso/589532) – Lidosta "Rīga" · **59**
-- [Pastnieks](https://haszno.com/hu/allasok/kulso/589439) – Ogre · **62**
-- [Pastnieks](https://haszno.com/hu/allasok/kulso/589438) – Jūrmala · **62**
+- [Pastnieks](https://haszno.com/hu/allasok/kulso/589439) – Ogre · **59**
+- [Pastnieks](https://haszno.com/hu/allasok/kulso/589438) – Jūrmala · **59**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589325) – Rīga · **62**
 
 ## Reģ. Nr. 40003109638 (3)
@@ -70,9 +70,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40003184960 (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Galvenā MĀSA](https://haszno.com/hu/allasok/kulso/589449) – Rīga · **60**
+- [Galvenā MĀSA](https://haszno.com/hu/allasok/kulso/589449) – Rīga · **57**
 - [Ārsta palīgs/ feldšeris](https://haszno.com/hu/allasok/kulso/589269) – Rīga · **60**
 
 ## Reģ. Nr. 40003189328 (1)
@@ -130,15 +130,15 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 40003294758 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Palīgstrādnieks](https://haszno.com/hu/allasok/kulso/589419) – Rīga · **57**
+- [Palīgstrādnieks](https://haszno.com/hu/allasok/kulso/589419) – Rīga · **54**
 
 ## Reģ. Nr. 40003325367 (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/635918) – Viesīte · **62**
+- [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/635918) – Viesīte · **60**
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589459) – Viesīte · **57**
 
 ## Reģ. Nr. 40003343729 (4)
@@ -161,7 +161,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **58**/100
 
-- [Darba aizsardzības vecākais speciālists](https://haszno.com/hu/allasok/kulso/635938) – Rīga · **62**
+- [Darba aizsardzības vecākais speciālists](https://haszno.com/hu/allasok/kulso/635938) – Rīga · **60**
 - [Traktora vadītājs](https://haszno.com/hu/allasok/kulso/589473) – Ceļmalas · **57**
 - [Ekskavatora vadītājs](https://haszno.com/hu/allasok/kulso/589472) – Kalpaki 2 · **57**
 - [Kravas automobiļa vadītājs](https://haszno.com/hu/allasok/kulso/589471) – Valmiera · **57**
@@ -183,7 +183,7 @@ Haszno Score: **58**/100
 
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/653444) – Rīga · **64**
 - [Sanitārs](https://haszno.com/hu/allasok/kulso/653443) – Rīga · **64**
-- [Sanitārs](https://haszno.com/hu/allasok/kulso/635945) – Rīga · **59**
+- [Sanitārs](https://haszno.com/hu/allasok/kulso/635945) – Rīga · **57**
 - [Psihiatrs](https://haszno.com/hu/allasok/kulso/590041) – Rīga · **55**
 - [Narkologs](https://haszno.com/hu/allasok/kulso/590040) – Rīga · **55**
 - [Kardiologs](https://haszno.com/hu/allasok/kulso/590039) – Rīga · **55**
@@ -204,14 +204,14 @@ Haszno Score: **58**/100
 - [Ārstniecības iestādes klientu un pacientu reģistrators](https://haszno.com/hu/allasok/kulso/589617) – Rīga · **59**
 - [Ārstniecības iestādes klientu un pacientu reģistrators](https://haszno.com/hu/allasok/kulso/589616) – Rīga · **59**
 - [Sanitārs](https://haszno.com/hu/allasok/kulso/589522) – Rīga · **59**
-- [Apkopējs](https://haszno.com/hu/allasok/kulso/589429) – Rīga · **62**
+- [Apkopējs](https://haszno.com/hu/allasok/kulso/589429) – Rīga · **59**
 
 ## Reģ. Nr. 40003457109 (26)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/653462) – Rīga · **64**
-- [Anesteziologs, reanimatologs](https://haszno.com/hu/allasok/kulso/635954) – Rīga · **64**
+- [Anesteziologs, reanimatologs](https://haszno.com/hu/allasok/kulso/635954) – Rīga · **62**
 - [Virsmāsa](https://haszno.com/hu/allasok/kulso/590082) – Rīga · **55**
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/590076) – Rīga · **55**
 - [Virsmāsa](https://haszno.com/hu/allasok/kulso/590057) – Rīga · **55**
@@ -219,8 +219,8 @@ Haszno Score: **61**/100
 - [Struktūrvienības vadītāja palīgs](https://haszno.com/hu/allasok/kulso/589736) – Rīga · **59**
 - [Sabiedrisko attiecību speciālists](https://haszno.com/hu/allasok/kulso/589735) – Rīga · **59**
 - [Virsmāsa](https://haszno.com/hu/allasok/kulso/589645) – Rīga · **59**
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589451) – Rīga · **62**
-- [Dzīvojamo māju/ īpašumu apsaimniekošanas SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589450) – Rīga · **62**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589451) – Rīga · **59**
+- [Dzīvojamo māju/ īpašumu apsaimniekošanas SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589450) – Rīga · **59**
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589385) – Rīga · **62**
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589384) – Rīga · **62**
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589383) – Rīga · **62**
@@ -263,7 +263,7 @@ Haszno Score: **59**/100
 - [Elektrotīklu dispečers](https://haszno.com/hu/allasok/kulso/589623) – Rīga · **59**
 - [Mehāniskā transportlīdzekļa vadītājs](https://haszno.com/hu/allasok/kulso/589622) – Rīga · **59**
 - [Metālmateriālu metinātājs](https://haszno.com/hu/allasok/kulso/589613) – Rīga · **59**
-- [Informācijas vadības speciālists](https://haszno.com/hu/allasok/kulso/589423) – Rīga · **62**
+- [Informācijas vadības speciālists](https://haszno.com/hu/allasok/kulso/589423) – Rīga · **59**
 - [Stratēģiskās vadības procesa vadītājs](https://haszno.com/hu/allasok/kulso/589355) – Rīga · **62**
 - [Tehniskās struktūrvienības vadītājs](https://haszno.com/hu/allasok/kulso/589354) – Rīga · **62**
 - [Informācijas tehnoloģiju struktūrvienības vadītājs /direktors](https://haszno.com/hu/allasok/kulso/589353) – Rīga · **62**
@@ -272,7 +272,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **60**/100
 
-- [Māsas palīgs](https://haszno.com/hu/allasok/kulso/635961) – Rīga · **64**
+- [Māsas palīgs](https://haszno.com/hu/allasok/kulso/635961) – Rīga · **62**
 - [Darba aizsardzības vecākais speciālists](https://haszno.com/hu/allasok/kulso/614958) – Rīga · **62**
 - [Sanitārs](https://haszno.com/hu/allasok/kulso/589769) – Upeslejas · **59**
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589700) – Rīga · **59**
@@ -291,12 +291,11 @@ Haszno Score: **60**/100
 - [Veterinārārsts](https://haszno.com/hu/allasok/kulso/589350) – Rīga · **60**
 - [Pētniecības struktūrvienības vadītājs /direktors](https://haszno.com/hu/allasok/kulso/589298) – Rīga · **60**
 
-## Reģ. Nr. 40103023035 (4)
+## Reģ. Nr. 40103023035 (3)
 
 Haszno Score: **57**/100
 
 - [Kravas automobiļa vadītājs](https://haszno.com/hu/allasok/kulso/589748) – Rīga · **57**
-- [Juriskonsults](https://haszno.com/hu/allasok/kulso/589674) – Rīga · **57**
 - [Grāmatvedis (ceturtā līmeņa kvalifikācija)](https://haszno.com/hu/allasok/kulso/589560) – Rīga · **57**
 - [Remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589517) – Rīga · **57**
 
@@ -320,10 +319,10 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 40203613965 (2)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
 - [Televīzijas/radio programmas direktors](https://haszno.com/hu/allasok/kulso/589975) – Rīga · **53**
-- [Interneta portāla redaktors](https://haszno.com/hu/allasok/kulso/589418) – Rīga · **60**
+- [Interneta portāla redaktors](https://haszno.com/hu/allasok/kulso/589418) – Rīga · **57**
 
 ## Reģ. Nr. 40203659937 (1)
 
@@ -373,10 +372,10 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40900011054 (2)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/590028) – Rīga · **53**
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589392) – Rīga · **60**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589392) – Rīga · **57**
 
 ## Reģ. Nr. 40900011177 (1)
 
@@ -465,9 +464,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 40900030040 (2)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
-- [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/635942) – Daugavpils · **62**
+- [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/635942) – Daugavpils · **60**
 - [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/590055) – Daugavpils · **53**
 
 ## Reģ. Nr. 40900030356 (2)
@@ -477,21 +476,13 @@ Haszno Score: **54**/100
 - [Saimniecības vadītājs](https://haszno.com/hu/allasok/kulso/590096) – Daugavpils · **50**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589809) – Daugavpils · **57**
 
-## Reģ. Nr. 40900035103 (9)
+## Reģ. Nr. 40900035103 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Personāla speciālists](https://haszno.com/hu/allasok/kulso/653465) – Iecava · **64**
-- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/653451) – Ziedkalnes 3 · **64**
-- [Veļas pārzinis](https://haszno.com/hu/allasok/kulso/653450) – Jelgava · **64**
-- [Ēkas dežurants](https://haszno.com/hu/allasok/kulso/653449) – Jelgava · **64**
-- [Interešu pulciņa audzinātājs](https://haszno.com/hu/allasok/kulso/635960) – Ziedkalnes 3 · **64**
-- [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/590109) – Ziedkalnes 3 · **52**
-- [Sociālais rehabilitētājs](https://haszno.com/hu/allasok/kulso/590107) – Ziedkalnes 3 · **52**
-- [Ginekologs, dzemdību speciālists](https://haszno.com/hu/allasok/kulso/590033) – Ropaži · **55**
-- [Psihologs](https://haszno.com/hu/allasok/kulso/589799) – Ropaži · **59**
+- [Personāla speciālists](https://haszno.com/hu/allasok/kulso/653465) – Iecava · **62**
 
-## Reģ. Nr. 40900035122 (8)
+## Reģ. Nr. 40900035122 (6)
 
 Haszno Score: **61**/100
 
@@ -500,8 +491,6 @@ Haszno Score: **61**/100
 - [Virtuves darbinieks](https://haszno.com/hu/allasok/kulso/589902) – NBS Aviācijas bāze · **59**
 - [Vecākais pavārs](https://haszno.com/hu/allasok/kulso/589901) – NBS Aviācijas bāze · **59**
 - [Vecākais pavārs](https://haszno.com/hu/allasok/kulso/589846) – Rīga · **59**
-- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589319) – Rīga · **62**
-- [Mehānikas inženieris](https://haszno.com/hu/allasok/kulso/589318) – Rīga · **62**
 - [Loģistikas speciālists](https://haszno.com/hu/allasok/kulso/589255) – NBS Aviācijas bāze · **62**
 
 ## Reģ. Nr. 40900035315 (3)
@@ -520,9 +509,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 40900036293 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589400) – Jūrmala · **57**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589400) – Jūrmala · **54**
 
 ## Reģ. Nr. 40900038383 (1)
 
@@ -551,15 +540,15 @@ Haszno Score: **53**/100
 
 ## Reģ. Nr. 40900039891 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/635953) – Rīga · **59**
+- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/635953) – Rīga · **57**
 
 ## Reģ. Nr. 40900039957 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Būvinženieris](https://haszno.com/hu/allasok/kulso/589430) – Daugavpils · **57**
+- [Būvinženieris](https://haszno.com/hu/allasok/kulso/589430) – Daugavpils · **54**
 
 ## Reģ. Nr. 40900040015 (4)
 
@@ -593,10 +582,10 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40900041735 (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Datu aizsardzības speciālists](https://haszno.com/hu/allasok/kulso/635919) – Rīga · **62**
-- [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589387) – Rīga · **60**
+- [Datu aizsardzības speciālists](https://haszno.com/hu/allasok/kulso/635919) – Rīga · **60**
+- [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589387) – Rīga · **57**
 - [Finanšu speciālists](https://haszno.com/hu/allasok/kulso/589221) – Rīga · **60**
 
 ## Reģ. Nr. 41203000983 (2)
@@ -668,9 +657,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 44103058086 (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Galvenais grāmatvedis](https://haszno.com/hu/allasok/kulso/635917) – Gulbene · **62**
+- [Galvenais grāmatvedis](https://haszno.com/hu/allasok/kulso/635917) – Gulbene · **60**
 - [Saimniecības strādnieks](https://haszno.com/hu/allasok/kulso/614907) – Balvi · **60**
 
 ## Reģ. Nr. 47703001720 (1)
@@ -681,7 +670,7 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 50003342481 (11)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Sanitārs](https://haszno.com/hu/allasok/kulso/653456) – Kraujas · **64**
 - [Pētnieks](https://haszno.com/hu/allasok/kulso/589947) – Rīga · **55**
@@ -690,17 +679,17 @@ Haszno Score: **60**/100
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/589858) – Rīga · **59**
 - [Psihiatrs](https://haszno.com/hu/allasok/kulso/589796) – Rīga · **59**
 - [Virsmāsa](https://haszno.com/hu/allasok/kulso/589643) – Rīga · **59**
-- [Psihiatrs](https://haszno.com/hu/allasok/kulso/589448) – Liepāja · **62**
-- [Psihiatrs](https://haszno.com/hu/allasok/kulso/589442) – Kraujas · **62**
-- [Mākslas terapeits](https://haszno.com/hu/allasok/kulso/589441) – Kraujas · **62**
+- [Psihiatrs](https://haszno.com/hu/allasok/kulso/589448) – Liepāja · **59**
+- [Psihiatrs](https://haszno.com/hu/allasok/kulso/589442) – Kraujas · **59**
+- [Mākslas terapeits](https://haszno.com/hu/allasok/kulso/589441) – Kraujas · **59**
 - [Ārsta palīgs/ feldšeris](https://haszno.com/hu/allasok/kulso/589262) – Daugavpils · **62**
 
 ## Reģ. Nr. 50003356621 (3)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Jurists](https://haszno.com/hu/allasok/kulso/589707) – Jēkabpils · **57**
-- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589388) – Jēkabpils · **60**
+- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589388) – Jēkabpils · **57**
 - [Pamatdarbības atbalsta struktūrvienības VADĪTĀJS/ DIREKTORS](https://haszno.com/hu/allasok/kulso/589281) – Jēkabpils · **60**
 
 ## Reģ. Nr. 50103237791 (4)
@@ -734,10 +723,10 @@ Haszno Score: **58**/100
 
 ## Reģ. Nr. 90000012827 (16)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Pirmsskolas izglītības sporta skolotājs](https://haszno.com/hu/allasok/kulso/653438) – Spuņciems · **64**
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/635941) – Mārupe · **64**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/635941) – Mārupe · **62**
 - [Remontstrādnieks](https://haszno.com/hu/allasok/kulso/590100) – Jaunmārupe · **52**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/589918) – Jaunmārupe · **59**
 - [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/589818) – Spuņciems · **59**
@@ -749,7 +738,7 @@ Haszno Score: **60**/100
 - [Dārznieks](https://haszno.com/hu/allasok/kulso/589749) – Jaunmārupe · **59**
 - [Sākumizglītības skolotājs](https://haszno.com/hu/allasok/kulso/589518) – Tīraine · **59**
 - [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/589475) – Tīraine · **59**
-- [Zemes lietu SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589421) – Mārupe · **62**
+- [Zemes lietu SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589421) – Mārupe · **59**
 - [Pirmsskolas izglītības metodiķis](https://haszno.com/hu/allasok/kulso/589306) – Tīraine · **62**
 - [Kultūras metodiķis](https://haszno.com/hu/allasok/kulso/589240) – Mārupe · **62**
 
@@ -789,20 +778,14 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000017078 (6)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Inspektors](https://haszno.com/hu/allasok/kulso/614919) – Rīga · **62**
 - [Inspektors](https://haszno.com/hu/allasok/kulso/614918) – Daugavpils · **62**
 - [Inspektors](https://haszno.com/hu/allasok/kulso/614917) – Jelgava · **62**
-- [Eksperts](https://haszno.com/hu/allasok/kulso/589398) – Rīga · **62**
-- [Vecākais inspektors](https://haszno.com/hu/allasok/kulso/589397) – Rīga · **62**
-- [Inspektors](https://haszno.com/hu/allasok/kulso/589396) – Jelgava · **62**
-
-## Reģ. Nr. 90000017453 (1)
-
-Haszno Score: **54**/100
-
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589544) – Ludza · **54**
+- [Eksperts](https://haszno.com/hu/allasok/kulso/589398) – Rīga · **59**
+- [Vecākais inspektors](https://haszno.com/hu/allasok/kulso/589397) – Rīga · **59**
+- [Inspektors](https://haszno.com/hu/allasok/kulso/589396) – Jelgava · **59**
 
 ## Reģ. Nr. 90000018622 (2)
 
@@ -818,22 +801,12 @@ Haszno Score: **57**/100
 - [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589774) – Rīga · **57**
 - [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589660) – Rīga · **57**
 
-## Reģ. Nr. 90000022632 (3)
+## Reģ. Nr. 90000024205 (3)
 
-Haszno Score: **60**/100
+Haszno Score: **56**/100
 
-- [Aizsardzības padomnieks](https://haszno.com/hu/allasok/kulso/589339) – Rīga · **60**
-- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589338) – Rīga · **60**
-- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589337) – Rīga · **60**
-
-## Reģ. Nr. 90000024205 (5)
-
-Haszno Score: **59**/100
-
-- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/590084) – Sala · **55**
+- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/590084) – Sala · **52**
 - [Sociālais darbinieks darbam ar ģimeni un bērniem](https://haszno.com/hu/allasok/kulso/590077) – Jēkabpils · **55**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589297) – Antūži · **62**
-- [Saimniecības pārzinis](https://haszno.com/hu/allasok/kulso/589237) – Jēkabpils · **62**
 - [Pamatdarbības struktūrvienības vadītājs /direktors (kultūras jomā)](https://haszno.com/hu/allasok/kulso/589236) – Elkšņi · **62**
 
 ## Reģ. Nr. 90000024332 (5)
@@ -846,7 +819,7 @@ Haszno Score: **60**/100
 - [Ceļu būvinženieris](https://haszno.com/hu/allasok/kulso/589345) – Olaine · **62**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/589289) – Olaine · **57**
 
-## Reģ. Nr. 90000024455 (15)
+## Reģ. Nr. 90000024455 (13)
 
 Haszno Score: **59**/100
 
@@ -860,11 +833,9 @@ Haszno Score: **59**/100
 - [MĀSA/ vispārējās aprūpes MĀSA bērnu aprūpē](https://haszno.com/hu/allasok/kulso/589583) – Ikšķile · **59**
 - [Zemes ierīcības inženieris](https://haszno.com/hu/allasok/kulso/589531) – Ogre · **59**
 - [Lietvedis](https://haszno.com/hu/allasok/kulso/589495) – Ikšķile · **59**
-- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589494) – Ikšķile · **59**
-- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589493) – Ikšķile · **59**
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/589492) – Ķegums · **59**
-- [Pirmsskolas izglītības sporta skolotājs](https://haszno.com/hu/allasok/kulso/589435) – Birzgale · **62**
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589434) – Birzgale · **62**
+- [Pirmsskolas izglītības sporta skolotājs](https://haszno.com/hu/allasok/kulso/589435) – Birzgale · **59**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589434) – Birzgale · **59**
 
 ## Reģ. Nr. 90000024578 (1)
 
@@ -898,11 +869,11 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000028508 (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/635950) – Rīga · **62**
-- [Nozares PADOMNIEKS](https://haszno.com/hu/allasok/kulso/635949) – Rīga · **62**
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635948) – Rīga · **62**
+- [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/635950) – Rīga · **60**
+- [Nozares PADOMNIEKS](https://haszno.com/hu/allasok/kulso/635949) – Rīga · **60**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635948) – Rīga · **60**
 
 ## Reģ. Nr. 90000029912 (2)
 
@@ -973,13 +944,13 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90000041898 (7)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Jurists](https://haszno.com/hu/allasok/kulso/653417) – Jelgava · **64**
-- [Sētnieks](https://haszno.com/hu/allasok/kulso/635928) – Jelgava · **64**
-- [VeterinārĀRSTA ASISTENTS/ PALĪGS](https://haszno.com/hu/allasok/kulso/635927) – Jelgava · **64**
-- [Laborants](https://haszno.com/hu/allasok/kulso/635926) – Jelgava · **64**
-- [Iekšējais auditors](https://haszno.com/hu/allasok/kulso/635925) – Jelgava · **64**
+- [Sētnieks](https://haszno.com/hu/allasok/kulso/635928) – Jelgava · **62**
+- [VeterinārĀRSTA ASISTENTS/ PALĪGS](https://haszno.com/hu/allasok/kulso/635927) – Jelgava · **62**
+- [Laborants](https://haszno.com/hu/allasok/kulso/635926) – Jelgava · **62**
+- [Iekšējais auditors](https://haszno.com/hu/allasok/kulso/635925) – Jelgava · **62**
 - [Valdes loceklis](https://haszno.com/hu/allasok/kulso/614910) – Vecauce · **62**
 - [Iepirkumu struktūrvienības vadītājs /direktors](https://haszno.com/hu/allasok/kulso/614909) – Jelgava · **62**
 
@@ -991,9 +962,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000042516 (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Bāriņtiesas loceklis](https://haszno.com/hu/allasok/kulso/635963) – Jelgava · **62**
+- [Bāriņtiesas loceklis](https://haszno.com/hu/allasok/kulso/635963) – Jelgava · **60**
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589334) – Jelgava · **60**
 
 ## Reģ. Nr. 90000042944 (1)
@@ -1032,7 +1003,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **61**/100
 
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635934) – Sigulda · **64**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635934) – Sigulda · **62**
 - [Skolas direktors /priekšnieks](https://haszno.com/hu/allasok/kulso/589781) – More · **59**
 - [Bāriņtiesas loceklis](https://haszno.com/hu/allasok/kulso/589677) – Sigulda · **59**
 - [Skolas direktors /priekšnieks](https://haszno.com/hu/allasok/kulso/589675) – Sigulda · **59**
@@ -1051,8 +1022,8 @@ Haszno Score: **62**/100
 
 - [Jaunatnes darbinieks](https://haszno.com/hu/allasok/kulso/653412) – Ādaži · **64**
 - [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/653411) – Siguļi · **64**
-- [Pašvaldības izpilddirektors](https://haszno.com/hu/allasok/kulso/635910) – Ādaži · **64**
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635909) – Ādaži · **64**
+- [Pašvaldības izpilddirektors](https://haszno.com/hu/allasok/kulso/635910) – Ādaži · **62**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/635909) – Ādaži · **62**
 - [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/614900) – Ādaži · **62**
 - [Vecākais grāmatvedis](https://haszno.com/hu/allasok/kulso/589592) – Ādaži · **59**
 - [Pašvaldības pamatdarbības struktūrvienības vadītājs /direktors /priekšnieks](https://haszno.com/hu/allasok/kulso/589453) – Ādaži · **59**
@@ -1062,9 +1033,9 @@ Haszno Score: **62**/100
 
 ## Reģ. Nr. 90000048491 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vadītājs /direktors /pārvaldnieks (izglītības jomā)](https://haszno.com/hu/allasok/kulso/635946) – Katlakalns · **59**
+- [Vadītājs /direktors /pārvaldnieks (izglītības jomā)](https://haszno.com/hu/allasok/kulso/635946) – Katlakalns · **57**
 
 ## Reģ. Nr. 90000049834 (1)
 
@@ -1074,9 +1045,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000050975 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pašvaldības policijas kārtībnieks](https://haszno.com/hu/allasok/kulso/589402) – Tukums · **57**
+- [Pašvaldības policijas kārtībnieks](https://haszno.com/hu/allasok/kulso/589402) – Tukums · **54**
 
 ## Reģ. Nr. 90000051595 (4)
 
@@ -1097,30 +1068,23 @@ Haszno Score: **62**/100
 - [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/614912) – Jūrmala · **62**
 - [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/614911) – Jūrmala · **62**
 
-## Reģ. Nr. 90000052035 (1)
-
-Haszno Score: **54**/100
-
-- [Jaunatnes lietu speciālists](https://haszno.com/hu/allasok/kulso/589496) – Ventspils · **54**
-
 ## Reģ. Nr. 90000052533 (1)
 
 Haszno Score: **54**/100
 
 - [Ekonomists](https://haszno.com/hu/allasok/kulso/589457) – Ventspils · **54**
 
-## Reģ. Nr. 90000054572 (8)
+## Reģ. Nr. 90000054572 (7)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Informācijas tehnoloģiju struktūrvienības vadītāja vietnieks /direktora vietnieks](https://haszno.com/hu/allasok/kulso/614954) – Madona · **62**
 - [Jaunatnes darbinieks](https://haszno.com/hu/allasok/kulso/614953) – Mārciena · **62**
 - [Pedagoga palīgs](https://haszno.com/hu/allasok/kulso/614952) – Ļaudona · **62**
 - [Pašvaldības policijas inspektors](https://haszno.com/hu/allasok/kulso/589848) – Lazdona · **59**
 - [Pašvaldības policijas inspektors](https://haszno.com/hu/allasok/kulso/589847) – Lazdona · **59**
-- [Pašvaldības iestādes vadītājs /priekšnieks](https://haszno.com/hu/allasok/kulso/589580) – Ērgļi · **59**
-- [Traktortehnikas vadītājs](https://haszno.com/hu/allasok/kulso/589433) – Cesvaine · **62**
-- [Nekustamā īpašuma SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589432) – Madona · **62**
+- [Traktortehnikas vadītājs](https://haszno.com/hu/allasok/kulso/589433) – Cesvaine · **59**
+- [Nekustamā īpašuma SPECIĀLISTS](https://haszno.com/hu/allasok/kulso/589432) – Madona · **59**
 
 ## Reģ. Nr. 90000055099 (1)
 
@@ -1130,9 +1094,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000055224 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Jurists](https://haszno.com/hu/allasok/kulso/635944) – Rīga · **59**
+- [Jurists](https://haszno.com/hu/allasok/kulso/635944) – Rīga · **57**
 
 ## Reģ. Nr. 90000055313 (1)
 
@@ -1142,9 +1106,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000056408 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Mākslas EKSPERTS (muzeju jomā)](https://haszno.com/hu/allasok/kulso/635916) – Jūrmala · **59**
+- [Mākslas EKSPERTS (muzeju jomā)](https://haszno.com/hu/allasok/kulso/635916) – Jūrmala · **57**
 
 ## Reģ. Nr. 90000056484 (5)
 
@@ -1205,16 +1169,16 @@ Haszno Score: **63**/100
 
 ## Reģ. Nr. 90000064301 (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Inspektors](https://haszno.com/hu/allasok/kulso/635911) – Rīga · **62**
+- [Inspektors](https://haszno.com/hu/allasok/kulso/635911) – Rīga · **60**
 - [Inspektors](https://haszno.com/hu/allasok/kulso/589659) – Liepāja · **57**
 
 ## Reģ. Nr. 90000065720 (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Būvinženieris](https://haszno.com/hu/allasok/kulso/635931) – Preiļi · **62**
+- [Būvinženieris](https://haszno.com/hu/allasok/kulso/635931) – Preiļi · **60**
 - [Sociālais darbinieks darbam ar personu grupām](https://haszno.com/hu/allasok/kulso/614916) – Kastīre · **60**
 
 ## Reģ. Nr. 90000066001 (4)
@@ -1226,17 +1190,11 @@ Haszno Score: **60**/100
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/614932) – Daugavpils · **60**
 - [Koncertmeistars](https://haszno.com/hu/allasok/kulso/614931) – Daugavpils · **60**
 
-## Reģ. Nr. 90000066069 (1)
-
-Haszno Score: **57**/100
-
-- [Sporta organizators](https://haszno.com/hu/allasok/kulso/589361) – Daugavpils · **57**
-
-## Reģ. Nr. 90000067986 (18)
+## Reģ. Nr. 90000067986 (17)
 
 Haszno Score: **60**/100
 
-- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/635937) – Ulbroka · **64**
+- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/635937) – Ulbroka · **62**
 - [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/614930) – Zaķumuiža · **62**
 - [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/614929) – Zaķumuiža · **62**
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/614928) – Zaķumuiža · **62**
@@ -1249,19 +1207,18 @@ Haszno Score: **60**/100
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589913) – Ulbroka · **59**
 - [Asistents personām ar invaliditāti](https://haszno.com/hu/allasok/kulso/589912) – Ulbroka · **59**
 - [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/589911) – Ulbroka · **59**
-- [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/589808) – Garkalne · **59**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589608) – Langstiņi · **59**
 - [Sociālās palīdzības organizators](https://haszno.com/hu/allasok/kulso/589557) – Ropaži · **59**
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589556) – Ulbroka · **59**
-- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589403) – Ropaži · **62**
+- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589403) – Ropaži · **59**
 
 ## Reģ. Nr. 90000068680 (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **62**
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635923) – Saulkrasti · **62**
-- [Sociālais pedagogs](https://haszno.com/hu/allasok/kulso/635922) – Saulkrasti · **62**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **60**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635923) – Saulkrasti · **60**
+- [Sociālais pedagogs](https://haszno.com/hu/allasok/kulso/635922) – Saulkrasti · **60**
 - [Galvenais speciālists metodiķis](https://haszno.com/hu/allasok/kulso/589344) – Saulkrasti · **60**
 
 ## Reģ. Nr. 90000068801 (2)
@@ -1273,7 +1230,7 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000068977 (18)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
 - [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/653434) – Rīga · **64**
 - [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/653433) – Rīga · **64**
@@ -1282,30 +1239,30 @@ Haszno Score: **62**/100
 - [Docents](https://haszno.com/hu/allasok/kulso/589780) – Rīga · **59**
 - [Docents](https://haszno.com/hu/allasok/kulso/589746) – Rīga · **59**
 - [Asociētais profesors](https://haszno.com/hu/allasok/kulso/589559) – Rīga · **59**
-- [Datortīkla uzturēšanas ADMINISTRATORS](https://haszno.com/hu/allasok/kulso/589417) – Rīga · **62**
-- [Docents](https://haszno.com/hu/allasok/kulso/589416) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589415) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589414) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589413) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589412) – Rīga · **62**
-- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589411) – Rīga · **62**
-- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589410) – Rīga · **62**
-- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589409) – Rīga · **62**
-- [Asociētais profesors](https://haszno.com/hu/allasok/kulso/589408) – Rīga · **62**
+- [Datortīkla uzturēšanas ADMINISTRATORS](https://haszno.com/hu/allasok/kulso/589417) – Rīga · **59**
+- [Docents](https://haszno.com/hu/allasok/kulso/589416) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589415) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589414) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589413) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589412) – Rīga · **59**
+- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589411) – Rīga · **59**
+- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589410) – Rīga · **59**
+- [Zinātniskais ASISTENTS](https://haszno.com/hu/allasok/kulso/589409) – Rīga · **59**
+- [Asociētais profesors](https://haszno.com/hu/allasok/kulso/589408) – Rīga · **59**
 - [Asociētais profesors](https://haszno.com/hu/allasok/kulso/589352) – Rīga · **62**
 
 ## Reģ. Nr. 90000069065 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Juriskonsults](https://haszno.com/hu/allasok/kulso/589386) – Rīga · **57**
+- [Juriskonsults](https://haszno.com/hu/allasok/kulso/589386) – Rīga · **54**
 
 ## Reģ. Nr. 90000069281 (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Galvenais nodokļu inspektors](https://haszno.com/hu/allasok/kulso/589407) – Rīga · **60**
-- [Datu aizsardzības speciālists](https://haszno.com/hu/allasok/kulso/589406) – Rīga · **60**
+- [Galvenais nodokļu inspektors](https://haszno.com/hu/allasok/kulso/589407) – Rīga · **57**
+- [Datu aizsardzības speciālists](https://haszno.com/hu/allasok/kulso/589406) – Rīga · **57**
 
 ## Reģ. Nr. 90000072027 (2)
 
@@ -1319,8 +1276,8 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Pirmsskolas izglītības sporta skolotājs](https://haszno.com/hu/allasok/kulso/653464) – Jelgava · **64**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/590087) – Jelgava · **55**
-- [Automobiļa vadītājs](https://haszno.com/hu/allasok/kulso/590086) – Jelgava · **55**
+- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/590087) – Jelgava · **52**
+- [Automobiļa vadītājs](https://haszno.com/hu/allasok/kulso/590086) – Jelgava · **52**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/590053) – Jelgava · **55**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/590047) – Jelgava · **55**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/590046) – Jelgava · **55**
@@ -1335,7 +1292,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **58**/100
 
-- [Skolas direktora vietnieks /priekšnieka vietnieks](https://haszno.com/hu/allasok/kulso/635962) – Aizkraukle · **64**
+- [Skolas direktora vietnieks /priekšnieka vietnieks](https://haszno.com/hu/allasok/kulso/635962) – Aizkraukle · **62**
 - [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/590067) – Aizkraukle · **55**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/590045) – Aizkraukle · **55**
 - [Logopēds](https://haszno.com/hu/allasok/kulso/589972) – Zemkopības institūts · **55**
@@ -1347,24 +1304,24 @@ Haszno Score: **58**/100
 
 ## Reģ. Nr. 90000076669 (6)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
 - [Profesors](https://haszno.com/hu/allasok/kulso/590008) – Rīga · **55**
 - [Docents](https://haszno.com/hu/allasok/kulso/589614) – Rīga · **59**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589427) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589426) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589425) – Rīga · **62**
-- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589424) – Rīga · **62**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589427) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589426) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589425) – Rīga · **59**
+- [Vadošais pētnieks](https://haszno.com/hu/allasok/kulso/589424) – Rīga · **59**
 
 ## Reģ. Nr. 90000078104 (5)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Mākslas terapeits](https://haszno.com/hu/allasok/kulso/635959) – Vecružina · **64**
-- [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/635958) – Vecružina · **64**
-- [Klīniskais un veselības PSIHOLOGS](https://haszno.com/hu/allasok/kulso/635957) – Vecružina · **64**
-- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/635956) – Vecružina · **64**
-- [Logopēds](https://haszno.com/hu/allasok/kulso/635955) – Vecružina · **64**
+- [Mākslas terapeits](https://haszno.com/hu/allasok/kulso/635959) – Vecružina · **62**
+- [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/635958) – Vecružina · **62**
+- [Klīniskais un veselības PSIHOLOGS](https://haszno.com/hu/allasok/kulso/635957) – Vecružina · **62**
+- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/635956) – Vecružina · **62**
+- [Logopēds](https://haszno.com/hu/allasok/kulso/635955) – Vecružina · **62**
 
 ## Reģ. Nr. 90000082152 (4)
 
@@ -1385,25 +1342,21 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90000086402 (8)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Noliktavas pārzinis](https://haszno.com/hu/allasok/kulso/635935) – Daugavpils · **64**
+- [Noliktavas pārzinis](https://haszno.com/hu/allasok/kulso/635935) – Daugavpils · **62**
 - [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589712) – Rīga · **59**
 - [Ārsta palīgs/ feldšeris](https://haszno.com/hu/allasok/kulso/589667) – Mucenieki · **59**
 - [Kutera elektromehāniķis (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/589550) – Ventspils · **59**
 - [Galvenais inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/589549) – Ventspils · **59**
-- [Saimniecības pārzinis](https://haszno.com/hu/allasok/kulso/589395) – Rīga · **62**
+- [Saimniecības pārzinis](https://haszno.com/hu/allasok/kulso/589395) – Rīga · **59**
 - [Jurists](https://haszno.com/hu/allasok/kulso/589290) – Rīga · **62**
 - [Iepirkumu speciālists](https://haszno.com/hu/allasok/kulso/589234) – Runtorta · **62**
 
-## Reģ. Nr. 90000099040 (30)
+## Reģ. Nr. 90000099040 (26)
 
-Haszno Score: **58**/100
+Haszno Score: **59**/100
 
-- [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/590099) – Tukums · **52**
-- [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/590098) – Jelgava · **52**
-- [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/590097) – Bauska · **52**
-- [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/590085) – Dobele · **55**
 - [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/590042) – Rēzekne · **55**
 - [Datu aizsardzības speciālists](https://haszno.com/hu/allasok/kulso/589921) – Rīga · **59**
 - [Inspektors (iekšlietu jomā)](https://haszno.com/hu/allasok/kulso/589727) – Ventspils · **59**
@@ -1439,10 +1392,10 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000158490 (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Pašvaldības pamatdarbības struktūrvienības vadītāja vietnieks /direktora vietnieks /priekšnieka vietnieks](https://haszno.com/hu/allasok/kulso/589730) – Rīga · **57**
-- [Projekta koordinators](https://haszno.com/hu/allasok/kulso/589436) – Rīga · **60**
+- [Projekta koordinators](https://haszno.com/hu/allasok/kulso/589436) – Rīga · **57**
 
 ## Reģ. Nr. 90000159123 (1)
 
@@ -1452,9 +1405,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000196469 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Civilās aviācijas drošības uzraudzības inspektors](https://haszno.com/hu/allasok/kulso/635932) – Lidosta "Rīga" · **59**
+- [Civilās aviācijas drošības uzraudzības inspektors](https://haszno.com/hu/allasok/kulso/635932) – Lidosta "Rīga" · **57**
 
 ## Reģ. Nr. 90000270634 (1)
 
@@ -1477,9 +1430,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000289913 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635947) – Rīga · **59**
+- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635947) – Rīga · **57**
 
 ## Reģ. Nr. 90000358168 (2)
 
@@ -1497,9 +1450,9 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90000594245 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/635921) – Jūrmala · **59**
+- [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/635921) – Jūrmala · **57**
 
 ## Reģ. Nr. 90000794228 (1)
 
@@ -1509,16 +1462,16 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000812928 (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Juriskonsults](https://haszno.com/hu/allasok/kulso/635929) – Rīga · **62**
+- [Juriskonsults](https://haszno.com/hu/allasok/kulso/635929) – Rīga · **60**
 - [Sistēmanalītiķis](https://haszno.com/hu/allasok/kulso/589227) – Rīga · **60**
 
 ## Reģ. Nr. 90001042284 (1)
 
-Haszno Score: **50**/100
+Haszno Score: **47**/100
 
-- [Sociālais darbinieks darbam ar ģimeni un bērniem](https://haszno.com/hu/allasok/kulso/590083) – Jelgava · **50**
+- [Sociālais darbinieks darbam ar ģimeni un bērniem](https://haszno.com/hu/allasok/kulso/590083) – Jelgava · **47**
 
 ## Reģ. Nr. 90001256958 (1)
 
@@ -1548,9 +1501,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90001262831 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Saimniecības vadītājs](https://haszno.com/hu/allasok/kulso/635920) – Salaspils · **59**
+- [Saimniecības vadītājs](https://haszno.com/hu/allasok/kulso/635920) – Salaspils · **57**
 
 ## Reģ. Nr. 90001263305 (1)
 
@@ -1577,12 +1530,11 @@ Haszno Score: **62**/100
 - [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/653441) – Rīga · **62**
 - [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/653440) – Rīga · **62**
 
-## Reģ. Nr. 90001634668 (3)
+## Reģ. Nr. 90001634668 (2)
 
 Haszno Score: **60**/100
 
 - [Nodarbinātības organizators](https://haszno.com/hu/allasok/kulso/614923) – Ventspils · **60**
-- [Nodarbinātības aģents](https://haszno.com/hu/allasok/kulso/589399) – Rīga · **60**
 - [Karjeras konsultants](https://haszno.com/hu/allasok/kulso/589347) – Jūrmala · **60**
 
 ## Reģ. Nr. 90001669496 (2)
@@ -1627,19 +1579,19 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90001739473 (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Projekta koordinators](https://haszno.com/hu/allasok/kulso/635952) – Rīga · **62**
+- [Projekta koordinators](https://haszno.com/hu/allasok/kulso/635952) – Rīga · **60**
 - [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589252) – Rīga · **60**
 - [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589251) – Rīga · **60**
 - [Pamatdarbības struktūrvienības vadītājs /direktors (valsts pārvaldes jomā)](https://haszno.com/hu/allasok/kulso/589250) – Valmiera · **60**
 
 ## Reģ. Nr. 90001790030 (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Sētnieks](https://haszno.com/hu/allasok/kulso/635940) – Jūrmala · **62**
-- [Profesionālās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/635939) – Jūrmala · **62**
+- [Sētnieks](https://haszno.com/hu/allasok/kulso/635940) – Jūrmala · **60**
+- [Profesionālās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/635939) – Jūrmala · **60**
 - [Psihologs](https://haszno.com/hu/allasok/kulso/589524) – Jūrmala · **57**
 - [Karjeras konsultants](https://haszno.com/hu/allasok/kulso/589523) – Jūrmala · **57**
 
@@ -1651,9 +1603,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90001834941 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vecākais inspektors](https://haszno.com/hu/allasok/kulso/589389) – Ogre · **57**
+- [Vecākais inspektors](https://haszno.com/hu/allasok/kulso/589389) – Ogre · **54**
 
 ## Reģ. Nr. 90001893339 (4)
 
@@ -1672,9 +1624,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90002056972 (3)
 
-Haszno Score: **57**/100
+Haszno Score: **56**/100
 
-- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635933) – Rīga · **62**
+- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635933) – Rīga · **60**
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589807) – Rīga · **57**
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **52**
 
@@ -1695,9 +1647,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90002124925 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pamatdarbības atbalsta struktūrvienības VADĪTĀJS/ DIREKTORS](https://haszno.com/hu/allasok/kulso/589422) – Rīga · **57**
+- [Pamatdarbības atbalsta struktūrvienības VADĪTĀJS/ DIREKTORS](https://haszno.com/hu/allasok/kulso/589422) – Rīga · **54**
 
 ## Reģ. Nr. 90002128378 (3)
 
@@ -1715,9 +1667,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90002135242 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Jurists](https://haszno.com/hu/allasok/kulso/589390) – Rīga · **57**
+- [Jurists](https://haszno.com/hu/allasok/kulso/589390) – Rīga · **54**
 
 ## Reģ. Nr. 90002448818 (4)
 
@@ -1747,12 +1699,12 @@ Haszno Score: **62**/100
 
 ## Reģ. Nr. 90009067337 (5)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Personāla speciālists](https://haszno.com/hu/allasok/kulso/635930) – Smiltene · **64**
+- [Personāla speciālists](https://haszno.com/hu/allasok/kulso/635930) – Smiltene · **62**
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589713) – Smiltene · **59**
-- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589401) – Smiltene · **62**
-- [Sociālais darbinieks darbam ar ģimeni un bērniem](https://haszno.com/hu/allasok/kulso/589393) – Smiltene · **62**
+- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589401) – Smiltene · **59**
+- [Sociālais darbinieks darbam ar ģimeni un bērniem](https://haszno.com/hu/allasok/kulso/589393) – Smiltene · **59**
 - [Iepirkumu speciālists](https://haszno.com/hu/allasok/kulso/589288) – Smiltene · **62**
 
 ## Reģ. Nr. 90009099027 (5)
@@ -1762,7 +1714,7 @@ Haszno Score: **60**/100
 - [Eksperts](https://haszno.com/hu/allasok/kulso/589610) – Sigulda · **59**
 - [Eksperts](https://haszno.com/hu/allasok/kulso/589558) – Sigulda · **59**
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589474) – Sigulda · **59**
-- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589405) – Sigulda · **62**
+- [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589405) – Sigulda · **59**
 - [Vecākais eksperts](https://haszno.com/hu/allasok/kulso/589351) – Sigulda · **62**
 
 ## Reģ. Nr. 90009112024 (8)
@@ -1777,12 +1729,6 @@ Haszno Score: **62**/100
 - [Finansists](https://haszno.com/hu/allasok/kulso/589293) – Rīga · **62**
 - [Finansists](https://haszno.com/hu/allasok/kulso/589292) – Rīga · **62**
 - [Finansists](https://haszno.com/hu/allasok/kulso/589291) – Rīga · **62**
-
-## Reģ. Nr. 90009112679 (1)
-
-Haszno Score: **54**/100
-
-- [Jurists](https://haszno.com/hu/allasok/kulso/589498) – Rēzekne · **54**
 
 ## Reģ. Nr. 90009113532 (5)
 
@@ -1817,12 +1763,11 @@ Haszno Score: **57**/100
 - [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589638) – Saldus · **57**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/589491) – Saldus · **57**
 
-## Reģ. Nr. 90009114839 (2)
+## Reģ. Nr. 90009114839 (1)
 
 Haszno Score: **60**/100
 
 - [Bāriņtiesas priekšsēdētājs](https://haszno.com/hu/allasok/kulso/614906) – Valka · **60**
-- [Kultūras darba vadītājs](https://haszno.com/hu/allasok/kulso/589391) – Turna · **60**
 
 ## Reģ. Nr. 90009115092 (4)
 
@@ -1835,9 +1780,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90009115622 (3)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
-- [Ēku un apsaimniekojamās teritorijas pārzinis](https://haszno.com/hu/allasok/kulso/635964) – Balvi · **62**
+- [Ēku un apsaimniekojamās teritorijas pārzinis](https://haszno.com/hu/allasok/kulso/635964) – Balvi · **60**
 - [Ārsta palīgs/ feldšeris](https://haszno.com/hu/allasok/kulso/589772) – Krišjāņi · **57**
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589647) – Balvi · **57**
 
@@ -1866,23 +1811,17 @@ Haszno Score: **59**/100
 - [Sporta treneris](https://haszno.com/hu/allasok/kulso/589477) – Bauska · **59**
 - [Sporta treneris](https://haszno.com/hu/allasok/kulso/589476) – Bauska · **59**
 
-## Reģ. Nr. 90009116327 (1)
-
-Haszno Score: **54**/100
-
-- [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589903) – Gulbene · **54**
-
 ## Reģ. Nr. 90009118031 (7)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Sociālais rehabilitētājs](https://haszno.com/hu/allasok/kulso/653415) – Kalnciems · **64**
 - [Sociālais rehabilitētājs](https://haszno.com/hu/allasok/kulso/653414) – Eleja · **64**
 - [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/653413) – Kalnciems · **64**
-- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/635915) – Ozolnieki · **64**
-- [Aprūpētājs](https://haszno.com/hu/allasok/kulso/635914) – Ozolnieki · **64**
-- [Māsas palīgs](https://haszno.com/hu/allasok/kulso/635913) – Ozolnieki · **64**
-- [Fizioterapeits](https://haszno.com/hu/allasok/kulso/635912) – Ozolnieki · **64**
+- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/635915) – Ozolnieki · **62**
+- [Aprūpētājs](https://haszno.com/hu/allasok/kulso/635914) – Ozolnieki · **62**
+- [Māsas palīgs](https://haszno.com/hu/allasok/kulso/635913) – Ozolnieki · **62**
+- [Fizioterapeits](https://haszno.com/hu/allasok/kulso/635912) – Ozolnieki · **62**
 
 ## Reģ. Nr. 90009202489 (1)
 
@@ -2003,11 +1942,11 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90009476367 (3)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
 - [Fondu GLABĀTĀJS (arhīvu jomā)](https://haszno.com/hu/allasok/kulso/589666) – Rīga · **57**
 - [Darba aizsardzības vecākais speciālists](https://haszno.com/hu/allasok/kulso/589508) – Rīga · **57**
-- [Galvenais arhīvists](https://haszno.com/hu/allasok/kulso/589394) – Rīga · **60**
+- [Galvenais arhīvists](https://haszno.com/hu/allasok/kulso/589394) – Rīga · **57**
 
 ## Reģ. Nr. 90009621093 (3)
 
@@ -2019,9 +1958,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90010680747 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Pašvaldības iestādes vadītāja vietnieks /priekšnieka vietnieks](https://haszno.com/hu/allasok/kulso/635936) – Jelgava · **59**
+- [Pašvaldības iestādes vadītāja vietnieks /priekšnieka vietnieks](https://haszno.com/hu/allasok/kulso/635936) – Jelgava · **57**
 
 ## Reģ. Nr. 90010879256 (1)
 
@@ -2043,19 +1982,19 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90011524360 (5)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
 - [Pamatdarbības struktūrvienības vadītājs /direktors (informācijas un komunikācijas tehnoloģiju jomā)](https://haszno.com/hu/allasok/kulso/589908) – Rīga · **59**
 - [Pašvaldības pamatdarbības struktūrvienības vadītājs /direktors /priekšnieks](https://haszno.com/hu/allasok/kulso/589907) – Rīga · **59**
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589445) – Rīgā · **62**
-- [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589444) – Rīga · **62**
-- [Biroja administrators](https://haszno.com/hu/allasok/kulso/589443) – Rīga · **62**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589445) – Rīgā · **59**
+- [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589444) – Rīga · **59**
+- [Biroja administrators](https://haszno.com/hu/allasok/kulso/589443) – Rīga · **59**
 
 ## Reģ. Nr. 90011543130 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/589428) – Rīga · **57**
+- [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/589428) – Rīga · **54**
 
 ## Revpanda (1)
 

@@ -1,14 +1,20 @@
 # Pakistan – Pakisztán
 
-27 open jobs · 20 companies · Haszno Score 71/100
+28 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AceCPAs (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-Haszno Score: **65**/100
+- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Motive – Pakistan · **77** · 🆕
+- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – AceCPAs – Pakistan · **75** · 🆕
 
-- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **65**
+## AceCPAs (2)
+
+Haszno Score: **72**/100
+
+- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – Pakistan · **75** · 🆕
+- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **68**
 
 ## Any Where Talent (1)
 
@@ -32,11 +38,11 @@ Haszno Score: **73**/100
 
 ## Contour Software (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **71**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **69**
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Lahore, Punjab, Pakistan · **67**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **78**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **76**
 
 ## Cyber System (1)
 
@@ -81,22 +87,17 @@ Haszno Score: **77**/100
 
 - [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **77**
 
-## MM Coaching Limited (1)
-
-Haszno Score: **76**/100
-
-- [Inbound Appointment Setter \| Full-Time \| Remote](https://haszno.com/hu/allasok/kulso/513190) – Pakistan · **76**
-
 ## Mohsyn (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **70**
+- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **65**
 
-## Motive (3)
+## Motive (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77** · 🆕
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **72**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**

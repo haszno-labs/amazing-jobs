@@ -1,16 +1,15 @@
 # Üllő · Hungary – Magyarország
 
-21 open jobs · 6 companies · Haszno Score 81/100 · 🆕 5 new in 24 h
+21 open jobs · 6 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Projektiroda vezető](https://haszno.com/hu/allasok/kulso/760923) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 - [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
-- [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Rossmann HU – Üllő · **84** · 🆕
 
 ## Civil Ertek Egyesulet (1)
 
@@ -34,7 +33,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84** · 🆕
+- [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84**
 - [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **75**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **77**

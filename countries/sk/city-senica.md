@@ -108,9 +108,9 @@ Haszno Score: **77**/100
 
 ## MARRS, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/566378) – Senica · **75**
+- [Skladník](https://haszno.com/hu/allasok/kulso/566378) – Senica · **72**
 
 ## MGS PLUS SK, s.r.o. (1)
 

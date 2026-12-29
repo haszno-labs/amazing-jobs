@@ -1,13 +1,8 @@
 # Érd · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+18 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
-- [Lakatos](https://haszno.com/hu/allasok/kulso/750292) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
 
 ## Avl (1)
 
@@ -89,5 +84,5 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Lakatos](https://haszno.com/hu/allasok/kulso/750292) – Érd · **81** · 🆕
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Érd · **81** · 🆕
+- [Lakatos](https://haszno.com/hu/allasok/kulso/750292) – Érd · **81**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Érd · **81**

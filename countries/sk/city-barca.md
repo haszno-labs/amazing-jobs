@@ -54,12 +54,12 @@ Haszno Score: **77**/100
 
 ## Uniconn Technology Slovakia s. r. o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **71**
 - [Operátor / Operátorka výroby pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/574943) – Bahýľova, Barca · **69**
-- [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **74**
-- [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **74**
+- [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **71**
+- [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **71**
 
 ## Xinquan Slovakia Automotive Trim s. r. o. (7)
 

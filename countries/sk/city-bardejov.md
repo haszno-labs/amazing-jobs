@@ -1,18 +1,14 @@
 # Bardejov · Slovakia – Szlovákia
 
-30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+30 open jobs · 26 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – LIBRE design &amp; interior, s.r.o. – Bardejov · **82** · 🆕
-
 ## AGEL SK a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Primár/ka Interného a geriatrického oddelenia NsP Sv. Jakuba, n.o., Bardejov](https://haszno.com/hu/allasok/kulso/565776) – Svätého Jakuba 21, Bardejov · **84**
+- [Primár/ka Interného a geriatrického oddelenia NsP Sv. Jakuba, n.o., Bardejov](https://haszno.com/hu/allasok/kulso/565776) – Svätého Jakuba 21, Bardejov · **81**
 
 ## Arbeit Group (1)
 
@@ -22,9 +18,9 @@ Haszno Score: **64**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **84**
+- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82**
 
 ## cafe de france s. r. o. (1)
 
@@ -39,7 +35,7 @@ Haszno Score: **81**/100
 - [Obchodný asistent/asistentka](https://haszno.com/hu/allasok/kulso/582352) – Duklianska 17, Bardejov · **79**
 - [Skladník mraziarenského skladu – stabilná práca s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/579004) – Duklianska 17, Bardejov · **81**
 - [Skladník nočnej expedície](https://haszno.com/hu/allasok/kulso/578997) – Duklianska 17, Bardejov · **81**
-- [Pracovník SBS – vrátnik / vrátnička](https://haszno.com/hu/allasok/kulso/565530) – Duklianska 17, Bardejov · **84**
+- [Pracovník SBS – vrátnik / vrátnička](https://haszno.com/hu/allasok/kulso/565530) – Duklianska 17, Bardejov · **81**
 
 ## ČSOB Finančná skupina (1)
 
@@ -81,7 +77,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **82**/100
 
-- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82** · 🆕
+- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82**
 
 ## Management Solutions, s.r.o. (1)
 
@@ -139,16 +135,16 @@ Haszno Score: **62**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **68**
+- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **65**
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Pomocný pracovník/čka na upratovanie - skrátený úväzok 25 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/574746) – Bardejov · **64**
-- [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/557516) – Bardejov · **67**
+- [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/557516) – Bardejov · **64**
 
 ## VIJOFEL group s.r.o. (1)
 
@@ -164,6 +160,6 @@ Haszno Score: **80**/100
 
 ## woodbard s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Práca v e-shope](https://haszno.com/hu/allasok/kulso/565527) – Priemyselná, Bardejov · **69**
+- [Práca v e-shope](https://haszno.com/hu/allasok/kulso/565527) – Priemyselná, Bardejov · **66**

@@ -21,9 +21,9 @@ Haszno Score: **72**/100
 
 ## CHIRAMAX, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [prenájom kozmetiky aj s prístrojmi/IPL,Epilačný laser,Oxygen,lymfodrenáž a iné/](https://haszno.com/hu/allasok/kulso/591917) – SNP 110, Trebišov · **70**
+- [prenájom kozmetiky aj s prístrojmi/IPL,Epilačný laser,Oxygen,lymfodrenáž a iné/](https://haszno.com/hu/allasok/kulso/591917) – SNP 110, Trebišov · **66**
 
 ## ChocoSuc Partner, s.r.o. (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **76**/100
 
 ## Mallogistic s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **64**
+- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **60**
 
 ## Newport Group, a.s. (1)
 
@@ -104,9 +104,9 @@ Haszno Score: **71**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Osobný poradca/poradkyňa klienta Trebišov](https://haszno.com/hu/allasok/kulso/567084) – Trebišov · **80**
+- [Osobný poradca/poradkyňa klienta Trebišov](https://haszno.com/hu/allasok/kulso/567084) – Trebišov · **77**
 
 ## Yucatan Transport s. r. o. (1)
 

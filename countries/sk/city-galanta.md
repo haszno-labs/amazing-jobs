@@ -1,12 +1,8 @@
 # Galanta · Slovakia – Szlovákia
 
-48 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+48 open jobs · 38 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/756895) – PROVIDENTIA – Veterná, Kolónia, Galanta · **69** · 🆕
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -51,15 +47,15 @@ Haszno Score: **79**/100
 
 ## Black Swan Investment Fund 1, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **71**
+- [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **68**
 
 ## Čerpacie stanice OMV Slovensko (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **66**
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **64**
 
 ## ČSOB Finančná skupina (1)
 
@@ -75,9 +71,9 @@ Haszno Score: **62**/100
 
 ## Danucem Slovensko a.s. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/608459) – Galanta · **86**
+- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/608459) – Galanta · **84**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/588482) – Galanta · **81**
 
 ## E.M.A. - ELEKTROMATERIÁL spol s r.o. (1)
@@ -96,7 +92,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **81**/100
 
-- [Quality Engineer for Automotive](https://haszno.com/hu/allasok/kulso/633688) – Galanta · **84**
+- [Quality Engineer for Automotive](https://haszno.com/hu/allasok/kulso/633688) – Galanta · **82**
 - [Projektový manažér/Projektová manažérka](https://haszno.com/hu/allasok/kulso/609106) – Kolónia 3232/46, Galanta · **80**
 - [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **80**
 
@@ -170,7 +166,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **69**/100
 
-- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/756895) – Veterná, Kolónia, Galanta · **69** · 🆕
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/756895) – Veterná, Kolónia, Galanta · **69**
 
 ## PROXENTA a. s. (1)
 
@@ -218,9 +214,9 @@ Haszno Score: **71**/100
 
 ## Travel Alvaro s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Marketingový špecialista](https://haszno.com/hu/allasok/kulso/565879) – Vajanského, Galanta · **71**
+- [Marketingový špecialista](https://haszno.com/hu/allasok/kulso/565879) – Vajanského, Galanta · **68**
 
 ## TSR Slovakia, s.r.o. (1)
 
@@ -236,9 +232,9 @@ Haszno Score: **69**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **82**
+- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **79**
 
 ## ZUBGA s.r.o. (1)
 

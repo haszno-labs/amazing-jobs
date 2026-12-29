@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-34 open jobs · 29 companies · Haszno Score 73/100
+34 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,15 +12,15 @@ Haszno Score: **80**/100
 
 ## AGEL SK a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Sestra - inštrumentárka na operačnú sálu s náborovým príspevkom 3000 Eur](https://haszno.com/hu/allasok/kulso/567081) – Univerzitná nemocnica AGEL Milosrdní bratia, Treskoňova, Staré Mesto · **84**
+- [Sestra - inštrumentárka na operačnú sálu s náborovým príspevkom 3000 Eur](https://haszno.com/hu/allasok/kulso/567081) – Univerzitná nemocnica AGEL Milosrdní bratia, Treskoňova, Staré Mesto · **81**
 
 ## ALIEN RESORT s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71**
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **69**
 
 ## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **62**/100
 
 ## Avicenna pharmacy, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **71**
+- [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **69**
 
 ## BAM - EKO a.s. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **66**/100
 
 ## FIVESTARLIVING s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **72**
+- [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **68**
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
@@ -167,9 +167,9 @@ Haszno Score: **69**/100
 
 ## Univerzitná nemocnica - Nemocnica svätého Michala, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **74**
+- [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **71**
 
 ## Veľvyslanectvo Slovinskej republiky (1)
 

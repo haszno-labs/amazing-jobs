@@ -1,13 +1,21 @@
 # Thailand – Thaiföld
 
-24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 16 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – NOUS AI, Inc. – Thailand · **83** · 🆕
+- [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Binance – Thailand · remote · **80** · 🆕
 - [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Seagate Technology, LLC – Thailand · **78** · 🆕
 - [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – GSG Impact – Thailand · **70** · 🆕
+
+## Binance (1)
+
+Haszno Score: **80**/100
+
+- [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Thailand · remote · **80** · 🆕
 
 ## BJAK (5)
 
@@ -59,6 +67,12 @@ Haszno Score: **71**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **71**
 
+## NOUS AI, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **83** · 🆕
+
 ## Osotspa (2)
 
 Haszno Score: **69**/100
@@ -68,9 +82,9 @@ Haszno Score: **69**/100
 
 ## Recruitment CoSourcing (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **65**
+- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **63**
 
 ## Rippling (1)
 
@@ -92,15 +106,9 @@ Haszno Score: **73**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **73**
-
-## Tongues Translation Services LLC (1)
-
-Haszno Score: **73**/100
-
-- [Audio Editor -Thai Native](https://haszno.com/hu/allasok/kulso/513370) – Thailand · **73**
+- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **68**
 
 ## Welo Global (1)
 

@@ -6,9 +6,9 @@
 
 ## Mozilla (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602962) – Finland · **72**
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602962) – Finland · **70**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529756) – Finland · **70**
 
 ## OP Pohjola (1)

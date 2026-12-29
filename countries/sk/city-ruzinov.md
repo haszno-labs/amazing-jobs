@@ -81,7 +81,7 @@ Haszno Score: **64**/100
 Haszno Score: **75**/100
 
 - [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **76**
-- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **76**
+- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **73**
 
@@ -135,9 +135,9 @@ Haszno Score: **79**/100
 
 ## D66 s.r.o (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Predavač/ka v klenotníctve TOLLINI Eurovea](https://haszno.com/hu/allasok/kulso/557502) – Eurovea, Pribinova, Ružinov · **79**
+- [Predavač/ka v klenotníctve TOLLINI Eurovea](https://haszno.com/hu/allasok/kulso/557502) – Eurovea, Pribinova, Ružinov · **76**
 
 ## DALNO kuchyne (1)
 
@@ -210,9 +210,9 @@ Haszno Score: **66**/100
 
 ## Junior Achievement Slovensko (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Kreatívny Tvorca digitálneho obsahu pre neziskovku JA Slovensko](https://haszno.com/hu/allasok/kulso/633695) – Haburská 49C, Ružinov · **71**
+- [Kreatívny Tvorca digitálneho obsahu pre neziskovku JA Slovensko](https://haszno.com/hu/allasok/kulso/633695) – Haburská 49C, Ružinov · **69**
 
 ## Justin Paukin (1)
 
@@ -247,9 +247,9 @@ Haszno Score: **81**/100
 
 ## Letové prevádzkové služby Slovenskej republiky, štátny podnik (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **74**
+- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **71**
 
 ## LMT Group s.r.o. (1)
 
@@ -259,9 +259,9 @@ Haszno Score: **68**/100
 
 ## M Concept s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **71**
+- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **69**
 
 ## MARTINA MK s. r. o. (1)
 
@@ -477,9 +477,9 @@ Haszno Score: **60**/100
 
 ## XXXLutz (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – Galvaniho 11, Ružinov · **76**
+- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – Galvaniho 11, Ružinov · **74**
 
 ## Základná škola, Medzilaborecká 11, Bratislava (2)
 

@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-25 open jobs · 22 companies · Haszno Score 76/100
+25 open jobs · 22 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **68**/100
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **65**
+- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **63**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **75**/100
 
 ## Gyhg Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
+- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **71**
 
 ## Istroseed Zrt. (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **67**/100
 
 ## Top-Estate Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **85**
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **83**
 
 ## Tranzit Ker Zrt. (1)
 

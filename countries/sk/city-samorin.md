@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 73/100
+25 open jobs · 16 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,7 +33,7 @@ Haszno Score: **71**/100
 - [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/575150) – Šamorín · **71**
 - [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/575144) – Šamorín · **69**
 - [Recepčná/recepčný v kasíne Admiral](https://haszno.com/hu/allasok/kulso/574719) – Šamorín · **73**
-- [Krupiér/krupierka v kasíne - krupiérsky kurz](https://haszno.com/hu/allasok/kulso/566237) – Šamorín · **74**
+- [Krupiér/krupierka v kasíne - krupiérsky kurz](https://haszno.com/hu/allasok/kulso/566237) – Šamorín · **71**
 
 ## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
 
@@ -97,14 +97,14 @@ Haszno Score: **74**/100
 
 ## SPIRIT s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **72**
-- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **81**
+- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **77**
 
 ## TERNO real estate s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Zástupca vedúceho predajne (M/Ž) TERNO - nová predajňa v Šamoríne](https://haszno.com/hu/allasok/kulso/554913) – Šamorín · **84**
-- [Vedúci predajne (M/Ž) TERNO - Šamorín](https://haszno.com/hu/allasok/kulso/554912) – Šamorín · **84**
+- [Zástupca vedúceho predajne (M/Ž) TERNO - nová predajňa v Šamoríne](https://haszno.com/hu/allasok/kulso/554913) – Šamorín · **81**
+- [Vedúci predajne (M/Ž) TERNO - Šamorín](https://haszno.com/hu/allasok/kulso/554912) – Šamorín · **81**

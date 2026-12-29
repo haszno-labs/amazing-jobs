@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-71 open jobs · 28 companies · Haszno Score 81/100
+70 open jobs · 28 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,9 +80,9 @@ Haszno Score: **71**/100
 
 ## Fogarasi Ép-Gépész Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **81**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
@@ -100,12 +100,11 @@ Haszno Score: **73**/100
 
 - [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **73**
 
-## Humán Centrum Kft. (2)
+## Humán Centrum Kft. (1)
 
 Haszno Score: **81**/100
 
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **81**
-- [Gyógyszergyártó-csomagoló](https://haszno.com/hu/allasok/kulso/559994) – Miskolc · **81**
 
 ## Jasztej Kft. (1)
 
@@ -148,14 +147,14 @@ Haszno Score: **77**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **78**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **82**
 - [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **75**
-- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **82**
-- [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **82**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **82**
+- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **79**
+- [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **79**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **79**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **82**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
@@ -205,11 +204,11 @@ Haszno Score: **76**/100
 
 ## wherewework Jobs (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **77**
-- [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **79**
-- [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **79**
+- [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
+- [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **77**
+- [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **77**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/660393) – Miskolc · **77**
 - [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **77**
 - [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – Miskolc · **84**

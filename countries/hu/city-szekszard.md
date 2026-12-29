@@ -92,6 +92,6 @@ Haszno Score: **75**/100
 
 ## Tolna Megyei Kormányhivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **80**
+- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **78**

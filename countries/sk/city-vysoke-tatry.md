@@ -1,12 +1,8 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-29 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+29 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – SOREA, spol. s r.o. – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
 
 ## APLEND, s.r.o. (3)
 
@@ -88,16 +84,16 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
+- [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – Tatranská Lomnica, Vysoké Tatry · **78**
 - [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **73**
 - [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **73**
 - [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **76**
 
 ## Tatry mountain resorts, a.s. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **84**
+- [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **81**
 - [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **82**
 
 ## TRINITY HOTELS, s.r.o. (3)

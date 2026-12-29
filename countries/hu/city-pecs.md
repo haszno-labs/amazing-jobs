@@ -1,13 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
-- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Concentrix – Pécs · **84** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -23,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **73**
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **71**
 
 ## Cnc Partner Kft. (1)
 
@@ -39,7 +38,7 @@ Haszno Score: **81**/100
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Pécs · remote · **80** · 🆕
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
-- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84** · 🆕
+- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Pécs · **84**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **84**
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
@@ -153,11 +152,11 @@ Haszno Score: **73**/100
 
 ## Prodiák Iskolaszövetkezet (3)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **92**
+- [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **90**
 - [Kutatási asszisztens](https://haszno.com/hu/allasok/kulso/659243) – Pécs · **90**
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **90**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
 
 ## Raben Trans European Hungary Kft. (1)
 

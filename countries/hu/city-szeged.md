@@ -1,14 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-52 open jobs · 44 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+52 open jobs · 44 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
-- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -80,9 +78,9 @@ Haszno Score: **88**/100
 
 ## DEKRA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
+- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **75**
 
 ## E Hungary Zrt. (1)
 
@@ -267,8 +265,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81** · 🆕
-- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81** · 🆕
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81**
+- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81**
 
 ## Xeronext Kft. (1)
 

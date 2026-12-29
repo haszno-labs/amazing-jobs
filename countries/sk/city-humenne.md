@@ -1,19 +1,14 @@
 # Humenné · Slovakia – Szlovákia
 
-24 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+24 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – PATRIX Quality s. r. o. – Humenné · **65** · 🆕
-- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – ANDRITZ Slovakia s.r.o. – Humenné · **86** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (5)
 
 Haszno Score: **81**/100
 
-- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – Humenné · **86** · 🆕
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – Humenné · **86**
 - [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **86**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **72**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **81**
@@ -83,15 +78,15 @@ Haszno Score: **79**/100
 
 Haszno Score: **65**/100
 
-- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – Humenné · **65** · 🆕
+- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – Humenné · **65**
 
 ## PLASTOBAL SK s. r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Skladník/čka - v sklade PLASTOBAL Jasenov](https://haszno.com/hu/allasok/kulso/574733) – Humenné · **73**
 - [Vedúci dopravy a špeditér (m/ž) – riadenie vlastného vozového parku PLASTOBAL](https://haszno.com/hu/allasok/kulso/574675) – Humenné · **71**
-- [Vodič/čka kamiónu v PLASTOBALE – SK/CZ \| Víkendy doma](https://haszno.com/hu/allasok/kulso/566016) – Humenné · **76**
+- [Vodič/čka kamiónu v PLASTOBALE – SK/CZ \| Víkendy doma](https://haszno.com/hu/allasok/kulso/566016) – Humenné · **73**
 
 ## Prima banka Slovensko, a.s. (1)
 

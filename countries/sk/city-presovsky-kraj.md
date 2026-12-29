@@ -1,14 +1,14 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-35 open jobs · 24 companies · Haszno Score 76/100
+35 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Aduco, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **74**
+- [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **71**
 
 ## ARBET - WORKS, s. r. o. (1)
 
@@ -91,9 +91,9 @@ Haszno Score: **77**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **76**
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74**
 - [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **71**
 - [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **71**
 
@@ -105,9 +105,9 @@ Haszno Score: **63**/100
 
 ## Mušla eu s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **76**
 
 ## Persona Grata HR s.r.o. (2)
 
@@ -118,9 +118,9 @@ Haszno Score: **82**/100
 
 ## Pharmonia s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Medicínsky/a Reprezentant/ka - NEU, URO produkty](https://haszno.com/hu/allasok/kulso/633493) – Žilinský kraj, Prešovský kraj · **86**
+- [Medicínsky/a Reprezentant/ka - NEU, URO produkty](https://haszno.com/hu/allasok/kulso/633493) – Žilinský kraj, Prešovský kraj · **84**
 - [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **81**
 
 ## PRO Business Solutions s.r.o. (1)

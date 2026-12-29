@@ -1,14 +1,8 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-66 open jobs · 48 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+66 open jobs · 48 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Bachfort s. r. o. – Žilinský kraj · **71** · 🆕
-- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – PROPLUSCO spol. s r. o. – Žilinský kraj · **78** · 🆕
-- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Uti s.r.o. – Žilinský kraj · **80** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -51,7 +45,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Žilinský kraj · **71** · 🆕
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Žilinský kraj · **71**
 
 ## BILLA s.r.o. (1)
 
@@ -119,9 +113,9 @@ Haszno Score: **79**/100
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Poď do nášho tímu ako IQOS Sales Expert/ka v trafikách (Tvrdošín, Martin) a nové pozícia v novom roku - Bytča/Žilina](https://haszno.com/hu/allasok/kulso/548780) – Žilinský kraj · **76**
+- [Poď do nášho tímu ako IQOS Sales Expert/ka v trafikách (Tvrdošín, Martin) a nové pozícia v novom roku - Bytča/Žilina](https://haszno.com/hu/allasok/kulso/548780) – Žilinský kraj · **73**
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
@@ -181,9 +175,9 @@ Haszno Score: **84**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **78**
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76**
 
 ## Milan Šmahajčík (1)
 
@@ -216,7 +210,7 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [CNC Operátor/ka v Gbeľanoch. Mzda aj 1640 EUR.](https://haszno.com/hu/allasok/kulso/756907) – Žilinský kraj · **73**
-- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – Žilinský kraj · **78** · 🆕
+- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – Žilinský kraj · **78**
 
 ## RS Mansory s.r.o. (1)
 
@@ -283,7 +277,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Žilinský kraj · **80** · 🆕
+- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Žilinský kraj · **80**
 
 ## VÁHOSTAV, a.s. (2)
 

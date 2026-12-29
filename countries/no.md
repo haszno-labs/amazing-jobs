@@ -6,9 +6,9 @@
 
 ## Accenture Nordics (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/637763) – Oslo, Norway · **71**
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/637763) – Oslo, Norway · **69**
 
 ## Armada (1)
 

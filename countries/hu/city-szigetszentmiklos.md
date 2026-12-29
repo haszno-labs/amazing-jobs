@@ -44,9 +44,9 @@ Haszno Score: **71**/100
 
 ## Mateco-Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **86**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **84**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -83,9 +83,9 @@ Haszno Score: **68**/100
 
 ## TR, part of the Trifast plc group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **76**
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **74**
 
 ## Trenkwalder (1)
 

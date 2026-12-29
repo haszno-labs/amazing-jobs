@@ -1,15 +1,16 @@
 # China – Kína
 
-91 open jobs · 52 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+92 open jobs · 52 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
+- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – BJAK – China · remote · **76** · 🆕
-- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 
 ## ABB (2)
 
@@ -25,10 +26,11 @@ Haszno Score: **72**/100
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **72**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **72**
 
-## AbbVie (2)
+## AbbVie (3)
 
 Haszno Score: **75**/100
 
+- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77** · 🆕
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
 
@@ -67,9 +69,9 @@ Haszno Score: **75**/100
 
 ## Bausch Health (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **73**
 
 ## BJAK (18)
 
@@ -110,7 +112,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **71**/100
 
-- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **72** · 🆕
+- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **72**
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70**
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70**
 - [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70**
@@ -184,15 +186,15 @@ Haszno Score: **85**/100
 
 ## Fortive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **75**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **72**
 
 ## GE HealthCare (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **80**
+- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **75**
 
 ## Gilead Sciences (1)
 
@@ -200,17 +202,17 @@ Haszno Score: **65**/100
 
 - [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **65**
 
+## Global LT (1)
+
+Haszno Score: **70**/100
+
+- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70** · 🆕
+
 ## HSBC (1)
 
 Haszno Score: **60**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **60**
-
-## Hudl (1)
-
-Haszno Score: **71**/100
-
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **71**
 
 ## Orange Connex (1)
 
@@ -294,10 +296,10 @@ Haszno Score: **65**/100
 
 ## Welo Global (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **83**
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **75**
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **73**
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **74**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **74**
 

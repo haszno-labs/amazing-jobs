@@ -1,11 +1,15 @@
 # South Africa – Dél-afrikai Köztársaság
 
-32 open jobs · 23 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+36 open jobs · 24 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – Codekeeper – South Africa · **77** · 🆕
+- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – Codekeeper – South Africa · **77** · 🆕
+- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – Codekeeper – South Africa · **77** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – Codekeeper – South Africa · **77** · 🆕
 - [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – ISTA Personnel Solutions – South Africa · **70** · 🆕
 - [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – Bateman Collective – South Africa · **70** · 🆕
 - [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – World Fuel Services – South Africa · **75** · 🆕
@@ -14,7 +18,6 @@
 - [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – 2U – South Africa · **73** · 🆕
 - [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – Mediboost – South Africa · **70** · 🆕
 - [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – Exclusively Remote – South Africa · **73** · 🆕
-- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – Exclusively Remote – South Africa · **73** · 🆕
 
 ## 1Nebula (1)
 
@@ -46,11 +49,20 @@ Haszno Score: **70**/100
 
 - [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – South Africa · **70** · 🆕
 
+## Codekeeper (4)
+
+Haszno Score: **77**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **77** · 🆕
+- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **77** · 🆕
+- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **77** · 🆕
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **77** · 🆕
+
 ## Exclusively Remote (3)
 
 Haszno Score: **71**/100
 
-- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73** · 🆕
+- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73**
 - [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73** · 🆕
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**
 
@@ -125,9 +137,9 @@ Haszno Score: **80**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **72**
+- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **70**
 - [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **70**
 
 ## QuickTeam (1)

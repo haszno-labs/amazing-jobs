@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **78** · 🆕
-- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **80** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -139,15 +138,15 @@ Haszno Score: **83**/100
 
 Haszno Score: **88**/100
 
-- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **88** · 🆕
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **88**
 
 ## OPSWAT (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **78** · 🆕
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **82**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80** · 🆕
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **76**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
 
 ## Orszagos Verellato Szolgalat (1)
 
@@ -163,9 +162,9 @@ Haszno Score: **78**/100
 
 ## Praktiker (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **82**
+- [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **80**
 
 ## Rapko Door Kft. (1)
 
@@ -218,9 +217,9 @@ Haszno Score: **67**/100
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **83**
+- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **81**
 
 ## VÖRÖSKŐ Kft. (1)
 

@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-31 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+32 open jobs · 17 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – New Energy Nexus – South Korea · **73** · 🆕
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Toss – Seoul, South Korea · **72** · 🆕
 
 ## Aghanim (1)
@@ -40,9 +41,9 @@ Haszno Score: **75**/100
 
 ## Duolingo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **71**
+- [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **69**
 
 ## GitLab (5)
 
@@ -51,7 +52,7 @@ Haszno Score: **80**/100
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83**
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **83**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **81**
-- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **78**
+- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **76**
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **76**
 
 ## Google (1)
@@ -89,6 +90,12 @@ Haszno Score: **78**/100
 Haszno Score: **56**/100
 
 - [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **56**
+
+## New Energy Nexus (1)
+
+Haszno Score: **73**/100
+
+- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **73** · 🆕
 
 ## Precision Medicine Group (2)
 

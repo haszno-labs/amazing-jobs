@@ -1,12 +1,8 @@
 # Ružomberok · Slovakia – Szlovákia
 
-46 open jobs · 40 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+46 open jobs · 40 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – TESEC, s.r.o. – Ružomberok · **82** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -89,16 +85,16 @@ Haszno Score: **75**/100
 
 ## JANAKA s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **62**
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **60**
 
 ## Jozef Badánik - BADAS (2)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **62**
-- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **68**
+- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **65**
 
 ## Kallis, s.r.o. (2)
 
@@ -233,7 +229,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – Ružomberok · **82** · 🆕
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – Ružomberok · **82**
 
 ## TRANSFER \| Personálna agentúra (1)
 

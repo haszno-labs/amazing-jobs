@@ -1,13 +1,8 @@
 # Kecskemét · Hungary – Magyarország
 
-51 open jobs · 33 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+51 open jobs · 33 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Mind-Diák Iskolaszövetkezet – Kecskemét · **84** · 🆕
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Mind-Diák Iskolaszövetkezet – Kecskemét · **77** · 🆕
 
 ## ABB (1)
 
@@ -46,9 +41,9 @@ Haszno Score: **81**/100
 
 ## D B Z Vill Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **73**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **71**
 
 ## Duvenbeck Immo Kft. (2)
 
@@ -162,8 +157,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Kecskemét · **84** · 🆕
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77** · 🆕
+- [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Kecskemét · **84**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77**
 
 ## Mobis Hungary Kft. (1)
 
@@ -209,7 +204,7 @@ Haszno Score: **75**/100
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77**
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **72**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **70**
 
 ## VÖRÖSKŐ Kft. (3)
 

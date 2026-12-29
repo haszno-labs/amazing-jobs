@@ -1,8 +1,14 @@
 # Indonesia – Indonézia
 
-17 open jobs · 15 companies · Haszno Score 71/100
+20 open jobs · 17 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **73** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **73** · 🆕
+- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – NOUS AI, Inc. – Indonesia · **83** · 🆕
 
 ## AXA Mandiri Financial Services (1)
 
@@ -31,9 +37,9 @@ Haszno Score: **73**/100
 
 ## DECA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **63**
 
 ## Game5Mobile (1)
 
@@ -49,9 +55,15 @@ Haszno Score: **75**/100
 
 ## Maker Lab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **70**
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **65**
+
+## NOUS AI, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **83** · 🆕
 
 ## PT.Bina Kompetisi Indonesia (1)
 
@@ -95,3 +107,10 @@ Haszno Score: **63**/100
 Haszno Score: **76**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
+
+## WRS Health (2)
+
+Haszno Score: **73**/100
+
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **73** · 🆕
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **73** · 🆕

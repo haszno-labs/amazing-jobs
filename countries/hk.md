@@ -1,14 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-28 open jobs · 11 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+29 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – BJAK – Hong Kong · **80** · 🆕
-- [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – OKX – Hong Kong, Hong Kong SAR · **81** · 🆕
-- [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
+- [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Binance – Hong Kong SAR China · remote · **82** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -16,10 +14,11 @@ Haszno Score: **62**/100
 
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **62**
 
-## Binance (2)
+## Binance (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82** · 🆕
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **77**
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **75**
 
@@ -27,7 +26,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **80** · 🆕
+- [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **80**
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – Hong Kong SAR China · remote · **80**
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **76**
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **76**
@@ -74,8 +73,8 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **81**
-- [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **81** · 🆕
-- [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **79** · 🆕
+- [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **81**
+- [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **79**
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**
 - [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **79**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **79**

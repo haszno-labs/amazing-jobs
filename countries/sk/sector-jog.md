@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,9 +60,9 @@ Haszno Score: **70**/100
 
 ## Evolveum s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Security &amp; Compliance Engineer](https://haszno.com/hu/allasok/kulso/633648) – Slovakia · remote · **74**
+- [Security &amp; Compliance Engineer](https://haszno.com/hu/allasok/kulso/633648) – Slovakia · remote · **72**
 
 ## exe, a.s. (1)
 

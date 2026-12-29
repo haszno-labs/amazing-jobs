@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-52 open jobs · 40 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+49 open jobs · 37 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **76**/100
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78**
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **73**
 
-## Ajax Systems (1)
-
-Haszno Score: **75**/100
-
-- [Technical Manager (Ireland)](https://haszno.com/hu/allasok/kulso/455587) – Ireland · remote · **75**
-
 ## AlertMedia (1)
 
 Haszno Score: **78**/100
@@ -35,9 +29,9 @@ Haszno Score: **78**/100
 
 ## AlphaSense (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – Ireland · remote · **81**
+- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – Ireland · remote · **79**
 
 ## Aptiv (1)
 
@@ -92,16 +86,16 @@ Haszno Score: **74**/100
 
 ## Dr.Shane Cadden (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Dentist](https://haszno.com/hu/allasok/kulso/633473) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
-- [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
+- [Dentist](https://haszno.com/hu/allasok/kulso/633473) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **69**
+- [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **69**
 
 ## Dropbox (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **78**
+- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **73**
 
 ## Dun &amp; Bradstreet (1)
 
@@ -150,12 +144,6 @@ Haszno Score: **80**/100
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
 
-## Nearform (1)
-
-Haszno Score: **69**/100
-
-- [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **69**
-
 ## OpenText (3)
 
 Haszno Score: **67**/100
@@ -196,9 +184,9 @@ Haszno Score: **64**/100
 
 ## Speechify (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **70**
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **68**
 
 ## The Clorox Company (1)
 
@@ -229,12 +217,6 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **80**
-
-## Valsoft Corporation (1)
-
-Haszno Score: **73**/100
-
-- [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **73**
 
 ## Veolia (1)
 

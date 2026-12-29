@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T02:11:32.474Z</updated>
+  <updated>2026-12-29T04:55:18.595Z</updated>
   <entry>
     <title>Senior Digital Designer, FYUL Brand – FYUL</title>
     <id>https://haszno.com/hu/allasok/kulso/670974</id>
@@ -141,30 +141,6 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Rīga · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>MĀSA/ vispārējās aprūpes MĀSA – Reģ. Nr. 40900035103</title>
-    <id>https://haszno.com/hu/allasok/kulso/653451</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653451"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Ziedkalnes 3 · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Veļas pārzinis – Reģ. Nr. 40900035103</title>
-    <id>https://haszno.com/hu/allasok/kulso/653450</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653450"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Jelgava · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Ēkas dežurants – Reģ. Nr. 40900035103</title>
-    <id>https://haszno.com/hu/allasok/kulso/653449</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653449"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Jelgava · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>Pavārs – Reģ. Nr. 90000030574</title>
@@ -405,5 +381,29 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Rēzekne · Haszno Score 62/100</summary>
+  </entry>
+  <entry>
+    <title>Pavārs – Reģ. Nr. 90000025446</title>
+    <id>https://haszno.com/hu/allasok/kulso/653418</id>
+    <link href="https://haszno.com/hu/allasok/kulso/653418"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Rēzekne · Haszno Score 62/100</summary>
+  </entry>
+  <entry>
+    <title>Jurists – Reģ. Nr. 90000041898</title>
+    <id>https://haszno.com/hu/allasok/kulso/653417</id>
+    <link href="https://haszno.com/hu/allasok/kulso/653417"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Jelgava · Haszno Score 64/100</summary>
+  </entry>
+  <entry>
+    <title>Personāla speciālists – Reģ. Nr. 90002448818</title>
+    <id>https://haszno.com/hu/allasok/kulso/653416</id>
+    <link href="https://haszno.com/hu/allasok/kulso/653416"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Rīga · Haszno Score 62/100</summary>
   </entry>
 </feed>

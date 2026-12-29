@@ -99,10 +99,10 @@ Haszno Score: **73**/100
 
 ## ESET, spol. s r.o. (3)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [AI Researcher for AI Stack Security (m/f/n)](https://haszno.com/hu/allasok/kulso/591803) – Bratislava · **61**
-- [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **64**
+- [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **61**
 - [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **64**
 
 ## Fores Technology Group (1)
@@ -151,9 +151,9 @@ Haszno Score: **72**/100
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
-- [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **64**
+- [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **61**
 
 ## Pro HR (4)
 
@@ -178,15 +178,15 @@ Haszno Score: **77**/100
 
 ## Seznam.cz Slovensko, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Machine Learning Researcher – Advertising Systems](https://haszno.com/hu/allasok/kulso/633704) – Bottova 2a, Bratislava · **77**
+- [Machine Learning Researcher – Advertising Systems](https://haszno.com/hu/allasok/kulso/633704) – Bottova 2a, Bratislava · **75**
 
 ## SHP Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Solutions Architect &amp; Engineer](https://haszno.com/hu/allasok/kulso/633388) – Bratislava · **69**
+- [AI Solutions Architect &amp; Engineer](https://haszno.com/hu/allasok/kulso/633388) – Bratislava · **67**
 
 ## Slovak Telekom, a.s. (1)
 
@@ -222,9 +222,9 @@ Haszno Score: **75**/100
 
 ## teamative a.s. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [AI Developer\: študent/ka na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/633552) – Bratislava · **86**
+- [AI Developer\: študent/ka na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/633552) – Bratislava · **84**
 
 ## The Capital Markets Company Slovakia, s. r. o. (2)
 

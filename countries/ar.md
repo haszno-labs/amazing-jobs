@@ -1,20 +1,17 @@
 # Argentina – Argentína
 
-63 open jobs · 46 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+64 open jobs · 48 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **75** · 🆕
+- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Codekeeper – Argentina · **77** · 🆕
 - [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Cashea – Argentina · **70** · 🆕
 - [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Veolia – Argentina · **77** · 🆕
 - [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Relm Insurance – Argentina · **70** · 🆕
-
-## Acclaro (1)
-
-Haszno Score: **65**/100
-
-- [Senior Contract Manager](https://haszno.com/hu/allasok/kulso/513274) – Argentina · **65**
 
 ## Allata (1)
 
@@ -58,6 +55,12 @@ Haszno Score: **76**/100
 
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **76**
 
+## Codekeeper (1)
+
+Haszno Score: **77**/100
+
+- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **77** · 🆕
+
 ## Consultec-TI (1)
 
 Haszno Score: **68**/100
@@ -91,9 +94,9 @@ Haszno Score: **78**/100
 
 ## EMCD (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **73**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **68**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -122,19 +125,19 @@ Haszno Score: **68**/100
 
 ## Halter (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **76**
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **73**
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **73**
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **73**
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **73**
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **71**
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **71**
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **71**
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **71**
 
 ## Happy Agencies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **66**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -154,15 +157,15 @@ Haszno Score: **73**/100
 
 ## Mitto (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **68**
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **66**
 
 ## Mize (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **63**
 
 ## On City (1)
 
@@ -207,11 +210,17 @@ Haszno Score: **70**/100
 
 - [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **70** · 🆕
 
+## Sezzle (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75** · 🆕
+
 ## Softtek (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **75**
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
@@ -230,9 +239,15 @@ Haszno Score: **73**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **85**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **80**
+
+## Stefanini (1)
+
+Haszno Score: **75**/100
+
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **75** · 🆕
 
 ## Superside (1)
 
@@ -284,12 +299,11 @@ Haszno Score: **70**/100
 
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **78**
-- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **74**
 
 ## Welocalize (1)
 

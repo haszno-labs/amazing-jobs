@@ -1,12 +1,8 @@
 # Michalovce · Slovakia – Szlovákia
 
-41 open jobs · 31 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+41 open jobs · 31 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
 ## Arimex Bratislava spol. s r.o. (1)
 
@@ -116,15 +112,15 @@ Haszno Score: **69**/100
 
 ## SLADOVŇA, a.s. Michalovce (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Mzdový/á účtovník/čka - fakturant/ka](https://haszno.com/hu/allasok/kulso/607504) – Močarianska 14, Michalovce · **77**
+- [Mzdový/á účtovník/čka - fakturant/ka](https://haszno.com/hu/allasok/kulso/607504) – Močarianska 14, Michalovce · **75**
 
 ## SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. (1)
 
 Haszno Score: **77**/100
 
-- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – Továrenská 6, Michalovce · **77** · 🆕
+- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – Továrenská 6, Michalovce · **77**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -152,9 +148,9 @@ Haszno Score: **65**/100
 
 ## Unomedical s.r.o. (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Engineer II - Research and Development](https://haszno.com/hu/allasok/kulso/608882) – Priemyselný park 3, Michalovce · **86**
+- [Engineer II - Research and Development](https://haszno.com/hu/allasok/kulso/608882) – Priemyselný park 3, Michalovce · **84**
 - [Technician I](https://haszno.com/hu/allasok/kulso/585791) – Priemyselný park 3, Michalovce · **81**
 - [Production Operator](https://haszno.com/hu/allasok/kulso/585790) – Priemyselný park 3, Michalovce · **81**
 - [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **81**
@@ -175,9 +171,9 @@ Haszno Score: **76**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **80**
+- [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **77**
 - [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
 
 ## WESTech, spol. s r.o. (1)

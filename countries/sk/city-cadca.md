@@ -1,6 +1,6 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 13 companies · Haszno Score 74/100
+15 open jobs · 13 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@ Haszno Score: **83**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **78**
+- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -62,15 +62,15 @@ Haszno Score: **74**/100
 
 ## Slovexperta, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **82**
+- [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **79**
 
 ## SYSTEM - SK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Administratívny pracovník v logistike](https://haszno.com/hu/allasok/kulso/633647) – Čadca · **77**
+- [Administratívny pracovník v logistike](https://haszno.com/hu/allasok/kulso/633647) – Čadca · **75**
 
 ## Tatra banka, a.s. (1)
 

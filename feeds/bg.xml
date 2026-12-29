@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T19:11:43.716Z</updated>
+  <updated>2026-12-29T04:55:18.595Z</updated>
+  <entry>
+    <title>Lead Product Marketing Manager – Appfire</title>
+    <id>https://haszno.com/hu/allasok/kulso/766139</id>
+    <link href="https://haszno.com/hu/allasok/kulso/766139"/>
+    <published>2026-12-28T18:12:54.000Z</published>
+    <updated>2026-12-28T18:12:54.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Principal Site Reliability Engineer – GoDaddy</title>
     <id>https://haszno.com/hu/allasok/kulso/756405</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Добрич · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Общ работник – ЕСД КОНСТРУКШЪН ЕООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/636180</id>
-    <link href="https://haszno.com/hu/allasok/kulso/636180"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Кърджали · Haszno Score 59/100</summary>
   </entry>
 </feed>

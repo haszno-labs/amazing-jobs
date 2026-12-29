@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-30 open jobs · 22 companies · Haszno Score 72/100
+28 open jobs · 21 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,12 +11,11 @@ Haszno Score: **72**/100
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **75**
 - [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
 
-## BetterMe (2)
+## BetterMe (1)
 
 Haszno Score: **68**/100
 
 - [Google Ads Demand Gen Specialist](https://haszno.com/hu/allasok/kulso/517106) – Ukraine · **68**
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/513324) – Ukraine · **68**
 
 ## Binance (1)
 
@@ -65,9 +64,9 @@ Haszno Score: **81**/100
 
 ## Fluent Trade Technologies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **73**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **71**
 
 ## GT (1)
 
@@ -137,9 +136,3 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **70**
-
-## Vira Games (1)
-
-Haszno Score: **71**/100
-
-- [AI Gamedev Agents Engineer](https://haszno.com/hu/allasok/kulso/513262) – Ukraine · **71**

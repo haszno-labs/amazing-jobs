@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-74 open jobs · 51 companies · Haszno Score 78/100
+74 open jobs · 51 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,10 +30,10 @@ Haszno Score: **73**/100
 
 ## ASSA ABLOY Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **78**
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **78**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **76**
 
 ## Axial Kft. (1)
 
@@ -106,11 +106,11 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **67**
 
 ## Howmet Kofem Kft. Shared Services (2)
 
@@ -194,17 +194,17 @@ Haszno Score: **85**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **82**
+- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **80**
 
 ## Norsk Hydro (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **77**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
 
 ## Ozon Kft. (2)
@@ -322,9 +322,9 @@ Haszno Score: **73**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
+- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **78**
 
 ## Wk Hu Kft. (2)
 

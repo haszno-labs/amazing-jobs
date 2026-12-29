@@ -1,19 +1,14 @@
 # Košický kraj · Slovakia – Szlovákia
 
-125 open jobs · 87 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+125 open jobs · 87 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – DZT Service s. r. o. – Košický kraj · **71** · 🆕
-- [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – CLEVERMONT s.r.o. – Prešovský kraj, Košický kraj · **79** · 🆕
-
 ## ABB Robotics Slovakia s. r. o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Sales Engineer – Robotika a automatizácia](https://haszno.com/hu/allasok/kulso/633639) – Prešovský kraj, Košický kraj · **78**
+- [Sales Engineer – Robotika a automatizácia](https://haszno.com/hu/allasok/kulso/633639) – Prešovský kraj, Košický kraj · **76**
 - [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **78**
 
 ## Aduco, s. r. o. (2)
@@ -76,7 +71,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – Prešovský kraj, Košický kraj · **79** · 🆕
+- [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – Prešovský kraj, Košický kraj · **79**
 
 ## CRIF - Slovak Credit Bureau, s. r. o. (1)
 
@@ -127,7 +122,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – Košický kraj · **71** · 🆕
+- [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – Košický kraj · **71**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -137,9 +132,9 @@ Haszno Score: **77**/100
 
 ## ELIMER, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Servisný technik/servisná technička slaboprúdových elektroinštalácií](https://haszno.com/hu/allasok/kulso/566301) – Trenčiansky kraj, Košický kraj · **82**
+- [Servisný technik/servisná technička slaboprúdových elektroinštalácií](https://haszno.com/hu/allasok/kulso/566301) – Trenčiansky kraj, Košický kraj · **79**
 
 ## ESPIK Group s.r.o. (1)
 
@@ -155,9 +150,9 @@ Haszno Score: **82**/100
 
 ## EZ-ELEKTROSYSTÉMY Košice s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Elektromontér (ka) - (pre ŽSR)](https://haszno.com/hu/allasok/kulso/566325) – Košický kraj · **82**
+- [Elektromontér (ka) - (pre ŽSR)](https://haszno.com/hu/allasok/kulso/566325) – Košický kraj · **79**
 
 ## Finanzpartner reality - Lenka Kavuľová (1)
 
@@ -211,9 +206,9 @@ Haszno Score: **79**/100
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **84**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82**
 
 ## Heineken Slovensko, a.s. (1)
 
@@ -229,9 +224,9 @@ Haszno Score: **76**/100
 
 ## Hycory, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Manažér lesníckych projektov na Východnom Slovensku](https://haszno.com/hu/allasok/kulso/565659) – Prešovský kraj, Košický kraj · **69**
+- [Manažér lesníckych projektov na Východnom Slovensku](https://haszno.com/hu/allasok/kulso/565659) – Prešovský kraj, Košický kraj · **66**
 
 ## IBSA Slovakia s.r.o. (1)
 
@@ -335,9 +330,9 @@ Haszno Score: **81**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **84**
+- [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **81**
 
 ## NN Životná poisťovňa, a.s. (1)
 
@@ -395,10 +390,10 @@ Haszno Score: **79**/100
 
 ## Pharmonia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [KAM- pre nemocnice](https://haszno.com/hu/allasok/kulso/592657) – Košický kraj · **77**
-- [KAM- hospital predaj](https://haszno.com/hu/allasok/kulso/566002) – Košický kraj · **84**
+- [KAM- hospital predaj](https://haszno.com/hu/allasok/kulso/566002) – Košický kraj · **81**
 
 ## Pierre Baguette s.r.o (1)
 
@@ -492,9 +487,9 @@ Haszno Score: **62**/100
 
 ## SYNERGIE (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **80**
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78**
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **66**
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **73**
 

@@ -1,8 +1,12 @@
 # Kenya
 
-4 open jobs · 4 companies · Haszno Score 67/100
+5 open jobs · 5 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – RateHawk – Kenya · **70** · 🆕
 
 ## Aiducation International (1)
 
@@ -21,6 +25,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **73**
+
+## RateHawk (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – Kenya · **70** · 🆕
 
 ## Socomec Group (1)
 

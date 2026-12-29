@@ -1,13 +1,8 @@
 # Békéscsaba · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+19 open jobs · 15 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **84** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -42,9 +37,9 @@ Haszno Score: **73**/100
 
 ## Lidl (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **84**
+- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **82**
 
 ## Magyar Allamkincstar (1)
 
@@ -64,13 +59,13 @@ Haszno Score: **76**/100
 
 Haszno Score: **84**/100
 
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84** · 🆕
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84**
 
 ## Mlr Studio Tervezo és Lebonyolito Kft. (1)
 
 Haszno Score: **81**/100
 
-- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81** · 🆕
+- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81**
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 

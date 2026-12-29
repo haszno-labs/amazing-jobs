@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-16 open jobs · 12 companies · Haszno Score 72/100
+15 open jobs · 11 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,25 +57,19 @@ Haszno Score: **80**/100
 
 ## Sweetcarolinatravels (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **75**
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **75**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **70**
 
 ## team.blue (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [VP of Engineering](https://haszno.com/hu/allasok/kulso/666473) – Israel · **80**
+- [VP of Engineering](https://haszno.com/hu/allasok/kulso/666473) – Israel · **75**
 
 ## TSMG (1)
 
 Haszno Score: **73**/100
 
 - [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – Israel · **73**
-
-## Welo Global (1)
-
-Haszno Score: **52**/100
-
-- [Ads Quality Rater - Hebrew (Israel)](https://haszno.com/hu/allasok/kulso/500351) – Israel · remote · **52**

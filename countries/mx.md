@@ -1,11 +1,17 @@
 # Mexico – Mexikó
 
-142 open jobs · 92 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+143 open jobs · 94 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
+- [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
+- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **70** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Codekeeper – Mexico · **77** · 🆕
+- [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Sezzle – Mexico · **75** · 🆕
+- [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Legion – Mexico · remote · **78** · 🆕
 - [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Kinsta – Mexico · remote · **80** · 🆕
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Dropbox – Mexico · remote · **80** · 🆕
 
@@ -29,19 +35,19 @@ Haszno Score: **68**/100
 
 ## AlertMedia (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **78**
+- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **73**
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **73**
 - [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **69**
 
 ## ALTEN (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **73**
-- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **68**
-- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **68**
+- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **66**
+- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **66**
 
 ## Amgen (1)
 
@@ -70,9 +76,9 @@ Haszno Score: **70**/100
 
 ## Bausch Health (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Medical Representative (Remote, CMX, MX)](https://haszno.com/hu/allasok/kulso/602901) – Mexico · **70**
+- [Medical Representative (Remote, CMX, MX)](https://haszno.com/hu/allasok/kulso/602901) – Mexico · **68**
 
 ## Berlitz (2)
 
@@ -111,6 +117,12 @@ Haszno Score: **86**/100
 
 - [Customer Engineering Manager](https://haszno.com/hu/allasok/kulso/696325) – Mexico · remote · **86**
 
+## Codekeeper (1)
+
+Haszno Score: **77**/100
+
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Mexico · **77** · 🆕
+
 ## Consultec-TI (2)
 
 Haszno Score: **68**/100
@@ -145,9 +157,9 @@ Haszno Score: **80**/100
 
 ## DIDI Global (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Future Talent \@ DiDi - Human Resources Opportunities Mex](https://haszno.com/hu/allasok/kulso/598493) – Mexico · **68**
+- [Future Talent \@ DiDi - Human Resources Opportunities Mex](https://haszno.com/hu/allasok/kulso/598493) – Mexico · **66**
 
 ## Dropbox (3)
 
@@ -193,9 +205,9 @@ Haszno Score: **75**/100
 
 ## Fortive (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **73**
+- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **70**
 
 ## Grupak (1)
 
@@ -254,9 +266,9 @@ Haszno Score: **72**/100
 
 ## Illumina (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **68**
+- [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **66**
 
 ## Infios (1)
 
@@ -275,12 +287,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **73**
-
-## Instructure (1)
-
-Haszno Score: **76**/100
-
-- [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **76**
 
 ## IT SCOUT (2)
 
@@ -306,6 +312,12 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Mexico · remote · **80** · 🆕
+
+## Legion (1)
+
+Haszno Score: **78**/100
+
+- [Technical Account Manager (TAM)](https://haszno.com/hu/allasok/kulso/766393) – Mexico · remote · **78** · 🆕
 
 ## Lideres en Ventas (1)
 
@@ -391,9 +403,9 @@ Haszno Score: **76**/100
 
 ## Peek (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Dev Sec Ops Engineer](https://haszno.com/hu/allasok/kulso/598416) – Mexico · **68**
+- [Dev Sec Ops Engineer](https://haszno.com/hu/allasok/kulso/598416) – Mexico · **66**
 
 ## Precision Medicine Group (2)
 
@@ -434,8 +446,9 @@ Haszno Score: **65**/100
 
 ## Samsara (9)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **77** · 🆕
 - [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **80**
 - [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76**
@@ -443,8 +456,20 @@ Haszno Score: **76**/100
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80**
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
-- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **72**
-- [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/491945) – Mexico · remote · **69**
+- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **70**
+
+## Sezzle (2)
+
+Haszno Score: **75**/100
+
+- [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Mexico · **75** · 🆕
+- [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Mexico · **75** · 🆕
+
+## Smile Train (1)
+
+Haszno Score: **70**/100
+
+- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **70** · 🆕
 
 ## Softtek (4)
 
@@ -501,9 +526,9 @@ Haszno Score: **76**/100
 
 ## The Nielsen Company (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **65**
+- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **63**
 
 ## Trend Micro (1)
 
@@ -521,9 +546,9 @@ Haszno Score: **81**/100
 
 ## Turn (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/602863) – Mexico · **65**
+- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/602863) – Mexico · **63**
 
 ## Twilio (2)
 
@@ -547,9 +572,9 @@ Haszno Score: **71**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **77**
+- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **72**
 
 ## We Clone You (2)
 
@@ -558,16 +583,14 @@ Haszno Score: **68**/100
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **68**
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **68**
 
-## Welo Global (6)
+## Welo Global (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80**
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
-- [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **76**
+- [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **74**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**
-- [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **76**
 
 ## WilsonHCG EMEA Ltd (1)
 
@@ -580,12 +603,6 @@ Haszno Score: **85**/100
 Haszno Score: **76**/100
 
 - [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Mexico · remote · **76**
-
-## Xideral (1)
-
-Haszno Score: **65**/100
-
-- [Consultores de Desarrollo Oracle BRM 2751](https://haszno.com/hu/allasok/kulso/513173) – Mexico · **65**
 
 ## Zaelab (1)
 

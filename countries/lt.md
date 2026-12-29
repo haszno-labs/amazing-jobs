@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-6 open jobs · 6 companies · Haszno Score 70/100
+5 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **78**
-
-## EY (1)
-
-Haszno Score: **70**/100
-
-- [Senior Accountant (Remote, Lithuania based) (Vilnius, LT, LT-11341)](https://haszno.com/hu/allasok/kulso/513363) – Lithuania · **70**
 
 ## PHOENIX Business Services (1)
 

@@ -1,17 +1,13 @@
 # Education – Oktatás · Hungary – Magyarország
 
-90 open jobs · 64 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+90 open jobs · 64 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Szent Istvan Gorogkatolikus Gyermekvedelmi Központ – Deg · **70** · 🆕
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78** · 🆕
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88** · 🆕
-- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -184,9 +180,9 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
 
 ## Győrladaméri Kismanó Bölcsőde (1)
 
@@ -213,9 +209,9 @@ Haszno Score: **76**/100
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **73**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **71**
 
 ## intellect (1)
 
@@ -262,9 +258,9 @@ Haszno Score: **68**/100
 
 ## Kucko (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **70**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **68**
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **68**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
@@ -324,10 +320,10 @@ Haszno Score: **66**/100
 
 ## Sárospataki Tankerületi Központ (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [5 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/710036) – Sátoraljaújhely · **70**
-- [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **80**
+- [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **78**
 
 ## Schott Hungary Kft. (1)
 
@@ -343,9 +339,9 @@ Haszno Score: **81**/100
 
 ## Szederinda Óvoda és Konyha (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **73**
+- [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **71**
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
@@ -363,10 +359,10 @@ Haszno Score: **62**/100
 
 Haszno Score: **83**/100
 
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **78** · 🆕
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **78** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **88** · 🆕
-- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88** · 🆕
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **78**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **78**
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **88**
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88**
 
 ## Szent Istvan Gorogkatolikus Gyermekvedelmi Központ (1)
 
@@ -401,9 +397,9 @@ Haszno Score: **65**/100
 
 ## Third-Party Job Posts (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **72**
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **74**
 
 ## Uj Suli Alapitvanyi Altalanos (1)
 

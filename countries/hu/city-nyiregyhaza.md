@@ -1,14 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-36 open jobs · 23 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+36 open jobs · 23 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Raiffeisen Bank Polska S.A. – Nyíregyháza · **88** · 🆕
-- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Újmajori Szabadidőpark Kft. – Nyíregyháza · **85** · 🆕
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -119,7 +117,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88** · 🆕
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
 
 ## Raiffeisen Bank Zrt. (4)
 
@@ -146,7 +144,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85** · 🆕
+- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-246 open jobs · 173 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+246 open jobs · 173 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Kodesage – Budapest · **73** · 🆕
 - [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – MVM – Budapest · **82** · 🆕
@@ -14,13 +14,6 @@
 - [Junior Electrical Engineer - Fresh Graduate](https://haszno.com/hu/allasok/kulso/760816) – Huawei Technologies Hungary Kft. – Budapest · **85** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/760991) – De Dietrich Hungary Kft. – Dunaharaszti · **78** · 🆕
 - [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Melecs Ews GmbH Magyarországi Fióktelepe – Győr · **83** · 🆕
-- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – DXC Technology – Budapest · **82** · 🆕
-- [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/750151) – Msci Kft. – Hungary · **77** · 🆕
-- [Intune Engineer](https://haszno.com/hu/allasok/kulso/750299) – Pont Systems Zrt. – Hungary · **73** · 🆕
-- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
-- [Linux Engineer](https://haszno.com/hu/allasok/kulso/750300) – Ipackchem Kft. – Hungary · **75** · 🆕
-- [R&amp;D Senior Analyst - Bandırma](https://haszno.com/hu/allasok/kulso/761053) – BRF – Bánd · **69** · 🆕
-- [Mérőeszköz-technikus (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761033) – SCHOTT – Lukácsháza · **80** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -43,12 +36,12 @@ Haszno Score: **83**/100
 
 ## Arm Hungary Kft. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Hungary · **72**
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Hungary · **72**
 - [Intern, System IP Engineering](https://haszno.com/hu/allasok/kulso/532482) – Hungary · **70**
-- [Graduate Engineer, System IP Engineering](https://haszno.com/hu/allasok/kulso/450712) – Hungary · **70**
+- [Graduate Engineer, System IP Engineering](https://haszno.com/hu/allasok/kulso/450712) – Hungary · **67**
 
 ## Assist Trend Kft. (1)
 
@@ -132,7 +125,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [R&amp;D Senior Analyst - Bandırma](https://haszno.com/hu/allasok/kulso/761053) – Bánd · **69** · 🆕
+- [R&amp;D Senior Analyst - Bandırma](https://haszno.com/hu/allasok/kulso/761053) – Bánd · **69**
 
 ## Budapest Waterworks (1)
 
@@ -216,10 +209,10 @@ Haszno Score: **67**/100
 
 ## Deligo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **72**
-- [Hardware Assembly Technician](https://haszno.com/hu/allasok/kulso/583585) – Budapest · remote · **84**
+- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **74**
+- [Hardware Assembly Technician](https://haszno.com/hu/allasok/kulso/583585) – Budapest · remote · **86**
 
 ## Delut Kft. (1)
 
@@ -249,7 +242,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – Budapest · **82** · 🆕
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – Budapest · **82**
 
 ## E80 Group (1)
 
@@ -259,9 +252,9 @@ Haszno Score: **73**/100
 
 ## Eco Energy Group Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **85**
+- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **83**
 
 ## Ecopro Bm Hungary Zrt. (2)
 
@@ -322,9 +315,9 @@ Haszno Score: **85**/100
 
 ## Flowtrio Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **76**
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **74**
 
 ## Fonor Kft. (1)
 
@@ -482,7 +475,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **72**/100
 
-- [Linux Engineer](https://haszno.com/hu/allasok/kulso/750300) – Hungary · **75** · 🆕
+- [Linux Engineer](https://haszno.com/hu/allasok/kulso/750300) – Hungary · **75**
 - [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **68**
 
 ## Itech Consult AG (1)
@@ -643,7 +636,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81** · 🆕
+- [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81**
 
 ## MOL Group (9)
 
@@ -675,7 +668,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/750151) – Hungary · **77** · 🆕
+- [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/750151) – Hungary · **77**
 
 ## Muki Labor Kft. (1)
 
@@ -685,11 +678,11 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **90**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85**
-- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
+- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **87**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
 
@@ -769,13 +762,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Intune Engineer](https://haszno.com/hu/allasok/kulso/750299) – Hungary · **73** · 🆕
+- [Intune Engineer](https://haszno.com/hu/allasok/kulso/750299) – Hungary · **73**
 
 ## PPA CONTROLL, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **82**
+- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **79**
 
 ## Procter Gamble Hyginett Kft. Csomor (1)
 
@@ -785,9 +778,9 @@ Haszno Score: **75**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
-- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **92**
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **90**
 
 ## Profession Services (3)
 
@@ -871,7 +864,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [Mérőeszköz-technikus (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761033) – Lukácsháza · **80** · 🆕
+- [Mérőeszköz-technikus (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761033) – Lukácsháza · **80**
 
 ## Schott Hungary Kft. (1)
 
@@ -1036,9 +1029,9 @@ Haszno Score: **76**/100
 
 ## Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Risk Engineer](https://haszno.com/hu/allasok/kulso/450620) – Budapest · **76**
+- [Risk Engineer](https://haszno.com/hu/allasok/kulso/450620) – Budapest · **73**
 
 ## Utopia Design (1)
 

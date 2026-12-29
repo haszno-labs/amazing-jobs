@@ -1,19 +1,19 @@
 # Japan – Japán
 
-47 open jobs · 29 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+48 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Keywords Studios Plc – Japan · **85** · 🆕
+- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Binance – Japan · remote · **80** · 🆕
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Keywords Studios Plc – Japan · **85** · 🆕
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Keywords Studios Plc – Japan · **85** · 🆕
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Keywords Studios Plc – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
 - [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Grafana Labs – Japan · remote · **80** · 🆕
-- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Cresta – Japan · remote · **82** · 🆕
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – UpGuard – Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -48,6 +48,12 @@ Haszno Score: **71**/100
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **70**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **70**
 
+## Binance (1)
+
+Haszno Score: **80**/100
+
+- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80** · 🆕
+
 ## BJAK (1)
 
 Haszno Score: **76**/100
@@ -76,7 +82,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82** · 🆕
+- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82**
 
 ## Executive Language Training (1)
 
@@ -108,7 +114,7 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
-- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
+- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
 
@@ -130,10 +136,11 @@ Haszno Score: **68**/100
 
 - [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
-## Keywords Studios Plc (4)
+## Keywords Studios Plc (5)
 
 Haszno Score: **85**/100
 
+- [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85** · 🆕
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85** · 🆕
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85** · 🆕
@@ -169,12 +176,6 @@ Haszno Score: **70**/100
 
 - [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **70**
 
-## Sonatus (1)
-
-Haszno Score: **70**/100
-
-- [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
-
 ## Twilio (2)
 
 Haszno Score: **77**/100
@@ -186,7 +187,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **76** · 🆕
+- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **76**
 
 ## Vercel (1)
 

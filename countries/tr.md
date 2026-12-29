@@ -1,11 +1,12 @@
 # Türkiye – Törökország
 
-20 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Sezzle – Turkey · **75** · 🆕
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Manay CPA Inc. – Turkey · **83** · 🆕
 - [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – SOTI – Turkey · **70** · 🆕
 
@@ -48,9 +49,9 @@ Haszno Score: **77**/100
 
 ## Kake (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **69**
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **67**
 
 ## Manay CPA Inc. (1)
 
@@ -67,6 +68,12 @@ Haszno Score: **73**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **70**
+
+## Sezzle (1)
+
+Haszno Score: **75**/100
+
+- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Turkey · **75** · 🆕
 
 ## Simplyright GmbH (3)
 

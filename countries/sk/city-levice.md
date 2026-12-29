@@ -1,12 +1,8 @@
 # Levice · Slovakia – Szlovákia
 
-97 open jobs · 37 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+97 open jobs · 37 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – McDonald's – Levice · **66** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -65,9 +61,9 @@ Haszno Score: **62**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **78**
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
@@ -155,16 +151,16 @@ Haszno Score: **72**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **75**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **73**
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 
 Haszno Score: **82**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **88**
-- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **86**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **79**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **79**
@@ -206,7 +202,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **66**/100
 
-- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66** · 🆕
+- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66**
 
 ## MERKURY SHOP s.r.o. (1)
 

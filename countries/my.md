@@ -1,18 +1,22 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+24 open jobs · 20 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – New Energy Nexus – Malaysia · **73** · 🆕
+- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – NOUS AI, Inc. – Malaysia · **83** · 🆕
+- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – PRISM – Malaysia · **70** · 🆕
+- [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Binance – Malaysia · remote · **84** · 🆕
 - [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Elsa Talent Solutions Sdn. Bhd. – Malaysia · **70** · 🆕
 
 ## Akamai Technologies (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **72**
+- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **70**
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **70**
 
 ## Berlitz (1)
@@ -20,6 +24,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **70**
+
+## Binance (1)
+
+Haszno Score: **84**/100
+
+- [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **84** · 🆕
 
 ## BJAK (2)
 
@@ -52,6 +62,18 @@ Haszno Score: **73**/100
 
 - [Territory Account Manager, Malaysia](https://haszno.com/hu/allasok/kulso/707405) – Malaysia · **73**
 
+## New Energy Nexus (1)
+
+Haszno Score: **73**/100
+
+- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – Malaysia · **73** · 🆕
+
+## NOUS AI, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **83** · 🆕
+
 ## Oppstar Berhad (1)
 
 Haszno Score: **68**/100
@@ -69,6 +91,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **76**
+
+## PRISM (1)
+
+Haszno Score: **70**/100
+
+- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70** · 🆕
 
 ## Productive Playhouse (2)
 
@@ -98,9 +126,9 @@ Haszno Score: **65**/100
 
 ## TP-Link USA Corporation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **70**
+- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **68**
 
 ## U Mobile (1)
 

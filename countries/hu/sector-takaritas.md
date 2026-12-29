@@ -1,19 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+55 open jobs · 41 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **75** · 🆕
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Fmmd Kft. – Budapest · **81** · 🆕
 - [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapesti Gazdaságtudományi Egyetem – Budapest · **78** · 🆕
-- [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Civil Zrt. – Százhalombatta · **85** · 🆕
-- [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbagyi Innovativ Technikum és Gimnazium – Biatorbágy · **78** · 🆕
-- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Újmajori Szabadidőpark Kft. – Nyíregyháza · **85** · 🆕
-- [takarító](https://haszno.com/hu/allasok/kulso/761041) – River Times Catering Kft – Budapest V. kerület · **81** · 🆕
-- [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Top Clean 87 Kft – Budapest XVIII. kerület · **75** · 🆕
 
 ## Accor (1)
 
@@ -52,7 +47,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **78** · 🆕
+- [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **78**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -76,16 +71,16 @@ Haszno Score: **71**/100
 
 Haszno Score: **83**/100
 
-- [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **85** · 🆕
+- [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **85**
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **80**
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **75**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **73**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -193,9 +188,9 @@ Haszno Score: **75**/100
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **85**
+- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **83**
 
 ## Prohuman Zrt. (2)
 
@@ -214,7 +209,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/761041) – Budapest V. kerület · **81** · 🆕
+- [takarító](https://haszno.com/hu/allasok/kulso/761041) – Budapest V. kerület · **81**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
@@ -255,7 +250,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Budapest XVIII. kerület · **75** · 🆕
+- [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Budapest XVIII. kerület · **75**
 
 ## Tovabb Elni Egyesulet (1)
 
@@ -267,7 +262,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85** · 🆕
+- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85**
 
 ## Vm Car Mobility Kft. (1)
 

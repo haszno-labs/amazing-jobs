@@ -1,12 +1,8 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-7 open jobs · 6 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+7 open jobs · 6 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Alkalmi masszőr állás](https://haszno.com/hu/allasok/kulso/754791) – VICTUS&amp;T Kft – Esztergom · **81** · 🆕
 
 ## Club Tihany Zrt. (1)
 
@@ -43,4 +39,4 @@ Haszno Score: **62**/100
 
 Haszno Score: **81**/100
 
-- [Alkalmi masszőr állás](https://haszno.com/hu/allasok/kulso/754791) – Esztergom · **81** · 🆕
+- [Alkalmi masszőr állás](https://haszno.com/hu/allasok/kulso/754791) – Esztergom · **81**

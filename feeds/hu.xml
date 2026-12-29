@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T22:56:45.343Z</updated>
+  <updated>2026-12-29T04:55:18.595Z</updated>
+  <entry>
+    <title>SAP HANA Cloud Developer – UI5 &amp; CAP – IRIUM Portugal</title>
+    <id>https://haszno.com/hu/allasok/kulso/767451</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767451"/>
+    <published>2026-12-28T21:30:41.000Z</published>
+    <updated>2026-12-28T21:30:41.000Z</updated>
+    <summary>Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>InfoSec Management &amp; Compliance Lead – Dynata</title>
     <id>https://haszno.com/hu/allasok/kulso/764419</id>
@@ -69,6 +77,14 @@
     <published>2026-12-28T18:25:11.571Z</published>
     <updated>2026-12-28T18:25:11.571Z</updated>
     <summary>Lukácsháza · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Middle Project Manager (Remote, Contract) – INFUSE</title>
+    <id>https://haszno.com/hu/allasok/kulso/768144</id>
+    <link href="https://haszno.com/hu/allasok/kulso/768144"/>
+    <published>2026-12-28T17:59:26.000Z</published>
+    <updated>2026-12-28T17:59:26.000Z</updated>
+    <summary>Hungary · Haszno Score 48/100</summary>
   </entry>
   <entry>
     <title>Parodontológus szakorvos a Czinkóczky Implant Központban – Czinkóczky Implant Központ</title>
@@ -389,21 +405,5 @@
     <published>2026-12-28T14:04:42.000Z</published>
     <updated>2026-12-28T14:04:42.000Z</updated>
     <summary>Budapest · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Könyvelő – Veolia</title>
-    <id>https://haszno.com/hu/allasok/kulso/764492</id>
-    <link href="https://haszno.com/hu/allasok/kulso/764492"/>
-    <published>2026-12-28T13:53:23.748Z</published>
-    <updated>2026-12-28T13:53:23.748Z</updated>
-    <summary>Budaörs · Haszno Score 93/100</summary>
-  </entry>
-  <entry>
-    <title>Full-stack fejlesztő (.NET / Angular) – medior/senior – Unix Auto Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/760928</id>
-    <link href="https://haszno.com/hu/allasok/kulso/760928"/>
-    <published>2026-12-28T13:50:07.000Z</published>
-    <updated>2026-12-28T13:50:07.000Z</updated>
-    <summary>Budapest · Haszno Score 88/100</summary>
   </entry>
 </feed>

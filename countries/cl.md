@@ -1,8 +1,12 @@
 # Chile
 
-23 open jobs · 13 companies · Haszno Score 70/100
+24 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Sezzle – Chile · **75** · 🆕
 
 ## BairesDev (1)
 
@@ -21,7 +25,7 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **74**
-- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
+- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **67**
 
@@ -69,9 +73,9 @@ Haszno Score: **73**/100
 
 ## Perform (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **71**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **69**
 
 ## Pick Up Consultores SPA (2)
 
@@ -91,3 +95,9 @@ Haszno Score: **70**/100
 Haszno Score: **56**/100
 
 - [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
+
+## Sezzle (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **75** · 🆕
