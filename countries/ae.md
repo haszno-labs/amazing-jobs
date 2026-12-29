@@ -143,9 +143,9 @@ Haszno Score: **77**/100
 
 ## Help AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **70**
+- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **65**
 
 ## Instructure (1)
 

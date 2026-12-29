@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-291 open jobs · 131 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+292 open jobs · 131 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – PwC Slovakia – Bratislava · **84** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
 - [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Tatra banka, a.s. – Žilina · **84** · 🆕
 
@@ -658,10 +659,11 @@ Haszno Score: **75**/100
 - [Senior Treasury Management System Implementation Specialist (m/f)](https://haszno.com/hu/allasok/kulso/585317) – Bratislava · **73**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
 
-## PwC Slovakia (3)
+## PwC Slovakia (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84** · 🆕
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **75**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
 - [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**

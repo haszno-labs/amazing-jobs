@@ -162,9 +162,9 @@ Haszno Score: **86**/100
 
 ## RNLI (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Clinical Trainer (Coastal) Ireland Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/734019) – Dublin · **76**
+- [Clinical Trainer (Coastal) Ireland Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/734019) – Dublin · **74**
 
 ## Schindler UK (1)
 

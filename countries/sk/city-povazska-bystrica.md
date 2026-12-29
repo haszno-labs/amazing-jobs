@@ -24,9 +24,9 @@ Haszno Score: **70**/100
 
 ## Danfoss (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **80**
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
 
 ## Danfoss Power Solutions a.s. (10)
 

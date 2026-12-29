@@ -1703,9 +1703,9 @@ Haszno Score: **76**/100
 
 ## Vertiv (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **78**
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **73**
 
 ## VERY GOODIES SK s. r. o. (1)
 

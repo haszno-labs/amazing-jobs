@@ -1,13 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-536 open jobs · 245 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+536 open jobs · 245 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Fullstack Developer (M/Ž) (Angular / Java / Spring / Tomcat / AWS)](https://haszno.com/hu/allasok/kulso/772029) – Tatra banka, a.s. – Bratislava · **86** · 🆕
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -362,10 +361,10 @@ Haszno Score: **81**/100
 
 ## Descartes Systems (Slovakia) s.r.o. (2)
 
-Haszno Score: **58**/100
+Haszno Score: **63**/100
 
-- [Software QA Analyst](https://haszno.com/hu/allasok/kulso/596062) – Poštová, Žilina-Vlčince · **58**
-- [Software QA Specialist (plus automation)](https://haszno.com/hu/allasok/kulso/596061) – Poštová, Žilina-Vlčince · **58**
+- [Software QA Analyst](https://haszno.com/hu/allasok/kulso/596062) – Poštová, Žilina-Vlčince · **63**
+- [Software QA Specialist (plus automation)](https://haszno.com/hu/allasok/kulso/596061) – Poštová, Žilina-Vlčince · **63**
 
 ## Description Ciklum (2)
 
@@ -1611,7 +1610,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – Bratislava · remote · **75** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – Bratislava · remote · **75**
 
 ## UNIQA 4WARD, organizačná zložka (1)
 

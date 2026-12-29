@@ -108,11 +108,11 @@ Haszno Score: **78**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **72**
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **72**
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **72**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **70**
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **70**
 
 ## UPS (2)
 

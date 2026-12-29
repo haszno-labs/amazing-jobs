@@ -1,13 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,716 open jobs · 2,171 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
+4,718 open jobs · 2,173 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
+- [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – 동희 – Greater Zilina Area · **65** · 🆕
+- [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – HOFMANN WIZARD s.r.o. – Bratislava · **86** · 🆕
 - [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Special Service International SK s.r.o. – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
 - [Pracovník/pracovníčka mliekarne - balenie a etiketovanie](https://haszno.com/hu/allasok/kulso/778114) – AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) – Agrofarma, s.r.o., Červený Kameň · **74** · 🆕
 - [Interný tréner (m/ž) - Vaše skúsenosti môžu byť kľúčom k úspechu niekoho ďalšieho](https://haszno.com/hu/allasok/kulso/778111) – Vertiv Slovakia, a. s. – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **76** · 🆕
@@ -46,9 +48,7 @@
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/772021) – ČSOB Finančná skupina – Lučenec · **76** · 🆕
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Liptovský Mikuláš (M/Ž)](https://haszno.com/hu/allasok/kulso/772020) – ČSOB Finančná skupina – Liptovský Mikuláš · **76** · 🆕
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772019) – ČSOB Finančná skupina – Košice · **76** · 🆕
-- [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/772018) – ČSOB Finančná skupina – Dolný Kubín · **76** · 🆕
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/772017) – ČSOB Finančná skupina – Žilina · **76** · 🆕
-- … 3 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -5693,6 +5693,12 @@ Haszno Score: **65**/100
 Haszno Score: **79**/100
 
 - [Všeobecný lekár pre dospelých](https://haszno.com/hu/allasok/kulso/578862) – Moldava nad Bodvou · **79**
+
+## HOFMANN WIZARD s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – Bratislava · **86** · 🆕
 
 ## Holcim European Business Services s.r.o. (2)
 

@@ -29,9 +29,9 @@ Haszno Score: **79**/100
 
 ## Bafu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **73**
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **71**
 
 ## Bonafarm Csoport (1)
 

@@ -1,66 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,015 open jobs · 1,578 companies · Haszno Score 73/100 · 🆕 75 new in 24 h
+4,992 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 76 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## MoneyHash (4)
-
-Haszno Score: **74**/100
-
-- [Backend Software Engineer \[Senior\] \[Remote - EMEA\]](https://haszno.com/hu/allasok/kulso/292304) – remote · **73**
-- [Customer Success Lead \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276463) – remote · **73**
-- [Technical Support Engineer \| \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276461) – remote · **73**
-- [Solution Engineer \| \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276456) – remote · **75**
-
-## MongoDB (1)
-
-Haszno Score: **69**/100
-
-- [Startup and Venture Marketing Lead (EMEA)](https://haszno.com/hu/allasok/kulso/114382) – remote · **69**
-
-## Monzo (1)
-
-Haszno Score: **71**/100
-
-- [Data Director, EU](https://haszno.com/hu/allasok/kulso/500084) – Spain, United Kingdom · remote · **71**
-
-## MoonPay (1)
-
-Haszno Score: **66**/100
-
-- [Privacy Counsel](https://haszno.com/hu/allasok/kulso/372653) – remote · **66**
-
-## Morrow Dynamics (1)
-
-Haszno Score: **59**/100
-
-- [Telefonverkäufer (m/w/d) B2B für Sicherheitsrobotik](https://haszno.com/hu/allasok/kulso/419882) – remote · **59**
-
-## Motorola Solutions (2)
-
-Haszno Score: **76**/100
-
-- [Technical Architect PreSales Europe](https://haszno.com/hu/allasok/kulso/469730) – remote · **76**
-- [Retail Vertical Channel Account Manager - Continental Europe](https://haszno.com/hu/allasok/kulso/334872) – remote · **75**
-
-## Motu Novu LLC (4)
-
-Haszno Score: **86**/100
-
-- [Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)](https://haszno.com/hu/allasok/kulso/364067) – remote · **85**
-- [Virtual Assistant (Flex-Time) (Remote/Global)](https://haszno.com/hu/allasok/kulso/364066) – remote · **87**
-- [PHP Developer (Flex-Time) (Remote/Global)](https://haszno.com/hu/allasok/kulso/364065) – remote · **85**
-- [Front-End Developer (Flex-Time) (Remote/Global)](https://haszno.com/hu/allasok/kulso/364064) – remote · **85**
-
-## Mozilla (2)
-
-Haszno Score: **76**/100
-
-- [Contract Staff Software Engineer - (Firefox) C++,Storage Encryption](https://haszno.com/hu/allasok/kulso/602151) – Canada, Germany, United Kingdom · remote · **76**
-- [VP, Mozilla Studio](https://haszno.com/hu/allasok/kulso/602142) – remote · **76**
 
 ## MTR Legal Rechtsanwälte (2)
 
@@ -125,6 +69,12 @@ Haszno Score: **78**/100
 
 - [Spanish Conversation Tutor - Full remote](https://haszno.com/hu/allasok/kulso/678125) – remote · **80**
 - [Private English tutor](https://haszno.com/hu/allasok/kulso/293836) – remote · **75**
+
+## Namecheap, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/779279) – remote · **79** · 🆕
 
 ## Nash (1)
 
@@ -950,10 +900,10 @@ Haszno Score: **84**/100
 
 ## Paysend (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Middle Manual QA Engineer - Fintech](https://haszno.com/hu/allasok/kulso/628687) – remote · **73**
-- [Card Processing Engineer – Back Office](https://haszno.com/hu/allasok/kulso/623324) – remote · **78**
+- [Card Processing Engineer – Back Office](https://haszno.com/hu/allasok/kulso/623324) – remote · **76**
 
 ## Pazu (3)
 
@@ -2100,7 +2050,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Digital Media Specialist](https://haszno.com/hu/allasok/kulso/766415) – Canada, United States · remote · **74** · 🆕
+- [Digital Media Specialist](https://haszno.com/hu/allasok/kulso/766415) – Canada, United States · remote · **74**
 - [Senior Product Analyst, Digital Measurement](https://haszno.com/hu/allasok/kulso/642843) – Canada, United States · remote · **71**
 
 ## ryd (1)
@@ -2856,6 +2806,12 @@ Haszno Score: **72**/100
 
 - [Director of Underground Explorers Program](https://haszno.com/hu/allasok/kulso/159201) – remote · **72**
 
+## Spyrosoft Ltd (1)
+
+Haszno Score: **84**/100
+
+- [Regular/Senior Salesforce Developer – Agentforce (EMEA)](https://haszno.com/hu/allasok/kulso/779342) – remote · **84** · 🆕
+
 ## SSI (1)
 
 Haszno Score: **77**/100
@@ -3562,7 +3518,7 @@ Haszno Score: **69**/100
 
 - [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **69**
 
-## Tether Operations Limited (8)
+## Tether Operations Limited (7)
 
 Haszno Score: **85**/100
 
@@ -3571,7 +3527,6 @@ Haszno Score: **85**/100
 - [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **86**
 - [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
 - [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
-- [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
 - [AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide](https://haszno.com/hu/allasok/kulso/2240) – remote · **82**
 - [Product Engineering Lead, Keet (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/1952) – Belgium, Brazil, Hungary · remote · **80**
 

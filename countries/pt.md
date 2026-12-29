@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-69 open jobs · 43 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,9 +102,9 @@ Haszno Score: **71**/100
 
 ## Decskill (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **66**
+- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **64**
 
 ## Devoteam (1)
 
@@ -146,11 +146,11 @@ Haszno Score: **72**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **72**
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **72**
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **70**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **70**
 
 ## Gopuff (2)

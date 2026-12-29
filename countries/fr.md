@@ -1155,9 +1155,9 @@ Haszno Score: **77**/100
 
 ## Waat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **65**
+- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **63**
 
 ## Walter Learning (7)
 

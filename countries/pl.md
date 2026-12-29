@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 34 new in 24 h
+695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – JLL – Poland · **75** · 🆕
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Lingaro – Poland · **77** · 🆕
@@ -35,19 +35,14 @@
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Akamai Technologies – Poland · **77** · 🆕
 - [Software Verification Specialist](https://haszno.com/hu/allasok/kulso/767454) – Codekeeper – Poland · **77** · 🆕
 - [Konsultant / Konsultantka Infolinii LUX MED](https://haszno.com/hu/allasok/kulso/763336) – Lux Med – Polonia · **76** · 🆕
-- [Staff Engineer (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/766144) – Docplanner – Poland · remote · **78** · 🆕
-- [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – 360dialog – Poland · **75** · 🆕
-- [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – 360dialog – Poland · **75** · 🆕
-- [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – 360dialog – Poland · **75** · 🆕
-- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Lingaro – Poland · remote · **82** · 🆕
 
 ## 360dialog (3)
 
 Haszno Score: **75**/100
 
-- [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – Poland · **75** · 🆕
-- [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – Poland · **75** · 🆕
-- [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – Poland · **75** · 🆕
+- [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – Poland · **75**
+- [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – Poland · **75**
+- [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – Poland · **75**
 
 ## Addepto (1)
 
@@ -171,10 +166,10 @@ Haszno Score: **71**/100
 
 ## Appunite (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **68**
-- [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **68**
+- [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **66**
+- [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **66**
 
 ## AutoStore (1)
 
@@ -314,7 +309,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Staff Engineer (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/766144) – Poland · remote · **78** · 🆕
+- [Staff Engineer (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/766144) – Poland · remote · **78**
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78**
 - [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **76**
 
@@ -479,16 +474,16 @@ Haszno Score: **68**/100
 
 ## Ledgebrook (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **70**
+- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **68**
 
 ## Lingaro (5)
 
 Haszno Score: **77**/100
 
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77** · 🆕
-- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82** · 🆕
+- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82**
 - [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66**
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **78**
@@ -1096,9 +1091,9 @@ Haszno Score: **79**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Poland · **83**
+- [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Poland · **81**
 
 ## tesa (1)
 

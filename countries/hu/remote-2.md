@@ -1,12 +1,24 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,440 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 36 new in 24 h
+3,441 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## TrafficGuard (1)
+
+Haszno Score: **71**/100
+
+- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **71**
+
+## Translated Srl (1)
+
+Haszno Score: **83**/100
+
+- [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **83**
 
 ## TransPerfect (17)
 

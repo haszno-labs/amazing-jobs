@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-314 open jobs · 190 companies · Haszno Score 71/100 · 🆕 57 new in 24 h
+315 open jobs · 191 companies · Haszno Score 71/100 · 🆕 57 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
 
+- [Analista de Automação com n8n e IA \| Projetos Jurídicos](https://haszno.com/hu/allasok/kulso/779469) – Entelgy Brasil – São Paulo, Brazil · **71** · 🆕
 - [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/777800) – JumpCloud – Brazil · **75** · 🆕
 - [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Asaas – Brazil · **73** · 🆕
 - [Analista de Qualidade (QA) Júnior](https://haszno.com/hu/allasok/kulso/777807) – 7COMm – Brazil · **70** · 🆕
@@ -45,7 +46,6 @@
 - [Senior Data Engineer \[AI-Native\]](https://haszno.com/hu/allasok/kulso/771712) – Zappts – Brazil · **70** · 🆕
 - [Especialista de Mídia de Performance](https://haszno.com/hu/allasok/kulso/771720) – Clicksign – Brazil · **70** · 🆕
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – CI&amp;T – Brazil · **75** · 🆕
-- [Head of Business Development, LATAM](https://haszno.com/hu/allasok/kulso/770635) – OpenAI – Brazil · remote · **82** · 🆕
 - … 17 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
@@ -83,7 +83,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Internal AI Automation Specialist (Claude) \| Remote](https://haszno.com/hu/allasok/kulso/763105) – Brazil · **75** · 🆕
+- [Internal AI Automation Specialist (Claude) \| Remote](https://haszno.com/hu/allasok/kulso/763105) – Brazil · **75**
 
 ## Addvisor (3)
 
@@ -473,6 +473,12 @@ Haszno Score: **68**/100
 - [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
 - [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **68**
 
+## Entelgy Brasil (1)
+
+Haszno Score: **71**/100
+
+- [Analista de Automação com n8n e IA \| Projetos Jurídicos](https://haszno.com/hu/allasok/kulso/779469) – São Paulo, Brazil · **71** · 🆕
+
 ## Enterprise Software Solutions (1)
 
 Haszno Score: **65**/100
@@ -499,9 +505,9 @@ Haszno Score: **65**/100
 
 ## EVT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **70**
+- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **68**
 
 ## Exadel (3)
 
@@ -1018,9 +1024,9 @@ Haszno Score: **64**/100
 
 ## Samsung Electronics (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **65**
+- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **63**
 
 ## Sedona Digital (1)
 

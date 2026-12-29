@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-371 open jobs · 191 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+372 open jobs · 191 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/778099) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
@@ -1245,10 +1246,11 @@ Haszno Score: **80**/100
 - [Manuálna práca vo výrobe - odoberanie výliskov z linky. 3 zmeny, 13. plat, doprava v rámci Nitry zdarma / príspevok na dopravu. Nástup dohodou.](https://haszno.com/hu/allasok/kulso/582502) – Nitra · **74**
 - [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zabezpečená. Nástup január.](https://haszno.com/hu/allasok/kulso/574703) – Nitra · **81**
 
-## UNIQA Group Services (5)
+## UNIQA Group Services (6)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **56**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **64**

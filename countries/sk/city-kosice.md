@@ -663,9 +663,9 @@ Haszno Score: **55**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **68**
 
 ## GOLDEN ROYAL Group, s.r.o. (2)
 

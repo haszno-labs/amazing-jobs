@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,348 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 126 new in 24 h
+4,352 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2698,10 +2698,11 @@ Haszno Score: **65**/100
 
 - [Facchinaggio \| settore alimentare \| PART-TIME](https://haszno.com/hu/allasok/kulso/616115) – Reggio Emilia (RE) · **65**
 
-## Synergie Filiale di Reggiolo (5)
+## Synergie Filiale di Reggiolo (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [IMPIEGATO/A COMMERCIALE E GESTIONE DOCUMENTALE RIFIUTI](https://haszno.com/hu/allasok/kulso/779581) – Italia · **66** · 🆕
 - [Addetto/a alla saldatura](https://haszno.com/hu/allasok/kulso/613860) – Novi di Modena (MO) · **72**
 - [Addetto/a alla programmazione taglio laser](https://haszno.com/hu/allasok/kulso/612960) – Campagnola Emilia (RE) · **70**
 - [Addetto/a ufficio gare d'appalto](https://haszno.com/hu/allasok/kulso/612665) – Campagnola Emilia (RE) · **72**

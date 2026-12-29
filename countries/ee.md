@@ -1,11 +1,16 @@
 # Estonia – Észtország
 
-1,105 open jobs · 356 companies · Haszno Score 58/100 · 🆕 51 new in 24 h
+1,110 open jobs · 356 companies · Haszno Score 58/100 · 🆕 56 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (51)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
 
+- [Laotöötaja (Iru, Harjumaa)](https://haszno.com/hu/allasok/kulso/779586) – Lidl Eesti OÜ – Iru · **64** · 🆕
+- [Mobiilne noorsootöötaja (tähtajaline)](https://haszno.com/hu/allasok/kulso/779585) – Rae Noortekeskus – Estonia · **54** · 🆕
+- [Müügiesindaja](https://haszno.com/hu/allasok/kulso/779584) – KB AUTO EESTI OÜ – Rummu · remote · **62** · 🆕
+- [Karjäärinõustaja, Lõuna-Eesti osakond, Tartu büroo](https://haszno.com/hu/allasok/kulso/779583) – Eesti Töötukassa – Estonia · **56** · 🆕
+- [Сборщик металлоконструкций](https://haszno.com/hu/allasok/kulso/779582) – BLRT Grupp AS – Estonia · **66** · 🆕
 - [HR projektijuht](https://haszno.com/hu/allasok/kulso/778087) – TalentHub OÜ – Estonia · **51** · 🆕
 - [Turvatöötaja laevaehitusettevõtes Baltic Work Boats](https://haszno.com/hu/allasok/kulso/778086) – G4S Eesti AS – Estonia · **66** · 🆕
 - [Aktiivne ja initsiatiivikas Müügijuht - Teras Beach ootab sind oma tiimi!](https://haszno.com/hu/allasok/kulso/778085) – Brandem Baltic OÜ – Estonia · remote · **66** · 🆕
@@ -19,7 +24,7 @@
 - [Erakliendihaldur](https://haszno.com/hu/allasok/kulso/778077) – G4S Eesti AS – Estonia · **66** · 🆕
 - [Keskkonnahariduse spetsialist](https://haszno.com/hu/allasok/kulso/778076) – Tallinna Loomaaed – Estonia · **51** · 🆕
 - [Mechanical Engineer (Launch Systems) / Mehaanikainsener (stardisüsteemid)](https://haszno.com/hu/allasok/kulso/778075) – Threod Systems AS – Estonia · **64** · 🆕
-- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Rae Noortekeskus – Estonia · **51** · 🆕
+- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Rae Noortekeskus – Estonia · **54** · 🆕
 - [Õhtune puhastusteenindaja riigiasutusse](https://haszno.com/hu/allasok/kulso/775674) – SOL Baltics OÜ – Estonia · **58** · 🆕
 - [Infoteenindaja Papiniidu Selveris](https://haszno.com/hu/allasok/kulso/775673) – Selver AS – Estonia · **66** · 🆕
 - [Teenindaja Sepapaja Selver ABC-s](https://haszno.com/hu/allasok/kulso/775672) – Selver AS – Estonia · **66** · 🆕
@@ -41,12 +46,7 @@
 - [Letimeister Anne Selveris](https://haszno.com/hu/allasok/kulso/774102) – Selver AS – Estonia · **66** · 🆕
 - [Pagar-küpsetaja Keila Selveris](https://haszno.com/hu/allasok/kulso/774101) – Selver AS – Estonia · **66** · 🆕
 - [Pagar-küpsetaja Sepapaja Selver ABC-s](https://haszno.com/hu/allasok/kulso/774100) – Selver AS – Estonia · **66** · 🆕
-- [Pagar-küpsetaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/774099) – Selver AS – Estonia · **66** · 🆕
-- [Teenindaja Kurna Selveris](https://haszno.com/hu/allasok/kulso/774098) – Selver AS – Estonia · **66** · 🆕
-- [Hommikune puhastusteenindaja Järvakandi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/774097) – SOL Baltics OÜ – Estonia · **58** · 🆕
-- [Kohalike omavalitsuste nõunik](https://haszno.com/hu/allasok/kulso/774096) – Regionaal- ja Põllumajandusministeerium – Tallinn · remote · **62** · 🆕
-- [Teenindaja (osaline koormus) - Uku Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774095) – Rimi Eesti Food AS – Estonia · **74** · 🆕
-- … 11 more, marked 🆕 in the company list (all parts)
+- … 16 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -208,10 +208,11 @@ Haszno Score: **65**/100
 - [AI-spetsialist](https://haszno.com/hu/allasok/kulso/591775) – Estonia · **64**
 - [Notaritehingute spetsialist](https://haszno.com/hu/allasok/kulso/591693) – Estonia · **64**
 
-## BLRT Grupp AS (7)
+## BLRT Grupp AS (8)
 
 Haszno Score: **64**/100
 
+- [Сборщик металлоконструкций](https://haszno.com/hu/allasok/kulso/779582) – Estonia · **66** · 🆕
 - [Engineer Role for Master’s Student](https://haszno.com/hu/allasok/kulso/633240) – Estonia · **66**
 - [Tehnoloog-Eelarvestaja](https://haszno.com/hu/allasok/kulso/615969) – Estonia · **64**
 - [Technologist (metal structures)](https://haszno.com/hu/allasok/kulso/612255) – Estonia · **61**
@@ -514,10 +515,11 @@ Haszno Score: **55**/100
 - [Muuseumitöö multitalent](https://haszno.com/hu/allasok/kulso/590423) – Estonia · remote · **59**
 - [Muuseumiõpetaja](https://haszno.com/hu/allasok/kulso/590422) – Estonia · **51**
 
-## Eesti Töötukassa (3)
+## Eesti Töötukassa (4)
 
 Haszno Score: **55**/100
 
+- [Karjäärinõustaja, Lõuna-Eesti osakond, Tartu büroo](https://haszno.com/hu/allasok/kulso/779583) – Estonia · **56** · 🆕
 - [Tööandjate konsultant, Tallinna ja Harjumaa, 15.01.2027](https://haszno.com/hu/allasok/kulso/772077) – Estonia · **56** · 🆕
 - [Noorte nõustaja ja nõustaja, Tallinna ja Harjumaa, 31.12.2026](https://haszno.com/hu/allasok/kulso/591631) – Estonia · **54**
 - [Nõustaja, Narva büroo, detsember 2026](https://haszno.com/hu/allasok/kulso/590372) – Estonia · **54**
@@ -1049,11 +1051,12 @@ Haszno Score: **56**/100
 
 - [Strategic Buyer](https://haszno.com/hu/allasok/kulso/590385) – Estonia · remote · **56**
 
-## KB AUTO EESTI OÜ (1)
+## KB AUTO EESTI OÜ (2)
 
-Haszno Score: **51**/100
+Haszno Score: **58**/100
 
-- [Busside ja väikebusside valdkonnajuht](https://haszno.com/hu/allasok/kulso/755436) – Estonia · **51**
+- [Müügiesindaja](https://haszno.com/hu/allasok/kulso/779584) – Rummu · remote · **62** · 🆕
+- [Busside ja väikebusside valdkonnajuht](https://haszno.com/hu/allasok/kulso/755436) – Estonia · **54**
 
 ## Keeni Põhikool (1)
 
@@ -1237,10 +1240,11 @@ Haszno Score: **65**/100
 - [Analytics Engineer](https://haszno.com/hu/allasok/kulso/592299) – Estonia · **61**
 - [Liisinguhaldur](https://haszno.com/hu/allasok/kulso/592040) – Estonia · **64**
 
-## Lidl Eesti OÜ (2)
+## Lidl Eesti OÜ (3)
 
 Haszno Score: **62**/100
 
+- [Laotöötaja (Iru, Harjumaa)](https://haszno.com/hu/allasok/kulso/779586) – Iru · **64** · 🆕
 - [Palgaarvestuse spetsialist](https://haszno.com/hu/allasok/kulso/753888) – Estonia · remote · **64**
 - [Tele-, raadio- ja bännerreklaamide sisuhaldur](https://haszno.com/hu/allasok/kulso/592460) – Estonia · remote · **59**
 
@@ -1687,11 +1691,12 @@ Haszno Score: **54**/100
 
 - [Klassiõpetaja](https://haszno.com/hu/allasok/kulso/611248) – Otepää vald · **54**
 
-## Rae Noortekeskus (1)
+## Rae Noortekeskus (2)
 
-Haszno Score: **51**/100
+Haszno Score: **54**/100
 
-- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Estonia · **51** · 🆕
+- [Mobiilne noorsootöötaja (tähtajaline)](https://haszno.com/hu/allasok/kulso/779585) – Estonia · **54** · 🆕
+- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Estonia · **54** · 🆕
 
 ## Rahvusarhiiv (1)
 

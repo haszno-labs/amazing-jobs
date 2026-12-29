@@ -1,15 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-335 open jobs · 242 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+335 open jobs · 242 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/760828) – Safran és Társa Kft. – Kiskunlachaza · **78** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -307,9 +306,9 @@ Haszno Score: **78**/100
 
 ## Computacenter Services Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [French Speaking HR Administrator](https://haszno.com/hu/allasok/kulso/629813) – Budapest · **85**
+- [French Speaking HR Administrator](https://haszno.com/hu/allasok/kulso/629813) – Budapest · **83**
 
 ## Cushman Wakefield Kft. (1)
 
@@ -953,7 +952,7 @@ Haszno Score: **81**/100
 - [HR gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/709957) – Budapest XII. kerület · **88**
 - [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **88**
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **88**
-- [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **72**
+- [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **70**
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Budapest V. · **80**
 - [HR gyakornok román nyelvtudással](https://haszno.com/hu/allasok/kulso/577480) – Budapest · **84**
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/575467) – Budapest XII. kerület · **80**
@@ -1004,9 +1003,9 @@ Haszno Score: **76**/100
 
 ## MOL Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [HR Partner](https://haszno.com/hu/allasok/kulso/686417) – Budapest · **78**
+- [HR Partner](https://haszno.com/hu/allasok/kulso/686417) – Budapest · **80**
 
 ## Mol Nyrt. (1)
 
@@ -1256,7 +1255,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/760828) – Kiskunlachaza · **78** · 🆕
+- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/760828) – Kiskunlachaza · **78**
 
 ## Sanofi (2)
 
@@ -1298,9 +1297,9 @@ Haszno Score: **78**/100
 
 ## Street Kitchen Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Hungary · **75**
+- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Hungary · **73**
 
 ## Sugo Food Kft. (1)
 
@@ -1371,9 +1370,9 @@ Haszno Score: **80**/100
 
 ## Tedi Arukereskedelmi Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **83**
+- [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **80**
 
 ## Tesco Magyarország (1)
 

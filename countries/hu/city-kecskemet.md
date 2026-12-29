@@ -115,9 +115,9 @@ Haszno Score: **78**/100
 
 ## Hovany Csoport (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **70**
+- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **68**
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
@@ -186,9 +186,9 @@ Haszno Score: **75**/100
 
 ## Padthaiwokbar Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **80**
+- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **78**
 
 ## Poliext Kft. (1)
 

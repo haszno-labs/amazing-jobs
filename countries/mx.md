@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-143 open jobs · 93 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+143 open jobs · 93 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,10 +79,10 @@ Haszno Score: **70**/100
 
 ## Berlitz (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **70**
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **70**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **68**
 
 ## Bizmoni Corp. (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **70**/100
 
 ## DaCodes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **65**
+- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **63**
 
 ## Dandy (2)
 
@@ -174,9 +174,9 @@ Haszno Score: **78**/100
 
 ## DYOPATH (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **65**
+- [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **63**
 
 ## Elekta (1)
 
@@ -477,12 +477,12 @@ Haszno Score: **73**/100
 
 ## Softtek (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Software Engineer FullStack Springbt Pr](https://haszno.com/hu/allasok/kulso/622500) – Mexico · **70**
-- [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **70**
-- [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **70**
-- [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **70**
+- [Software Engineer FullStack Springbt Pr](https://haszno.com/hu/allasok/kulso/622500) – Mexico · **68**
+- [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **68**
+- [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **68**
+- [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **68**
 
 ## SOL SER SISTEM (1)
 

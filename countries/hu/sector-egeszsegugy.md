@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-168 open jobs · 103 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+170 open jobs · 105 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
@@ -20,6 +20,8 @@
 - [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Ofotert – Siófok · **75** · 🆕
+- [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Márta Mária Otthon – Budakeszi · **77** · 🆕
 - [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – PSI CRO – Hungary · remote · **79** · 🆕
 - [Parodontológus szakorvos a Czinkóczky Implant Központban](https://haszno.com/hu/allasok/kulso/760797) – Czinkóczky Implant Központ – 13th district of Budapest · **75** · 🆕
 
@@ -251,9 +253,9 @@ Haszno Score: **61**/100
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Székesfehérvár · **70**
+- [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Székesfehérvár · **68**
 
 ## Ferencvarosi Egeszsegugyi Szolgalat (1)
 
@@ -392,6 +394,12 @@ Haszno Score: **72**/100
 
 - [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **72**
 
+## Márta Mária Otthon (1)
+
+Haszno Score: **77**/100
+
+- [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77** · 🆕
+
 ## Medical Egeszsegcentrum Kft. (5)
 
 Haszno Score: **83**/100
@@ -477,6 +485,12 @@ Haszno Score: **81**/100
 - [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81** · 🆕
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81** · 🆕
+
+## Ofotert (1)
+
+Haszno Score: **75**/100
+
+- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Siófok · **75** · 🆕
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (1)
 

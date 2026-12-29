@@ -1,15 +1,14 @@
 # Colombia – Kolumbia
 
-105 open jobs · 51 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+105 open jobs · 51 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
 - [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Codekeeper – Colombia · **77** · 🆕
-- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Abbott – Colombia · **67** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -21,7 +20,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67** · 🆕
+- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67**
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **72**
 
 ## Applaudo (2)
@@ -292,9 +291,9 @@ Haszno Score: **70**/100
 
 ## Softtek (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **70**
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **68**
 
 ## Stefanini (1)
 

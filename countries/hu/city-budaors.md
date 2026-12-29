@@ -1,18 +1,19 @@
 # Budaörs · Hungary – Magyarország
 
-46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+48 open jobs · 31 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Adok Kft. – Budaörs · **78** · 🆕
+- [Eladó munkatárs (újrahasznosítás) - Budaörs](https://haszno.com/hu/allasok/kulso/779492) – IKEA – Budaörs · **82** · 🆕
+- [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – IKEA – Budaörs · **80** · 🆕
 
 ## Adok Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Budaörs · **78** · 🆕
+- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Budaörs · **78**
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -55,6 +56,13 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
+
+## IKEA (2)
+
+Haszno Score: **81**/100
+
+- [Eladó munkatárs (újrahasznosítás) - Budaörs](https://haszno.com/hu/allasok/kulso/779492) – Budaörs · **82** · 🆕
+- [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – Budaörs · **80** · 🆕
 
 ## Kardex (1)
 

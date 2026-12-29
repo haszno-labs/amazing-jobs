@@ -161,10 +161,10 @@ Haszno Score: **70**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
-- [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
+- [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **78**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

@@ -73,9 +73,9 @@ Haszno Score: **78**/100
 
 ## Bafu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **73**
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **71**
 
 ## Ballia Kft. (1)
 
@@ -415,9 +415,9 @@ Haszno Score: **83**/100
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **73**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **71**
 
 ## MEININGER Hotels (2)
 
@@ -481,9 +481,9 @@ Haszno Score: **73**/100
 
 ## Onobar Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **73**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **71**
 
 ## Padthaiwokbar Kft. (7)
 
@@ -492,7 +492,7 @@ Haszno Score: **78**/100
 - [Asisstant Restaurant Manager](https://haszno.com/hu/allasok/kulso/750258) – Hungary · **77**
 - [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **78**
 - [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **78**
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **80**
+- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **78**
 - [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **78**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **83**
 - [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **75**
@@ -630,9 +630,9 @@ Haszno Score: **76**/100
 
 ## The St Regis Budapest Hotel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/629714) – Budapest · **75**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/629714) – Budapest · **73**
 
 ## Tudatos Diak Iskolaszövetkezet (3)
 

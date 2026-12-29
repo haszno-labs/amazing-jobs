@@ -1,14 +1,18 @@
 # Italy – Olaszország
 
-4,348 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 126 new in 24 h
+4,352 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
 
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
+- [IMPIEGATO/A COMMERCIALE E GESTIONE DOCUMENTALE RIFIUTI](https://haszno.com/hu/allasok/kulso/779581) – Synergie Filiale di Reggiolo – Italia · **66** · 🆕
+- [MAGAZZINIERE MULETTISTA SETTORE LOGISTICO F/M](https://haszno.com/hu/allasok/kulso/779580) – During S.p.A. Filiale di Desenzano del Garda (BS) – Montichiari (BS) · **62** · 🆕
+- [MAGAZZINIERE AMAZON – ORIGGIO (VA)](https://haszno.com/hu/allasok/kulso/779579) – Adecco Onsite AMZMI – Origgio (VA) · **59** · 🆕
+- [TECNICO COMMERCIALE - SETTORE IMPIANTI ELETTRICI](https://haszno.com/hu/allasok/kulso/779578) – Areajob Filiale di Reggio Emilia – Reggio Emilia (RE) · **64** · 🆕
 - [Operaio/a gomma plastica](https://haszno.com/hu/allasok/kulso/778065) – Adecco Talent Attraction – provincia di Bergamo · **74** · 🆕
 - [ADDETTI/E ALLA RISTORAZIONE VELOCE - Aiello del Friuli (UD)](https://haszno.com/hu/allasok/kulso/778064) – Adecco Talent Attraction – provincia di Udine · **78** · 🆕
 - [Addetto/a vendite - contratti a chiamata](https://haszno.com/hu/allasok/kulso/778063) – Adecco Selezione – Chieti (CH) · **76** · 🆕
@@ -43,12 +47,8 @@
 - [ADDETTI AGLI IMPASTI](https://haszno.com/hu/allasok/kulso/777008) – Just On Business Filiale di Mirano (VE) – Villafranca di Verona (VR) · **57** · 🆕
 - [Operatore/operatrice di produzione - Montecchio Maggiore (VI)](https://haszno.com/hu/allasok/kulso/777007) – Adecco Onsite Senoble Fisher – Montecchio Maggiore (VI) · **67** · 🆕
 - [COMMERCIALE CON TEDESCO](https://haszno.com/hu/allasok/kulso/777006) – Maw Filiale di Bergamo – Capriolo,Bolgare,Corte Franca,Palazzolo sull'Oglio,Grumello del Monte · **64** · 🆕
-- [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Areajob Filiale di Reggio Emilia – Rubiera (RE) · **62** · 🆕
-- [RESPONSABILE QHSE (QUALITA’, SICUREZZA E AMBIENTE)](https://haszno.com/hu/allasok/kulso/777004) – Areajob Filiale di Viadana (MN) – Boretto (RE) · **64** · 🆕
-- [OPERAIO/A AGRICOLO/A - ALLEVAMENTO](https://haszno.com/hu/allasok/kulso/777003) – Orienta Filiale di Foligno – Montefalco (PG) · **59** · 🆕
-- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/777002) – Orienta Filiale di Rimini – Medicina (BO) · **60** · 🆕
-- [Coadiutore Amministrativo Senior](https://haszno.com/hu/allasok/kulso/777001) – Gi Group SpA Filiale di Pordenone – provincia di Pordenone · **74** · 🆕
-- … 86 more, marked 🆕 in the company list (all parts)
+- [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Areajob Filiale di Reggio Emilia – Rubiera (RE) · **64** · 🆕
+- … 90 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -276,6 +276,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [ADDETTI/E CONFEZIONAMENTO ALIMENTARE (Savigliano)](https://haszno.com/hu/allasok/kulso/552884) – Savigliano (CN) · **69**
+
+## Adecco Onsite AMZMI (1)
+
+Haszno Score: **59**/100
+
+- [MAGAZZINIERE AMAZON – ORIGGIO (VA)](https://haszno.com/hu/allasok/kulso/779579) – Origgio (VA) · **59** · 🆕
 
 ## Adecco Onsite Bergamo (1)
 
@@ -1684,11 +1690,12 @@ Haszno Score: **63**/100
 - [ADDETTI/E GDO](https://haszno.com/hu/allasok/kulso/563160) – Parma (PR) · **62**
 - [OPERAIO/A DI LINEA](https://haszno.com/hu/allasok/kulso/563159) – Parma (PR) · **64**
 
-## Areajob Filiale di Reggio Emilia (4)
+## Areajob Filiale di Reggio Emilia (5)
 
 Haszno Score: **62**/100
 
-- [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Rubiera (RE) · **62** · 🆕
+- [TECNICO COMMERCIALE - SETTORE IMPIANTI ELETTRICI](https://haszno.com/hu/allasok/kulso/779578) – Reggio Emilia (RE) · **64** · 🆕
+- [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Rubiera (RE) · **64** · 🆕
 - [IMPIEGATA/O AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586716) – Reggio Emilia (RE) · **62**
 - [RESPONSABILE AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586713) – Reggio Emilia (RE) · **62**
 - [OPERAIO/A ADD. ASSEMBLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/544319) – Reggio Emilia (RE) · **60**
@@ -1840,9 +1847,9 @@ Haszno Score: **71**/100
 
 ## B&amp;A Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **65**
+- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **63**
 
 ## Bitsight (1)
 
@@ -2192,10 +2199,11 @@ Haszno Score: **67**/100
 - [ADDETTO/A SERVIZIO GUARDIANIA SERALE (dalle 20.00 alle 22.00)](https://haszno.com/hu/allasok/kulso/612067) – Verona (VR) · **72**
 - [AIUTO IDRAULICO](https://haszno.com/hu/allasok/kulso/566029) – Curtatone (MN) · **62**
 
-## During S.p.A. Filiale di Desenzano del Garda (BS) (2)
+## During S.p.A. Filiale di Desenzano del Garda (BS) (3)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
+- [MAGAZZINIERE MULETTISTA SETTORE LOGISTICO F/M](https://haszno.com/hu/allasok/kulso/779580) – Montichiari (BS) · **62** · 🆕
 - [UN/A OPERAIO/A ADDETTO/A ALLA SBAVATURA SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/612068) – Desenzano del Garda (BS) · **60**
 - [Operaio/a addetto/a all’allevamento suini](https://haszno.com/hu/allasok/kulso/553876) – Lonato (BS) · **72**
 
@@ -2962,9 +2970,9 @@ Haszno Score: **78**/100
 
 ## Evonik Industries AG (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **78**
+- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **76**
 
 ## Evosolution Srl – Unipersonale Filiale di Mantova (2)
 
@@ -4633,9 +4641,9 @@ Haszno Score: **55**/100
 
 ## La Rosée (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **65**
+- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **63**
 
 ## La Soluzione spa (2)
 

@@ -1,12 +1,8 @@
 # Education – Oktatás · Hungary – Magyarország
 
-88 open jobs · 62 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+88 open jobs · 62 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -91,7 +87,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **84**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84** · 🆕
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84**
 
 ## DATAPAO (1)
 
@@ -220,10 +216,10 @@ Haszno Score: **73**/100
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **67**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **62**
 
 ## Kecskeméti Tankerületi Központ (1)
 

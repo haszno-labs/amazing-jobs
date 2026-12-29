@@ -30,10 +30,10 @@ Haszno Score: **67**/100
 
 ## Filtrona Filters Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **83**
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **81**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
 
 ## Huniroyal Kft. (1)
 

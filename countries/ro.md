@@ -1046,9 +1046,9 @@ Haszno Score: **65**/100
 
 ## CTP Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Auditor Intern – Sisteme de Management Integrat(EHS&amp;Quality)](https://haszno.com/hu/allasok/kulso/616071) – Ploiești · **69**
+- [Auditor Intern – Sisteme de Management Integrat(EHS&amp;Quality)](https://haszno.com/hu/allasok/kulso/616071) – Ploiești · **67**
 
 ## CWS Global Business Services SRL (1)
 
@@ -1800,9 +1800,9 @@ Haszno Score: **69**/100
 
 ## Fire Credit (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Quality Process Specialist with Italian](https://haszno.com/hu/allasok/kulso/616069) – Iași (Iași) · **69**
+- [Quality Process Specialist with Italian](https://haszno.com/hu/allasok/kulso/616069) – Iași (Iași) · **67**
 
 ## FIRSTSOURCE SOLUTIONS ROMANIA S.R.L. (1)
 
@@ -1918,9 +1918,9 @@ Haszno Score: **72**/100
 
 ## GALILEO TOPO S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Reprezentant vânzări B2B prin telefon – Servicii de topografie și cadastru](https://haszno.com/hu/allasok/kulso/620037) – București · **69**
+- [Reprezentant vânzări B2B prin telefon – Servicii de topografie și cadastru](https://haszno.com/hu/allasok/kulso/620037) – București · **67**
 
 ## GAMMIS SRL (1)
 
@@ -2391,9 +2391,9 @@ Haszno Score: **65**/100
 
 ## InvaCon Dialog GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Kundenbetreuer (m/w/d) - 100% Home Office Wohnsitz RUMÄNIEN](https://haszno.com/hu/allasok/kulso/556429) – Romania · remote · **79**
+- [Kundenbetreuer (m/w/d) - 100% Home Office Wohnsitz RUMÄNIEN](https://haszno.com/hu/allasok/kulso/556429) – Romania · remote · **76**
 
 ## INVEST INTERMED GF I.F.N. SRL (1)
 
@@ -2488,9 +2488,9 @@ Haszno Score: **57**/100
 
 ## KÄRCHER GLOBAL SERVICES ROMANIA S.R.L. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Customer Care Specialist with German](https://haszno.com/hu/allasok/kulso/556425) – Timișoara · **71**
+- [Customer Care Specialist with German](https://haszno.com/hu/allasok/kulso/556425) – Timișoara · **68**
 
 ## KAS.RO SUPPLIERS S.R.L. (1)
 
@@ -2655,9 +2655,9 @@ Haszno Score: **65**/100
 
 ## LIZY (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [🌎 Senior Full Stack Developer](https://haszno.com/hu/allasok/kulso/622490) – Romania · **65**
+- [🌎 Senior Full Stack Developer](https://haszno.com/hu/allasok/kulso/622490) – Romania · **63**
 
 ## LOEDIGE MACHINE SRL (1)
 
@@ -3274,9 +3274,9 @@ Haszno Score: **74**/100
 
 ## Orange (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Reprezentant Vanzari Orange Shop](https://haszno.com/hu/allasok/kulso/556422) – Arad · **72**
+- [Reprezentant Vanzari Orange Shop](https://haszno.com/hu/allasok/kulso/556422) – Arad · **69**
 
 ## ORBICO SRL - PUNCT DE LUCRU BOTOSANI UVERTURA CITY MALL (1)
 
@@ -3448,12 +3448,12 @@ Haszno Score: **66**/100
 
 ## PROHUMAN APT (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Electrician Mentenanta – Turceni, Gorj](https://haszno.com/hu/allasok/kulso/612653) – Târgu Jiu · **74**
-- [Coordonator echipa mentenanta](https://haszno.com/hu/allasok/kulso/556428) – Ploiești · **74**
-- [Electrician in industria petroliera](https://haszno.com/hu/allasok/kulso/556427) – Ploiești · **74**
-- [Electrician productie](https://haszno.com/hu/allasok/kulso/556426) – Ploiești · **74**
+- [Coordonator echipa mentenanta](https://haszno.com/hu/allasok/kulso/556428) – Ploiești · **71**
+- [Electrician in industria petroliera](https://haszno.com/hu/allasok/kulso/556427) – Ploiești · **71**
+- [Electrician productie](https://haszno.com/hu/allasok/kulso/556426) – Ploiești · **71**
 - [Agent Call Center](https://haszno.com/hu/allasok/kulso/547649) – Târgu Mureș · **74**
 
 ## PROHUMAN APT S.R.L. (6)
@@ -3488,9 +3488,9 @@ Haszno Score: **73**/100
 
 ## Pythian (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior SQL Server Database Consultant](https://haszno.com/hu/allasok/kulso/622410) – Romania · **70**
+- [Senior SQL Server Database Consultant](https://haszno.com/hu/allasok/kulso/622410) – Romania · **68**
 
 ## Qfort (1)
 
@@ -3573,11 +3573,11 @@ Haszno Score: **54**/100
 
 ## Regata (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Head of Accounting](https://haszno.com/hu/allasok/kulso/710185) – București · **74**
 - [Director Achizitii](https://haszno.com/hu/allasok/kulso/710184) – Romania · remote · **74**
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/556423) – București · **74**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/556423) – București · **71**
 
 ## Regina Maria (1)
 
@@ -3987,9 +3987,9 @@ Haszno Score: **74**/100
 
 ## SENIC COM SRL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Manager / director general Supermarket DEVA](https://haszno.com/hu/allasok/kulso/616070) – Deva · **75**
+- [Manager / director general Supermarket DEVA](https://haszno.com/hu/allasok/kulso/616070) – Deva · **73**
 
 ## SET ALARM INTERNATIONAL SRL (3)
 
@@ -4465,14 +4465,14 @@ Haszno Score: **73**/100
 
 ## TRANSILVANIA HR CONSULTANT S.R.L. (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Junior Accountant (German speaker)](https://haszno.com/hu/allasok/kulso/621689) – Arad · **79**
 - [Manager Clinică Timișoara](https://haszno.com/hu/allasok/kulso/621688) – Timișoara · **71**
 - [Specialist Vamal Import cu Limba Germană / (German-Speaking Customs Specialist)](https://haszno.com/hu/allasok/kulso/618490) – Timișoara · **77**
 - [Agent de vânzări (Sales Agent)](https://haszno.com/hu/allasok/kulso/613914) – Timișoara · **71**
 - [Senior Accountant – Retail / HoReCa](https://haszno.com/hu/allasok/kulso/613910) – București · **75**
-- [Accountant (AP) - German speaker](https://haszno.com/hu/allasok/kulso/556424) – Timișoara · **76**
+- [Accountant (AP) - German speaker](https://haszno.com/hu/allasok/kulso/556424) – Timișoara · **73**
 
 ## TREI BRUTARI S.A. (1)
 

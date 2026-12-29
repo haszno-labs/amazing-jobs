@@ -1,14 +1,15 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-281 open jobs · 174 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+282 open jobs · 175 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Technikus gépbeállító](https://haszno.com/hu/allasok/kulso/769667) – Pro Form Kft. – Ecser · **78** · 🆕
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Trenkwalder – Hungary · **69** · 🆕
 - [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Trenkwalder – Morahalom · **77** · 🆕
+- [Egyszerű összeszerelői álláslehetőség Gödön](https://haszno.com/hu/allasok/kulso/779489) – HD Direkt Hungary Kft. – Göd · **77** · 🆕
 - [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Humán Navigátor Kft. – Oroszlány · **86** · 🆕
 
 ## A Credit Kft. (1)
@@ -321,9 +322,9 @@ Haszno Score: **78**/100
 
 ## Ereco Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Nehézgép-kezelő](https://haszno.com/hu/allasok/kulso/619754) – Budapest · **73**
+- [Nehézgép-kezelő](https://haszno.com/hu/allasok/kulso/619754) – Budapest · **71**
 
 ## Eszo Kft. (2)
 
@@ -468,6 +469,12 @@ Haszno Score: **75**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **75**
 
+## HD Direkt Hungary Kft. (1)
+
+Haszno Score: **77**/100
+
+- [Egyszerű összeszerelői álláslehetőség Gödön](https://haszno.com/hu/allasok/kulso/779489) – Göd · **77** · 🆕
+
 ## Hefal Kft. (1)
 
 Haszno Score: **78**/100
@@ -483,9 +490,9 @@ Haszno Score: **80**/100
 
 ## Hovany Csoport (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **70**
+- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **68**
 
 ## Hubner H Kft. (1)
 
@@ -589,9 +596,9 @@ Haszno Score: **75**/100
 
 ## Landewyck Tobacco Magyarország Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Dohányipari betanított operátor](https://haszno.com/hu/allasok/kulso/522998) – Hungary · **72**
+- [Dohányipari betanított operátor](https://haszno.com/hu/allasok/kulso/522998) – Hungary · **67**
 
 ## Leier Hungaria Kft. (1)
 
@@ -1003,9 +1010,9 @@ Haszno Score: **76**/100
 
 ## the LEGO Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **67**
+- [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **62**
 
 ## thyssenkrupp (2)
 
@@ -1047,11 +1054,11 @@ Haszno Score: **70**/100
 - [Gyártástámogató Mérnök](https://haszno.com/hu/allasok/kulso/641840) – Balassagyarmat · **70**
 - [Termelési Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641839) – Balassagyarmat · **70**
 - [Vevői Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641838) – Balassagyarmat · **70**
-- [Kovács gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/641834) – Kallo · **72**
+- [Kovács gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/641834) – Kallo · **70**
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
-- [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **72**
-- [Daraboló - Kálló](https://haszno.com/hu/allasok/kulso/619757) – Kallo · **72**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **64**
+- [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **70**
+- [Daraboló - Kálló](https://haszno.com/hu/allasok/kulso/619757) – Kallo · **70**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **62**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601381) – Cegléd · **70**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **70**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **62**

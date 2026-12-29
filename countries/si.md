@@ -1,6 +1,6 @@
 # Slovenia – Szlovénia
 
-1,062 open jobs · 146 companies · Haszno Score 62/100 · 🆕 24 new in 24 h
+1,063 open jobs · 147 companies · Haszno Score 62/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1294,6 +1294,12 @@ Haszno Score: **62**/100
 - [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/544707) – Rogaška Slatina · **62**
 - [Steklobrusilec (m/ž)](https://haszno.com/hu/allasok/kulso/544706) – Rogaška Slatina · **62**
 - [Kontrolor kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/543472) – Rogaška Slatina · **62**
+
+## STEN d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Skrbnik servisov in poprodajnih storitev (m/ž)](https://haszno.com/hu/allasok/kulso/779574) – Ljubljana · **59**
 
 ## Štore Steel d.o.o. (6)
 

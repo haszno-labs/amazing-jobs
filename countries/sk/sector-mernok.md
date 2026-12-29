@@ -450,10 +450,10 @@ Haszno Score: **72**/100
 
 ## Danfoss (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **80**
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
 
 ## Danfoss Power Solutions a.s. (4)
@@ -857,9 +857,9 @@ Haszno Score: **76**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **68**
 
 ## GoodWill Recruitment, s.r.o. (12)
 
@@ -2415,10 +2415,10 @@ Haszno Score: **75**/100
 
 ## Vertiv (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **82**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **84**
+- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **79**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
 - [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **73**
 

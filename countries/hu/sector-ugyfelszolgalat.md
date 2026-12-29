@@ -206,9 +206,9 @@ Haszno Score: **81**/100
 
 ## Filtrona Filters Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **81**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
 
 ## Flextronics International Kft. (1)
 

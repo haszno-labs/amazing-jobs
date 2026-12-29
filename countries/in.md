@@ -1,11 +1,12 @@
 # India
 
-335 open jobs · 220 companies · Haszno Score 72/100 · 🆕 38 new in 24 h
+336 open jobs · 221 companies · Haszno Score 72/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
+- [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Connect Career – Bengaluru, Karnataka, India · **71** · 🆕
 - [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/777995) – Deloitte – Chennai, Tamil Nadu, India · **78** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/777992) – Infosys – Bengaluru East, Karnataka, India · **74** · 🆕
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/777050) – Accenture in India – Pune Division, Maharashtra, India · **76** · 🆕
@@ -43,7 +44,6 @@
 - [Area Business Lead CKM](https://haszno.com/hu/allasok/kulso/767461) – Bayer – India · **73** · 🆕
 - [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Kaufman Rossin – Bengaluru, Karnataka, India · **71** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – Civica – India · **70** · 🆕
-- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
 
 ## 30 Sundays (1)
 
@@ -53,9 +53,9 @@ Haszno Score: **68**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **83**
+- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **81**
 
 ## Abbott (2)
 
@@ -142,7 +142,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **59**/100
 
-- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **59** · 🆕
+- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **59**
 
 ## Assurant (2)
 
@@ -341,6 +341,12 @@ Haszno Score: **61**/100
 
 - [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **61**
 
+## Connect Career (1)
+
+Haszno Score: **71**/100
+
+- [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Bengaluru, Karnataka, India · **71** · 🆕
+
 ## Cornerstone OnDemand (1)
 
 Haszno Score: **66**/100
@@ -393,10 +399,10 @@ Haszno Score: **78**/100
 
 ## Datavail (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – India · **73**
-- [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **68**
+- [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **66**
 
 ## dell (1)
 
@@ -582,9 +588,9 @@ Haszno Score: **76**/100
 
 ## Genpact (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **72**
+- [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **70**
 - [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **70**
 
 ## Ghost VFX (1)
@@ -965,9 +971,9 @@ Haszno Score: **70**/100
 
 ## Ovation Law Firm (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **65**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **63**
 
 ## Parallel (1)
 
@@ -1084,9 +1090,9 @@ Haszno Score: **83**/100
 
 ## Ralliant (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/622435) – India · **70**
+- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/622435) – India · **68**
 
 ## Rare Carat (1)
 

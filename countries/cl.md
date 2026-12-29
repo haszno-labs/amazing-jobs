@@ -1,6 +1,6 @@
 # Chile
 
-24 open jobs · 14 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
+25 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,10 +8,11 @@
 
 - [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Sezzle – Chile · **75** · 🆕
 
-## BairesDev (1)
+## BairesDev (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/779467) – Chile · remote · **80**
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **73**
 
 ## BCI (1)

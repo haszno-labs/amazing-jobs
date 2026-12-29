@@ -1,8 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-147 open jobs · 106 companies · Haszno Score 76/100
+148 open jobs · 107 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – DHL Express – Bratislava · **76** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -146,6 +150,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **70**
+
+## DHL Express (1)
+
+Haszno Score: **76**/100
+
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76** · 🆕
 
 ## DHL Group (1)
 
@@ -375,10 +385,10 @@ Haszno Score: **72**/100
 
 ## Lunys, s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **84**
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **56**
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **51**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 

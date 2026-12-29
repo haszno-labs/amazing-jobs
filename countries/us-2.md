@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3137,9 +3137,9 @@ Haszno Score: **76**/100
 
 ## FYI - For Your Information, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Human Resources Specialist (Classification)](https://haszno.com/hu/allasok/kulso/622423) – United States · **73**
+- [Human Resources Specialist (Classification)](https://haszno.com/hu/allasok/kulso/622423) – United States · **71**
 
 ## G &amp; C Farms Partnership (1)
 
@@ -5086,9 +5086,9 @@ Haszno Score: **71**/100
 
 ## Guidehealth (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/622406) – United States · **65**
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/622406) – United States · **63**
 
 ## Guidehouse (8)
 
@@ -5265,8 +5265,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Sr. Account Manager - Enterprise](https://haszno.com/hu/allasok/kulso/766406) – United States · remote · **80** · 🆕
-- [Sr. Account Manager - Health Plans](https://haszno.com/hu/allasok/kulso/766402) – United States · remote · **80** · 🆕
+- [Sr. Account Manager - Enterprise](https://haszno.com/hu/allasok/kulso/766406) – United States · remote · **80**
+- [Sr. Account Manager - Health Plans](https://haszno.com/hu/allasok/kulso/766402) – United States · remote · **80**
 - [Account Manager - Digital Health](https://haszno.com/hu/allasok/kulso/525170) – United States · remote · **73**
 - [Events Marketing Specialist](https://haszno.com/hu/allasok/kulso/525165) – United States · remote · **73**
 
@@ -5573,7 +5573,7 @@ Haszno Score: **69**/100
 - [Manager - Conversion Rate Optimization](https://haszno.com/hu/allasok/kulso/680139) – United States · **73**
 - [Senior Copywriter - Sportsbook &amp; Casino](https://haszno.com/hu/allasok/kulso/671135) – United States · **68**
 - [Manager - Casino Brand Marketing](https://haszno.com/hu/allasok/kulso/666525) – United States · **68**
-- [QA Automation Engineer - Quantitative Sports](https://haszno.com/hu/allasok/kulso/622444) – United States · **68**
+- [QA Automation Engineer - Quantitative Sports](https://haszno.com/hu/allasok/kulso/622444) – United States · **66**
 
 ## Hardin County Growers LLC (1)
 
@@ -5924,11 +5924,11 @@ Haszno Score: **73**/100
 
 ## Health Care Service Corporation (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Analytics Consultant](https://haszno.com/hu/allasok/kulso/662045) – United States · **68**
 - [National Medicare Sales (IC) Manager- Work From Home](https://haszno.com/hu/allasok/kulso/627014) – United States · **68**
-- [Enterprise Data Analyst - Work from Home](https://haszno.com/hu/allasok/kulso/622499) – United States · **68**
+- [Enterprise Data Analyst - Work from Home](https://haszno.com/hu/allasok/kulso/622499) – United States · **66**
 - [Analytics and Reporting Consultant](https://haszno.com/hu/allasok/kulso/609614) – United States · **66**
 
 ## Health Systems Insight (1)
@@ -8874,9 +8874,9 @@ Haszno Score: **77**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Cloud Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/622482) – United States · **68**
+- [Cloud Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/622482) – United States · **66**
 
 ## Jobgether (2)
 
@@ -9497,8 +9497,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Partner Sales Manager - United States](https://haszno.com/hu/allasok/kulso/766414) – United States · remote · **78** · 🆕
-- [Senior Solution Architect - United States](https://haszno.com/hu/allasok/kulso/766409) – United States · remote · **76** · 🆕
+- [Partner Sales Manager - United States](https://haszno.com/hu/allasok/kulso/766414) – United States · remote · **78**
+- [Senior Solution Architect - United States](https://haszno.com/hu/allasok/kulso/766409) – United States · remote · **76**
 
 ## June Ivy LLC (1)
 
@@ -11069,9 +11069,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Technical Program Manager - Data Center Infrastructure Delivery](https://haszno.com/hu/allasok/kulso/766404) – United States · remote · **82** · 🆕
-- [Estimating Lead](https://haszno.com/hu/allasok/kulso/766400) – United States · remote · **78** · 🆕
-- [Senior Cost Analyst](https://haszno.com/hu/allasok/kulso/766396) – United States · remote · **80** · 🆕
+- [Senior Technical Program Manager - Data Center Infrastructure Delivery](https://haszno.com/hu/allasok/kulso/766404) – United States · remote · **82**
+- [Estimating Lead](https://haszno.com/hu/allasok/kulso/766400) – United States · remote · **78**
+- [Senior Cost Analyst](https://haszno.com/hu/allasok/kulso/766396) – United States · remote · **80**
 - [Senior Electrical Delivery Engineer](https://haszno.com/hu/allasok/kulso/573037) – United States · remote · **75**
 - [Cost Manager](https://haszno.com/hu/allasok/kulso/525128) – United States · remote · **73**
 
@@ -11734,7 +11734,7 @@ Haszno Score: **73**/100
 - [Substation Senior Structural Engineer](https://haszno.com/hu/allasok/kulso/684531) – United States · **77**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/638139) – United States · **72**
 - [Logistician](https://haszno.com/hu/allasok/kulso/626933) – United States · **72**
-- [Senior Transmission Line Engineer](https://haszno.com/hu/allasok/kulso/622417) – United States · **72**
+- [Senior Transmission Line Engineer](https://haszno.com/hu/allasok/kulso/622417) – United States · **70**
 - [Access Management Infrastructure Engineer-Junior](https://haszno.com/hu/allasok/kulso/609584) – United States · **70**
 - [R&amp;D Data Product Manager](https://haszno.com/hu/allasok/kulso/609583) – United States · **70**
 - [Provider Network Supervisor](https://haszno.com/hu/allasok/kulso/609481) – United States · **70**

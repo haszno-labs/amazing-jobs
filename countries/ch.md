@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+245 open jobs · 36 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
 - [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – PSI CRO – Switzerland · **80** · 🆕
 - [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – ANGEHEUERT – Switzerland · **73** · 🆕
@@ -269,6 +270,12 @@ Haszno Score: **74**/100
 - [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **76**
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
+
+## Rocken® (1)
+
+Haszno Score: **73**/100
+
+- [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **73** · 🆕
 
 ## SBB CFF FFS (51)
 

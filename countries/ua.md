@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-25 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,9 +29,9 @@ Haszno Score: **74**/100
 
 ## BrainStack (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **65**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **63**
 
 ## Centro.team (1)
 
@@ -124,6 +124,6 @@ Haszno Score: **78**/100
 
 ## Valtech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **70**
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **68**

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-251 open jobs · 169 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+252 open jobs · 170 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -990,6 +990,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
+
+## Thermo Fisher Scientific (1)
+
+Haszno Score: **74**/100
+
+- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **74**
 
 ## TOPDENT, s. r. o. (1)
 

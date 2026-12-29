@@ -1,15 +1,16 @@
 # Marketing · Hungary – Magyarország
 
-171 open jobs · 110 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+172 open jobs · 110 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [System Architect - Technical Marketing](https://haszno.com/hu/allasok/kulso/773646) – Rolling Wireless – Budapest · remote · **74** · 🆕
 - [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/779483) – MOL Group – Budapest · **82** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -43,9 +44,9 @@ Haszno Score: **76**/100
 
 ## Bardi Auto (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **83**
+- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **80**
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/349617) – Budapest · **75**
 
 ## Bardon Bardon Kft. (1)
@@ -462,10 +463,11 @@ Haszno Score: **78**/100
 
 - [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **78**
 
-## MOL Group (1)
+## MOL Group (2)
 
 Haszno Score: **82**/100
 
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/779483) – Budapest · **82** · 🆕
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **82**
 
 ## Mol Nyrt. (1)
@@ -580,10 +582,10 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **83**
-- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **86**
+- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **83**
 
 ## Rich Mind Universe Kft. (1)
 
@@ -680,9 +682,9 @@ Haszno Score: **72**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **72**
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **70**
 
 ## Unione Hotel Management Kft. (1)
 

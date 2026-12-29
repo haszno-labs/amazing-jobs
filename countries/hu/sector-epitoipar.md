@@ -477,9 +477,9 @@ Haszno Score: **84**/100
 
 ## gumimax (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Szerelő](https://haszno.com/hu/allasok/kulso/758008) – Dunaújváros · **67**
+- [Szerelő](https://haszno.com/hu/allasok/kulso/758008) – Dunaújváros · **70**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -1140,9 +1140,9 @@ Haszno Score: **70**/100
 
 ## Szigetvari Autohaz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/629852) – Szigetvar · **73**
+- [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/629852) – Szigetvar · **71**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1202,7 +1202,7 @@ Haszno Score: **71**/100
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **72**
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **64**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **64**
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **72**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **70**
 - [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **70**
 - [Vezetőgépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/572060) – Dunaharaszti · **70**
 - [Gépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/571976) – Dunaharaszti · **70**

@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Sorbello Landscaping, Inc. (1)
-
-Haszno Score: **71**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/699136) – Chatham, MA · **71**
 
 ## Soteria (1)
 
@@ -565,7 +559,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive - Pacific Northwest](https://haszno.com/hu/allasok/kulso/766412) – United States · remote · **82** · 🆕
+- [Account Executive - Pacific Northwest](https://haszno.com/hu/allasok/kulso/766412) – United States · remote · **82**
 - [Lead Sales Engineer](https://haszno.com/hu/allasok/kulso/675103) – United States · remote · **78**
 - [Director, Data Partnerships](https://haszno.com/hu/allasok/kulso/537592) – United States · remote · **73**
 - [Director, Revenue Operations](https://haszno.com/hu/allasok/kulso/537578) – United States · remote · **71**
@@ -1922,7 +1916,7 @@ Haszno Score: **71**/100
 Haszno Score: **72**/100
 
 - [Life and Annuity Insurance Sales Agent](https://haszno.com/hu/allasok/kulso/684410) – United States · **77**
-- [Life &amp; Annuity Advisor \| Work From Anywhere \| Real Mentorship](https://haszno.com/hu/allasok/kulso/622412) – United States · **72**
+- [Life &amp; Annuity Advisor \| Work From Anywhere \| Real Mentorship](https://haszno.com/hu/allasok/kulso/622412) – United States · **70**
 - [Senior Life &amp; Annuity Sales Agent \| 100% Remote, Live &amp; Work Anywhere](https://haszno.com/hu/allasok/kulso/622396) – United States · **72**
 - [Life &amp; Annuity Sales Agent - Remote, Training Provided](https://haszno.com/hu/allasok/kulso/582888) – United States · **70**
 - [Experienced Life Insurance Agent \| Remote \| Own Your Book](https://haszno.com/hu/allasok/kulso/582887) – United States · **70**
@@ -2434,7 +2428,7 @@ Haszno Score: **72**/100
 - [Claims Systems Configuration Specialist - EviCore - Remote](https://haszno.com/hu/allasok/kulso/777897) – United States · **75** · 🆕
 - [Senior Supervisor, Claims Integration Support - EviCore - Remote](https://haszno.com/hu/allasok/kulso/763138) – United States · **75**
 - [Enrollment/Billing Representative - CarepathRx - Remote](https://haszno.com/hu/allasok/kulso/643381) – United States · **70**
-- [Director, Evernorth Wholesale Distribution &amp; Manufacturer Relations - Remote](https://haszno.com/hu/allasok/kulso/622505) – United States · **70**
+- [Director, Evernorth Wholesale Distribution &amp; Manufacturer Relations - Remote](https://haszno.com/hu/allasok/kulso/622505) – United States · **68**
 - [Encore - Resource Planning Sr. Advisor - Evernorth - Remote](https://haszno.com/hu/allasok/kulso/622371) – United States · **70**
 
 ## The Cotton Farm (1)
@@ -3221,9 +3215,9 @@ Haszno Score: **62**/100
 
 ## TNG Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Representative, K-12](https://haszno.com/hu/allasok/kulso/622504) – United States · **65**
+- [Account Representative, K-12](https://haszno.com/hu/allasok/kulso/622504) – United States · **63**
 
 ## TNT Family Farms (1)
 
@@ -3512,9 +3506,9 @@ Haszno Score: **70**/100
 
 ## Tradewater LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Methane Administrative Associate](https://haszno.com/hu/allasok/kulso/622416) – United States · **73**
+- [Methane Administrative Associate](https://haszno.com/hu/allasok/kulso/622416) – United States · **71**
 
 ## Tradewinds Alpacas LLC (1)
 
@@ -3548,10 +3542,10 @@ Haszno Score: **73**/100
 
 ## Transamerica (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Manager, Fund Administration - Transamerica AM](https://haszno.com/hu/allasok/kulso/767382) – United States · **75** · 🆕
-- [Associate Principal, Digital Forensics &amp; Incident Response](https://haszno.com/hu/allasok/kulso/622462) – United States · **70**
+- [Associate Principal, Digital Forensics &amp; Incident Response](https://haszno.com/hu/allasok/kulso/622462) – United States · **68**
 - [Retirement Plan Specialist I (Financial Advisor/401k Participants)](https://haszno.com/hu/allasok/kulso/529755) – United States · **68**
 
 ## Transtar Insurance Brokers (1)
@@ -4416,9 +4410,9 @@ Haszno Score: **73**/100
 
 ## Underscore Marketing (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Engineering, Architecture &amp; Intelligent Automation Leader](https://haszno.com/hu/allasok/kulso/622426) – United States · **65**
+- [Engineering, Architecture &amp; Intelligent Automation Leader](https://haszno.com/hu/allasok/kulso/622426) – United States · **63**
 
 ## Underwood Brothers Inc (1)
 
@@ -4986,9 +4980,9 @@ Haszno Score: **74**/100
 
 ## Verified Credentials (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/622421) – United States · **65**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/622421) – United States · **63**
 
 ## Verisk (1)
 
@@ -5589,7 +5583,7 @@ Haszno Score: **72**/100
 - [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **77**
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **72**
 - [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – United States · **72**
-- [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **72**
+- [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **70**
 - [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **72**
 - [(USA) Distinguished, Technical Program Manager](https://haszno.com/hu/allasok/kulso/582897) – United States · **70**
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **70**
@@ -5834,18 +5828,18 @@ Haszno Score: **78**/100
 
 ## Wealth Enhancement (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Sr Content Manager](https://haszno.com/hu/allasok/kulso/666358) – United States · **68**
-- [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **68**
+- [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **66**
 
 ## webAI (11)
 
 Haszno Score: **76**/100
 
-- [Embedded Systems Engineer](https://haszno.com/hu/allasok/kulso/766405) – United States · remote · **78** · 🆕
-- [Forward Deployed Software Engineer](https://haszno.com/hu/allasok/kulso/766401) – United States · remote · **78** · 🆕
-- [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/766397) – United States · remote · **78** · 🆕
+- [Embedded Systems Engineer](https://haszno.com/hu/allasok/kulso/766405) – United States · remote · **78**
+- [Forward Deployed Software Engineer](https://haszno.com/hu/allasok/kulso/766401) – United States · remote · **78**
+- [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/766397) – United States · remote · **78**
 - [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/762042) – United States · remote · **78**
 - [Mission Integration Engineer, Platform](https://haszno.com/hu/allasok/kulso/762040) – United States · remote · **80**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/762037) – United States · remote · **80**
@@ -6734,8 +6728,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Compliance Counsel](https://haszno.com/hu/allasok/kulso/766403) – United States · remote · **76** · 🆕
-- [Inland Empire &amp; Orange County Political Lead](https://haszno.com/hu/allasok/kulso/766398) – United States · remote · **74** · 🆕
+- [Compliance Counsel](https://haszno.com/hu/allasok/kulso/766403) – United States · remote · **76**
+- [Inland Empire &amp; Orange County Political Lead](https://haszno.com/hu/allasok/kulso/766398) – United States · remote · **74**
 
 ## Workiva (2)
 

@@ -349,9 +349,9 @@ Haszno Score: **71**/100
 
 ## DHL Express (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **56**
 
 ## DOBRÉ REALITY s. r. o. (1)
 
@@ -643,15 +643,15 @@ Haszno Score: **68**/100
 
 ## Holcim (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **64**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **59**
 
 ## Holcim Latinoamérica (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **65**
 
 ## HP24 s. r. o. (1)
 
@@ -732,9 +732,9 @@ Haszno Score: **63**/100
 
 ## KONE (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **64**
 
 ## KOPEMI s. r. o. (1)
 
@@ -841,9 +841,9 @@ Haszno Score: **65**/100
 
 ## Lunys, s.r.o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **56**
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **51**
 
 ## MAGNA, občianske združenie (2)
 
@@ -1329,9 +1329,9 @@ Haszno Score: **67**/100
 
 ## Slovak Chamber of Architects (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
+- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **49**
 
 ## SLOVNAFT, a.s. (1)
 
@@ -1402,9 +1402,9 @@ Haszno Score: **78**/100
 
 ## Swiss Re (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **65**
+- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **60**
 
 ## SYSTHERM s.r.o. (3)
 
@@ -1435,15 +1435,21 @@ Haszno Score: **81**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **63**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **58**
 
 ## Tessero Czech Republic s.r.o. (1)
 
 Haszno Score: **66**/100
 
 - [Senior HR Business Partner/Sk+Eng/Asap](https://haszno.com/hu/allasok/kulso/565019) – Slovakia · **66**
+
+## Thermo Fisher Scientific (1)
+
+Haszno Score: **74**/100
+
+- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **74**
 
 ## THG Elektro s. r. o. (2)
 

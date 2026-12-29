@@ -1,11 +1,14 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-562 open jobs · 426 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+564 open jobs · 426 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
 - [Hľadáme odborného asistenta/tku predaja pre pánsku módu!](https://haszno.com/hu/allasok/kulso/778090) – MONI/MONO – Južná trieda 117, Košice · **71** · 🆕
 - [Odborný referent účtovníctva (M/Ž)](https://haszno.com/hu/allasok/kulso/775646) – Prima banka Slovensko, a.s. – Žilina · **86** · 🆕
 - [Asistent/asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/774124) – SLOVAK PROPERTY GROUP a.s. – Roveň 215, Podtureň · **84** · 🆕
@@ -959,15 +962,15 @@ Haszno Score: **76**/100
 
 ## Holcim (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **64**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **59**
 
 ## Holcim Latinoamérica (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **65**
 
 ## HoReCup, s.r.o. (1)
 
@@ -985,7 +988,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **64**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64**
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – Ružinov · **64** · 🆕
 
 ## Hornooravská nemocnica s poliklinikou Trstená (1)
 
@@ -2106,9 +2109,9 @@ Haszno Score: **73**/100
 
 ## Slovak Chamber of Architects (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
+- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **49**
 
 ## SLOVAK PROPERTY GROUP a.s. (1)
 
@@ -2309,12 +2312,12 @@ Haszno Score: **71**/100
 
 ## Swiss Re (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **71**
 - [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **68**
 - [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **76**
-- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **65**
+- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **60**
 
 ## SYNERGIE (2)
 
@@ -2404,7 +2407,7 @@ Haszno Score: **70**/100
 - [Asistent/ka](https://haszno.com/hu/allasok/kulso/556486) – Bratislava · **67**
 - [Asistent/Ka Predaja Zákazníkom -skrátený úväzok 30 hod/týž. pre Tesco Poprad Fórum ( zastupovanie počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/548423) – Poprad · **72**
 - [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod.týž. pre Tesco Smižany](https://haszno.com/hu/allasok/kulso/548422) – Smižany · **72**
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **63**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **58**
 
 ## Tessero Czech Republic s.r.o. (1)
 
@@ -2497,17 +2500,19 @@ Haszno Score: **74**/100
 
 - [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **74**
 
-## Unilabs Slovensko, s. r. o. (2)
+## Unilabs Slovensko, s. r. o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **71** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **69**
 
-## UNIQA Group Services (5)
+## UNIQA Group Services (6)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **56**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **64**

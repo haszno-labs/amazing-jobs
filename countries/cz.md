@@ -1877,10 +1877,10 @@ Haszno Score: **77**/100
 
 ## ASSIST spol. s r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Mobile Engineer (Flutter / iOS / Android) automatizace a agentní vývoj (m/ž)](https://haszno.com/hu/allasok/kulso/543811) – Praha · **69**
-- [IDMC Data Integration Specialista](https://haszno.com/hu/allasok/kulso/542137) – Praha · **72**
+- [IDMC Data Integration Specialista](https://haszno.com/hu/allasok/kulso/542137) – Praha · **69**
 
 ## ASSMONT s.r.o. (2)
 

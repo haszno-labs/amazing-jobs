@@ -62,9 +62,9 @@ Haszno Score: **74**/100
 
 ## exe, a.s. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **68**
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **73**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 

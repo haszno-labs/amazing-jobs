@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
 - [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
@@ -15,7 +15,6 @@
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Softchoice – Greater Toronto Area, Canada · **73** · 🆕
 - [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – AI Fund – Canada · **75** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Helm Operations – Canada · **70** · 🆕
-- [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – StackAdapt – Canada · remote · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -159,9 +158,9 @@ Haszno Score: **73**/100
 
 ## Arcturus Consulting Services (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **65**
+- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **63**
 
 ## Arista Networks (1)
 
@@ -940,11 +939,11 @@ Haszno Score: **70**/100
 
 ## Miratech (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **77**
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Canada · **72**
-- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **72**
+- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **70**
 
 ## Mitchell &amp; Whale Insurance Brokers (1)
 
@@ -1265,7 +1264,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – Canada · remote · **78** · 🆕
+- [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – Canada · remote · **78**
 - [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **71**
 - [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **73**
 - [Quality Engineer](https://haszno.com/hu/allasok/kulso/533459) – Canada · remote · **71**

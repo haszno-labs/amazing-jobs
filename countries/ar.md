@@ -218,12 +218,12 @@ Haszno Score: **75**/100
 
 ## Softtek (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **68**
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **68**
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **68**
 
 ## Sovos (1)
 

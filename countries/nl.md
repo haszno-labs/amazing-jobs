@@ -469,9 +469,9 @@ Haszno Score: **72**/100
 
 ## VluchtelingenWerk \| Vrijwilligers (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **65**
+- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **63**
 
 ## VM Recruitment s.r.o. (6)
 

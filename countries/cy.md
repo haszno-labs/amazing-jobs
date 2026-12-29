@@ -32,9 +32,9 @@ Haszno Score: **72**/100
 
 ## Mayflower (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **65**
+- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **63**
 
 ## Ruby Labs (1)
 

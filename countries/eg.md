@@ -1,13 +1,12 @@
 # Egypt – Egyiptom
 
-22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Lamdax – Egypt · **70** · 🆕
-- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Deloitte – Cairo, Egypt · **80** · 🆕
 
 ## Borders &amp; Gates (1)
 
@@ -31,7 +30,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80** · 🆕
+- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80**
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
 

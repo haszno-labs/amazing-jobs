@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## Electronic components manufacturing, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista / špecialistka nákupu a cenotvorby](https://haszno.com/hu/allasok/kulso/594682) – Pálenica 53/79, Liptovský Hrádok · **67**
+
 ## Electronic services s. r. o. (1)
 
 Haszno Score: **72**/100
@@ -881,9 +887,9 @@ Haszno Score: **61**/100
 
 ## exe, a.s. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **68**
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **73**
 - [Senior IT analytik / analytička pre verejný sektor](https://haszno.com/hu/allasok/kulso/585854) – Bratislava · **81**
 - [Account Manager – Virtual Solutions (m/ž)](https://haszno.com/hu/allasok/kulso/555608) – Bratislava · **80**
 - [Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/555607) – Bratislava · **82**
@@ -1935,6 +1941,12 @@ Haszno Score: **60**/100
 - [Pekár/ pekárka](https://haszno.com/hu/allasok/kulso/595041) – Bratislava · **60**
 - [Pekár/ pekárka](https://haszno.com/hu/allasok/kulso/549373) – Bratislava · **60**
 
+## Gaddiel s.r.o (1)
+
+Haszno Score: **77**/100
+
+- [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Žilina · **77** · 🆕
+
 ## GAJOS, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -2346,9 +2358,9 @@ Haszno Score: **70**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **68**
 
 ## GLOVIS SLOVAKIA, s.r.o. (1)
 
@@ -3416,6 +3428,12 @@ Haszno Score: **79**/100
 
 - [Všeobecný lekár pre dospelých](https://haszno.com/hu/allasok/kulso/578862) – Moldava nad Bodvou · **79**
 
+## HOFMANN WIZARD s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – Bratislava · **86** · 🆕
+
 ## HOFT PLAST s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -3424,9 +3442,9 @@ Haszno Score: **68**/100
 
 ## Holcim (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **64**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **59**
 
 ## Holcim European Business Services s.r.o. (2)
 
@@ -3437,9 +3455,9 @@ Haszno Score: **85**/100
 
 ## Holcim Latinoamérica (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **65**
 
 ## Holiday Inn Žilina \*\*\*\* (1)
 
@@ -3509,8 +3527,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **64**/100
 
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – Ružinov · **64** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – Ružinov · **64** · 🆕
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
@@ -5905,13 +5923,13 @@ Haszno Score: **71**/100
 
 ## KONE (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84**
 - [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **79**
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **64**
 
 ## KONE Business Services (7)
 

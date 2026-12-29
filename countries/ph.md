@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-176 open jobs · 102 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+176 open jobs · 102 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **70** · 🆕
@@ -19,8 +19,6 @@
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – AtlasBrands – Philippines · **73** · 🆕
 - [Senior Five9 Telephony Admin](https://haszno.com/hu/allasok/kulso/766392) – Inizio Medical – Philippines · remote · **75** · 🆕
-- [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Phil-Am Insurance LLC – Philippines · **78** · 🆕
-- [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -43,9 +41,9 @@ Haszno Score: **68**/100
 
 ## Access Offshoring Philippines, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **73**
+- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **71**
 
 ## American Avenue (1)
 
@@ -412,9 +410,9 @@ Haszno Score: **78**/100
 
 ## Olivia Professional Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **65**
+- [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **63**
 
 ## One Click LCA (1)
 
@@ -444,7 +442,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Philippines · **78** · 🆕
+- [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Philippines · **78**
 
 ## PLACE (3)
 
@@ -657,7 +655,7 @@ Haszno Score: **77**/100
 Haszno Score: **80**/100
 
 - [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Philippines · **81**
-- [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **81** · 🆕
+- [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **81**
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81**
 - [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**
 

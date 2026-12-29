@@ -112,9 +112,9 @@ Haszno Score: **68**/100
 
 ## DHL Express (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **56**
 
 ## Eco-friendly Hotel Dália (1)
 
