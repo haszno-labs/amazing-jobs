@@ -1,17 +1,19 @@
 # Georgia – Grúzia
 
-8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+9 open jobs · 6 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Business Assistant to CEO](https://haszno.com/hu/allasok/kulso/783037) – Crystalia Glass – Georgia · **73** · 🆕
 - [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Scalify – Georgia · **75** · 🆕
 
-## Crystalia Glass (1)
+## Crystalia Glass (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Business Assistant to CEO](https://haszno.com/hu/allasok/kulso/783037) – Georgia · **73** · 🆕
 - [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **68**
 
 ## JobRack (1)

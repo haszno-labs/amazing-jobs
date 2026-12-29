@@ -2504,10 +2504,10 @@ Haszno Score: **72**/100
 
 ## BairesDev (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **73**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **73**
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **68**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **68**
 
 ## BaK TRANS s.r.o. (1)
 
@@ -3940,7 +3940,7 @@ Haszno Score: **67**/100
 
 ## Canonical (11)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79**
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
@@ -3949,7 +3949,7 @@ Haszno Score: **81**/100
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
 - [Community Engineer (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/682988) – Bratislava · remote · **83**
 - [Software Alliance Ecosystem Manager](https://haszno.com/hu/allasok/kulso/682987) – Bratislava · remote · **83**
-- [Senior Software Engineer - Digital Workplace](https://haszno.com/hu/allasok/kulso/680682) – Bratislava · **83**
+- [Senior Software Engineer - Digital Workplace](https://haszno.com/hu/allasok/kulso/680682) – Bratislava · **78**
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/680681) – Bratislava · remote · **81**
 - [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79**
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77**
@@ -4546,6 +4546,12 @@ Haszno Score: **75**/100
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **73**
 - [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **73**
 
+## Ciklum Czech Republic &amp; Slovakia (1)
+
+Haszno Score: **75**/100
+
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/782648) – Bratislava · remote · **75**
+
 ## CIMBAĽÁK s.r.o. (5)
 
 Haszno Score: **81**/100
@@ -4723,9 +4729,9 @@ Haszno Score: **76**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **69**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **64**
 
 ## CloudTalk (2)
 
@@ -4951,6 +4957,12 @@ Haszno Score: **76**/100
 Haszno Score: **71**/100
 
 - [Recruiter (KE) s maďarčinou - Expanzia na maďarský trh](https://haszno.com/hu/allasok/kulso/585494) – Košice · **71**
+
+## CoolPeople Technology (1)
+
+Haszno Score: **70**/100
+
+- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – Bratislava · **70** · 🆕
 
 ## COOP Jednota (22)
 
@@ -6165,9 +6177,9 @@ Haszno Score: **74**/100
 
 ## Devoteam (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **65**
+- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **60**
 
 ## Dexfinity (1)
 
@@ -7252,9 +7264,3 @@ Haszno Score: **80**/100
 - [Kováč / Kováčka na Kovárni](https://haszno.com/hu/allasok/kulso/576800) – Československej armády 264/58, Železničná stanica, Kremnica · **79**
 - [Zvárač/Zváračka](https://haszno.com/hu/allasok/kulso/574498) – Československej armády 264/58, Železničná stanica, Kremnica · **84**
 - [Vedúci technológ/Vedúca technologička](https://haszno.com/hu/allasok/kulso/574497) – Československej armády 264/58, Železničná stanica, Kremnica · **84**
-
-## ELCOM, spoločnosť s ručením obmedzeným, Prešov (1)
-
-Haszno Score: **59**/100
-
-- [Obchodný špecialista/ka](https://haszno.com/hu/allasok/kulso/596032) – Jesenná 26, Solivar, Prešov · **59**

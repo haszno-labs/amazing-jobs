@@ -1391,9 +1391,9 @@ Haszno Score: **59**/100
 
 ## Mimica (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior/Lead AI Engineer - Remote (Europe)](https://haszno.com/hu/allasok/kulso/674141) – Estonia · remote · **69**
+- [Senior/Lead AI Engineer - Remote (Europe)](https://haszno.com/hu/allasok/kulso/674141) – Estonia · remote · **64**
 
 ## Mindrift (5)
 

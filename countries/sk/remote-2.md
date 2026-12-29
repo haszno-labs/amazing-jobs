@@ -1,50 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,224 open jobs · 1,215 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+3,223 open jobs · 1,214 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Volaris Group (1)
-
-Haszno Score: **69**/100
-
-- [Corporate Development – M&amp;A Origination and Founder Relationships](https://haszno.com/hu/allasok/kulso/1727) – remote · **69**
-
-## Volga Partners (9)
-
-Haszno Score: **76**/100
-
-- [Slovenian L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/664629) – remote · **79**
-- [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **79**
-- [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **79**
-- [Professional &amp; Technical SME \| AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/286929) – remote · **75**
-- [AI Evaluators, T1 \| Real Estate SME - Real Estate Agent/Broker](https://haszno.com/hu/allasok/kulso/279976) – remote · **77**
-- [U.S. Gov. SME - AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/278155) – remote · **75**
-- [AI Evaluators, T1 \| Manufacturing SME \| Engineers, Inventory Clerks, Supervisors](https://haszno.com/hu/allasok/kulso/276705) – remote · **67**
-- [AI Evaluators, T1 \| Finance &amp; Insurance SME - Customer Service Reps](https://haszno.com/hu/allasok/kulso/276694) – remote · **75**
-- [U.S. Gov. SME - AI Evaluator \| T1 (others)](https://haszno.com/hu/allasok/kulso/274062) – remote · **75**
-
-## Volt Management Services Limited (1)
-
-Haszno Score: **78**/100
-
-- [Internal Auditor Role](https://haszno.com/hu/allasok/kulso/425824) – remote · **78**
-
-## Volue (1)
-
-Haszno Score: **70**/100
-
-- [Solution Engineer, BESS Optimization &amp; Trading](https://haszno.com/hu/allasok/kulso/345416) – remote · **70**
-
-## VORKIS knows what employer wants (1)
-
-Haszno Score: **69**/100
-
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/2217) – remote · **69**
 
 ## Voyis (1)
 
@@ -189,10 +151,10 @@ Haszno Score: **67**/100
 
 ## Wintermeyer Ventures (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80** · 🆕
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **71**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **67**
 
 ## WIRE IT (19)
 

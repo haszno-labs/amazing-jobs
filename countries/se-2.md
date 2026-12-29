@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,842 open jobs · 3,041 companies · Haszno Score 75/100 · 🆕 1,408 new in 24 h
+14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3436,7 +3436,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Kvartersansvarig](https://haszno.com/hu/allasok/kulso/763319) – Helsingborg · **77** · 🆕
+- [Kvartersansvarig](https://haszno.com/hu/allasok/kulso/763319) – Helsingborg · **77**
 
 ## Hemfixarna Nordic AB (27)
 
@@ -3790,9 +3790,9 @@ Haszno Score: **68**/100
 
 ## Hotell Lappland AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Servicepersonal Sele Spa Club](https://haszno.com/hu/allasok/kulso/623117) – Lycksele · **75**
+- [Servicepersonal Sele Spa Club](https://haszno.com/hu/allasok/kulso/623117) – Lycksele · **73**
 
 ## Hotell Persnäs AB (1)
 

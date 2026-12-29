@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-84 open jobs · 54 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+84 open jobs · 54 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,9 +120,9 @@ Haszno Score: **77**/100
 
 ## Forcepoint (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **73**
+- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **68**
 
 ## FPT Asia Pacific Pte Ltd (2)
 
@@ -254,9 +254,9 @@ Haszno Score: **68**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **76**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **71**
 
 ## Reddit (1)
 

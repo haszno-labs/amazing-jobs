@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,842 open jobs · 3,041 companies · Haszno Score 75/100 · 🆕 1,408 new in 24 h
+14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1315,9 +1315,9 @@ Haszno Score: **72**/100
 - [Undersköterska/omvårdnadsassistent till thorax-kärlkliniken](https://haszno.com/hu/allasok/kulso/634576) – Linköping · **76**
 - [Utredare till enheten för planering och styrning](https://haszno.com/hu/allasok/kulso/633113) – Linköping · **71**
 - [Utvecklingschef till Psykiatricentrum](https://haszno.com/hu/allasok/kulso/633112) – Linköping · **71**
-- [Kurator till barn- och ungdomsspykiatrisk avdelning](https://haszno.com/hu/allasok/kulso/623118) – Linköping · **71**
-- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/623115) – Norrköping · **71**
-- [Nurses to Motala Hospital, Region Östergötland - Sweden](https://haszno.com/hu/allasok/kulso/623107) – Motala · **73**
+- [Kurator till barn- och ungdomsspykiatrisk avdelning](https://haszno.com/hu/allasok/kulso/623118) – Linköping · **69**
+- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/623115) – Norrköping · **69**
+- [Nurses to Motala Hospital, Region Östergötland - Sweden](https://haszno.com/hu/allasok/kulso/623107) – Motala · **71**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619850) – Linköping · **69**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619837) – Motala · **69**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619827) – Norrköping · **69**
@@ -3744,9 +3744,9 @@ Haszno Score: **77**/100
 
 ## Skånsk Bingo AB (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Bingovärd](https://haszno.com/hu/allasok/kulso/623110) – Lund · **82**
+- [Bingovärd](https://haszno.com/hu/allasok/kulso/623110) – Lund · **80**
 - [Bingovärd](https://haszno.com/hu/allasok/kulso/540906) – Lund · **75**
 
 ## Skanska SK a.s. (1)
@@ -4328,7 +4328,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Sopkärlstvättare](https://haszno.com/hu/allasok/kulso/763310) – Malmö · **77** · 🆕
+- [Sopkärlstvättare](https://haszno.com/hu/allasok/kulso/763310) – Malmö · **77**
 
 ## Sopra Steria (5)
 

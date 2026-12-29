@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,842 open jobs · 3,041 companies · Haszno Score 75/100 · 🆕 1,408 new in 24 h
+14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -561,10 +561,10 @@ Haszno Score: **64**/100
 
 ## Svenska Röda Korsets Centralstyrelse (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Verksamhetsutvecklare sökes till Röda korset Piteå](https://haszno.com/hu/allasok/kulso/636441) – Piteå · **76**
-- [Street Fundraiser / Värvare / Göteborg / 2027](https://haszno.com/hu/allasok/kulso/623104) – Göteborg · **75**
+- [Street Fundraiser / Värvare / Göteborg / 2027](https://haszno.com/hu/allasok/kulso/623104) – Göteborg · **73**
 - [Work a Fundraiser for the Swedish Red Cross in Uppsala &amp; save lives !](https://haszno.com/hu/allasok/kulso/607070) – Uppsala · **73**
 - [Work a Fundraiser for the Swedish Red Cross in Stockholm &amp; save lives !](https://haszno.com/hu/allasok/kulso/607068) – Stockholm · **73**
 - [Tematisk rådgivare Migration](https://haszno.com/hu/allasok/kulso/584119) – Stockholm · **69**
@@ -888,10 +888,10 @@ Haszno Score: **74**/100
 
 ## SweGaN AB (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [SiC Project Leader \~ Shaping the future of semiconductor technology!](https://haszno.com/hu/allasok/kulso/623106) – Linköping · **79**
-- [Join us as our next SiC R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/623105) – Linköping · **79**
+- [SiC Project Leader \~ Shaping the future of semiconductor technology!](https://haszno.com/hu/allasok/kulso/623106) – Linköping · **77**
+- [Join us as our next SiC R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/623105) – Linköping · **77**
 
 ## Swemedeq AB (1)
 
@@ -1059,7 +1059,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **69**/100
 
-- [Stödassistent till Arbetsinriktad Daglig Verksamhet – Media](https://haszno.com/hu/allasok/kulso/763312) – Täby · **74** · 🆕
+- [Stödassistent till Arbetsinriktad Daglig Verksamhet – Media](https://haszno.com/hu/allasok/kulso/763312) – Täby · **74**
 - [Lärare musik åk 1-4](https://haszno.com/hu/allasok/kulso/615702) – Täby · **67**
 - [Täby kommun söker kvalitetsutvecklare till enheten Kvalitet och Uvteckling](https://haszno.com/hu/allasok/kulso/580222) – Täby · **67**
 - [Enhetschef till familjeenheten i Täby kommun](https://haszno.com/hu/allasok/kulso/541204) – Täby · **67**
@@ -2013,7 +2013,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **81**/100
 
-- [Bussförare Eskilstuna](https://haszno.com/hu/allasok/kulso/763301) – Eskilstuna · **82** · 🆕
+- [Bussförare Eskilstuna](https://haszno.com/hu/allasok/kulso/763301) – Eskilstuna · **82**
 - [Marknadsförare till Snälltåget](https://haszno.com/hu/allasok/kulso/632630) – Malmö · **82**
 - [Driftchef till Snälltåget](https://haszno.com/hu/allasok/kulso/632613) – Malmö · **82**
 - [Teamledare till Operativ Ledning](https://haszno.com/hu/allasok/kulso/632603) – Malmö · **82**
@@ -3072,7 +3072,7 @@ Haszno Score: **83**/100
 - [Undersköterska till Karlslund i Ängelholm](https://haszno.com/hu/allasok/kulso/774466) – Ängelholm · **84** · 🆕
 - [Undersköterska till Villa Havsglimt](https://haszno.com/hu/allasok/kulso/772241) – Laholm · **84** · 🆕
 - [Undersköterska till Villa Sisjödal/natt](https://haszno.com/hu/allasok/kulso/764530) – Göteborg · **84** · 🆕
-- [Sommarvikarier till Breared](https://haszno.com/hu/allasok/kulso/763303) – Varberg · **84** · 🆕
+- [Sommarvikarier till Breared](https://haszno.com/hu/allasok/kulso/763303) – Varberg · **84**
 - [Sjuksköterska till Polhemsgården](https://haszno.com/hu/allasok/kulso/758175) – Solna · **84**
 - [Timanställd Sjuksköterska till Villa Hertig Knut](https://haszno.com/hu/allasok/kulso/758131) – Halmstad · **84**
 - [Undersköterska till Ekbacken Mora](https://haszno.com/hu/allasok/kulso/755660) – Mora · **84**
@@ -3455,10 +3455,10 @@ Haszno Score: **75**/100
 
 ## Vattenfall (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **70**
-- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **68**
+- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **63**
 
 ## Vattenfall AB (21)
 

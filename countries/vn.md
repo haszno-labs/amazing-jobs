@@ -1,12 +1,8 @@
 # Vietnam – Vietnám
 
-17 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+17 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Binance – Vietnam · remote · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Vietnam · remote · **78** · 🆕
+- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Vietnam · remote · **78**
 
 ## BIOCODEX (2)
 

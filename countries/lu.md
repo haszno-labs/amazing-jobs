@@ -1,13 +1,12 @@
 # Luxembourg – Luxemburg
 
-167 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+167 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Cactus – Luxemburg · **72** · 🆕
-- [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 
 ## Amazon (22)
 
@@ -97,7 +96,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **74**/100
 
-- [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78** · 🆕
+- [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **78**
@@ -171,11 +170,11 @@ Haszno Score: **73**/100
 
 ## R3 Robotics (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Manager, Robotics](https://haszno.com/hu/allasok/kulso/683080) – Luxemburg · **76**
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **76**
-- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **74**
+- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **71**
 
 ## RMT Labs (25)
 

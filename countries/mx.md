@@ -1,11 +1,14 @@
 # Mexico – Mexikó
 
-143 open jobs · 93 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+146 open jobs · 96 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mitek Systems – Mexico · **75** · 🆕
+- [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Concentrix – Mexico · **77** · 🆕
+- [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – CommIT – Mexico · **77** · 🆕
 - [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mission Inbox – Mexico · **73** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **76** · 🆕
 - [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Smile Train – Mexico · **73** · 🆕
@@ -47,9 +50,9 @@ Haszno Score: **70**/100
 
 ## Amgen (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Medical Science Liaison - Obesity and Related Conditions](https://haszno.com/hu/allasok/kulso/525573) – Mexico · **70**
+- [Medical Science Liaison - Obesity and Related Conditions](https://haszno.com/hu/allasok/kulso/525573) – Mexico · **65**
 
 ## Applaudo (1)
 
@@ -124,6 +127,18 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **76** · 🆕
+
+## CommIT (1)
+
+Haszno Score: **77**/100
+
+- [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – Mexico · **77** · 🆕
+
+## Concentrix (1)
+
+Haszno Score: **77**/100
+
+- [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Mexico · **77** · 🆕
 
 ## Consultec-TI (2)
 
@@ -364,6 +379,12 @@ Haszno Score: **73**/100
 
 - [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mexico · **73** · 🆕
 
+## Mitek Systems (1)
+
+Haszno Score: **75**/100
+
+- [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mexico · **75** · 🆕
+
 ## Motive (1)
 
 Haszno Score: **70**/100
@@ -456,7 +477,7 @@ Haszno Score: **77**/100
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **80**
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80**
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **72**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **70**
 
 ## Sezzle (2)
@@ -476,12 +497,12 @@ Haszno Score: **73**/100
 
 ## Softtek (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer FullStack Springbt Pr](https://haszno.com/hu/allasok/kulso/622500) – Mexico · **68**
-- [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **68**
-- [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **68**
-- [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **68**
+- [Software Engineer FullStack Springbt Pr](https://haszno.com/hu/allasok/kulso/622500) – Mexico · **70**
+- [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **70**
+- [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **70**
+- [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **70**
 
 ## SOL SER SISTEM (1)
 
@@ -491,9 +512,9 @@ Haszno Score: **65**/100
 
 ## Solenis (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **68**
+- [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **63**
 
 ## Strada (1)
 

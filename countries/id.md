@@ -1,15 +1,15 @@
 # Indonesia – Indonézia
 
-23 open jobs · 19 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **73** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **75** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **73** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **73** · 🆕
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **75** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **75** · 🆕
 - [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – NOUS AI, Inc. – Indonesia · **83** · 🆕
 
 ## AccorHotel (1)
@@ -45,9 +45,9 @@ Haszno Score: **70**/100
 
 ## Danaher (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **73**
+- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **68**
 
 ## DECA (1)
 
@@ -93,9 +93,9 @@ Haszno Score: **70**/100
 
 ## Shiji Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **70**
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **65**
 
 ## Shippit (2)
 
@@ -124,8 +124,8 @@ Haszno Score: **76**/100
 
 ## WRS Health (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **73** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **73** · 🆕
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **73** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **75** · 🆕
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **75** · 🆕

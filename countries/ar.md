@@ -1,13 +1,15 @@
 # Argentina – Argentína
 
-63 open jobs · 47 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
+- [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
-- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **73** · 🆕
+- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **75** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
 - [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
 - [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Codekeeper – Argentina · **77** · 🆕
@@ -215,14 +217,15 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75** · 🆕
 
-## Softtek (4)
+## Softtek (5)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **68**
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **68**
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **68**
+- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77** · 🆕
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **72**
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
 
 ## Sovos (1)
 
@@ -256,6 +259,12 @@ Haszno Score: **70**/100
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88** · 🆕
+
 ## Teleperformance (1)
 
 Haszno Score: **70**/100
@@ -270,9 +279,9 @@ Haszno Score: **68**/100
 
 ## Tort Experts (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **65**
 
 ## Veolia (1)
 
@@ -300,9 +309,9 @@ Haszno Score: **56**/100
 
 ## WRS Health (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **73** · 🆕
+- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **75** · 🆕
 
 ## Youtooz (1)
 

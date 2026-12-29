@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-382 open jobs · 231 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+382 open jobs · 231 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – INDEX NOSLUŠ s.r.o. – Liptovský Mikuláš, okres Liptovský Mikuláš · **80** · 🆕
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/778099) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – INDEX NOSLUŠ s.r.o. – Vrbové · **80** · 🆕
 - [Brigáda pre mladých, starších, pracujúcich aj študentov (m/ž) - Letisko - skúšanie autosedačiek](https://haszno.com/hu/allasok/kulso/774127) – Manuvia, a. s. – Košice · **76** · 🆕
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – INDEX NOSLUŠ s.r.o. – Banská Bystrica · **80** · 🆕
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -1397,7 +1396,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
 - [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **69**
 
 ## Textile House for EURO TRADE, s.r.o. (3)

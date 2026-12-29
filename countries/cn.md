@@ -1,11 +1,13 @@
 # China – Kína
 
-95 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **77** · 🆕
+- [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 - [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
@@ -67,6 +69,12 @@ Haszno Score: **75**/100
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **72**
 
+## Averna (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – China · **70** · 🆕
+
 ## Bausch Health (1)
 
 Haszno Score: **75**/100
@@ -125,9 +133,9 @@ Haszno Score: **71**/100
 
 ## CENTRIC SOFTWARE INC (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **83**
+- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **78**
 
 ## Chainlink Labs (1)
 
@@ -170,12 +178,12 @@ Haszno Score: **71**/100
 
 ## Danaher (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **75**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **75**
-- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **73**
+- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **68**
 
 ## Deloitte (3)
 
@@ -187,9 +195,9 @@ Haszno Score: **76**/100
 
 ## Ergomed (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **73**
+- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **75**
 
 ## EverAI (1)
 
@@ -208,6 +216,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **75**
+
+## GE Vernova (1)
+
+Haszno Score: **77**/100
+
+- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **77** · 🆕
 
 ## Gilead Sciences (1)
 
@@ -279,9 +293,9 @@ Haszno Score: **72**/100
 
 ## TransPerfect (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **80**
+- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **75**
 
 ## Traveloka (1)
 

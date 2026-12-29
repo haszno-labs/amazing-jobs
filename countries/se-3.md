@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,842 open jobs · 3,041 companies · Haszno Score 75/100 · 🆕 1,408 new in 24 h
+14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -439,7 +439,7 @@ Haszno Score: **81**/100
 
 - [Kurera omsorg söker två personliga assistenter till flicka i Bunkeflostrand](https://haszno.com/hu/allasok/kulso/759546) – Malmö · **84**
 - [Kurera omsorg söker personlig assistent till två sociala tvillingflickor.](https://haszno.com/hu/allasok/kulso/758148) – Malmö · **84**
-- [Uppdragschef inom personlig assistans till Kurera Assistans i Malmö](https://haszno.com/hu/allasok/kulso/623100) – Malmö · **79**
+- [Uppdragschef inom personlig assistans till Kurera Assistans i Malmö](https://haszno.com/hu/allasok/kulso/623100) – Malmö · **77**
 - [Uppdragschef till Kurera i Stockholm – var med och bygg vår verksamhet](https://haszno.com/hu/allasok/kulso/610813) – Stockholm · **77**
 - [Personlig assistent sökes till ung kvinna i Hässelby](https://haszno.com/hu/allasok/kulso/575488) – Stockholm · **82**
 
@@ -1563,7 +1563,7 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Städare Värd Värdinna RentalHome.se](https://haszno.com/hu/allasok/kulso/633057) – Värnamo · **82**
-- [Städare Värd Värdinna RentalHome.se](https://haszno.com/hu/allasok/kulso/623108) – Tyresö · **82**
+- [Städare Värd Värdinna RentalHome.se](https://haszno.com/hu/allasok/kulso/623108) – Tyresö · **80**
 - [Elektriker akut behov](https://haszno.com/hu/allasok/kulso/608032) – Avesta · **80**
 - [Hantverkare Krylbo fd skola](https://haszno.com/hu/allasok/kulso/593802) – Avesta · **80**
 
@@ -2398,7 +2398,7 @@ Haszno Score: **71**/100
 
 ## Max Burgers Aktiebolag (18)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [MAX Borlänge 2 - Kupolen söker restaurangbiträde till kvällar](https://haszno.com/hu/allasok/kulso/778147) – Borlänge · **76** · 🆕
 - [MAX Rotebro söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/778124) – Sollentuna · **76** · 🆕
@@ -2411,7 +2411,7 @@ Haszno Score: **74**/100
 - [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **76**
 - [Max Kungsbcaka 2 - Onsalamotet söker duktiga medarbatare](https://haszno.com/hu/allasok/kulso/645399) – Kungsbacka · **76**
 - [MAX söker Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/634484) – Stockholm · **76**
-- [MAX Skellefteå 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/623112) – Skellefteå · **71**
+- [MAX Skellefteå 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/623112) – Skellefteå · **69**
 - [Max Värmdö söker ej studerande människor som vill växa inom företaget](https://haszno.com/hu/allasok/kulso/610398) – Värmdö · **69**
 - [MAX Uddevalla söker taggade stjärnor inför sommaren 2027!](https://haszno.com/hu/allasok/kulso/606420) – Uddevalla · **74**
 - [MAX Boländerna i Uppsala söker helgtjänster](https://haszno.com/hu/allasok/kulso/586453) – Uppsala · **69**
@@ -3526,9 +3526,9 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Kvalitetsingenjör – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763309) – Örebro · **84** · 🆕
-- [Scrum Master](https://haszno.com/hu/allasok/kulso/763308) – Stockholm · **84** · 🆕
-- [Produktionsledare – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763307) – Örebro · **84** · 🆕
+- [Kvalitetsingenjör – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763309) – Örebro · **84**
+- [Scrum Master](https://haszno.com/hu/allasok/kulso/763308) – Stockholm · **84**
+- [Produktionsledare – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763307) – Örebro · **84**
 - [Delprojektledare – Integration och verifiering (I&amp;V)](https://haszno.com/hu/allasok/kulso/681913) – Göteborg · **84**
 - [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **84**
 - [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **84**
@@ -4025,6 +4025,12 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [Golvslipare Sökes](https://haszno.com/hu/allasok/kulso/683051) – Landskrona · **75**
+
+## Nordic Investin Group (1)
+
+Haszno Score: **70**/100
+
+- [Lawgent\: Business Developer](https://haszno.com/hu/allasok/kulso/782962) – Sweden · **70** · 🆕
 
 ## Nordic Nest AB (3)
 
@@ -6104,7 +6110,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Nu söker vi en pizzabagare till oss på Pizzeria Dylan!](https://haszno.com/hu/allasok/kulso/763306) – Gällivare · **75** · 🆕
+- [Nu söker vi en pizzabagare till oss på Pizzeria Dylan!](https://haszno.com/hu/allasok/kulso/763306) – Gällivare · **75**
 
 ## Pizzeria MA Handelsbolag (1)
 
@@ -6164,8 +6170,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Sök till att bli Studiecoach omgående - PlugoLearn Jönköping!](https://haszno.com/hu/allasok/kulso/763315) – Jönköping · **72** · 🆕
-- [Sök till att bli Studiecoach omgående - PlugoLearn Nässjö!](https://haszno.com/hu/allasok/kulso/763313) – Nässjö · **72** · 🆕
+- [Sök till att bli Studiecoach omgående - PlugoLearn Jönköping!](https://haszno.com/hu/allasok/kulso/763315) – Jönköping · **72**
+- [Sök till att bli Studiecoach omgående - PlugoLearn Nässjö!](https://haszno.com/hu/allasok/kulso/763313) – Nässjö · **72**
 - [Sök till att bli Studiecoach idag, sök till PlugoLearn!](https://haszno.com/hu/allasok/kulso/755615) – Jönköping · **72**
 - [Brinner du för att lära ut? Sök till att bli Studiecoach idag!](https://haszno.com/hu/allasok/kulso/683050) – Jönköping · **72**
 

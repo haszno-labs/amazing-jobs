@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
@@ -17,15 +17,6 @@
 - [Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/764554) – SPAR Österreich – Austria · **78** · 🆕
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – SPAR Österreich – Austria · **78** · 🆕
 - [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – SPAR Österreich – Austria · **78** · 🆕
-- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Red Bull GmbH – Austria · **86** · 🆕
-- [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Red Bull GmbH – Austria · **84** · 🆕
-- [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Red Bull GmbH – Austria · **88** · 🆕
-- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Red Bull GmbH – Austria · **86** · 🆕
-- [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Red Bull GmbH – Austria · **86** · 🆕
-- [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Erste Group – Austria · **76** · 🆕
-- [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Erste Group – Austria · **76** · 🆕
-- [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Erste Group – Austria · **76** · 🆕
-- [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Erste Group – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -68,7 +59,7 @@ Haszno Score: **72**/100
 - [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **73**
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **71**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **73**
-- [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **74**
+- [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **71**
 - [Support Engineer für SCADA- und OT-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/548298) – Austria · **69**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **76**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
@@ -120,11 +111,11 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76** · 🆕
-- [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76** · 🆕
-- [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76** · 🆕
-- [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Austria · **76** · 🆕
-- [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **78**
+- [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76**
+- [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76**
+- [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76**
+- [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Austria · **76**
+- [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **76**
 - [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/622029) – Austria · **71**
 - [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/622027) – Austria · **73**
 - [Technical Analyst/Solution Analyst for Enterprise Content…](https://haszno.com/hu/allasok/kulso/622026) – Austria · **75**
@@ -336,7 +327,7 @@ Haszno Score: **73**/100
 - [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **71**
 - [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **71**
 - [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **71**
-- [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **74**
+- [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **71**
 - [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **74**
 - [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **74**
 - [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74**
@@ -376,11 +367,11 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Austria · **86** · 🆕
-- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Austria · **86** · 🆕
-- [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Austria · **88** · 🆕
-- [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Austria · **84** · 🆕
-- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Austria · **86** · 🆕
+- [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Austria · **86**
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Austria · **86**
+- [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Austria · **88**
+- [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Austria · **84**
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Austria · **86**
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84**
 - [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **84**
 - [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **86**

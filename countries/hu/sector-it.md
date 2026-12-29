@@ -1,13 +1,13 @@
 # IT · Hungary – Magyarország
 
-394 open jobs · 228 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+395 open jobs · 228 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
-- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – CoolPeople Technology – Budapest · **71** · 🆕
+- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – CoolPeople Technology – Budapest · **74** · 🆕
 - [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – BairesDev – Budapest · remote · **80** · 🆕
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/781658) – Pannonjob Kft. – Hungary · **70** · 🆕
 - [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Cloud Network Technology Kft. – Komárom · **78** · 🆕
@@ -24,7 +24,6 @@
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Powerprozesse – Budapest · remote · **80** · 🆕
 - [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
-- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Nagarro – Hungary · remote · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -314,9 +313,9 @@ Haszno Score: **86**/100
 
 ## CoolPeople Technology (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – Budapest · **71** · 🆕
+- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – Budapest · **74** · 🆕
 
 ## CUJO AI® (1)
 
@@ -987,9 +986,9 @@ Haszno Score: **68**/100
 
 ## MP Solutions Ltd. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
-- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **91**
+- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **89**
 - [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **84**
 
 ## Msci Kft. (1)
@@ -1024,7 +1023,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **75**/100
 
-- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Hungary · remote · **81** · 🆕
+- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Hungary · remote · **81**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **68**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **81**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
@@ -1169,10 +1168,11 @@ Haszno Score: **78**/100
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **84**
 - [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **72**
 
-## Rossmann HU (1)
+## Rossmann HU (2)
 
 Haszno Score: **84**/100
 
+- [Senior IT transzformációs szakértő, Informatika](https://haszno.com/hu/allasok/kulso/783152) – Üllő · **84**
 - [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84**
 
 ## Rossmann Magyarország Kft. (5)

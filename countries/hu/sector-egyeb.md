@@ -1,12 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-202 open jobs · 119 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+203 open jobs · 120 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
+- [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – REIZ TECH UAB – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Randstad Hungary – Budapest · **82** · 🆕
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
@@ -669,6 +670,12 @@ Haszno Score: **80**/100
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82** · 🆕
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **84**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
+
+## REIZ TECH UAB (1)
+
+Haszno Score: **65**/100
+
+- [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 
 ## Rheinmetall (1)
 

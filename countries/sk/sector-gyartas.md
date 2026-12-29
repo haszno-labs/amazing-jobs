@@ -1,16 +1,15 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-474 open jobs · 275 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+474 open jobs · 275 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Montážny pracovník (operátor) / Montážna pracovníčka (operátorka) elektronických zariadení](https://haszno.com/hu/allasok/kulso/779612) – Eurotron component, a.s. – Nižná · **79** · 🆕
 - [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO ZABEZPEČENÁ!](https://haszno.com/hu/allasok/kulso/774116) – DEKRA kvalifikácia a poradenstvo s.r.o. – Košice - okolie · **84** · 🆕
 - [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Generali Poisťovňa, pobočka poisťovne z iného členského štátu – Bratislavský kraj · **56** · 🆕
 - [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/772027) – COOP Jednota – Bratislava · **66** · 🆕
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -1641,7 +1640,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **69**
 
 ## TESEC, s.r.o. (1)

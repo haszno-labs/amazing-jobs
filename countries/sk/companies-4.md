@@ -6,6 +6,13 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## QLF Slovakia s. r. o. (2)
+
+Haszno Score: **66**/100
+
+- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **62**
+- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **69**
+
 ## QuadraPharm s.r.o., organizačná zložka (1)
 
 Haszno Score: **79**/100
@@ -1490,12 +1497,12 @@ Haszno Score: **67**/100
 
 ## Shoptet, s.r.o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Junior obchodník / obchodníčka](https://haszno.com/hu/allasok/kulso/560022) – Bratislava · **73**
 - [Obchodník/obchodníčka pre Shoptet](https://haszno.com/hu/allasok/kulso/557063) – Bratislava · **80**
 - [Sales Team Lead pro Shoptet](https://haszno.com/hu/allasok/kulso/556484) – Bratislava · **80**
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **61**
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **56**
 
 ## SHP Group (5)
 
@@ -2453,7 +2460,7 @@ Haszno Score: **70**/100
 - [Retail Fuel Analytik/Analytička Senior](https://haszno.com/hu/allasok/kulso/554059) – Bratislava · **72**
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **72**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **72**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **60**
 
 ## SLOVNORMAL, s.r.o. (4)
 
@@ -3890,6 +3897,12 @@ Haszno Score: **78**/100
 - [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – Banskobystrický kraj · **80**
 - [Accountant (m/ž)](https://haszno.com/hu/allasok/kulso/567175) – Bratislava · **75**
 
+## SWEP (1)
+
+Haszno Score: **71**/100
+
+- [Lead Process Engineer](https://haszno.com/hu/allasok/kulso/782647) – Košice · **71**
+
 ## Swietelsky-Slovakia spol. s r.o. (4)
 
 Haszno Score: **74**/100
@@ -4729,7 +4742,7 @@ Haszno Score: **70**/100
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – Trenčín · **74** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – Bratislava · **74** · 🆕
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **78**
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – Bratislava · **74**
 - [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
@@ -6765,15 +6778,3 @@ Haszno Score: **69**/100
 
 - [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **69**
 - [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **69**
-
-## Voňavučko s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Upratovač/upratovačka - otvárame 3 pracovné pozície](https://haszno.com/hu/allasok/kulso/579107) – Poprad · **66**
-
-## VONSCH spol. s.r.o. (1)
-
-Haszno Score: **77**/100
-
-- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **77**

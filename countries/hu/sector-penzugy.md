@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-399 open jobs · 246 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+401 open jobs · 246 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,11 +13,11 @@
 - [Senior Financial Analyst / Finance Manager](https://haszno.com/hu/allasok/kulso/778928) – teraleads – Hungary · remote · **73** · 🆕
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
-- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/779478) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Nagykanizsa · **84** · 🆕
-- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/779476) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **84** · 🆕
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/783090) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Kaposvár · **86** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Győr · **86** · 🆕
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/779478) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Nagykanizsa · **86** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/779476) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **86** · 🆕
 - [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
-- [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78** · 🆕
-- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Coplanet AG – Hungary · **70** · 🆕
 
 ## ABBYY (15)
 
@@ -315,7 +315,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Hungary · **70** · 🆕
+- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Hungary · **70**
 
 ## Cushman Wakefield Kft. (1)
 
@@ -572,7 +572,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Makó · **78** · 🆕
+- [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Makó · **78**
 
 ## GARTNER KG (1)
 
@@ -1498,12 +1498,14 @@ Haszno Score: **72**/100
 
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **72**
 
-## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (2)
+## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (4)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/779478) – Nagykanizsa · **84** · 🆕
-- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/779476) – Mosonmagyaróvár · **84** · 🆕
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/783090) – Kaposvár · **86** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – Győr · **86** · 🆕
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/779478) – Nagykanizsa · **86** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/779476) – Mosonmagyaróvár · **86** · 🆕
 
 ## UNIQA Biztosító (1)
 

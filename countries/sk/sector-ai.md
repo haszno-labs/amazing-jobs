@@ -1,11 +1,12 @@
 # AI – MI · Slovakia – Szlovákia
 
-60 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+62 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Lenovo – Bratislava · **80** · 🆕
 - [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – HP24 s. r. o. – Slovakia · **63** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
@@ -59,9 +60,9 @@ Haszno Score: **75**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **69**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **64**
 
 ## ComAp Slovakia s.r.o. (1)
 
@@ -138,6 +139,13 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **71**
+
+## Lenovo (2)
+
+Haszno Score: **80**/100
+
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80** · 🆕
+- [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782650) – Bratislava · **80**
 
 ## Lenovo (Slovakia) s.r.o. (1)
 

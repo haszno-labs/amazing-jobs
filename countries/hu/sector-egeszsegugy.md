@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-178 open jobs · 106 companies · Haszno Score 76/100 · 🆕 25 new in 24 h
+180 open jobs · 107 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
@@ -28,9 +28,10 @@
 - [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Szent Vince Otthon – Csákvár · **80** · 🆕
+- [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Szent Vince Otthon – Csákvár · **78** · 🆕
 - [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Ofotert – Siófok · **75** · 🆕
 - [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Márta Mária Otthon – Budakeszi · **77** · 🆕
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – PSI CRO – Hungary · remote · **79** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -569,7 +570,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79** · 🆕
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
@@ -650,6 +651,13 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **73**
+
+## Szent Vince Otthon (2)
+
+Haszno Score: **79**/100
+
+- [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Csákvár · **80** · 🆕
+- [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Csákvár · **78** · 🆕
 
 ## Szep és Ep Fog Fogaszati Kft. (1)
 

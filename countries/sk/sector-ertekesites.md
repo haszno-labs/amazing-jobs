@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-504 open jobs · 255 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
+504 open jobs · 255 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Woolworth Slovensko s.r.o. – Trnava · **82** · 🆕
 - [Hľadáme Zástupcu/kyňu vedúceho pre predajňu BORY MALL - Woolworth SK – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781797) – Woolworth Slovensko s.r.o. – Bratislava · **80** · 🆕
@@ -18,8 +18,6 @@
 - [Asistent/ka predaja do predajne GANT, Aupark, Košice](https://haszno.com/hu/allasok/kulso/774128) – VERMONT Services Slovakia s. r. o. – Košice · **76** · 🆕
 - [Predajca ( m/ž) v špecial. predajni Super zoo - BA Pod.Biskupice](https://haszno.com/hu/allasok/kulso/772026) – SUPER ZOO – Bratislava · **72** · 🆕
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - BA Slnečnice](https://haszno.com/hu/allasok/kulso/772025) – SUPER ZOO – Bratislava · **72** · 🆕
-- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
-- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – NATEK – Kosice · remote · **78** · 🆕
 
 ## 1.day s.r.o. (6)
 
@@ -492,9 +490,9 @@ Haszno Score: **79**/100
 
 ## ESET, spol. s r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **78**
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **80**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **66**
 
 ## EU Poultry s.r.o. (1)
@@ -1102,8 +1100,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78** · 🆕
-- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78** · 🆕
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78**
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78**
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 
@@ -1400,10 +1398,10 @@ Haszno Score: **69**/100
 
 ## Shoptet, s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Sales Team Lead pro Shoptet](https://haszno.com/hu/allasok/kulso/556484) – Bratislava · **80**
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **61**
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **56**
 
 ## SHP Group (1)
 

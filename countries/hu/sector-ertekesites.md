@@ -22,10 +22,10 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Shell Hungary Kereskedelmi Zrt. – Dunakeszi · **85** · 🆕
 - [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Modern Trade Key Account Executive (f/m/x)](https://haszno.com/hu/allasok/kulso/779499) – Mondelēz International – Budapest · **80** · 🆕
+- [Junior Key Account Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/779499) – Mondelēz International – Budapest · **80** · 🆕
 - [Eladó munkatárs (újrahasznosítás) - Budaörs](https://haszno.com/hu/allasok/kulso/779492) – IKEA – Budaörs · **82** · 🆕
 - [Eladó](https://haszno.com/hu/allasok/kulso/779479) – Primark – Budapest · **82** · 🆕
-- [Értékesítési csoportvezető](https://haszno.com/hu/allasok/kulso/779477) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **86** · 🆕
+- [Értékesítési csoportvezető](https://haszno.com/hu/allasok/kulso/779477) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **88** · 🆕
 - [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
 - [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
 - [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – ÉSZAK-KELET FLÓRA Kft. – Miskolc · **83** · 🆕
@@ -1125,7 +1125,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Modern Trade Key Account Executive (f/m/x)](https://haszno.com/hu/allasok/kulso/779499) – Budapest · **80** · 🆕
+- [Junior Key Account Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/779499) – Budapest · **80** · 🆕
 
 ## Msci Kft. (2)
 
@@ -1661,9 +1661,9 @@ Haszno Score: **80**/100
 
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Értékesítési csoportvezető](https://haszno.com/hu/allasok/kulso/779477) – Mosonmagyaróvár · **86** · 🆕
+- [Értékesítési csoportvezető](https://haszno.com/hu/allasok/kulso/779477) – Mosonmagyaróvár · **88** · 🆕
 
 ## Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
 

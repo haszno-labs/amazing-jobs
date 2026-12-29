@@ -1,8 +1,12 @@
 # Kaposvár · Hungary – Magyarország
 
-17 open jobs · 14 companies · Haszno Score 77/100
+18 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/783090) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Kaposvár · **86** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -90,3 +94,9 @@ Haszno Score: **77**/100
 Haszno Score: **85**/100
 
 - [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **85**
+
+## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
+
+Haszno Score: **86**/100
+
+- [Pénzügy tanácsadó](https://haszno.com/hu/allasok/kulso/783090) – Kaposvár · **86** · 🆕

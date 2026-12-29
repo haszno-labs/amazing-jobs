@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,710 open jobs · 3,678 companies · Haszno Score 74/100 · 🆕 125 new in 24 h
+10,718 open jobs · 3,682 companies · Haszno Score 74/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,224)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,223)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,553 | 26 |
-| [Košice](sk/city-kosice.md) | 541 | 11 |
+| [Bratislava](sk/city-bratislava.md) | 2,560 | 29 |
+| [Košice](sk/city-kosice.md) | 542 | 9 |
 | [Nitra](sk/city-nitra.md) | 373 | 3 |
 | [Trnava](sk/city-trnava.md) | 281 | 3 |
 | [Žilina](sk/city-zilina.md) | 268 | 5 |
@@ -28,7 +28,7 @@
 | [Zvolen](sk/city-zvolen.md) | 105 |  |
 | [Poprad](sk/city-poprad.md) | 103 | 1 |
 | [Piešťany](sk/city-piestany.md) | 100 |  |
-| [Ružinov](sk/city-ruzinov.md) | 99 | 3 |
+| [Ružinov](sk/city-ruzinov.md) | 99 | 2 |
 | [Levice](sk/city-levice.md) | 97 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 95 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 91 | 2 |
@@ -112,21 +112,21 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 | 8 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,728 | 55 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 | 7 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,728 | 54 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,097 | 14 |
 | [Marketing](sk/sector-marketing.md) | 876 | 10 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 733 | 3 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 734 | 3 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 566 | 10 |
-| [IT](sk/sector-it.md) | 537 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 504 | 14 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 474 | 5 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 292 | 3 |
+| [IT](sk/sector-it.md) | 541 | 5 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 504 | 12 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 474 | 4 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 293 | 3 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 252 | 6 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 149 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 130 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 115 |  |
-| [AI – MI](sk/sector-ai.md) | 60 | 1 |
+| [AI – MI](sk/sector-ai.md) | 62 | 2 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 49 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 38 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 31 |  |
@@ -137,6 +137,10 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
 
+- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
+- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Lenovo – Bratislava · **80** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – EUROWAG – Bratislava · remote · **75** · 🆕
 - [Landside Operations Specialist](https://haszno.com/hu/allasok/kulso/778956) – A.P. Moller - Maersk – Bratislava · **76** · 🆕
 - [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Gaddiel s.r.o – Žilina · **77** · 🆕
 - [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – DHL Express – Bratislava · **76** · 🆕
@@ -173,8 +177,4 @@
 - [Predavač Pokladník (M/Ž) TERNO Pukanec](https://haszno.com/hu/allasok/kulso/779603) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
 - [Zástupca vedúceho predajne (M/Ž) Terno Pukanec](https://haszno.com/hu/allasok/kulso/779602) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
 - [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – HOFMANN WIZARD s.r.o. – Bratislava · **86** · 🆕
-- [Technik/technička logistiky - príležitosť pre absolventov naštartovať kariéru v svetovej firme](https://haszno.com/hu/allasok/kulso/778116) – Volvo Car Slovakia s. r. o. – Volvo Car Košice, Valaliky · **78** · 🆕
-- [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Special Service International SK s.r.o. – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
-- [Pracovník/pracovníčka mliekarne - balenie a etiketovanie](https://haszno.com/hu/allasok/kulso/778114) – AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) – Agrofarma, s.r.o., Červený Kameň · **74** · 🆕
-- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – candyno s. r. o. – Banská Bystrica · **62** · 🆕
 - … 85 more, marked 🆕 in [the company list](sk/companies.md)

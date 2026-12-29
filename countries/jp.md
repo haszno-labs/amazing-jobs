@@ -1,15 +1,14 @@
 # Japan – Japán
 
-49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Celebal Technologies – Tokyo, Japan · **77** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Keywords Studios Plc – Japan · **85** · 🆕
-- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Binance – Japan · remote · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -25,9 +24,9 @@ Haszno Score: **76**/100
 
 ## Agora (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **70**
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **65**
 
 ## Akamai Technologies (10)
 
@@ -48,7 +47,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80** · 🆕
+- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80**
 
 ## BJAK (1)
 
@@ -64,9 +63,9 @@ Haszno Score: **77**/100
 
 ## Chaos (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **70**
+- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **73**
 
 ## Cohere (1)
 

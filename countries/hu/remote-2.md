@@ -1,41 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,438 open jobs · 1,250 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+3,437 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TransPerfect (18)
-
-Haszno Score: **76**/100
-
-- [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/782273) – remote · **73** · 🆕
-- [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
-- [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **83**
-- [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
-- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **73**
-- [Freelance English into Tajik - Technical](https://haszno.com/hu/allasok/kulso/416151) – remote · **78**
-- [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
-- [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
-- [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
-- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **71**
-- [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **76**
-- [TransPerfect \| Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://haszno.com/hu/allasok/kulso/243183) – remote · **78**
-- [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **74**
-- [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
-- [Freelance English into Traditional Chinese (Taiwan) Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1981) – remote · **72**
-- [Hungarian to English Translation, Pharmacovigilance, Serious Adverse Event Form](https://haszno.com/hu/allasok/kulso/1848) – Hungary, United Kingdom · remote · **68**
-- [Freelance English into Simplified Chinese (Singapore) Legal and Insurance Transl](https://haszno.com/hu/allasok/kulso/11) – remote · **72**
-
-## Travel Diaries (1)
-
-Haszno Score: **64**/100
-
-- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **64**
 
 ## Trax (1)
 
@@ -167,9 +138,9 @@ Haszno Score: **78**/100
 
 ## Tucuvi (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Director of Product](https://haszno.com/hu/allasok/kulso/278157) – remote · **68**
+- [Director of Product](https://haszno.com/hu/allasok/kulso/278157) – remote · **71**
 
 ## Tufin (1)
 
@@ -186,11 +157,11 @@ Haszno Score: **84**/100
 
 ## Turing (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Hong Kong Chinese Prompt Quality Evaluator](https://haszno.com/hu/allasok/kulso/782110) – remote · **73** · 🆕
-- [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **74**
-- [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **71**
+- [Hong Kong Chinese Prompt Quality Evaluator](https://haszno.com/hu/allasok/kulso/782110) – remote · **80** · 🆕
+- [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **76**
+- [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **73**
 
 ## Twtspain (1)
 
@@ -563,7 +534,7 @@ Haszno Score: **74**/100
 Haszno Score: **85**/100
 
 - [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **93**
-- [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **93**
+- [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **91**
 - [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **84**
 - [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **84**
 - [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **78**
@@ -816,10 +787,10 @@ Haszno Score: **67**/100
 
 ## Wintermeyer Ventures (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80** · 🆕
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **71**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **67**
 
 ## WIRE IT (19)
 

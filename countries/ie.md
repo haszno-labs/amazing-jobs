@@ -50,9 +50,9 @@ Haszno Score: **73**/100
 
 ## Blackline Systems Inc (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **78**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **73**
 
 ## ClickUp (3)
 

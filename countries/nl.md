@@ -170,9 +170,9 @@ Haszno Score: **72**/100
 
 ## Futurewhiz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **70**
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **65**
 
 ## GitLab (6)
 
@@ -344,9 +344,9 @@ Haszno Score: **80**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **73**
+- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **68**
 
 ## Qargo (1)
 

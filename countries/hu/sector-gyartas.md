@@ -405,9 +405,9 @@ Haszno Score: **76**/100
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Töltő-és Palackvizsgáló gépsorkezelő](https://haszno.com/hu/allasok/kulso/629840) – Lakitelek · **76**
+- [Töltő-és Palackvizsgáló gépsorkezelő](https://haszno.com/hu/allasok/kulso/629840) – Lakitelek · **74**
 
 ## Fogaskerekgyar Kft. (1)
 

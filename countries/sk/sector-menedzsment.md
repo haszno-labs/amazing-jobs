@@ -866,9 +866,9 @@ Haszno Score: **83**/100
 
 ## Devoteam (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **65**
+- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **60**
 
 ## DHL Group (5)
 
@@ -1072,9 +1072,9 @@ Haszno Score: **71**/100
 
 ## ESET, spol. s r.o. (7)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
-- [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **73**
+- [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **75**
 - [Senior Security Monitoring Analyst – Leadership Pathway (m/f/n)](https://haszno.com/hu/allasok/kulso/594444) – Bratislava · **57**
 - [Release Manager (m/f/n)](https://haszno.com/hu/allasok/kulso/592219) – Bratislava · **57**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/585760) – Bratislava · **61**

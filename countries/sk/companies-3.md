@@ -2229,10 +2229,10 @@ Haszno Score: **80**/100
 
 ## MinebeaMitsumi Europe (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **75**
-- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **75**
+- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **70**
 
 ## Minipivovar TATRAS, s. r. o. (1)
 
@@ -3103,8 +3103,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78** · 🆕
-- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78** · 🆕
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78**
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78**
 
 ## NATEK SLOVAKIA, s.r.o. (6)
 
@@ -6357,10 +6357,11 @@ Haszno Score: **73**/100
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
 
-## PwC Slovakia (10)
+## PwC Slovakia (11)
 
 Haszno Score: **76**/100
 
+- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84** · 🆕
 - [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
@@ -6371,10 +6372,3 @@ Haszno Score: **76**/100
 - [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
 - [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
-
-## QLF Slovakia s. r. o. (2)
-
-Haszno Score: **66**/100
-
-- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **62**
-- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **69**

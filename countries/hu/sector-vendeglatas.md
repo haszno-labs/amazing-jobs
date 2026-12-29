@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-189 open jobs · 93 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+189 open jobs · 93 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Kfc – Mosonmagyaróvár · **70** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Accor – Budapest · **97** · 🆕
@@ -12,7 +12,6 @@
 - [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
-- [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Ballia Kft. – Pécs · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -82,7 +81,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Pécs · **78** · 🆕
+- [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Pécs · **78**
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (2)
 

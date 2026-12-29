@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Voňavučko s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Upratovač/upratovačka - otvárame 3 pracovné pozície](https://haszno.com/hu/allasok/kulso/579107) – Poprad · **66**
+
+## VONSCH spol. s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **77**
+
 ## Vortech s.r.o. (1)
 
 Haszno Score: **77**/100

@@ -502,9 +502,9 @@ Haszno Score: **70**/100
 
 ## Central Médiacsoport Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **73**
+- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **68**
 - [Application Developer](https://haszno.com/hu/allasok/kulso/506059) – Hungary · **76**
 
 ## Ceva Santé Animale (1)
@@ -586,7 +586,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Hungary · **70** · 🆕
+- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Hungary · **70**
 
 ## Culligan Hungary Kft. (2)
 
@@ -1844,9 +1844,9 @@ Haszno Score: **69**/100
 
 ## MP Solutions Ltd. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
-- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **91**
+- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **89**
 - [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **84**
 
 ## Msc Mernoki Tervezo és Tanacsado Kft. (1)
@@ -1927,7 +1927,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Hungary · remote · **81** · 🆕
+- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Hungary · remote · **81**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **68**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **81**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
@@ -2176,10 +2176,10 @@ Haszno Score: **69**/100
 
 ## Prodiák Iskolaszövetkezet (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Hungary · **70**
-- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **75**
+- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **70**
 - [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **75**
 - [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
@@ -2229,7 +2229,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79** · 🆕
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Puppetworks Budapest Produkcios Kft. (11)
@@ -2311,6 +2311,12 @@ Haszno Score: **64**/100
 Haszno Score: **65**/100
 
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Hungary · **65**
+
+## REIZ TECH UAB (1)
+
+Haszno Score: **65**/100
+
+- [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 
 ## Rgm Solution Kft. (2)
 
@@ -2831,10 +2837,10 @@ Haszno Score: **70**/100
 
 ## Vat Vakuumventile AG (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **68**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **66**
 
 ## Veeva Systems (14)
 

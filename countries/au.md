@@ -198,9 +198,9 @@ Haszno Score: **77**/100
 
 ## Harris (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77**
+- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **72**
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **72**
 
 ## Humanforce (1)
@@ -276,9 +276,9 @@ Haszno Score: **70**/100
 
 ## Parexel (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **80**
+- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **75**
 
 ## Permhunt (2)
 

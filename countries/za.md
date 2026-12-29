@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 25 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+36 open jobs · 25 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -118,9 +118,9 @@ Haszno Score: **77**/100
 
 ## NTT DATA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **70**
+- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **65**
 
 ## NVIDIA (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **70**/100
 
 ## Parexel (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **80**
+- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **75**
 
 ## Productive Playhouse (2)
 

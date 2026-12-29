@@ -1,12 +1,19 @@
 # Spain – Spanyolország
 
-229 open jobs · 107 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
+- [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [IA y Automatización de Procesos](https://haszno.com/hu/allasok/kulso/779470) – TIRESUR S.L. – Granada, Andalusia, Spain · **69** · 🆕
+- [Data Engineer.AI Engineer (Airflow OpenSearch BM25)](https://haszno.com/hu/allasok/kulso/783003) – Experience IT – Spain · **75** · 🆕
+- [Senior Digital Forensics &amp; Incident Response Engineer (Microsoft Security)](https://haszno.com/hu/allasok/kulso/783007) – Stellenangebote – Spain · **70** · 🆕
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/783028) – Description Ciklum – Spain · **77** · 🆕
+- [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – TECDATA ENGINEERING – Spain · **80** · 🆕
+- [Senior Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/783056) – Tucuvi – Spain · **75** · 🆕
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
 - [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
@@ -99,9 +106,9 @@ Haszno Score: **69**/100
 
 ## Baufest (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **68**
+- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **73**
 
 ## BJAK (1)
 
@@ -182,10 +189,11 @@ Haszno Score: **62**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/670533) – Madrid, Community of Madrid, Spain · **62**
 
-## Description Ciklum (1)
+## Description Ciklum (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/783028) – Spain · **77** · 🆕
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **70**
 
 ## Dexcom (1)
@@ -217,10 +225,11 @@ Haszno Score: **70**/100
 
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **70** · 🆕
 
-## Experience IT (2)
+## Experience IT (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Data Engineer.AI Engineer (Airflow OpenSearch BM25)](https://haszno.com/hu/allasok/kulso/783003) – Spain · **75** · 🆕
 - [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Spain · **75** · 🆕
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **68**
 
@@ -664,6 +673,12 @@ Haszno Score: **72**/100
 
 - [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **72**
 
+## Stellenangebote (1)
+
+Haszno Score: **70**/100
+
+- [Senior Digital Forensics &amp; Incident Response Engineer (Microsoft Security)](https://haszno.com/hu/allasok/kulso/783007) – Spain · **70** · 🆕
+
 ## Superside (1)
 
 Haszno Score: **72**/100
@@ -678,13 +693,15 @@ Haszno Score: **70**/100
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **70**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **70**
 
-## TECDATA ENGINEERING (3)
+## TECDATA ENGINEERING (5)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **71**
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **71**
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **71**
+- [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – Spain · **80** · 🆕
+- [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – Spain · **80** · 🆕
+- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **73**
+- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
+- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
 
 ## TIRESUR S.L. (1)
 
@@ -698,10 +715,17 @@ Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75**
 
-## Tusclasesparticulares (6)
+## Tucuvi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Senior Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/783056) – Spain · **75** · 🆕
+
+## Tusclasesparticulares (7)
+
+Haszno Score: **74**/100
+
+- [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77** · 🆕
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**

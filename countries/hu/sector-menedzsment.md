@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-608 open jobs · 378 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+609 open jobs · 379 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Randstad Hungary – Budapest · **80** · 🆕
 - [Lead Production Control Specialist](https://haszno.com/hu/allasok/kulso/781656) – Ge Vernova Hungary Kft. – Százhalombatta · **78** · 🆕
@@ -22,6 +22,7 @@
 - [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Csapatvezető - Budapest](https://haszno.com/hu/allasok/kulso/783098) – Decathlon – Budapest · **80** · 🆕
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/777037) – Processhunt Kft. – Budapest · **88** · 🆕
 - [ügyfélponti tanácsadó - PÁPA](https://haszno.com/hu/allasok/kulso/775554) – K H Bank Zrt. – Pápa · **88** · 🆕
 - [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
@@ -524,6 +525,12 @@ Haszno Score: **90**/100
 Haszno Score: **78**/100
 
 - [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **78**
+
+## Decathlon (1)
+
+Haszno Score: **80**/100
+
+- [Csapatvezető - Budapest](https://haszno.com/hu/allasok/kulso/783098) – Budapest · **80** · 🆕
 
 ## Delivery Hero (5)
 

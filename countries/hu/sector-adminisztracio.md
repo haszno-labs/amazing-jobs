@@ -1,15 +1,16 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-338 open jobs · 245 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+339 open jobs · 246 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Marshall Ablakgyar Kft. – Eger · **78** · 🆕
 - [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
 - [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Adminisztrációs gyakornok - Lízing Operáció](https://haszno.com/hu/allasok/kulso/783091) – Intesa Sanpaolo – Budapest · **75** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -685,6 +686,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Administrative Associate, Hungary](https://haszno.com/hu/allasok/kulso/637746) – Budapest · remote · **68**
+
+## Intesa Sanpaolo (1)
+
+Haszno Score: **75**/100
+
+- [Adminisztrációs gyakornok - Lízing Operáció](https://haszno.com/hu/allasok/kulso/783091) – Budapest · **75** · 🆕
 
 ## Iron Mountain Magyarország Kft. (1)
 

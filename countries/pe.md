@@ -1,11 +1,14 @@
 # Peru
 
-75 open jobs · 21 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+79 open jobs · 21 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – GEA Internacional – Peru · **65** · 🆕
+- [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – GEA Internacional – Peru · **65** · 🆕
+- [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – MDY – Peru · **75** · 🆕
 - [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Universidad Continental – Peru · **70** · 🆕
 - [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – GEA Internacional – Peru · **75** · 🆕
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Atento – Peru · **75** · 🆕
@@ -53,10 +56,11 @@ Haszno Score: **74**/100
 - [Trabaja desde casa/Atención al cliente/Planilla Completa + Comisiones](https://haszno.com/hu/allasok/kulso/738412) – Peru · **75**
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **70**
 
-## BairesDev (3)
+## BairesDev (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Agentic AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783069) – Peru · remote · **80**
 - [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80** · 🆕
 - [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **73**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **75**
@@ -86,10 +90,12 @@ Haszno Score: **78**/100
 
 - [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Peru · **78**
 
-## GEA Internacional (9)
+## GEA Internacional (11)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
+- [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **65** · 🆕
+- [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – Peru · **65** · 🆕
 - [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **75** · 🆕
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **75** · 🆕
 - [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – Peru · **65** · 🆕
@@ -116,10 +122,11 @@ Haszno Score: **66**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **66**
 
-## MDY (11)
+## MDY (12)
 
 Haszno Score: **75**/100
 
+- [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – Peru · **75** · 🆕
 - [Trabajo desde Casa / A.T.C](https://haszno.com/hu/allasok/kulso/771750) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/771728) – Peru · **75** · 🆕
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – Peru · **75** · 🆕

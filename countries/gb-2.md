@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,642 open jobs · 1,083 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
+4,647 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -363,9 +363,9 @@ Haszno Score: **77**/100
 
 ## Return on Investment Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **78**
+- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **73**
 
 ## RGB Recruitment (3)
 
@@ -661,15 +661,15 @@ Haszno Score: **77**/100
 
 ## Samsara (18)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80** · 🆕
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
-- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
-- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77**
-- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77**
+- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **72**
+- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **72**
+- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **72**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **72**
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **72**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **72**
@@ -722,9 +722,9 @@ Haszno Score: **74**/100
 
 ## SchoolGrid (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **70**
+- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **65**
 
 ## Searcys London (5)
 
@@ -787,7 +787,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/633261) – Nottingham · **80**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/633261) – Nottingham · **78**
 - [Finance Assistant Accounts Payable](https://haszno.com/hu/allasok/kulso/621563) – Wolverhampton · **78**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/621415) – Ibstock · **80**
 - [Credit &amp; Risk Analyst](https://haszno.com/hu/allasok/kulso/619955) – Leicester · **78**
@@ -1454,9 +1454,9 @@ Haszno Score: **85**/100
 
 ## The Adaptavist Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **65**
+- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **60**
 
 ## The Ardonagh Group (2)
 
@@ -1755,13 +1755,13 @@ Haszno Score: **82**/100
 
 ## TJX (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77**
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **72**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
-- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **70**
+- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **65**
 
 ## TLTP Education (7)
 
@@ -1968,11 +1968,11 @@ Haszno Score: **75**/100
 
 ## Turner &amp; Townsend (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **74**
 - [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **74**
-- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **70**
+- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **65**
 
 ## Turning Point (8)
 
@@ -2679,6 +2679,12 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [People Services Manager - 12 month FTC](https://haszno.com/hu/allasok/kulso/606227) – London · **73**
+
+## Zero Networks (1)
+
+Haszno Score: **70**/100
+
+- [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – United Kingdom · **70** · 🆕
 
 ## Zero Surplus (6)
 

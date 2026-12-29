@@ -1,12 +1,13 @@
 # Portugal – Portugália
 
-69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
-- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **70** · 🆕
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/782939) – Ergomed – Portugal · **80** · 🆕
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **73** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 
@@ -88,10 +89,10 @@ Haszno Score: **70**/100
 
 ## Critical Software (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **73**
-- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **71**
+- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **68**
 
 ## Crossjoin Solutions (1)
 
@@ -130,6 +131,12 @@ Haszno Score: **72**/100
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **76**
+
+## Ergomed (1)
+
+Haszno Score: **80**/100
+
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/782939) – Portugal · **80** · 🆕
 
 ## FARFETCH (1)
 
@@ -225,9 +232,9 @@ Haszno Score: **64**/100
 
 ## Okendo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **70** · 🆕
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **73** · 🆕
 
 ## Recruityard (1)
 

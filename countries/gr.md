@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-23 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+24 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **80** · 🆕
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
 - [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Lifted (an Upwork Company) – Greece · **80** · 🆕
@@ -30,9 +31,9 @@ Haszno Score: **82**/100
 
 ## Brazino777 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **73**
+- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **68**
 
 ## Capture One (2)
 
@@ -69,16 +70,17 @@ Haszno Score: **73**/100
 
 ## Keyvoto (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **73**
-- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **73**
-- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **73**
+- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **68**
+- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **68**
 
-## Lifted (an Upwork Company) (1)
+## Lifted (an Upwork Company) (2)
 
 Haszno Score: **80**/100
 
+- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **80** · 🆕
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **80** · 🆕
 
 ## Mindrift (2)

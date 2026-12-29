@@ -1,14 +1,19 @@
 # United Kingdom – Egyesült Királyság
 
-4,642 open jobs · 1,083 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
+4,647 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – UBS – London, England, UK · **78** · 🆕
+- [Customer Success Manager - Remote, United Kingdom](https://haszno.com/hu/allasok/kulso/782898) – Okendo – United Kingdom · **73** · 🆕
+- [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – Zero Networks – United Kingdom · **70** · 🆕
+- [Director of Product Marketing](https://haszno.com/hu/allasok/kulso/782983) – CommIT – United Kingdom · **77** · 🆕
+- [Principal Account Executive - FSI UK&amp;Ireland](https://haszno.com/hu/allasok/kulso/782994) – Cloud Software Group – United Kingdom · **73** · 🆕
+- [Global Head of Business Partnering](https://haszno.com/hu/allasok/kulso/783013) – Acclaro – United Kingdom · **73** · 🆕
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – TJX – United Kingdom · **77** · 🆕
 - [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/775541) – RES – Glasgow, Scotland, UK · **74** · 🆕
 - [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – Unit21 – United Kingdom · **73** · 🆕
@@ -119,9 +124,9 @@ Haszno Score: **68**/100
 
 ## ABL Recruitment (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/633257) – Milton Keynes · **76**
+- [Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/633257) – Milton Keynes · **74**
 - [Marketing Executive - Creative and Brand](https://haszno.com/hu/allasok/kulso/633253) – Milton Keynes · **76**
 
 ## Academics (18)
@@ -146,6 +151,12 @@ Haszno Score: **74**/100
 - [Food Technology Teacher](https://haszno.com/hu/allasok/kulso/557176) – Addlestone · **73**
 - [Supply Teacher](https://haszno.com/hu/allasok/kulso/557030) – Hemel Hempstead · **75**
 - [Emotional Support Worker](https://haszno.com/hu/allasok/kulso/544065) – Maidenhead · **74**
+
+## Acclaro (1)
+
+Haszno Score: **73**/100
+
+- [Global Head of Business Partnering](https://haszno.com/hu/allasok/kulso/783013) – United Kingdom · **73** · 🆕
 
 ## Accountable Recruitment (1)
 
@@ -606,10 +617,10 @@ Haszno Score: **65**/100
 
 ## Amodo Design (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/633267) – Sheffield · **70**
-- [Electronics Engineer](https://haszno.com/hu/allasok/kulso/633264) – Sheffield · **72**
+- [Electronics Engineer](https://haszno.com/hu/allasok/kulso/633264) – Sheffield · **70**
 
 ## AMR - Specialist Property Recruiters (3)
 
@@ -1081,9 +1092,9 @@ Haszno Score: **71**/100
 
 ## Benifex (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **70**
+- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **65**
 
 ## Bennett &amp; Game Recruitment (5)
 
@@ -1886,6 +1897,12 @@ Haszno Score: **75**/100
 - [Commercial Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518297) – UK Only · remote · **75**
 - [Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518296) – UK Only · remote · **75**
 
+## Cloud Software Group (1)
+
+Haszno Score: **73**/100
+
+- [Principal Account Executive - FSI UK&amp;Ireland](https://haszno.com/hu/allasok/kulso/782994) – United Kingdom · **73** · 🆕
+
 ## Cluett Reeve Ltd (1)
 
 Haszno Score: **79**/100
@@ -1958,9 +1975,9 @@ Haszno Score: **75**/100
 
 ## Cobb &amp; Jones Recruitment Limited (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Purchase Ledger Clerk](https://haszno.com/hu/allasok/kulso/633260) – Gillingham · **77**
+- [Purchase Ledger Clerk](https://haszno.com/hu/allasok/kulso/633260) – Gillingham · **75**
 
 ## Coburg Banks Limited (1)
 
@@ -2015,6 +2032,12 @@ Haszno Score: **66**/100
 Haszno Score: **75**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771765) – United Kingdom · **75** · 🆕
+
+## CommIT (1)
+
+Haszno Score: **77**/100
+
+- [Director of Product Marketing](https://haszno.com/hu/allasok/kulso/782983) – United Kingdom · **77** · 🆕
 
 ## Communicate Recruitment Solutions LTD (1)
 
@@ -2298,9 +2321,9 @@ Haszno Score: **65**/100
 
 ## Danaher (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Clinical Data Manager](https://haszno.com/hu/allasok/kulso/525619) – United Kingdom · **73**
+- [Senior Clinical Data Manager](https://haszno.com/hu/allasok/kulso/525619) – United Kingdom · **68**
 
 ## Databricks (1)
 
@@ -4321,9 +4344,9 @@ Haszno Score: **69**/100
 
 ## Intel Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Business Operations Intern](https://haszno.com/hu/allasok/kulso/525638) – United Kingdom · **68**
+- [Business Operations Intern](https://haszno.com/hu/allasok/kulso/525638) – United Kingdom · **63**
 
 ## Interventions Alliance (1)
 
@@ -4367,7 +4390,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/633263) – London · **72**
+- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/633263) – London · **70**
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/633254) – Keighley · **80**
 - [Housing Disrepair Solicitor](https://haszno.com/hu/allasok/kulso/616244) – Greater Manchester · **76**
 - [Family Solicitor](https://haszno.com/hu/allasok/kulso/616022) – Oxfordshire · **74**
@@ -4880,9 +4903,9 @@ Haszno Score: **78**/100
 
 ## LeTueLezioni (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **77**
+- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **72**
 
 ## LevertonHELM (1)
 
@@ -5866,11 +5889,11 @@ Haszno Score: **62**/100
 
 ## NECSWS (3)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
 - [Support Consultant- Health](https://haszno.com/hu/allasok/kulso/602933) – United Kingdom · **68**
-- [Head of Product Management - GIS and Spatial Solutions](https://haszno.com/hu/allasok/kulso/525659) – United Kingdom · **68**
-- [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/525634) – United Kingdom · **68**
+- [Head of Product Management - GIS and Spatial Solutions](https://haszno.com/hu/allasok/kulso/525659) – United Kingdom · **63**
+- [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/525634) – United Kingdom · **63**
 
 ## Nelson Dish and Glasswashing Machines Ltd (1)
 
@@ -5918,9 +5941,9 @@ Haszno Score: **73**/100
 
 ## Newforma (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **70**
+- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **65**
 
 ## Newsweek (1)
 
@@ -6168,6 +6191,12 @@ Haszno Score: **77**/100
 - [Receptionist - Bristol](https://haszno.com/hu/allasok/kulso/555979) – Bristol · **77**
 - [Regional Sales Executive](https://haszno.com/hu/allasok/kulso/555973) – Norwich · **77**
 
+## Okendo (1)
+
+Haszno Score: **73**/100
+
+- [Customer Success Manager - Remote, United Kingdom](https://haszno.com/hu/allasok/kulso/782898) – United Kingdom · **73** · 🆕
+
 ## Oliver Bonas (5)
 
 Haszno Score: **76**/100
@@ -6290,11 +6319,11 @@ Haszno Score: **69**/100
 
 ## Palo Alto Networks (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Solutions Consultant - Major Accounts - Consumer](https://haszno.com/hu/allasok/kulso/525739) – United Kingdom · **73**
-- [Cortex &amp; Cloud Sales Specialist](https://haszno.com/hu/allasok/kulso/525687) – United Kingdom · **73**
-- [Major Account Manager](https://haszno.com/hu/allasok/kulso/525622) – United Kingdom · **73**
+- [Solutions Consultant - Major Accounts - Consumer](https://haszno.com/hu/allasok/kulso/525739) – United Kingdom · **68**
+- [Cortex &amp; Cloud Sales Specialist](https://haszno.com/hu/allasok/kulso/525687) – United Kingdom · **68**
+- [Major Account Manager](https://haszno.com/hu/allasok/kulso/525622) – United Kingdom · **68**
 
 ## ParentPay Group (1)
 
@@ -7111,7 +7140,7 @@ Haszno Score: **74**/100
 
 ## Randstad Care (11)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [HCA](https://haszno.com/hu/allasok/kulso/633404) – Whitehaven · **80**
 - [Care Worker](https://haszno.com/hu/allasok/kulso/633403) – Whitehaven · **80**
@@ -7121,7 +7150,7 @@ Haszno Score: **80**/100
 - [Care Worker](https://haszno.com/hu/allasok/kulso/633398) – Carlisle · **80**
 - [Healthcare Assistant - Complex Physical Care](https://haszno.com/hu/allasok/kulso/633397) – Penrith · **80**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/633273) – Workington · **80**
-- [Support Worker](https://haszno.com/hu/allasok/kulso/633262) – Maryport · **82**
+- [Support Worker](https://haszno.com/hu/allasok/kulso/633262) – Maryport · **80**
 - [OFSTED Registered Manager](https://haszno.com/hu/allasok/kulso/565591) – Reading · **73**
 - [Senior Social Worker - Children with Disabilities](https://haszno.com/hu/allasok/kulso/554704) – Manchester · **75**
 
@@ -7328,7 +7357,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Family Support Team Manager](https://haszno.com/hu/allasok/kulso/633259) – London · **84**
+- [Family Support Team Manager](https://haszno.com/hu/allasok/kulso/633259) – London · **82**
 - [Night Support Worker - Young People](https://haszno.com/hu/allasok/kulso/618695) – Trowbridge · **84**
 - [Support Worker](https://haszno.com/hu/allasok/kulso/554966) – Portsmouth · **81**
 - [Psychology Graduates](https://haszno.com/hu/allasok/kulso/554965) – Portsmouth · **81**

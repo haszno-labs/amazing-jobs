@@ -1,14 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-33 open jobs · 30 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+33 open jobs · 30 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – Jobgether – United Arab Emirates · remote · **80** · 🆕
 - [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – Elevenlabs – United Arab Emirates · remote · **85** · 🆕
-- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – Binance – United Arab Emirates · remote · **84** · 🆕
 
 ## AE Studio (1)
 
@@ -32,7 +31,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **84**/100
 
-- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – United Arab Emirates · remote · **84** · 🆕
+- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – United Arab Emirates · remote · **84**
 
 ## BlackStone eIT (1)
 
@@ -135,9 +134,9 @@ Haszno Score: **65**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **77**
+- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **72**
 
 ## Help AG (1)
 
@@ -171,9 +170,9 @@ Haszno Score: **60**/100
 
 ## myAlfred (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **73**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **71**
 
 ## NVIDIA (1)
 

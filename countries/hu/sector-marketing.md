@@ -115,9 +115,9 @@ Haszno Score: **86**/100
 
 ## Central Médiacsoport Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **73**
+- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **68**
 
 ## Chicago House Athletic Club (1)
 

@@ -1103,10 +1103,10 @@ Haszno Score: **76**/100
 
 ## Vat Vakuumventile AG (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **68**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **66**
 
 ## Veeva Systems (1)
 

@@ -1,11 +1,13 @@
 # Colombia – Kolumbia
 
-105 open jobs · 51 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+107 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
+- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **70** · 🆕
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
 - [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Codekeeper – Colombia · **77** · 🆕
@@ -59,6 +61,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **77** · 🆕
+
+## Conduent (1)
+
+Haszno Score: **77**/100
+
+- [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Colombia · **77** · 🆕
 
 ## Dower People (1)
 
@@ -161,6 +169,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **70**
+
+## Indra (1)
+
+Haszno Score: **70**/100
+
+- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Colombia · **70** · 🆕
 
 ## Localpayment (1)
 
@@ -291,9 +305,9 @@ Haszno Score: **70**/100
 
 ## Softtek (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **68**
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **70**
 
 ## Stefanini (1)
 
@@ -311,9 +325,9 @@ Haszno Score: **70**/100
 
 ## TaskUs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **70**
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **65**
 
 ## TeamTalent (1)
 

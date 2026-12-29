@@ -130,10 +130,10 @@ Haszno Score: **68**/100
 
 ## BairesDev (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **73**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **73**
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **68**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **68**
 
 ## Barbora Birošová (1)
 
@@ -250,9 +250,9 @@ Haszno Score: **54**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **69**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **64**
 
 ## CloudTalk (1)
 
@@ -1287,9 +1287,9 @@ Haszno Score: **73**/100
 
 ## Shoptet, s.r.o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **61**
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **56**
 
 ## Siemens Healthcare s. r. o. (5)
 
@@ -1336,9 +1336,9 @@ Haszno Score: **49**/100
 
 ## SLOVNAFT, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **60**
 
 ## SOAR sk, a.s. (1)
 

@@ -1,8 +1,12 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 71/100
+16 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Associate Forward Deployed Engineer - Delivery](https://haszno.com/hu/allasok/kulso/783038) – DoiT International – Israel · **80** · 🆕
 
 ## Akamai Technologies (4)
 
@@ -18,6 +22,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/760805) – Ramat Gan, Tel Aviv District, Israel · **71**
+
+## DoiT International (1)
+
+Haszno Score: **80**/100
+
+- [Associate Forward Deployed Engineer - Delivery](https://haszno.com/hu/allasok/kulso/783038) – Israel · **80** · 🆕
 
 ## Helfy (1)
 

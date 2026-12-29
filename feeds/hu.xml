@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T19:11:58.907Z</updated>
+  <updated>2026-12-29T20:11:26.903Z</updated>
   <entry>
     <title>Olvasztár – Arconic</title>
     <id>https://haszno.com/hu/allasok/kulso/782096</id>
@@ -35,8 +35,8 @@
     <id>https://haszno.com/hu/allasok/kulso/782093</id>
     <link href="https://haszno.com/hu/allasok/kulso/782093"/>
     <published>2026-12-29T18:25:31.263Z</published>
-    <updated>2026-12-29T18:25:31.263Z</updated>
-    <summary>Budapest · Haszno Score 71/100</summary>
+    <updated>2026-12-29T20:11:26.903Z</updated>
+    <summary>Budapest · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Purchasing Trainee – Omterra</title>
@@ -45,6 +45,14 @@
     <published>2026-12-29T18:25:31.260Z</published>
     <updated>2026-12-29T18:25:31.260Z</updated>
     <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY) – REIZ TECH UAB</title>
+    <id>https://haszno.com/hu/allasok/kulso/782915</id>
+    <link href="https://haszno.com/hu/allasok/kulso/782915"/>
+    <published>2026-12-29T17:45:02.000Z</published>
+    <updated>2026-12-29T17:45:02.000Z</updated>
+    <summary>Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Eladó/Pénztáros – Hosszu Szivar Bt.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T14:23:45.279Z</published>
     <updated>2026-12-29T14:23:45.279Z</updated>
     <summary>Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Targoncavezető – Sulco Magyarország Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/781721</id>
-    <link href="https://haszno.com/hu/allasok/kulso/781721"/>
-    <published>2026-12-29T14:20:12.000Z</published>
-    <updated>2026-12-29T14:20:12.000Z</updated>
-    <summary>Pápa · Haszno Score 78/100</summary>
   </entry>
 </feed>

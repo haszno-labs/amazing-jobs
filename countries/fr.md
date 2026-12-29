@@ -32,11 +32,11 @@ Haszno Score: **69**/100
 
 ## Ad's up Consulting (3)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **68**
-- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **68**
-- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **68**
+- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **63**
+- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **63**
+- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **63**
 
 ## Advanced Machine Intelligence (3)
 
@@ -533,9 +533,9 @@ Haszno Score: **82**/100
 - [Responsable de Boutique](https://haszno.com/hu/allasok/kulso/554760) – Franta · **81**
 - [Ouvrier Vigneron Saisonnier F/H](https://haszno.com/hu/allasok/kulso/553959) – Franta · **81**
 - [Stage - Automatisation montée de version OS - 1er semestre…](https://haszno.com/hu/allasok/kulso/553958) – Franta · **81**
-- [Responsable Pédagogique Innovations 3 Axes (F/H/X)](https://haszno.com/hu/allasok/kulso/552766) – Franta · **84**
-- [CDI - Conseiller.e Relation Clientèle (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/552765) – Franta · **82**
-- [Sous Chef Pâtissier F/H](https://haszno.com/hu/allasok/kulso/552606) – Franta · **82**
+- [Responsable Pédagogique Innovations 3 Axes (F/H/X)](https://haszno.com/hu/allasok/kulso/552766) – Franta · **81**
+- [CDI - Conseiller.e Relation Clientèle (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/552765) – Franta · **79**
+- [Sous Chef Pâtissier F/H](https://haszno.com/hu/allasok/kulso/552606) – Franta · **79**
 - [CDI - Forecast Analyst (F/H/X)](https://haszno.com/hu/allasok/kulso/549830) – Franta · **77**
 - [CHEF DE PROJET MERCHANDISING SENIOR (MAQUILLAGE)](https://haszno.com/hu/allasok/kulso/549829) – Franta · **82**
 - [Stage - Ingénieur Méthodes &amp; Amélioration Continue Vignoble…](https://haszno.com/hu/allasok/kulso/549684) – Franta · **84**
@@ -903,7 +903,7 @@ Haszno Score: **72**/100
 - [Stage - Sciences humaines et sociales pour l'innovation…](https://haszno.com/hu/allasok/kulso/555648) – Franta · **66**
 - [Stage Assistant.e Conduite du Changement et Communications…](https://haszno.com/hu/allasok/kulso/555057) – Franta · **71**
 - [Senior Data &amp; IA Engineer F/H](https://haszno.com/hu/allasok/kulso/553956) – Franta · **66**
-- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/552610) – Franta · **69**
+- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/552610) – Franta · **66**
 - [Technicien d'Intervention boucle locale F/H](https://haszno.com/hu/allasok/kulso/548700) – Franta · **69**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/548699) – Franta · **69**
 - [Ingénieur cybersécurité Endpoint F/H](https://haszno.com/hu/allasok/kulso/548698) – Franta · **69**
@@ -925,10 +925,10 @@ Haszno Score: **72**/100
 
 ## Palo Alto Networks (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **73**
-- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **73**
+- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **68**
+- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **68**
 
 ## Pentera (1)
 
@@ -1035,11 +1035,11 @@ Haszno Score: **78**/100
 
 ## Samsara (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77**
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **72**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 
 ## SEIDOR (3)

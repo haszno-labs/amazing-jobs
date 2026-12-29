@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,874 open jobs · 1,114 companies · Haszno Score 61/100 · 🆕 2 new in 24 h
+1,875 open jobs · 1,115 companies · Haszno Score 61/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Quality Associate/Quality Associate, Deviations and CAPA](https://haszno.com/hu/allasok/kulso/782922) – Ergomed – Serbia · **80** · 🆕
 - [Saradnik za kontrolu kvaliteta i...](https://haszno.com/hu/allasok/kulso/772089) – Alphapro marketing d.o.o. – Beograd · **59** · 🆕
 - [Operater/-ka u slot klubu](https://haszno.com/hu/allasok/kulso/772084) – Eleks-M d.o.o. - Winner Slot – Batajnica · **59** · 🆕
 
@@ -2038,6 +2039,12 @@ Haszno Score: **56**/100
 Haszno Score: **59**/100
 
 - [Sales Administrator](https://haszno.com/hu/allasok/kulso/546069) – Merošina · **59**
+
+## Ergomed (1)
+
+Haszno Score: **80**/100
+
+- [Senior Quality Associate/Quality Associate, Deviations and CAPA](https://haszno.com/hu/allasok/kulso/782922) – Serbia · **80** · 🆕
 
 ## Ernst &amp; Young d.o.o. (2)
 
@@ -7395,11 +7402,11 @@ Haszno Score: **59**/100
 
 ## Zelh (3)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Administration Specialist (Carrier Setup...](https://haszno.com/hu/allasok/kulso/633562) – Serbia · remote · **62**
-- [Track &amp; Trace Operator](https://haszno.com/hu/allasok/kulso/605991) – Beograd · **62**
-- [Regulatory Systems Specialist (USA...](https://haszno.com/hu/allasok/kulso/543652) – Serbia · remote · **62**
+- [Administration Specialist (Carrier Setup...](https://haszno.com/hu/allasok/kulso/633562) – Serbia · remote · **64**
+- [Track &amp; Trace Operator](https://haszno.com/hu/allasok/kulso/605991) – Beograd · **64**
+- [Regulatory Systems Specialist (USA...](https://haszno.com/hu/allasok/kulso/543652) – Serbia · remote · **64**
 
 ## Zere -Zemax d.o.o. (1)
 

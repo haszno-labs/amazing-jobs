@@ -19,9 +19,9 @@ Haszno Score: **77**/100
 
 ## Dawam Business Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **70**
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **65**
 
 ## Deloitte (3)
 
@@ -70,9 +70,9 @@ Haszno Score: **70**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **73**
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **68**
 
 ## Qsource (1)
 

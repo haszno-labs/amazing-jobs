@@ -1,11 +1,12 @@
 # Ukraine – Ukrajna
 
-25 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+26 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Description Ciklum – Ukraine · **77** · 🆕
 - [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Sigma Software – Ukraine · **73** · 🆕
 
 ## Alcor (1)
@@ -41,14 +42,15 @@ Haszno Score: **63**/100
 
 ## CommIT (1)
 
-Haszno Score: **68**/100
-
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **68**
-
-## Description Ciklum (1)
-
 Haszno Score: **70**/100
 
+- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **70**
+
+## Description Ciklum (2)
+
+Haszno Score: **74**/100
+
+- [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77** · 🆕
 - [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
 ## EverAI (2)

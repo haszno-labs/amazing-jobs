@@ -1,14 +1,15 @@
 # Győr · Hungary – Magyarország
 
-70 open jobs · 52 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+71 open jobs · 53 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/781583) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/781585) – Flexwork Hungary Kft. – Győr · **78** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Győr · **86** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -333,6 +334,12 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **78**
+
+## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
+
+Haszno Score: **86**/100
+
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – Győr · **86** · 🆕
 
 ## Unix Auto Kft. (1)
 

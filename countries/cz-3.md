@@ -5408,10 +5408,10 @@ Haszno Score: **70**/100
 
 ## UD4D (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Business / Data analytik – vyber si projekt, který ti sedí 💫](https://haszno.com/hu/allasok/kulso/543278) – Praha · **69**
-- [Power BI specialista/ka 🎓](https://haszno.com/hu/allasok/kulso/542135) – Praha · **72**
+- [Power BI specialista/ka 🎓](https://haszno.com/hu/allasok/kulso/542135) – Praha · **69**
 
 ## UDOL - uctodane.online (1)
 
