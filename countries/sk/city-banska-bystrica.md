@@ -1,8 +1,13 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-185 open jobs · 128 companies · Haszno Score 73/100
+189 open jobs · 129 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
+- [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – INDEX NOSLUŠ s.r.o. – Banská Bystrica · **80** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -122,6 +127,13 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Krupiér / Krupiérka / Barman/Barmanka v kasíne Banská Bystrica](https://haszno.com/hu/allasok/kulso/633542) – Námestie Vajanského, Banská Bystrica · **80**
+
+## Centrum pre liečbu drogových závislostí Banská Bystrica (2)
+
+Haszno Score: **72**/100
+
+- [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/772325) – Banská Bystrica · **72**
+- [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/771887) – Banská Bystrica · **72**
 
 ## Cestovná kancelária DAKA, s.r.o. (1)
 
@@ -313,10 +325,11 @@ Haszno Score: **68**/100
 
 - [Kuchár/Kuchárka – reštaurácia Angels, Banská Bystrica](https://haszno.com/hu/allasok/kulso/592717) – Horná 25, Banská Bystrica · **68**
 
-## INDEX NOSLUŠ s.r.o. (2)
+## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – Banská Bystrica · **80** · 🆕
 - [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **72**
 - [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **72**
 
@@ -683,14 +696,15 @@ Haszno Score: **79**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **70**
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **72**
 
-## Tatra banka, a.s. (2)
+## Tatra banka, a.s. (3)
 
 Haszno Score: **83**/100
 
+- [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Banská Bystrica · **84** · 🆕
 - [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu – skrátený úväzok](https://haszno.com/hu/allasok/kulso/608735) – Banská Bystrica · **84**
 - [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/608734) – Banská Bystrica · **82**
 

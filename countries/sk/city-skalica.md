@@ -1,6 +1,6 @@
 # Skalica · Slovakia – Szlovákia
 
-30 open jobs · 13 companies · Haszno Score 77/100
+31 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,6 +66,12 @@ Haszno Score: **84**/100
 
 - [Špecialista/ka skladu a výdaja pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/753865) – Mallého 57, Skalica · **86**
 - [Elektrošpecialista/tka pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/579435) – Mallého 57, Skalica · **81**
+
+## PLANEO (1)
+
+Haszno Score: **78**/100
+
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Skalica - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772388) – PLANEO, Karvašova, Skalica · **78**
 
 ## Predajno-servisná sieť a importér Škoda Auto (2)
 

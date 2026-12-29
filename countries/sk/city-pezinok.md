@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-48 open jobs · 35 companies · Haszno Score 73/100
+51 open jobs · 37 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,6 +161,13 @@ Haszno Score: **79**/100
 
 - [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **79**
 
+## PLANEO (2)
+
+Haszno Score: **78**/100
+
+- [Zástupca/Zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Pezinok - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772440) – PLANEO, Šenkvická cesta, Pezinok · **78**
+- [Predajca/ predajkyňa elektrospotrebičov v PLANEO Pezinok - nástupný bonus 400€](https://haszno.com/hu/allasok/kulso/772438) – PLANEO, Šenkvická cesta, Pezinok · **78**
+
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **69**/100
@@ -192,6 +199,12 @@ Haszno Score: **71**/100
 
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – Pezinok · **72**
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **69**
+
+## Special Service International SK s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Pracovník/čka upratovacieho servisu - Pezinok - výrobný závod](https://haszno.com/hu/allasok/kulso/772321) – Pezinok, Priemyselná zóna, Drevárska, Pezinok · **84**
 
 ## Spojená škola, Myslenická 1, Pezinok (2)
 

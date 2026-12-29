@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-397 open jobs · 236 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+397 open jobs · 236 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Samsara – Canada · **77** · 🆕
 - [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Prince Rupert Port Authority – Canada · **70** · 🆕
@@ -15,7 +15,6 @@
 - [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – StackAdapt – Canada · remote · **78** · 🆕
 - [Case Manager, Academic Integrity and Accountability](https://haszno.com/hu/allasok/kulso/763113) – University of Maryland Global Campus – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
 - [Analyste principal(e) en cybersécurité \| Senior Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/757672) – Kinessor – Canada · **70** · 🆕
-- [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Harris – Canada · **77** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -657,7 +656,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **77** · 🆕
+- [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **77**
 - [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **72**
 
 ## Harris Global Business Services Inc. (1)

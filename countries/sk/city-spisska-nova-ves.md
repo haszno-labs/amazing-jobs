@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-49 open jobs · 31 companies · Haszno Score 72/100
+51 open jobs · 32 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,6 +78,13 @@ Haszno Score: **73**/100
 Haszno Score: **82**/100
 
 - [Hľadáme skúseného zvárača do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/633557) – Spišská Nová Ves · **82**
+
+## MERKURY SHOP s.r.o. (2)
+
+Haszno Score: **83**/100
+
+- [Predajca/Predajkyňa - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772501) – Spišská Nová Ves · **84**
+- [Upratovanie predajne na 20 hod. týždenne - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772500) – Spišská Nová Ves · **82**
 
 ## MPC CESSI a. s. (1)
 

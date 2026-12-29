@@ -1,8 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-145 open jobs · 89 companies · Haszno Score 73/100
+147 open jobs · 91 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Inštruktor / Inštruktorka v autoškole](https://haszno.com/hu/allasok/kulso/772034) – Carvard, s. r. o. – Bratislavský kraj · **67** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -97,6 +101,12 @@ Haszno Score: **73**/100
 
 - [Medicínsky reprezentant OTC - Bratislava, Senec, Pezinok, Senica, Malacky](https://haszno.com/hu/allasok/kulso/590250) – Bratislavský kraj · **71**
 - [Projektový manažér – elektrotechnika/bezpečnostné systémy](https://haszno.com/hu/allasok/kulso/547887) – Bratislavský kraj · **74**
+
+## Carvard, s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Inštruktor / Inštruktorka v autoškole](https://haszno.com/hu/allasok/kulso/772034) – Bratislavský kraj · **67** · 🆕
 
 ## ČSOB Finančná skupina (1)
 
@@ -423,6 +433,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Pomocná pracovná sila na stavbe](https://haszno.com/hu/allasok/kulso/588406) – Bratislavský kraj · **73**
+
+## RAI - INTERNACIONAL, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Špecialista pre odovzdávanie a preberanie vozidiel /luxusná autopožičovňa](https://haszno.com/hu/allasok/kulso/772433) – Bratislavský kraj · **82**
 
 ## Segula Slovensko s.r.o. (1)
 

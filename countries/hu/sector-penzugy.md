@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-389 open jobs · 238 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
+388 open jobs · 238 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
 - [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78** · 🆕
@@ -23,7 +23,6 @@
 - [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/761004) – Ilogistic Kft. – Biatorbágy · **78** · 🆕
 - [Night Auditor](https://haszno.com/hu/allasok/kulso/769635) – Fmmd Kft. – Budapest · **83** · 🆕
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/760919) – Griffsoft Zrt. – Budapest · **83** · 🆕
-- [Senior biztosítási és kárügyi szakértő](https://haszno.com/hu/allasok/kulso/760944) – Beck And Partners Kft. – Hungary · **77** · 🆕
 
 ## ABBYY (15)
 
@@ -159,7 +158,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Senior biztosítási és kárügyi szakértő](https://haszno.com/hu/allasok/kulso/760944) – Hungary · **77** · 🆕
+- [Senior biztosítási és kárügyi szakértő](https://haszno.com/hu/allasok/kulso/760944) – Hungary · **77**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/703674) – Ajka · **85**
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **80**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Kerekegyhaza · **80**
@@ -342,13 +341,12 @@ Haszno Score: **76**/100
 
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **76**
 
-## Delivery Hero (3)
+## Delivery Hero (2)
 
-Haszno Score: **81**/100
+Haszno Score: **93**/100
 
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/610258) – Budapest · **95**
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **90**
-- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **59**
 
 ## Deloitte (2)
 
@@ -450,9 +448,9 @@ Haszno Score: **67**/100
 
 ## ESAB Corporation (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Lead Finance Controller](https://haszno.com/hu/allasok/kulso/660398) – Budapest · remote · **74**
+- [Lead Finance Controller](https://haszno.com/hu/allasok/kulso/660398) – Budapest · remote · **69**
 
 ## Eurofins (1)
 
@@ -507,10 +505,10 @@ Haszno Score: **67**/100
 
 ## Flowserve Corporation (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
-- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **80**
+- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **75**
 
 ## Fmmd Kft. (1)
 

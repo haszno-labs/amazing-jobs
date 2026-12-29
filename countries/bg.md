@@ -1,13 +1,29 @@
 # Bulgaria – Bulgária
 
-1,141 open jobs · 403 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,158 open jobs · 403 companies · Haszno Score 60/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Машинен оператор, гр. Разград](https://haszno.com/hu/allasok/kulso/772429) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
+- [Машинен оператор – София](https://haszno.com/hu/allasok/kulso/772070) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
+- [Лаборант – Шумен](https://haszno.com/hu/allasok/kulso/772069) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Шумен · **66** · 🆕
+- [Мотокарист и общ работник – Костенец](https://haszno.com/hu/allasok/kulso/772068) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Костенец · **66** · 🆕
+- [Разливач на цветни метали – Разград](https://haszno.com/hu/allasok/kulso/772067) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
+- [Контрольор качество / Химик – Разград](https://haszno.com/hu/allasok/kulso/772066) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
+- [Оператор ферментация – Разград](https://haszno.com/hu/allasok/kulso/772065) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
+- [Оператор химическо очистване – Разград](https://haszno.com/hu/allasok/kulso/772064) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
+- [Специалист дигитален маркетинг – София](https://haszno.com/hu/allasok/kulso/772063) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
+- [Електротехник на сградни инсталации – Търговище](https://haszno.com/hu/allasok/kulso/772062) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Търговище · **66** · 🆕
+- [Асистент-проектант – София](https://haszno.com/hu/allasok/kulso/772061) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
+- [Материално отговорно лице за склад – Търговище](https://haszno.com/hu/allasok/kulso/772060) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Търговище · **66** · 🆕
+- [Работник по покриване на метални изделия – Търговище](https://haszno.com/hu/allasok/kulso/772059) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Търговище · **66** · 🆕
+- [Шофьор категория B – Шумен](https://haszno.com/hu/allasok/kulso/772058) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Шумен · **66** · 🆕
+- [Заварчик MIG/TIG – София](https://haszno.com/hu/allasok/kulso/772057) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
+- [Заварчик на метални конструкции – София](https://haszno.com/hu/allasok/kulso/772056) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
+- [Началник смяна – Шумен](https://haszno.com/hu/allasok/kulso/772055) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Шумен · **66** · 🆕
 - [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/766139) – Appfire – Bulgaria · remote · **78** · 🆕
-- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – GoDaddy – Bulgaria · remote · **78** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -200,7 +216,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – Bulgaria · remote · **78** · 🆕
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – Bulgaria · remote · **78**
 - [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – Bulgaria · remote · **82**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **80**
 
@@ -620,10 +636,27 @@ Haszno Score: **48**/100
 
 - [Соларен техник](https://haszno.com/hu/allasok/kulso/544441) – Bulgaria · **48**
 
-## АЛФА КОНСУЛТ БЪЛГАРИЯ ООД (137)
+## АЛФА КОНСУЛТ БЪЛГАРИЯ ООД (154)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Машинен оператор, гр. Разград](https://haszno.com/hu/allasok/kulso/772429) – Разград · **66** · 🆕
+- [Машинен оператор – София](https://haszno.com/hu/allasok/kulso/772070) – София · **66** · 🆕
+- [Лаборант – Шумен](https://haszno.com/hu/allasok/kulso/772069) – Шумен · **66** · 🆕
+- [Мотокарист и общ работник – Костенец](https://haszno.com/hu/allasok/kulso/772068) – Костенец · **66** · 🆕
+- [Разливач на цветни метали – Разград](https://haszno.com/hu/allasok/kulso/772067) – Разград · **66** · 🆕
+- [Контрольор качество / Химик – Разград](https://haszno.com/hu/allasok/kulso/772066) – Разград · **66** · 🆕
+- [Оператор ферментация – Разград](https://haszno.com/hu/allasok/kulso/772065) – Разград · **66** · 🆕
+- [Оператор химическо очистване – Разград](https://haszno.com/hu/allasok/kulso/772064) – Разград · **66** · 🆕
+- [Специалист дигитален маркетинг – София](https://haszno.com/hu/allasok/kulso/772063) – София · **66** · 🆕
+- [Електротехник на сградни инсталации – Търговище](https://haszno.com/hu/allasok/kulso/772062) – Търговище · **66** · 🆕
+- [Асистент-проектант – София](https://haszno.com/hu/allasok/kulso/772061) – София · **66** · 🆕
+- [Материално отговорно лице за склад – Търговище](https://haszno.com/hu/allasok/kulso/772060) – Търговище · **66** · 🆕
+- [Работник по покриване на метални изделия – Търговище](https://haszno.com/hu/allasok/kulso/772059) – Търговище · **66** · 🆕
+- [Шофьор категория B – Шумен](https://haszno.com/hu/allasok/kulso/772058) – Шумен · **66** · 🆕
+- [Заварчик MIG/TIG – София](https://haszno.com/hu/allasok/kulso/772057) – София · **66** · 🆕
+- [Заварчик на метални конструкции – София](https://haszno.com/hu/allasok/kulso/772056) – София · **66** · 🆕
+- [Началник смяна – Шумен](https://haszno.com/hu/allasok/kulso/772055) – Шумен · **66** · 🆕
 - [Мотокарист – Пловдив](https://haszno.com/hu/allasok/kulso/607388) – Пловдив · **64**
 - [Механик – Монтана](https://haszno.com/hu/allasok/kulso/607387) – Монтана · **64**
 - [Електротехник – Монтана](https://haszno.com/hu/allasok/kulso/606190) – Монтана · **64**

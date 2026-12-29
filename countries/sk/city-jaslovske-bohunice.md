@@ -42,6 +42,6 @@ Haszno Score: **80**/100
 
 ## Special Service International SK s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vedúci údržby - Jaslovské Bohunice (m/ž)](https://haszno.com/hu/allasok/kulso/594700) – Jaslovské Bohunice · **71**
+- [Vedúci údržby - Jaslovské Bohunice (m/ž)](https://haszno.com/hu/allasok/kulso/594700) – Jaslovské Bohunice · **73**

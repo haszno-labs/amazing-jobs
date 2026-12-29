@@ -1,8 +1,13 @@
 # Žilina · Slovakia – Szlovákia
 
-261 open jobs · 157 companies · Haszno Score 73/100
+265 open jobs · 159 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Tatra banka, a.s. – Žilina · **84** · 🆕
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/772017) – ČSOB Finančná skupina – Žilina · **76** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -150,10 +155,10 @@ Haszno Score: **74**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/772017) – Žilina · **76** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/547118) – Žilina · **74**
 
 ## CURADEN Slovakia s.r.o. (1)
 
@@ -384,6 +389,12 @@ Haszno Score: **61**/100
 
 - [Predavačka 1090€ Žilina Hájik JANUS NÁPOJE](https://haszno.com/hu/allasok/kulso/557768) – Hájik, Žilina · **61**
 
+## KAZAČOK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pizzér](https://haszno.com/hu/allasok/kulso/772540) – Žilina · **77**
+
 ## Kinekus, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -401,6 +412,12 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Štátny radca/štátna radkyňa - probačný a mediačný úradník/probačná a mediačná úradníčka Krajského súdu v Žiline](https://haszno.com/hu/allasok/kulso/566182) – Okresný súd Žilina, Murgašova, Žilina · **68**
+
+## KRAJSPOL SK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektrotechnik, elektronik - montážny a servisný technik](https://haszno.com/hu/allasok/kulso/772559) – Žilina · **77**
 
 ## KROS a.s. (3)
 
@@ -545,10 +562,11 @@ Haszno Score: **76**/100
 
 - [Predavač/Predavačka - BioTechUSA](https://haszno.com/hu/allasok/kulso/574648) – Žilina · **76**
 
-## Modivo Slovakia, s. r. o. (1)
+## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Hľadáme nového kolegu do tímu HalfPrice na 20 hodín týždenne](https://haszno.com/hu/allasok/kulso/772399) – Žilina · **76**
 - [Hľadáme Team Leadera pre HalfPrice v OC Mirage (m/ž)](https://haszno.com/hu/allasok/kulso/565662) – Žilina · **71**
 
 ## MORE architects s. r. o. (1)
@@ -686,11 +704,11 @@ Haszno Score: **72**/100
 
 ## Prima banka Slovensko, a.s. (14)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Posudzovateľ nehnuteľností - junior (M/Ž)](https://haszno.com/hu/allasok/kulso/608896) – Žilina · **84**
-- [Špecialista daní (M/Ž)](https://haszno.com/hu/allasok/kulso/582181) – Žilina · **76**
-- [Osobný bankár - Žilina OC MAX (M/Ž)](https://haszno.com/hu/allasok/kulso/580679) – Žilina · **76**
+- [Špecialista daní (M/Ž)](https://haszno.com/hu/allasok/kulso/582181) – Žilina · **81**
+- [Osobný bankár - Žilina OC MAX (M/Ž)](https://haszno.com/hu/allasok/kulso/580679) – Žilina · **81**
 - [Programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576443) – Žilina · **81**
 - [Telefonický operátor kontaktného centra – nie predaj (M/Ž)](https://haszno.com/hu/allasok/kulso/576442) – Žilina · **81**
 - [Skúsený programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576439) – Žilina · **81**
@@ -928,10 +946,11 @@ Haszno Score: **65**/100
 
 - [Vedúca/i predajne Takko Fashion - Žilina](https://haszno.com/hu/allasok/kulso/585425) – Žilina · **65**
 
-## Tatra banka, a.s. (1)
+## Tatra banka, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Žilina · **84** · 🆕
 - [Akvizičný leasingový manažér (M/Ž) pre región Orava a Kysuce](https://haszno.com/hu/allasok/kulso/587871) – Žilina · **79**
 
 ## teamative Slovakia s. r. o. (1)

@@ -1,8 +1,12 @@
 # Rožňava · Slovakia – Szlovákia
 
-25 open jobs · 20 companies · Haszno Score 72/100
+25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/772022) – ČSOB Finančná skupina – Rožňava · **76** · 🆕
 
 ## BILLA s.r.o. (2)
 
@@ -19,9 +23,9 @@ Haszno Score: **70**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/546914) – Rožňava · **74**
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/772022) – Rožňava · **76** · 🆕
 
 ## DarKA Medic s.r.o. (1)
 

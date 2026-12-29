@@ -1,10 +1,29 @@
 # Czechia – Csehország
 
-7,625 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RAVEN a. s. (2)
+
+Haszno Score: **70**/100
+
+- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – Czechia · **70**
+- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – Czechia · **70**
+
+## Raylyst Solar s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **74**
+
+## RCK s.r.o. (1)
+
+Haszno Score: **56**/100
+
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **56**
 
 ## REAGA s.r.o. (1)
 
@@ -1281,7 +1300,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Czechia · remote · **77** · 🆕
+- [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Czechia · remote · **77**
 
 ## SD Dental clinic s.r.o. (2)
 

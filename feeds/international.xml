@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T08:09:20.133Z</updated>
+  <updated>2026-12-29T09:11:46.949Z</updated>
   <entry>
     <title>Business Analyst – Salescode.ai</title>
     <id>https://haszno.com/hu/allasok/kulso/771632</id>
@@ -29,14 +29,6 @@
     <published>2026-12-29T05:02:20.000Z</published>
     <updated>2026-12-29T05:02:20.000Z</updated>
     <summary>remote · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Computational Mathematician (Lean 4) – micro1</title>
-    <id>https://haszno.com/hu/allasok/kulso/771729</id>
-    <link href="https://haszno.com/hu/allasok/kulso/771729"/>
-    <published>2026-12-29T03:20:37.000Z</published>
-    <updated>2026-12-29T03:20:37.000Z</updated>
-    <summary>Remote (worldwide) · remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Computational Mathematician (Lean 4) – micro1</title>
@@ -405,5 +397,13 @@
     <published>2026-12-28T15:20:27.000Z</published>
     <updated>2026-12-28T15:20:27.000Z</updated>
     <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>PPC specialist (Google, Meta Ads) – RapidDev</title>
+    <id>https://haszno.com/hu/allasok/kulso/761172</id>
+    <link href="https://haszno.com/hu/allasok/kulso/761172"/>
+    <published>2026-12-28T14:37:56.000Z</published>
+    <updated>2026-12-28T14:37:56.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
   </entry>
 </feed>

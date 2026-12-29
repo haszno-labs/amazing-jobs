@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## March Farms LLC (1)
-
-Haszno Score: **77**/100
-
-- [Farmworker Laborer crop](https://haszno.com/hu/allasok/kulso/699011) – Bethlehem, CT · **77**
-
-## MARCUM FARMS LLC (1)
-
-Haszno Score: **79**/100
-
-- [Range livestock](https://haszno.com/hu/allasok/kulso/700611) – Alva, OK · **79**
 
 ## Maria's Mexican Restaurant LLC (1)
 
@@ -2287,8 +2275,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [IS Area Director - Technology Partner API Enablement Workplace Solutions](https://haszno.com/hu/allasok/kulso/757749) – Puerto Rico, United States · **75** · 🆕
-- [Sr QA Automation Enablement Engineer](https://haszno.com/hu/allasok/kulso/757746) – United States · **75** · 🆕
+- [IS Area Director - Technology Partner API Enablement Workplace Solutions](https://haszno.com/hu/allasok/kulso/757749) – Puerto Rico, United States · **75**
+- [Sr QA Automation Enablement Engineer](https://haszno.com/hu/allasok/kulso/757746) – United States · **75**
 - [Finance Director &amp; Actuary](https://haszno.com/hu/allasok/kulso/757744) – United States · **75** · 🆕
 - [Director, Delivery Enablement Platforms – Workplace Solutions](https://haszno.com/hu/allasok/kulso/757743) – Puerto Rico, United States · **75** · 🆕
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/757742) – Puerto Rico, United States · **75** · 🆕
@@ -9161,7 +9149,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Content &amp; Communications Manager (Contract)](https://haszno.com/hu/allasok/kulso/756631) – United States · remote · **73** · 🆕
+- [Content &amp; Communications Manager (Contract)](https://haszno.com/hu/allasok/kulso/756631) – United States · remote · **73**
 
 ## SafelyYou (1)
 
@@ -9934,17 +9922,17 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Senior Workers' Compensation Subrogation Claims Rep](https://haszno.com/hu/allasok/kulso/757771) – United States · **75** · 🆕
-- [Senior Total Loss Adjuster](https://haszno.com/hu/allasok/kulso/757770) – United States · **75** · 🆕
-- [Complex Claims Specialist - Remote](https://haszno.com/hu/allasok/kulso/757763) – United States · **75** · 🆕
-- [Abuse/Molestation Claims Adjuster- Remote](https://haszno.com/hu/allasok/kulso/757762) – United States · **75** · 🆕
-- [Senior Coverage Litigation Counsel](https://haszno.com/hu/allasok/kulso/757759) – United States · **75** · 🆕
-- [Agency Management Specialist - Remote (Mid-West Tennessee Region)](https://haszno.com/hu/allasok/kulso/757758) – United States · **75** · 🆕
-- [AVP, National Territory Underwriting - Remote](https://haszno.com/hu/allasok/kulso/757756) – United States · **75** · 🆕
-- [Property &amp; Casualty Compliance Specialist (Hybrid/Remote)](https://haszno.com/hu/allasok/kulso/757752) – United States · **75** · 🆕
-- [GL Claims Specialist - Remote](https://haszno.com/hu/allasok/kulso/757751) – United States · **75** · 🆕
-- [Auto Subrogation Claims Rep](https://haszno.com/hu/allasok/kulso/757748) – United States · **75** · 🆕
-- [Complex Claims Specialist](https://haszno.com/hu/allasok/kulso/757745) – United States · **75** · 🆕
+- [Senior Workers' Compensation Subrogation Claims Rep](https://haszno.com/hu/allasok/kulso/757771) – United States · **75**
+- [Senior Total Loss Adjuster](https://haszno.com/hu/allasok/kulso/757770) – United States · **75**
+- [Complex Claims Specialist - Remote](https://haszno.com/hu/allasok/kulso/757763) – United States · **75**
+- [Abuse/Molestation Claims Adjuster- Remote](https://haszno.com/hu/allasok/kulso/757762) – United States · **75**
+- [Senior Coverage Litigation Counsel](https://haszno.com/hu/allasok/kulso/757759) – United States · **75**
+- [Agency Management Specialist - Remote (Mid-West Tennessee Region)](https://haszno.com/hu/allasok/kulso/757758) – United States · **75**
+- [AVP, National Territory Underwriting - Remote](https://haszno.com/hu/allasok/kulso/757756) – United States · **75**
+- [Property &amp; Casualty Compliance Specialist (Hybrid/Remote)](https://haszno.com/hu/allasok/kulso/757752) – United States · **75**
+- [GL Claims Specialist - Remote](https://haszno.com/hu/allasok/kulso/757751) – United States · **75**
+- [Auto Subrogation Claims Rep](https://haszno.com/hu/allasok/kulso/757748) – United States · **75**
+- [Complex Claims Specialist](https://haszno.com/hu/allasok/kulso/757745) – United States · **75**
 
 ## Self Financial (1)
 
@@ -12186,3 +12174,22 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704693) – Brenham, TX · **72**
+
+## Stropkey Nurseries, Inc. (1)
+
+Haszno Score: **77**/100
+
+- [Horticultural Worker I](https://haszno.com/hu/allasok/kulso/699723) – Painesville, OH · **77**
+
+## Stryker (2)
+
+Haszno Score: **71**/100
+
+- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/747611) – United States · **73**
+- [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – United States · **68**
+
+## STS Landscaping LLC (1)
+
+Haszno Score: **76**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/702136) – St. Louis, MO · **76**

@@ -1,10 +1,10 @@
 # Pécs · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 80/100 · 🆕 9 new in 24 h
+55 open jobs · 41 companies · Haszno Score 80/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Trenkwalder – Pécs · **77** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
@@ -14,7 +14,6 @@
 - [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Futar Hr Kft. – Pécs · **73** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Decathlon – Pécs · **77** · 🆕
-- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Warema Sun Shading Systems Hungary Korlátolt Felelősségű Társaság – Pécs · **78** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -268,7 +267,7 @@ Haszno Score: **91**/100
 
 Haszno Score: **78**/100
 
-- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **78** · 🆕
+- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-46 open jobs · 35 companies · Haszno Score 74/100
+48 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -91,10 +91,11 @@ Haszno Score: **66**/100
 
 - [Pomáhaj zákazníkom a staň sa súčasťou nášho Customer Support tímu](https://haszno.com/hu/allasok/kulso/575110) – Bratislava · **66**
 
-## ING Hubs Slovakia (2)
+## ING Hubs Slovakia (3)
 
 Haszno Score: **78**/100
 
+- [Internship - Client Services Intern with German and English (for students only)](https://haszno.com/hu/allasok/kulso/772398) – Plynárenská 7, Ružinov, Bratislava · **78**
 - [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **78**
 - [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
 
@@ -125,10 +126,11 @@ Haszno Score: **75**/100
 
 - [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **75**
 
-## NATEK SLOVAKIA, s.r.o. (1)
+## NATEK SLOVAKIA, s.r.o. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
+- [Customer Success Manager – US market, Košice](https://haszno.com/hu/allasok/kulso/772504) – Košice · **88**
 - [Team Manager – Customer Success Manager](https://haszno.com/hu/allasok/kulso/587963) – Košice · **83**
 
 ## Netzon Slovakia s. r. o. (5)

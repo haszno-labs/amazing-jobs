@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-100 open jobs · 72 companies · Haszno Score 73/100
+102 open jobs · 73 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,6 +85,12 @@ Haszno Score: **75**/100
 Haszno Score: **72**/100
 
 - [Software Testing / Quality Assurance](https://haszno.com/hu/allasok/kulso/588128) – Poprad · **72**
+
+## DOBRÝ ANJEL – nezisková organizácia (1)
+
+Haszno Score: **74**/100
+
+- [Špecialista / ka administratívy a zlepšovania procesov v Dobrom Anjelovi](https://haszno.com/hu/allasok/kulso/772560) – Karpatská 3256/15, Poprad · **74**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -253,13 +259,14 @@ Haszno Score: **66**/100
 
 - [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/594734) – Poprad · **66**
 
-## Mesto Poprad (3)
+## Mesto Poprad (4)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Referent/referentka oddelenia stavebného poriadku](https://haszno.com/hu/allasok/kulso/588194) – Mestský úrad Poprad, Nábrežie Jána Pavla II, Poprad · **67**
-- [Vedúca/i odboru organizačného](https://haszno.com/hu/allasok/kulso/581916) – Nábrežie Jána Pavla II, Poprad · **69**
-- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
+- [Právnik mesta](https://haszno.com/hu/allasok/kulso/772434) – Mestský úrad Poprad, Nábrežie Jána Pavla II, Poprad · **76**
+- [Referent/referentka oddelenia stavebného poriadku](https://haszno.com/hu/allasok/kulso/588194) – Mestský úrad Poprad, Nábrežie Jána Pavla II, Poprad · **69**
+- [Vedúca/i odboru organizačného](https://haszno.com/hu/allasok/kulso/581916) – Nábrežie Jána Pavla II, Poprad · **71**
+- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **67**
 
 ## Minipivovar TATRAS, s. r. o. (1)
 

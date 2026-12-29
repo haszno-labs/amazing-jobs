@@ -1,12 +1,11 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-437 open jobs · 252 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+436 open jobs · 252 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
-- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/771714) – Vistra Corporate Services (Sea) Pte. Ltd – Hungary · **76** · 🆕
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
 - [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
 - [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Luxury Experts SARL – Hungary · **73** · 🆕
@@ -181,12 +180,12 @@ Haszno Score: **73**/100
 
 ## Beck And Partners Kft. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **85**
 - [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **85**
 - [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Heves · **80**
-- [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **80**
+- [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **78**
 
 ## Bellis Egeszsegtar Kft. (1)
 
@@ -599,9 +598,9 @@ Haszno Score: **78**/100
 
 ## Fusion Consulting (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/604720) – Hungary · remote · **80**
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/604720) – Hungary · remote · **78**
 
 ## Future Electronics (1)
 
@@ -1646,11 +1645,10 @@ Haszno Score: **93**/100
 
 - [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **93**
 
-## Vistra Corporate Services (Sea) Pte. Ltd (2)
+## Vistra Corporate Services (Sea) Pte. Ltd (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/771714) – Hungary · **76** · 🆕
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Budapest · remote · **86** · 🆕
 
 ## Vorosvar Kft. (1)

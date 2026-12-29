@@ -54,11 +54,11 @@ Haszno Score: **62**/100
 
 ## Leadec s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **70**
-- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **70**
-- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **70**
+- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **72**
+- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **72**
+- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **72**
 
 ## Mäsokombinát Púchov, a.s. (1)
 

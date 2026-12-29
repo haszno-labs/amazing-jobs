@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-77 open jobs · 46 companies · Haszno Score 73/100
+80 open jobs · 49 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,6 +83,12 @@ Haszno Score: **77**/100
 
 - [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/588374) – Bratislavský kraj, Banskobystrický kraj · **77**
 - [Projektový manažér](https://haszno.com/hu/allasok/kulso/588355) – Bratislavský kraj, Banskobystrický kraj · **77**
+
+## ITALMARKET SLOVAKIA, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Vodič skupiny C pre Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/772485) – Banskobystrický kraj · **79**
 
 ## JEDEN RODIČ, n.o. (1)
 
@@ -228,6 +234,12 @@ Haszno Score: **76**/100
 
 - [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565408) – Banskobystrický kraj · **76**
 
+## SpravNET s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Montážny technik IT](https://haszno.com/hu/allasok/kulso/772312) – Banskobystrický kraj · **71**
+
 ## STARLIFT s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -286,6 +298,12 @@ Haszno Score: **78**/100
 - [Brúsič kovov M/Ž](https://haszno.com/hu/allasok/kulso/574600) – Banskobystrický kraj · **79**
 - [CNC frézar M/Ž](https://haszno.com/hu/allasok/kulso/567316) – Banskobystrický kraj · **79**
 - [CNC sústružník / Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/567300) – Banskobystrický kraj · **79**
+
+## Valman, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obchodný zástupca(zástupkyňa)](https://haszno.com/hu/allasok/kulso/772491) – Banskobystrický kraj · **79**
 
 ## WorldOffice RS s. r. o. (1)
 

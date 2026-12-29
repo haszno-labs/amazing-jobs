@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-350 open jobs · 226 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+351 open jobs · 227 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Beszerzési és árazási specialista](https://haszno.com/hu/allasok/kulso/773091) – Petranyi Auto Kft. – Budapest · **77** · 🆕
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Trenkwalder – Hungary · **69** · 🆕
 - [Senior Demand Planner](https://haszno.com/hu/allasok/kulso/760858) – Media Markt Magyarország Kft. – Budapest · **78** · 🆕
 - [Tengeren túli szállítmányozási ügyintéző](https://haszno.com/hu/allasok/kulso/760859) – Adam Transport Services Kft. – Budapest · **78** · 🆕
@@ -183,7 +184,7 @@ Haszno Score: **80**/100
 Haszno Score: **86**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/599238) – Budapest · **93**
-- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **63**
+- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
 - [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **88**
 - [Line Planner for Power Module Area](https://haszno.com/hu/allasok/kulso/599223) – Hatvan · **88**
 - [Line Planner](https://haszno.com/hu/allasok/kulso/599221) – Hatvan · **88**
@@ -735,11 +736,11 @@ Haszno Score: **70**/100
 
 ## JYSK (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – Zalaegerszeg · **82**
 - [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **65**
-- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **70**
+- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **65**
 
 ## Keri Pharma Hungary Kft. (1)
 
@@ -1120,6 +1121,12 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Veszprém · **78**
+
+## Petranyi Auto Kft. (1)
+
+Haszno Score: **77**/100
+
+- [Beszerzési és árazási specialista](https://haszno.com/hu/allasok/kulso/773091) – Budapest · **77** · 🆕
 
 ## Poliext Kft. (1)
 

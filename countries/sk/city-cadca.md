@@ -1,6 +1,6 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 13 companies · Haszno Score 73/100
+16 open jobs · 14 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **61**/100
 
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/546512) – Čadca · **61**
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/545401) – Čadca · **61**
+
+## Margita Kubjatková- MARGITA (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skladníka/šoféra do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/772541) – Čadečka, Čadca · **71**
 
 ## MKP Trade, s.r.o. (1)
 

@@ -1,12 +1,23 @@
 # Poland – Lengyelország
 
-685 open jobs · 96 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
+694 open jobs · 96 companies · Haszno Score 75/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – RubyPlay – Poland · **73** · 🆕
+- [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Specjalistka/Specjalista ds. kultury i rozwoju przywództwa](https://haszno.com/hu/allasok/kulso/772343) – PKO Bank Polski – Polonia · **86** · 🆕
+- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/772344) – PKO Bank Polski – Polonia · **86** · 🆕
+- [Dyrektorka/Dyrektor ds. rozwoju kontrolingu bankowości…](https://haszno.com/hu/allasok/kulso/772345) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Starsza specjalistka/Starszy specjalista ds. weryfikacji i…](https://haszno.com/hu/allasok/kulso/772346) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Starsza specjalistka/Starszy specjalista ds. weryfikacji…](https://haszno.com/hu/allasok/kulso/772347) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/772348) – PKO Bank Polski – Polonia · **86** · 🆕
+- [Ekspertka/Ekspert ds. analiz systemowych](https://haszno.com/hu/allasok/kulso/772349) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Doradczyni/Doradca ds. klientów strategicznych](https://haszno.com/hu/allasok/kulso/772351) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Stażystka/Stażysta - platformy bankowości elektronicznej](https://haszno.com/hu/allasok/kulso/772352) – PKO Bank Polski – Polonia · **88** · 🆕
+- [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Manager, Business Development - Poland](https://haszno.com/hu/allasok/kulso/770416) – Banyan Software – Poland · remote · **78** · 🆕
 - [Enterprise Account Executive, CEE](https://haszno.com/hu/allasok/kulso/770418) – Horizon3.ai – Poland · remote · **82** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Fusion Consulting – Poland · **77** · 🆕
@@ -844,11 +855,21 @@ Haszno Score: **75**/100
 
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **75**
 
-## PKO Bank Polski (73)
+## PKO Bank Polski (82)
 
 Haszno Score: **82**/100
 
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/687818) – Polonia · **86**
+- [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – Polonia · **84** · 🆕
+- [Stażystka/Stażysta - platformy bankowości elektronicznej](https://haszno.com/hu/allasok/kulso/772352) – Polonia · **88** · 🆕
+- [Doradczyni/Doradca ds. klientów strategicznych](https://haszno.com/hu/allasok/kulso/772351) – Polonia · **84** · 🆕
+- [Ekspertka/Ekspert ds. analiz systemowych](https://haszno.com/hu/allasok/kulso/772349) – Polonia · **84** · 🆕
+- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/772348) – Polonia · **86** · 🆕
+- [Starsza specjalistka/Starszy specjalista ds. weryfikacji…](https://haszno.com/hu/allasok/kulso/772347) – Polonia · **84** · 🆕
+- [Starsza specjalistka/Starszy specjalista ds. weryfikacji i…](https://haszno.com/hu/allasok/kulso/772346) – Polonia · **84** · 🆕
+- [Dyrektorka/Dyrektor ds. rozwoju kontrolingu bankowości…](https://haszno.com/hu/allasok/kulso/772345) – Polonia · **84** · 🆕
+- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/772344) – Polonia · **86** · 🆕
+- [Specjalistka/Specjalista ds. kultury i rozwoju przywództwa](https://haszno.com/hu/allasok/kulso/772343) – Polonia · **86** · 🆕
+- [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – Polonia · **84** · 🆕
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – Polonia · **86**
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683093) – Polonia · **86**
 - [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683092) – Polonia · **86**
@@ -914,7 +935,6 @@ Haszno Score: **82**/100
 - [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548915) – Polonia · **82**
 - [Ekspertka/Ekspert ds. rozwoju produktu](https://haszno.com/hu/allasok/kulso/548708) – Polonia · **84**
 - [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/545283) – Polonia · **84**
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/545281) – Polonia · **84**
 - [Specjalistka/Specjalista ds. projektowania i wdrożeń…](https://haszno.com/hu/allasok/kulso/544993) – Polonia · **82**
 - [Programistka/ Programista Fullstack](https://haszno.com/hu/allasok/kulso/544992) – Polonia · **84**
 - [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/544989) – Polonia · **84**

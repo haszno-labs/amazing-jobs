@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-129 open jobs · 83 companies · Haszno Score 73/100
+130 open jobs · 84 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,9 +161,9 @@ Haszno Score: **60**/100
 
 ## Grand Hotel Bachledka\*\*\*\*Strachan (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Masér/masérka v Grand Hotel \*\*\*\* Bachledka Strachan a Penzión Strachan](https://haszno.com/hu/allasok/kulso/595279) – Ždiar-Bachledova dolina · **62**
+- [Masér/masérka v Grand Hotel \*\*\*\* Bachledka Strachan a Penzión Strachan](https://haszno.com/hu/allasok/kulso/595279) – Ždiar-Bachledova dolina · **64**
 
 ## Grand Hotel Kempinski High Tatras (3)
 
@@ -276,6 +276,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **77**
+
+## Kono group s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Čašník/čka Barman/ka Barista/tka s praxou - Vinyl caffe &amp; bistro / Kult caffe &amp; bistro](https://haszno.com/hu/allasok/kulso/772548) – Prešov · **76**
 
 ## Kváskovo s. r. o. (1)
 

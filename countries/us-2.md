@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
-
-## Edwards Lifesciences (1)
-
-Haszno Score: **65**/100
-
-- [Senior Specialist, Clinical Imaging, TMTT](https://haszno.com/hu/allasok/kulso/622377) – United States · **65**
 
 ## Eftsure (4)
 
@@ -6401,9 +6395,9 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Channel Sales Engineer II](https://haszno.com/hu/allasok/kulso/756632) – United States · remote · **80** · 🆕
-- [Contracts Administrator](https://haszno.com/hu/allasok/kulso/756627) – United States · remote · **82** · 🆕
-- [Corporate Recruiter, Fixed-term Contract](https://haszno.com/hu/allasok/kulso/756625) – United States · remote · **82** · 🆕
+- [Channel Sales Engineer II](https://haszno.com/hu/allasok/kulso/756632) – United States · remote · **80**
+- [Contracts Administrator](https://haszno.com/hu/allasok/kulso/756627) – United States · remote · **82**
+- [Corporate Recruiter, Fixed-term Contract](https://haszno.com/hu/allasok/kulso/756625) – United States · remote · **82**
 - [Account Executive II, Mid-Market](https://haszno.com/hu/allasok/kulso/661472) – United States · remote · **82**
 - [Channel Account Manager I, Service Providers](https://haszno.com/hu/allasok/kulso/661467) – United States · remote · **82**
 - [Principal Product Marketing Manager - Managed EDR](https://haszno.com/hu/allasok/kulso/520848) – United States · remote · **73**
@@ -7894,7 +7888,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Principal - Jeffco Virtual Academy](https://haszno.com/hu/allasok/kulso/757776) – United States · **70** · 🆕
+- [Principal - Jeffco Virtual Academy](https://haszno.com/hu/allasok/kulso/757776) – United States · **70**
 
 ## Jeffery D Birch (1)
 
@@ -8170,7 +8164,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [SVP, Variable Technical Projects– Data Centers](https://haszno.com/hu/allasok/kulso/757772) – United States · **73** · 🆕
+- [SVP, Variable Technical Projects– Data Centers](https://haszno.com/hu/allasok/kulso/757772) – United States · **73**
 
 ## JLR Farms Inc. (1)
 
@@ -12268,3 +12262,15 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699251) – Mount Vernon, WA · **73**
+
+## March Farms LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farmworker Laborer crop](https://haszno.com/hu/allasok/kulso/699011) – Bethlehem, CT · **77**
+
+## MARCUM FARMS LLC (1)
+
+Haszno Score: **79**/100
+
+- [Range livestock](https://haszno.com/hu/allasok/kulso/700611) – Alva, OK · **79**

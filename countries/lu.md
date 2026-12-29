@@ -1,11 +1,12 @@
 # Luxembourg – Luxemburg
 
-166 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+167 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Cactus – Luxemburg · **72** · 🆕
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 
 ## Amazon (22)
@@ -64,10 +65,11 @@ Haszno Score: **81**/100
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **82**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
 
-## Cactus (9)
+## Cactus (10)
 
 Haszno Score: **71**/100
 
+- [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72** · 🆕
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **69**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **71**

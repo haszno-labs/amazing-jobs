@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-78 open jobs · 39 companies · Haszno Score 73/100
+79 open jobs · 40 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,6 +89,12 @@ Haszno Score: **77**/100
 
 - [Strojný/a mechanik/čka](https://haszno.com/hu/allasok/kulso/591700) – Dubnica nad Váhom · **77**
 - [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **77**
+
+## ElliEcon, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Samostatný účtovník/účtovníčka v účtovnej kancelárii](https://haszno.com/hu/allasok/kulso/772316) – J. Kalinčiaka 481/9, Dubnica nad Váhom · **77**
 
 ## EVPÚ a.s. (1)
 

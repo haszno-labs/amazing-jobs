@@ -1,8 +1,12 @@
 # Topoľčany · Slovakia – Szlovákia
 
-56 open jobs · 30 companies · Haszno Score 74/100
+56 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/772016) – ČSOB Finančná skupina – Topoľčany · **76** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -51,7 +55,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – Topoľčany · **76**
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/772016) – Topoľčany · **76** · 🆕
 
 ## Diamo SK s.r.o. (1)
 

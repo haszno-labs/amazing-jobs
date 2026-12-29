@@ -1,8 +1,12 @@
 # Lozorno · Slovakia – Szlovákia
 
-29 open jobs · 17 companies · Haszno Score 73/100
+30 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hľadá sa skúsený vodič/čka VZV do jednozmennej prevádzky s voľnými víkendami!](https://haszno.com/hu/allasok/kulso/772304) – EF Logistic Services s.r.o. – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **84** · 🆕
 
 ## Confidential Company (1)
 
@@ -17,13 +21,14 @@ Haszno Score: **67**/100
 - [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **65**
 - [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
 
-## EF Logistic Services s.r.o. (3)
+## EF Logistic Services s.r.o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
-- [Picker/ka v sklade - práca len na nočné zmeny!](https://haszno.com/hu/allasok/kulso/594981) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **68**
-- [Junior disponent/ka logistiky. Staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/587903) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **68**
-- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
+- [Hľadá sa skúsený vodič/čka VZV do jednozmennej prevádzky s voľnými víkendami!](https://haszno.com/hu/allasok/kulso/772304) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **84** · 🆕
+- [Picker/ka v sklade - práca len na nočné zmeny!](https://haszno.com/hu/allasok/kulso/594981) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **75**
+- [Junior disponent/ka logistiky. Staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/587903) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **70**
+- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **79**
 
 ## ELEKTRO - HARAMIA s.r.o. (1)
 

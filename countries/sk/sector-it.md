@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-534 open jobs · 244 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+536 open jobs · 245 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Fullstack Developer (M/Ž) (Angular / Java / Spring / Tomcat / AWS)](https://haszno.com/hu/allasok/kulso/772029) – Tatra banka, a.s. – Bratislava · **86** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 
 ## 91 s.r.o. (1)
@@ -1460,6 +1461,12 @@ Haszno Score: **66**/100
 
 - [IT Administrátor(ka) / Kompletná správa IT v menšej firme](https://haszno.com/hu/allasok/kulso/595241) – Stará Vajnorská 11, Nové Mesto, Bratislava · **66**
 
+## SpravNET s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Montážny technik IT](https://haszno.com/hu/allasok/kulso/772312) – Banskobystrický kraj · **71**
+
 ## ST. NICOLAUS Group a.s. (2)
 
 Haszno Score: **81**/100
@@ -1528,10 +1535,11 @@ Haszno Score: **83**/100
 - [Java Engineering Team Lead (Bratislava, German B2)](https://haszno.com/hu/allasok/kulso/576629) – Bratislava · **85**
 - [SCCM / Intune Administrator (Windows Client)](https://haszno.com/hu/allasok/kulso/567301) – Bratislava · **85**
 
-## Tatra banka, a.s. (7)
+## Tatra banka, a.s. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Fullstack Developer (M/Ž) (Angular / Java / Spring / Tomcat / AWS)](https://haszno.com/hu/allasok/kulso/772029) – Bratislava · **86** · 🆕
 - [Senior Backend Developer (M/Ž) (Java / Quarkus / JBoss / AWS)](https://haszno.com/hu/allasok/kulso/594754) – Bratislava · **77**
 - [Scrum Master (M/Ž) s focusom na Delivery](https://haszno.com/hu/allasok/kulso/585645) – Bratislava · **79**
 - [Fullstack Developer (M/Ž) (Angular + Java)](https://haszno.com/hu/allasok/kulso/575445) – Bratislava · **79**
@@ -1665,9 +1673,9 @@ Haszno Score: **81**/100
 
 ## VIPO a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [IT špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/756901) – Partizánske · **72**
+- [IT špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/756901) – Partizánske · **74**
 
 ## Virtual Reality Media, a.s. (2)
 

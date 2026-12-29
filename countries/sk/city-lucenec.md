@@ -1,8 +1,12 @@
 # Lučenec · Slovakia – Szlovákia
 
-30 open jobs · 28 companies · Haszno Score 71/100
+30 open jobs · 28 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/772021) – ČSOB Finančná skupina – Lučenec · **76** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -49,9 +53,9 @@ Haszno Score: **73**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/546915) – Lučenec · **74**
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/772021) – Lučenec · **76** · 🆕
 
 ## H &amp; M Hennes &amp; Mauritz SK s.r.o. (1)
 

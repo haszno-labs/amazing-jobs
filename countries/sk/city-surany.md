@@ -1,6 +1,6 @@
 # Šurany · Slovakia – Szlovákia
 
-24 open jobs · 12 companies · Haszno Score 76/100
+25 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,6 +61,12 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Electrical Engineer - Power Equipment](https://haszno.com/hu/allasok/kulso/596079) – Šurany · **72**
+
+## Mestská lekáreň Šurany,s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/772502) – Mestská lekáreň Šurany, Slovenského národného povstania, Šurany · **77**
 
 ## NEXPLUS SK s.r.o. (1)
 

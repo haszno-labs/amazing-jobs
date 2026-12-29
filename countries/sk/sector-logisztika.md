@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-144 open jobs · 105 companies · Haszno Score 75/100
+147 open jobs · 106 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,10 +29,11 @@ Haszno Score: **74**/100
 
 - [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **74**
 
-## Arthur Hunt s.r.o. (1)
+## Arthur Hunt s.r.o. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **89**/100
 
+- [Logistics Manager](https://haszno.com/hu/allasok/kulso/772497) – Košice Region · **90**
 - [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Bratislava Region · **88**
 
 ## ARVAL SLOVAKIA, s.r.o. (1)
@@ -90,6 +91,13 @@ Haszno Score: **76**/100
 Haszno Score: **79**/100
 
 - [Logistic Teamleader - Máte logistiku v krvi? Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/582291) – Drevárska 23/1649, Pezinok · **79**
+
+## Covestro (Slovakia) Services s. r. o. (2)
+
+Haszno Score: **66**/100
+
+- [Buyer](https://haszno.com/hu/allasok/kulso/772381) – Bratislava · **66**
+- [Procurement Intern (student part-time)](https://haszno.com/hu/allasok/kulso/772322) – Bratislava · **66**
 
 ## ČSAD Uherské Hradiště a.s. (1)
 

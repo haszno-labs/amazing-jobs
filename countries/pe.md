@@ -1,10 +1,10 @@
 # Peru
 
-72 open jobs · 20 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+72 open jobs · 20 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesor de Call Center / Trabajo remoto desde casa / Gana hasta S/1800 + / Todo V](https://haszno.com/hu/allasok/kulso/771645) – GEA Internacional – Peru · **75** · 🆕
@@ -20,7 +20,6 @@
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – MDY – Peru · **75** · 🆕
 - [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – MDY – Peru · **75** · 🆕
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Atento – Peru · **75** · 🆕
-- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -116,7 +115,7 @@ Haszno Score: **75**/100
 - [Trabajo desde Casa / A.T.C](https://haszno.com/hu/allasok/kulso/771750) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/771728) – Peru · **75** · 🆕
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – Peru · **75** · 🆕
-- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – Peru · **75** · 🆕
+- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – Peru · **75**
 - [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – Peru · **75** · 🆕
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – Peru · **75** · 🆕
 - [Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/742929) – Peru · **75**

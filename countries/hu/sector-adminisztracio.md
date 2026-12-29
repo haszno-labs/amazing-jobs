@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-334 open jobs · 242 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+334 open jobs · 242 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
@@ -12,7 +12,6 @@
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/760828) – Safran és Társa Kft. – Kiskunlachaza · **78** · 🆕
 - [Munkaügyi igazgató](https://haszno.com/hu/allasok/kulso/760913) – Okk Zrt. – Budapest · **78** · 🆕
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **85** · 🆕
-- [Jogi referens](https://haszno.com/hu/allasok/kulso/760947) – Nemzeti Kulturalis Tamogataskezelo – Budapest · **75** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -1057,7 +1056,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **74**/100
 
-- [Jogi referens](https://haszno.com/hu/allasok/kulso/760947) – Budapest · **75** · 🆕
+- [Jogi referens](https://haszno.com/hu/allasok/kulso/760947) – Budapest · **75**
 - [Jogi referens](https://haszno.com/hu/allasok/kulso/710040) – Budapest · **77**
 - [Fejezeti gazdálkodási referens](https://haszno.com/hu/allasok/kulso/358128) – Budapest · **70**
 

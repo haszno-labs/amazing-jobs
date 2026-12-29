@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-112 open jobs · 88 companies · Haszno Score 74/100
+114 open jobs · 89 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -272,6 +272,12 @@ Haszno Score: **78**/100
 
 - [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
 
+## KRAJSPOL SK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektrotechnik, elektronik - montážny a servisný technik](https://haszno.com/hu/allasok/kulso/772559) – Žilina · **77**
+
 ## LiftTechnik s.r.o. (1)
 
 Haszno Score: **65**/100
@@ -536,10 +542,11 @@ Haszno Score: **72**/100
 
 - [IT Process Architect ITIL - Remote, možnosť TPP/kontrakt](https://haszno.com/hu/allasok/kulso/595329) – Slovakia · remote · **72**
 
-## VEDOS, s.r.o. (3)
+## VEDOS, s.r.o. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Vedúci/ca betonárne Košice](https://haszno.com/hu/allasok/kulso/772393) – Košice · **86**
 - [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **81**
 - [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **84**
 - [Vodič/Vodička - strojník/strojníčka betón pumpa 47-56](https://haszno.com/hu/allasok/kulso/553889) – Prešovský kraj, Košický kraj · **84**

@@ -13,9 +13,9 @@
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **86**
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **81**
 
 ## Agroinform Media Kft. (1)
 

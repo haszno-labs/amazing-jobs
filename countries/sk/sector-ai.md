@@ -1,8 +1,12 @@
 # AI – MI · Slovakia – Szlovákia
 
-59 open jobs · 39 companies · Haszno Score 73/100
+60 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – HP24 s. r. o. – Slovakia · **63** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -116,6 +120,12 @@ Haszno Score: **66**/100
 Haszno Score: **83**/100
 
 - [ML Ops / AI Platform Engineer (Custom product development)](https://haszno.com/hu/allasok/kulso/582143) – Remote work · **83**
+
+## HP24 s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – Slovakia · **63** · 🆕
 
 ## ING Hubs Slovakia (1)
 

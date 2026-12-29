@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-276 open jobs · 149 companies · Haszno Score 74/100
+278 open jobs · 150 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -683,6 +683,13 @@ Haszno Score: **66**/100
 
 - [Kuchař/ka minutkových jídel a pizzy](https://haszno.com/hu/allasok/kulso/564415) – Trnava · **66**
 - [Servírka, číšník](https://haszno.com/hu/allasok/kulso/564414) – Trnava · **66**
+
+## PLANEO (2)
+
+Haszno Score: **78**/100
+
+- [Predajca/ predajkyňa elektrospotrebičov v PLANEO Trnava - nástupný bonus 400€](https://haszno.com/hu/allasok/kulso/772437) – PLANEO Elektro, Nová, Trnava · **78**
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Trnava - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772436) – Trnava · **78**
 
 ## Poliklinika Púpava, s. r. o. (1)
 

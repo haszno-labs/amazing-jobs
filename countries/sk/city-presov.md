@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-189 open jobs · 113 companies · Haszno Score 73/100
+191 open jobs · 113 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -311,11 +311,12 @@ Haszno Score: **74**/100
 
 - [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **74**
 
-## Kono group s. r. o. (1)
+## Kono group s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **74**/100
 
-- [Samostatný BRUNCH &amp; BISTRO kuchár/kuchárka - Vinyl caffe/Kult bistro](https://haszno.com/hu/allasok/kulso/574686) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **68**
+- [Čašník/čka Barman/ka Barista/tka s praxou - Vinyl caffe &amp; bistro / Kult caffe &amp; bistro](https://haszno.com/hu/allasok/kulso/772548) – Prešov · **76**
+- [Samostatný BRUNCH &amp; BISTRO kuchár/kuchárka - Vinyl caffe/Kult bistro](https://haszno.com/hu/allasok/kulso/574686) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **71**
 
 ## KRONOSPAN, s.r.o. (1)
 
@@ -484,12 +485,13 @@ Haszno Score: **64**/100
 
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574585) – Prešov · **64**
 
-## Občianske združenie Barlička (2)
+## Občianske združenie Barlička (3)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
-- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **63**
-- [Zdravotnícky asistent, praktická sestra - koordinátor](https://haszno.com/hu/allasok/kulso/581867) – Matice slovenskej 13, Prešov · **62**
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **74**
+- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **67**
+- [Zdravotnícky asistent, praktická sestra - koordinátor](https://haszno.com/hu/allasok/kulso/581867) – Matice slovenskej 13, Prešov · **66**
 
 ## OZEX s.r.o. Prešov (1)
 

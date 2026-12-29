@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-73 open jobs · 58 companies · Haszno Score 72/100
+75 open jobs · 60 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,6 +42,12 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **65**
+
+## BysReal, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Technik montáže klimatizácií a tepelných čerpadiel – Práca, ktorá vás posunie vpred! Pridajte sa k nám a získať nové skúsenosti.](https://haszno.com/hu/allasok/kulso/772556) – Robotnícka, Martin · **71**
 
 ## Café Strojár, s.r.o. (1)
 
@@ -136,6 +142,12 @@ Haszno Score: **74**/100
 Haszno Score: **62**/100
 
 - [Účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/756894) – Martin · **62**
+
+## IT - svet mladých, o.z. (1)
+
+Haszno Score: **78**/100
+
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/772546) – Martin · **78**
 
 ## J.M.MARTIN, spol. s r.o. (1)
 

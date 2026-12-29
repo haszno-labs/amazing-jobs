@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-282 open jobs · 174 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+282 open jobs · 174 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Technikus gépbeállító](https://haszno.com/hu/allasok/kulso/769667) – Pro Form Kft. – Ecser · **78** · 🆕
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Trenkwalder – Hungary · **69** · 🆕
@@ -14,8 +14,6 @@
 - [Fémipari Betanított Munkatárs](https://haszno.com/hu/allasok/kulso/760989) – Hefal Kft. – Budapest · **78** · 🆕
 - [Gépmester (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760992) – Schott Hungary Kft. – Lukacshaza · **88** · 🆕
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
-- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Warema Sun Shading Systems Hungary Korlátolt Felelősségű Társaság – Pécs · **78** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -308,7 +306,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **90**/100
 
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90** · 🆕
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90**
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **85**
@@ -1154,7 +1152,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **78** · 🆕
+- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **78**
 
 ## wherewework Jobs (2)
 

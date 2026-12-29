@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 71 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,6 +28,12 @@ Haszno Score: **77**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **77**
 
+## ALDI International IT Services (Hungary) (1)
+
+Haszno Score: **71**/100
+
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/773087) – Debrecen · **71**
+
 ## Atotal Insurtech Kft. (1)
 
 Haszno Score: **73**/100
@@ -48,9 +54,9 @@ Haszno Score: **75**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **73**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
 
 ## Bds Sport Hu Kft. (1)
 

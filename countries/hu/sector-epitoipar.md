@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 198 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+291 open jobs · 199 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
@@ -981,6 +982,12 @@ Haszno Score: **76**/100
 Haszno Score: **88**/100
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Budapest FC · **88**
+
+## Rolling Wireless (1)
+
+Haszno Score: **72**/100
+
+- [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Budapest · **72** · 🆕
 
 ## Rossmann Magyarország Kft. (1)
 

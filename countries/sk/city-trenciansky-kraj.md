@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-93 open jobs · 50 companies · Haszno Score 73/100
+95 open jobs · 51 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,6 +28,12 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Project Manager - Automotive](https://haszno.com/hu/allasok/kulso/576726) – Trenčiansky kraj · **79**
+
+## Atlas Copco s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Junior Servisný/á Technik/čka kompresorov s §21\_Trenčín](https://haszno.com/hu/allasok/kulso/772035) – Trenčiansky kraj · **74**
 
 ## AZ OKNÁ s.r.o. (1)
 
@@ -270,9 +276,9 @@ Haszno Score: **65**/100
 
 ## Special Service International SK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **77**
+- [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **79**
 
 ## ST. NICOLAUS Group a.s. (1)
 
@@ -304,11 +310,12 @@ Haszno Score: **70**/100
 
 - [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **70**
 
-## TOPA STAV s. r. o. (1)
+## TOPA STAV s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Stavbyvedúci - pozemné stavby (m/ž)](https://haszno.com/hu/allasok/kulso/609120) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **72**
+- [Správca budov a nehnuteľností (m/ž)](https://haszno.com/hu/allasok/kulso/772400) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **76**
+- [Stavbyvedúci - pozemné stavby (m/ž)](https://haszno.com/hu/allasok/kulso/609120) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **74**
 
 ## TSR Slovakia, s.r.o. (1)
 

@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-484 open jobs · 249 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+494 open jobs · 251 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Predajca ( m/ž) v špecial. predajni Super zoo - BA Pod.Biskupice](https://haszno.com/hu/allasok/kulso/772026) – SUPER ZOO – Bratislava · **72** · 🆕
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - BA Slnečnice](https://haszno.com/hu/allasok/kulso/772025) – SUPER ZOO – Bratislava · **72** · 🆕
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
 - [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – NATEK – Kosice · remote · **78** · 🆕
 
@@ -42,6 +44,12 @@ Haszno Score: **69**/100
 Haszno Score: **60**/100
 
 - [Cestujúca vedúca / Cestujúci vedúci predajní ADAM](https://haszno.com/hu/allasok/kulso/592705) – Slovakia · **60**
+
+## Aduco, s. r. o. (1)
+
+Haszno Score: **78**/100
+
+- [Sales &amp; Pricing Finance Controller\_experienced (M/W)](https://haszno.com/hu/allasok/kulso/772308) – Prešovský kraj · **78**
 
 ## AGEM COMPUTERS, spol. s r.o. (1)
 
@@ -111,10 +119,11 @@ Haszno Score: **66**/100
 
 - [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **66**
 
-## Arthur Hunt s.r.o. (1)
+## Arthur Hunt s.r.o. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
+- [General Manager (with strong focus on sales and new business development)](https://haszno.com/hu/allasok/kulso/772492) – Trnava Region · **86**
 - [Sales Manager - Construction/Mechanical Engineering](https://haszno.com/hu/allasok/kulso/608878) – Žilina Region · **88**
 
 ## ASSA ABLOY Entrance Systems, spol. s r. o. (1)
@@ -454,9 +463,9 @@ Haszno Score: **73**/100
 
 ## EF Logistic Services s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
+- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **79**
 
 ## EKVIA s.r.o. (1)
 
@@ -995,14 +1004,15 @@ Haszno Score: **82**/100
 
 ## Mercurius Pro, o. c. p., a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
+- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/772549) – Krasovského 13, Petržalka · **78**
 
-## MERKURY SHOP s.r.o. (9)
+## MERKURY SHOP s.r.o. (10)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Upratovanie predajne na 20 hod. týždenne - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772500) – Spišská Nová Ves · **82**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market vo Prešove](https://haszno.com/hu/allasok/kulso/587921) – Prešov · **79**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Košiciach](https://haszno.com/hu/allasok/kulso/582018) – Košice · **79**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Devínskej Novej Vsi](https://haszno.com/hu/allasok/kulso/579349) – Bratislava · **79**
@@ -1113,10 +1123,11 @@ Haszno Score: **74**/100
 
 - [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **74**
 
-## NEW YORKER Slovakia, s.r.o. (3)
+## NEW YORKER Slovakia, s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Asistent/ka predaja - Trištvrte úväzok - NEW YORKER - Zvolen - Retail Park](https://haszno.com/hu/allasok/kulso/772385) – Zvolen · **82**
 - [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – Lučenec · **82**
 - [Vedúci/a predajne - NEW YORKER - Liptovský Mikuláš (Stop Shop)](https://haszno.com/hu/allasok/kulso/582483) – Liptovský Mikuláš · **76**
 - [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
@@ -1204,10 +1215,13 @@ Haszno Score: **79**/100
 
 - [Media Account Manager](https://haszno.com/hu/allasok/kulso/590355) – Pribinova 34, Bratislava · **79**
 
-## PLANEO (5)
+## PLANEO (8)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Zástupca/Zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Pezinok - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772440) – PLANEO, Šenkvická cesta, Pezinok · **78**
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Trnava - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772436) – Trnava · **78**
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Skalica - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/772388) – PLANEO, Karvašova, Skalica · **78**
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609123) – Zvolen · **74**
 - [Zástupca/zástupkyňa vedúceho predajne v PLANEO Bratislava Rača](https://haszno.com/hu/allasok/kulso/582215) – PLANEO Elektro, Púchovská, Rača · **66**
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566170) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **71**
@@ -1275,9 +1289,9 @@ Haszno Score: **75**/100
 
 ## RASPB, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Vedúci/manažér predajne vo vlastnej franšízovej predajni Potravín MALINA](https://haszno.com/hu/allasok/kulso/574533) – Bratislava · **82**
+- [Vedúci/manažér predajne vo vlastnej franšízovej predajni Potravín MALINA](https://haszno.com/hu/allasok/kulso/574533) – Bratislava · **84**
 
 ## RAVEN a. s. (1)
 
@@ -1445,13 +1459,15 @@ Haszno Score: **79**/100
 
 - [Senior Business Development Manager (Defence)](https://haszno.com/hu/allasok/kulso/576561) – Slovakia · remote · **79**
 
-## SUPER ZOO (3)
+## SUPER ZOO (5)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **70**
-- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **65**
-- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **68**
+- [Predajca ( m/ž) v špecial. predajni Super zoo - BA Pod.Biskupice](https://haszno.com/hu/allasok/kulso/772026) – Bratislava · **72** · 🆕
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - BA Slnečnice](https://haszno.com/hu/allasok/kulso/772025) – Bratislava · **72** · 🆕
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **72**
+- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **67**
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **70**
 
 ## SWAN, a.s. (1)
 
@@ -1684,6 +1700,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Bratislava · **75**
+
+## Vitachem Natural Solutions s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/772503) – Černyševského, Petržalka · **69**
 
 ## Volvo Car Slovakia s. r. o. (1)
 

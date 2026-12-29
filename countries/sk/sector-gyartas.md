@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-468 open jobs · 272 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+470 open jobs · 273 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/772027) – COOP Jednota – Bratislava · **66** · 🆕
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
@@ -219,10 +220,11 @@ Haszno Score: **78**/100
 
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **78**
 
-## COOP Jednota (1)
+## COOP Jednota (2)
 
-Haszno Score: **57**/100
+Haszno Score: **62**/100
 
+- [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/772027) – Bratislava · **66** · 🆕
 - [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/574775) – Bratislava · **57**
 
 ## Cortizo Slovakia, a.s. (1)
@@ -1004,6 +1006,12 @@ Haszno Score: **67**/100
 
 - [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **67**
 
+## MEDEKO CAST s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [CNC frézar/ka s praxou - nástupný bonus 700 € , hlavný pracovný pomer, bez znalosti programovania](https://haszno.com/hu/allasok/kulso/772432) – MEDEKO Cast sro, hall M4, Považská Bystrica-Považské Podhradie · **84**
+
 ## MEGGLE Slovakia s. r. o. (1)
 
 Haszno Score: **76**/100
@@ -1341,9 +1349,9 @@ Haszno Score: **74**/100
 
 ## RASPB, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Pekár/Pomocný Pekár v kváskovej pekárni OKOLO](https://haszno.com/hu/allasok/kulso/582387) – Mlynské nivy 10, Bratislava · **77**
+- [Pekár/Pomocný Pekár v kváskovej pekárni OKOLO](https://haszno.com/hu/allasok/kulso/582387) – Mlynské nivy 10, Bratislava · **79**
 
 ## RAVEN a. s. (2)
 

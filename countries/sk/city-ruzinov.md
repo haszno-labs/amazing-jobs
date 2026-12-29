@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-96 open jobs · 78 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+98 open jobs · 80 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -451,6 +451,12 @@ Haszno Score: **65**/100
 
 - [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **65**
 
+## UOUOROSE SK s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Asistent predaja](https://haszno.com/hu/allasok/kulso/772557) – AVION Shopping Park, Ivanská cesta, Ružinov · **71**
+
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 
 Haszno Score: **75**/100
@@ -474,6 +480,12 @@ Haszno Score: **81**/100
 Haszno Score: **60**/100
 
 - [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **60**
+
+## Wood Service Group, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Staň sa obchodníkom Wood Service! Čím viac predáš, tým viac zarobíš. Svoj zárobok máš vo vlastných rukách!](https://haszno.com/hu/allasok/kulso/772454) – Wood Service, Bratislava - OC Styla, Studená, Ružinov · **71**
 
 ## XXXLutz (1)
 

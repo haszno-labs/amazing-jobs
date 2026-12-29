@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-242 open jobs · 164 companies · Haszno Score 72/100
+245 open jobs · 166 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@ Haszno Score: **67**/100
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
-Haszno Score: **62**/100
+Haszno Score: **72**/100
 
-- [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/582166) – Komenského 1033/29, Levice · **62**
+- [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/772430) – Komenského 1033/29, Levice · **72**
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -162,6 +162,13 @@ Haszno Score: **71**/100
 Haszno Score: **59**/100
 
 - [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **59**
+
+## Centrum pre liečbu drogových závislostí Banská Bystrica (2)
+
+Haszno Score: **72**/100
+
+- [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/772325) – Banská Bystrica · **72**
+- [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/771887) – Banská Bystrica · **72**
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
@@ -334,6 +341,12 @@ Haszno Score: **71**/100
 Haszno Score: **79**/100
 
 - [Zdravotná sestra (Bc., Mgr., DiS.) – očné ambulancie DUOS \| Bratislava, Senec, Stupava](https://haszno.com/hu/allasok/kulso/574751) – Bratislavský kraj · **79**
+
+## DUTY-DENT, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Zubná sestra/zubný asistent](https://haszno.com/hu/allasok/kulso/772445) – Toryská, Košice · **69**
 
 ## EQUITA (1)
 
@@ -659,9 +672,9 @@ Haszno Score: **59**/100
 
 ## Občianske združenie Barlička (1)
 
-Haszno Score: **63**/100
+Haszno Score: **67**/100
 
-- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **63**
+- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **67**
 
 ## OK AMBULANCIA, a. s. (3)
 

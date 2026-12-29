@@ -1,6 +1,6 @@
 # Hlohovec · Slovakia – Szlovákia
 
-42 open jobs · 22 companies · Haszno Score 73/100
+44 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **86**/100
 Haszno Score: **81**/100
 
 - [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na západnom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/579014) – Hlohovec · **81**
+
+## Albatross s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Vnútorný predajca čerpacej stanice Shell Hlohovec](https://haszno.com/hu/allasok/kulso/772391) – Nitrianska, Hlohovec · **80**
 
 ## BAYERN CENTER HC, s.r.o. (1)
 
@@ -34,6 +40,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **73**
+
+## Čerpacie stanice OMV Slovensko (1)
+
+Haszno Score: **66**/100
+
+- [Obsluha ČS OMV Hlohovec](https://haszno.com/hu/allasok/kulso/772480) – Hlohovec · **66**
 
 ## EKOPLAST RA s.r.o. (1)
 

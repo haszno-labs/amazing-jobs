@@ -56,9 +56,9 @@ Haszno Score: **86**/100
 
 ## Deloitte (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **80**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **75**
 - [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **67**
 
 ## DEPT® (1)

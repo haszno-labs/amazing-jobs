@@ -1,8 +1,21 @@
 # Estonia – Észtország
 
-1,052 open jobs · 352 companies · Haszno Score 56/100
+1,064 open jobs · 352 companies · Haszno Score 56/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+
+- [Teenindaja - Põhja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772080) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Komplekteerija](https://haszno.com/hu/allasok/kulso/772079) – Sanitex OÜ – Estonia · **58** · 🆕
+- [Teenindaja - Tartu Rebase Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772078) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Tööandjate konsultant, Tallinna ja Harjumaa, 15.01.2027](https://haszno.com/hu/allasok/kulso/772077) – Eesti Töötukassa – Estonia · **56** · 🆕
+- [Teenindaja - Järveküla Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772076) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Letimeister Laagri Selveris](https://haszno.com/hu/allasok/kulso/772075) – Selver AS – Estonia · **66** · 🆕
+- [Teenindaja Peetri Selveris](https://haszno.com/hu/allasok/kulso/772074) – Selver AS – Estonia · **66** · 🆕
+- [Teenindaja Tallinna Selverites (Haabersti, Kristiine, Laagri, Mustamäe, Nõmme)](https://haszno.com/hu/allasok/kulso/772073) – Selver AS – Estonia · **66** · 🆕
+- [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772072) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [E-poe komplekteerija - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772071) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -467,12 +480,13 @@ Haszno Score: **53**/100
 - [Muuseumitöö multitalent](https://haszno.com/hu/allasok/kulso/590423) – Estonia · remote · **57**
 - [Muuseumiõpetaja](https://haszno.com/hu/allasok/kulso/590422) – Estonia · **49**
 
-## Eesti Töötukassa (2)
+## Eesti Töötukassa (3)
 
-Haszno Score: **52**/100
+Haszno Score: **55**/100
 
-- [Noorte nõustaja ja nõustaja, Tallinna ja Harjumaa, 31.12.2026](https://haszno.com/hu/allasok/kulso/591631) – Estonia · **52**
-- [Nõustaja, Narva büroo, detsember 2026](https://haszno.com/hu/allasok/kulso/590372) – Estonia · **52**
+- [Tööandjate konsultant, Tallinna ja Harjumaa, 15.01.2027](https://haszno.com/hu/allasok/kulso/772077) – Estonia · **56** · 🆕
+- [Noorte nõustaja ja nõustaja, Tallinna ja Harjumaa, 31.12.2026](https://haszno.com/hu/allasok/kulso/591631) – Estonia · **54**
+- [Nõustaja, Narva büroo, detsember 2026](https://haszno.com/hu/allasok/kulso/590372) – Estonia · **54**
 
 ## Elcogen AS (1)
 
@@ -1212,12 +1226,13 @@ Haszno Score: **60**/100
 - [Fixed Income Dealer](https://haszno.com/hu/allasok/kulso/590480) – Estonia · **60**
 - [ICT and Cyber Security Auditor](https://haszno.com/hu/allasok/kulso/590436) – Estonia · remote · **60**
 
-## M-Partner (2)
+## M-Partner (3)
 
-Haszno Score: **55**/100
+Haszno Score: **59**/100
 
-- [Watercom ehitusjuht](https://haszno.com/hu/allasok/kulso/592094) – Estonia · **49**
-- [Projekteerija](https://haszno.com/hu/allasok/kulso/591928) – Harku vald · remote · **60**
+- [Sindi Gümnaasiumi direktor](https://haszno.com/hu/allasok/kulso/772081) – Sindi · **64**
+- [Watercom ehitusjuht](https://haszno.com/hu/allasok/kulso/592094) – Estonia · **51**
+- [Projekteerija](https://haszno.com/hu/allasok/kulso/591928) – Harku vald · remote · **62**
 
 ## M2V Rakennus OY (1)
 
@@ -1729,67 +1744,72 @@ Haszno Score: **57**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **57**
 
-## Rimi Eesti Food AS (57)
+## Rimi Eesti Food AS (62)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753895) – Estonia · **72**
-- [Kokk-pitsameister - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753893) – Estonia · **72**
-- [Müügikorraldaja (tähtajaline leping) - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753890) – Estonia · **72**
-- [Operatiivteenindaja Tallinna ja Harjumaa Rimi kauplustes](https://haszno.com/hu/allasok/kulso/753887) – Estonia · **72**
-- [Teenindaja (värske osakond) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753885) – Estonia · **72**
-- [Teenindaja (tähtajaline leping) - Rakvere Rimi Mini](https://haszno.com/hu/allasok/kulso/633244) – Estonia · **72**
-- [Ekspresskuller (käsundusleping) - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633243) – Estonia · **72**
-- [Kokk-pagar - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633242) – Estonia · **72**
-- [Teenindaja - Postimaja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633235) – Estonia · **72**
-- [Teenindaja - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633234) – Estonia · **72**
-- [Ekspresskuller (käsundusleping) - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612628) – Estonia · **67**
-- [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612246) – Estonia · **67**
-- [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612242) – Estonia · **67**
-- [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612154) – Estonia · **67**
-- [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612150) – Estonia · remote · **67**
-- [Kaubapaigutaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612133) – Estonia · **62**
-- [Teenindaja (värske osakond) (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612057) – Estonia · **67**
-- [Kokk Rimi keskköögis / Повар в центральной кухне (договор подряда)](https://haszno.com/hu/allasok/kulso/612056) – Estonia · **67**
-- [Vahetuse vanem - Juhkentali Mini Rimi](https://haszno.com/hu/allasok/kulso/611863) – Estonia · **67**
-- [Teenindaja - Männiku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/611851) – Estonia · **67**
-- [Kaubapaigutaja Rimi operatiivmeeskonnas](https://haszno.com/hu/allasok/kulso/611250) – Estonia · **67**
-- [Pakendaja Rimi keskköögis / Упаковщик в центральной кухне (договор подряда)](https://haszno.com/hu/allasok/kulso/611249) – Estonia · **67**
-- [E-poe komplekteerija - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/611247) – Estonia · **67**
-- [Kokk-pitsameister (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/611036) – Estonia · **70**
-- [Teenindaja - Tähe Rimi Mini](https://haszno.com/hu/allasok/kulso/611031) – Estonia · **70**
-- [E-poe komplekteerija - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/593790) – Estonia · **67**
-- [Teenindaja - Juhkentali Rimi Mini](https://haszno.com/hu/allasok/kulso/593789) – Estonia · **67**
-- [Müügikorraldaja - Rapla Rimi Mini](https://haszno.com/hu/allasok/kulso/592428) – Estonia · **67**
-- [Teenindaja - Aardla Rimi Mini](https://haszno.com/hu/allasok/kulso/592427) – Estonia · **67**
-- [Kokk-pagar - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592354) – Estonia · **67**
-- [Teenindaja (osaline koormus) - Luige Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592318) – Estonia · **67**
-- [Teenindaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592314) – Estonia · **67**
-- [Teenindaja - Kaubahalli Rimi Supermarket (Aia 7, Tallinn)](https://haszno.com/hu/allasok/kulso/592313) – Estonia · **67**
-- [Teenindaja (osaline koormus) - Paide Rimi Mini](https://haszno.com/hu/allasok/kulso/592309) – Estonia · **67**
-- [Ekspresskuller (käsundusleping) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592308) – Estonia · **67**
-- [Teenindaja (värske osakond, tähtajaline leping) - Peterburi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592268) – Estonia · **67**
-- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592174) – Estonia · **62**
-- [Teenindaja (värske osakond) - Tartu Kesklinna Rimi Mini](https://haszno.com/hu/allasok/kulso/592170) – Estonia · **67**
-- [Teenindaja - Pärnu Martensi Rimi Mini](https://haszno.com/hu/allasok/kulso/592044) – Estonia · **67**
-- [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592042) – Estonia · **67**
-- [Teenindaja - Tornimäe Rimi Express](https://haszno.com/hu/allasok/kulso/592038) – Estonia · **67**
-- [Kaubapaigutaja - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591837) – Estonia · **70**
-- [Teenindaja - Türi Mini Rimi](https://haszno.com/hu/allasok/kulso/591836) – Estonia · **70**
-- [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **70**
-- [Juhataja asetäitja - Pääsküla Rimi Mini](https://haszno.com/hu/allasok/kulso/591621) – Estonia · **70**
-- [Teenindaja (osaline koormus) - Tuglase Rimi Mini](https://haszno.com/hu/allasok/kulso/591619) – Estonia · **70**
-- [Kaubapaigutaja - Pärnu Turu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591617) – Estonia · **65**
-- [Vahetuse vanem - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591616) – Estonia · **70**
-- [Teenindaja (värske osakond) - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591615) – Estonia · **70**
-- [Kaubapaigutaja - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591614) – Estonia · **70**
-- [Teenindaja - Saku Rimi Mini](https://haszno.com/hu/allasok/kulso/591585) – Estonia · **70**
-- [Kaubapaigutaja - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591584) – Estonia · **70**
-- [Vahetuse vanem (tähtajaline leping) - Kihelkonna Mini Rimi](https://haszno.com/hu/allasok/kulso/590342) – Estonia · **70**
-- [Lihameister Rimi kesköögis / Мясной мастер на центральной кухне Rimi](https://haszno.com/hu/allasok/kulso/590339) – Estonia · **70**
-- [Kaubaplaneerija - Rimi keskköök (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/590289) – Estonia · **70**
-- [E-poe kuller - Lõunakeskuse RImi Hüpermarket](https://haszno.com/hu/allasok/kulso/590288) – Estonia · **70**
-- [E-poe kuller (käsundusleping) - Auriga Rimi Supermarket](https://haszno.com/hu/allasok/kulso/590287) – Estonia · **70**
+- [Teenindaja - Põhja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772080) – Estonia · **74** · 🆕
+- [Teenindaja - Tartu Rebase Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772078) – Estonia · **74** · 🆕
+- [Teenindaja - Järveküla Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772076) – Estonia · **74** · 🆕
+- [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772072) – Estonia · **74** · 🆕
+- [E-poe komplekteerija - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/772071) – Estonia · **74** · 🆕
+- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753895) – Estonia · **74**
+- [Kokk-pitsameister - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753893) – Estonia · **74**
+- [Müügikorraldaja (tähtajaline leping) - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753890) – Estonia · **74**
+- [Operatiivteenindaja Tallinna ja Harjumaa Rimi kauplustes](https://haszno.com/hu/allasok/kulso/753887) – Estonia · **74**
+- [Teenindaja (värske osakond) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753885) – Estonia · **74**
+- [Teenindaja (tähtajaline leping) - Rakvere Rimi Mini](https://haszno.com/hu/allasok/kulso/633244) – Estonia · **74**
+- [Ekspresskuller (käsundusleping) - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633243) – Estonia · **74**
+- [Kokk-pagar - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633242) – Estonia · **74**
+- [Teenindaja - Postimaja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633235) – Estonia · **74**
+- [Teenindaja - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633234) – Estonia · **74**
+- [Ekspresskuller (käsundusleping) - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612628) – Estonia · **69**
+- [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612246) – Estonia · **69**
+- [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612242) – Estonia · **69**
+- [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612154) – Estonia · **69**
+- [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612150) – Estonia · remote · **69**
+- [Kaubapaigutaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612133) – Estonia · **64**
+- [Teenindaja (värske osakond) (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612057) – Estonia · **69**
+- [Kokk Rimi keskköögis / Повар в центральной кухне (договор подряда)](https://haszno.com/hu/allasok/kulso/612056) – Estonia · **69**
+- [Vahetuse vanem - Juhkentali Mini Rimi](https://haszno.com/hu/allasok/kulso/611863) – Estonia · **69**
+- [Teenindaja - Männiku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/611851) – Estonia · **69**
+- [Kaubapaigutaja Rimi operatiivmeeskonnas](https://haszno.com/hu/allasok/kulso/611250) – Estonia · **69**
+- [Pakendaja Rimi keskköögis / Упаковщик в центральной кухне (договор подряда)](https://haszno.com/hu/allasok/kulso/611249) – Estonia · **69**
+- [E-poe komplekteerija - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/611247) – Estonia · **69**
+- [Kokk-pitsameister (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/611036) – Estonia · **72**
+- [Teenindaja - Tähe Rimi Mini](https://haszno.com/hu/allasok/kulso/611031) – Estonia · **72**
+- [E-poe komplekteerija - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/593790) – Estonia · **69**
+- [Teenindaja - Juhkentali Rimi Mini](https://haszno.com/hu/allasok/kulso/593789) – Estonia · **69**
+- [Müügikorraldaja - Rapla Rimi Mini](https://haszno.com/hu/allasok/kulso/592428) – Estonia · **69**
+- [Teenindaja - Aardla Rimi Mini](https://haszno.com/hu/allasok/kulso/592427) – Estonia · **69**
+- [Kokk-pagar - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592354) – Estonia · **69**
+- [Teenindaja (osaline koormus) - Luige Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592318) – Estonia · **69**
+- [Teenindaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592314) – Estonia · **69**
+- [Teenindaja - Kaubahalli Rimi Supermarket (Aia 7, Tallinn)](https://haszno.com/hu/allasok/kulso/592313) – Estonia · **69**
+- [Teenindaja (osaline koormus) - Paide Rimi Mini](https://haszno.com/hu/allasok/kulso/592309) – Estonia · **69**
+- [Ekspresskuller (käsundusleping) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592308) – Estonia · **69**
+- [Teenindaja (värske osakond, tähtajaline leping) - Peterburi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592268) – Estonia · **69**
+- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592174) – Estonia · **64**
+- [Teenindaja (värske osakond) - Tartu Kesklinna Rimi Mini](https://haszno.com/hu/allasok/kulso/592170) – Estonia · **69**
+- [Teenindaja - Pärnu Martensi Rimi Mini](https://haszno.com/hu/allasok/kulso/592044) – Estonia · **69**
+- [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592042) – Estonia · **69**
+- [Teenindaja - Tornimäe Rimi Express](https://haszno.com/hu/allasok/kulso/592038) – Estonia · **69**
+- [Kaubapaigutaja - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591837) – Estonia · **72**
+- [Teenindaja - Türi Mini Rimi](https://haszno.com/hu/allasok/kulso/591836) – Estonia · **72**
+- [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **72**
+- [Juhataja asetäitja - Pääsküla Rimi Mini](https://haszno.com/hu/allasok/kulso/591621) – Estonia · **72**
+- [Teenindaja (osaline koormus) - Tuglase Rimi Mini](https://haszno.com/hu/allasok/kulso/591619) – Estonia · **72**
+- [Kaubapaigutaja - Pärnu Turu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591617) – Estonia · **67**
+- [Vahetuse vanem - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591616) – Estonia · **72**
+- [Teenindaja (värske osakond) - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591615) – Estonia · **72**
+- [Kaubapaigutaja - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591614) – Estonia · **72**
+- [Teenindaja - Saku Rimi Mini](https://haszno.com/hu/allasok/kulso/591585) – Estonia · **72**
+- [Kaubapaigutaja - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591584) – Estonia · **72**
+- [Vahetuse vanem (tähtajaline leping) - Kihelkonna Mini Rimi](https://haszno.com/hu/allasok/kulso/590342) – Estonia · **72**
+- [Lihameister Rimi kesköögis / Мясной мастер на центральной кухне Rimi](https://haszno.com/hu/allasok/kulso/590339) – Estonia · **72**
+- [Kaubaplaneerija - Rimi keskköök (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/590289) – Estonia · **72**
+- [E-poe kuller - Lõunakeskuse RImi Hüpermarket](https://haszno.com/hu/allasok/kulso/590288) – Estonia · **72**
+- [E-poe kuller (käsundusleping) - Auriga Rimi Supermarket](https://haszno.com/hu/allasok/kulso/590287) – Estonia · **72**
 
 ## Riverty (3)
 
@@ -1875,19 +1895,20 @@ Haszno Score: **54**/100
 
 - [Euronicsi turunduspraktikant](https://haszno.com/hu/allasok/kulso/592125) – Estonia · **54**
 
-## Sanitex OÜ (9)
+## Sanitex OÜ (10)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Laotehnik](https://haszno.com/hu/allasok/kulso/612323) – Estonia · **51**
-- [Kaubaväljastaja (jahe- ja sügavkülmaosakond)](https://haszno.com/hu/allasok/kulso/612321) – Estonia · **51**
-- [Tõstukijuhi](https://haszno.com/hu/allasok/kulso/612233) – Estonia · **51**
-- [Müügiedendaja (kaubapaigutaja)](https://haszno.com/hu/allasok/kulso/592524) – Estonia · **51**
-- [TAARA OSAKONNA TÖÖTAJA](https://haszno.com/hu/allasok/kulso/592454) – Estonia · **41**
-- [Komplekteerija](https://haszno.com/hu/allasok/kulso/592184) – Estonia · **51**
-- [Termoosakonna saalitöötaja Tartu PROMO Cash&amp;Carry kaupluses](https://haszno.com/hu/allasok/kulso/591988) – Estonia · **51**
-- [Pärnu PROMO Cash&amp;Carry kaupluse infoleti teenindaja](https://haszno.com/hu/allasok/kulso/591921) – Estonia · **54**
-- [Müügiedendaja (kaubapaigutaja)](https://haszno.com/hu/allasok/kulso/590479) – Estonia · **54**
+- [Komplekteerija](https://haszno.com/hu/allasok/kulso/772079) – Estonia · **58** · 🆕
+- [Laotehnik](https://haszno.com/hu/allasok/kulso/612323) – Estonia · **53**
+- [Kaubaväljastaja (jahe- ja sügavkülmaosakond)](https://haszno.com/hu/allasok/kulso/612321) – Estonia · **53**
+- [Tõstukijuhi](https://haszno.com/hu/allasok/kulso/612233) – Estonia · **53**
+- [Müügiedendaja (kaubapaigutaja)](https://haszno.com/hu/allasok/kulso/592524) – Estonia · **53**
+- [TAARA OSAKONNA TÖÖTAJA](https://haszno.com/hu/allasok/kulso/592454) – Estonia · **43**
+- [Komplekteerija](https://haszno.com/hu/allasok/kulso/592184) – Estonia · **53**
+- [Termoosakonna saalitöötaja Tartu PROMO Cash&amp;Carry kaupluses](https://haszno.com/hu/allasok/kulso/591988) – Estonia · **53**
+- [Pärnu PROMO Cash&amp;Carry kaupluse infoleti teenindaja](https://haszno.com/hu/allasok/kulso/591921) – Estonia · **56**
+- [Müügiedendaja (kaubapaigutaja)](https://haszno.com/hu/allasok/kulso/590479) – Estonia · **56**
 
 ## Saue Vallavalitsus (2)
 
@@ -1937,54 +1958,57 @@ Haszno Score: **53**/100
 - [Aktiivmüügi nõustaja \| SEB Life &amp; Pension, Tallinn](https://haszno.com/hu/allasok/kulso/591842) – Estonia · **54**
 - [Engineering Manager for IT Service Quality Management at Baltic IT Services \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/590273) – Estonia · **54**
 
-## Selver AS (44)
+## Selver AS (47)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [E-poe tellimuste komplekteerija Raadi Selveris](https://haszno.com/hu/allasok/kulso/633248) – Estonia · **64**
-- [Letiteenindaja Peetri Selveris](https://haszno.com/hu/allasok/kulso/633247) – Estonia · **64**
-- [Teenindaja-komplekteerija Keila Selveris](https://haszno.com/hu/allasok/kulso/633246) – Estonia · **64**
-- [Vahetuse vanem Ristiku Selver ABC-s](https://haszno.com/hu/allasok/kulso/633245) – Estonia · **64**
-- [Vahetuse vanem (tellija) Läänemere Selveris](https://haszno.com/hu/allasok/kulso/612251) – Estonia · **59**
-- [Puhastusteenindaja Kadaka Selveris](https://haszno.com/hu/allasok/kulso/612237) – Estonia · **59**
-- [Letimeister Kurna Selveris](https://haszno.com/hu/allasok/kulso/611859) – Estonia · **59**
-- [Vahetuse vanem Veskitammi Selver ABC-s](https://haszno.com/hu/allasok/kulso/611858) – Estonia · **59**
-- [Kaubakategooriajuht (kauba tellija) Torupilli Selveris](https://haszno.com/hu/allasok/kulso/611254) – Estonia · **59**
-- [Teenindusjuht Peetri Selveris](https://haszno.com/hu/allasok/kulso/611245) – Estonia · **59**
-- [Puhastusteenindaja Delice Solaris Köögis](https://haszno.com/hu/allasok/kulso/611214) – Estonia · **59**
-- [Vahetuse vanem (teenindus) Delice Solaris kaupluses](https://haszno.com/hu/allasok/kulso/611213) – Estonia · **59**
-- [Letiteenindaja Keila Selveris](https://haszno.com/hu/allasok/kulso/611204) – Estonia · **59**
-- [Letiteenindaja Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/611193) – Estonia · **59**
-- [Teenindaja Põhja-Tallinna Selverites](https://haszno.com/hu/allasok/kulso/611142) – Estonia · **59**
-- [Vahetuse vanem (tellija) Rannarootsi Selveris](https://haszno.com/hu/allasok/kulso/611120) – Estonia · **59**
-- [Kokk Delice Solaris Köögis](https://haszno.com/hu/allasok/kulso/611035) – Estonia · **62**
-- [Transporditööline Tartu Selverites](https://haszno.com/hu/allasok/kulso/610946) – Estonia · **62**
-- [Letimeister Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610942) – Estonia · **62**
-- [Puhastusteenindaja Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610941) – Estonia · **62**
-- [Teenindaja Pärnu Selverites](https://haszno.com/hu/allasok/kulso/610940) – Estonia · **62**
-- [Vahetuse vanem (tellija) Saku Selveris](https://haszno.com/hu/allasok/kulso/610939) – Estonia · **62**
-- [Kaubakategooriajuht (kauba tellija) Merimetsa Selveris](https://haszno.com/hu/allasok/kulso/605771) – Estonia · **62**
-- [Transporditööline Rocca al Mare Selveris](https://haszno.com/hu/allasok/kulso/605770) – Estonia · **62**
-- [Vahetuse vanem (tellija) Arsenali Selveris](https://haszno.com/hu/allasok/kulso/605769) – Estonia · **62**
-- [Teenindaja Saku Selveris](https://haszno.com/hu/allasok/kulso/592178) – Estonia · **59**
-- [Teenindaja Tallinna Selverites (Kesklinna piirkond)](https://haszno.com/hu/allasok/kulso/592177) – Estonia · **59**
-- [Teenindaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/592176) – Estonia · **59**
-- [Vahetuse vanem (teenindus) Vahi Selveris](https://haszno.com/hu/allasok/kulso/592175) – Estonia · **59**
-- [Letimeister Delice Viimsi kaupluses](https://haszno.com/hu/allasok/kulso/592172) – Estonia · **59**
-- [Vahetuse vanem Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/592171) – Estonia · **59**
-- [Puhastusteenindaja Tallinna Selverites](https://haszno.com/hu/allasok/kulso/592122) – Estonia · **59**
-- [Teenindaja-komplekteerija Tallinna Selverites](https://haszno.com/hu/allasok/kulso/592088) – Estonia · **59**
-- [Infoteenindaja Keila Selveris](https://haszno.com/hu/allasok/kulso/592081) – Estonia · **59**
-- [Kaubakategooriajuht (kauba tellija) T1 Selveris](https://haszno.com/hu/allasok/kulso/592037) – Estonia · **59**
-- [Pagar-küpsetaja Tallinna Selverites](https://haszno.com/hu/allasok/kulso/591935) – Estonia · **62**
-- [Transporditööline Valdeku Selver ABC kaupluses](https://haszno.com/hu/allasok/kulso/591890) – Estonia · **62**
-- [Puhastusteenindaja Pärnu Selverites](https://haszno.com/hu/allasok/kulso/591882) – Estonia · **62**
-- [E-poe tellimuste komplekteerija Kurna Selveris](https://haszno.com/hu/allasok/kulso/591789) – Estonia · **62**
-- [E-poe tellimuste komplekteerija T1 Selveris](https://haszno.com/hu/allasok/kulso/591788) – Estonia · **62**
-- [Pagar-küpsetaja Kurna Selveris](https://haszno.com/hu/allasok/kulso/591787) – Estonia · **62**
-- [Letimeister Kakumäe Selveris](https://haszno.com/hu/allasok/kulso/591570) – Estonia · **62**
-- [Pagar-küpsetaja Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/591569) – Estonia · **62**
-- [Teenindaja Pirita Selveris](https://haszno.com/hu/allasok/kulso/590489) – Estonia · **62**
+- [Letimeister Laagri Selveris](https://haszno.com/hu/allasok/kulso/772075) – Estonia · **66** · 🆕
+- [Teenindaja Peetri Selveris](https://haszno.com/hu/allasok/kulso/772074) – Estonia · **66** · 🆕
+- [Teenindaja Tallinna Selverites (Haabersti, Kristiine, Laagri, Mustamäe, Nõmme)](https://haszno.com/hu/allasok/kulso/772073) – Estonia · **66** · 🆕
+- [E-poe tellimuste komplekteerija Raadi Selveris](https://haszno.com/hu/allasok/kulso/633248) – Estonia · **66**
+- [Letiteenindaja Peetri Selveris](https://haszno.com/hu/allasok/kulso/633247) – Estonia · **66**
+- [Teenindaja-komplekteerija Keila Selveris](https://haszno.com/hu/allasok/kulso/633246) – Estonia · **66**
+- [Vahetuse vanem Ristiku Selver ABC-s](https://haszno.com/hu/allasok/kulso/633245) – Estonia · **66**
+- [Vahetuse vanem (tellija) Läänemere Selveris](https://haszno.com/hu/allasok/kulso/612251) – Estonia · **61**
+- [Puhastusteenindaja Kadaka Selveris](https://haszno.com/hu/allasok/kulso/612237) – Estonia · **61**
+- [Letimeister Kurna Selveris](https://haszno.com/hu/allasok/kulso/611859) – Estonia · **61**
+- [Vahetuse vanem Veskitammi Selver ABC-s](https://haszno.com/hu/allasok/kulso/611858) – Estonia · **61**
+- [Kaubakategooriajuht (kauba tellija) Torupilli Selveris](https://haszno.com/hu/allasok/kulso/611254) – Estonia · **61**
+- [Teenindusjuht Peetri Selveris](https://haszno.com/hu/allasok/kulso/611245) – Estonia · **61**
+- [Puhastusteenindaja Delice Solaris Köögis](https://haszno.com/hu/allasok/kulso/611214) – Estonia · **61**
+- [Vahetuse vanem (teenindus) Delice Solaris kaupluses](https://haszno.com/hu/allasok/kulso/611213) – Estonia · **61**
+- [Letiteenindaja Keila Selveris](https://haszno.com/hu/allasok/kulso/611204) – Estonia · **61**
+- [Letiteenindaja Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/611193) – Estonia · **61**
+- [Teenindaja Põhja-Tallinna Selverites](https://haszno.com/hu/allasok/kulso/611142) – Estonia · **61**
+- [Vahetuse vanem (tellija) Rannarootsi Selveris](https://haszno.com/hu/allasok/kulso/611120) – Estonia · **61**
+- [Kokk Delice Solaris Köögis](https://haszno.com/hu/allasok/kulso/611035) – Estonia · **64**
+- [Transporditööline Tartu Selverites](https://haszno.com/hu/allasok/kulso/610946) – Estonia · **64**
+- [Letimeister Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610942) – Estonia · **64**
+- [Puhastusteenindaja Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610941) – Estonia · **64**
+- [Teenindaja Pärnu Selverites](https://haszno.com/hu/allasok/kulso/610940) – Estonia · **64**
+- [Vahetuse vanem (tellija) Saku Selveris](https://haszno.com/hu/allasok/kulso/610939) – Estonia · **64**
+- [Kaubakategooriajuht (kauba tellija) Merimetsa Selveris](https://haszno.com/hu/allasok/kulso/605771) – Estonia · **64**
+- [Transporditööline Rocca al Mare Selveris](https://haszno.com/hu/allasok/kulso/605770) – Estonia · **64**
+- [Vahetuse vanem (tellija) Arsenali Selveris](https://haszno.com/hu/allasok/kulso/605769) – Estonia · **64**
+- [Teenindaja Saku Selveris](https://haszno.com/hu/allasok/kulso/592178) – Estonia · **61**
+- [Teenindaja Tallinna Selverites (Kesklinna piirkond)](https://haszno.com/hu/allasok/kulso/592177) – Estonia · **61**
+- [Teenindaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/592176) – Estonia · **61**
+- [Vahetuse vanem (teenindus) Vahi Selveris](https://haszno.com/hu/allasok/kulso/592175) – Estonia · **61**
+- [Letimeister Delice Viimsi kaupluses](https://haszno.com/hu/allasok/kulso/592172) – Estonia · **61**
+- [Vahetuse vanem Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/592171) – Estonia · **61**
+- [Puhastusteenindaja Tallinna Selverites](https://haszno.com/hu/allasok/kulso/592122) – Estonia · **61**
+- [Teenindaja-komplekteerija Tallinna Selverites](https://haszno.com/hu/allasok/kulso/592088) – Estonia · **61**
+- [Infoteenindaja Keila Selveris](https://haszno.com/hu/allasok/kulso/592081) – Estonia · **61**
+- [Kaubakategooriajuht (kauba tellija) T1 Selveris](https://haszno.com/hu/allasok/kulso/592037) – Estonia · **61**
+- [Pagar-küpsetaja Tallinna Selverites](https://haszno.com/hu/allasok/kulso/591935) – Estonia · **64**
+- [Transporditööline Valdeku Selver ABC kaupluses](https://haszno.com/hu/allasok/kulso/591890) – Estonia · **64**
+- [Puhastusteenindaja Pärnu Selverites](https://haszno.com/hu/allasok/kulso/591882) – Estonia · **64**
+- [E-poe tellimuste komplekteerija Kurna Selveris](https://haszno.com/hu/allasok/kulso/591789) – Estonia · **64**
+- [E-poe tellimuste komplekteerija T1 Selveris](https://haszno.com/hu/allasok/kulso/591788) – Estonia · **64**
+- [Pagar-küpsetaja Kurna Selveris](https://haszno.com/hu/allasok/kulso/591787) – Estonia · **64**
+- [Letimeister Kakumäe Selveris](https://haszno.com/hu/allasok/kulso/591570) – Estonia · **64**
+- [Pagar-küpsetaja Laulasmaa Selveris](https://haszno.com/hu/allasok/kulso/591569) – Estonia · **64**
+- [Teenindaja Pirita Selveris](https://haszno.com/hu/allasok/kulso/590489) – Estonia · **64**
 
 ## SHENBERG SIA (1)
 
@@ -2273,10 +2297,11 @@ Haszno Score: **52**/100
 
 - [Eripedagoog](https://haszno.com/hu/allasok/kulso/612627) – Estonia · **52**
 
-## Tallinna Kivimäe Põhikool (2)
+## Tallinna Kivimäe Põhikool (3)
 
-Haszno Score: **51**/100
+Haszno Score: **52**/100
 
+- [Logopeed](https://haszno.com/hu/allasok/kulso/772107) – Estonia · **54**
 - [Eripedagoog](https://haszno.com/hu/allasok/kulso/653567) – Estonia · **52**
 - [Sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/611137) – Estonia · **49**
 

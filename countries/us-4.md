@@ -1,29 +1,10 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Stropkey Nurseries, Inc. (1)
-
-Haszno Score: **77**/100
-
-- [Horticultural Worker I](https://haszno.com/hu/allasok/kulso/699723) – Painesville, OH · **77**
-
-## Stryker (2)
-
-Haszno Score: **71**/100
-
-- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/747611) – United States · **73**
-- [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – United States · **68**
-
-## STS Landscaping LLC (1)
-
-Haszno Score: **76**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/702136) – St. Louis, MO · **76**
 
 ## Stuart D. Nielsen (1)
 
@@ -2889,8 +2870,8 @@ Haszno Score: **78**/100
 - [Principal Engineer, Cloud Security](https://haszno.com/hu/allasok/kulso/762026) – United States · remote · **80** · 🆕
 - [Principal Manager, Procurement Enablement &amp; Contingent Workforce](https://haszno.com/hu/allasok/kulso/762025) – United States · remote · **78** · 🆕
 - [Principal, Product Learning &amp; Development](https://haszno.com/hu/allasok/kulso/762024) – United States · remote · **80** · 🆕
-- [Architect, Software Engineering](https://haszno.com/hu/allasok/kulso/756629) – United States · remote · **80** · 🆕
-- [Communications Specialist](https://haszno.com/hu/allasok/kulso/756624) – United States · remote · **80** · 🆕
+- [Architect, Software Engineering](https://haszno.com/hu/allasok/kulso/756629) – United States · remote · **80**
+- [Communications Specialist](https://haszno.com/hu/allasok/kulso/756624) – United States · remote · **80**
 - [Architect](https://haszno.com/hu/allasok/kulso/665883) – United States · remote · **80**
 - [Principal Manager, Procurement Enablement &amp; Contingent Workforce](https://haszno.com/hu/allasok/kulso/598429) – United States · **70**
 - [Senior Financial Manager, Partnerships](https://haszno.com/hu/allasok/kulso/598428) – United States · **70**
@@ -4734,7 +4715,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **72**/100
 
-- [Board Member 501(c)(3)](https://haszno.com/hu/allasok/kulso/757773) – United States · **75** · 🆕
+- [Board Member 501(c)(3)](https://haszno.com/hu/allasok/kulso/757773) – United States · **75**
 - [Newsletter Writer / Content Developer](https://haszno.com/hu/allasok/kulso/671046) – United States · **70**
 - [Operations Project Manager](https://haszno.com/hu/allasok/kulso/657440) – United States · **70**
 

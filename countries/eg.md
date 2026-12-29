@@ -36,11 +36,11 @@ Haszno Score: **70**/100
 
 ## Deloitte (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80** · 🆕
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
-- [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **76**
+- [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
 
 ## Dentsply Sirona (1)
 

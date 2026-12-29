@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,613 open jobs · 1,078 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+4,628 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -489,10 +489,11 @@ Haszno Score: **71**/100
 
 - [Head of Customer Success](https://haszno.com/hu/allasok/kulso/612587) – London · **71**
 
-## RNLI (1)
+## RNLI (2)
 
 Haszno Score: **74**/100
 
+- [Site Reliability Engineer - Temporary (up to 12 months)](https://haszno.com/hu/allasok/kulso/772050) – Poole · **74**
 - [Technician (Inflatable Boat) - Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/753943) – Poole · **74**
 
 ## Robert Half (20)
@@ -2043,6 +2044,12 @@ Haszno Score: **74**/100
 - [Research Assistant in determining cell cycle control mechanisms of centromere assembly](https://haszno.com/hu/allasok/kulso/549503) – Oxford · **78**
 - [Postdoctoral Research Associate in Cell Biology](https://haszno.com/hu/allasok/kulso/544914) – Oxford · **78**
 
+## University Of Southampton Students Union (1)
+
+Haszno Score: **71**/100
+
+- [Head of Student Voice (Student Representation,Policy &amp; Insight)](https://haszno.com/hu/allasok/kulso/772041) – Southampton · **71**
+
 ## UPERGY (3)
 
 Haszno Score: **73**/100
@@ -2065,11 +2072,11 @@ Haszno Score: **71**/100
 
 ## Valsoft Corporation (3)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
 - [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **73**
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/470062) – UK Only · remote · **75**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **73**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/470062) – UK Only · remote · **70**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **68**
 
 ## Vanden Recycling (1)
 

@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-148 open jobs · 99 companies · Haszno Score 72/100
+150 open jobs · 99 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,10 +40,11 @@ Haszno Score: **79**/100
 
 - [Servisný poradca / pracovník poistných udalostí / skladník náhradných dielcov - viac pozícií v autorizovanom servise Auto MP s.r.o.](https://haszno.com/hu/allasok/kulso/591662) – Trenčín · **79**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
 Haszno Score: **74**/100
 
+- [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/772403) – Trenčín · **74**
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/564291) – Trenčín · **74**
 
 ## BILLA s.r.o. (3)
@@ -350,11 +351,12 @@ Haszno Score: **74**/100
 
 - [Müller - Hlavný pokladník/čka asistent/ka predaja - oddelenie Drogérie](https://haszno.com/hu/allasok/kulso/547522) – Trenčín · **74**
 
-## neuspremium s.r.o. (1)
+## neuspremium s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **80**/100
 
-- [Predajca/predajkyňa prémiových vozidiel](https://haszno.com/hu/allasok/kulso/582436) – Bratislavská 1804, Zlatovce, Trenčín · **70**
+- [Predajca / predajkyňa - prémiové a športové vozidlá](https://haszno.com/hu/allasok/kulso/772382) – Bratislavská 1804, Zlatovce, Trenčín · **84**
+- [Predajca/predajkyňa prémiových vozidiel](https://haszno.com/hu/allasok/kulso/582436) – Bratislavská 1804, Zlatovce, Trenčín · **75**
 
 ## O2 Slovakia, s.r.o. (1)
 

@@ -1,15 +1,14 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 28 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+31 open jobs · 28 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – Binance – United Arab Emirates · remote · **84** · 🆕
 - [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – Corpay – United Arab Emirates · **75** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – BRD Holding – United Arab Emirates · **73** · 🆕
-- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – dell – United Arab Emirates · **75** · 🆕
 
 ## AE Studio (1)
 
@@ -96,7 +95,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **75** · 🆕
+- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **75**
 
 ## Elite HR Consultancy (1)
 

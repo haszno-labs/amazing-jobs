@@ -1,13 +1,14 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-35 open jobs · 24 companies · Haszno Score 75/100
+36 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Aduco, s. r. o. (1)
+## Aduco, s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
+- [Sales &amp; Pricing Finance Controller\_experienced (M/W)](https://haszno.com/hu/allasok/kulso/772308) – Prešovský kraj · **78**
 - [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **71**
 
 ## ARBET - WORKS, s. r. o. (1)

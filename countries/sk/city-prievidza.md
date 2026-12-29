@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-57 open jobs · 47 companies · Haszno Score 73/100
+58 open jobs · 48 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,6 +95,12 @@ Haszno Score: **59**/100
 
 - [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **59**
 
+## HAPPE s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Predajca čerpacia stanica Shell](https://haszno.com/hu/allasok/kulso/772396) – Shell, Bojnická cesta, Prievidza · **80**
+
 ## HILKA Point, a. s. (2)
 
 Haszno Score: **72**/100
@@ -166,10 +172,10 @@ Haszno Score: **72**/100
 
 ## Michal Kurbel - KOVOMK (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **63**
-- [Hľadáme šikovného odborného predavača/predavačku - technický sortiment – Práca s priateľským tímom.](https://haszno.com/hu/allasok/kulso/582568) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **69**
+- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **65**
+- [Hľadáme šikovného odborného predavača/predavačku - technický sortiment – Práca s priateľským tímom.](https://haszno.com/hu/allasok/kulso/582568) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **71**
 
 ## MICHELL, s.r.o. (1)
 

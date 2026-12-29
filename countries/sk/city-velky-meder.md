@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **68**
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **70**
 
 ## Webasto Convertibles Slovakia s.r.o. (2)
 

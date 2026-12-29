@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-725 open jobs · 370 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+729 open jobs · 374 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,6 +141,12 @@ Haszno Score: **65**/100
 
 - [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **65**
 
+## Arcos FM SK, s.r.o. (Saller Group) (1)
+
+Haszno Score: **84**/100
+
+- [Domový technik pre objekt OC Galéria Shopping Košice (m/ž)](https://haszno.com/hu/allasok/kulso/772309) – Toryská 5, Košice · **84**
+
 ## Asseco CEIT, a.s. (1)
 
 Haszno Score: **77**/100
@@ -164,6 +170,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78**
+
+## Atlas Copco s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Junior Servisný/á Technik/čka kompresorov s §21\_Trenčín](https://haszno.com/hu/allasok/kulso/772035) – Trenčiansky kraj · **74**
 
 ## Auria Solutions Slovakia s. r. o. (3)
 
@@ -1129,6 +1141,12 @@ Haszno Score: **67**/100
 - [Robotník/robotnička v elektrotechnike - letovanie](https://haszno.com/hu/allasok/kulso/592715) – Príles, Trenčianska Teplá-Príles · **65**
 - [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **71**
 
+## Kvant Show Production s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Elektrotechnik / Elektrotechnička](https://haszno.com/hu/allasok/kulso/772390) – Odborárska, Bratislava · **79**
+
 ## Lear Corporation (2)
 
 Haszno Score: **71**/100
@@ -1843,6 +1861,12 @@ Haszno Score: **81**/100
 - [Inžinier/ka kvality](https://haszno.com/hu/allasok/kulso/574966) – Záborské · **79**
 - [Inžinier/ka údržby](https://haszno.com/hu/allasok/kulso/565013) – Záborské · **82**
 
+## REGADA, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Začni kariéru ako Konštruktér/Konštruktérka u nás](https://haszno.com/hu/allasok/kulso/772495) – Strojnícka 7, Prešov-Priemyselný obvod Nižná Šebastová · **71**
+
 ## Regal Beloit Slovakia, s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -2189,9 +2213,9 @@ Haszno Score: **79**/100
 
 ## Tate &amp; Lyle Boleraz, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **79**/100
 
-- [Process Safety Engineer/Analyst (m/f)](https://haszno.com/hu/allasok/kulso/609221) – Boleráz · **74**
+- [Process Safety Engineer/Analyst (m/f)](https://haszno.com/hu/allasok/kulso/609221) – Boleráz · **79**
 
 ## TAVEX s.r.o. (1)
 
@@ -2397,9 +2421,9 @@ Haszno Score: **75**/100
 
 ## VIPO a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – Partizánske · **72**
+- [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – Partizánske · **74**
 
 ## Virtual Reality Media, a.s. (1)
 

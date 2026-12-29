@@ -582,12 +582,13 @@ Haszno Score: **66**/100
 
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **66**
 
-## HALO reality s. r. o. (2)
+## HALO reality s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Máte skúsenosti? Sme jedna z najsilnejších realitných značiek. Realitný maklér – top odmeňovanie, bez mesačných poplatkov, za rok predáme 1000 nehnut.](https://haszno.com/hu/allasok/kulso/585695) – Slovakia · remote · **65**
-- [Realitná akadémia aj pre úplných začiatočníkov a popri práci - realitný maklér - top odmeňovanie, bez mesačn. poplatkov - predáme 1000 nehn. ročne](https://haszno.com/hu/allasok/kulso/585638) – Slovakia · remote · **69**
+- [Realitná akadémia aj pre úplných začiatočníkov a popri práci - realitný maklér - top odmeňovanie, bez mesač. poplatkov - zobchodujeme 1000 nehn. ročne](https://haszno.com/hu/allasok/kulso/772452) – Slovakia · remote · **76**
+- [Máte skúsenosti? Sme jedna z najsilnejších realitných značiek. Realitný maklér – top odmeňovanie, bez mesačných poplatkov, za rok predáme 1000 nehnut.](https://haszno.com/hu/allasok/kulso/585695) – Slovakia · remote · **67**
+- [Realitná akadémia aj pre úplných začiatočníkov a popri práci - realitný maklér - top odmeňovanie, bez mesačn. poplatkov - predáme 1000 nehn. ročne](https://haszno.com/hu/allasok/kulso/585638) – Slovakia · remote · **71**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -636,6 +637,12 @@ Haszno Score: **64**/100
 Haszno Score: **70**/100
 
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
+
+## HP24 s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – Slovakia · **63** · 🆕
 
 ## HPM TEC, s.r.o. (1)
 
@@ -1426,9 +1433,9 @@ Haszno Score: **61**/100
 
 ## TOPA STAV s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Vodič nákladných vozidiel, Strojník - Gréder, Dozer, Pásový báger, Traktorbáger,Traktor Fendt + stabilizačná a deštrukčná fréza](https://haszno.com/hu/allasok/kulso/588041) – Slovakia · **61**
+- [Vodič nákladných vozidiel, Strojník - Gréder, Dozer, Pásový báger, Traktorbáger,Traktor Fendt + stabilizačná a deštrukčná fréza](https://haszno.com/hu/allasok/kulso/588041) – Slovakia · **63**
 
 ## Torsus (1)
 
@@ -1514,9 +1521,9 @@ Haszno Score: **68**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84**
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 

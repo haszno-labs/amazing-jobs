@@ -1,6 +1,6 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-20 open jobs · 15 companies · Haszno Score 72/100
+20 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **81**/100
 
 ## Gurman s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **84**/100
 
-- [Hľadáme skúseného údržbára do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/595269) – Stará Ľubovňa · **65**
+- [Hľadáme skúseného údržbára do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/772383) – Stará Ľubovňa · **84**
 
 ## JYSK s.r.o. (1)
 

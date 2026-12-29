@@ -1,18 +1,20 @@
 # Czechia – Csehország
 
-7,625 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,626 open jobs · 4,453 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Operátor/ka výroby Kopřivnice](https://haszno.com/hu/allasok/kulso/771886) – HOFMANN WIZARD s.r.o. – Kopřivnice · **84** · 🆕
+- [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/771885) – HOFMANN WIZARD s.r.o. – Znojmo, Okres Znojmo · **86** · 🆕
+- [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **86** · 🆕
 - [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Futuro Invest – Praha · **59** · 🆕
 - [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Dotykačka ČR s.r.o. – Praha · **77** · 🆕
 - [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – ULLMANNA – Brno · **69** · 🆕
 - [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – recruitis.io s.r.o. – Hradec Králové · **77** · 🆕
-- [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -9873,10 +9875,13 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (239)
+## HOFMANN WIZARD s.r.o. (240)
 
 Haszno Score: **80**/100
 
+- [Operátor/ka výroby Kopřivnice](https://haszno.com/hu/allasok/kulso/771886) – Kopřivnice · **84** · 🆕
+- [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/771885) – Znojmo, Okres Znojmo · **86** · 🆕
+- [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – Velké Meziříčí · **86** · 🆕
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – Hulín, Okres Kroměříž · **84**
 - [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – Brno · **86**
 - [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – Velké Meziříčí · **76**
@@ -9958,8 +9963,6 @@ Haszno Score: **80**/100
 - [Elektromechanik\| 100 000 Kč nábor. příspěvek \| 2 směny \| spěchá](https://haszno.com/hu/allasok/kulso/546702) – Přerov · **77**
 - [Soustružník/ice CNC \| 2 směny \| náborák 50 000 Kč + 13. mzda](https://haszno.com/hu/allasok/kulso/546701) – Přerov · **72**
 - [Vývojový inženýr VZT komponentů (m/ž)](https://haszno.com/hu/allasok/kulso/546700) – Hostomice, Okres Příbram · **77**
-- [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/546698) – Znojmo, Okres Znojmo · **77**
-- [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/546697) – Velké Meziříčí · **77**
 - [️CNC operátor/ka - 2 směny, náborový příspěvek](https://haszno.com/hu/allasok/kulso/546696) – Velké Meziříčí · **77**
 - [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/546695) – Brno · **77**
 - [Elektromechanik (m/ž)](https://haszno.com/hu/allasok/kulso/546694) – Liberecký kraj · **72**
@@ -10643,15 +10646,3 @@ Haszno Score: **50**/100
 - [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
 - [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
 - [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
-
-## IDIGO s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**
-
-## IDOP + MIDOM s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **74**

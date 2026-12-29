@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-32 open jobs · 17 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+33 open jobs · 17 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Harper – Seoul, South Korea · **78** · 🆕
 - [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – New Energy Nexus – South Korea · **73** · 🆕
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Toss – Seoul, South Korea · **72** · 🆕
 
@@ -61,11 +62,12 @@ Haszno Score: **76**/100
 
 - [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **76**
 
-## Harper (1)
+## Harper (2)
 
-Haszno Score: **60**/100
+Haszno Score: **71**/100
 
-- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **60**
+- [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Seoul, South Korea · **78** · 🆕
+- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **63**
 
 ## Hyundai AutoEver (1)
 

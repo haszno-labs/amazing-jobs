@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-128 open jobs · 82 companies · Haszno Score 72/100
+130 open jobs · 84 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,9 +204,9 @@ Haszno Score: **66**/100
 
 ## IMPA Bratislava, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **70**
+- [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **75**
 
 ## Incheba, a.s. (2)
 
@@ -237,6 +237,12 @@ Haszno Score: **78**/100
 Haszno Score: **55**/100
 
 - [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **55**
+
+## JG INVEST s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Strong barber cuts hľadá barber barberka](https://haszno.com/hu/allasok/kulso/772313) – Gessayova 11, Petržalka · **71**
 
 ## KAN s.r.o. (1)
 
@@ -302,10 +308,10 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
+- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/772549) – Krasovského 13, Petržalka · **78**
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **78**
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **78**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **78**
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
 
 ## Mestská časť Bratislava-Petržalka (8)
 
@@ -347,9 +353,9 @@ Haszno Score: **76**/100
 
 ## ORION TRADE s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **73**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **76**
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 
@@ -529,6 +535,12 @@ Haszno Score: **74**/100
 Haszno Score: **62**/100
 
 - [Hľadáme opatrovateľku/ľa so vzdelaním a praxou - jednozmenná práca s deťmi s viacnásobným postihnutím](https://haszno.com/hu/allasok/kulso/596105) – Vavilovova, Petržalka · **62**
+
+## Vitachem Natural Solutions s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/772503) – Černyševského, Petržalka · **69**
 
 ## Základná škola, Pankúchova 4, Bratislava (1)
 

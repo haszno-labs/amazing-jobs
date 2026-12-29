@@ -135,9 +135,9 @@ Haszno Score: **62**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **65**
+- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **67**
 
 ## TESCO STORES SR, a.s. (2)
 

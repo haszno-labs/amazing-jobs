@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-31 open jobs · 20 companies · Haszno Score 72/100
+32 open jobs · 21 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,6 +86,12 @@ Haszno Score: **82**/100
 Haszno Score: **77**/100
 
 - [Manuálne zručný pracovník - 2 až 3 zmeny podľa zaradenia pozície](https://haszno.com/hu/allasok/kulso/585154) – Šaľa · **77**
+
+## MAVIRIDA s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Administratívno-klientsky konzultant / Manažér](https://haszno.com/hu/allasok/kulso/772481) – Šaľa · **71**
 
 ## MONTREX.EU s. r. o (1)
 

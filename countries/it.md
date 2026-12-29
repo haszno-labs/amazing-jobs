@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,205 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,206 open jobs · 1,091 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4105,10 +4105,11 @@ Haszno Score: **57**/100
 
 - [TECNICO IT – HELPDESK / SUPPORTO INFORMATICO](https://haszno.com/hu/allasok/kulso/621365) – Cisterna di Latina (LT) · **57**
 
-## In Job spa Filiale di Arco (2)
+## In Job spa Filiale di Arco (3)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
+- [COMMESSA / COMMESSO PART TIME STAGIONALE](https://haszno.com/hu/allasok/kulso/772008) – Pinzolo (TN) · **57**
 - [IMPIEGATO/A AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/614014) – provincia di Bolzano - Bozen · **58**
 - [AUTISTA PATENTE C CQC](https://haszno.com/hu/allasok/kulso/614013) – Trento (TN) · **60**
 

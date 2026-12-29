@@ -1,8 +1,17 @@
 # Slovenia – Szlovénia
 
-1,038 open jobs · 145 companies · Haszno Score 62/100
+1,044 open jobs · 145 companies · Haszno Score 62/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+
+- [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/772014) – DS SMITH SLOVENIJA d.o.o. – Logatec, Rakek · **64** · 🆕
+- [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – DS SMITH SLOVENIJA d.o.o. – Rakek · **64** · 🆕
+- [BLAGOVNI MANIPULANT (m/ž) v Kranju](https://haszno.com/hu/allasok/kulso/772012) – Poslovni sistem Mercator d.o.o. – Kranj · **66** · 🆕
+- [Strojnik (m/ž) PE Ljubljana](https://haszno.com/hu/allasok/kulso/772011) – Reciklarna d.o.o. – PE Ljubljana družbe Reciklarna d.o.o. · **64** · 🆕
+- [PRODAJALCI (m/ž) v Prekmurju](https://haszno.com/hu/allasok/kulso/772010) – Poslovni sistem Mercator d.o.o. – Dobrovnik, Lendava · **66** · 🆕
+- [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/772009) – Kariera d.o.o. – Gorenjska · **66** · 🆕
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -186,11 +195,13 @@ Haszno Score: **59**/100
 
 - [Prometni administrator - organizator transporta v mednarodnem prometu (m/ž)](https://haszno.com/hu/allasok/kulso/656011) – Žalec · **59**
 
-## DS SMITH SLOVENIJA d.o.o. (1)
+## DS SMITH SLOVENIJA d.o.o. (3)
 
-Haszno Score: **56**/100
+Haszno Score: **62**/100
 
-- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **56**
+- [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/772014) – Logatec, Rakek · **64** · 🆕
+- [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – Rakek · **64** · 🆕
+- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **59**
 
 ## EES sistemi d.o.o. (10)
 
@@ -547,10 +558,11 @@ Haszno Score: **59**/100
 
 - [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **59**
 
-## Kariera d.o.o. (108)
+## Kariera d.o.o. (109)
 
 Haszno Score: **63**/100
 
+- [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/772009) – Gorenjska · **66** · 🆕
 - [Sestavljalec komponent m/ž/d](https://haszno.com/hu/allasok/kulso/759484) – Savinjska · **66**
 - [Terenski delavec – vzdrževalec cest m/ž/d](https://haszno.com/hu/allasok/kulso/752460) – Podravska · **66**
 - [Proizvodni delavec m/ž/d](https://haszno.com/hu/allasok/kulso/752459) – Savinjska · **66**
@@ -893,10 +905,12 @@ Haszno Score: **56**/100
 
 - [Delavec za prašno barvanje (m/ž)](https://haszno.com/hu/allasok/kulso/541916) – Britof, Kranj · **56**
 
-## Poslovni sistem Mercator d.o.o. (31)
+## Poslovni sistem Mercator d.o.o. (33)
 
 Haszno Score: **65**/100
 
+- [BLAGOVNI MANIPULANT (m/ž) v Kranju](https://haszno.com/hu/allasok/kulso/772012) – Kranj · **66** · 🆕
+- [PRODAJALCI (m/ž) v Prekmurju](https://haszno.com/hu/allasok/kulso/772010) – Dobrovnik, Lendava · **66** · 🆕
 - [PRODAJALCI (m/ž) v Hipermarketu Rudnik](https://haszno.com/hu/allasok/kulso/755521) – Ljubljana · **66**
 - [PRODAJALCI (m/ž) na delikatesi na Gorenjskem](https://haszno.com/hu/allasok/kulso/755520) – Bled, Cerklje na Gorenjskem, Jesenice, Kranj, Kranjska Gora, Šenčur, Tržič · **66**
 - [PRODAJALCI (m/ž) na Goriškem](https://haszno.com/hu/allasok/kulso/755518) – Bovec, Idrija, Kobarid, Nova Gorica, Podbrdo · **66**
@@ -995,10 +1009,11 @@ Haszno Score: **61**/100
 - [Preddelavec - operater (m/ž)](https://haszno.com/hu/allasok/kulso/543982) – Medvode · **62**
 - [Preddelavec - operater (m/ž)](https://haszno.com/hu/allasok/kulso/543981) – Medvode · **62**
 
-## Reciklarna d.o.o. (3)
+## Reciklarna d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Strojnik (m/ž) PE Ljubljana](https://haszno.com/hu/allasok/kulso/772011) – PE Ljubljana družbe Reciklarna d.o.o. · **64** · 🆕
 - [Strojnik (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543263) – PE Logatec družbe Reciklarna d.o.o. · **62**
 - [Pomožni vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543262) – PE Logatec družbe Reciklarna d.o.o. · **62**
 - [Strojnik / vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543261) – PE Logatec družbe Reciklarna d.o.o. · **62**

@@ -6,9 +6,9 @@
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
-Haszno Score: **62**/100
+Haszno Score: **72**/100
 
-- [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/582166) – Komenského 1033/29, Levice · **62**
+- [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/772430) – Komenského 1033/29, Levice · **72**
 
 ## AGEL SK a.s. (16)
 

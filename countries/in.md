@@ -1,10 +1,10 @@
 # India
 
-316 open jobs · 215 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+316 open jobs · 215 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – Customertimes – India · **80** · 🆕
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – Syneos Health India Private Limited – India · **88** · 🆕
@@ -29,8 +29,6 @@
 - [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – Datavail – India · **73** · 🆕
 - [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – Mondelēz International – India · **77** · 🆕
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – EXL – Bengaluru, Karnataka, India · **73** · 🆕
-- [Guidewire Application Architect (10+ Years with 5+ Years in J2EE + in implementi](https://haszno.com/hu/allasok/kulso/757753) – Assurant – India · **75** · 🆕
-- [Sr Finance Systems Analyst (4+ Years of Exp in Accounting/Finance + BlackLine/Fi](https://haszno.com/hu/allasok/kulso/757755) – Assurant – India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -128,8 +126,8 @@ Haszno Score: **59**/100
 
 Haszno Score: **75**/100
 
-- [Sr Finance Systems Analyst (4+ Years of Exp in Accounting/Finance + BlackLine/Fi](https://haszno.com/hu/allasok/kulso/757755) – India · **75** · 🆕
-- [Guidewire Application Architect (10+ Years with 5+ Years in J2EE + in implementi](https://haszno.com/hu/allasok/kulso/757753) – India · **75** · 🆕
+- [Sr Finance Systems Analyst (4+ Years of Exp in Accounting/Finance + BlackLine/Fi](https://haszno.com/hu/allasok/kulso/757755) – India · **75**
+- [Guidewire Application Architect (10+ Years with 5+ Years in J2EE + in implementi](https://haszno.com/hu/allasok/kulso/757753) – India · **75**
 
 ## Axalta (1)
 
@@ -902,9 +900,9 @@ Haszno Score: **70**/100
 
 ## Oportun (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **70**
+- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **68**
 
 ## Optum India (1)
 

@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-367 open jobs · 189 companies · Haszno Score 73/100
+371 open jobs · 191 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -482,6 +482,12 @@ Haszno Score: **79**/100
 
 - [Farmaceut/Farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/639172) – Nitra · **79**
 
+## IMPA Bratislava, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme skúseného autoelektrikára/autoelektrikárku s §22 - Škoda, VW - IMPA Nitra](https://haszno.com/hu/allasok/kulso/772311) – Nitra · **84**
+
 ## INDEX NOSLUŠ s.r.o. (10)
 
 Haszno Score: **79**/100
@@ -508,6 +514,12 @@ Haszno Score: **73**/100
 Haszno Score: **51**/100
 
 - [Recepčná - Brigáda](https://haszno.com/hu/allasok/kulso/595230) – Nitra · **51**
+
+## Ing. Eva Vrabcová (1)
+
+Haszno Score: **62**/100
+
+- [Upratovačka - krátkodobý záskok](https://haszno.com/hu/allasok/kulso/772451) – Stará Kotolňa, Topoľová, Chrenová, Nitra · **62**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -784,11 +796,12 @@ Haszno Score: **64**/100
 
 - [Technológ / technologička vývoja potravinárskych produktov](https://haszno.com/hu/allasok/kulso/588420) – Nitra · **64**
 
-## Modivo Slovakia, s. r. o. (2)
+## Modivo Slovakia, s. r. o. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **73**/100
 
-- [Hľadáme Team Leadera pre HalfPrice v OC Promenada (m/ž)](https://haszno.com/hu/allasok/kulso/594991) – Nitra · **62**
+- [Hľadáme Team Leadera pre HalfPrice v OC Promenada (m/ž)](https://haszno.com/hu/allasok/kulso/772544) – Nitra · **76**
+- [Hľadáme Asistenta predaja (m/ž) – HalfPrice Promenada (40 hod.úväzok)](https://haszno.com/hu/allasok/kulso/772542) – Nitra · **76**
 - [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Nitra Centro](https://haszno.com/hu/allasok/kulso/567154) – Nitra · **66**
 
 ## MOTO JAS, s.r.o. (1)
@@ -1250,10 +1263,11 @@ Haszno Score: **75**/100
 
 - [Poradca/Poradkyňa klienta región - oblasť Nitra](https://haszno.com/hu/allasok/kulso/567179) – Nitra · **75**
 
-## WARAGOD s.r.o. (5)
+## WARAGOD s.r.o. (6)
 
 Haszno Score: **82**/100
 
+- [Strategický nákupca / špecialista nákupu \| Waragod &amp; Katsudo](https://haszno.com/hu/allasok/kulso/772384) – Bratislavská 2460/9, Nitra · **84**
 - [Predajca pre Army, Taktiku a Outdoor (Airsoft / Military nadšenec)](https://haszno.com/hu/allasok/kulso/609145) – Bratislavská 21, Nitra · **84**
 - [Administratívny pracovník do skladu - na dobu určitú 2-3 mesiace](https://haszno.com/hu/allasok/kulso/582104) – Murgašova 2, Nitra · **81**
 - [Skladník (Výrobný pracovník/Picker/Packer)](https://haszno.com/hu/allasok/kulso/576604) – Murgašova 2, Nitra · **81**

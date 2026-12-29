@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-125 open jobs · 87 companies · Haszno Score 75/100
+128 open jobs · 88 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -485,6 +485,13 @@ Haszno Score: **62**/100
 
 - [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **62**
 
+## Swietelsky-Slovakia spol. s r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Stavbyvedúci pre oblasť pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/772493) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **76**
+- [Projektový manažér pre oblasť pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/772483) – Bratislavský kraj, Košický kraj · **76**
+
 ## SYNERGIE (3)
 
 Haszno Score: **72**/100
@@ -541,10 +548,11 @@ Haszno Score: **72**/100
 
 - [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **72**
 
-## VEDOS, s.r.o. (6)
+## VEDOS, s.r.o. (7)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Vodič/ka domiešavača Košice alebo Prešov](https://haszno.com/hu/allasok/kulso/772395) – Prešovský kraj, Košický kraj · **86**
 - [Geodet/ka](https://haszno.com/hu/allasok/kulso/609003) – Prešovský kraj, Košický kraj · **84**
 - [Údržbár/Údržbárka - Elektrikár/Elektrikárka strojných zariadení](https://haszno.com/hu/allasok/kulso/587218) – Prešovský kraj, Košický kraj · **81**
 - [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **84**

@@ -156,9 +156,9 @@ Haszno Score: **73**/100
 
 ## Mitto (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **66**
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **68**
 
 ## Mize (1)
 

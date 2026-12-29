@@ -1,6 +1,6 @@
 # Detva · Slovakia – Szlovákia
 
-23 open jobs · 11 companies · Haszno Score 72/100
+24 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,6 +46,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **69**
+
+## Lalík TRANS, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič cisternovaj súpravy C+E](https://haszno.com/hu/allasok/kulso/772379) – Detva · **77**
 
 ## NAJKRAJŠIE IHRISKÁ s.r.o. (2)
 

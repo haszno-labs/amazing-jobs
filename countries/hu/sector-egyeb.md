@@ -151,9 +151,9 @@ Haszno Score: **80**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **74**
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **69**
 
 ## Centre technique Municipal (1)
 
@@ -549,9 +549,9 @@ Haszno Score: **70**/100
 
 ## NTU International A/S (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **74**
+- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **69**
 - [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **69**
 
 ## Nyíregyházi Tankerületi Központ (1)
@@ -687,9 +687,9 @@ Haszno Score: **73**/100
 
 ## Teva Pharmaceuticals (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **73**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **68**
 
 ## Thermo Fisher Scientific (1)
 

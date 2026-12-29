@@ -1,6 +1,6 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-37 open jobs · 24 companies · Haszno Score 73/100
+38 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,10 +46,11 @@ Haszno Score: **80**/100
 
 - [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **80**
 
-## IT - svet mladých, o.z. (5)
+## IT - svet mladých, o.z. (6)
 
 Haszno Score: **74**/100
 
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/772546) – Martin · **78**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579148) – Piešťany · **73**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **73**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **73**
@@ -144,9 +145,9 @@ Haszno Score: **73**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84**
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
 
 ## VZDELAJ SA s. r. o. (1)
 
