@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IDC CEMA s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
 
 ## IDEAL UK, družstvo (4)
 

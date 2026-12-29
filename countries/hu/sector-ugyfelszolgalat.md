@@ -295,10 +295,10 @@ Haszno Score: **78**/100
 
 ## INFUSE (2)
 
-Haszno Score: **39**/100
+Haszno Score: **41**/100
 
-- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **39**
-- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
+- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **41**
+- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **41**
 
 ## Innomechanika Kft. (1)
 
@@ -694,9 +694,9 @@ Haszno Score: **81**/100
 
 ## Veolia (1)
 
-Haszno Score: **95**/100
+Haszno Score: **92**/100
 
-- [Order Management Specialist (French speaking)](https://haszno.com/hu/allasok/kulso/583612) – Budapest · **95**
+- [Order Management Specialist (French speaking)](https://haszno.com/hu/allasok/kulso/583612) – Budapest · **92**
 
 ## Vintage Mood Kft. (1)
 

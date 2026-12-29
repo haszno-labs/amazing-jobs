@@ -145,9 +145,9 @@ Haszno Score: **78**/100
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Titkárnő](https://haszno.com/hu/allasok/kulso/644074) – Budapest · **75**
+- [Titkárnő](https://haszno.com/hu/allasok/kulso/644074) – Budapest · **70**
 
 ## Biggeorge Property Nyrt. (1)
 
@@ -327,9 +327,9 @@ Haszno Score: **72**/100
 
 ## Csobánkai Polgármesteri Hivatal (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánka · **81**
+- [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánka · **76**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/358132) – Csobanka · **75**
 
 ## Debreceni Vizmu Zrt. (1)
@@ -370,9 +370,9 @@ Haszno Score: **63**/100
 
 ## Diehl Gruppe (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [HR Generalista (Nyírbátor)](https://haszno.com/hu/allasok/kulso/659301) – Nyírbátor · **71**
+- [HR Generalista (Nyírbátor)](https://haszno.com/hu/allasok/kulso/659301) – Nyírbátor · **66**
 
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 
@@ -1183,9 +1183,9 @@ Haszno Score: **72**/100
 
 ## Praktiker (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Vác · **74**
+- [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Vác · **69**
 - [Regionális HR Partner (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/157166) – Hungary · **61**
 
 ## Prizma Fm Services Kft. (1)
@@ -1196,10 +1196,10 @@ Haszno Score: **79**/100
 
 ## Prodiák Iskolaszövetkezet (2)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
 - [Kutatási asszisztens](https://haszno.com/hu/allasok/kulso/659243) – Pécs · **90**
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **83**
 
 ## Prohuman Zrt. (4)
 
@@ -1465,10 +1465,10 @@ Haszno Score: **75**/100
 
 ## Veolia (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
-- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
+- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **88**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
 
 ## Veresegyházi Polgármesteri Hivatal (1)
@@ -1503,9 +1503,9 @@ Haszno Score: **64**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **74**
+- [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **69**
 
 ## wherewework Jobs (1)
 

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 35 new in 24 h
+695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – RubyPlay – Poland · **73** · 🆕
 - [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – PKO Bank Polski – Polonia · **84** · 🆕
@@ -40,7 +40,6 @@
 - [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – BOLD – Poland · remote · **78** · 🆕
 - [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Samsara – Poland · **77** · 🆕
 - [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Navro – Poland · **70** · 🆕
-- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
 
 ## 360dialog (3)
 
@@ -97,9 +96,9 @@ Haszno Score: **71**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **83**
+- [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **81**
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **74**
 
 ## Allegro (57)
@@ -313,11 +312,11 @@ Haszno Score: **80**/100
 
 ## Docplanner (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Staff Engineer (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/766144) – Poland · remote · **78** · 🆕
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78**
-- [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78**
+- [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **76**
 
 ## Dropbox (1)
 
@@ -1002,7 +1001,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **84**/100
 
-- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
+- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Wrocław, Dolnośląskie, Poland · remote · **84**
 
 ## Skillbourg (18)
 

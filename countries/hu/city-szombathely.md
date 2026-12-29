@@ -1,8 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-25 open jobs · 17 companies · Haszno Score 78/100
+26 open jobs · 18 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – POSTAAUTÓ DUNA ZRT. – Szombathely · **84** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -62,11 +66,17 @@ Haszno Score: **78**/100
 
 - [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **78**
 
+## POSTAAUTÓ DUNA ZRT. (1)
+
+Haszno Score: **84**/100
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **84** · 🆕
+
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **90**
+- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 
 ## Rapko Door Kft. (1)
 

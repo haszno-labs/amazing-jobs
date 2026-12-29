@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-249 open jobs · 175 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+248 open jobs · 174 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,9 +268,9 @@ Haszno Score: **73**/100
 
 ## Eco Energy Group Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **83**
+- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **78**
 
 ## Ecopro Bm Hungary Zrt. (2)
 
@@ -380,12 +380,6 @@ Haszno Score: **80**/100
 
 - [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **80**
 
-## GE Vernova (1)
-
-Haszno Score: **70**/100
-
-- [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **70**
-
 ## Gold Standard Diagnostics Budapest Kft. (1)
 
 Haszno Score: **69**/100
@@ -412,9 +406,9 @@ Haszno Score: **75**/100
 
 ## Hajdu Infrastruktura Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [vegyész technikus](https://haszno.com/hu/allasok/kulso/459019) – Teglas · **73**
+- [vegyész technikus](https://haszno.com/hu/allasok/kulso/459019) – Teglas · **70**
 
 ## Harman Becker Kft. (1)
 
@@ -1020,11 +1014,11 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
-- [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **72**
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **72**
+- [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **70**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **70**
 
 ## TRIGO (1)
 
@@ -1077,12 +1071,12 @@ Haszno Score: **87**/100
 
 ## Veolia (5)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
-- [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **95**
+- [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **92**
 - [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **92**
-- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **95**
-- [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **95**
+- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **92**
+- [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **92**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **82**
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)

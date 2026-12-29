@@ -1684,11 +1684,11 @@ Haszno Score: **74**/100
 
 ## Frasers Group (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Asistent/ka Predaja na skrátený úväzok 35 hod./týž – Sports Direct - Bratlislava - Slovakia](https://haszno.com/hu/allasok/kulso/720885) – Bratislava · **74**
 - [Asistent predaja na čiastočný úväzok 10-35 hod/týždeň - Bratislava](https://haszno.com/hu/allasok/kulso/720881) – Bratislava · **74**
-- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **74**
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **69**
 
 ## Freecars s.r.o. (1)
 
@@ -4237,9 +4237,9 @@ Haszno Score: **77**/100
 
 ## INFUSE (1)
 
-Haszno Score: **29**/100
+Haszno Score: **31**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **29**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **31**
 
 ## ING Hubs Slovakia (9)
 
@@ -5092,8 +5092,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **78**
-- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **76**
+- [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **73**
+- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **71**
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **72**
 - [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **72**
 - [Asistent/ka predaja v predajni JYSK Bratislava Podunajská Brána 1420 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588461) – Bratislava · **81**
@@ -5860,12 +5860,12 @@ Haszno Score: **69**/100
 
 ## KONE (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84**
 - [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **84**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **79**
 - [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
 
 ## KONE Business Services (7)
@@ -6117,10 +6117,11 @@ Haszno Score: **79**/100
 
 - [Špecialista/ka kvality pre stroje a zariadenia](https://haszno.com/hu/allasok/kulso/584420) – Kolárovo · **79**
 
-## KRONOSPAN, s.r.o. (9)
+## KRONOSPAN, s.r.o. (10)
 
 Haszno Score: **78**/100
 
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82** · 🆕
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **75**
 - [Operátor/ka baliacej linky](https://haszno.com/hu/allasok/kulso/593891) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – Lučenecká cesta 1335/21, Zvolen-Bučina · **81**

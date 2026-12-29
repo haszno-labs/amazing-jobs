@@ -1,12 +1,8 @@
 # Székesfehérvár · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+72 open jobs · 50 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Futar Hr Kft. – Székesfehérvár · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -93,7 +89,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Székesfehérvár · **81** · 🆕
+- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Székesfehérvár · **81**
 
 ## Garzon Butor Zrt. (1)
 
@@ -319,9 +315,9 @@ Haszno Score: **73**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
+- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **75**
 
 ## Wk Hu Kft. (2)
 

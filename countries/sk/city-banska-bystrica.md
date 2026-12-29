@@ -1,11 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-189 open jobs · 129 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+190 open jobs · 130 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774112) – Lepšia Práca – Družby 14, Banská Bystrica · **78** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – INDEX NOSLUŠ s.r.o. – Banská Bystrica · **80** · 🆕
@@ -362,10 +363,10 @@ Haszno Score: **72**/100
 
 ## JYSK s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **78**
-- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **76**
+- [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **73**
+- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **71**
 
 ## Lekáreň ( JOKAS, s.r.o.) (1)
 
@@ -723,6 +724,12 @@ Haszno Score: **83**/100
 
 - [Zástupca vedúceho predajne (M/Ž) Terno Banská Bystrica](https://haszno.com/hu/allasok/kulso/555319) – Banská Bystrica · **81**
 - [Vedúci predajne (M/Ž) TERNO - Banská Bystrica](https://haszno.com/hu/allasok/kulso/548090) – Banská Bystrica · **84**
+
+## TESCO STORES SR, a.s. (1)
+
+Haszno Score: **78**/100
+
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
 
 ## TESEC, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,032 open jobs · 1,574 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+5,031 open jobs · 1,575 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2524,9 +2524,9 @@ Haszno Score: **64**/100
 
 ## Sidekick Network GmbH &amp; Co. KG (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote](https://haszno.com/hu/allasok/kulso/519072) – remote · **82**
+- [Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote](https://haszno.com/hu/allasok/kulso/519072) – remote · **79**
 
 ## Siegen HR Solutions, Inc. (1)
 
@@ -2634,11 +2634,11 @@ Haszno Score: **69**/100
 
 ## Smartcat (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Product Builder](https://haszno.com/hu/allasok/kulso/416156) – remote · **78**
-- [AI First Developer](https://haszno.com/hu/allasok/kulso/347992) – remote · **78**
-- [AI-first NetSuite Developer - Contract](https://haszno.com/hu/allasok/kulso/106115) – remote · **74**
+- [Product Builder](https://haszno.com/hu/allasok/kulso/416156) – remote · **76**
+- [AI First Developer](https://haszno.com/hu/allasok/kulso/347992) – remote · **76**
+- [AI-first NetSuite Developer - Contract](https://haszno.com/hu/allasok/kulso/106115) – remote · **72**
 
 ## Smartling (1)
 
@@ -3402,9 +3402,9 @@ Haszno Score: **77**/100
 
 ## Talogy (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **78**
+- [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **75**
 - [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **75**
 
 ## Tameson (2)
@@ -3516,9 +3516,9 @@ Haszno Score: **74**/100
 
 ## TECHFUND (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI Security Engineer](https://haszno.com/hu/allasok/kulso/286930) – remote · **69**
+- [AI Security Engineer](https://haszno.com/hu/allasok/kulso/286930) – remote · **71**
 
 ## TechInsights (2)
 
@@ -3946,7 +3946,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Hungary, Portugal, Spain · remote · **80** · 🆕
+- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Hungary, Portugal, Spain · remote · **80**
 - [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **69**
 
 ## Trindent Consulting (1)
@@ -4752,7 +4752,7 @@ Haszno Score: **76**/100
 
 - [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **76**
 
-## Welo Global (33)
+## Welo Global (32)
 
 Haszno Score: **77**/100
 
@@ -4788,7 +4788,6 @@ Haszno Score: **77**/100
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/178062) – remote · **72**
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/99878) – remote · **72**
-- [English to Uzbek (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/6426) – remote · **72**
 
 ## Welocalize (2)
 

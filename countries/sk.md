@@ -1,23 +1,23 @@
 # Slovakia – Szlovákia
 
-10,643 open jobs · 3,657 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
+10,648 open jobs · 3,657 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,230)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,229)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,539 | 16 |
+| [Bratislava](sk/city-bratislava.md) | 2,541 | 15 |
 | [Košice](sk/city-kosice.md) | 538 | 8 |
 | [Nitra](sk/city-nitra.md) | 371 |  |
 | [Trnava](sk/city-trnava.md) | 278 |  |
-| [Žilina](sk/city-zilina.md) | 265 | 3 |
-| [Prešov](sk/city-presov.md) | 191 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 189 | 3 |
+| [Žilina](sk/city-zilina.md) | 266 | 3 |
+| [Prešov](sk/city-presov.md) | 192 | 1 |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 190 | 4 |
 | [Trenčín](sk/city-trencin.md) | 151 | 2 |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 148 | 2 |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 145 | 1 |
@@ -105,7 +105,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,673 | 8 |
+| [Other places – Többi település](sk/city-other.md) | 1,673 | 7 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 382 | 6 |
 
 ## By sector – Szakterület szerint
@@ -114,9 +114,9 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 378 | 3 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,703 | 28 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,089 | 6 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,092 | 8 |
 | [Marketing](sk/sector-marketing.md) | 870 | 4 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 731 | 3 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 732 | 2 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 560 | 3 |
 | [IT](sk/sector-it.md) | 536 | 2 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 496 | 6 |
@@ -125,18 +125,20 @@
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 246 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 147 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 130 |  |
-| [Construction – Építőipar](sk/sector-epitoipar.md) | 114 |  |
+| [Construction – Építőipar](sk/sector-epitoipar.md) | 115 |  |
 | [AI – MI](sk/sector-ai.md) | 60 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 49 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 38 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 31 |  |
-| [Legal – Jog](sk/sector-jog.md) | 30 | 1 |
+| [Legal – Jog](sk/sector-jog.md) | 30 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
 
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
 - [Pomocná sila v kuchyni](https://haszno.com/hu/allasok/kulso/774179) – Kubínska Resorts - ORAVA SKIPARK, a.s. – Kubínska hoľa, Dolný Kubín · **77** · 🆕
 - [Elektromontér](https://haszno.com/hu/allasok/kulso/774178) – ENERGA s.r.o. – Slovakia · **76** · 🆕
 - [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – ENERGA s.r.o. – Slovakia · **76** · 🆕
@@ -175,6 +177,4 @@
 - [Inštruktor / Inštruktorka v autoškole](https://haszno.com/hu/allasok/kulso/772034) – Carvard, s. r. o. – Bratislavský kraj · **67** · 🆕
 - [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – HP24 s. r. o. – Slovakia · **63** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
-- [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Tatra banka, a.s. – Žilina · **84** · 🆕
-- [Fullstack Developer (M/Ž) (Angular / Java / Spring / Tomcat / AWS)](https://haszno.com/hu/allasok/kulso/772029) – Tatra banka, a.s. – Bratislava · **86** · 🆕
 - … 21 more, marked 🆕 in [the company list](sk/companies.md)

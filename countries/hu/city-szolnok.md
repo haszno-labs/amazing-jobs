@@ -1,13 +1,14 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 21 companies · Haszno Score 79/100
+30 open jobs · 21 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ALDI (1)
+## ALDI (2)
 
 Haszno Score: **84**/100
 
+- [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/775564) – Szolnok · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
 
 ## B+N Referencia Zrt. (1)

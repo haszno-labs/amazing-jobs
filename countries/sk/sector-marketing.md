@@ -1245,9 +1245,9 @@ Haszno Score: **74**/100
 
 ## INFUSE (1)
 
-Haszno Score: **29**/100
+Haszno Score: **31**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **29**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **31**
 
 ## INLEA-SK s.r.o. (1)
 
@@ -2452,10 +2452,10 @@ Haszno Score: **73**/100
 
 ## Regus (3)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **70**
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **70**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **65**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **65**
 - [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **65**
 
 ## RENOVIN s.r.o. (1)

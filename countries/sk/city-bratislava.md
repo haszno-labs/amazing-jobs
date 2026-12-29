@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,539 open jobs · 983 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+2,541 open jobs · 983 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Brand Manager/Buyer značiek z portfólia Vermontu](https://haszno.com/hu/allasok/kulso/774175) – VERMONT Services Slovakia s. r. o. – Vlčie hrdlo, Bratislava · **74** · 🆕
 - [Manažér/Manažérka tímu Prime](https://haszno.com/hu/allasok/kulso/774115) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
@@ -21,7 +21,6 @@
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - BA Slnečnice](https://haszno.com/hu/allasok/kulso/772025) – SUPER ZOO – Bratislava · **72** · 🆕
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1099,7 +1098,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79** · 🆕
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79**
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
@@ -2458,11 +2457,11 @@ Haszno Score: **68**/100
 
 ## Frasers Group (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Asistent/ka Predaja na skrátený úväzok 35 hod./týž – Sports Direct - Bratlislava - Slovakia](https://haszno.com/hu/allasok/kulso/720885) – Bratislava · **74**
 - [Asistent predaja na čiastočný úväzok 10-35 hod/týždeň - Bratislava](https://haszno.com/hu/allasok/kulso/720881) – Bratislava · **74**
-- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **74**
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **69**
 
 ## FREEDU - centrum vzdelávania (1)
 
@@ -3449,12 +3448,12 @@ Haszno Score: **68**/100
 
 ## KONE (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84**
 - [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **84**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **79**
 
 ## KONE Business Services (7)
 
@@ -5704,10 +5703,12 @@ Haszno Score: **69**/100
 
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **69**
 
-## Siemens (3)
+## Siemens (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
+- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **76**
 - [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
 - [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
 - [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **71**

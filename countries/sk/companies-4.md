@@ -342,10 +342,10 @@ Haszno Score: **66**/100
 
 ## Regus (3)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **70**
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **70**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **65**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **65**
 - [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **65**
 
 ## REHAU Industries s.r.o. (2)
@@ -1489,10 +1489,13 @@ Haszno Score: **65**/100
 - [Zubný lekár/zubná lekárka v Shvets Dental Clinic](https://haszno.com/hu/allasok/kulso/582075) – Drieňová 1G, Ružinov · **61**
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **69**
 
-## Siemens (4)
+## Siemens (7)
 
 Haszno Score: **76**/100
 
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **76**
+- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **76**
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80**
 - [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
 - [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
@@ -4670,10 +4673,11 @@ Haszno Score: **70**/100
 
 - [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
-## TESCO STORES SR, a.s. (33)
+## TESCO STORES SR, a.s. (34)
 
 Haszno Score: **70**/100
 
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – Trenčín · **74** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – Bratislava · **74** · 🆕
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
@@ -5784,10 +5788,10 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (3)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
-- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **72**
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
+- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**
 - [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
 
 ## UNIQA Group Services (20)

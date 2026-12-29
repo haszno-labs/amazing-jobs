@@ -511,9 +511,9 @@ Haszno Score: **74**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
 
 ## Veolia Energia Slovensko, a. s. (3)
 

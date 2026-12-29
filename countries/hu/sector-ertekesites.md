@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-437 open jobs · 253 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
+443 open jobs · 255 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
 - [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
@@ -15,6 +15,11 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Shell Hungary Kereskedelmi Zrt. – Dunakeszi · **85** · 🆕
 - [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
+- [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
+- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – ÉSZAK-KELET FLÓRA Kft. – Miskolc · **83** · 🆕
+- [Értékesítő Békéscsaba](https://haszno.com/hu/allasok/kulso/775548) – Royal Traktor Zrt. – Békéscsaba · **88** · 🆕
+- [Értékesítési asszisztens Pápa](https://haszno.com/hu/allasok/kulso/775547) – Royal Traktor Zrt. – Pápa · **84** · 🆕
 - [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771797) – Powerprozesse – Budapest · remote · **76** · 🆕
 - [Vertriebsassistenz (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771796) – Powerprozesse – Budapest · remote · **76** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
@@ -22,7 +27,6 @@
 - [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pepco Hungary Kft. – Pécs · **88** · 🆕
 - [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Lpp Hungary Kft. – Kecskemét · **88** · 🆕
 - [Groups &amp; Events Sales Manager](https://haszno.com/hu/allasok/kulso/769628) – Ihi Magyarország Zrt. – Budapest · **86** · 🆕
-- [Telefonos értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/761013) – Natural Pharmaceuticals Kft. – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -86,12 +90,13 @@ Haszno Score: **73**/100
 
 - [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **73**
 
-## ALDI (4)
+## ALDI (5)
 
 Haszno Score: **80**/100
 
+- [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/775564) – Szolnok · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
-- [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **82**
+- [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **77**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – Szentes · **77**
 - [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **77**
 
@@ -373,9 +378,9 @@ Haszno Score: **72**/100
 
 ## DEKRA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **75**
+- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **70**
 
 ## DEKRA Technology &amp; Services (1)
 
@@ -514,6 +519,12 @@ Haszno Score: **61**/100
 Haszno Score: **80**/100
 
 - [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – Budapest · **80**
+
+## ÉSZAK-KELET FLÓRA Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **83** · 🆕
 
 ## Eurofins (1)
 
@@ -896,7 +907,7 @@ Haszno Score: **68**/100
 
 ## Lidl (25)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Üzletvezető - Gyöngyös, Budai Nagy Antal tér 10. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/761029) – Gyöngyös · **84**
 - [Üzletvezető - Salgótarján, Csokonai út 23. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/761028) – Salgótarján · **84**
@@ -913,12 +924,12 @@ Haszno Score: **81**/100
 - [Bolti dolgozó - Kőszeg, Cáki u. 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644113) – Kőszeg · **77**
 - [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **77**
 - [Bolti dolgozó - Kaposvár., Füredi út 97. (6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644105) – Kaposvár · **77**
-- [Területi értékesítési vezető - Közép- és Dél-Magyarország](https://haszno.com/hu/allasok/kulso/644095) – Kiskunfélegyháza · **80**
-- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **82**
-- [Bolti dolgozó - Ajka, Hársfa utca 1/A (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644089) – Ajka · **82**
+- [Területi értékesítési vezető - Közép- és Dél-Magyarország](https://haszno.com/hu/allasok/kulso/644095) – Kiskunfélegyháza · **75**
+- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **77**
+- [Bolti dolgozó - Ajka, Hársfa utca 1/A (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644089) – Ajka · **77**
 - [Bolti dolgozó - Sümeg, Fehérkő u. 1/1. (6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644079) – Sümeg · **82**
-- [Bolti dolgozó - Körmend, Dr. Remetei Filep utca 2. (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644078) – Körmend · **82**
-- [Bolti dolgozó-Gyula (6 órás munkarend)](https://haszno.com/hu/allasok/kulso/644072) – Gyula · **82**
+- [Bolti dolgozó - Körmend, Dr. Remetei Filep utca 2. (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644078) – Körmend · **77**
+- [Bolti dolgozó-Gyula (6 órás munkarend)](https://haszno.com/hu/allasok/kulso/644072) – Gyula · **77**
 - [Bolti dolgozó- Vecsés, Fő u. 244. (7,6,4 órás munkaidőben)](https://haszno.com/hu/allasok/kulso/644063) – Vecsés · **84**
 - [Bolti dolgozó - Budapest XVII. Pesti út 2. (8,7,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644058) – Budapest · **84**
 - [Bolti dolgozó- Budapest XVII.ker, Pesti út 237/H (8,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644057) – Budapest · **84**
@@ -1108,7 +1119,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Telefonos értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/761013) – Budapest · **78** · 🆕
+- [Telefonos értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/761013) – Budapest · **78**
 
 ## Nobel Biocare (1)
 
@@ -1396,6 +1407,15 @@ Haszno Score: **80**/100
 
 - [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **80**
 
+## Royal Traktor Zrt. (4)
+
+Haszno Score: **87**/100
+
+- [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Kecskemét · **88** · 🆕
+- [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Kecskemét · **88** · 🆕
+- [Értékesítő Békéscsaba](https://haszno.com/hu/allasok/kulso/775548) – Békéscsaba · **88** · 🆕
+- [Értékesítési asszisztens Pápa](https://haszno.com/hu/allasok/kulso/775547) – Pápa · **84** · 🆕
+
 ## Sandoz Hungária (2)
 
 Haszno Score: **73**/100
@@ -1581,9 +1601,9 @@ Haszno Score: **72**/100
 
 ## Tumlare Corporation Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **73**
+- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **71**
 
 ## Tungsten Automation (1)
 
@@ -1646,9 +1666,9 @@ Haszno Score: **68**/100
 
 ## Veolia (1)
 
-Haszno Score: **93**/100
+Haszno Score: **90**/100
 
-- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **93**
+- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **90**
 
 ## Vistra Corporate Services (Sea) Pte. Ltd (1)
 
@@ -1677,10 +1697,10 @@ Haszno Score: **65**/100
 
 ## WHC Diák Iskolaszövetkezet (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Pénztáros diákmunka - Pécs (WHC022581)](https://haszno.com/hu/allasok/kulso/771826) – Pécs · **88**
-- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
+- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **75**
 
 ## wherewework Jobs (1)
 

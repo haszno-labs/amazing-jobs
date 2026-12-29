@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,759 open jobs · 6,850 companies · Haszno Score 72/100 · 🆕 335 new in 24 h
+9,759 open jobs · 6,850 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## Long Branch Farms LLC (1)
-
-Haszno Score: **72**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705050) – Moro, AR · **72**
 
 ## Longhorn Energy &amp; Transportation (1)
 
@@ -1240,9 +1234,9 @@ Haszno Score: **74**/100
 
 ## Maya HTT (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/621156) – United States · remote · **68**
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/621156) – United States · remote · **66**
 
 ## Mayclin Farms Partnership (1)
 
@@ -2354,16 +2348,16 @@ Haszno Score: **61**/100
 
 ## Mineralys Therapeutics (8)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Territory Manager - Port Charlotte, FL](https://haszno.com/hu/allasok/kulso/688737) – United States · remote · **80**
 - [Territory Manager - Tacoma, WA](https://haszno.com/hu/allasok/kulso/688731) – United States · remote · **80**
-- [Manager, Internal Controls](https://haszno.com/hu/allasok/kulso/621153) – United States · remote · **75**
-- [Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA](https://haszno.com/hu/allasok/kulso/621149) – United States · remote · **73**
-- [Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains](https://haszno.com/hu/allasok/kulso/621142) – United States · remote · **73**
-- [Territory Manager - Cleveland, TN](https://haszno.com/hu/allasok/kulso/621137) – United States · remote · **75**
-- [Territory Manager - Pittsburgh, PA](https://haszno.com/hu/allasok/kulso/621136) – United States · remote · **75**
-- [Territory Manager - Tulsa, OK](https://haszno.com/hu/allasok/kulso/621133) – United States · remote · **75**
+- [Manager, Internal Controls](https://haszno.com/hu/allasok/kulso/621153) – United States · remote · **73**
+- [Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA](https://haszno.com/hu/allasok/kulso/621149) – United States · remote · **71**
+- [Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains](https://haszno.com/hu/allasok/kulso/621142) – United States · remote · **71**
+- [Territory Manager - Cleveland, TN](https://haszno.com/hu/allasok/kulso/621137) – United States · remote · **73**
+- [Territory Manager - Pittsburgh, PA](https://haszno.com/hu/allasok/kulso/621136) – United States · remote · **73**
+- [Territory Manager - Tulsa, OK](https://haszno.com/hu/allasok/kulso/621133) – United States · remote · **73**
 
 ## Mink Turf Farms, LLC (1)
 
@@ -2418,7 +2412,7 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Associate Director, Regional Access - Central Region](https://haszno.com/hu/allasok/kulso/706487) – United States · remote · **80**
-- [Associate Director, Regional Access - Central Region](https://haszno.com/hu/allasok/kulso/609603) – United States · **72**
+- [Associate Director, Regional Access - Central Region](https://haszno.com/hu/allasok/kulso/609603) – United States · **70**
 - [Global Scientific Director - Liver Disease](https://haszno.com/hu/allasok/kulso/520815) – United States · remote · **73**
 - [Medical Science Liaison, New England](https://haszno.com/hu/allasok/kulso/520813) – United States · remote · **73**
 - [Regional Access Director (RAD)](https://haszno.com/hu/allasok/kulso/520811) – United States · remote · **73**
@@ -3685,7 +3679,7 @@ Haszno Score: **70**/100
 - [Sr. Specialist, Customer Account - Albertsons](https://haszno.com/hu/allasok/kulso/647865) – United States · **70**
 - [Senior Finance Analyst - 71 Wellness](https://haszno.com/hu/allasok/kulso/647860) – United States · **70**
 - [Procurement Category Manager - Marketing - 71 Wellness](https://haszno.com/hu/allasok/kulso/647855) – United States · **70**
-- [Senior Analyst, Finance Co-Pilot - Sales - 71 Wellness (Holbrook, NY, US, 11741)](https://haszno.com/hu/allasok/kulso/609624) – United States · **70**
+- [Senior Analyst, Finance Co-Pilot - Sales - 71 Wellness (Holbrook, NY, US, 11741)](https://haszno.com/hu/allasok/kulso/609624) – United States · **68**
 
 ## NetBox Labs (3)
 
@@ -6608,10 +6602,10 @@ Haszno Score: **64**/100
 
 ## Pitney Bowes (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Supplies Sales](https://haszno.com/hu/allasok/kulso/675727) – United States · **73**
-- [Renewal Account Executive (Based in US in EST &amp; CST)](https://haszno.com/hu/allasok/kulso/609569) – United States · **68**
+- [Renewal Account Executive (Based in US in EST &amp; CST)](https://haszno.com/hu/allasok/kulso/609569) – United States · **66**
 
 ## Pitts Farms II (1)
 
@@ -8544,9 +8538,9 @@ Haszno Score: **77**/100
 
 ## Regeneron (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Associate Manager, Toxicology Operations](https://haszno.com/hu/allasok/kulso/609585) – United States · **65**
+- [Associate Manager, Toxicology Operations](https://haszno.com/hu/allasok/kulso/609585) – United States · **63**
 
 ## Regnology (1)
 
@@ -9091,10 +9085,10 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Mission Executive, USSF](https://haszno.com/hu/allasok/kulso/762054) – United States · remote · **78** · 🆕
-- [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/762051) – United States · remote · **76** · 🆕
-- [Platform Engineer III](https://haszno.com/hu/allasok/kulso/762049) – United States · remote · **80** · 🆕
-- [Senior Platform Engineer (GCP)](https://haszno.com/hu/allasok/kulso/762047) – United States · remote · **80** · 🆕
+- [Mission Executive, USSF](https://haszno.com/hu/allasok/kulso/762054) – United States · remote · **78**
+- [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/762051) – United States · remote · **76**
+- [Platform Engineer III](https://haszno.com/hu/allasok/kulso/762049) – United States · remote · **80**
+- [Senior Platform Engineer (GCP)](https://haszno.com/hu/allasok/kulso/762047) – United States · remote · **80**
 - [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/666390) – United States · **70**
 
 ## Rising View Harvesting, LLC. (1)
@@ -9458,10 +9452,10 @@ Haszno Score: **64**/100
 
 ## Rochester Regional Health (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Manager, Governance, Risk &amp; Compliance](https://haszno.com/hu/allasok/kulso/675640) – United States · **73**
-- [Billing Compliance Auditor - Senior](https://haszno.com/hu/allasok/kulso/609589) – United States · **68**
+- [Billing Compliance Auditor - Senior](https://haszno.com/hu/allasok/kulso/609589) – United States · **66**
 
 ## Rock Bottom Farms, Inc. (1)
 
@@ -10591,9 +10585,9 @@ Haszno Score: **65**/100
 
 ## Savista (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Inpatient Coder - Community Hospital](https://haszno.com/hu/allasok/kulso/609559) – United States · **65**
+- [Inpatient Coder - Community Hospital](https://haszno.com/hu/allasok/kulso/609559) – United States · **63**
 
 ## SavvyMoney (2)
 
@@ -10643,9 +10637,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Patent Attorney](https://haszno.com/hu/allasok/kulso/621152) – United States · remote · **77**
-- [Payments &amp; Lending Counsel](https://haszno.com/hu/allasok/kulso/621148) – United States · remote · **73**
-- [Trademark Associate](https://haszno.com/hu/allasok/kulso/621141) – United States · remote · **75**
+- [Patent Attorney](https://haszno.com/hu/allasok/kulso/621152) – United States · remote · **75**
+- [Payments &amp; Lending Counsel](https://haszno.com/hu/allasok/kulso/621148) – United States · remote · **71**
+- [Trademark Associate](https://haszno.com/hu/allasok/kulso/621141) – United States · remote · **73**
 - [Commercial Litigation Associate](https://haszno.com/hu/allasok/kulso/551051) – United States · remote · **75**
 - [Labor &amp; Employment Partner](https://haszno.com/hu/allasok/kulso/551049) – United States · remote · **75**
 - [Litigation Associate](https://haszno.com/hu/allasok/kulso/551047) – United States · remote · **73**
@@ -11438,14 +11432,14 @@ Haszno Score: **81**/100
 
 ## Shields Health Solutions (6)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Clinical Pharmacist (TX License Required)](https://haszno.com/hu/allasok/kulso/766407) – United States · remote · **76** · 🆕
-- [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/621157) – United States · remote · **71**
-- [Clinical Pharmacist- Delaware License Required](https://haszno.com/hu/allasok/kulso/621147) – United States · remote · **71**
-- [Clinical Pharmacist - TN License Required](https://haszno.com/hu/allasok/kulso/621145) – United States · remote · **71**
-- [Director, Operations (Specialty Pharmacy)](https://haszno.com/hu/allasok/kulso/621139) – United States · remote · **75**
-- [Patient Outreach Supervisor - Certified Pharmacy Technician](https://haszno.com/hu/allasok/kulso/621129) – United States · remote · **73**
+- [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/621157) – United States · remote · **69**
+- [Clinical Pharmacist- Delaware License Required](https://haszno.com/hu/allasok/kulso/621147) – United States · remote · **69**
+- [Clinical Pharmacist - TN License Required](https://haszno.com/hu/allasok/kulso/621145) – United States · remote · **69**
+- [Director, Operations (Specialty Pharmacy)](https://haszno.com/hu/allasok/kulso/621139) – United States · remote · **73**
+- [Patient Outreach Supervisor - Certified Pharmacy Technician](https://haszno.com/hu/allasok/kulso/621129) – United States · remote · **71**
 
 ## Shields Honey Co Inc (1)
 

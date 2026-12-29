@@ -338,9 +338,9 @@ Haszno Score: **71**/100
 
 ## Sobi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **73**
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **71**
 
 ## Speechify (1)
 

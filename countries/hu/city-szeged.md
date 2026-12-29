@@ -79,9 +79,9 @@ Haszno Score: **88**/100
 
 ## DEKRA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **75**
+- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **70**
 
 ## E Hungary Zrt. (1)
 

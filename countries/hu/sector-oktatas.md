@@ -307,10 +307,10 @@ Haszno Score: **66**/100
 
 ## Sárospataki Tankerületi Központ (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [5 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/710036) – Sátoraljaújhely · **70**
-- [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **78**
+- [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **73**
 
 ## Schott Hungary Kft. (1)
 
@@ -326,9 +326,9 @@ Haszno Score: **81**/100
 
 ## Szederinda Óvoda és Konyha (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **71**
+- [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **66**
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 

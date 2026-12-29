@@ -1,14 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-185 open jobs · 112 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+186 open jobs · 113 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – DHL – Budapest · **84** · 🆕
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -208,6 +209,12 @@ Haszno Score: **69**/100
 
 - [Aktuelle Jobangebote weltweit](https://haszno.com/hu/allasok/kulso/710020) – Budapest · **69**
 
+## DHL (1)
+
+Haszno Score: **84**/100
+
+- [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – Budapest · **84** · 🆕
+
 ## Diákmunka \| euDiákok Iskolaszövetkezet (22)
 
 Haszno Score: **68**/100
@@ -336,9 +343,9 @@ Haszno Score: **72**/100
 
 ## Groupama (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kármenedzser (utasbiztosítás)](https://haszno.com/hu/allasok/kulso/659292) – Budapest · **78**
+- [Kármenedzser (utasbiztosítás)](https://haszno.com/hu/allasok/kulso/659292) – Budapest · **73**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -417,9 +424,9 @@ Haszno Score: **73**/100
 
 ## Körös-Vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **75**
+- [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **70**
 
 ## KUMA - Kunstacademie Maldegem (1)
 
@@ -616,9 +623,9 @@ Haszno Score: **84**/100
 
 ## Ruby (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **71**
+- [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **66**
 
 ## Rudi Transport Kft (1)
 
@@ -733,9 +740,9 @@ Haszno Score: **83**/100
 
 ## UNION Vienna Insurance Group Biztosító Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **83**
+- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
 
 ## VÖRÖSKŐ Kft. (1)
 

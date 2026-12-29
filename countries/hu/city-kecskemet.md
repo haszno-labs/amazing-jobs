@@ -1,14 +1,17 @@
 # Kecskemét · Hungary – Magyarország
 
-58 open jobs · 36 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+61 open jobs · 37 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Trenkwalder – Kecskemét · **77** · 🆕
+- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Royal Traktor Zrt. – Kecskemét · **86** · 🆕
+- [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
+- [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Graboplast Zrt. – Kecskemét · **78** · 🆕
 - [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Yves Chantre Hungary Kft. – Kecskemét · **78** · 🆕
 - [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Lpp Hungary Kft. – Kecskemét · **88** · 🆕
@@ -155,10 +158,10 @@ Haszno Score: **85**/100
 
 ## Mercedes-Benz Group (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
-- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **75**
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
 
 ## Meta Hungary Kft. (2)
@@ -199,6 +202,14 @@ Haszno Score: **78**/100
 Haszno Score: **74**/100
 
 - [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **74**
+
+## Royal Traktor Zrt. (3)
+
+Haszno Score: **87**/100
+
+- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Kecskemét · **86** · 🆕
+- [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Kecskemét · **88** · 🆕
+- [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Kecskemét · **88** · 🆕
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

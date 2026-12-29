@@ -1760,7 +1760,7 @@
 
 ## Nitra Region (7)
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75**
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82**
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **68**
@@ -3386,7 +3386,7 @@
 
 ## Záhor (1)
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – O'Reilly Auto Parts – Záhor · **80**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – O'Reilly Auto Parts – Záhor · **75**
 
 ## Záhorská Bystrica (2)
 

@@ -1,8 +1,12 @@
 # Békéscsaba · Hungary – Magyarország
 
-22 open jobs · 15 companies · Haszno Score 78/100
+23 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Értékesítő Békéscsaba](https://haszno.com/hu/allasok/kulso/775548) – Royal Traktor Zrt. – Békéscsaba · **88** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -37,9 +41,9 @@ Haszno Score: **73**/100
 
 ## Lidl (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **82**
+- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **77**
 
 ## Magyar Allamkincstar (1)
 
@@ -75,6 +79,12 @@ Haszno Score: **81**/100
 Haszno Score: **83**/100
 
 - [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **83**
+
+## Royal Traktor Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [Értékesítő Békéscsaba](https://haszno.com/hu/allasok/kulso/775548) – Békéscsaba · **88** · 🆕
 
 ## Trenkwalder (1)
 

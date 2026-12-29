@@ -320,6 +320,6 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **72**
+- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**

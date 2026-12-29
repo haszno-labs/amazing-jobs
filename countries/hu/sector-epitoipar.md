@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-291 open jobs · 199 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+289 open jobs · 198 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -14,6 +14,7 @@
 - [Lakatos, Hegesztő](https://haszno.com/hu/allasok/kulso/769778) – Als Technika Gyártó Kereskedelmi és Szolgáltató Kft. – Feked · **78** · 🆕
 - [Ingatlanreferensek](https://haszno.com/hu/allasok/kulso/769750) – Gold House Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Royal Traktor Zrt. – Kecskemét · **86** · 🆕
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Graboplast Zrt. – Kecskemét · **78** · 🆕
 - [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Otp Ingatlanpont Kft. – Budapest · **81** · 🆕
 - [Gépész karbantartó](https://haszno.com/hu/allasok/kulso/769649) – Budapesti Gazdasagtudomanyi Egyetem – Budapest · **81** · 🆕
@@ -180,10 +181,10 @@ Haszno Score: **70**/100
 
 ## Boschung Ejt Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Devavanya · **81**
-- [Autószerelő / Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/629872) – Devavanya · **76**
+- [Autószerelő / Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/629872) – Devavanya · **74**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
@@ -378,12 +379,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/218746) – Budapest · **73**
-
-## Faerch Group (1)
-
-Haszno Score: **60**/100
-
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **60**
 
 ## Ferropharma Kft. (1)
 
@@ -995,6 +990,12 @@ Haszno Score: **83**/100
 
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**
 
+## Royal Traktor Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Kecskemét · **86** · 🆕
+
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 
 Haszno Score: **70**/100
@@ -1045,9 +1046,9 @@ Haszno Score: **74**/100
 
 ## Seiren Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **76**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **74**
 
 ## Semmelweis University (1)
 
@@ -1177,12 +1178,11 @@ Haszno Score: **71**/100
 
 - [Junior Felvonószerelő (Munkaviszony melletti képzési program)](https://haszno.com/hu/allasok/kulso/567059) – Budapest · **71**
 
-## Top-Estate Kft. (2)
+## Top Estate Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
-- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **68**
 
 ## Trendo Corner Kft. (1)
 
@@ -1229,12 +1229,6 @@ Haszno Score: **78**/100
 
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Dunafoldvar · **78**
 
-## Városgazda XVIII. kerület Nonprofit Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Villanyszerelő (Budapest 18. kerület)](https://haszno.com/hu/allasok/kulso/492137) – Budapest · **71**
-
 ## Varosi Ingatlaniroda Kft. (1)
 
 Haszno Score: **78**/100
@@ -1243,10 +1237,10 @@ Haszno Score: **78**/100
 
 ## Veolia (3)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
-- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **95**
+- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **92**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **92**
 
 ## Veolia Energia Magyarország Zrt. (1)

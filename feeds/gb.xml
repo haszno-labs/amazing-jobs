@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T08:09:20.133Z</updated>
+  <updated>2026-12-29T12:12:00.451Z</updated>
+  <entry>
+    <title>Senior Lead - AI Engineer - LLM's and Agents – RES</title>
+    <id>https://haszno.com/hu/allasok/kulso/775541</id>
+    <link href="https://haszno.com/hu/allasok/kulso/775541"/>
+    <published>2026-12-29T11:43:48.615Z</published>
+    <updated>2026-12-29T11:43:48.615Z</updated>
+    <summary>Glasgow, Scotland, UK · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Data Scientist, Enterprise Analytics – GitLab</title>
     <id>https://haszno.com/hu/allasok/kulso/770413</id>
@@ -107,8 +115,8 @@
     <id>https://haszno.com/hu/allasok/kulso/762284</id>
     <link href="https://haszno.com/hu/allasok/kulso/762284"/>
     <published>2026-12-28T18:44:45.548Z</published>
-    <updated>2026-12-28T18:44:45.548Z</updated>
-    <summary>Kings Langley, England, UK · Haszno Score 71/100</summary>
+    <updated>2026-12-29T12:12:00.451Z</updated>
+    <summary>Kings Langley, England, UK · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Director, Direct Sales – Mozilla</title>
@@ -397,13 +405,5 @@
     <published>2026-12-27T21:24:40.000Z</published>
     <updated>2026-12-27T21:24:40.000Z</updated>
     <summary>United Kingdom · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Manager (North) – Ajax Systems</title>
-    <id>https://haszno.com/hu/allasok/kulso/741797</id>
-    <link href="https://haszno.com/hu/allasok/kulso/741797"/>
-    <published>2026-12-27T12:43:01.000Z</published>
-    <updated>2026-12-27T12:43:01.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

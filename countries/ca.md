@@ -274,9 +274,9 @@ Haszno Score: **68**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **72**
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **70**
 
 ## Checkit (1)
 
@@ -555,9 +555,9 @@ Haszno Score: **70**/100
 
 ## Fortrea (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **75**
+- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **73**
 
 ## Fragomen (1)
 
@@ -1378,7 +1378,7 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **80**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **75**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **80**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **73**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **77**
@@ -1412,11 +1412,11 @@ Haszno Score: **72**/100
 
 ## Trolley (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **69**
-- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **69**
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **71**
+- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **67**
+- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **67**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **69**
 
 ## TTEC Digital (2)
 
@@ -1449,9 +1449,9 @@ Haszno Score: **79**/100
 
 ## Varicent (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **64**
+- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **62**
 
 ## Veeva Systems (1)
 

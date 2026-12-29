@@ -6058,10 +6058,10 @@ Haszno Score: **74**/100
 
 ## UNIQA CZ (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
-- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **72**
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
+- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**
 
 ## UNIQA Mgr. Erich Makai (1)
 

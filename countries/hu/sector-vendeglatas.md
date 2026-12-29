@@ -1,12 +1,13 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-185 open jobs · 91 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+186 open jobs · 92 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. – Dany · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
 - [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Ballia Kft. – Pécs · **78** · 🆕
 - [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Yves Chantre Hungary Kft. – Kecskemét · **78** · 🆕
@@ -66,9 +67,9 @@ Haszno Score: **72**/100
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **69**
+- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **64**
 
 ## Arrabona Burger Kft. (1)
 
@@ -394,6 +395,12 @@ Haszno Score: **70**/100
 - [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **71**
 - [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **69**
 
+## Malom Hotel és Étterem Kft. (1)
+
+Haszno Score: **77**/100
+
+- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Debrecen · **77** · 🆕
+
 ## Marriott International (1)
 
 Haszno Score: **76**/100
@@ -523,9 +530,9 @@ Haszno Score: **81**/100
 
 ## Prodiák Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **90**
+- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
 
 ## PULLMAN (1)

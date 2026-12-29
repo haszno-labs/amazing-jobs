@@ -13,9 +13,9 @@
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **80**
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **83**
 
 ## Abbott (2)
 

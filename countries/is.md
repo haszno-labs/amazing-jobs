@@ -1,14 +1,14 @@
 # Iceland – Izland
 
-3 open jobs · 3 companies · Haszno Score 71/100
+3 open jobs · 3 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Alvotech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Specialist, USP NPI](https://haszno.com/hu/allasok/kulso/538008) – Iceland · **70**
+- [Senior Specialist, USP NPI](https://haszno.com/hu/allasok/kulso/538008) – Iceland · **68**
 
 ## Asana (1)
 

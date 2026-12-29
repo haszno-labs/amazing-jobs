@@ -2870,7 +2870,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75** · 🆕
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75**
 
 ## MWS Casting s.r.o. (1)
 
@@ -3725,9 +3725,9 @@ Haszno Score: **71**/100
 
 ## O'Reilly Auto Parts (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **80**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **75**
 - [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
 
 ## O2 Financial Services s.r.o. (1)

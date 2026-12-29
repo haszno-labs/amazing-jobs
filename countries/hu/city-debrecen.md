@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+112 open jobs · 73 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
@@ -104,9 +105,9 @@ Haszno Score: **83**/100
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **73**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **68**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -283,6 +284,12 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Debrecen · **80**
+
+## Malom Hotel és Étterem Kft. (1)
+
+Haszno Score: **77**/100
+
+- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Debrecen · **77** · 🆕
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 

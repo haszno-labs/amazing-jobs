@@ -681,9 +681,9 @@ Haszno Score: **78**/100
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **76**
+- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **71**
 
 ## Kaufland Slovenská republika v.o.s. (5)
 

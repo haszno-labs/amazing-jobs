@@ -31,9 +31,9 @@ Haszno Score: **70**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **81**
+- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **84**
 
 ## Affidea Group Kft. (3)
 
@@ -226,10 +226,10 @@ Haszno Score: **83**/100
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/639783) – Budapest · **81**
-- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **86**
+- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **81**
 
 ## Eurofins Medserv Kft. (1)
 
@@ -552,10 +552,10 @@ Haszno Score: **75**/100
 
 ## Richter Gedeon Nyrt. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **88**
-- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **78**
+- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **73**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **70**
 - [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **74**
@@ -675,9 +675,9 @@ Haszno Score: **80**/100
 
 ## Veolia (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [Műszakvezető-laboráns](https://haszno.com/hu/allasok/kulso/583617) – Oroszlány · **91**
+- [Műszakvezető-laboráns](https://haszno.com/hu/allasok/kulso/583617) – Oroszlány · **88**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 

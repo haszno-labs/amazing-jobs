@@ -21,7 +21,7 @@ Haszno Score: **79**/100
 
 - [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **82** · 🆕
 - [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82** · 🆕
-- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **77**
+- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **75**
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **75**
 
 ## BJAK (11)

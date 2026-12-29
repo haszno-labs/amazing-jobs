@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-282 open jobs · 174 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+281 open jobs · 174 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,12 +144,12 @@ Haszno Score: **68**/100
 
 ## Bosch (5)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
 - [CNC operátor](https://haszno.com/hu/allasok/kulso/599205) – Maklár · **86**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **90**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
 
 ## Boss Hungaria Kft. (1)
@@ -668,9 +668,9 @@ Haszno Score: **88**/100
 
 ## Mercedes-Benz Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **75**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
@@ -774,12 +774,11 @@ Haszno Score: **84**/100
 - [CNC gépkezelő (4 műszakos munkarend) - 15.kerület](https://haszno.com/hu/allasok/kulso/694402) – Budapest · **84**
 - [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **84**
 
-## Opus Cégcsoport (2)
+## Opus Cégcsoport (1)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **62**
 
 ## Opus Titasz Zrt. (4)
 
@@ -1039,7 +1038,7 @@ Haszno Score: **78**/100
 
 ## Trenkwalder (20)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **77** · 🆕
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69** · 🆕
@@ -1048,10 +1047,10 @@ Haszno Score: **71**/100
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **69**
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **72**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Hungary · **64**
-- [Senior Folyamatmérnök](https://haszno.com/hu/allasok/kulso/641841) – Balassagyarmat · **72**
-- [Gyártástámogató Mérnök](https://haszno.com/hu/allasok/kulso/641840) – Balassagyarmat · **72**
-- [Termelési Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641839) – Balassagyarmat · **72**
-- [Vevői Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641838) – Balassagyarmat · **72**
+- [Senior Folyamatmérnök](https://haszno.com/hu/allasok/kulso/641841) – Balassagyarmat · **70**
+- [Gyártástámogató Mérnök](https://haszno.com/hu/allasok/kulso/641840) – Balassagyarmat · **70**
+- [Termelési Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641839) – Balassagyarmat · **70**
+- [Vevői Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641838) – Balassagyarmat · **70**
 - [Kovács gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/641834) – Kallo · **72**
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
 - [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **72**

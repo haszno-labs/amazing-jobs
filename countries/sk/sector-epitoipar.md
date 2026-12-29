@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-114 open jobs · 89 companies · Haszno Score 74/100
+115 open jobs · 90 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -455,6 +455,12 @@ Haszno Score: **81**/100
 Haszno Score: **79**/100
 
 - [Servisný technik - elektronik, elektrotechnik](https://haszno.com/hu/allasok/kulso/578910) – Bernolákovo · **79**
+
+## Siemens (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
 
 ## Siemens Slovensko (1)
 

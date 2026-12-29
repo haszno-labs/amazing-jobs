@@ -290,9 +290,9 @@ Haszno Score: **65**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80**
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **78**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**
 

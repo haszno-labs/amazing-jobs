@@ -22,9 +22,9 @@
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **80**
+- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **83**
 
 ## ALMPES Contact Center (1)
 

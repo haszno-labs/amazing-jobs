@@ -1,17 +1,18 @@
 # Pécs · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
+57 open jobs · 42 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Trenkwalder – Pécs · **77** · 🆕
+- [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
+- [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
 - [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Ballia Kft. – Pécs · **78** · 🆕
 - [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pepco Hungary Kft. – Pécs · **88** · 🆕
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Futar Hr Kft. – Pécs · **73** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -86,7 +87,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Pécs · **73** · 🆕
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Pécs · **73**
 
 ## Harman Becker Kft. (1)
 
@@ -182,12 +183,12 @@ Haszno Score: **71**/100
 
 ## Prodiák Iskolaszövetkezet (4)
 
-Haszno Score: **90**/100
+Haszno Score: **87**/100
 
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Pécs · **90** · 🆕
-- [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **90**
+- [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **85**
 - [Kutatási asszisztens](https://haszno.com/hu/allasok/kulso/659243) – Pécs · **90**
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **83**
 
 ## Raben Trans European Hungary Kft. (1)
 
@@ -203,9 +204,9 @@ Haszno Score: **88**/100
 
 ## Seiren Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **76**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **74**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -237,6 +238,13 @@ Haszno Score: **70**/100
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70** · 🆕
 
+## Tettye Forrásház Zrt. (2)
+
+Haszno Score: **86**/100
+
+- [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Pécs · **86** · 🆕
+- [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Pécs · **86** · 🆕
+
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
 Haszno Score: **73**/100
@@ -257,9 +265,9 @@ Haszno Score: **85**/100
 
 ## Veolia (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
+- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **88**
 
 ## Warema Sun Shading Systems Hungary Korlátolt Felelősségű Társaság (1)
 

@@ -1,13 +1,14 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-390 open jobs · 240 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+391 open jobs · 241 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
+- [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 - [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78** · 🆕
 - [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Coplanet AG – Hungary · **70** · 🆕
 - [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/762274) – Raiffeisen Bankengruppe – Budapest · **83** · 🆕
@@ -82,9 +83,9 @@ Haszno Score: **75**/100
 
 ## Álmosdi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/671798) – Álmosd · **81**
+- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/671798) – Álmosd · **76**
 
 ## Alpha Financial Markets Consulting (1)
 
@@ -291,9 +292,9 @@ Haszno Score: **80**/100
 
 ## Coface (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Country Commercial Analytics Specialist](https://haszno.com/hu/allasok/kulso/319234) – Hungary · remote · **75**
+- [Country Commercial Analytics Specialist](https://haszno.com/hu/allasok/kulso/319234) – Hungary · remote · **77**
 
 ## Computacenter (1)
 
@@ -811,10 +812,10 @@ Haszno Score: **81**/100
 
 ## KPMG (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **69**
-- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **64**
+- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **62**
 
 ## Kpmg Hungaria Kft. (1)
 
@@ -1412,6 +1413,12 @@ Haszno Score: **70**/100
 
 - [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **75**
 - [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **64**
+
+## Tettye Forrásház Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Pécs · **86** · 🆕
 
 ## Texval Kft. (1)
 

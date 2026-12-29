@@ -78,9 +78,9 @@ Haszno Score: **83**/100
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **73**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **68**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -188,9 +188,9 @@ Haszno Score: **80**/100
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **83**
+- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **78**
 
 ## Prohuman Zrt. (2)
 

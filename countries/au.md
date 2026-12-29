@@ -11,9 +11,9 @@
 
 ## ActiveCampaign (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **64**
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **62**
 
 ## Airlock Digital (1)
 

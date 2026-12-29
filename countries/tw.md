@@ -12,9 +12,9 @@ Haszno Score: **70**/100
 
 ## Houzz (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **63**
+- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **58**
 
 ## Lyte (1)
 

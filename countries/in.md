@@ -1,10 +1,10 @@
 # India
 
-319 open jobs · 216 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+319 open jobs · 216 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Globex Digital – Hyderabad, Telangana, India · **69** · 🆕
 - [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – Customertimes – India · **80** · 🆕
@@ -23,8 +23,6 @@
 - [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
 - [SLIMS Technical Consultant](https://haszno.com/hu/allasok/kulso/763148) – Agilent Technologies – India · **77** · 🆕
 - [Principal Consultant - Supply Chain Planning](https://haszno.com/hu/allasok/kulso/757657) – Simbus Technologies Pvt Ltd – India · **78** · 🆕
-- [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – BrowserStack – India · **73** · 🆕
-- [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – Red Hat – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -34,9 +32,9 @@ Haszno Score: **68**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **80**
+- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **83**
 
 ## Abbott (2)
 
@@ -171,7 +169,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **73** · 🆕
+- [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **73**
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **73**
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **73**
 
@@ -213,9 +211,9 @@ Haszno Score: **60**/100
 
 ## Cerence (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – India · **70**
+- [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – India · **68**
 
 ## ChargePoint (1)
 
@@ -553,9 +551,9 @@ Haszno Score: **65**/100
 
 ## GitLab (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **75**
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **73**
 - [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **73**
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **74**
 
@@ -774,9 +772,9 @@ Haszno Score: **78**/100
 
 ## Mashreq (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – India · **70**
+- [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – India · **68**
 
 ## Matrix Global (1)
 
@@ -826,10 +824,10 @@ Haszno Score: **68**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **73**
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **73**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **68**
 
 ## Motive (2)
 
@@ -934,11 +932,11 @@ Haszno Score: **75**/100
 
 ## Parexel (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – India · **80**
 - [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – India · **75**
-- [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **75**
+- [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **73**
 
 ## PATH (1)
 
@@ -1060,7 +1058,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – India · **73** · 🆕
+- [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – India · **73**
 
 ## Refold AI (2)
 

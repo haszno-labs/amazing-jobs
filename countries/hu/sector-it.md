@@ -1,12 +1,13 @@
 # IT · Hungary – Magyarország
 
-381 open jobs · 223 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+382 open jobs · 224 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Coface – Hungary · remote · **82** · 🆕
 - [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hapa AG – Hungary · **70** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Fusion Consulting – Hungary · remote · **80** · 🆕
 - [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
@@ -25,13 +26,12 @@
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/760826) – Thyssenkrupp Components Technology Hungary Kft. – Hungary · **77** · 🆕
 - [Junior rendszerszervező](https://haszno.com/hu/allasok/kulso/760932) – Groupama Biztosito Zrt. – Budapest · **83** · 🆕
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
-- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Pannon Viz Zrt. – Győr · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **85**
+- [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **88**
 
 ## Accenture Korlátolt Felelősségű Tarsasag (2)
 
@@ -282,6 +282,12 @@ Haszno Score: **81**/100
 
 - [Junior Rendszergazda](https://haszno.com/hu/allasok/kulso/601426) – Tihany · **81**
 
+## Coface (1)
+
+Haszno Score: **82**/100
+
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Hungary · remote · **82** · 🆕
+
 ## Commit Smart Kft. (1)
 
 Haszno Score: **73**/100
@@ -338,9 +344,9 @@ Haszno Score: **76**/100
 
 ## DEPT® (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **86**
+- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **83**
 
 ## Deutsche Bahn (1)
 
@@ -413,9 +419,9 @@ Haszno Score: **85**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **77**
+- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **75**
 
 ## Elevenlabs (1)
 
@@ -772,9 +778,9 @@ Haszno Score: **70**/100
 
 ## Libri Bookline Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Windows szerver rendszergazda](https://haszno.com/hu/allasok/kulso/629777) – Budapest · **73**
+- [Senior Windows szerver rendszergazda](https://haszno.com/hu/allasok/kulso/629777) – Budapest · **71**
 
 ## Lifelancer (2)
 
@@ -1040,7 +1046,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **83**/100
 
-- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83** · 🆕
+- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83**
 
 ## Pannonjob Kft. (4)
 

@@ -204,9 +204,9 @@ Haszno Score: **70**/100
 
 ## Körber (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **68**
+- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **66**
 
 ## Mindrift (4)
 

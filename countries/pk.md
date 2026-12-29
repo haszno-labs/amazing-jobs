@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-27 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,9 +58,9 @@ Haszno Score: **73**/100
 
 ## HR Ways (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **65**
+- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **63**
 
 ## JWC Distribution Inc. (1)
 

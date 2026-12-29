@@ -1,14 +1,13 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 50 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+66 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
 - [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Melecs Ews GmbH Magyarországi Fióktelepe – Győr · **83** · 🆕
-- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Pannon Viz Zrt. – Győr · **83** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -30,9 +29,9 @@ Haszno Score: **75**/100
 
 ## Bardi Auto (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **82**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **77**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
 
 ## Bardon Bardon Kft. (1)
@@ -274,7 +273,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83** · 🆕
+- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83**
 - [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **73**
 
 ## Pannon Work Iskolaszövetkezet (1)

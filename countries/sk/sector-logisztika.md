@@ -438,9 +438,9 @@ Haszno Score: **73**/100
 
 ## O'Reilly Auto Parts (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **80**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **75**
 - [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
 
 ## OPmobility (1)

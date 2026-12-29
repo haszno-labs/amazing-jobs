@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,645 open jobs · 1,088 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+4,646 open jobs · 1,088 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -342,11 +342,12 @@ Haszno Score: **72**/100
 - [Resident Service Manager](https://haszno.com/hu/allasok/kulso/613413) – London · **72**
 - [Strategic Operations Manager](https://haszno.com/hu/allasok/kulso/554976) – London · **72**
 
-## RES (1)
+## RES (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/762284) – Kings Langley, England, UK · **71** · 🆕
+- [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/775541) – Glasgow, Scotland, UK · **74** · 🆕
+- [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/762284) – Kings Langley, England, UK · **74** · 🆕
 
 ## Resourcery Group (1)
 
@@ -1264,10 +1265,10 @@ Haszno Score: **81**/100
 
 ## Synthesia (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76**
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **74**
+- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **72**
 
 ## Sytner Group (9)
 

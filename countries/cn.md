@@ -1,10 +1,10 @@
 # China – Kína
 
-95 open jobs · 54 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+95 open jobs · 54 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **69** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
@@ -12,7 +12,6 @@
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
-- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
 
 ## ABB (2)
 
@@ -102,7 +101,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **77** · 🆕
+- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **77**
 
 ## Bracco (1)
 
@@ -165,9 +164,9 @@ Haszno Score: **69**/100
 
 ## Cummins (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **73**
+- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **71**
 
 ## Danaher (4)
 
@@ -224,9 +223,9 @@ Haszno Score: **70**/100
 
 ## HSBC (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **60**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **55**
 
 ## Orange Connex (1)
 

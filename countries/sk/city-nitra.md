@@ -1023,9 +1023,9 @@ Haszno Score: **77**/100
 
 ## Regus (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **70**
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **65**
 
 ## ROLFES, s. r. o. (1)
 

@@ -169,9 +169,9 @@ Haszno Score: **70**/100
 
 ## CrossCountry Consulting (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **68**
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **66**
 
 ## Cube Care (12)
 

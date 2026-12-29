@@ -62,9 +62,9 @@ Haszno Score: **35**/100
 
 ## INFUSE (1)
 
-Haszno Score: **44**/100
+Haszno Score: **46**/100
 
-- [Proofreader (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628156) – Hungary · **44**
+- [Proofreader (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628156) – Hungary · **46**
 
 ## Invisible Technologies (2)
 

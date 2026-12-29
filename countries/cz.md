@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
 - [HR Support Specialist with German and English](https://haszno.com/hu/allasok/kulso/774109) – PPG INDUSTRIES CZECH REPUBLIC, s.r.o. – Holandská 879, Brno-střed-Štýřice, Czechia · **79** · 🆕
@@ -16,8 +16,6 @@
 - [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **86** · 🆕
 - [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Futuro Invest – Praha · **59** · 🆕
 - [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Dotykačka ČR s.r.o. – Praha · **77** · 🆕
-- [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – ULLMANNA – Brno · **69** · 🆕
-- [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – recruitis.io s.r.o. – Hradec Králové · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -151,9 +149,9 @@ Haszno Score: **56**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **80**
+- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **83**
 
 ## A - Z papír, spol. s r.o. (1)
 
@@ -565,9 +563,9 @@ Haszno Score: **64**/100
 
 ## ADMASYS CZ s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **77**
+- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **75**
 
 ## ADOCAR s.r.o. (1)
 
@@ -7689,9 +7687,9 @@ Haszno Score: **56**/100
 
 ## Expandeo.com (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **69**
+- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **67**
 
 ## EXPERTDOCK s.r.o. (1)
 
@@ -10634,3 +10632,9 @@ Haszno Score: **64**/100
 Haszno Score: **66**/100
 
 - [Řidič kamionu MKD (M/Ž)](https://haszno.com/hu/allasok/kulso/561850) – Czechia · **66**
+
+## IDC CEMA s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**

@@ -238,11 +238,11 @@ Haszno Score: **77**/100
 
 ## GoDaddy (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – Bulgaria · remote · **78**
 - [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – Bulgaria · remote · **82**
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **80**
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78**
 
 ## HMG LINKS Ltd (7)
 

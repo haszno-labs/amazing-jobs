@@ -1,14 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-731 open jobs · 375 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+732 open jobs · 375 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – ENERGA s.r.o. – Slovakia · **76** · 🆕
 - [Technik/ skúšobný technik/-čka](https://haszno.com/hu/allasok/kulso/774126) – ENERGA s.r.o. – Slovakia · **76** · 🆕
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -1596,7 +1595,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75** · 🆕
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75**
 
 ## NAFTA a.s. (1)
 
@@ -1968,10 +1967,11 @@ Haszno Score: **77**/100
 
 - [Technický pracovník v elektrotechnickej firme](https://haszno.com/hu/allasok/kulso/585083) – Solivarská 1, Prešov · **77**
 
-## Siemens (1)
+## Siemens (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **76**
 - [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **71**
 
 ## Siemens Healthcare s. r. o. (1)

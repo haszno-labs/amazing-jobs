@@ -1,8 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-191 open jobs · 113 companies · Haszno Score 73/100
+192 open jobs · 113 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -318,10 +322,11 @@ Haszno Score: **74**/100
 - [Čašník/čka Barman/ka Barista/tka s praxou - Vinyl caffe &amp; bistro / Kult caffe &amp; bistro](https://haszno.com/hu/allasok/kulso/772548) – Prešov · **76**
 - [Samostatný BRUNCH &amp; BISTRO kuchár/kuchárka - Vinyl caffe/Kult bistro](https://haszno.com/hu/allasok/kulso/574686) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **71**
 
-## KRONOSPAN, s.r.o. (1)
+## KRONOSPAN, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82** · 🆕
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **75**
 
 ## LABAŠ s.r.o. (1)

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,759 open jobs · 6,850 companies · Haszno Score 72/100 · 🆕 335 new in 24 h
+9,759 open jobs · 6,850 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1084,10 +1084,10 @@ Haszno Score: **69**/100
 
 ## Strategic Education, Inc. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior Engineer - SaaS Applications](https://haszno.com/hu/allasok/kulso/680099) – United States · **81**
-- [Strategic Operations Partner](https://haszno.com/hu/allasok/kulso/609579) – United States · **76**
+- [Strategic Operations Partner](https://haszno.com/hu/allasok/kulso/609579) – United States · **74**
 
 ## Stratton Sheep Co. (1)
 
@@ -2703,7 +2703,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Designer (Temporary)](https://haszno.com/hu/allasok/kulso/762045) – United States · remote · **77** · 🆕
+- [Designer (Temporary)](https://haszno.com/hu/allasok/kulso/762045) – United States · remote · **77**
 
 ## The North Carolina Grower's Association, Inc. (1)
 
@@ -2852,13 +2852,13 @@ Haszno Score: **69**/100
 
 ## Think Academy US (6)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [1 on 1 High School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/621158) – United States · remote · **71**
-- [1-on-1 Lower Elementary Math Tutor (US Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/621151) – United States · remote · **71**
-- [1 on 1 Math Competition Tutor (US Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/621146) – United States · remote · **71**
-- [1-on-1 Middle School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/621140) – United States · remote · **71**
-- [Middle School Math Teacher](https://haszno.com/hu/allasok/kulso/621130) – United States · remote · **77**
+- [1 on 1 High School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/621158) – United States · remote · **69**
+- [1-on-1 Lower Elementary Math Tutor (US Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/621151) – United States · remote · **69**
+- [1 on 1 Math Competition Tutor (US Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/621146) – United States · remote · **69**
+- [1-on-1 Middle School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/621140) – United States · remote · **69**
+- [Middle School Math Teacher](https://haszno.com/hu/allasok/kulso/621130) – United States · remote · **75**
 - [1 on 1 High School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/551592) – United States · **70**
 
 ## THINKINK (1)
@@ -4450,9 +4450,9 @@ Haszno Score: **70**/100
 
 ## Unilever (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Lead Generation Specialist - Customer Development](https://haszno.com/hu/allasok/kulso/609620) – United States · **72**
+- [Lead Generation Specialist - Customer Development](https://haszno.com/hu/allasok/kulso/609620) – United States · **70**
 - [Senior Customer Business Manager, AD USA](https://haszno.com/hu/allasok/kulso/538018) – United States · **70**
 
 ## Unisys (2)
@@ -4551,10 +4551,10 @@ Haszno Score: **75**/100
 
 ## unybrands (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Creator Partnerships Specialist](https://haszno.com/hu/allasok/kulso/622385) – United States · **68**
-- [TikTok Shop Affiliate Coordinator (Sparkpod)](https://haszno.com/hu/allasok/kulso/609616) – United States · **68**
+- [TikTok Shop Affiliate Coordinator (Sparkpod)](https://haszno.com/hu/allasok/kulso/609616) – United States · **66**
 
 ## UOH UPS Inc (Ohio) (2)
 
@@ -4947,9 +4947,9 @@ Haszno Score: **78**/100
 
 ## Venice (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/609553) – United States · **65**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/609553) – United States · **63**
 
 ## VENTURA BRUSH GOATS LLC (1)
 
@@ -5873,7 +5873,7 @@ Haszno Score: **68**/100
 
 ## webAI (11)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Embedded Systems Engineer](https://haszno.com/hu/allasok/kulso/766405) – United States · remote · **78** · 🆕
 - [Forward Deployed Software Engineer](https://haszno.com/hu/allasok/kulso/766401) – United States · remote · **78** · 🆕
@@ -5881,11 +5881,11 @@ Haszno Score: **77**/100
 - [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/762042) – United States · remote · **78** · 🆕
 - [Mission Integration Engineer, Platform](https://haszno.com/hu/allasok/kulso/762040) – United States · remote · **80** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/762037) – United States · remote · **80** · 🆕
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/621150) – United States · remote · **75**
-- [Peer to Peer Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621143) – United States · remote · **75**
-- [CRDT Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621138) – United States · remote · **73**
-- [Edge Network Software Engineer](https://haszno.com/hu/allasok/kulso/621135) – United States · remote · **73**
-- [Mission Integration Engineer, Mobile](https://haszno.com/hu/allasok/kulso/621131) – United States · remote · **75**
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/621150) – United States · remote · **73**
+- [Peer to Peer Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621143) – United States · remote · **73**
+- [CRDT Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621138) – United States · remote · **71**
+- [Edge Network Software Engineer](https://haszno.com/hu/allasok/kulso/621135) – United States · remote · **71**
+- [Mission Integration Engineer, Mobile](https://haszno.com/hu/allasok/kulso/621131) – United States · remote · **73**
 
 ## Webb Farms (2)
 
@@ -5984,9 +5984,9 @@ Haszno Score: **79**/100
 
 ## WellSky (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Reimbursement Coordinator - Eligibility &amp; Authorization - Home Health &amp; Hospice](https://haszno.com/hu/allasok/kulso/609599) – United States · **65**
+- [Reimbursement Coordinator - Eligibility &amp; Authorization - Home Health &amp; Hospice](https://haszno.com/hu/allasok/kulso/609599) – United States · **63**
 
 ## Wellspring (1)
 
@@ -7291,10 +7291,10 @@ Haszno Score: **71**/100
 
 ## Zillow Group (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **75**
-- [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/609578) – United States · **70**
+- [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/609578) – United States · **68**
 - [Senior Software Development Engineer, FrontEnd](https://haszno.com/hu/allasok/kulso/521299) – United States · **68**
 
 ## Zimba Dairy Inc (1)
@@ -7331,9 +7331,9 @@ Haszno Score: **78**/100
 
 ## Zoetis (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Manager Regulatory Intelligence](https://haszno.com/hu/allasok/kulso/609575) – United States · **65**
+- [Manager Regulatory Intelligence](https://haszno.com/hu/allasok/kulso/609575) – United States · **63**
 
 ## Zone &amp;\#038; Co (2)
 
@@ -7347,7 +7347,7 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Tax Transactions &amp; Controversy Lead](https://haszno.com/hu/allasok/kulso/626970) – United States · **78**
-- [Renewal Operations Manager](https://haszno.com/hu/allasok/kulso/609582) – United States · **78**
+- [Renewal Operations Manager](https://haszno.com/hu/allasok/kulso/609582) – United States · **76**
 - [Staff Product Security Engineer](https://haszno.com/hu/allasok/kulso/521303) – United States · **76**
 
 ## Zoom Video Communications (1)
