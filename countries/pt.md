@@ -1,16 +1,15 @@
 # Portugal – Portugália
 
-69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+69 open jobs · 43 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **70** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **74** · 🆕
-- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Unit4 – Portugal · **70** · 🆕
 
 ## Accenture (1)
 
@@ -29,9 +28,9 @@ Haszno Score: **77**/100
 
 ## Air Apps (1)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **68**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **75**
 
 ## Bain &amp; Company (1)
 
@@ -294,4 +293,4 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **70** · 🆕
+- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **70**

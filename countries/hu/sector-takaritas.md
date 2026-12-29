@@ -1,14 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+55 open jobs · 41 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **75** · 🆕
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Fmmd Kft. – Budapest · **83** · 🆕
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapesti Gazdasagtudomanyi Egyetem – Budapest · **81** · 🆕
 
 ## Accor (1)
 
@@ -59,7 +57,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **81** · 🆕
+- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **81**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -122,7 +120,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **83** · 🆕
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **83**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 

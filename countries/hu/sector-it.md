@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-384 open jobs · 225 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
+388 open jobs · 225 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,17 +11,17 @@
 - [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hapa AG – Hungary · **70** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Fusion Consulting – Hungary · remote · **80** · 🆕
 - [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [IT Infrastructure Manager](https://haszno.com/hu/allasok/kulso/777039) – Processhunt Kft. – Budapest · **88** · 🆕
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Processhunt Kft. – Budapest · **90** · 🆕
 - [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Powerprozesse – Budapest · remote · **78** · 🆕
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Powerprozesse – Budapest · remote · **80** · 🆕
+- [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
+- [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
+- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Nagarro – Hungary · remote · **81** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Fusion Consulting – Budapest · **80** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – IdomSoft Zrt. – 13th district of Budapest · **86** · 🆕
 - [Szenior rendszerszervező](https://haszno.com/hu/allasok/kulso/760924) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Budapest · **78** · 🆕
-- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
-- [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
-- [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/769686) – Scania Hungaria Kft. – Biatorbágy · **86** · 🆕
-- [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -198,7 +198,7 @@ Haszno Score: **89**/100
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **90**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **90**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **92**
-- [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **91**
+- [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **88**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 
 ## Bosch Group (9)
@@ -356,10 +356,11 @@ Haszno Score: **65**/100
 
 - [Workflow Automation Developer (m/w/d) \| Pega &amp; BPMN](https://haszno.com/hu/allasok/kulso/572106) – Budapest · **65**
 
-## Diákmunka \| euDiákok Iskolaszövetkezet (1)
+## Diákmunka \| euDiákok Iskolaszövetkezet (2)
 
-Haszno Score: **63**/100
+Haszno Score: **68**/100
 
+- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Budapest · **72** · 🆕
 - [SZEREZZ GYAKORLATOT IT GYAKORNOKKÉNT!](https://haszno.com/hu/allasok/kulso/639216) – Budapest · **63**
 
 ## Diatron Medicinai Instrumentumok Zrt. (2)
@@ -691,9 +692,9 @@ Haszno Score: **78**/100
 
 ## Itware Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [IT Recruitment Specialista](https://haszno.com/hu/allasok/kulso/459186) – Budapest · **78**
+- [IT Recruitment Specialista](https://haszno.com/hu/allasok/kulso/459186) – Budapest · **75**
 
 ## JLR (1)
 
@@ -703,9 +704,9 @@ Haszno Score: **80**/100
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **68**
+- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **66**
 
 ## Karrier Hungária (1)
 
@@ -758,13 +759,15 @@ Haszno Score: **74**/100
 
 - [Senior IT rendszerszervező -Arksys és/vagy IBM (AS/400)](https://haszno.com/hu/allasok/kulso/663799) – Budapest · **74**
 
-## Larkin Lane Films Budapest Kft. (3)
+## Larkin Lane Films Budapest Kft. (5)
 
-Haszno Score: **90**/100
+Haszno Score: **93**/100
 
-- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **86**
-- [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **91**
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **93**
+- [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95** · 🆕
+- [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95** · 🆕
+- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **88**
+- [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **93**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **95**
 
 ## Larkin Lane Films, LLC (1)
 
@@ -990,14 +993,15 @@ Haszno Score: **82**/100
 
 ## Mylife Diabetes Care AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Hungary · **65**
+- [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Hungary · **63**
 
-## Nagarro (8)
+## Nagarro (9)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Hungary · remote · **81** · 🆕
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **68**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **81**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
@@ -1027,9 +1031,9 @@ Haszno Score: **82**/100
 
 ## Nufarm Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Supply Planning Data Analyst](https://haszno.com/hu/allasok/kulso/619635) – Hungary · **73**
+- [Supply Planning Data Analyst](https://haszno.com/hu/allasok/kulso/619635) – Hungary · **71**
 
 ## OPSWAT (2)
 
@@ -1151,9 +1155,9 @@ Haszno Score: **84**/100
 
 Haszno Score: **84**/100
 
-- [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **85** · 🆕
-- [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85** · 🆕
-- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85** · 🆕
+- [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **85**
+- [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85**
+- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85**
 - [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **85**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **80**
 
@@ -1179,7 +1183,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/769686) – Biatorbágy · **86** · 🆕
+- [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/769686) – Biatorbágy · **86**
 - [ERP System Administrator](https://haszno.com/hu/allasok/kulso/185721) – Biatorbágy · **72**
 
 ## Selexa Kft. (1)
@@ -1394,10 +1398,10 @@ Haszno Score: **73**/100
 
 ## Tulip Interfaces (4)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
 - [Solutions Engineer - Life Sciences - EMEA](https://haszno.com/hu/allasok/kulso/595966) – Budapest, Hungary · **89**
-- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **91**
+- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **88**
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/595964) – Budapest, Hungary · **91**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/595963) – Budapest, Hungary · **91**
 

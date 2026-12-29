@@ -1,10 +1,10 @@
 # France – Franciaország
 
-714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
+714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
 - [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
@@ -17,7 +17,6 @@
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – LegalPlace – France · **70** · 🆕
 - [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – Intetics – France · **75** · 🆕
-- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **76** · 🆕
 - [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – Walter Learning – France · **75** · 🆕
 - [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – Walter Learning – France · **75** · 🆕
 - [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – Walter Learning – France · **75** · 🆕
@@ -120,7 +119,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76** · 🆕
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76**
 
 ## ASI ® (1)
 
@@ -218,7 +217,7 @@ Haszno Score: **65**/100
 Haszno Score: **88**/100
 
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **92**
-- [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **94**
+- [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **91**
 - [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
 - [Senior Technical Solutions Engineer](https://haszno.com/hu/allasok/kulso/381720) – Paris · **91**
 - [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **85**

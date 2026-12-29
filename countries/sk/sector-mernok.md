@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-732 open jobs · 375 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+733 open jobs · 376 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – candyno s. r. o. – Banská Bystrica · **62** · 🆕
 - [Technik, Stavbyvedúci](https://haszno.com/hu/allasok/kulso/774177) – ENERGA s.r.o. – Slovakia · **76** · 🆕
 - [Technik/ skúšobný technik/-čka](https://haszno.com/hu/allasok/kulso/774126) – ENERGA s.r.o. – Slovakia · **76** · 🆕
 
@@ -327,6 +328,12 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [Montážny technik klimatizácií a vzduchotechniky](https://haszno.com/hu/allasok/kulso/567044) – Senica · **76**
+
+## candyno s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – Banská Bystrica · **62** · 🆕
 
 ## Canonical (1)
 

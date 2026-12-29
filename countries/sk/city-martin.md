@@ -1,8 +1,12 @@
 # Martin · Slovakia – Szlovákia
 
-75 open jobs · 60 companies · Haszno Score 73/100
+76 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – U Jakuba group s. r. o. – Martin · **69** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -296,6 +300,12 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **71**
+
+## U Jakuba group s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – Martin · **69** · 🆕
 
 ## UNIKOB Martin s.r.o. (1)
 

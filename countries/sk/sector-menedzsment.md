@@ -1,13 +1,15 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,092 open jobs · 550 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+1,094 open jobs · 551 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
+- [Obchodný Zástupca pre nemecký trh (stavebné projekty)](https://haszno.com/hu/allasok/kulso/778112) – WALTEN s. r. o. – Bratislava · **69** · 🆕
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/778104) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Trenčiansky kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/775643) – Lepšia Práca – Bratislavská 31, Zlatovce, Trenčín · **78** · 🆕
 - [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/774117) – INDEX NOSLUŠ s.r.o. – Žilina · **84** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Lepšia Práca – Trnavská 11, Senec · **78** · 🆕
@@ -733,10 +735,11 @@ Haszno Score: **82**/100
 
 - [Líder / Líderka výroby](https://haszno.com/hu/allasok/kulso/553744) – Oravská Lesná · **82**
 
-## ČSOB Finančná skupina (10)
+## ČSOB Finančná skupina (11)
 
 Haszno Score: **74**/100
 
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/778104) – Bratislava · **76** · 🆕
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – Bratislava · **76**
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **76**
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **76**
@@ -3703,6 +3706,12 @@ Haszno Score: **81**/100
 - [Náborár / náborárka odborných pracovníkov – priemyselné projekty](https://haszno.com/hu/allasok/kulso/574734) – Zlaté Moravce · **81**
 - [Obchodník / obchodníčka pre priemyselné projekty – nemecký trh](https://haszno.com/hu/allasok/kulso/574732) – Zlaté Moravce · **81**
 - [Koordinátor / koordinátorka priemyselných projektov s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/574731) – Zlaté Moravce · **81**
+
+## WALTEN s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný Zástupca pre nemecký trh (stavebné projekty)](https://haszno.com/hu/allasok/kulso/778112) – Bratislava · **69** · 🆕
 
 ## WARAGOD s.r.o. (1)
 

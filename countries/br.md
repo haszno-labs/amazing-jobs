@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-314 open jobs · 190 companies · Haszno Score 71/100 · 🆕 58 new in 24 h
+314 open jobs · 190 companies · Haszno Score 71/100 · 🆕 57 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
 
 - [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/777800) – JumpCloud – Brazil · **75** · 🆕
 - [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Asaas – Brazil · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Especialista de Mídia de Performance](https://haszno.com/hu/allasok/kulso/771720) – Clicksign – Brazil · **70** · 🆕
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – CI&amp;T – Brazil · **75** · 🆕
 - [Head of Business Development, LATAM](https://haszno.com/hu/allasok/kulso/770635) – OpenAI – Brazil · remote · **82** · 🆕
-- … 18 more, marked 🆕 in the company list (all parts)
+- … 17 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -515,7 +515,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **76** · 🆕
+- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **76**
 - [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
 
 ## Fatorial Investimentos AAI (1)

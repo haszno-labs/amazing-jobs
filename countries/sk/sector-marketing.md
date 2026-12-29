@@ -1,11 +1,14 @@
 # Marketing · Slovakia – Szlovákia
 
-870 open jobs · 508 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+873 open jobs · 510 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Technik/technička logistiky - príležitosť pre absolventov naštartovať kariéru v svetovej firme](https://haszno.com/hu/allasok/kulso/778116) – Volvo Car Slovakia s. r. o. – Volvo Car Košice, Valaliky · **78** · 🆕
+- [Obchodník/obchodníčka v teréne – vyhľadávanie obchodných príležitostí](https://haszno.com/hu/allasok/kulso/778103) – D&amp;D Energy s.r.o. – Slovakia · **74** · 🆕
+- [Hľadáme obchodníka/čku, ktorý/á chce uspieť, nie len chodiť do práce - Revúca/Rožňava (trvalý pracovný pomer)](https://haszno.com/hu/allasok/kulso/778093) – KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group – Rožňava · **84** · 🆕
 - [Brand Manager/Buyer značiek z portfólia Vermontu](https://haszno.com/hu/allasok/kulso/774175) – VERMONT Services Slovakia s. r. o. – Vlčie hrdlo, Bratislava · **74** · 🆕
 - [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – INLEA-SK s.r.o. – Komárno · **77** · 🆕
 - [Právnik/právnička - oddelenie právnej podpory a súdnej agendy II, odbor právnej agendy, sekcia právna a analytických činností](https://haszno.com/hu/allasok/kulso/772037) – Finančné riaditeľstvo SR – Bratislava · **74** · 🆕
@@ -543,6 +546,12 @@ Haszno Score: **78**/100
 - [Prémiový bankár - ČSOB Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772023) – Košice · **78** · 🆕
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **78**
 
+## D&amp;D Energy s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodník/obchodníčka v teréne – vyhľadávanie obchodných príležitostí](https://haszno.com/hu/allasok/kulso/778103) – Slovakia · **74** · 🆕
+
 ## DACHSER Slovakia a. s. (1)
 
 Haszno Score: **71**/100
@@ -921,9 +930,9 @@ Haszno Score: **75**/100
 
 ## FMC - dialyzačné služby, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Sestra dialyzačného strediska Trnava s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/579340) – Andreja Žarnova 11, Trnava · **70**
+- [Sestra dialyzačného strediska Trnava s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/579340) – Andreja Žarnova 11, Trnava · **75**
 - [Sestra dialyzačného strediska Trnava na čiastočný úväzok s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/576781) – Andreja Žarnova 11, Trnava · **75**
 
 ## FOKUS očná optika, a.s. (1)
@@ -1461,6 +1470,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [Právnik/Právnička pre oblasť kompenzácií.](https://haszno.com/hu/allasok/kulso/592392) – Bratislava · **64**
+
+## KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme obchodníka/čku, ktorý/á chce uspieť, nie len chodiť do práce - Revúca/Rožňava (trvalý pracovný pomer)](https://haszno.com/hu/allasok/kulso/778093) – Rožňava · **84** · 🆕
 
 ## Kosice International School/European Educational Agency, n.o. (1)
 
@@ -2781,9 +2796,9 @@ Haszno Score: **69**/100
 
 ## Spišská katolícka charita (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **68**
+- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **71**
 
 ## Správa ciest Trenčianskeho samosprávneho kraja (1)
 
@@ -3217,10 +3232,11 @@ Haszno Score: **81**/100
 
 - [Právna podpora pre IT s nemeckým jazykom - m/ž](https://haszno.com/hu/allasok/kulso/555204) – Bratislava · **81**
 
-## Volvo Car Slovakia s. r. o. (8)
+## Volvo Car Slovakia s. r. o. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Technik/technička logistiky - príležitosť pre absolventov naštartovať kariéru v svetovej firme](https://haszno.com/hu/allasok/kulso/778116) – Volvo Car Košice, Valaliky · **78** · 🆕
 - [Procesný/á technik/technička spájania – príležitosť pre absolventov technických odborov!](https://haszno.com/hu/allasok/kulso/585768) – Volvo Car Košice, Valaliky · **73**
 - [Technik/technička geometrie vozidiel – príležitosť pre absolventov technických odborov!](https://haszno.com/hu/allasok/kulso/582070) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **71**
 - [Technik/technička údržby (elektrika) – príležitosť pre absolventov mechatroniky/elektrotechniky!](https://haszno.com/hu/allasok/kulso/580619) – Volvo Car Košice, Valaliky · **76**

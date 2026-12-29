@@ -1,11 +1,13 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-75 open jobs · 46 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+77 open jobs · 47 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Obsluha snack baru vo FUN centre - bufetár/bufetárka v Demänová rezort](https://haszno.com/hu/allasok/kulso/778107) – SLOVAK PROPERTY GROUP a.s. – Demänovská cesta 584, Liptovský Mikuláš · **86** · 🆕
+- [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – INDEX NOSLUŠ s.r.o. – Liptovský Mikuláš, okres Liptovský Mikuláš · **80** · 🆕
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Liptovský Mikuláš (M/Ž)](https://haszno.com/hu/allasok/kulso/772020) – ČSOB Finančná skupina – Liptovský Mikuláš · **76** · 🆕
 
 ## + AN CARGO s.r.o. (1)
@@ -114,6 +116,12 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **68**
+
+## INDEX NOSLUŠ s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – Liptovský Mikuláš, okres Liptovský Mikuláš · **80** · 🆕
 
 ## J&amp;Z Partners s.r.o. (1)
 
@@ -245,10 +253,11 @@ Haszno Score: **79**/100
 - [Kuchár/kuchárka na 8-čky v Route 66](https://haszno.com/hu/allasok/kulso/582472) – Belopotockého 4, Liptovský Mikuláš · **77**
 - [Upratovačka/Upratovač na brigádu do Route 66](https://haszno.com/hu/allasok/kulso/548433) – Belopotockého 4, Liptovský Mikuláš · **80**
 
-## SLOVAK PROPERTY GROUP a.s. (7)
+## SLOVAK PROPERTY GROUP a.s. (8)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Obsluha snack baru vo FUN centre - bufetár/bufetárka v Demänová rezort](https://haszno.com/hu/allasok/kulso/778107) – Demänovská cesta 584, Liptovský Mikuláš · **86** · 🆕
 - [Hľadáme posilu do kuchyne – umývanie riadu a pomocné práce](https://haszno.com/hu/allasok/kulso/584435) – Demänová Rezort, Demänovská cesta, Demänová, Liptovský Mikuláš · **84**
 - [Rezervačný agent/ka v Demänová Rezort](https://haszno.com/hu/allasok/kulso/581954) – Demänovská cesta 584, Liptovský Mikuláš · **70**
 - [Vlekár/vlekárka - obsluha vleku](https://haszno.com/hu/allasok/kulso/579362) – Demänovská cesta 584, Liptovský Mikuláš · **72**

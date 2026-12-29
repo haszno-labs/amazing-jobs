@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-167 open jobs · 103 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+168 open jobs · 103 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
@@ -20,6 +20,7 @@
 - [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – PSI CRO – Hungary · remote · **79** · 🆕
 - [Parodontológus szakorvos a Czinkóczky Implant Központban](https://haszno.com/hu/allasok/kulso/760797) – Czinkóczky Implant Központ – 13th district of Budapest · **75** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
@@ -530,10 +531,11 @@ Haszno Score: **70**/100
 
 - [Orvos- és patikalátogató / Területi képviselő](https://haszno.com/hu/allasok/kulso/769787) – Hungary · **70**
 
-## PSI CRO (1)
+## PSI CRO (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79** · 🆕
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
@@ -567,9 +569,9 @@ Haszno Score: **78**/100
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **73**
+- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **71**
 
 ## Semmelweis University (3)
 
@@ -587,9 +589,9 @@ Haszno Score: **76**/100
 
 ## Sobi (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
 
 ## Suvoda (1)
 
@@ -635,10 +637,10 @@ Haszno Score: **77**/100
 
 ## Teva (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **60**
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hajdú-Bihar · **60**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hajdú-Bihar · **58**
 
 ## Thermo Fisher Scientific (1)
 

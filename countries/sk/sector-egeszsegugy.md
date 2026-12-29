@@ -1,11 +1,16 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-246 open jobs · 167 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+251 open jobs · 169 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Sestra ADOS Charitas Poprad](https://haszno.com/hu/allasok/kulso/778108) – Spišská katolícka charita – Poprad · **72** · 🆕
+- [Sestra ADOS Charitas Kežmarok](https://haszno.com/hu/allasok/kulso/778097) – Spišská katolícka charita – Kežmarok · **72** · 🆕
+- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská katolícka charita – Spišská Nová Ves · **72** · 🆕
+- [Lékař - Psychiatr](https://haszno.com/hu/allasok/kulso/778092) – FOKUS Karlovarský kraj z.ú. – Sokolov, Svatopluka Čecha 1001, Okres Sokolov · **72** · 🆕
+- [Psycholog ve zdravotnictví/Klinický psycholog](https://haszno.com/hu/allasok/kulso/778091) – FOKUS Karlovarský kraj z.ú. – Ondříčkova 562, Karlovy Vary 1, Karlovy Vary · **72** · 🆕
 - [Ambasádor/ka duševného zdravia. Staň sa súčasťou tímu \#radípsychologička® a projektu MentaraCare®](https://haszno.com/hu/allasok/kulso/774176) – MMT Consulting PRO, s.r.o. – Slovakia · remote · **77** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
@@ -408,6 +413,13 @@ Haszno Score: **80**/100
 
 - [Sestra dialyzačného strediska Trenčín](https://haszno.com/hu/allasok/kulso/592158) – Legionárska 28, Trenčín · **77**
 - [Sestra dialyzačného strediska Nitra Koceľova](https://haszno.com/hu/allasok/kulso/547311) – Koceľova, Nitra · **82**
+
+## FOKUS Karlovarský kraj z.ú. (2)
+
+Haszno Score: **72**/100
+
+- [Lékař - Psychiatr](https://haszno.com/hu/allasok/kulso/778092) – Sokolov, Svatopluka Čecha 1001, Okres Sokolov · **72** · 🆕
+- [Psycholog ve zdravotnictví/Klinický psycholog](https://haszno.com/hu/allasok/kulso/778091) – Ondříčkova 562, Karlovy Vary 1, Karlovy Vary · **72** · 🆕
 
 ## Gastro LM s.r.o. (1)
 
@@ -879,6 +891,14 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Hľadáme nových kolegov pre dynamický pracovný tím - Sestra, Fyzioterapeut, Fyzioterapeutka pre urogynekologickú rehabilitáciu](https://haszno.com/hu/allasok/kulso/557055) – Spineo Clinic, Šustekova, Poliklinika-Petržalka · **69**
+
+## Spišská katolícka charita (3)
+
+Haszno Score: **72**/100
+
+- [Sestra ADOS Charitas Poprad](https://haszno.com/hu/allasok/kulso/778108) – Poprad · **72** · 🆕
+- [Sestra ADOS Charitas Kežmarok](https://haszno.com/hu/allasok/kulso/778097) – Kežmarok · **72** · 🆕
+- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská Nová Ves · **72** · 🆕
 
 ## Správa zariadení sociálnych služieb (1)
 

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 199 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+290 open jobs · 199 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -18,9 +18,6 @@
 - [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Royal Traktor Zrt. – Kecskemét · **86** · 🆕
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Graboplast Zrt. – Kecskemét · **78** · 🆕
 - [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Otp Ingatlanpont Kft. – Budapest · **81** · 🆕
-- [Gépész karbantartó](https://haszno.com/hu/allasok/kulso/769649) – Budapesti Gazdasagtudomanyi Egyetem – Budapest · **81** · 🆕
-- [Karbantartó mérnök (Maintenance Engineer)](https://haszno.com/hu/allasok/kulso/760817) – Prysmian Mkm Magyar Kabel Muvek Kft. – Kistelek · **81** · 🆕
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/760990) – Padthaiwokbar Kft. – Budapest · **85** · 🆕
 
 ## AFRY (1)
 
@@ -121,10 +118,10 @@ Haszno Score: **73**/100
 
 ## Beck And Partners Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **80**
-- [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **72**
+- [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **70**
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Hungary · **70**
 
 ## Belotti General Kft. (1)
@@ -138,7 +135,7 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **78**
-- [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **77**
+- [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
@@ -189,7 +186,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Gépész karbantartó](https://haszno.com/hu/allasok/kulso/769649) – Budapest · **81** · 🆕
+- [Gépész karbantartó](https://haszno.com/hu/allasok/kulso/769649) – Budapest · **81**
 
 ## Budavidek Zrt. (1)
 
@@ -882,7 +879,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/760990) – Budapest · **85** · 🆕
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/760990) – Budapest · **85**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -932,7 +929,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Karbantartó mérnök (Maintenance Engineer)](https://haszno.com/hu/allasok/kulso/760817) – Kistelek · **81** · 🆕
+- [Karbantartó mérnök (Maintenance Engineer)](https://haszno.com/hu/allasok/kulso/760817) – Kistelek · **81**
 
 ## Rabocsiring Logisztika Zrt. (1)
 
@@ -1185,9 +1182,9 @@ Haszno Score: **71**/100
 
 ## Top Estate Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
+- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **76**
 
 ## Trendo Corner Kft. (1)
 
@@ -1218,9 +1215,9 @@ Haszno Score: **75**/100
 
 ## Unix Auto Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Ingatlan üzemeltetési és beruházási manager](https://haszno.com/hu/allasok/kulso/459008) – Budapest · **86**
+- [Ingatlan üzemeltetési és beruházási manager](https://haszno.com/hu/allasok/kulso/459008) – Budapest · **83**
 
 ## Váci Tankerületi Központ (1)
 

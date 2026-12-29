@@ -4,9 +4,9 @@
 
 ## A&amp;A Telepartners s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **62**
+- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **67**
 - [Zarábaj z pohodlia domova ako telefonista/ka\: Flexibilná spolupráca na živnosť (ideálne od 4 hodín denne, vhodné popri inej práci)](https://haszno.com/hu/allasok/kulso/574929) – Slovakia · remote · **71**
 
 ## AB Majstri s.r.o. (1)
@@ -300,6 +300,12 @@ Haszno Score: **74**/100
 
 - [Pracujte z domu v zákazníckom servise s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/609213) – Slovakia · remote · **73**
 - [Pracujte z domu v Back Office s nemeckým jazykom (bez telefonovania)](https://haszno.com/hu/allasok/kulso/592096) – Slovakia · remote · **75**
+
+## D&amp;D Energy s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodník/obchodníčka v teréne – vyhľadávanie obchodných príležitostí](https://haszno.com/hu/allasok/kulso/778103) – Slovakia · **74** · 🆕
 
 ## Danfoss (2)
 

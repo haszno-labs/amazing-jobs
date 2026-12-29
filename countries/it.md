@@ -1,14 +1,20 @@
 # Italy – Olaszország
 
-4,342 open jobs · 1,113 companies · Haszno Score 67/100 · 🆕 120 new in 24 h
+4,348 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 126 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (120)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
 
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
+- [Operaio/a gomma plastica](https://haszno.com/hu/allasok/kulso/778065) – Adecco Talent Attraction – provincia di Bergamo · **74** · 🆕
+- [ADDETTI/E ALLA RISTORAZIONE VELOCE - Aiello del Friuli (UD)](https://haszno.com/hu/allasok/kulso/778064) – Adecco Talent Attraction – provincia di Udine · **78** · 🆕
+- [Addetto/a vendite - contratti a chiamata](https://haszno.com/hu/allasok/kulso/778063) – Adecco Selezione – Chieti (CH) · **76** · 🆕
+- [STUDENTI UNIVERSITARI - LAVORO PART TIME](https://haszno.com/hu/allasok/kulso/778062) – Umana spa – Ferno,Gallarate,in Provincia di Varese · **62** · 🆕
+- [AUTISTA CONSEGNATARIO PATENTE C - STAGIONALE](https://haszno.com/hu/allasok/kulso/778061) – Maw Filiale di Pieve di Soligo – Valdobbiadene (TV) · **55** · 🆕
+- [Addetto/a mensa e lavaggio per turni extra - Milano](https://haszno.com/hu/allasok/kulso/778060) – Adecco Talent Attraction – provincia di Milano · **78** · 🆕
 - [CASSIERE SETTORE GDO (F/M/NB) - BORGO VIRGILIO (MN)](https://haszno.com/hu/allasok/kulso/777033) – Randstad Divisione E-Search – provincia di Mantova · **66** · 🆕
 - [CASSIERE SETTORE GDO (F/M/NB) - LECCO E PROVINCIA](https://haszno.com/hu/allasok/kulso/777032) – Randstad Divisione E-Search – provincia di Lecco · **66** · 🆕
 - [CASSIERE SETTORE GDO (F/M/NB) - CODOGNO (LO)](https://haszno.com/hu/allasok/kulso/777031) – Randstad Divisione E-Search – provincia di Lodi · **66** · 🆕
@@ -42,13 +48,7 @@
 - [OPERAIO/A AGRICOLO/A - ALLEVAMENTO](https://haszno.com/hu/allasok/kulso/777003) – Orienta Filiale di Foligno – Montefalco (PG) · **59** · 🆕
 - [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/777002) – Orienta Filiale di Rimini – Medicina (BO) · **60** · 🆕
 - [Coadiutore Amministrativo Senior](https://haszno.com/hu/allasok/kulso/777001) – Gi Group SpA Filiale di Pordenone – provincia di Pordenone · **74** · 🆕
-- [Coadiutore Amministrativo Senior](https://haszno.com/hu/allasok/kulso/777000) – Gi Group SpA Filiale di Pordenone – provincia di Pordenone · **74** · 🆕
-- [Receptionist part time](https://haszno.com/hu/allasok/kulso/776999) – Gi Group SpA Filiale di Milano IV Novembre – provincia di Milano · **76** · 🆕
-- [Junior product specialist](https://haszno.com/hu/allasok/kulso/776998) – Gi Group SpA Filiale di Savona – provincia di Savona · **74** · 🆕
-- [MANUTENTORE ELETTRICO JUNIOR](https://haszno.com/hu/allasok/kulso/776997) – ADHR GROUP Monfalcone – Italia · **62** · 🆕
-- [ADDETTO AMMINISTRAZIONE E CONTABILITA'](https://haszno.com/hu/allasok/kulso/776996) – ADHR GROUP Monfalcone – Italia · **62** · 🆕
-- [PROJECT MANAGER TECNICO](https://haszno.com/hu/allasok/kulso/776995) – Adecco Talent Attraction – provincia di Bergamo · **66** · 🆕
-- … 80 more, marked 🆕 in the company list (all parts)
+- … 86 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -315,10 +315,11 @@ Haszno Score: **59**/100
 
 - [MAGAZZINIERE PER AMAZON - NOVARA](https://haszno.com/hu/allasok/kulso/775696) – PIEMONTE · **59** · 🆕
 
-## Adecco Selezione (11)
+## Adecco Selezione (12)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Addetto/a vendite - contratti a chiamata](https://haszno.com/hu/allasok/kulso/778063) – Chieti (CH) · **76** · 🆕
 - [Impiegato amministrativo - ufficio solventi - Struttura ospedaliera](https://haszno.com/hu/allasok/kulso/638770) – Italia · **76**
 - [COMMESSA/O SUPERMERCATO – STAGE – PISA (PI)](https://haszno.com/hu/allasok/kulso/621382) – Pisa (PI) · **62**
 - [ORIENTAMENTO E SUPPORTO AL LAVORO - S. Martino Buon Albergo (VR)](https://haszno.com/hu/allasok/kulso/618872) – San Martino Buon Albergo (VR) · **72**
@@ -331,10 +332,13 @@ Haszno Score: **69**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (486)
+## Adecco Talent Attraction (489)
 
 Haszno Score: **72**/100
 
+- [Operaio/a gomma plastica](https://haszno.com/hu/allasok/kulso/778065) – provincia di Bergamo · **74** · 🆕
+- [ADDETTI/E ALLA RISTORAZIONE VELOCE - Aiello del Friuli (UD)](https://haszno.com/hu/allasok/kulso/778064) – provincia di Udine · **78** · 🆕
+- [Addetto/a mensa e lavaggio per turni extra - Milano](https://haszno.com/hu/allasok/kulso/778060) – provincia di Milano · **78** · 🆕
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/777017) – provincia di Enna · **76** · 🆕
 - [Junior Export Area Manager](https://haszno.com/hu/allasok/kulso/777015) – provincia di Torino · **78** · 🆕
 - [Operaio/a di produzione - Settore alimentare](https://haszno.com/hu/allasok/kulso/777013) – provincia di Bergamo · **76** · 🆕
@@ -5881,6 +5885,12 @@ Haszno Score: **57**/100
 
 - [IMPIEGATO/IMPIEGATA CODIFICA PRODOTTI E CICLI DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/619909) – Cadoneghe (PD) · **57**
 
+## Maw Filiale di Pieve di Soligo (1)
+
+Haszno Score: **55**/100
+
+- [AUTISTA CONSEGNATARIO PATENTE C - STAGIONALE](https://haszno.com/hu/allasok/kulso/778061) – Valdobbiadene (TV) · **55** · 🆕
+
 ## Maw Filiale di Pisa (1)
 
 Haszno Score: **55**/100
@@ -6800,20 +6810,3 @@ Haszno Score: **62**/100
 - [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/617679) – Parma (PR) · **64**
 - [IMPIEGATO/A DI MAGAZZINO PART-TIME](https://haszno.com/hu/allasok/kulso/560529) – Fontevivo (PR) · **60**
 - [ADDETTI/E ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/547240) – Parma (PR) · **62**
-
-## Orienta Filiale di Pescara (12)
-
-Haszno Score: **66**/100
-
-- [OPERATORI/TRICI MULTISERVIZI – PULIZIE INDUSTRIALI E SANIFICAZIONE](https://haszno.com/hu/allasok/kulso/616102) – Fara San Martino (CH) · **64**
-- [ADDETTO/A PULZIE PERIODICHE](https://haszno.com/hu/allasok/kulso/613928) – Novara (NO) · **64**
-- [CUOCO/A](https://haszno.com/hu/allasok/kulso/613793) – Belluno (BL) · **72**
-- [Addetti/e pulizie sanitarie](https://haszno.com/hu/allasok/kulso/613792) – Roma (RM) · **70**
-- [Responsabile servizio pulizie](https://haszno.com/hu/allasok/kulso/613643) – Brescia (BS) · **72**
-- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/565508) – Verona (VR) · **64**
-- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/563151) – Negrar (VR) · **64**
-- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/554044) – Vigevano (PV) · **60**
-- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/549988) – Pescara Provincia · **55**
-- [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **64**
-- [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **74**
-- [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **74**

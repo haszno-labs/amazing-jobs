@@ -204,9 +204,9 @@ Haszno Score: **65**/100
 
 ## A&amp;A Telepartners s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
-- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **62**
+- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **67**
 - [Telefonický operátor / operátorka – Trnava (4 h denne) + týždenné bonusy až 100 €](https://haszno.com/hu/allasok/kulso/582533) – Trnava · **67**
 - [Zarábaj z pohodlia domova ako telefonista/ka\: Flexibilná spolupráca na živnosť (ideálne od 4 hodín denne, vhodné popri inej práci)](https://haszno.com/hu/allasok/kulso/574929) – Slovakia · remote · **71**
 
@@ -786,10 +786,11 @@ Haszno Score: **68**/100
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594455) – Dvor Mikuláš, Dubník-Dvor Mikuláš · **68**
 
-## AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) (2)
+## AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) (3)
 
 Haszno Score: **72**/100
 
+- [Pracovník/pracovníčka mliekarne - balenie a etiketovanie](https://haszno.com/hu/allasok/kulso/778114) – Agrofarma, s.r.o., Červený Kameň · **74** · 🆕
 - [Zootechnik/Chovateľ oviec - Púchov, Ilava m/ž](https://haszno.com/hu/allasok/kulso/576678) – Horenická Hôrka, Lednické Rovne, Púchov · **71**
 - [Pracovník/pracovníčka mliekarne - výroba a balenie syrových výrobkov](https://haszno.com/hu/allasok/kulso/553422) – Agrofarma, s.r.o., Červený Kameň · **72**
 
@@ -3907,6 +3908,12 @@ Haszno Score: **79**/100
 
 - [Senior Payroll Specialist – German Payroll](https://haszno.com/hu/allasok/kulso/608728) – Košice · **79**
 
+## candyno s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – Banská Bystrica · **62** · 🆕
+
 ## CANIS SAFETY a.s., organizačná zložka (1)
 
 Haszno Score: **67**/100
@@ -4124,10 +4131,11 @@ Haszno Score: **67**/100
 
 - [Pridajte sa k nášmu tímu a pomáhajte s expedíciou v eshope](https://haszno.com/hu/allasok/kulso/594790) – Krivá 25, Juh · **67**
 
-## CBG MR, spol. s r.o. (9)
+## CBG MR, spol. s r.o. (10)
 
 Haszno Score: **71**/100
 
+- [Pokladník / pokladníčka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/778100) – Casino ADMIRAL Dunajská Streda, Galantská cesta, Dunajská Streda · **76** · 🆕
 - [Pokladník / pokladníčka v kasíne Šamorín - živá hra](https://haszno.com/hu/allasok/kulso/592484) – Bratislava · **67**
 - [Krupiér / krupiérka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/576760) – Šamorín · **71**
 - [Pokladník / pokladníčka v kasíne Poprad - živá hra](https://haszno.com/hu/allasok/kulso/575417) – Poprad · **71**
@@ -5180,10 +5188,11 @@ Haszno Score: **74**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **75**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **73**
 
-## ČSOB Finančná skupina (82)
+## ČSOB Finančná skupina (83)
 
 Haszno Score: **74**/100
 
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/778104) – Bratislava · **76** · 🆕
 - [Vzťahový manažér pre externé siete pre ČSOB Poisťovňu Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772024) – Košice · **80** · 🆕
 - [Prémiový bankár - ČSOB Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772023) – Košice · **78** · 🆕
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/772022) – Rožňava · **76** · 🆕
@@ -5382,6 +5391,13 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Administratívny pracovník na obchodnom oddelení m/ž](https://haszno.com/hu/allasok/kulso/578990) – Nitrianska 5, Bratislava · **68**
+
+## D&amp;D Energy s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [Obchodník/obchodníčka – fotovoltika na kľúč (predaj zo sídla firmy)](https://haszno.com/hu/allasok/kulso/778105) – Športová 1016/9A, Bratislava-Kráľová pri Senci · **82** · 🆕
+- [Obchodník/obchodníčka v teréne – vyhľadávanie obchodných príležitostí](https://haszno.com/hu/allasok/kulso/778103) – Slovakia · **74** · 🆕
 
 ## D&amp;W Group s. r. o. (1)
 
@@ -7241,39 +7257,3 @@ Haszno Score: **76**/100
 Haszno Score: **67**/100
 
 - [Špecialista / špecialistka nákupu a cenotvorby](https://haszno.com/hu/allasok/kulso/594682) – Pálenica 53/79, Liptovský Hrádok · **67**
-
-## Electronic services s. r. o. (1)
-
-Haszno Score: **72**/100
-
-- [Projektový manažér/Projektová manažérka elektro – dátové centrá pre Schneider Electric (DACH), zákazky, kde vidíš každú hodinu aj každé euro](https://haszno.com/hu/allasok/kulso/633288) – Chorvátsky Grob · **72**
-
-## ELEJBY s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Pokladník/pokladníčka vo fastfoode](https://haszno.com/hu/allasok/kulso/772486) – Biela, Košice · **69**
-
-## ELEKTRO - HARAMIA s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Viazač bremien](https://haszno.com/hu/allasok/kulso/566390) – Železničná 927, Lozorno · **72**
-
-## ELEKTROCONNECT, s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Kontrolór/Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/574670) – Michalovce · **74**
-
-## Elektrovod Slovakia, s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [Do tímu Elektrovod Slovakia hľadáme referenta/-tku TES (Technická správa a údržba budov a strojov)](https://haszno.com/hu/allasok/kulso/565795) – Elektrovod Slovakia, s.r.o., Bytčická 4, Žilina · **76**
-
-## ELETECHNIK s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Product Application Engineer](https://haszno.com/hu/allasok/kulso/574920) – Aurela Stodolu 8, Senec · **74**

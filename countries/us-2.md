@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 421 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1814,9 +1814,9 @@ Haszno Score: **70**/100
 
 ## Ferguson (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Market Cost Pricing Coordinator](https://haszno.com/hu/allasok/kulso/622530) – United States · **65**
+- [Market Cost Pricing Coordinator](https://haszno.com/hu/allasok/kulso/622530) – United States · **63**
 
 ## Ferguson Land and Cattle Co LLC (1)
 
@@ -1871,10 +1871,10 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Onboarding Specialist](https://haszno.com/hu/allasok/kulso/763128) – United States · **73** · 🆕
-- [Head of Corporate Development](https://haszno.com/hu/allasok/kulso/763127) – United States · **73** · 🆕
-- [Technical Delivery Manager - Integrations](https://haszno.com/hu/allasok/kulso/763126) – United States · **73** · 🆕
-- [Senior Product Designer, Growth](https://haszno.com/hu/allasok/kulso/763125) – United States · **73** · 🆕
+- [Onboarding Specialist](https://haszno.com/hu/allasok/kulso/763128) – United States · **73**
+- [Head of Corporate Development](https://haszno.com/hu/allasok/kulso/763127) – United States · **73**
+- [Technical Delivery Manager - Integrations](https://haszno.com/hu/allasok/kulso/763126) – United States · **73**
+- [Senior Product Designer, Growth](https://haszno.com/hu/allasok/kulso/763125) – United States · **73**
 
 ## Fieldguide (4)
 
@@ -5629,9 +5629,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Senior Backend Engineer, Data Platform](https://haszno.com/hu/allasok/kulso/763136) – United States · **77** · 🆕
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/763135) – United States · **77** · 🆕
-- [Customer Success Manager, Harness Advisor](https://haszno.com/hu/allasok/kulso/763132) – United States · **77** · 🆕
+- [Senior Backend Engineer, Data Platform](https://haszno.com/hu/allasok/kulso/763136) – United States · **77**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/763135) – United States · **77**
+- [Customer Success Manager, Harness Advisor](https://haszno.com/hu/allasok/kulso/763132) – United States · **77**
 - [AI Applied Engineer](https://haszno.com/hu/allasok/kulso/684029) – United States · remote · **78**
 - [Senior Enterprise Account Executive - Seattle](https://haszno.com/hu/allasok/kulso/602407) – United States · remote · **75**
 - [Senior Outbound Product Manager](https://haszno.com/hu/allasok/kulso/602406) – United States · remote · **71**
@@ -7165,9 +7165,9 @@ Haszno Score: **79**/100
 
 ## Identity Fusion (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Identity Management Engineer (Ping IDM)](https://haszno.com/hu/allasok/kulso/622512) – United States · **65**
+- [Sr. Identity Management Engineer (Ping IDM)](https://haszno.com/hu/allasok/kulso/622512) – United States · **63**
 
 ## IDEX Corporation (1)
 
@@ -7465,7 +7465,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Senior Manager, GL Accounting](https://haszno.com/hu/allasok/kulso/777954) – United States · **77** · 🆕
-- [OpEx Accounting Manager](https://haszno.com/hu/allasok/kulso/763120) – United States · **77** · 🆕
+- [OpEx Accounting Manager](https://haszno.com/hu/allasok/kulso/763120) – United States · **77**
 - [Product Counsel](https://haszno.com/hu/allasok/kulso/751262) – United States · remote · **78**
 - [Sales Engineer](https://haszno.com/hu/allasok/kulso/751258) – United States · remote · **78**
 - [Sales Executive II, Strategic](https://haszno.com/hu/allasok/kulso/751256) – United States · remote · **78**
@@ -12300,3 +12300,9 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699337) – Poplar, MT · **67**
+
+## Logistics Management Institute (1)
+
+Haszno Score: **70**/100
+
+- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/747696) – United States · **70**

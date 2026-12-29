@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-187 open jobs · 92 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+187 open jobs · 92 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Accor – Budapest · **97** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. – Dany · **78** · 🆕
@@ -12,8 +12,6 @@
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
 - [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Ballia Kft. – Pécs · **78** · 🆕
 - [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Yves Chantre Hungary Kft. – Kecskemét · **78** · 🆕
-- [Cook/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/760986) – Fmmd Kft. – Budapest · **83** · 🆕
-- [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Rebati Group Kft. – Pilisvörösvár · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -190,7 +188,7 @@ Haszno Score: **83**/100
 - [Front Office Clerk](https://haszno.com/hu/allasok/kulso/769636) – Budapest · **83**
 - [Barserver](https://haszno.com/hu/allasok/kulso/769633) – Budapest · **83**
 - [Breakfast chef](https://haszno.com/hu/allasok/kulso/769631) – Budapest · **83**
-- [Cook/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/760986) – Budapest · **83** · 🆕
+- [Cook/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/760986) – Budapest · **83**
 
 ## Forguest Oktogon Kft. (1)
 
@@ -411,9 +409,9 @@ Haszno Score: **67**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **86**
+- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **83**
 
 ## Mega Logistic Zrt. (1)
 
@@ -555,7 +553,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Pilisvörösvár · **78** · 🆕
+- [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Pilisvörösvár · **78**
 
 ## Remedios Magyarország Kft. (1)
 

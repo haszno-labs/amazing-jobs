@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-496 open jobs · 252 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+498 open jobs · 253 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/778089) – Lidl Slovenská republika, s.r.o. – Moldava nad Bodvou · **74** · 🆕
+- [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – ML CZECH REPUBLIC s.r.o. – Moldavská cesta 2700/32, Košice - Juh · **77** · 🆕
 - [Zástupca manažéra predajne (m/ž) - Férová odmena od 1650 EUR mesačne](https://haszno.com/hu/allasok/kulso/774129) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Palárikovo · **76** · 🆕
 - [Asistent/ka predaja do predajne GANT, Aupark, Košice](https://haszno.com/hu/allasok/kulso/774128) – VERMONT Services Slovakia s. r. o. – Košice · **76** · 🆕
 - [Predajca ( m/ž) v špecial. predajni Super zoo - BA Pod.Biskupice](https://haszno.com/hu/allasok/kulso/772026) – SUPER ZOO – Bratislava · **72** · 🆕
@@ -905,10 +907,11 @@ Haszno Score: **76**/100
 
 - [Senior sales and business manager](https://haszno.com/hu/allasok/kulso/609107) – Bratislavský kraj · **76**
 
-## Lidl Slovenská republika, s.r.o. (9)
+## Lidl Slovenská republika, s.r.o. (10)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/778089) – Moldava nad Bodvou · **74** · 🆕
 - [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **72**
 - [Asistent manažéra predajne (m/ž), Žilina](https://haszno.com/hu/allasok/kulso/543314) – Žilina · **67**
 - [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **67**
@@ -1034,6 +1037,12 @@ Haszno Score: **75**/100
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC MAX v Trnava](https://haszno.com/hu/allasok/kulso/567195) – MAX Trnava, Ferka Urbánka, Trnava · **73**
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC BORY MALL v Bratislave](https://haszno.com/hu/allasok/kulso/567192) – Bory Mall, Lamač · **79**
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC KORZO v Prievidzi](https://haszno.com/hu/allasok/kulso/567189) – OC KORZO, Nábrežná, Prievidza · **73**
+
+## ML CZECH REPUBLIC s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – Moldavská cesta 2700/32, Košice - Juh · **77** · 🆕
 
 ## MM Job družstvo (1)
 

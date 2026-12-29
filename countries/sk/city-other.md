@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,673 open jobs
+1,679 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -207,6 +207,10 @@
 
 - [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/574572) – FamilyOrtho,s. r. o. – Poliklinika Karlova Ves, Líščie údolie, Bratislava-Karlova Ves-Karlova Ves · **69**
 
+## Bratislava-Kráľová pri Senci (1)
+
+- [Obchodník/obchodníčka – fotovoltika na kľúč (predaj zo sídla firmy)](https://haszno.com/hu/allasok/kulso/778105) – D&amp;D Energy s.r.o. – Športová 1016/9A, Bratislava-Kráľová pri Senci · **82** · 🆕
+
 ## Bratislava-Nové Mesto (2)
 
 - [Kuchár/kuchárka na múčne jedlá](https://haszno.com/hu/allasok/kulso/579168) – Stredná odborná škola polygrafická – Račianska 190, Bratislava - Nové Mesto · **64**
@@ -400,8 +404,9 @@
 
 - [Vnútorný predajca čerpacej stanice Shell Červeník I. smer BA](https://haszno.com/hu/allasok/kulso/772392) – Albatross s.r.o. – Červeník · **80**
 
-## Červený Kameň (1)
+## Červený Kameň (2)
 
+- [Pracovník/pracovníčka mliekarne - balenie a etiketovanie](https://haszno.com/hu/allasok/kulso/778114) – AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) – Agrofarma, s.r.o., Červený Kameň · **74** · 🆕
 - [Pracovník/pracovníčka mliekarne - výroba a balenie syrových výrobkov](https://haszno.com/hu/allasok/kulso/553422) – AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) – Agrofarma, s.r.o., Červený Kameň · **72**
 
 ## Česká Třebová (2)
@@ -1043,6 +1048,10 @@
 - [Príjem a výdaj tovaru - skladník/šofér](https://haszno.com/hu/allasok/kulso/567230) – EUROGASTROP, s.r.o. – Kapušany pri Prešově, Kapušany · **68**
 - [Administratívny pracovník – fakturácia a zákaznícky servis](https://haszno.com/hu/allasok/kulso/584459) – EUROGASTROP, s.r.o. – Kapušany · **72**
 
+## Karlovy Vary (1)
+
+- [Psycholog ve zdravotnictví/Klinický psycholog](https://haszno.com/hu/allasok/kulso/778091) – FOKUS Karlovarský kraj z.ú. – Ondříčkova 562, Karlovy Vary 1, Karlovy Vary · **72** · 🆕
+
 ## Kendice (2)
 
 - [Skladník/skladníčka - manipulant/manipulantka](https://haszno.com/hu/allasok/kulso/556327) – De Heus s.r.o.\: Kendice – Kendice 146, Kendice · **80**
@@ -1123,8 +1132,9 @@
 - [Advanced Quality Engineer](https://haszno.com/hu/allasok/kulso/576424) – IEE Sensing Slovakia s.r.o. – Bahýľova 1658, Košice-Barca · **85**
 - [Pekár/Pekárka](https://haszno.com/hu/allasok/kulso/595142) – Goron, s.r.o. – Hraničná 8, Košice - Barca · **67**
 
-## Košice - Juh (2)
+## Košice - Juh (3)
 
+- [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – ML CZECH REPUBLIC s.r.o. – Moldavská cesta 2700/32, Košice - Juh · **77** · 🆕
 - [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – ASKO - NÁBYTOK, spol. s r.o. – Pri prachárni 1636/3, Košice - Juh · **60**
 - [Vedúci / Vedúca Call Centra SK+HU trh](https://haszno.com/hu/allasok/kulso/595040) – DERTOUR SK a. s. – Moldavská cesta 3110/10b, Košice - Juh · **57**
 
@@ -1707,8 +1717,9 @@
 - [Hľadáme čašníka/čašníčku do nášho tímu!](https://haszno.com/hu/allasok/kulso/582536) – Exkluzívny Wellness &amp; Spa Hotel Zochova chata\*\*\*\* – Hotel Zochova chata\*\*\*\*, Modra-Piesok · **62**
 - [Chyžná/ upratovačka v Hoteli Zochova chata\* - Zabezpečíte kvalitný pobyt našich hostí](https://haszno.com/hu/allasok/kulso/595214) – Exkluzívny Wellness &amp; Spa Hotel Zochova chata\*\*\*\* – Modra-Piesok · **62**
 
-## Moldava nad Bodvou (8)
+## Moldava nad Bodvou (9)
 
+- [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/778089) – Lidl Slovenská republika, s.r.o. – Moldava nad Bodvou · **74** · 🆕
 - [Všeobecný lekár pre dospelých](https://haszno.com/hu/allasok/kulso/578862) – HODOSI - MED s.r.o. – Moldava nad Bodvou · **79**
 - [Špecialista/ka predaja prevádzka Teta Drogérie - Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/544607) – Teta Drogérie SR s. r.o. – Moldava nad Bodvou · **74**
 - [Učiteľ/učiteľka strednej školy BIO - CHE - INF](https://haszno.com/hu/allasok/kulso/556703) – Gymnázium Štefana Moysesa a Stredná odborná škola agrotechnická - Agrotechnikai Szakközépiskola, Školská 13, Moldava nad Bodvou – Školská 13, Moldava nad Bodvou · **75**
@@ -2606,6 +2617,10 @@
 - [Osobný bankár - Sobrance (M/Ž)](https://haszno.com/hu/allasok/kulso/576338) – Prima banka Slovensko, a.s. – Sobrance · **81**
 - [Pracovník/Pracovníčka technickej kontroly /OTK/](https://haszno.com/hu/allasok/kulso/576323) – ARM servis s. r. o. – Sobrance · **67**
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594459) – Slovakia Trend Export - Import, s. r. o. – Michalovská 87, Sobrance · **62**
+
+## Sokolov (1)
+
+- [Lékař - Psychiatr](https://haszno.com/hu/allasok/kulso/778092) – FOKUS Karlovarský kraj z.ú. – Sokolov, Svatopluka Čecha 1001, Okres Sokolov · **72** · 🆕
 
 ## Solčany (4)
 

@@ -343,9 +343,9 @@ Haszno Score: **77**/100
 
 ## FMC - dialyzačné služby, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Sestra dialyzačného strediska Trnava s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/579340) – Andreja Žarnova 11, Trnava · **70**
+- [Sestra dialyzačného strediska Trnava s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/579340) – Andreja Žarnova 11, Trnava · **75**
 - [Sestra dialyzačného strediska Trnava na čiastočný úväzok s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/576781) – Andreja Žarnova 11, Trnava · **75**
 
 ## Freecars s.r.o. (1)

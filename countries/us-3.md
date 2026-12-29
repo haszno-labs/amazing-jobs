@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 421 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## Logistics Management Institute (1)
-
-Haszno Score: **70**/100
-
-- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/747696) – United States · **70**
 
 ## Loma Vista Nursery, Inc (1)
 
@@ -2066,10 +2060,10 @@ Haszno Score: **64**/100
 
 ## Midi Health (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Contract Clinical Recruiter](https://haszno.com/hu/allasok/kulso/767358) – United States · **75** · 🆕
-- [Senior Manager, Benefits](https://haszno.com/hu/allasok/kulso/622509) – United States · **70**
+- [Senior Manager, Benefits](https://haszno.com/hu/allasok/kulso/622509) – United States · **68**
 - [Social Community Manager](https://haszno.com/hu/allasok/kulso/602930) – United States · **68**
 
 ## Midland Acres, Inc. (1)
@@ -5149,8 +5143,8 @@ Haszno Score: **81**/100
 - [Bilingual Medical Assistant (Part-Time)](https://haszno.com/hu/allasok/kulso/766368) – United States · remote · **82** · 🆕
 - [Bilingual Nurse Practitioner / Physician Assistant - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/766356) – United States · remote · **82** · 🆕
 - [Bilingual Registered Nurse - Oscar Virtual Care](https://haszno.com/hu/allasok/kulso/766355) – United States · remote · **82** · 🆕
-- [APP - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/762022) – United States · remote · **82** · 🆕
-- [Associate, Payment Integrity](https://haszno.com/hu/allasok/kulso/762021) – United States · remote · **82** · 🆕
+- [APP - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/762022) – United States · remote · **82**
+- [Associate, Payment Integrity](https://haszno.com/hu/allasok/kulso/762021) – United States · remote · **82**
 - [1099 Bilingual NP/PA - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/762020) – United States · remote · **82** · 🆕
 - [Senior Product Designer, Design Systems](https://haszno.com/hu/allasok/kulso/746661) – United States · remote · **82**
 - [Senior Product Manager, Member Coverage &amp; Support](https://haszno.com/hu/allasok/kulso/746657) – United States · remote · **82**
@@ -5395,7 +5389,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Contract Narrative Writer (Part-time)](https://haszno.com/hu/allasok/kulso/763123) – United States · **70** · 🆕
+- [Contract Narrative Writer (Part-time)](https://haszno.com/hu/allasok/kulso/763123) – United States · **70**
 
 ## Ozark Fisheries Inc (2)
 
@@ -6741,7 +6735,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Senior Product Manager – Agentic Platform](https://haszno.com/hu/allasok/kulso/770653) – United States · remote · **80** · 🆕
-- [Principal Product Manager, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/762023) – United States · remote · **78** · 🆕
+- [Principal Product Manager, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/762023) – United States · remote · **78**
 - [(US) Learning Designer](https://haszno.com/hu/allasok/kulso/661507) – United States · remote · **78**
 - [Database Analyst, Data Operations (SQL Server)](https://haszno.com/hu/allasok/kulso/631296) – United States · **72**
 - [Event Manager (US)](https://haszno.com/hu/allasok/kulso/622503) – United States · **72**
@@ -12238,3 +12232,10 @@ Haszno Score: **68**/100
 Haszno Score: **64**/100
 
 - [Agricultural equipment operator](https://haszno.com/hu/allasok/kulso/704412) – New Hampton, NY · **64**
+
+## Sopra Steria (2)
+
+Haszno Score: **74**/100
+
+- [Job Test Sopra Banking US - ALU](https://haszno.com/hu/allasok/kulso/689809) – United States · **77**
+- [Senior Data Scientist / Engineering Analytics &amp; AI Developer](https://haszno.com/hu/allasok/kulso/622527) – United States · **70**

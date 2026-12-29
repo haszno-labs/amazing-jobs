@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-89 open jobs · 49 companies · Haszno Score 76/100
+90 open jobs · 50 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pokladník / pokladníčka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/778100) – CBG MR, spol. s r.o. – Casino ADMIRAL Dunajská Streda, Galantská cesta, Dunajská Streda · **76** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -45,6 +49,12 @@ Haszno Score: **79**/100
 - [Operátor/ka výroby – lepenie a aplikácia povrchových materiálov](https://haszno.com/hu/allasok/kulso/579233) – Dunajská Streda · **79**
 - [Operátor/ka výroby – brúsenie surových a lakovaných dielov](https://haszno.com/hu/allasok/kulso/579045) – Kračanská cesta 51, Dunajská Streda · **77**
 - [Operátor/ka výroby – tmelenie kompozitných dielov (tmelič/ka)](https://haszno.com/hu/allasok/kulso/579041) – Dunajská Streda · **79**
+
+## CBG MR, spol. s r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Pokladník / pokladníčka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/778100) – Casino ADMIRAL Dunajská Streda, Galantská cesta, Dunajská Streda · **76** · 🆕
 
 ## CET PLUS spol. s r.o. (1)
 

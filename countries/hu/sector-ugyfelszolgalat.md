@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 114 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+169 open jobs · 114 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Trenkwalder – Kecskemét · **77** · 🆕
 
@@ -105,10 +106,10 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80** · 🆕
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **76**
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Pécs · **84**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **84**
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **77**
@@ -265,9 +266,9 @@ Haszno Score: **65**/100
 
 ## Grafton (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **72**
+- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **70**
 
 ## Griffsoft Zrt. (1)
 
@@ -478,9 +479,9 @@ Haszno Score: **78**/100
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **65**
+- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **63**
 
 ## No Limit Logistics Kft. (1)
 
@@ -502,10 +503,10 @@ Haszno Score: **70**/100
 
 ## Optesz Opus Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **83**
-- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **70**
+- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **68**
 
 ## OTP Bank (6)
 

@@ -1,15 +1,14 @@
 # Switzerland – Svájc
 
-244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – PSI CRO – Switzerland · **80** · 🆕
 - [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – ANGEHEUERT – Switzerland · **73** · 🆕
-- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Genferberg Group – Switzerland · **70** · 🆕
 
 ## ABB (21)
 
@@ -111,7 +110,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Switzerland · **70** · 🆕
+- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Switzerland · **70**
 
 ## H1 (1)
 
@@ -345,9 +344,9 @@ Haszno Score: **71**/100
 
 ## Sobi (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **71**
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **73**
 
 ## Speechify (1)
 

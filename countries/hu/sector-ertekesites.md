@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-443 open jobs · 255 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+443 open jobs · 255 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
 - [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
@@ -24,9 +24,6 @@
 - [Vertriebsassistenz (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771796) – Powerprozesse – Budapest · remote · **76** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
 - [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Adok Kft. – Budaörs · **78** · 🆕
-- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pepco Hungary Kft. – Pécs · **88** · 🆕
-- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Lpp Hungary Kft. – Kecskemét · **88** · 🆕
-- [Groups &amp; Events Sales Manager](https://haszno.com/hu/allasok/kulso/769628) – Ihi Magyarország Zrt. – Budapest · **81** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -601,9 +598,9 @@ Haszno Score: **76**/100
 
 ## Fress Market Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **73**
+- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **71**
 
 ## Fressnapf Hungaria Kft. (2)
 
@@ -645,9 +642,9 @@ Haszno Score: **70**/100
 
 ## Grafton (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Recruitment · **72**
+- [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Recruitment · **70**
 
 ## Growmodo (1)
 
@@ -750,7 +747,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Groups &amp; Events Sales Manager](https://haszno.com/hu/allasok/kulso/769628) – Budapest · **81** · 🆕
+- [Groups &amp; Events Sales Manager](https://haszno.com/hu/allasok/kulso/769628) – Budapest · **81**
 
 ## Infokrafts AG (1)
 
@@ -939,7 +936,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **84**/100
 
-- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **88** · 🆕
+- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **88**
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Budapest · **83**
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **88**
 - [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **83**
@@ -1207,7 +1204,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **83**/100
 
-- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **88** · 🆕
+- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **88**
 - [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **88**
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Mezokovacshaza · **88**
 - [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **86**
@@ -1418,10 +1415,10 @@ Haszno Score: **87**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Medical Sales Representative (Bp. VI.,VII., VIII.,X.,XIII.)](https://haszno.com/hu/allasok/kulso/654662) – Budapest · **75**
-- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **75**
+- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **73**
 
 ## Sanofi (2)
 
@@ -1489,9 +1486,9 @@ Haszno Score: **73**/100
 
 ## SOLARKIT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **75**
+- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **73**
 
 ## Spar Magyarország Kft. (1)
 
@@ -1625,10 +1622,10 @@ Haszno Score: **81**/100
 
 ## Unix Auto Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **83**
-- [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Szentes · **88**
+- [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Szentes · **86**
 - [Áruházvezető - Zirc](https://haszno.com/hu/allasok/kulso/143178) – Zirc · **74**
 
 ## Usovsko Hungary Kft. (1)

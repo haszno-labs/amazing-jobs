@@ -150,9 +150,9 @@ Haszno Score: **70**/100
 
 ## Biggeorge Property Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **75**
+- [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **73**
 
 ## Bio-Rad Laboratories (1)
 
@@ -474,9 +474,9 @@ Haszno Score: **73**/100
 
 ## Extor Energy Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78**
+- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **76**
 
 ## Faerch Group (1)
 
@@ -1045,11 +1045,11 @@ Haszno Score: **86**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **83**
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **81**
-- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
+- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **80**
 
 ## Nemzeti Közszolgálati Egyetem (1)
 

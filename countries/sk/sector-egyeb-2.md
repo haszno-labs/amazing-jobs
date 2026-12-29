@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,705 open jobs · 2,168 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,716 open jobs · 2,171 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2777,10 +2777,11 @@ Haszno Score: **71**/100
 - [Hľadáme recepčnú/ho (ž/m) na rezidentský bytový dom v modernom centre BA.](https://haszno.com/hu/allasok/kulso/592633) – Bratislava · **67**
 - [Hľadáme pracovníka bezpečnosti m/ž na polyfunkčný objekt v lukratívnom centre BA !](https://haszno.com/hu/allasok/kulso/565164) – Bratislava · **71**
 
-## PROPLUSCO spol. s r. o. (29)
+## PROPLUSCO spol. s r. o. (30)
 
 Haszno Score: **72**/100
 
+- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74** · 🆕
 - [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – Žilinský kraj · **78**
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – Nitra · **78**
 - [Januárové inventúry \| Bratislava a okolie \| Školenie už zajtra 29.12.!](https://haszno.com/hu/allasok/kulso/755452) – Bratislava · **76**
@@ -4020,10 +4021,11 @@ Haszno Score: **81**/100
 - [Vedúci/vedúca colnej deklarácie](https://haszno.com/hu/allasok/kulso/588463) – Ivanka pri Dunaji · **81**
 - [Operačný pracovník depa (Budimír)](https://haszno.com/hu/allasok/kulso/566491) – Budimír · **79**
 
-## SLOVAK PROPERTY GROUP a.s. (9)
+## SLOVAK PROPERTY GROUP a.s. (10)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Obsluha snack baru vo FUN centre - bufetár/bufetárka v Demänová rezort](https://haszno.com/hu/allasok/kulso/778107) – Demänovská cesta 584, Liptovský Mikuláš · **86** · 🆕
 - [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 - [Rezervačný agent/ka v Demänová Rezort](https://haszno.com/hu/allasok/kulso/581954) – Demänovská cesta 584, Liptovský Mikuláš · **70**
 - [Vlekár/vlekárka - obsluha vleku](https://haszno.com/hu/allasok/kulso/579362) – Demänovská cesta 584, Liptovský Mikuláš · **72**
@@ -4469,10 +4471,11 @@ Haszno Score: **67**/100
 
 - [Strojník stavebných strojov](https://haszno.com/hu/allasok/kulso/581854) – Okres Ilava · **67**
 
-## Special Service International SK s.r.o. (3)
+## Special Service International SK s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
 - [Pracovník/čka upratovacieho servisu - Pezinok - výrobný závod](https://haszno.com/hu/allasok/kulso/772321) – Pezinok, Priemyselná zóna, Drevárska, Pezinok · **84**
 - [Vedúci údržby - Jaslovské Bohunice (m/ž)](https://haszno.com/hu/allasok/kulso/594700) – Jaslovské Bohunice · **73**
 - [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **79**
@@ -5974,6 +5977,12 @@ Haszno Score: **74**/100
 
 - [Obsluha šitia a balenia](https://haszno.com/hu/allasok/kulso/567183) – Humenné · **74**
 
+## U Jakuba group s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – Martin · **69** · 🆕
+
 ## U Ňaňa s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -5992,6 +6001,12 @@ Haszno Score: **67**/100
 
 - [Kuchár/ka](https://haszno.com/hu/allasok/kulso/592439) – Bratislava · **67**
 - [Brigáda v cateringu – obsluha eventov 13 €hod.](https://haszno.com/hu/allasok/kulso/579262) – Bratislava · **67**
+
+## Účtovná kancelária Ing. Bc. Tomáš Kosť s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Junior účtovník / účtovníčka – naštartuj svoju kariéru už počas štúdia](https://haszno.com/hu/allasok/kulso/778095) – Staničná 1, Košice · **71** · 🆕
 
 ## Ugľaj, s.r.o. (1)
 
@@ -6293,10 +6308,12 @@ Haszno Score: **79**/100
 - [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **80**
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **78**
 
-## Vertiv Slovakia, a. s. (11)
+## Vertiv Slovakia, a. s. (12)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Interný tréner (m/ž) - Vaše skúsenosti môžu byť kľúčom k úspechu niekoho ďalšieho](https://haszno.com/hu/allasok/kulso/778111) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **76** · 🆕
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/778110) – Nové Mesto nad Váhom · **76** · 🆕
 - [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
 - [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
 - [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
@@ -6307,7 +6324,6 @@ Haszno Score: **72**/100
 - [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
 - [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **71**
 - [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **71**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **71**
 
 ## Verve Facility Services, s.r.o. (1)
 

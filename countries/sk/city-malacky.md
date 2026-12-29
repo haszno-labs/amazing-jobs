@@ -1,11 +1,12 @@
 # Malacky · Slovakia – Szlovákia
 
-68 open jobs · 43 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+69 open jobs · 43 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – PROPLUSCO spol. s r. o. – Malacky · **74** · 🆕
 - [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Kaufland Slovenská republika v.o.s. – Malacky · **78** · 🆕
 
 ## A-Centrum (1)
@@ -223,10 +224,11 @@ Haszno Score: **71**/100
 - [Rádiologický asistent/technik, Rádiologická asistentka/technička](https://haszno.com/hu/allasok/kulso/582577) – Malacky · **71**
 - [HR špecialista/ka, ZAR Services, s.r.o. s miestom výkonu práce Nemocnica Malacky](https://haszno.com/hu/allasok/kulso/575165) – Malacky · **71**
 
-## PROPLUSCO spol. s r. o. (1)
+## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74** · 🆕
 - [Vodič/ka VZV/retraku v Malackách s platom aj 1600 EUR s nástupom ihneď a možnosťou dopravy.](https://haszno.com/hu/allasok/kulso/582284) – Malacky · **73**
 
 ## Prvá stavebná sporiteľňa a.s. (1)

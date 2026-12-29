@@ -373,9 +373,9 @@ Haszno Score: **71**/100
 
 ## ReliaQuest (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **68**
+- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **66**
 
 ## Sagius Uitzenders BV (3)
 

@@ -1,13 +1,14 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-606 open jobs · 163 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+607 open jobs · 163 companies · Haszno Score 79/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
+- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Mind-Diák Iskolaszövetkezet – Budapest V. · **82** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
 
@@ -258,10 +259,11 @@ Haszno Score: **72**/100
 
 - [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **72**
 
-## Diákmunka \| euDiákok Iskolaszövetkezet (42)
+## Diákmunka \| euDiákok Iskolaszövetkezet (43)
 
 Haszno Score: **67**/100
 
+- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Budapest · **72** · 🆕
 - [AZ MBH BANK CSAPATA TÉGED VÁR!](https://haszno.com/hu/allasok/kulso/761101) – Budapest · **63**
 - [INDÍTSD AZ ÚJ ÉVET EGY PÖRGŐS RAKTÁRI DIÁKMUNKÁVAL!](https://haszno.com/hu/allasok/kulso/753826) – Hajdú-Bihar · **63**
 - [ÉJJELI BAGOLY VAGY? AKKOR TÉGED VÁR A MEKI CSAPATA!](https://haszno.com/hu/allasok/kulso/639230) – Budapest · **70**
@@ -1224,9 +1226,9 @@ Haszno Score: **80**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **63**
 
 ## Stylers Group (1)
 

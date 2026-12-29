@@ -271,9 +271,9 @@ Haszno Score: **80**/100
 
 ## Full Scale (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **65**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **63**
 
 ## Gloss (1)
 

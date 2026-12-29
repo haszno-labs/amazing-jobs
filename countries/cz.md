@@ -1742,9 +1742,9 @@ Haszno Score: **64**/100
 
 ## AristoTelos (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [UX/UI Product Designer – AI &amp; Design Systems](https://haszno.com/hu/allasok/kulso/542147) – Praha · **71**
+- [UX/UI Product Designer – AI &amp; Design Systems](https://haszno.com/hu/allasok/kulso/542147) – Praha · **68**
 
 ## Arityna 11, spol. s r.o. (2)
 
@@ -7648,9 +7648,9 @@ Haszno Score: **64**/100
 
 ## evisions Advertising s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – Praha · **82**
+- [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – Praha · **80**
 - [SEO Specialist (medior/senior) 🤖 SEO, AI i nadupaný mezinárodní tým – přidáš se?](https://haszno.com/hu/allasok/kulso/543512) – Praha · **77**
 
 ## EVISTAVBY s.r.o. (1)

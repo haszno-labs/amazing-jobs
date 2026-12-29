@@ -1,12 +1,13 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-190 open jobs · 130 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+191 open jobs · 131 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
+- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – candyno s. r. o. – Banská Bystrica · **62** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774112) – Lepšia Práca – Družby 14, Banská Bystrica · **78** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – INDEX NOSLUŠ s.r.o. – Banská Bystrica · **80** · 🆕
@@ -117,6 +118,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Kuchár / Kuchárka do tímu Davaj Het (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/594573) – Námestie SNP 2, Banská Bystrica · **72**
+
+## candyno s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – Banská Bystrica · **62** · 🆕
 
 ## CARIER s.r.o. (1)
 

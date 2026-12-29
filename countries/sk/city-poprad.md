@@ -1,8 +1,12 @@
 # Poprad · Slovakia – Szlovákia
 
-102 open jobs · 73 companies · Haszno Score 74/100
+103 open jobs · 74 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sestra ADOS Charitas Poprad](https://haszno.com/hu/allasok/kulso/778108) – Spišská katolícka charita – Poprad · **72** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -350,6 +354,12 @@ Haszno Score: **61**/100
 Haszno Score: **67**/100
 
 - [Pracovník/pracovníčka balenia a kontroly kvality korenín](https://haszno.com/hu/allasok/kulso/587185) – Poprad · **67**
+
+## Spišská katolícka charita (1)
+
+Haszno Score: **72**/100
+
+- [Sestra ADOS Charitas Poprad](https://haszno.com/hu/allasok/kulso/778108) – Poprad · **72** · 🆕
 
 ## Správa mestských komunikácií Poprad (1)
 

@@ -483,9 +483,9 @@ Haszno Score: **78**/100
 
 ## Ucha.se / Уча.се (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81**
+- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **76**
 
 ## А.П.Бюти компани ЕООД (1)
 

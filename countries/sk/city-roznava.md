@@ -1,11 +1,12 @@
 # Rožňava · Slovakia – Szlovákia
 
-25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+26 open jobs · 21 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Hľadáme obchodníka/čku, ktorý/á chce uspieť, nie len chodiť do práce - Revúca/Rožňava (trvalý pracovný pomer)](https://haszno.com/hu/allasok/kulso/778093) – KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group – Rožňava · **84** · 🆕
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/772022) – ČSOB Finančná skupina – Rožňava · **76** · 🆕
 
 ## BILLA s.r.o. (2)
@@ -63,6 +64,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Asistent/ka predaja v predajni JYSK Rožňava so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/585672) – Rožňava · **81**
+
+## KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme obchodníka/čku, ktorý/á chce uspieť, nie len chodiť do práce - Revúca/Rožňava (trvalý pracovný pomer)](https://haszno.com/hu/allasok/kulso/778093) – Rožňava · **84** · 🆕
 
 ## Lekárne Dr.Max (1)
 

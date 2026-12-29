@@ -1,8 +1,12 @@
 # Kežmarok · Slovakia – Szlovákia
 
-17 open jobs · 7 companies · Haszno Score 75/100
+18 open jobs · 8 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sestra ADOS Charitas Kežmarok](https://haszno.com/hu/allasok/kulso/778097) – Spišská katolícka charita – Kežmarok · **72** · 🆕
 
 ## AGEL SK a.s. (8)
 
@@ -49,6 +53,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Pracovník do výroby (MK - INTERIÉR, s.r.o.)](https://haszno.com/hu/allasok/kulso/545068) – Michalská 92, Kežmarok · **73**
+
+## Spišská katolícka charita (1)
+
+Haszno Score: **72**/100
+
+- [Sestra ADOS Charitas Kežmarok](https://haszno.com/hu/allasok/kulso/778097) – Kežmarok · **72** · 🆕
 
 ## TRANSFER \| Personálna agentúra (1)
 

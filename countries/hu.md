@@ -1,35 +1,35 @@
 # Hungary – Magyarország
 
-4,540 open jobs · 1,827 companies · Haszno Score 77/100 · 🆕 159 new in 24 h
+4,553 open jobs · 1,831 companies · Haszno Score 77/100 · 🆕 144 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,436)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,440)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,684 | 44 |
-| [Debrecen](hu/city-debrecen.md) | 112 | 6 |
-| [Miskolc](hu/city-miskolc.md) | 79 | 9 |
+| [Budapest](hu/city-budapest.md) | 1,691 | 40 |
+| [Debrecen](hu/city-debrecen.md) | 112 | 3 |
+| [Miskolc](hu/city-miskolc.md) | 80 | 10 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 72 |  |
 | [Győr](hu/city-gyor.md) | 66 | 1 |
-| [Kecskemét](hu/city-kecskemet.md) | 61 | 9 |
+| [Kecskemét](hu/city-kecskemet.md) | 61 | 8 |
 | [Pécs](hu/city-pecs.md) | 57 | 8 |
 | [Szeged](hu/city-szeged.md) | 51 | 2 |
-| [Budaörs](hu/city-budaors.md) | 46 | 2 |
+| [Budaörs](hu/city-budaors.md) | 46 | 1 |
 | [Veszprém](hu/city-veszprem.md) | 41 |  |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 |  |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 35 |  |
 | [Hatvan](hu/city-hatvan.md) | 31 |  |
 | [Szolnok](hu/city-szolnok.md) | 30 |  |
-| [Vecsés](hu/city-vecses.md) | 27 |  |
+| [Vecsés](hu/city-vecses.md) | 28 |  |
 | [Szombathely](hu/city-szombathely.md) | 26 | 1 |
+| [Törökbálint](hu/city-torokbalint.md) | 24 | 1 |
 | [Békéscsaba](hu/city-bekescsaba.md) | 23 | 1 |
-| [Törökbálint](hu/city-torokbalint.md) | 23 |  |
-| [Üllő](hu/city-ullo.md) | 22 | 4 |
+| [Üllő](hu/city-ullo.md) | 22 | 1 |
 | [Tatabánya](hu/city-tatabanya.md) | 21 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
 | [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
@@ -43,41 +43,47 @@
 | [Kaposvár](hu/city-kaposvar.md) | 15 |  |
 | [Komárom](hu/city-komarom.md) | 15 |  |
 | [Sopron](hu/city-sopron.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 992 | 39 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 803 | 31 |
+| [Other places – Többi település](hu/city-other.md) | 992 | 31 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 806 | 34 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 606 | 4 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 602 | 21 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 443 | 21 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 11 |
-| [IT](hu/sector-it.md) | 384 | 16 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 351 | 9 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 607 | 5 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 601 | 19 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 443 | 18 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 392 | 10 |
+| [IT](hu/sector-it.md) | 388 | 16 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 354 | 8 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 335 | 4 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 290 | 15 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 281 | 7 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 248 | 11 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 187 | 5 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 187 | 8 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 290 | 12 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 281 | 4 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 251 | 9 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 188 | 6 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 187 | 6 |
 | [Marketing](hu/sector-marketing.md) | 171 | 4 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 169 | 2 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 167 | 15 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 169 | 3 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 168 | 16 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 88 | 1 |
 | [Legal – Jog](hu/sector-jog.md) | 64 | 2 |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 55 | 3 |
-| [AI – MI](hu/sector-ai.md) | 54 | 1 |
+| [AI – MI](hu/sector-ai.md) | 55 | 2 |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 55 | 1 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 42 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 3 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 5 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (159)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (144)
 
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
+- [Senior Financial Analyst / Finance Manager](https://haszno.com/hu/allasok/kulso/778928) – teraleads – Hungary · remote · **73** · 🆕
+- [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – MOL Group – Budapest · **80** · 🆕
+- [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Dauch – Miskolc · **78** · 🆕
+- [International Freight Forwarder – Container Division (Budapest)](https://haszno.com/hu/allasok/kulso/778925) – autamarocchi – Budapest · **77** · 🆕
+- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – YIZUMI – Törökbálint · **73** · 🆕
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Acronis – Hungary · **72** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/777993) – Lenovo – Budapest · **80** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
-- [GERMAN-SPEAKING SERVICE DELIVERY MANAGER (EU ONLY)](https://haszno.com/hu/allasok/kulso/777802) – REIZ TECH UAB – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Diageo – Budapest · **76** · 🆕
@@ -109,10 +115,4 @@
 - [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Humanfield Kft. – Hungary · **76** · 🆕
 - [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Humanfield Kft. – Hungary · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Fusion Consulting – Hungary · remote · **80** · 🆕
-- [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Shell Hungary Kereskedelmi Zrt. – Mosonmagyaróvár · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Shell Hungary Kereskedelmi Zrt. – Dunakeszi · **85** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. – Dany · **78** · 🆕
-- [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- … 119 more, marked 🆕 in [the company list](hu/companies.md)
+- … 104 more, marked 🆕 in [the company list](hu/companies.md)

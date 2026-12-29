@@ -120,9 +120,9 @@ Haszno Score: **68**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **81**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **79**
 
 ## Coca Cola Hbc Magyarország Kft. (2)
 
@@ -341,9 +341,9 @@ Haszno Score: **67**/100
 
 ## Larkin Lane Films Budapest Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **80**
+- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **82**
 
 ## LastPass (3)
 
@@ -355,9 +355,9 @@ Haszno Score: **74**/100
 
 ## Lc Waikiki Retail Hu Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Budapest · **78**
+- [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Budapest · **76**
 
 ## Lipoti Sutoipari Kft. (1)
 
@@ -503,9 +503,9 @@ Haszno Score: **61**/100
 
 ## Nemzeti Kommunikációs Hivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **78**
+- [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **76**
 
 ## Nemzeti Media és Hirkozlesi Hatosag (2)
 
@@ -516,9 +516,9 @@ Haszno Score: **81**/100
 
 ## Opella (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **80**
+- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **75**
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **73**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
 

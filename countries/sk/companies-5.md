@@ -232,6 +232,12 @@ Haszno Score: **76**/100
 
 - [Hľadáme spoľahlivého pracovníka do jedálne s príjemným prístupom](https://haszno.com/hu/allasok/kulso/579380) – Košice, Xinquan · **76**
 
+## WALTEN s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný Zástupca pre nemecký trh (stavebné projekty)](https://haszno.com/hu/allasok/kulso/778112) – Bratislava · **69** · 🆕
+
 ## WAMM s.r.o. (1)
 
 Haszno Score: **69**/100

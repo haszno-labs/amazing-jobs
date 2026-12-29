@@ -1,11 +1,17 @@
 # Slovenia – Szlovénia
 
-1,056 open jobs · 145 companies · Haszno Score 62/100 · 🆕 18 new in 24 h
+1,062 open jobs · 146 companies · Haszno Score 62/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Diplomirana medicinska sestra v intenzivni terapiji III (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778074) – UKCLJ – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja, oddelek za otroke](https://haszno.com/hu/allasok/kulso/778073) – UKCLJ – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778071) – UKCLJ – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778069) – UKCLJ – Ljubljana · **66** · 🆕
+- [Prodajalec na oddelku delikatese (m/ž) Interspar Aleja](https://haszno.com/hu/allasok/kulso/778067) – Spar Slovenija d.o.o. – Ljubljana · **66** · 🆕
+- [Svetovalec za področje veterine – Veterinary Medical Advisor (m/ž)](https://haszno.com/hu/allasok/kulso/778066) – Billev farmacija vzhod d.o.o. – Ljubljana · **59** · 🆕
 - [Prodajalec na oddelku kruha in delikatese (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775659) – Spar Slovenija d.o.o. – Rače · **66** · 🆕
 - [Prodajalec na oddelku kruha in delikatese (m/ž) Miklavž na Dravskem polju](https://haszno.com/hu/allasok/kulso/775658) – Spar Slovenija d.o.o. – Miklavž na Dravskem polju · **66** · 🆕
 - [Mesar - prodajalec (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775657) – Spar Slovenija d.o.o. – Rače · **66** · 🆕
@@ -127,6 +133,12 @@ Haszno Score: **63**/100
 - [Kreator oglasnih vsebin / Video Editor (m/ž)](https://haszno.com/hu/allasok/kulso/546575) – Šenčur · **61**
 - [Nabavni specialist (m/ž)](https://haszno.com/hu/allasok/kulso/543991) – Šenčur · **64**
 - [Operater kapsulirnega stroja (prehranska dopolnila) (m/ž)](https://haszno.com/hu/allasok/kulso/543990) – Kranj · **64**
+
+## Billev farmacija vzhod d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Svetovalec za področje veterine – Veterinary Medical Advisor (m/ž)](https://haszno.com/hu/allasok/kulso/778066) – Ljubljana · **59** · 🆕
 
 ## BTC d.d. (5)
 
@@ -1224,10 +1236,11 @@ Haszno Score: **62**/100
 - [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **62**
 - [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **62**
 
-## Spar Slovenija d.o.o. (45)
+## Spar Slovenija d.o.o. (46)
 
 Haszno Score: **64**/100
 
+- [Prodajalec na oddelku delikatese (m/ž) Interspar Aleja](https://haszno.com/hu/allasok/kulso/778067) – Ljubljana · **66** · 🆕
 - [Prodajalec na oddelku kruha in delikatese (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775659) – Rače · **66** · 🆕
 - [Prodajalec na oddelku kruha in delikatese (m/ž) Miklavž na Dravskem polju](https://haszno.com/hu/allasok/kulso/775658) – Miklavž na Dravskem polju · **66** · 🆕
 - [Mesar - prodajalec (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775657) – Rače · **66** · 🆕
@@ -1575,10 +1588,14 @@ Haszno Score: **62**/100
 - [Operater mešalnika za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775653) – Komenda, Potok pri Komendi · **64** · 🆕
 - [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **59**
 
-## UKCLJ (46)
+## UKCLJ (50)
 
 Haszno Score: **64**/100
 
+- [Diplomirana medicinska sestra v intenzivni terapiji III (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778074) – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja, oddelek za otroke](https://haszno.com/hu/allasok/kulso/778073) – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778071) – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/778069) – Ljubljana · **66** · 🆕
 - [Delovni terapevt I (m/ž) Inštitut za medicinsko rehabilitacijo](https://haszno.com/hu/allasok/kulso/755500) – Ljubljana · **66**
 - [Dipl. medicinska sestra-dispečer v reševalni postaji (m/ž) Dispečerski center zdravstva Maribor](https://haszno.com/hu/allasok/kulso/656009) – Ljubljana · **66**
 - [Diplomirana medicinska sestra v intenzivni terapiji III (m/ž) Kirurška klinika, KO za anesteziologijo in intenzivno terapijo](https://haszno.com/hu/allasok/kulso/654915) – Ljubljana · **66**

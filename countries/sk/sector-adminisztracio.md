@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-561 open jobs · 425 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+562 open jobs · 426 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Hľadáme odborného asistenta/tku predaja pre pánsku módu!](https://haszno.com/hu/allasok/kulso/778090) – MONI/MONO – Južná trieda 117, Košice · **71** · 🆕
 - [Odborný referent účtovníctva (M/Ž)](https://haszno.com/hu/allasok/kulso/775646) – Prima banka Slovensko, a.s. – Žilina · **86** · 🆕
 - [Asistent/asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/774124) – SLOVAK PROPERTY GROUP a.s. – Roveň 215, Podtureň · **84** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – TESCO STORES SR, a.s. – Trenčín · **74** · 🆕
@@ -944,9 +945,9 @@ Haszno Score: **75**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Specialist GBS HR with German language (1-year contract) m/f](https://haszno.com/hu/allasok/kulso/557748) – Bratislava · **69**
+- [Specialist GBS HR with German language (1-year contract) m/f](https://haszno.com/hu/allasok/kulso/557748) – Bratislava · **74**
 - [System Engineer HR IT Operations – Workday (2-year contract) (m/f)](https://haszno.com/hu/allasok/kulso/555071) – Bratislava · **78**
 - [System Engineer HR IT Operations - Saas (2-year contract) (m/f)](https://haszno.com/hu/allasok/kulso/549135) – Bratislava · **79**
 
@@ -1561,6 +1562,12 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Office asistent/ka – Pomáhajte ľuďom z bytových domov a buďte oporou nášho tímu v kancelárii](https://haszno.com/hu/allasok/kulso/581918) – Moja správcovská s. r. o., Jarošova 1, Bratislava · **69**
+
+## MONI/MONO (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme odborného asistenta/tku predaja pre pánsku módu!](https://haszno.com/hu/allasok/kulso/778090) – Južná trieda 117, Košice · **71** · 🆕
 
 ## Motory International, s.r.o. (1)
 

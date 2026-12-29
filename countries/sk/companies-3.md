@@ -2377,6 +2377,12 @@ Haszno Score: **67**/100
 
 - [Farmaceut/ka vo verejnej lekárni](https://haszno.com/hu/allasok/kulso/596059) – Čadca · **67**
 
+## ML CZECH REPUBLIC s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – Moldavská cesta 2700/32, Košice - Juh · **77** · 🆕
+
 ## ML Produktion s.r.o. (2)
 
 Haszno Score: **79**/100
@@ -2527,6 +2533,12 @@ Haszno Score: **81**/100
 
 - [Strojný špecialista/tka pre Centrálnu údržbu v Mondi SCP](https://haszno.com/hu/allasok/kulso/585570) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
 - [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **82**
+
+## MONI/MONO (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme odborného asistenta/tku predaja pre pánsku módu!](https://haszno.com/hu/allasok/kulso/778090) – Južná trieda 117, Košice · **71** · 🆕
 
 ## Monilogi s.r.o. (1)
 
@@ -5984,10 +5996,11 @@ Haszno Score: **81**/100
 - [Kuchár/kuchárka - Wellness Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/579111) – Wellness Hotel Chopok, Demänovská Dolina · **79**
 - [Čašník/čašníčka - Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/565277) – Hotel Chopok, Demänovská Dolina · **82**
 
-## PROPLUSCO spol. s r. o. (56)
+## PROPLUSCO spol. s r. o. (57)
 
 Haszno Score: **73**/100
 
+- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74** · 🆕
 - [CNC Operátor/ka v Gbeľanoch. Mzda aj 1640 EUR.](https://haszno.com/hu/allasok/kulso/756907) – Žilinský kraj · **73**
 - [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – Žilinský kraj · **78**
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – Nitra · **78**
@@ -6374,21 +6387,3 @@ Haszno Score: **79**/100
 Haszno Score: **64**/100
 
 - [Architekt/architektka headless CMS (Storyblok)](https://haszno.com/hu/allasok/kulso/592450) – Bratislava · **64**
-
-## Quest Software (1)
-
-Haszno Score: **70**/100
-
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **70**
-
-## QUICK TRANS s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Samostatný mechanik/autoelektrikár áut do 3,5 tony m/ž](https://haszno.com/hu/allasok/kulso/576562) – Nové Zámky · **74**
-
-## QUICKSEAL INTERNATIONAL (1)
-
-Haszno Score: **66**/100
-
-- [Medicínský reprezentant](https://haszno.com/hu/allasok/kulso/585078) – Banskobystrický kraj · **66**

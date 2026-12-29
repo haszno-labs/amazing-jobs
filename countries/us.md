@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 421 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (421)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (404)
 
 - [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/777785) – Rise8 – United States · **75** · 🆕
 - [Copywriter, Commerce](https://haszno.com/hu/allasok/kulso/777793) – Homestead Studio – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/777858) – Sherpa 6 – United States · **70** · 🆕
 - [Robotics Data Collection Specialist (CA, U.S)](https://haszno.com/hu/allasok/kulso/777859) – micro1 – United States · **80** · 🆕
 - [Robotics Data Collection Specialist (California)](https://haszno.com/hu/allasok/kulso/777860) – micro1 – United States · **80** · 🆕
-- … 381 more, marked 🆕 in the company list (all parts)
+- … 364 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -651,7 +651,7 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Account Executive I/II - Nashville, TN](https://haszno.com/hu/allasok/kulso/771732) – United States · **77** · 🆕
-- [Business Development Manager - Neuroscience](https://haszno.com/hu/allasok/kulso/763131) – United States · **77** · 🆕
+- [Business Development Manager - Neuroscience](https://haszno.com/hu/allasok/kulso/763131) – United States · **77**
 - [Senior Sales Specialist](https://haszno.com/hu/allasok/kulso/666510) – United States · **72**
 - [Senior IT Project Manager](https://haszno.com/hu/allasok/kulso/643344) – United States · **72**
 - [Senior Strategic Medical Writer](https://haszno.com/hu/allasok/kulso/609622) – United States · **70**
@@ -2665,10 +2665,10 @@ Haszno Score: **70**/100
 
 ## Asana (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/767447) – United States · **75** · 🆕
-- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **70**
+- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **68**
 
 ## ASCAPE LANDSCAPING &amp; CONSTRUCTION CORP (2)
 
@@ -11921,9 +11921,9 @@ Haszno Score: **74**/100
 
 ## Duck Creek Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director, Delivery Lead](https://haszno.com/hu/allasok/kulso/622532) – United States · **65**
+- [Director, Delivery Lead](https://haszno.com/hu/allasok/kulso/622532) – United States · **63**
 
 ## Dunkerton Sod Farm, LLC (1)
 

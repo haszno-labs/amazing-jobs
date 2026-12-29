@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-187 open jobs · 113 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+188 open jobs · 114 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Acronis – Hungary · **72** · 🆕
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
@@ -23,6 +24,12 @@ Haszno Score: **62**/100
 Haszno Score: **75**/100
 
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **75**
+
+## Acronis (1)
+
+Haszno Score: **72**/100
+
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **72** · 🆕
 
 ## Action Gérontologique (2)
 
@@ -611,10 +618,10 @@ Haszno Score: **67**/100
 
 ## Randstad Hungary (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **84**
-- [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **80**
+- [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 
 ## Rheinmetall (1)
 
@@ -661,9 +668,9 @@ Haszno Score: **77**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **63**
 
 ## Smart Ingatlan (2)
 

@@ -1,12 +1,13 @@
 # AI – MI · Hungary – Magyarország
 
-54 open jobs · 34 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+55 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/777993) – Lenovo – Budapest · **80** · 🆕
+- [MLOps Engineer](https://haszno.com/hu/allasok/kulso/778055) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 
 ## Axelera AI (1)
 
@@ -118,6 +119,12 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **65**
+
+## Larkin Lane Films Budapest Kft. (1)
+
+Haszno Score: **95**/100
+
+- [MLOps Engineer](https://haszno.com/hu/allasok/kulso/778055) – Budapest, Hungary · **95** · 🆕
 
 ## Lenovo (1)
 

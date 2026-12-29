@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T13:56:01.446Z</updated>
+  <updated>2026-12-29T15:11:45.380Z</updated>
+  <entry>
+    <title>Senior Engineer - Machine Learning – Berkadia</title>
+    <id>https://haszno.com/hu/allasok/kulso/778941</id>
+    <link href="https://haszno.com/hu/allasok/kulso/778941"/>
+    <published>2026-12-29T14:44:56.769Z</published>
+    <updated>2026-12-29T14:44:56.769Z</updated>
+    <summary>Midvale, UT · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Senior Software Engineer - AI, CoCounsel International – Thomson Reuters</title>
     <id>https://haszno.com/hu/allasok/kulso/777996</id>
@@ -397,13 +405,5 @@
     <published>2026-12-29T04:16:38.000Z</published>
     <updated>2026-12-29T13:56:01.446Z</updated>
     <summary>Argentina, Chile, Colombia, Mexico, Peru, Uruguay · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Founding Head of Product – Wintermeyer Ventures</title>
-    <id>https://haszno.com/hu/allasok/kulso/771719</id>
-    <link href="https://haszno.com/hu/allasok/kulso/771719"/>
-    <published>2026-12-29T04:00:43.000Z</published>
-    <updated>2026-12-29T04:00:43.000Z</updated>
-    <summary>Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · Haszno Score 77/100</summary>
   </entry>
 </feed>

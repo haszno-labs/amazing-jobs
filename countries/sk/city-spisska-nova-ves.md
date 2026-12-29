@@ -1,8 +1,12 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-51 open jobs · 32 companies · Haszno Score 73/100
+52 open jobs · 32 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská katolícka charita – Spišská Nová Ves · **72** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
@@ -167,11 +171,12 @@ Haszno Score: **77**/100
 
 - [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **77**
 
-## Spišská katolícka charita (1)
+## Spišská katolícka charita (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **68**
+- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská Nová Ves · **72** · 🆕
+- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **71**
 
 ## TAURIS, a.s. (1)
 

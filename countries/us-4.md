@@ -1,17 +1,10 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 421 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Sopra Steria (2)
-
-Haszno Score: **75**/100
-
-- [Job Test Sopra Banking US - ALU](https://haszno.com/hu/allasok/kulso/689809) – United States · **77**
-- [Senior Data Scientist / Engineering Analytics &amp; AI Developer](https://haszno.com/hu/allasok/kulso/622527) – United States · **72**
 
 ## Sorbello Landscaping, Inc. (1)
 
@@ -290,9 +283,9 @@ Haszno Score: **72**/100
 
 ## SpecterOps (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Offensive Security Consultant](https://haszno.com/hu/allasok/kulso/622531) – United States · **65**
+- [Offensive Security Consultant](https://haszno.com/hu/allasok/kulso/622531) – United States · **63**
 
 ## Spectro Cloud (1)
 
@@ -4031,9 +4024,9 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/763115) – United States · **73** · 🆕
-- [Director, Revenue Operations](https://haszno.com/hu/allasok/kulso/763112) – United States · **73** · 🆕
-- [Senior Onboarding Specialist](https://haszno.com/hu/allasok/kulso/763111) – United States · **73** · 🆕
+- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/763115) – United States · **73**
+- [Director, Revenue Operations](https://haszno.com/hu/allasok/kulso/763112) – United States · **73**
+- [Senior Onboarding Specialist](https://haszno.com/hu/allasok/kulso/763111) – United States · **73**
 
 ## TS Landscaping LLC (1)
 
@@ -4347,9 +4340,9 @@ Haszno Score: **62**/100
 
 ## U Trust Insurance Agency LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Сold-calling SDR, Trucking Insurance](https://haszno.com/hu/allasok/kulso/622510) – United States · **73**
+- [Сold-calling SDR, Trucking Insurance](https://haszno.com/hu/allasok/kulso/622510) – United States · **71**
 
 ## U.S. Applicators LLC (1)
 
@@ -6871,7 +6864,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Strategic Account Executive 6](https://haszno.com/hu/allasok/kulso/763118) – United States · **80** · 🆕
+- [Strategic Account Executive 6](https://haszno.com/hu/allasok/kulso/763118) – United States · **80**
 
 ## WTR Martin Farms Partnership (1)
 

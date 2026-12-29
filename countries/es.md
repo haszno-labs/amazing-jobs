@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
 - [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
@@ -23,7 +23,6 @@
 - [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Product Hackers – Spain · **75** · 🆕
 - [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Product Hackers – Spain · **75** · 🆕
 - [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Product Hackers – Spain · **75** · 🆕
-- [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Runmake Business – Alicante, Valencian Community, Spain · **69** · 🆕
 - [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Product Hackers – Spain · **75** · 🆕
 - [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Product Hackers – Spain · **75** · 🆕
 - [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Omilia – Spain · **78** · 🆕
@@ -560,7 +559,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Alicante, Valencian Community, Spain · **69** · 🆕
+- [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Alicante, Valencian Community, Spain · **69**
 
 ## Santander (1)
 

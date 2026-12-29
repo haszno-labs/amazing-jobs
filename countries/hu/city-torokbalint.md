@@ -1,8 +1,12 @@
 # Törökbálint · Hungary – Magyarország
 
-23 open jobs · 10 companies · Haszno Score 74/100
+24 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – YIZUMI – Törökbálint · **73** · 🆕
 
 ## Argento Kft. (1)
 
@@ -76,3 +80,9 @@ Haszno Score: **73**/100
 - [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **75**
 - [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**
+
+## YIZUMI (1)
+
+Haszno Score: **73**/100
+
+- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – Törökbálint · **73** · 🆕

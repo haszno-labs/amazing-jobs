@@ -100,9 +100,9 @@ Haszno Score: **78**/100
 
 ## EMCD (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **65**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **68**
 
 ## Enterprise Management Solutions, Inc. (1)
 

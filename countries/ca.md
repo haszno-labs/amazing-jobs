@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
 - [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
@@ -16,7 +16,6 @@
 - [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – AI Fund – Canada · **75** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Helm Operations – Canada · **70** · 🆕
 - [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – StackAdapt – Canada · remote · **78** · 🆕
-- [Case Manager, Academic Integrity and Accountability](https://haszno.com/hu/allasok/kulso/763113) – University of Maryland Global Campus – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -649,9 +648,9 @@ Haszno Score: **73**/100
 
 ## HDEnergy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Applied AI Engineer / Ingénieur en IA Appliquée](https://haszno.com/hu/allasok/kulso/676912) – Mirabel, Quebec, Canada · **73**
+- [Applied AI Engineer / Ingénieur en IA Appliquée](https://haszno.com/hu/allasok/kulso/676912) – Mirabel, Quebec, Canada · **68**
 
 ## Healthcare Excellence Canada (1)
 
@@ -1422,7 +1421,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Case Manager, Academic Integrity and Accountability](https://haszno.com/hu/allasok/kulso/763113) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
+- [Case Manager, Academic Integrity and Accountability](https://haszno.com/hu/allasok/kulso/763113) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70**
 
 ## Vantage (5)
 

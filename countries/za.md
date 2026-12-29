@@ -77,9 +77,9 @@ Haszno Score: **78**/100
 
 ## INFUSE (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **72**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **70**
 
 ## ISTA Personnel Solutions (1)
 

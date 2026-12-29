@@ -1,10 +1,27 @@
 # Italy – Olaszország
 
-4,342 open jobs · 1,113 companies · Haszno Score 67/100 · 🆕 120 new in 24 h
+4,348 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 126 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–Z**
+
+## Orienta Filiale di Pescara (12)
+
+Haszno Score: **66**/100
+
+- [OPERATORI/TRICI MULTISERVIZI – PULIZIE INDUSTRIALI E SANIFICAZIONE](https://haszno.com/hu/allasok/kulso/616102) – Fara San Martino (CH) · **64**
+- [ADDETTO/A PULZIE PERIODICHE](https://haszno.com/hu/allasok/kulso/613928) – Novara (NO) · **64**
+- [CUOCO/A](https://haszno.com/hu/allasok/kulso/613793) – Belluno (BL) · **72**
+- [Addetti/e pulizie sanitarie](https://haszno.com/hu/allasok/kulso/613792) – Roma (RM) · **70**
+- [Responsabile servizio pulizie](https://haszno.com/hu/allasok/kulso/613643) – Brescia (BS) · **72**
+- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/565508) – Verona (VR) · **64**
+- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/563151) – Negrar (VR) · **64**
+- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/554044) – Vigevano (PV) · **60**
+- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/549988) – Pescara Provincia · **55**
+- [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **64**
+- [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **74**
+- [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **74**
 
 ## Orienta Filiale di Pisa (4)
 
@@ -3023,10 +3040,11 @@ Haszno Score: **76**/100
 
 - [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – Italy · remote · **76**
 
-## Umana spa (48)
+## Umana spa (49)
 
 Haszno Score: **65**/100
 
+- [STUDENTI UNIVERSITARI - LAVORO PART TIME](https://haszno.com/hu/allasok/kulso/778062) – Ferno,Gallarate,in Provincia di Varese · **62** · 🆕
 - [OPERAI/E ADDETTI/E AL MONTAGGIO A BANCO](https://haszno.com/hu/allasok/kulso/775925) – Montebelluna,Caerano di San Marco · **64** · 🆕
 - [OPERAI/E ADDETTI/E ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/775924) – Montebelluna,Caerano di San Marco · **64** · 🆕
 - [INGEGNERE MECCANICO](https://haszno.com/hu/allasok/kulso/775923) – Ravenna · **66** · 🆕

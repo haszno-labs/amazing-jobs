@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 37 new in 24 h
+695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – JLL – Poland · **75** · 🆕
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Lingaro – Poland · **77** · 🆕
@@ -40,9 +40,6 @@
 - [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – 360dialog – Poland · **75** · 🆕
 - [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – 360dialog – Poland · **75** · 🆕
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Lingaro – Poland · remote · **82** · 🆕
-- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – BOLD – Poland · remote · **78** · 🆕
-- [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Samsara – Poland · **77** · 🆕
-- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Navro – Poland · **70** · 🆕
 
 ## 360dialog (3)
 
@@ -208,7 +205,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – Poland · remote · **78** · 🆕
+- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – Poland · remote · **78**
 
 ## Booksy (2)
 
@@ -794,7 +791,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Poland · **70** · 🆕
+- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Poland · **70**
 
 ## Nearform (1)
 
@@ -1003,7 +1000,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Poland · **77** · 🆕
+- [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Poland · **77**
 - [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **71**
 
 ## Schaeffler (1)

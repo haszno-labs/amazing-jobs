@@ -1,13 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Adok Kft. – Budaörs · **78** · 🆕
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Veolia Energia Magyarország Zrt. – Budaörs · **86** · 🆕
 
 ## Adok Kft. (1)
 
@@ -41,9 +40,9 @@ Haszno Score: **83**/100
 
 ## Extor Energy Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78**
+- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **76**
 
 ## Extor Holding Kft. (1)
 
@@ -96,9 +95,9 @@ Haszno Score: **85**/100
 
 ## Medi Radiopharma Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **81**
+- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **78**
 
 ## Melon Hr Technology Kft. (3)
 
@@ -106,7 +105,7 @@ Haszno Score: **86**/100
 
 - [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **88**
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **83**
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
+- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **86**
 
 ## Mercarius Kft. (2)
 
@@ -201,6 +200,6 @@ Haszno Score: **89**/100
 
 Haszno Score: **83**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **86** · 🆕
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **86**
 - [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **84**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**

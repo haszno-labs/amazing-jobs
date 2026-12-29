@@ -1,16 +1,15 @@
 # Thailand – Thaiföld
 
-25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – GE Vernova – Thailand · **77** · 🆕
 - [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – NOUS AI, Inc. – Thailand · **83** · 🆕
 - [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Binance – Thailand · remote · **80** · 🆕
 - [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Seagate Technology, LLC – Thailand · **78** · 🆕
-- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – GSG Impact – Thailand · **70** · 🆕
 
 ## Binance (1)
 
@@ -66,7 +65,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **70** · 🆕
+- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **70**
 
 ## Halter (1)
 

@@ -4056,9 +4056,9 @@ Haszno Score: **73**/100
 
 ## TangibleCodes (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – Czechia · remote · **69**
+- [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – Czechia · remote · **67**
 
 ## TANGS CCTT s.r.o. (1)
 

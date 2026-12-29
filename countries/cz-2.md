@@ -2137,9 +2137,9 @@ Haszno Score: **67**/100
 
 ## Kinalisoft (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Product Builder](https://haszno.com/hu/allasok/kulso/615016) – Brno · **69**
+- [AI Product Builder](https://haszno.com/hu/allasok/kulso/615016) – Brno · **67**
 
 ## KindJob s.r.o. (5)
 
