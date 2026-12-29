@@ -1,12 +1,19 @@
 # Brazil – Brazília
 
-327 open jobs · 197 companies · Haszno Score 71/100 · 🆕 63 new in 24 h
+334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (70)
 
+- [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Qualifica – Brazil · **70** · 🆕
+- [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Quality Digital – Brazil · **63** · 🆕
+- [Senior Cybersecurity Engineer (São Paulo JK, SP, BR, 04543-011)](https://haszno.com/hu/allasok/kulso/783769) – EY – Brazil · **77** · 🆕
+- [Assistente de Monitoração - Noturno](https://haszno.com/hu/allasok/kulso/783784) – Deal Group – Brazil · **70** · 🆕
 - [Principal AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783077) – BairesDev – Minas Gerais, Brazil · remote · **80** · 🆕
+- [Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop](https://haszno.com/hu/allasok/kulso/783806) – Principia – Brazil · **70** · 🆕
+- [Sr. Engineering Manager, Revolving Credit Services](https://haszno.com/hu/allasok/kulso/783809) – Visa – Brazil · **70** · 🆕
+- [Online English Teacher (Portuguese-Speaking)](https://haszno.com/hu/allasok/kulso/783812) – The Faculty – Brazil · **73** · 🆕
 - [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – CI&amp;T – Brazil · **77** · 🆕
 - [Analista de Suporte Técnico (N1)](https://haszno.com/hu/allasok/kulso/782918) – PERSEUS TECNOLOGIA DA INFORMACAO S.A. – Brazil · **70** · 🆕
 - [Pessoa Desenvolvedora Fullstack (.NET) Pleno](https://haszno.com/hu/allasok/kulso/782931) – Way2 Technology – Brazil · **73** · 🆕
@@ -39,14 +46,7 @@
 - [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Addvisor – Brazil · **73** · 🆕
 - [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Zallpy Software LTDA – Brazil · **73** · 🆕
 - [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Connect For People – Brazil · **73** · 🆕
-- [Analista de Marketing](https://haszno.com/hu/allasok/kulso/771661) – Connect For People – Brazil · **73** · 🆕
-- [Software Engineer (Mid-Level)](https://haszno.com/hu/allasok/kulso/771670) – Caveo – Brazil · **73** · 🆕
-- [Product Manager Sr - Cloud Compute](https://haszno.com/hu/allasok/kulso/771673) – Magazine Luiza – Brazil · **75** · 🆕
-- [Pessoa Especialista ServiceNow](https://haszno.com/hu/allasok/kulso/771674) – Zallpy Software LTDA – Brazil · **73** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/771675) – Caveo – Brazil · **73** · 🆕
-- [\[Performance\] Especialista de Inteligência de Negócios](https://haszno.com/hu/allasok/kulso/771677) – Contabilizei – Brazil · **77** · 🆕
-- [Pessoa Desenvolvedora FullStack SR \| Foco em Automações](https://haszno.com/hu/allasok/kulso/771682) – MadeinWeb – Brazil · **70** · 🆕
-- … 23 more, marked 🆕 in the company list (all parts)
+- … 30 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -416,6 +416,12 @@ Haszno Score: **68**/100
 - [UX/UI Designer Sênior \[Remoto - Brasil\]](https://haszno.com/hu/allasok/kulso/569175) – Brazil · **68**
 - [Desenvolvedor(a) Mobile Sênior (iOS / Android) \[Remoto - Brasil\]](https://haszno.com/hu/allasok/kulso/533870) – Brazil · **68**
 
+## Deal Group (1)
+
+Haszno Score: **70**/100
+
+- [Assistente de Monitoração - Noturno](https://haszno.com/hu/allasok/kulso/783784) – Brazil · **70** · 🆕
+
 ## DealerSpace (3)
 
 Haszno Score: **73**/100
@@ -520,10 +526,11 @@ Haszno Score: **74**/100
 - [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **72**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **72**
 
-## EY (2)
+## EY (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Cybersecurity Engineer (São Paulo JK, SP, BR, 04543-011)](https://haszno.com/hu/allasok/kulso/783769) – Brazil · **77** · 🆕
 - [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **76**
 - [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
 
@@ -714,10 +721,10 @@ Haszno Score: **72**/100
 
 ## iFood (2)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
 - [Staff Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/664503) – Brazil · **59**
-- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **64**
+- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **59**
 
 ## INDT INNOVATION &amp; TECH SERVICES (1)
 
@@ -1007,6 +1014,12 @@ Haszno Score: **70**/100
 
 - [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – Brazil · **70**
 
+## Principia (1)
+
+Haszno Score: **70**/100
+
+- [Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop](https://haszno.com/hu/allasok/kulso/783806) – Brazil · **70** · 🆕
+
 ## Programmers - AI, Data &amp; Software (1)
 
 Haszno Score: **70**/100
@@ -1019,10 +1032,17 @@ Haszno Score: **70**/100
 
 - [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – Brazil · **70**
 
-## Quality Digital (2)
+## Qualifica (1)
 
-Haszno Score: **58**/100
+Haszno Score: **70**/100
 
+- [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Brazil · **70** · 🆕
+
+## Quality Digital (3)
+
+Haszno Score: **60**/100
+
+- [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Brazil · **63** · 🆕
 - [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **58**
 - [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **58**
 
@@ -1158,11 +1178,12 @@ Haszno Score: **65**/100
 
 - [Architect / BIM Specialist – CAD &amp; BIM Software Testing](https://haszno.com/hu/allasok/kulso/538118) – Brazil · **65**
 
-## The Faculty (1)
+## The Faculty (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
-- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **65**
+- [Online English Teacher (Portuguese-Speaking)](https://haszno.com/hu/allasok/kulso/783812) – Brazil · **73** · 🆕
+- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **68**
 
 ## TownSq (1)
 
@@ -1249,9 +1270,9 @@ Haszno Score: **65**/100
 
 ## Vetta Tecnologia (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Brazil · **68**
+- [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Brazil · **66**
 - [Estagiário em TI](https://haszno.com/hu/allasok/kulso/626945) – Brazil · **68**
 
 ## VExpenses (1)
@@ -1277,6 +1298,12 @@ Haszno Score: **60**/100
 Haszno Score: **73**/100
 
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **73**
+
+## Visa (1)
+
+Haszno Score: **70**/100
+
+- [Sr. Engineering Manager, Revolving Credit Services](https://haszno.com/hu/allasok/kulso/783809) – Brazil · **70** · 🆕
 
 ## VTEX (5)
 

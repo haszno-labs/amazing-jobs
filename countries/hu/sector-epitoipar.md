@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
@@ -33,8 +33,6 @@
 - [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Humán Navigátor Kft. – Oroszlány · **84** · 🆕
 - [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Royal Traktor Zrt. – Kecskemét · **86** · 🆕
-- [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Graboplast Zrt. – Kecskemét · **78** · 🆕
-- [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Otp Ingatlanpont Kft. – Budapest · **81** · 🆕
 
 ## AFRY (1)
 
@@ -316,9 +314,9 @@ Haszno Score: **71**/100
 
 ## Domi Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Víz-, gáz- és fűtési csőhálózat szerelő](https://haszno.com/hu/allasok/kulso/629887) – Hungary · **65**
+- [Víz-, gáz- és fűtési csőhálózat szerelő](https://haszno.com/hu/allasok/kulso/629887) – Hungary · **63**
 
 ## Drv Zrt. (1)
 
@@ -495,7 +493,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Kecskemét · **78** · 🆕
+- [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Kecskemét · **78**
 
 ## Grandvision Hungary Kft. (1)
 
@@ -947,7 +945,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **79**/100
 
-- [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Budapest · **81** · 🆕
+- [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Budapest · **81**
 - [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **76**
 
 ## Ozon Kft. (1)
@@ -1197,9 +1195,9 @@ Haszno Score: **78**/100
 
 ## STRABAG (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **82**
+- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **77**
 
 ## Szebb Otthon Kft. (1)
 

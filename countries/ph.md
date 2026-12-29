@@ -1,11 +1,18 @@
 # Philippines – Fülöp-szigetek
 
-182 open jobs · 104 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+189 open jobs · 110 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Industry CTO - Financial Services](https://haszno.com/hu/allasok/kulso/783657) – Salesforce – Philippines · **75** · 🆕
+- [Customer Service &amp; Contracts Administrator \| Australian Plumbing Industry](https://haszno.com/hu/allasok/kulso/783666) – OutsourcedIn – Philippines · **75** · 🆕
+- [Capacity Planner](https://haszno.com/hu/allasok/kulso/783672) – InteLogix – Philippines · **70** · 🆕
+- [Bookkeeper &amp; Tax Accountant (Australia Remote) (AO-14238)](https://haszno.com/hu/allasok/kulso/783749) – Access Offshoring Philippines, Inc. – Philippines · **83** · 🆕
+- [Specialist, Operations](https://haszno.com/hu/allasok/kulso/783754) – Stranger Soccer – Philippines · **77** · 🆕
+- [Renewal Manager / Digital Client Success Manager](https://haszno.com/hu/allasok/kulso/783795) – TTEC Digital – Philippines · **73** · 🆕
+- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/783820) – Sourcefit – Philippines · **70** · 🆕
 - [Real Estate Executive VA - Compass CRM, Admin Operations &amp; Lead Management](https://haszno.com/hu/allasok/kulso/782874) – Scale Virtually – Philippines · **70** · 🆕
 - [Executive/Admin Assistant](https://haszno.com/hu/allasok/kulso/782876) – ASG Company – Philippines · **73** · 🆕
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/782889) – WRS Health – Philippines · **75** · 🆕
@@ -17,10 +24,6 @@
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
 - [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Level 9 Virtual – Philippines · **70** · 🆕
 - [Sales Development Representative (Permanent work from home)](https://haszno.com/hu/allasok/kulso/770638) – Lightspeed Commerce – Philippines · remote · **78** · 🆕
-- [Launch Lead, Philippines\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767393) – NOUS AI, Inc. – Philippines · **83** · 🆕
-- [AI Safety Evaluator – Japanese](https://haszno.com/hu/allasok/kulso/766727) – Deccan AI – Philippines · remote · **78** · 🆕
-- [AI Safety Evaluator – Taiwan Mandarin](https://haszno.com/hu/allasok/kulso/766726) – Deccan AI – Philippines · remote · **78** · 🆕
-- [AI Safety Evaluator – Indonesian](https://haszno.com/hu/allasok/kulso/766728) – Deccan AI – Philippines · remote · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -41,11 +44,12 @@ Haszno Score: **68**/100
 - [Urgent Hiring Full-time Online English Tutor - Office Base](https://haszno.com/hu/allasok/kulso/647950) – Philippines · **68**
 - [Hiring Online English Tutor - Home Base](https://haszno.com/hu/allasok/kulso/647947) – Philippines · **68**
 
-## Access Offshoring Philippines, Inc. (1)
+## Access Offshoring Philippines, Inc. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **80**/100
 
-- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **71**
+- [Bookkeeper &amp; Tax Accountant (Australia Remote) (AO-14238)](https://haszno.com/hu/allasok/kulso/783749) – Philippines · **83** · 🆕
+- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **76**
 
 ## American Avenue (1)
 
@@ -190,9 +194,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [AI Safety Evaluator – Indonesian](https://haszno.com/hu/allasok/kulso/766728) – Philippines · remote · **78** · 🆕
-- [AI Safety Evaluator – Japanese](https://haszno.com/hu/allasok/kulso/766727) – Philippines · remote · **78** · 🆕
-- [AI Safety Evaluator – Taiwan Mandarin](https://haszno.com/hu/allasok/kulso/766726) – Philippines · remote · **78** · 🆕
+- [AI Safety Evaluator – Indonesian](https://haszno.com/hu/allasok/kulso/766728) – Philippines · remote · **78**
+- [AI Safety Evaluator – Japanese](https://haszno.com/hu/allasok/kulso/766727) – Philippines · remote · **78**
+- [AI Safety Evaluator – Taiwan Mandarin](https://haszno.com/hu/allasok/kulso/766726) – Philippines · remote · **78**
 
 ## Deluxe (1)
 
@@ -320,6 +324,12 @@ Haszno Score: **78**/100
 
 - [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **78**
 
+## InteLogix (1)
+
+Haszno Score: **70**/100
+
+- [Capacity Planner](https://haszno.com/hu/allasok/kulso/783672) – Philippines · **70** · 🆕
+
 ## Intelus Agency (1)
 
 Haszno Score: **65**/100
@@ -405,7 +415,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Launch Lead, Philippines\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767393) – Philippines · **83** · 🆕
+- [Launch Lead, Philippines\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767393) – Philippines · **83**
 
 ## Offshore 247 Pty Ltd (1)
 
@@ -436,6 +446,12 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **65**
+
+## OutsourcedIn (1)
+
+Haszno Score: **75**/100
+
+- [Customer Service &amp; Contracts Administrator \| Australian Plumbing Industry](https://haszno.com/hu/allasok/kulso/783666) – Philippines · **75** · 🆕
 
 ## Palmetto Clean Technology (1)
 
@@ -522,6 +538,12 @@ Haszno Score: **42**/100
 
 - [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **42**
 
+## Salesforce (1)
+
+Haszno Score: **75**/100
+
+- [Industry CTO - Financial Services](https://haszno.com/hu/allasok/kulso/783657) – Philippines · **75** · 🆕
+
 ## Satellite Office (5)
 
 Haszno Score: **71**/100
@@ -569,6 +591,12 @@ Haszno Score: **63**/100
 
 - [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **63**
 
+## Sourcefit (1)
+
+Haszno Score: **70**/100
+
+- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/783820) – Philippines · **70** · 🆕
+
 ## St Trinity Property Group (2)
 
 Haszno Score: **71**/100
@@ -596,6 +624,12 @@ Haszno Score: **68**/100
 
 - [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **68**
 - [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **68**
+
+## Stranger Soccer (1)
+
+Haszno Score: **77**/100
+
+- [Specialist, Operations](https://haszno.com/hu/allasok/kulso/783754) – Philippines · **77** · 🆕
 
 ## Study.com (2)
 
@@ -652,6 +686,12 @@ Haszno Score: **80**/100
 - [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **84**
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82**
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **75**
+
+## TTEC Digital (1)
+
+Haszno Score: **73**/100
+
+- [Renewal Manager / Digital Client Success Manager](https://haszno.com/hu/allasok/kulso/783795) – Philippines · **73** · 🆕
 
 ## Unilever (3)
 

@@ -1,17 +1,22 @@
 # Poland – Lengyelország
 
-705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
+710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
+- [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Oversee – Poland · **70** · 🆕
+- [Senior SAP Functional Consultant (FI/CO &amp; S/4HANA)](https://haszno.com/hu/allasok/kulso/783742) – Spyrosoft Ltd – Poland · **83** · 🆕
 - [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Lux Med – Polonia · **78** · 🆕
 - [Lekarz Dyżurujący / Lekarz Internista / Lekarz Onkolog /…](https://haszno.com/hu/allasok/kulso/783396) – Lux Med – Polonia · **76** · 🆕
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/783797) – Ergomed – Poland · **80** · 🆕
 - [Lekarz / Lekarka Gastroenterolog](https://haszno.com/hu/allasok/kulso/783398) – Lux Med – Polonia · **76** · 🆕
 - [Lekarz / Lekarka Endokrynolog](https://haszno.com/hu/allasok/kulso/783399) – Lux Med – Polonia · **76** · 🆕
 - [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Lux Med – Polonia · **76** · 🆕
 - [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Lux Med – Polonia · **78** · 🆕
+- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/783802) – Acclaro – Poland · **73** · 🆕
+- [Account Manager - Retail](https://haszno.com/hu/allasok/kulso/783817) – NCR Corporation – Poland · **70** · 🆕
 - [\[MSO\] Senior OpenStack Engineer](https://haszno.com/hu/allasok/kulso/782925) – Software Mind – Poland · **80** · 🆕
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Lingaro – Poland · **77** · 🆕
 - [Customer Success Manager - Remote, Poland](https://haszno.com/hu/allasok/kulso/783000) – Okendo – Poland · **73** · 🆕
@@ -41,7 +46,7 @@
 - [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Affirm – Poland · remote · **80** · 🆕
 - [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Affirm – Poland · remote · **82** · 🆕
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Affirm – Poland · remote · **82** · 🆕
-- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Affirm – Poland · remote · **82** · 🆕
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 360dialog (3)
 
@@ -50,6 +55,12 @@ Haszno Score: **75**/100
 - [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – Poland · **75**
 - [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – Poland · **75**
 - [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – Poland · **75**
+
+## Acclaro (1)
+
+Haszno Score: **73**/100
+
+- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/783802) – Poland · **73** · 🆕
 
 ## Addepto (1)
 
@@ -302,7 +313,7 @@ Haszno Score: **70**/100
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **70**
 - [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **70**
 - [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **70**
-- [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **70**
+- [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **68**
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **70**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **70**
 
@@ -345,6 +356,12 @@ Haszno Score: **78**/100
 - [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **78**
 - [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **78**
 - [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **78**
+
+## Ergomed (1)
+
+Haszno Score: **80**/100
+
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/783797) – Poland · **80** · 🆕
 
 ## Euroclear (3)
 
@@ -802,6 +819,12 @@ Haszno Score: **70**/100
 
 - [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/763133) – Poland · **70**
 
+## NCR Corporation (1)
+
+Haszno Score: **70**/100
+
+- [Account Manager - Retail](https://haszno.com/hu/allasok/kulso/783817) – Poland · **70** · 🆕
+
 ## Nearform (1)
 
 Haszno Score: **73**/100
@@ -856,6 +879,12 @@ Haszno Score: **64**/100
 Haszno Score: **68**/100
 
 - [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **68**
+
+## Oversee (1)
+
+Haszno Score: **70**/100
+
+- [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Poland · **70** · 🆕
 
 ## OX Security (1)
 
@@ -1077,10 +1106,11 @@ Haszno Score: **70**/100
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **70**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **70**
 
-## Spyrosoft Ltd (3)
+## Spyrosoft Ltd (4)
 
 Haszno Score: **83**/100
 
+- [Senior SAP Functional Consultant (FI/CO &amp; S/4HANA)](https://haszno.com/hu/allasok/kulso/783742) – Poland · **83** · 🆕
 - [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **83**
 - [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **83**
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **83**

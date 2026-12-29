@@ -1,11 +1,14 @@
 # Singapore – Szingapúr
 
-84 open jobs · 54 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+87 open jobs · 56 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
+- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – AsiaLocalize – Singapore · **77** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – WGT EHR Pte Ltd – Singapore · **78** · 🆕
 - [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Temporal Technologies – Singapore · remote · **82** · 🆕
 
 ## ABeam Consulting (1)
@@ -19,6 +22,13 @@ Haszno Score: **62**/100
 Haszno Score: **76**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
+
+## AsiaLocalize (2)
+
+Haszno Score: **77**/100
+
+- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – Singapore · **77** · 🆕
+- [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – Singapore · **77** · 🆕
 
 ## Binance (1)
 
@@ -316,10 +326,10 @@ Haszno Score: **79**/100
 
 ## TikTok (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **68**
-- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **68**
+- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **63**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **63**
 
@@ -349,6 +359,12 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65**
+
+## WGT EHR Pte Ltd (1)
+
+Haszno Score: **78**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – Singapore · **78** · 🆕
 
 ## Zurich Insurance (1)
 

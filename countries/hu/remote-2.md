@@ -1,25 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,435 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,435 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TRG Research and Development (2)
-
-Haszno Score: **74**/100
-
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **78**
-- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **69**
-
-## Tricentis (1)
-
-Haszno Score: **63**/100
-
-- [Lead Customer Value Consultant - Germany](https://haszno.com/hu/allasok/kulso/486511) – Europe · remote · **63**
 
 ## Trimble (2)
 
@@ -896,7 +883,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/766731) – remote · **78** · 🆕
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/766731) – remote · **78**
 - [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80**
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **63**
 

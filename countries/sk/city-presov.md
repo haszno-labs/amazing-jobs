@@ -1,12 +1,13 @@
 # Prešov · Slovakia – Szlovákia
 
-192 open jobs · 113 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+193 open jobs · 113 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prvá stavebná sporiteľňa a.s. – Prešov · **86** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -554,10 +555,11 @@ Haszno Score: **80**/100
 
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **80**
 
-## Prvá stavebná sporiteľňa a.s. (1)
+## Prvá stavebná sporiteľňa a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
+- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prešov · **86** · 🆕
 - [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **77**
 
 ## QuadraPharm s.r.o., organizačná zložka (1)

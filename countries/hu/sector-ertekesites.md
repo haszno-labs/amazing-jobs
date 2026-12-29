@@ -524,9 +524,9 @@ Haszno Score: **56**/100
 
 ## ESAB Corporation (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – Budapest · **80**
+- [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – Budapest · **75**
 
 ## ÉSZAK-KELET FLÓRA Kft. (1)
 

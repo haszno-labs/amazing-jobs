@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,401 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1618,7 +1618,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Medarbetare handelsträdgård och e-handel](https://haszno.com/hu/allasok/kulso/764528) – Borås · **77** · 🆕
+- [Medarbetare handelsträdgård och e-handel](https://haszno.com/hu/allasok/kulso/764528) – Borås · **77**
 
 ## LPI Mark och Trädgård AB (2)
 
@@ -2754,7 +2754,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Fastighetsskötare / Servicemedarbetare](https://haszno.com/hu/allasok/kulso/764531) – Skellefteå · **77** · 🆕
+- [Fastighetsskötare / Servicemedarbetare](https://haszno.com/hu/allasok/kulso/764531) – Skellefteå · **77**
 
 ## Mina assistenter SAIK AB (1)
 
@@ -3836,7 +3836,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Maskinsäkerhetsspecialist](https://haszno.com/hu/allasok/kulso/624417) – Karlskrona · **79**
+- [Maskinsäkerhetsspecialist](https://haszno.com/hu/allasok/kulso/624417) – Karlskrona · **77**
 - [Sr. Manager External Testing](https://haszno.com/hu/allasok/kulso/610608) – Karlskrona · **79**
 - [Montör](https://haszno.com/hu/allasok/kulso/586977) – Karlskrona · **77**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/586976) – Karlskrona · **77**
@@ -6216,9 +6216,9 @@ Haszno Score: **83**/100
 
 ## Polar Light Technologies AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Process Engineer (Semiconductor Nanofabrication)](https://haszno.com/hu/allasok/kulso/624412) – Lund · **72**
+- [Process Engineer (Semiconductor Nanofabrication)](https://haszno.com/hu/allasok/kulso/624412) – Lund · **70**
 
 ## Polarforskningssekretariatet (1)
 

@@ -1,11 +1,13 @@
 # South Korea – Dél-Korea
 
-34 open jobs · 18 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+36 open jobs · 20 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – Mitalent Consulting – South Korea · **70** · 🆕
+- [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – Blendbee Executive Search &amp; Talent Development – South Korea · **70** · 🆕
 - [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – Inco Network – South Korea · **73** · 🆕
 - [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Harper – Seoul, South Korea · **78** · 🆕
 - [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – New Energy Nexus – South Korea · **73** · 🆕
@@ -27,6 +29,12 @@ Haszno Score: **75**/100
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **75**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **75**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **75**
+
+## Blendbee Executive Search &amp; Talent Development (1)
+
+Haszno Score: **70**/100
+
+- [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – South Korea · **70** · 🆕
 
 ## Cohere (1)
 
@@ -98,6 +106,12 @@ Haszno Score: **73**/100
 Haszno Score: **51**/100
 
 - [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **51**
+
+## Mitalent Consulting (1)
+
+Haszno Score: **70**/100
+
+- [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – South Korea · **70** · 🆕
 
 ## New Energy Nexus (1)
 

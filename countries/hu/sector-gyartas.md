@@ -105,9 +105,9 @@ Haszno Score: **75**/100
 
 ## Belotti General Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Előkészítő mérnök](https://haszno.com/hu/allasok/kulso/629722) – Budapest · **81**
+- [Előkészítő mérnök](https://haszno.com/hu/allasok/kulso/629722) – Budapest · **79**
 
 ## Beraman Hungary Ipari Szolgáltató Kft. (3)
 

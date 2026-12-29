@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,401 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,401)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,395)
 
 - [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
 - [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – OnePartnerGroup GGVV AB – Värnamo · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Gymmedarbetare (50%) till Fitness24Seven Kalmar](https://haszno.com/hu/allasok/kulso/781822) – Fitness 24Seven AB – Kalmar · **84** · 🆕
 - [Expert industriell cybersäkerhet CRA och IEC 62443 (Örebro)](https://haszno.com/hu/allasok/kulso/781823) – Soros Consulting AB – Örebro · **84** · 🆕
 - [Vårdenhetschef vuxenpsykiatriska mottagningen Strömstad](https://haszno.com/hu/allasok/kulso/781824) – VÄSTRA GÖTALANDSREGIONEN – Strömstad · **76** · 🆕
-- … 1,361 more, marked 🆕 in the company list (all parts)
+- … 1,355 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -4619,7 +4619,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Senior fastighetsförvaltare till Ekerö kommun](https://haszno.com/hu/allasok/kulso/764533) – Ekerö · **82** · 🆕
+- [Senior fastighetsförvaltare till Ekerö kommun](https://haszno.com/hu/allasok/kulso/764533) – Ekerö · **82**
 - [Enhetschef aktivitet och stöd till Essunga kommun](https://haszno.com/hu/allasok/kulso/632864) – Essunga · **77**
 - [Försäljningschef till Falkenberg Energi](https://haszno.com/hu/allasok/kulso/619832) – Falkenberg · **75**
 - [Erfaren Planarkitekt till Borås Stad](https://haszno.com/hu/allasok/kulso/580467) – Borås · **75**
@@ -6469,7 +6469,7 @@ Haszno Score: **82**/100
 - [Souschef med köksansvar i Uppsala](https://haszno.com/hu/allasok/kulso/650925) – Uppsala · **84**
 - [Restaurangchef med fullt resultatansvar i Uppsala](https://haszno.com/hu/allasok/kulso/650924) – Uppsala · **84**
 - [Nattreceptionist i Oskarshamn med mer av ett Restaurang Jobb](https://haszno.com/hu/allasok/kulso/638783) – Oskarshamn · **82**
-- [Legitimerad sjuksköterska till estetisk klinik på Södermalm](https://haszno.com/hu/allasok/kulso/624416) – Stockholm · **84**
+- [Legitimerad sjuksköterska till estetisk klinik på Södermalm](https://haszno.com/hu/allasok/kulso/624416) – Stockholm · **82**
 - [Erfaren legitimerad sjuksköterska till estetisk klinik på Södermalm](https://haszno.com/hu/allasok/kulso/623116) – Stockholm · **77**
 - [Kock på heltid från och med maj 2027 – möjlighet till boende](https://haszno.com/hu/allasok/kulso/541048) – Trosa · **80**
 
@@ -6618,7 +6618,7 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Packet Core Customer Support Engineer](https://haszno.com/hu/allasok/kulso/774440) – Stockholm · **84** · 🆕
-- [Strategic Product Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/764532) – Stockholm · **82** · 🆕
+- [Strategic Product Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/764532) – Stockholm · **82**
 - [AI &amp; Data Engineer \| Early Career Program](https://haszno.com/hu/allasok/kulso/673049) – Stockholm · **82**
 - [Cloud-Native Software Developer](https://haszno.com/hu/allasok/kulso/650941) – Stockholm · **84**
 - [Senior Developer in Test Orchestration](https://haszno.com/hu/allasok/kulso/650940) – Stockholm · **84**

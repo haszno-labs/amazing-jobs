@@ -1,16 +1,15 @@
 # Indonesia – Indonézia
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **75** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **75** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **75** · 🆕
-- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – NOUS AI, Inc. – Indonesia · **83** · 🆕
 
 ## AccorHotel (1)
 
@@ -77,7 +76,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **83** · 🆕
+- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **83**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

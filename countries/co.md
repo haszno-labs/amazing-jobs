@@ -1,13 +1,19 @@
 # Colombia – Kolumbia
 
-107 open jobs · 53 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
+- [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
+- [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – HOTELES DECAMERON COLOMBIA S. A. S. – Colombia · **70** · 🆕
+- [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Indra – Colombia · **73** · 🆕
+- [Freelance Graphic Designer (Email Specialist)](https://haszno.com/hu/allasok/kulso/783848) – Structured Agency – Colombia · **73** · 🆕
+- [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Okendo – Colombia · **73** · 🆕
 - [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
-- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **70** · 🆕
+- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **73** · 🆕
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
 
@@ -51,9 +57,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **72**
 
 ## Codekeeper (1)
 
@@ -163,17 +169,31 @@ Haszno Score: **68**/100
 - [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
 
-## HIGHSCALE (1)
+## HIGHSCALE (2)
+
+Haszno Score: **73**/100
+
+- [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – Colombia · **73** · 🆕
+- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **73**
+
+## HOTELES DECAMERON COLOMBIA S. A. S. (1)
 
 Haszno Score: **70**/100
 
-- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **70**
+- [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – Colombia · **70** · 🆕
 
-## Indra (1)
+## Indra (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Colombia · **70** · 🆕
+- [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Colombia · **73** · 🆕
+- [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Colombia · **73** · 🆕
+
+## Keyrus (1)
+
+Haszno Score: **73**/100
+
+- [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Colombia · **73** · 🆕
 
 ## Localpayment (1)
 
@@ -234,6 +254,12 @@ Haszno Score: **77**/100
 - [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **77**
 - [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **77**
 - [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **77**
+
+## Okendo (1)
+
+Haszno Score: **73**/100
+
+- [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Colombia · **73** · 🆕
 
 ## PAR Servicios Integrales (2)
 
@@ -313,6 +339,12 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
+
+## Structured Agency (1)
+
+Haszno Score: **73**/100
+
+- [Freelance Graphic Designer (Email Specialist)](https://haszno.com/hu/allasok/kulso/783848) – Colombia · **73** · 🆕
 
 ## Sweetcarolinatravels (3)
 

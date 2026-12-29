@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+237 open jobs · 110 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [IA y Automatización de Procesos](https://haszno.com/hu/allasok/kulso/779470) – TIRESUR S.L. – Granada, Andalusia, Spain · **69** · 🆕
@@ -23,7 +24,6 @@
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Moniepoint – Spain · **77** · 🆕
 - [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Affirm – Spain · remote · **80** · 🆕
 - [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Affirm – Spain · remote · **82** · 🆕
-- [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Experience IT – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -226,7 +226,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Data Engineer.AI Engineer (Airflow OpenSearch BM25)](https://haszno.com/hu/allasok/kulso/783003) – Spain · **75** · 🆕
-- [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Spain · **75** · 🆕
+- [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Spain · **75**
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **68**
 
 ## Falcon Funded (1)
@@ -254,11 +254,11 @@ Haszno Score: **65**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **72**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **72**
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **72**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **70**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **70**
 
 ## GitLab (2)
@@ -361,6 +361,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **70**
+
+## Kerakoll (1)
+
+Haszno Score: **70**/100
+
+- [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Spain · **70** · 🆕
 
 ## knowmad mood (3)
 

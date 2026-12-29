@@ -721,7 +721,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **79**/100
 
-- [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Budapest · **81** · 🆕
+- [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Budapest · **81**
 - [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **76**
 
 ## Ozirisz Kft. (1)
@@ -811,7 +811,7 @@ Haszno Score: **80**/100
 - [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/781559) – Hungary · **70** · 🆕
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **78** · 🆕
 - [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Csongrad · **88**
-- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **90**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **90**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **86**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **86**
@@ -1536,7 +1536,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **75**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **72**
 - [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **74**
 
@@ -1688,9 +1688,9 @@ Haszno Score: **64**/100
 
 ## Re Glass Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Orosháza · **78**
+- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Orosháza · **76**
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (2)
 
@@ -2854,9 +2854,9 @@ Haszno Score: **77**/100
 
 ## STRABAG (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **82**
+- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **77**
 
 ## Strada (2)
 
@@ -2977,9 +2977,9 @@ Haszno Score: **70**/100
 
 ## SwiconGroup (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **75**
+- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **70**
 
 ## Swiss Medical Services Kft. (5)
 

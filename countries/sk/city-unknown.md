@@ -1266,6 +1266,12 @@ Haszno Score: **64**/100
 
 - [Country Sales Manager](https://haszno.com/hu/allasok/kulso/557626) – Slovakia · **64**
 
+## SE Finance Company s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – Slovakia · remote · **69** · 🆕
+
 ## Seasons s.r.o. (1)
 
 Haszno Score: **58**/100

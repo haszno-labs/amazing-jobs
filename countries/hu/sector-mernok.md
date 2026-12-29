@@ -853,9 +853,9 @@ Haszno Score: **63**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **72**
 - [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 
 ## Rába Automotive Holding Plc. (1)

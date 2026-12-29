@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
+4,656 open jobs · 1,094 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -366,6 +366,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **73**
+
+## Revalize (1)
+
+Haszno Score: **73**/100
+
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – United Kingdom · **73** · 🆕
 
 ## RGB Recruitment (3)
 
@@ -2527,10 +2533,11 @@ Haszno Score: **72**/100
 
 - [Sales Support Executive](https://haszno.com/hu/allasok/kulso/554542) – Birmingham · **72**
 
-## WorkWave (1)
+## WorkWave (2)
 
 Haszno Score: **80**/100
 
+- [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – United Kingdom · **80** · 🆕
 - [Technical Consultant](https://haszno.com/hu/allasok/kulso/572751) – United Kingdom · remote · **80**
 
 ## Worth Recruiting - Property Industry Recruitment (5)

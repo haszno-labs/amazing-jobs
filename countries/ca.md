@@ -1,12 +1,18 @@
 # Canada – Kanada
 
-396 open jobs · 235 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+402 open jobs · 240 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
-- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Check Point Software – Canada · **75** · 🆕
+- [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Agiloft – Canada · **73** · 🆕
+- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+- [Account Executive – SaaS &amp; eCommerce Solutions (North America)](https://haszno.com/hu/allasok/kulso/783756) – ITMD – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **73** · 🆕
+- [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Agiloft – Canada · **73** · 🆕
+- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Convera – Canada · **75** · 🆕
+- [Live Show Producer (Remote - Canada)](https://haszno.com/hu/allasok/kulso/783798) – Turtles – Canada · **70** · 🆕
+- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Check Point Software – Canada · **77** · 🆕
 - [Actuarial Analyst Intern](https://haszno.com/hu/allasok/kulso/782949) – Coalition – Canada · **75** · 🆕
 - [Remote Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/782979) – Brafton – Canada · **77** · 🆕
 - [Director of Enterprise Data](https://haszno.com/hu/allasok/kulso/783049) – insightsoftware – Canada · **70** · 🆕
@@ -14,7 +20,6 @@
 - [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 - [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Fortinet – Canada · **75** · 🆕
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Samsara – Canada · **77** · 🆕
-- [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Prince Rupert Port Authority – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -48,6 +53,13 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **65**
+
+## Agiloft (2)
+
+Haszno Score: **73**/100
+
+- [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Canada · **73** · 🆕
+- [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Canada · **73** · 🆕
 
 ## AI Fund (1)
 
@@ -269,10 +281,10 @@ Haszno Score: **68**/100
 
 ## Check Point Software (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Canada · **75** · 🆕
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **68**
+- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Canada · **77** · 🆕
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **70**
 
 ## Checkit (1)
 
@@ -323,6 +335,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **73**
+
+## Convera (1)
+
+Haszno Score: **75**/100
+
+- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Canada · **75** · 🆕
 
 ## Copernicus Animation Studios (2)
 
@@ -763,6 +781,12 @@ Haszno Score: **68**/100
 - [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – Canada · **68**
 - [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – Canada · **68**
 
+## ITMD (1)
+
+Haszno Score: **73**/100
+
+- [Account Executive – SaaS &amp; eCommerce Solutions (North America)](https://haszno.com/hu/allasok/kulso/783756) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **73** · 🆕
+
 ## J.D. Power (1)
 
 Haszno Score: **71**/100
@@ -873,9 +897,9 @@ Haszno Score: **71**/100
 
 ## M&amp;S Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **65**
+- [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **68**
 
 ## MaintainX (1)
 
@@ -1134,7 +1158,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Canada · **70** · 🆕
+- [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Canada · **70**
 
 ## PSP Investments \| Investissements PSP (2)
 
@@ -1341,6 +1365,12 @@ Haszno Score: **75**/100
 
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **75**
 
+## Tenstorrent (1)
+
+Haszno Score: **78**/100
+
+- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+
 ## Thales (1)
 
 Haszno Score: **73**/100
@@ -1418,6 +1448,12 @@ Haszno Score: **68**/100
 
 - [Senior Data Scientist, Marketing Analytics](https://haszno.com/hu/allasok/kulso/638016) – Canada · **68**
 - [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – Canada · **68**
+
+## Turtles (1)
+
+Haszno Score: **70**/100
+
+- [Live Show Producer (Remote - Canada)](https://haszno.com/hu/allasok/kulso/783798) – Canada · **70** · 🆕
 
 ## Umdasch Group (1)
 
@@ -1506,9 +1542,9 @@ Haszno Score: **65**/100
 
 ## WCG Services (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Curriculum Development Specialist](https://haszno.com/hu/allasok/kulso/626996) – Canada · **65**
+- [Curriculum Development Specialist](https://haszno.com/hu/allasok/kulso/626996) – Canada · **63**
 
 ## Wilfrid Laurier University (1)
 

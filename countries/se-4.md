@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,401 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5107,9 +5107,9 @@ Haszno Score: **77**/100
 
 ## Stewarts Kylservice Aktiebolag (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Kyltekniker](https://haszno.com/hu/allasok/kulso/624413) – Ale · **57**
+- [Kyltekniker](https://haszno.com/hu/allasok/kulso/624413) – Ale · **55**
 
 ## Stift Årsta Gård (1)
 

@@ -212,8 +212,8 @@
 
 ## Bocs (2)
 
-- [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
-- [Compliance Manager](https://haszno.com/hu/allasok/kulso/769740) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
+- [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Borsodi Sorgyar Kft. – Bocs · **83**
+- [Compliance Manager](https://haszno.com/hu/allasok/kulso/769740) – Borsodi Sorgyar Kft. – Bocs · **83**
 
 ## Bodrog (1)
 
@@ -1456,7 +1456,7 @@
 
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [ápolási igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754814) – Békés Megyei Központi Kórház – Orosháza · **83**
-- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Re Glass Kft. – Orosháza · **78**
+- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Re Glass Kft. – Orosháza · **76**
 - [univerzális tanácsadó - Orosháza](https://haszno.com/hu/allasok/kulso/619616) – K H Bank Zrt. – Orosháza · **78**
 - [Eladó-pénztáros (Orosháza)](https://haszno.com/hu/allasok/kulso/261398) – Pepco Hungary Kft. – Orosháza · **83**
 

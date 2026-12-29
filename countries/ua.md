@@ -1,11 +1,12 @@
 # Ukraine – Ukrajna
 
-26 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+27 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Belkins – Ukraine · **75** · 🆕
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Description Ciklum – Ukraine · **77** · 🆕
 - [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Sigma Software – Ukraine · **73** · 🆕
 
@@ -14,6 +15,12 @@
 Haszno Score: **70**/100
 
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **70**
+
+## Belkins (1)
+
+Haszno Score: **75**/100
+
+- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **75** · 🆕
 
 ## Binance (1)
 

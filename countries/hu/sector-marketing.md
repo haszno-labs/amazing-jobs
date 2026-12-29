@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **76**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
 ## Bardi Auto (2)
 

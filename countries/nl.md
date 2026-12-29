@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-177 open jobs · 64 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+178 open jobs · 65 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – IMI – Netherlands · **78** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/774120) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/773979) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
@@ -212,6 +213,12 @@ Haszno Score: **81**/100
 Haszno Score: **62**/100
 
 - [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **62**
+
+## IMI (1)
+
+Haszno Score: **78**/100
+
+- [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – Netherlands · **78** · 🆕
 
 ## INDG (1)
 

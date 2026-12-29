@@ -1,14 +1,22 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
+4,656 open jobs · 1,094 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
+- [Senior Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/783664) – Arctic Wolf – United Kingdom · **75** · 🆕
+- [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – WorkWave – United Kingdom · **80** · 🆕
+- [Regional Sales Manager - Europe Central &amp; East](https://haszno.com/hu/allasok/kulso/783718) – IDEAL INDUSTRIES, INC. – United Kingdom · **78** · 🆕
+- [Join our team as a Maths &amp; Physics Tutor \| Part-Time \| Remote \| £20–£40/hr](https://haszno.com/hu/allasok/kulso/783727) – FindTutors – United Kingdom · **73** · 🆕
+- [Senior AI Consultant](https://haszno.com/hu/allasok/kulso/783736) – Advancing Analytics – United Kingdom · **70** · 🆕
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – Revalize – United Kingdom · **73** · 🆕
+- [Systems Engineering Manager, UK Government and Public Sector.](https://haszno.com/hu/allasok/kulso/783782) – Pure Storage – United Kingdom · **73** · 🆕
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Capital One – Cambridge, MA · **80** · 🆕
+- [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – Kainos – United Kingdom · **75** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – UBS – London, England, UK · **78** · 🆕
 - [Customer Success Manager - Remote, United Kingdom](https://haszno.com/hu/allasok/kulso/782898) – Okendo – United Kingdom · **73** · 🆕
 - [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – Zero Networks – United Kingdom · **70** · 🆕
@@ -305,6 +313,12 @@ Haszno Score: **84**/100
 - [Supply Chain Quality Manager](https://haszno.com/hu/allasok/kulso/557178) – Buckley · **81**
 - [Systems Engineer](https://haszno.com/hu/allasok/kulso/557169) – Stoke-on-Trent · **83**
 - [Stores/Van Driver](https://haszno.com/hu/allasok/kulso/557023) – Trowbridge · **87**
+
+## Advancing Analytics (1)
+
+Haszno Score: **70**/100
+
+- [Senior AI Consultant](https://haszno.com/hu/allasok/kulso/783736) – United Kingdom · **70** · 🆕
 
 ## AECOM (40)
 
@@ -727,6 +741,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Bathroom Sales Designer](https://haszno.com/hu/allasok/kulso/618393) – Aberdare · **77**
+
+## Arctic Wolf (1)
+
+Haszno Score: **75**/100
+
+- [Senior Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/783664) – United Kingdom · **75** · 🆕
 
 ## Ariya Neurocare (1)
 
@@ -3097,11 +3117,12 @@ Haszno Score: **80**/100
 - [Transport Manager](https://haszno.com/hu/allasok/kulso/671818) – Newark · **80**
 - [Procurement Relationship Manager](https://haszno.com/hu/allasok/kulso/671817) – Craigavon · **80**
 
-## FindTutors (1)
+## FindTutors (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Online Portuguese Tutor - Set Your Own Class Prices, Part Time](https://haszno.com/hu/allasok/kulso/747615) – United Kingdom · **70**
+- [Join our team as a Maths &amp; Physics Tutor \| Part-Time \| Remote \| £20–£40/hr](https://haszno.com/hu/allasok/kulso/783727) – United Kingdom · **73** · 🆕
+- [Online Portuguese Tutor - Set Your Own Class Prices, Part Time](https://haszno.com/hu/allasok/kulso/747615) – United Kingdom · **73**
 
 ## First Achieve Ltd (1)
 
@@ -3520,9 +3541,9 @@ Haszno Score: **81**/100
 
 ## Graylog (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Renewal Specialist - Europe](https://haszno.com/hu/allasok/kulso/654140) – UK Only · remote · **75**
+- [Renewal Specialist - Europe](https://haszno.com/hu/allasok/kulso/654140) – UK Only · remote · **73**
 
 ## Greencore (6)
 
@@ -4220,6 +4241,12 @@ Haszno Score: **79**/100
 
 - [HR Coordinator](https://haszno.com/hu/allasok/kulso/618305) – Glasgow · **79**
 
+## IDEAL INDUSTRIES, INC. (1)
+
+Haszno Score: **78**/100
+
+- [Regional Sales Manager - Europe Central &amp; East](https://haszno.com/hu/allasok/kulso/783718) – United Kingdom · **78** · 🆕
+
 ## IDEX Consulting Ltd (3)
 
 Haszno Score: **79**/100
@@ -4620,10 +4647,11 @@ Haszno Score: **84**/100
 - [Shift Engineer](https://haszno.com/hu/allasok/kulso/650998) – Burton-on-Trent · **84**
 - [General Manager](https://haszno.com/hu/allasok/kulso/650996) – Bilston · **84**
 
-## Kainos (3)
+## Kainos (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – United Kingdom · **75** · 🆕
 - [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **75**
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **70**
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **70**
@@ -7020,6 +7048,12 @@ Haszno Score: **75**/100
 - [Assistant Management Accountant](https://haszno.com/hu/allasok/kulso/613407) – Basildon · **78**
 - [Site Services Technician](https://haszno.com/hu/allasok/kulso/565329) – Saffron Walden · **75**
 - [Administrator](https://haszno.com/hu/allasok/kulso/556899) – Cambridge · **70**
+
+## Pure Storage (1)
+
+Haszno Score: **73**/100
+
+- [Systems Engineering Manager, UK Government and Public Sector.](https://haszno.com/hu/allasok/kulso/783782) – United Kingdom · **73** · 🆕
 
 ## Pursuit Resources Group (1)
 

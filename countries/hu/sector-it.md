@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
+396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Head of IT Security](https://haszno.com/hu/allasok/kulso/783418) – IdomSoft Zrt. – 13th district of Budapest · **88** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
@@ -23,7 +23,6 @@
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Processhunt Kft. – Budapest · **90** · 🆕
 - [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Powerprozesse – Budapest · remote · **78** · 🆕
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Powerprozesse – Budapest · remote · **80** · 🆕
-- [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -787,7 +786,7 @@ Haszno Score: **74**/100
 Haszno Score: **93**/100
 
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95**
-- [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95** · 🆕
+- [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95**
 - [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **88**
 - [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **93**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **95**
@@ -1152,9 +1151,9 @@ Haszno Score: **74**/100
 
 ## Re Glass Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Orosháza · **78**
+- [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Orosháza · **76**
 
 ## Richter Gedeon Nyrt. (1)
 
@@ -1299,9 +1298,9 @@ Haszno Score: **84**/100
 
 ## SwiconGroup (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **75**
+- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **70**
 
 ## Swiss Medical Services Kft. (3)
 

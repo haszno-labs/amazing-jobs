@@ -1,11 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-542 open jobs · 261 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+543 open jobs · 261 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Prvá stavebná sporiteľňa a.s. – Košice · **86** · 🆕
 - [Junior účtovník / účtovníčka – naštartuj svoju kariéru už počas štúdia](https://haszno.com/hu/allasok/kulso/778095) – Účtovná kancelária Ing. Bc. Tomáš Kosť s. r. o. – Staničná 1, Košice · **71** · 🆕
 - [Hľadáme odborného asistenta/tku predaja pre pánsku módu!](https://haszno.com/hu/allasok/kulso/778090) – MONI/MONO – Južná trieda 117, Košice · **71** · 🆕
 - [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – TESCO STORES SR, a.s. – Košice · **74** · 🆕
@@ -1388,10 +1389,11 @@ Haszno Score: **84**/100
 
 - [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/747995) – Štúrova, Košice · **84**
 
-## Prvá stavebná sporiteľňa a.s. (1)
+## Prvá stavebná sporiteľňa a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
+- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Košice · **86** · 🆕
 - [Odborný konzultant/Odborná konzultantka Košice](https://haszno.com/hu/allasok/kulso/588281) – Košice · **77**
 
 ## Ptáček - veľkoobchod, a. s. (1)

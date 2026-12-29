@@ -1,11 +1,15 @@
 # Mexico – Mexikó
 
-146 open jobs · 96 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+150 open jobs · 100 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Aprende Institute – Mexico · **75** · 🆕
+- [Direct Response Creative Strategist](https://haszno.com/hu/allasok/kulso/783705) – Reach Digital – Mexico · **70** · 🆕
+- [\#8 Data Engineer Senior - Databricks - Mexico](https://haszno.com/hu/allasok/kulso/783714) – Mutt Data – Mexico · **73** · 🆕
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/783766) – Check Point Software – Mexico · **77** · 🆕
 - [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mitek Systems – Mexico · **75** · 🆕
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Concentrix – Mexico · **77** · 🆕
 - [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – CommIT – Mexico · **77** · 🆕
@@ -16,7 +20,6 @@
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
-- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Smile Train – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -57,6 +60,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **77**
+
+## Aprende Institute (1)
+
+Haszno Score: **75**/100
+
+- [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Mexico · **75** · 🆕
 
 ## Axion (2)
 
@@ -107,6 +116,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – Mexico · **65**
+
+## Check Point Software (1)
+
+Haszno Score: **77**/100
+
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/783766) – Mexico · **77** · 🆕
 
 ## Cloudflare, Inc. (1)
 
@@ -389,6 +404,12 @@ Haszno Score: **70**/100
 
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **70**
 
+## Mutt Data (1)
+
+Haszno Score: **73**/100
+
+- [\#8 Data Engineer Senior - Databricks - Mexico](https://haszno.com/hu/allasok/kulso/783714) – Mexico · **73** · 🆕
+
 ## Nixtla (1)
 
 Haszno Score: **70**/100
@@ -451,6 +472,12 @@ Haszno Score: **73**/100
 
 - [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **73**
 
+## Reach Digital (1)
+
+Haszno Score: **70**/100
+
+- [Direct Response Creative Strategist](https://haszno.com/hu/allasok/kulso/783705) – Mexico · **70** · 🆕
+
 ## Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R (1)
 
 Haszno Score: **65**/100
@@ -491,7 +518,7 @@ Haszno Score: **73**/100
 
 - [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **73** · 🆕
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73** · 🆕
-- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73** · 🆕
+- [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73**
 
 ## Softtek (4)
 

@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+37 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – Exclusively Remote – South Africa · **73** · 🆕
 - [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – Brandtech+ – South Africa · **70** · 🆕
 
 ## 1Nebula (1)
@@ -53,10 +54,11 @@ Haszno Score: **77**/100
 - [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **77**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **77**
 
-## Exclusively Remote (3)
+## Exclusively Remote (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – South Africa · **73** · 🆕
 - [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73**
 - [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73**
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**

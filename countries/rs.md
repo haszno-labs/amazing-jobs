@@ -4197,9 +4197,9 @@ Haszno Score: **56**/100
 
 ## Movie kitchen-catering d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/651156) – Beograd · **59**
+- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/651156) – Beograd · **54**
 
 ## Mozzart d.o.o. (1)
 

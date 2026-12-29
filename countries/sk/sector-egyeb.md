@@ -1,14 +1,17 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,729 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+4,732 open jobs · 2,180 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
 - [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – 동희 – Greater Zilina Area · **65** · 🆕
+- [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – SE Finance Company s. r. o. – Slovakia · remote · **69** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prvá stavebná sporiteľňa a.s. – Prešov · **86** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Prvá stavebná sporiteľňa a.s. – Košice · **86** · 🆕
 - [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – McDonald's – Bratislava · **66** · 🆕
 - [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Leberfinger s. r. o. – Viedenská cesta 257, Petržalka · **71** · 🆕
 - [Fakturantka](https://haszno.com/hu/allasok/kulso/781794) – ETENIA, s.r.o. – Riečna 1, Nitra-Staré Mesto · **82** · 🆕
@@ -45,10 +48,7 @@
 - [Zubný lekár/zubná lekárka](https://haszno.com/hu/allasok/kulso/774122) – SIT IN zubná klinika s.r.o. – SIT IN zubná klinika, Štvrť SNP, Trenčianske Teplice · **73** · 🆕
 - [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – DOMATOS s.r.o. – Kysucké Nové Mesto · **79** · 🆕
 - [Obchodno-technický poradca / poradkyňa pre FUJIFILM – servis a predaj](https://haszno.com/hu/allasok/kulso/774118) – IMEDEX SLOVAKIA s.r.o. – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77** · 🆕
-- [Manažér/Manažérka tímu Prime](https://haszno.com/hu/allasok/kulso/774115) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
-- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Kaufland Slovenská republika v.o.s. – Malacky · **78** · 🆕
-- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/772305) – Skymat s. r. o. – Polus, Vajnorská, Bratislava · **74** · 🆕
-- … 15 more, marked 🆕 in the company list (all parts)
+- … 18 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 

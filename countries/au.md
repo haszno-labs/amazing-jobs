@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-99 open jobs · 60 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+100 open jobs · 61 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **70** · 🆕
 - [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – GitLab – Australia · remote · **83** · 🆕
 
 ## ActiveCampaign (1)
@@ -54,9 +55,9 @@ Haszno Score: **74**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **72**
 
 ## Axon (1)
 
@@ -267,6 +268,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **73**
+
+## nemetschek (1)
+
+Haszno Score: **70**/100
+
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **70** · 🆕
 
 ## One World Global Services (1)
 

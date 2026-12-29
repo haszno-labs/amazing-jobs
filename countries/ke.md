@@ -1,12 +1,8 @@
 # Kenya
 
-5 open jobs · 5 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+5 open jobs · 5 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – RateHawk – Kenya · **70** · 🆕
 
 ## Aiducation International (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – Kenya · **70** · 🆕
+- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – Kenya · **70**
 
 ## Socomec Group (1)
 

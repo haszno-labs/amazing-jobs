@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,720 open jobs · 3,682 companies · Haszno Score 74/100 · 🆕 127 new in 24 h
+10,723 open jobs · 3,683 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -12,12 +12,12 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,561 | 30 |
-| [Košice](sk/city-kosice.md) | 542 | 9 |
+| [Košice](sk/city-kosice.md) | 543 | 10 |
 | [Nitra](sk/city-nitra.md) | 373 | 3 |
 | [Trnava](sk/city-trnava.md) | 281 | 3 |
 | [Žilina](sk/city-zilina.md) | 269 | 6 |
+| [Prešov](sk/city-presov.md) | 193 | 2 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 192 | 6 |
-| [Prešov](sk/city-presov.md) | 192 | 1 |
 | [Trenčín](sk/city-trencin.md) | 151 | 3 |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 149 | 3 |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 146 | 2 |
@@ -106,14 +106,14 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,688 | 22 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 385 | 8 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 386 | 9 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 | 7 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,729 | 55 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,732 | 58 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,097 | 14 |
 | [Marketing](sk/sector-marketing.md) | 877 | 11 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 734 | 3 |
@@ -135,7 +135,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
 
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
 - [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
@@ -151,6 +151,9 @@
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
+- [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – SE Finance Company s. r. o. – Slovakia · remote · **69** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prvá stavebná sporiteľňa a.s. – Prešov · **86** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Prvá stavebná sporiteľňa a.s. – Košice · **86** · 🆕
 - [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – fpoho, s.r.o. – Kálov 356, Žilina · **82** · 🆕
 - [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – McDonald's – Bratislava · **66** · 🆕
 - [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Woolworth Slovensko s.r.o. – Trnava · **82** · 🆕
@@ -174,7 +177,4 @@
 - [Business &amp; Technology Innovation Consultant (f/m) - automatizuj procesy a tvor riešenia, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/779608) – SOFTEC – Bratislava · **66** · 🆕
 - [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
 - [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **88** · 🆕
-- [Internal &amp; External Communication Specialist](https://haszno.com/hu/allasok/kulso/779605) – Raiffeisen Processing Centre (RPC) – Bratislava · **80** · 🆕
-- [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
-- [Predavač Pokladník (M/Ž) TERNO Pukanec](https://haszno.com/hu/allasok/kulso/779603) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
-- … 87 more, marked 🆕 in [the company list](sk/companies.md)
+- … 90 more, marked 🆕 in [the company list](sk/companies.md)

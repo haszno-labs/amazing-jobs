@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,729 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+4,732 open jobs · 2,180 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2927,10 +2927,12 @@ Haszno Score: **72**/100
 
 - [Skladník / Skladníčka – obsluha VZV (výroba minerálnych vôd)](https://haszno.com/hu/allasok/kulso/592786) – Ľubovnianske Kúpele, Chmeľnica · **72**
 
-## Prvá stavebná sporiteľňa a.s. (7)
+## Prvá stavebná sporiteľňa a.s. (9)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prešov · **86** · 🆕
+- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Košice · **86** · 🆕
 - [Odborný konzultant/Odborná konzultantka Košice](https://haszno.com/hu/allasok/kulso/588281) – Košice · **77**
 - [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **77**
 - [Odborný konzultant/odborná konzultantka Bratislava](https://haszno.com/hu/allasok/kulso/581869) – Bratislava · **81**
@@ -3728,6 +3730,12 @@ Haszno Score: **67**/100
 Haszno Score: **75**/100
 
 - [Pracovník/čka kalkulačnej kancelárie a programovania](https://haszno.com/hu/allasok/kulso/592498) – Novozámocká 67, Horné Krškany, Nitra · **75**
+
+## SE Finance Company s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – Slovakia · remote · **69** · 🆕
 
 ## Seasons s.r.o. (1)
 

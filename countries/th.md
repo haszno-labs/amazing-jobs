@@ -1,13 +1,12 @@
 # Thailand – Thaiföld
 
-25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – GE Vernova – Thailand · **77** · 🆕
-- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – NOUS AI, Inc. – Thailand · **83** · 🆕
 
 ## Binance (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **83**/100
 
-- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **83** · 🆕
+- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **83**
 
 ## Osotspa (1)
 

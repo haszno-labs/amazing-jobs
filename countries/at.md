@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-374 open jobs · 51 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
 - [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Sport &amp; Mode-Treff GmbH – Coburgstraße 53, 8970 Schladming, Österreich · **78** · 🆕
@@ -412,8 +413,8 @@ Haszno Score: **75**/100
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/764553) – Austria · **78**
 - [Projektmanager Brand Development &amp; Sonderprojekte (m/w/d)](https://haszno.com/hu/allasok/kulso/764552) – Austria · **78**
 - [Mitarbeiter Lager (m/w/d), 20 Std./Woche, IM80](https://haszno.com/hu/allasok/kulso/764551) – Austria · **78**
-- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Semriach](https://haszno.com/hu/allasok/kulso/764550) – Austria · **78**
-- [Samstagskraft Verkauf (m/w/d) - Ramsau](https://haszno.com/hu/allasok/kulso/764549) – Austria · **78**
+- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Semriach](https://haszno.com/hu/allasok/kulso/764550) – Austria · **76**
+- [Samstagskraft Verkauf (m/w/d) - Ramsau](https://haszno.com/hu/allasok/kulso/764549) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - St. Lorenzen im…](https://haszno.com/hu/allasok/kulso/764548) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **78**
 - [Mitarbeiter Personalverrechnung (m/w/d) 38,5 Std/Wo](https://haszno.com/hu/allasok/kulso/764546) – Austria · **80**
@@ -465,13 +466,13 @@ Haszno Score: **75**/100
 - [Lehrling Einzelhandel TANN Feinkost mit Schwerpunkt Fleisch…](https://haszno.com/hu/allasok/kulso/624447) – Austria · **76**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/624446) – Austria · **74**
 - [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo - Lieboch](https://haszno.com/hu/allasok/kulso/624445) – Austria · **76**
-- [Lehrling Einzelhandel mit Schwerpunkt Feinkost (m/w/d)](https://haszno.com/hu/allasok/kulso/624444) – Austria · **78**
-- [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/624443) – Austria · **80**
-- [Staplerfahrer im Hochregallager (m/w/d) 32 Std./Wo in…](https://haszno.com/hu/allasok/kulso/624442) – Austria · **78**
-- [Mitarbeiter Verkauf Feinkost (m/w/d) 15-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/624441) – Austria · **76**
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/624440) – Austria · **78**
-- [Mitarbeiter Frischdienst (m/w/d), 25 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/624439) – Austria · **78**
-- [Traineeprogramm Filialleitung - 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/624438) – Austria · **76**
+- [Lehrling Einzelhandel mit Schwerpunkt Feinkost (m/w/d)](https://haszno.com/hu/allasok/kulso/624444) – Austria · **76**
+- [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/624443) – Austria · **78**
+- [Staplerfahrer im Hochregallager (m/w/d) 32 Std./Wo in…](https://haszno.com/hu/allasok/kulso/624442) – Austria · **76**
+- [Mitarbeiter Verkauf Feinkost (m/w/d) 15-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/624441) – Austria · **74**
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/624440) – Austria · **76**
+- [Mitarbeiter Frischdienst (m/w/d), 25 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/624439) – Austria · **76**
+- [Traineeprogramm Filialleitung - 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/624438) – Austria · **74**
 - [Product Engineer SAP MM/SD &amp; EDI (m/w/d)](https://haszno.com/hu/allasok/kulso/622142) – Austria · **73**
 - [Lehre Lebensmitteltechnik TANN (m/w/d)](https://haszno.com/hu/allasok/kulso/622141) – Austria · **71**
 - [Brot &amp; Gebäck Ausführer (m/w/d), 35 Std./Woche, IM68B](https://haszno.com/hu/allasok/kulso/621967) – Austria · **73**
@@ -511,12 +512,12 @@ Haszno Score: **75**/100
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 15-35 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/549840) – Austria · **64**
 - [Mitarbeiter Kassa (m/w/d) 30 Std./Wo](https://haszno.com/hu/allasok/kulso/549839) – Austria · **73**
 - [Bäcker im Verkauf (m/w/d), 38,5 Std./Woche, IM52](https://haszno.com/hu/allasok/kulso/549838) – Austria · **73**
-- [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/549837) – Austria · **74**
-- [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549836) – Austria · **76**
-- [Mitarbeiter Einkauf Frischware 30h/Woche (m/w/d)](https://haszno.com/hu/allasok/kulso/549835) – Austria · **71**
-- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549834) – Austria · **71**
-- [Koch (m/w/d) mit Weiterentwicklung zur Restaurantleitung,…](https://haszno.com/hu/allasok/kulso/549833) – Austria · **74**
-- [Verkäufer Kühlung (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/549831) – Austria · **71**
+- [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/549837) – Austria · **71**
+- [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549836) – Austria · **73**
+- [Mitarbeiter Einkauf Frischware 30h/Woche (m/w/d)](https://haszno.com/hu/allasok/kulso/549835) – Austria · **68**
+- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549834) – Austria · **68**
+- [Koch (m/w/d) mit Weiterentwicklung zur Restaurantleitung,…](https://haszno.com/hu/allasok/kulso/549833) – Austria · **71**
+- [Verkäufer Kühlung (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/549831) – Austria · **68**
 - [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/546661) – Austria · **76**
 - [Mitarbeiter Kassa (m/w/d), 20 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/546660) – Austria · **76**
 - [Verkäufer Allrounder (m/w/d) 15 bis 38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/546659) – Austria · **76**
@@ -568,6 +569,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Montážnik oceľových konštrukcií na stavbách vo Viedni odchod zo Senice .Týždňovky s dopravou a ubytovaním.](https://haszno.com/hu/allasok/kulso/761110) – Trnavský kraj, Rakúsko · **77**
+
+## The Quality Group GmbH (1)
+
+Haszno Score: **81**/100
+
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – Austria · **81** · 🆕
 
 ## Trummer kadrovska agencija d.o.o. (1)
 

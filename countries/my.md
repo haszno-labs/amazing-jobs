@@ -1,16 +1,14 @@
 # Malaysia – Malajzia
 
-26 open jobs · 22 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+26 open jobs · 22 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Creative Strategist (Brand Manager)](https://haszno.com/hu/allasok/kulso/782926) – Dr. Paws – Malaysia · **70** · 🆕
 - [Senior Manager, Security Engineering and Operations](https://haszno.com/hu/allasok/kulso/771733) – Jonas Software – Malaysia · **80** · 🆕
 - [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – New Energy Nexus – Malaysia · **73** · 🆕
-- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – NOUS AI, Inc. – Malaysia · **83** · 🆕
-- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – PRISM – Malaysia · **70** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -84,7 +82,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **83** · 🆕
+- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **83**
 
 ## Oppstar Berhad (1)
 
@@ -108,7 +106,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70** · 🆕
+- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70**
 
 ## Productive Playhouse (2)
 
