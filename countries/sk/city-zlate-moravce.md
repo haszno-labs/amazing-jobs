@@ -12,9 +12,9 @@ Haszno Score: **71**/100
 
 ## agere, s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Zdravotná sestra v ADOS](https://haszno.com/hu/allasok/kulso/594878) – Zlaté Moravce · **55**
+- [Zdravotná sestra v ADOS](https://haszno.com/hu/allasok/kulso/594878) – Zlaté Moravce · **57**
 
 ## ARRIVA (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **81**/100
 
 ## Bauer Gear Motor Slovakia s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **63**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **65**
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
@@ -82,9 +82,9 @@ Haszno Score: **76**/100
 
 ## KTL ZM a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Operátor/operátorka sťahovacej linky](https://haszno.com/hu/allasok/kulso/581914) – Továrenská 49, Zlaté Moravce · **70**
+- [Operátor/operátorka sťahovacej linky](https://haszno.com/hu/allasok/kulso/581914) – Továrenská 49, Zlaté Moravce · **72**
 
 ## Lekárne Dr.Max (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **79**/100
 
 ## NOVOPRINT SLOVENSKO s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **63**
+- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **65**
 
 ## Sika Automotive Slovakia s.r.o. (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **76**/100
 
 ## VODRÁŽKA, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **70**
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **72**
 
 ## WACE Solutions s.r.o. (3)
 

@@ -6,15 +6,15 @@
 
 ## APS Slovakia, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Stavebný technik/technička - Majster/Majsterka (Bratislava, Trnava)](https://haszno.com/hu/allasok/kulso/587815) – Bratislavský kraj, Trnavský kraj · **74**
+- [Stavebný technik/technička - Majster/Majsterka (Bratislava, Trnava)](https://haszno.com/hu/allasok/kulso/587815) – Bratislavský kraj, Trnavský kraj · **76**
 
 ## ASSA ABLOY Entrance Systems, spol. s r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Sales Manager/ka – servisné zmluvy automatických dverí](https://haszno.com/hu/allasok/kulso/585746) – Bratislavský kraj, Trnavský kraj · **66**
+- [Sales Manager/ka – servisné zmluvy automatických dverí](https://haszno.com/hu/allasok/kulso/585746) – Bratislavský kraj, Trnavský kraj · **68**
 
 ## Autorro Operations s. r. o. (1)
 
@@ -43,9 +43,9 @@ Haszno Score: **71**/100
 
 ## DanCzek Bratislava, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/588150) – Trnavský kraj · **72**
+- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/588150) – Trnavský kraj · **74**
 
 ## DHL Group (1)
 
@@ -91,22 +91,22 @@ Haszno Score: **80**/100
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obchodný reprezentant](https://haszno.com/hu/allasok/kulso/587772) – Bratislavský kraj, Trnavský kraj · **77**
+- [Obchodný reprezentant](https://haszno.com/hu/allasok/kulso/587772) – Bratislavský kraj, Trnavský kraj · **79**
 
 ## HaboLNG s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Servisný technik / Údržbár](https://haszno.com/hu/allasok/kulso/581992) – Bratislavský kraj, Trnavský kraj · **66**
+- [Servisný technik / Údržbár](https://haszno.com/hu/allasok/kulso/581992) – Bratislavský kraj, Trnavský kraj · **68**
 
 ## HANT BA, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588304) – Bratislavský kraj, Trnavský kraj · **79**
-- [Stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/588300) – Bratislavský kraj, Trnavský kraj · **79**
+- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588304) – Bratislavský kraj, Trnavský kraj · **81**
+- [Stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/588300) – Bratislavský kraj, Trnavský kraj · **81**
 
 ## Helpol Trans s.r.o. (1)
 
@@ -153,15 +153,15 @@ Haszno Score: **82**/100
 
 ## KON - RAD spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodný zástupca (M/Ž) - Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/585249) – Trnavský kraj · **69**
+- [Obchodný zástupca (M/Ž) - Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/585249) – Trnavský kraj · **71**
 
 ## KUMAT spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Stavbyvedúci/Projektový manažér - výstavba železničných zabezpečovacích zariadení](https://haszno.com/hu/allasok/kulso/582092) – Bratislavský kraj, Trnavský kraj · **66**
+- [Stavbyvedúci/Projektový manažér - výstavba železničných zabezpečovacích zariadení](https://haszno.com/hu/allasok/kulso/582092) – Bratislavský kraj, Trnavský kraj · **68**
 
 ## LACA-CLEVER HANDS, s.r.o. (1)
 
@@ -189,9 +189,9 @@ Haszno Score: **76**/100
 
 ## LiftTechnik s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **65**
+- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **67**
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **71**/100
 
 ## LUMAR parts s. r. o. (1)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **51**
+- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **53**
 
 ## ManpowerGroup Slovensko s.r.o. (5)
 
@@ -235,9 +235,9 @@ Haszno Score: **72**/100
 
 ## MIDESTA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **72**
+- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **74**
 
 ## MS Express s.r.o. (1)
 
@@ -247,9 +247,9 @@ Haszno Score: **79**/100
 
 ## MST Trans s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Vodič nákladného vozidla Senica- vnútroštátna doprava](https://haszno.com/hu/allasok/kulso/587991) – Trnavský kraj · **72**
+- [Vodič nákladného vozidla Senica- vnútroštátna doprava](https://haszno.com/hu/allasok/kulso/587991) – Trnavský kraj · **74**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -295,9 +295,9 @@ Haszno Score: **75**/100
 
 ## Realitná kancelária RIEŠIME BÝVANIE (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Kariéra v realitách \| Začnite novú etapu svojho profesionálneho aj osobného rastu](https://haszno.com/hu/allasok/kulso/585400) – Žilinský kraj, Trnavský kraj · **54**
+- [Kariéra v realitách \| Začnite novú etapu svojho profesionálneho aj osobného rastu](https://haszno.com/hu/allasok/kulso/585400) – Žilinský kraj, Trnavský kraj · **56**
 
 ## ROTOX s.r.o. (1)
 
@@ -313,27 +313,27 @@ Haszno Score: **72**/100
 
 ## Sanita a technika, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **63**
+- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **65**
 
 ## SKELETON, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Stavebný technik/ Stavebná technička](https://haszno.com/hu/allasok/kulso/584395) – Bratislavský kraj, Trnavský kraj · **72**
+- [Stavebný technik/ Stavebná technička](https://haszno.com/hu/allasok/kulso/584395) – Bratislavský kraj, Trnavský kraj · **74**
 
 ## Slovak Lines (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Vodič autobusu - Senica, Jablonica](https://haszno.com/hu/allasok/kulso/582516) – Bratislavský kraj, Trnavský kraj · **66**
+- [Vodič autobusu - Senica, Jablonica](https://haszno.com/hu/allasok/kulso/582516) – Bratislavský kraj, Trnavský kraj · **68**
 
 ## Slovanet, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodný zástupca (ž/m ) Dunajská Streda](https://haszno.com/hu/allasok/kulso/588331) – Trnavský kraj · **69**
+- [Obchodný zástupca (ž/m ) Dunajská Streda](https://haszno.com/hu/allasok/kulso/588331) – Trnavský kraj · **71**
 
 ## Smollan s. r. o. (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **76**/100
 
 ## SOLIDWAY, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca pre západné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/588059) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **75**
+- [Obchodný zástupca pre západné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/588059) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **77**
 
 ## Talent Solutions, s.r.o. (1)
 

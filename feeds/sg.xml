@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T10:11:35.750Z</updated>
+  <updated>2026-12-29T13:11:35.613Z</updated>
+  <entry>
+    <title>Manager, Business Development, APJ – Temporal Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/776774</id>
+    <link href="https://haszno.com/hu/allasok/kulso/776774"/>
+    <published>2026-12-29T07:41:14.000Z</published>
+    <updated>2026-12-29T07:41:14.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Marketing Director, APAC – Echodyne</title>
     <id>https://haszno.com/hu/allasok/kulso/770685</id>
@@ -51,8 +59,8 @@
     <id>https://haszno.com/hu/allasok/kulso/754782</id>
     <link href="https://haszno.com/hu/allasok/kulso/754782"/>
     <published>2026-12-28T10:43:06.810Z</published>
-    <updated>2026-12-28T10:43:06.810Z</updated>
-    <summary>Haszno Score 72/100</summary>
+    <updated>2026-12-29T13:11:35.613Z</updated>
+    <summary>Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>ASEAN Partnerships Manager – Temporal Technologies</title>
@@ -355,8 +363,8 @@
     <id>https://haszno.com/hu/allasok/kulso/647844</id>
     <link href="https://haszno.com/hu/allasok/kulso/647844"/>
     <published>2026-12-23T22:43:47.000Z</published>
-    <updated>2026-12-28T08:11:37.331Z</updated>
-    <summary>Singapore · Haszno Score 76/100</summary>
+    <updated>2026-12-29T13:11:35.613Z</updated>
+    <summary>Singapore · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Incident Response Senior Consultant – Crowdstrike</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T02:50:09.000Z</published>
     <updated>2026-12-28T07:11:43.770Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Machine Learning Engineer – Changi Airport Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/658708</id>
-    <link href="https://haszno.com/hu/allasok/kulso/658708"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-26T07:11:43.708Z</updated>
-    <summary>Haszno Score 65/100</summary>
   </entry>
 </feed>

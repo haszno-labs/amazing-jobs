@@ -55,10 +55,10 @@ Haszno Score: **77**/100
 
 ## NAJKRAJŠIE IHRISKÁ s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Stolár / Tesár](https://haszno.com/hu/allasok/kulso/594779) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva · **63**
-- [Účtovník, personalista](https://haszno.com/hu/allasok/kulso/582061) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva, Očová · **73**
+- [Stolár / Tesár](https://haszno.com/hu/allasok/kulso/594779) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva · **65**
+- [Účtovník, personalista](https://haszno.com/hu/allasok/kulso/582061) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva, Očová · **75**
 
 ## PPS Group a.s. (3)
 
@@ -70,17 +70,17 @@ Haszno Score: **79**/100
 
 ## Slavia Medical 3, s. r. o. (2)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **56**
-- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/594829) – Detva · **54**
+- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **58**
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/594829) – Detva · **56**
 
 ## Slovenská produkcia a priemysel s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **63**
-- [Mechanik opravár pracovných strojov / Pracovník servisu](https://haszno.com/hu/allasok/kulso/594534) – Detva · **63**
+- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **65**
+- [Mechanik opravár pracovných strojov / Pracovník servisu](https://haszno.com/hu/allasok/kulso/594534) – Detva · **65**
 
 ## TEDi Betriebs s.r.o. (1)
 

@@ -1,11 +1,18 @@
 # Slovenia – Szlovénia
 
-1,049 open jobs · 145 companies · Haszno Score 62/100 · 🆕 11 new in 24 h
+1,056 open jobs · 145 companies · Haszno Score 62/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Prodajalec na oddelku kruha in delikatese (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775659) – Spar Slovenija d.o.o. – Rače · **66** · 🆕
+- [Prodajalec na oddelku kruha in delikatese (m/ž) Miklavž na Dravskem polju](https://haszno.com/hu/allasok/kulso/775658) – Spar Slovenija d.o.o. – Miklavž na Dravskem polju · **66** · 🆕
+- [Mesar - prodajalec (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775657) – Spar Slovenija d.o.o. – Rače · **66** · 🆕
+- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/775656) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **66** · 🆕
+- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/775655) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **66** · 🆕
+- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775654) – TS LAB d.o.o. – Komenda, Potok pri Komendi · **64** · 🆕
+- [Operater mešalnika za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775653) – TS LAB d.o.o. – Komenda, Potok pri Komendi · **64** · 🆕
 - [Prodajalec na oddelku neživil (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773802) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
 - [Prodajalec (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773801) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
 - [Kuhar I (m/ž)](https://haszno.com/hu/allasok/kulso/773800) – Novo investicije d.o.o. – Spodnje Škofije, Lokacija dela\: Casino &amp;amp; Hotel Admiral Škofije · **64** · 🆕
@@ -767,9 +774,9 @@ Haszno Score: **59**/100
 
 ## Leanpay d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Specialist za spletno prodajo (m/ž)](https://haszno.com/hu/allasok/kulso/584391) – Ljubljana · **57**
+- [Specialist za spletno prodajo (m/ž)](https://haszno.com/hu/allasok/kulso/584391) – Ljubljana · **59**
 
 ## LES - MMS d.o.o (5)
 
@@ -813,9 +820,9 @@ Haszno Score: **59**/100
 
 ## MI ELEKTRONIKA d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Vodja prodaje (m/ž)](https://haszno.com/hu/allasok/kulso/606292) – Logatec, IOC Zapolje I, Logatec · **57**
+- [Vodja prodaje (m/ž)](https://haszno.com/hu/allasok/kulso/606292) – Logatec, IOC Zapolje I, Logatec · **59**
 
 ## MIKLOSIC 3 HOTEL d.o.o. (2)
 
@@ -862,12 +869,12 @@ Haszno Score: **63**/100
 
 ## Nutrisslim d.o.o. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Vodja spletne trgovine (m/ž)](https://haszno.com/hu/allasok/kulso/653593) – Ig · **57**
-- [Vodja conversion performance (m/ž)](https://haszno.com/hu/allasok/kulso/653592) – Ig · **62**
-- [Vodja spletne trgovine (m/ž)](https://haszno.com/hu/allasok/kulso/653575) – Ig · **62**
-- [Pomočnik vzdrževalca strojev (m/ž)](https://haszno.com/hu/allasok/kulso/580374) – Ig · **60**
+- [Vodja spletne trgovine (m/ž)](https://haszno.com/hu/allasok/kulso/653593) – Ig · **59**
+- [Vodja conversion performance (m/ž)](https://haszno.com/hu/allasok/kulso/653592) – Ig · **64**
+- [Vodja spletne trgovine (m/ž)](https://haszno.com/hu/allasok/kulso/653575) – Ig · **64**
+- [Pomočnik vzdrževalca strojev (m/ž)](https://haszno.com/hu/allasok/kulso/580374) – Ig · **62**
 
 ## OBEN-AUF d.o.o., Ljubljana (3)
 
@@ -898,12 +905,12 @@ Haszno Score: **62**/100
 
 ## Perutnina Ptuj d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Samostojni kuhar (m/ž)](https://haszno.com/hu/allasok/kulso/546761) – Ptuj · **61**
-- [Operater tehnološkega procesa (m/ž)](https://haszno.com/hu/allasok/kulso/546760) – Ptuj · **61**
-- [Mrežni inženir (m/ž)](https://haszno.com/hu/allasok/kulso/545701) – Ptuj · **61**
-- [Kontrolor kakovosti krmil (m/ž)](https://haszno.com/hu/allasok/kulso/544195) – Ptuj · **64**
+- [Samostojni kuhar (m/ž)](https://haszno.com/hu/allasok/kulso/546761) – Ptuj · **59**
+- [Operater tehnološkega procesa (m/ž)](https://haszno.com/hu/allasok/kulso/546760) – Ptuj · **59**
+- [Mrežni inženir (m/ž)](https://haszno.com/hu/allasok/kulso/545701) – Ptuj · **59**
+- [Kontrolor kakovosti krmil (m/ž)](https://haszno.com/hu/allasok/kulso/544195) – Ptuj · **62**
 
 ## Petal Pečnik d.o.o. (1)
 
@@ -1217,10 +1224,13 @@ Haszno Score: **62**/100
 - [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **62**
 - [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **62**
 
-## Spar Slovenija d.o.o. (42)
+## Spar Slovenija d.o.o. (45)
 
 Haszno Score: **64**/100
 
+- [Prodajalec na oddelku kruha in delikatese (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775659) – Rače · **66** · 🆕
+- [Prodajalec na oddelku kruha in delikatese (m/ž) Miklavž na Dravskem polju](https://haszno.com/hu/allasok/kulso/775658) – Miklavž na Dravskem polju · **66** · 🆕
+- [Mesar - prodajalec (m/ž) SPAR Rače](https://haszno.com/hu/allasok/kulso/775657) – Rače · **66** · 🆕
 - [Prodajalec na oddelku neživil (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773802) – Kranj · **66** · 🆕
 - [Prodajalec (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/773801) – Kranj · **66** · 🆕
 - [Vzdrževalec objektov in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/759489) – Osrednjeslovenska in Gorenjska regija · **66**
@@ -1337,10 +1347,12 @@ Haszno Score: **62**/100
 - [CNC operater (m/ž)](https://haszno.com/hu/allasok/kulso/545482) – Vir, Domžale · **61**
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545481) – Vir, Domžale · **61**
 
-## Trenkwalder kadrovske storitve d.o.o. (175)
+## Trenkwalder kadrovske storitve d.o.o. (177)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
+- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/775656) – Ljubljana · **66** · 🆕
+- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/775655) – Ljubljana · **66** · 🆕
 - [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773799) – Ljubljana · **66** · 🆕
 - [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/773798) – Ljubljana · **66** · 🆕
 - [Lažja dela v proizvodnji (m/ž) v Tržiču](https://haszno.com/hu/allasok/kulso/656012) – Tržič · **66**
@@ -1555,11 +1567,13 @@ Haszno Score: **61**/100
 - [Pomočnik monterja strojnih inštalacij m/ž](https://haszno.com/hu/allasok/kulso/545267) – Avstrija, Feldbach 8330 · **61**
 - [Voznik tovornega vozila - betonski mešalec m/ž](https://haszno.com/hu/allasok/kulso/545266) – Avstrija · **61**
 
-## TS LAB d.o.o. (1)
+## TS LAB d.o.o. (3)
 
-Haszno Score: **56**/100
+Haszno Score: **62**/100
 
-- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **56**
+- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775654) – Komenda, Potok pri Komendi · **64** · 🆕
+- [Operater mešalnika za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775653) – Komenda, Potok pri Komendi · **64** · 🆕
+- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **59**
 
 ## UKCLJ (46)
 

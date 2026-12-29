@@ -23,9 +23,9 @@ Haszno Score: **58**/100
 
 ## MIMI trans, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Vodič a závozník](https://haszno.com/hu/allasok/kulso/585474) – Ivanka pri Dunaji · **65**
+- [Vodič a závozník](https://haszno.com/hu/allasok/kulso/585474) – Ivanka pri Dunaji · **67**
 
 ## MSD Company, spol. s r.o. (1)
 
@@ -35,9 +35,9 @@ Haszno Score: **57**/100
 
 ## Obec Ivanka pri Dunaji (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Referent/ka životného prostredia a odpadového hospodárstva](https://haszno.com/hu/allasok/kulso/587791) – Moyzesova 57, Ivanka pri Dunaji · **64**
+- [Referent/ka životného prostredia a odpadového hospodárstva](https://haszno.com/hu/allasok/kulso/587791) – Moyzesova 57, Ivanka pri Dunaji · **66**
 
 ## Orange Slovensko, a.s. (1)
 
@@ -78,6 +78,6 @@ Haszno Score: **71**/100
 
 ## United Industries a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Chyžná/chyžný – Upratovačka/upratovač](https://haszno.com/hu/allasok/kulso/585314) – Ivanka pri Dunaji · **70**
+- [Chyžná/chyžný – Upratovačka/upratovač](https://haszno.com/hu/allasok/kulso/585314) – Ivanka pri Dunaji · **72**

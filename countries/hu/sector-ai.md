@@ -163,15 +163,15 @@ Haszno Score: **66**/100
 
 ## SAP (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
 - [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
-- [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
+- [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **71**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
-- [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **78**
+- [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **73**
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76**
 
 ## SEON (1)

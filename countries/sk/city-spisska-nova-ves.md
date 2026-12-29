@@ -26,9 +26,9 @@ Haszno Score: **66**/100
 
 ## COCO juice s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Hľadáme usmievavú pokladníčku/čašníčku do Pizza Italia v Spišskej Novej Vsi](https://haszno.com/hu/allasok/kulso/582178) – Zimná 59, Spišská Nová Ves · **66**
+- [Hľadáme usmievavú pokladníčku/čašníčku do Pizza Italia v Spišskej Novej Vsi](https://haszno.com/hu/allasok/kulso/582178) – Zimná 59, Spišská Nová Ves · **68**
 
 ## Dejt s. r. o. (2)
 
@@ -88,9 +88,9 @@ Haszno Score: **83**/100
 
 ## MPC CESSI a. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [IT technik/čka](https://haszno.com/hu/allasok/kulso/587768) – Mlynská 22, Spišská Nová Ves · **66**
+- [IT technik/čka](https://haszno.com/hu/allasok/kulso/587768) – Mlynská 22, Spišská Nová Ves · **68**
 
 ## NATURAL, s.r.o. (3)
 
@@ -120,9 +120,9 @@ Haszno Score: **68**/100
 
 ## Pepco Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Brigáda pre študentov - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/588075) – Spišská Nová Ves · **79**
+- [Brigáda pre študentov - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/588075) – Spišská Nová Ves · **81**
 
 ## Performia s. r. o. (1)
 
@@ -132,9 +132,9 @@ Haszno Score: **76**/100
 
 ## Portador Global Spedition s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Špecialista/ka logistiky s anglickým jazykom - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/579276) – Spišská Nová Ves · **65**
+- [Špecialista/ka logistiky s anglickým jazykom - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/579276) – Spišská Nová Ves · **67**
 
 ## Ptáček - veľkoobchod, a. s. (2)
 
@@ -151,27 +151,27 @@ Haszno Score: **82**/100
 
 ## SAMTEK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/587825) – Spišská Nová Ves · **77**
+- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/587825) – Spišská Nová Ves · **79**
 
 ## SERIO s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **75**
+- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **77**
 
 ## SLOVNORMAL, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **75**
+- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **77**
 
 ## Spišská katolícka charita (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **66**
+- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **68**
 
 ## TAURIS, a.s. (1)
 
@@ -199,9 +199,9 @@ Haszno Score: **66**/100
 
 ## VanDrack SK s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **63**
+- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **65**
 
 ## VMD Consulting s.r.o. (1)
 

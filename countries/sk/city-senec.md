@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-87 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+87 open jobs · 61 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,16 +22,16 @@ Haszno Score: **71**/100
 
 ## Alžbetin Dom, o.z. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Kuchár v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/595351) – Slnečné jazerá - juh, Senec · **60**
-- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **67**
+- [Kuchár v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/595351) – Slnečné jazerá - juh, Senec · **62**
+- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **69**
 
 ## Arthur WELTER SK s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Dispečer](https://haszno.com/hu/allasok/kulso/585415) – Diaľničná cesta, Senec · **64**
+- [Dispečer](https://haszno.com/hu/allasok/kulso/585415) – Diaľničná cesta, Senec · **66**
 
 ## BENU / PHOENIX (1)
 
@@ -67,9 +67,9 @@ Haszno Score: **79**/100
 
 ## Detská ambulancia MEDKO s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Sestra v pediatrickej ambulancii](https://haszno.com/hu/allasok/kulso/582531) – Námestie 1. mája 6, Senec · **64**
+- [Sestra v pediatrickej ambulancii](https://haszno.com/hu/allasok/kulso/582531) – Námestie 1. mája 6, Senec · **66**
 
 ## DEVICE s.r.o. (2)
 
@@ -130,9 +130,9 @@ Haszno Score: **71**/100
 
 ## HAGLEITNER HYGIENE SLOVENSKO s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **74**
+- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **76**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **83**/100
 
 ## isklad (FREE Company s.r.o.) (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Flexibilná spolupráca v modernom sklade \| až 9 €hod \| vyberáš si sám](https://haszno.com/hu/allasok/kulso/591946) – isklad, Diaľničná cesta, Senec · **68**
+- [Flexibilná spolupráca v modernom sklade \| až 9 €hod \| vyberáš si sám](https://haszno.com/hu/allasok/kulso/591946) – isklad, Diaľničná cesta, Senec · **70**
 
 ## JESOTRANS s.r.o. (1)
 
@@ -170,9 +170,9 @@ Haszno Score: **73**/100
 
 ## JOHNNY SERVIS s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **73**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **75**
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
@@ -224,9 +224,9 @@ Haszno Score: **73**/100
 
 ## LUMAX, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **64**
+- [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **66**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -243,9 +243,9 @@ Haszno Score: **79**/100
 
 ## Mea Stoma s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zubný/á asistent/ka](https://haszno.com/hu/allasok/kulso/587990) – Námestie 1. mája 10, Senec · **72**
+- [Zubný/á asistent/ka](https://haszno.com/hu/allasok/kulso/587990) – Námestie 1. mája 10, Senec · **74**
 
 ## Mesto Senec - Mestský úrad (1)
 
@@ -261,9 +261,9 @@ Haszno Score: **64**/100
 
 ## Mimera Europe s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Referent/ka zákazníckeho oddelenia e-shopu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/579332) – Senec · **76**
+- [Referent/ka zákazníckeho oddelenia e-shopu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/579332) – Senec · **78**
 
 ## Nagel Slovensko s.r.o. (1)
 
@@ -302,23 +302,23 @@ Haszno Score: **66**/100
 
 ## Stavebniny DEK s.r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Skladník/skladníčka - Senec](https://haszno.com/hu/allasok/kulso/591998) – Poľná 5346/16, Senec · **73**
-- [Špecialista/ka predaja - Senec](https://haszno.com/hu/allasok/kulso/591966) – Senec · **75**
-- [Špecialista/ka požičovne – Senec](https://haszno.com/hu/allasok/kulso/591965) – Poľná, Senec · **75**
+- [Skladník/skladníčka - Senec](https://haszno.com/hu/allasok/kulso/591998) – Poľná 5346/16, Senec · **75**
+- [Špecialista/ka predaja - Senec](https://haszno.com/hu/allasok/kulso/591966) – Senec · **77**
+- [Špecialista/ka požičovne – Senec](https://haszno.com/hu/allasok/kulso/591965) – Poľná, Senec · **77**
 
 ## STOMAPET, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Zubný asistent / zdravotná sestra v zubnej klinike DentaSen v Senci](https://haszno.com/hu/allasok/kulso/587927) – Vajanského 1156/6, Senec · **74**
+- [Zubný asistent / zdravotná sestra v zubnej klinike DentaSen v Senci](https://haszno.com/hu/allasok/kulso/587927) – Vajanského 1156/6, Senec · **76**
 
 ## Stomatológia BL s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Oravská 13, Senec · **74**
+- [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Oravská 13, Senec · **76**
 
 ## teamative Slovakia s. r. o. (1)
 
@@ -340,9 +340,9 @@ Haszno Score: **84**/100
 
 ## Tomra (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **66**
+- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **68**
 
 ## TRANSFER \| Personálna agentúra (1)
 

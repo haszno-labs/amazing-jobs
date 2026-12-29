@@ -1,6 +1,6 @@
 # Japan – Japán
 
-50 open jobs · 30 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+50 open jobs · 31 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,9 +21,9 @@ Haszno Score: **79**/100
 
 ## Aghanim (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **80**
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **76**
 
 ## Agora (1)
 
@@ -113,14 +113,13 @@ Haszno Score: **73**/100
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
 - [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
 
-## GitLab (4)
+## GitLab (3)
 
 Haszno Score: **77**/100
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
-- [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
 
 ## Grafana Labs (1)
 
@@ -130,9 +129,9 @@ Haszno Score: **80**/100
 
 ## Hyred (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **63**
 
 ## Intel Corporation (1)
 
@@ -212,3 +211,9 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **68**
+
+## 株式会社ギークリー（GEEKLY） (1)
+
+Haszno Score: **59**/100
+
+- [【リモート可】AIエンジニア（自律型AIエージェント開発／LLM・RAG実装） BRANU株式会社(455226)](https://haszno.com/hu/allasok/kulso/777044) – Minato, Tokyo, Japan · **59**

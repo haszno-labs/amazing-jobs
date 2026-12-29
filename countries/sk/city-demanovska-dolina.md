@@ -1,21 +1,21 @@
 # Demänovská Dolina · Slovakia – Szlovákia
 
-27 open jobs · 9 companies · Haszno Score 75/100
+27 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Nákupca-kalkulant (m/ž) pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/609046) – Swissôtel Damian Jasna, Demänovská Dolina · **82**
-- [Kuchár/kuchárka pre bankety a polpenzie pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/594254) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **75**
-- [Čašník/čašníčka – raňajky a večerný servis \| Swissôtel Damian Jasná](https://haszno.com/hu/allasok/kulso/591818) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **77**
-- [Skladník/skladníčka na zimnú sezónu 2026/2027 pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/590442) – Demänovská Dolina · **77**
-- [Raňajkový kuchár/ kuchárka Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/590416) – Demänovská Dolina · **79**
-- [Á la carte Kuchár/kuchárka pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582509) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **79**
-- [Recepčná/Recepčný pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582167) – Demänovská Dolina · **77**
-- [Wellness manažér/manažérka pre prémiový horský rezort v rámci Accor - Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582106) – Demänovská Dolina · **77**
+- [Nákupca-kalkulant (m/ž) pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/609046) – Swissôtel Damian Jasna, Demänovská Dolina · **84**
+- [Kuchár/kuchárka pre bankety a polpenzie pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/594254) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **77**
+- [Čašník/čašníčka – raňajky a večerný servis \| Swissôtel Damian Jasná](https://haszno.com/hu/allasok/kulso/591818) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **79**
+- [Skladník/skladníčka na zimnú sezónu 2026/2027 pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/590442) – Demänovská Dolina · **79**
+- [Raňajkový kuchár/ kuchárka Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/590416) – Demänovská Dolina · **81**
+- [Á la carte Kuchár/kuchárka pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582509) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **81**
+- [Recepčná/Recepčný pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582167) – Demänovská Dolina · **79**
+- [Wellness manažér/manažérka pre prémiový horský rezort v rámci Accor - Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582106) – Demänovská Dolina · **79**
 
 ## FBS-SK s. r. o. (1)
 
@@ -38,9 +38,9 @@ Haszno Score: **81**/100
 
 ## SKI Koliesko, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Staňte sa súčasťou prestížneho Hotela FIS Jasná – pozícia čašník, čašníčka/vedúci /-a zmeny](https://haszno.com/hu/allasok/kulso/594670) – Demänovská Dolina · **65**
+- [Staňte sa súčasťou prestížneho Hotela FIS Jasná – pozícia čašník, čašníčka/vedúci /-a zmeny](https://haszno.com/hu/allasok/kulso/594670) – Demänovská Dolina · **67**
 
 ## SKI&amp;WELLNESS RESIDENCE DRUŽBA \*\*\*\*, Demänovská Dolina - Jasná (3)
 
@@ -72,6 +72,6 @@ Haszno Score: **79**/100
 
 ## V + V JASNÁ, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Recepčná / Recepčný – práca v hoteli](https://haszno.com/hu/allasok/kulso/582373) – Demänovská Dolina · **74**
+- [Recepčná / Recepčný – práca v hoteli](https://haszno.com/hu/allasok/kulso/582373) – Demänovská Dolina · **76**

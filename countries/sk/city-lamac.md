@@ -25,9 +25,9 @@ Haszno Score: **78**/100
 
 ## good lunch s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pomocný kuchár/ka a pracovník/čka výdaja jedál](https://haszno.com/hu/allasok/kulso/588107) – Divoká Kačka, Lamač · **72**
+- [Pomocný kuchár/ka a pracovník/čka výdaja jedál](https://haszno.com/hu/allasok/kulso/588107) – Divoká Kačka, Lamač · **74**
 
 ## Lekárne Dr.Max (1)
 
@@ -67,8 +67,8 @@ Haszno Score: **69**/100
 
 ## Todos s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **80**
-- [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **75**
-- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **77**
+- [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **82**
+- [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **77**
+- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **79**

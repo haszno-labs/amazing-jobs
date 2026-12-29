@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-33 open jobs · 17 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+33 open jobs · 17 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **80**
+- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **76**
 
 ## BJAK (7)
 

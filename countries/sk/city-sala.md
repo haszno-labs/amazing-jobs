@@ -1,21 +1,21 @@
 # Šaľa · Slovakia – Szlovákia
 
-32 open jobs · 21 companies · Haszno Score 72/100
+32 open jobs · 21 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ANJ Nutrition Group s. r. o. (8)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Šaľa - Hľadáme šikovného údržbára/ku a elektrikára/ku potravinárskej výroby - Pracujte v dynamickej a modernizovanej fabrike!](https://haszno.com/hu/allasok/kulso/747989) – Šaľa · **76**
-- [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **74**
-- [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **72**
-- [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **72**
-- [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **74**
-- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **74**
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **62**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **62**
+- [Šaľa - Hľadáme šikovného údržbára/ku a elektrikára/ku potravinárskej výroby - Pracujte v dynamickej a modernizovanej fabrike!](https://haszno.com/hu/allasok/kulso/747989) – Šaľa · **78**
+- [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
+- [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
+- [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
+- [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
+- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **64**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **64**
 
 ## Aureola s.r.o. (2)
 
@@ -32,9 +32,9 @@ Haszno Score: **70**/100
 
 ## CITY STONE DESIGN s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/595309) – IN VEST s.r.o. - Výrobný závod\: Zámková dlažba, Hlavný závod, Šaľa · **63**
+- [účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/595309) – IN VEST s.r.o. - Výrobný závod\: Zámková dlažba, Hlavný závod, Šaľa · **65**
 
 ## Člen koncernu AGROFERT (4)
 
@@ -95,9 +95,9 @@ Haszno Score: **71**/100
 
 ## MONTREX.EU s. r. o (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Stavebný robotník](https://haszno.com/hu/allasok/kulso/591950) – Diakovská 14, Šaľa · **56**
+- [Stavebný robotník](https://haszno.com/hu/allasok/kulso/591950) – Diakovská 14, Šaľa · **58**
 
 ## POLLÁK ŠAĽA s.r.o. (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **79**/100
 
 ## Stredná odborná škola chovu koní a služieb - Lótenyésztési és Szolgáltatóipari Szakközépiskola, Štúrova 74, Šaľa (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Ošetrovateľ koní / Ošetrovateľka koní](https://haszno.com/hu/allasok/kulso/594879) – Štúrova 74, Šaľa · **64**
+- [Ošetrovateľ koní / Ošetrovateľka koní](https://haszno.com/hu/allasok/kulso/594879) – Štúrova 74, Šaľa · **66**
 
 ## Tatra banka, a.s. (1)
 

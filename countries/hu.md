@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,530 open jobs · 1,825 companies · Haszno Score 77/100 · 🆕 182 new in 24 h
+4,536 open jobs · 1,825 companies · Haszno Score 77/100 · 🆕 173 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,443)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,446)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,678 | 61 |
+| [Budapest](hu/city-budapest.md) | 1,682 | 53 |
 | [Debrecen](hu/city-debrecen.md) | 112 | 6 |
 | [Miskolc](hu/city-miskolc.md) | 79 | 9 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 72 |  |
@@ -21,7 +21,7 @@
 | [Szeged](hu/city-szeged.md) | 51 | 2 |
 | [Budaörs](hu/city-budaors.md) | 46 | 3 |
 | [Veszprém](hu/city-veszprem.md) | 41 | 1 |
-| [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 | 1 |
+| [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 |  |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 35 |  |
 | [Hatvan](hu/city-hatvan.md) | 31 |  |
 | [Szolnok](hu/city-szolnok.md) | 30 |  |
@@ -34,8 +34,8 @@
 | [Maklár](hu/city-maklar.md) | 20 |  |
 | [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
 | [Vác](hu/city-vac.md) | 19 |  |
+| [Oroszlány](hu/city-oroszlany.md) | 18 | 2 |
 | [Érd](hu/city-erd.md) | 17 |  |
-| [Oroszlány](hu/city-oroszlany.md) | 17 | 1 |
 | [Szekszárd](hu/city-szekszard.md) | 17 |  |
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 16 | 1 |
@@ -43,25 +43,25 @@
 | [Kaposvár](hu/city-kaposvar.md) | 15 |  |
 | [Komárom](hu/city-komarom.md) | 15 |  |
 | [Sopron](hu/city-sopron.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 991 | 40 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 802 | 32 |
+| [Other places – Többi település](hu/city-other.md) | 992 | 40 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 802 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 604 | 3 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 600 | 24 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 606 | 4 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 601 | 23 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 443 | 21 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 18 |
-| [IT](hu/sector-it.md) | 382 | 20 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 17 |
+| [IT](hu/sector-it.md) | 384 | 19 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 351 | 10 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 334 | 5 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 289 | 16 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 335 | 4 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 290 | 16 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 281 | 8 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 248 | 12 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 186 | 5 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 186 | 13 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 187 | 5 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 186 | 8 |
 | [Marketing](hu/sector-marketing.md) | 171 | 4 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 168 | 1 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 167 | 16 |
@@ -73,7 +73,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 3 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 5 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (182)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (173)
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 - [Massage Therapist](https://haszno.com/hu/allasok/kulso/774550) – W Hotels – Budapest · remote · **78** · 🆕
@@ -115,4 +115,4 @@
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
 - [Szakorvos - D Osztály](https://haszno.com/hu/allasok/kulso/769799) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- … 142 more, marked 🆕 in [the company list](hu/companies.md)
+- … 133 more, marked 🆕 in [the company list](hu/companies.md)

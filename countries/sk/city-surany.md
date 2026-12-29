@@ -1,6 +1,6 @@
 # Šurany · Slovakia – Szlovákia
 
-25 open jobs · 13 companies · Haszno Score 76/100
+25 open jobs · 13 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **81**/100
 
 ## AUTODANKO s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Automechanik/čka](https://haszno.com/hu/allasok/kulso/594880) – Družstevná 5, Šurany · **63**
+- [Automechanik/čka](https://haszno.com/hu/allasok/kulso/594880) – Družstevná 5, Šurany · **65**
 
 ## BILLA s.r.o. (1)
 
@@ -40,9 +40,9 @@ Haszno Score: **82**/100
 
 ## HRONAN s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Stály dohľad herne-čašník/čašníčka](https://haszno.com/hu/allasok/kulso/585246) – Šurany · **74**
+- [Stály dohľad herne-čašník/čašníčka](https://haszno.com/hu/allasok/kulso/585246) – Šurany · **76**
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
@@ -70,9 +70,9 @@ Haszno Score: **77**/100
 
 ## NEXPLUS SK s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Teamleader oddelenia kvality - Process Quality Leader (m/ž)](https://haszno.com/hu/allasok/kulso/595222) – Nitrianska 16, Šurany · **63**
+- [Teamleader oddelenia kvality - Process Quality Leader (m/ž)](https://haszno.com/hu/allasok/kulso/595222) – Nitrianska 16, Šurany · **65**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
@@ -82,10 +82,10 @@ Haszno Score: **75**/100
 
 ## Woregg, k.s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obsluha strojov – umývanie a omieľanie](https://haszno.com/hu/allasok/kulso/581909) – Továrenská 1A, Šurany · **69**
-- [Obsluha a zoraďovač lisovacích strojov](https://haszno.com/hu/allasok/kulso/581860) – Továrenská 1A, Šurany · **69**
+- [Obsluha strojov – umývanie a omieľanie](https://haszno.com/hu/allasok/kulso/581909) – Továrenská 1A, Šurany · **71**
+- [Obsluha a zoraďovač lisovacích strojov](https://haszno.com/hu/allasok/kulso/581860) – Továrenská 1A, Šurany · **71**
 
 ## Zhong An Smart Technology s. r. o. (2)
 

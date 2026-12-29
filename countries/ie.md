@@ -37,9 +37,9 @@ Haszno Score: **76**/100
 
 ## Astronomer (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **74**
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **76**
 
 ## BJAK (2)
 
@@ -142,11 +142,11 @@ Haszno Score: **78**/100
 
 ## OpenText (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **72**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **65**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **65**
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **74**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **67**
 
 ## Reddit (1)
 
@@ -210,9 +210,9 @@ Haszno Score: **74**/100
 
 ## Twilio (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **80**
+- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **75**
 
 ## Veolia (1)
 

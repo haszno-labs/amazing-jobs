@@ -18,15 +18,15 @@ Haszno Score: **76**/100
 
 ## Customer Service World k. s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **61**
+- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **63**
 
 ## DanubePay, a. s. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Helpdesk operátor/ka - podpora prevádzky kartových služieb](https://haszno.com/hu/allasok/kulso/587833) – Bratislava · **54**
+- [Helpdesk operátor/ka - podpora prevádzky kartových služieb](https://haszno.com/hu/allasok/kulso/587833) – Bratislava · **56**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -42,9 +42,9 @@ Haszno Score: **76**/100
 
 ## Doklado s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/582519) – Doklado, Tallerova, Bratislava · **77**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/582519) – Doklado, Tallerova, Bratislava · **79**
 
 ## ESET, spol. s r.o. (2)
 
@@ -55,9 +55,9 @@ Haszno Score: **63**/100
 
 ## FixIS s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [IT HelpDesk / L1 technická podpora](https://haszno.com/hu/allasok/kulso/581919) – Sabinovská 6, Bratislava · **72**
+- [IT HelpDesk / L1 technická podpora](https://haszno.com/hu/allasok/kulso/581919) – Sabinovská 6, Bratislava · **74**
 
 ## GymBeam s.r.o. (3)
 
@@ -116,9 +116,9 @@ Haszno Score: **75**/100
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **80**
+- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **82**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -181,9 +181,9 @@ Haszno Score: **71**/100
 
 ## SLKJ, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **65**
+- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **67**
 
 ## SLOVNAFT, a.s. (1)
 
@@ -193,9 +193,9 @@ Haszno Score: **69**/100
 
 ## SlovShore, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Globálny Service Desk](https://haszno.com/hu/allasok/kulso/579419) – Bratislava · **72**
+- [Globálny Service Desk](https://haszno.com/hu/allasok/kulso/579419) – Bratislava · **74**
 
 ## Swiss Re (1)
 
@@ -229,6 +229,6 @@ Haszno Score: **85**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **72**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **74**

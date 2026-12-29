@@ -1,6 +1,6 @@
 # Voderady · Slovakia – Szlovákia
 
-23 open jobs · 12 companies · Haszno Score 72/100
+23 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,17 +25,17 @@ Haszno Score: **73**/100
 
 ## DSN s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Do nášho malého tímu hľadáme administratívno-personálnu pracovníčku/pracovníka](https://haszno.com/hu/allasok/kulso/581883) – Voderady 401, Voderady · **66**
+- [Do nášho malého tímu hľadáme administratívno-personálnu pracovníčku/pracovníka](https://haszno.com/hu/allasok/kulso/581883) – Voderady 401, Voderady · **68**
 
 ## GOYA Vitality s. r. o. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Plavčík / plavčíčka s obsluhou baru – wellness GOYA Vitality Hotel \| Kaštieľ vo Voderadoch](https://haszno.com/hu/allasok/kulso/594905) – Voderady 250, Voderady · **60**
-- [Denná(ý) recepčná(ý) / Nočná(ý) recepčná(ý) pre kaštieľ Voderady](https://haszno.com/hu/allasok/kulso/584495) – Voderady 250, Voderady · **69**
-- [Marketing &amp; Sales manažér pre Kaštieľ Voderady M/Ž](https://haszno.com/hu/allasok/kulso/582425) – Voderady 250, Voderady · **69**
+- [Plavčík / plavčíčka s obsluhou baru – wellness GOYA Vitality Hotel \| Kaštieľ vo Voderadoch](https://haszno.com/hu/allasok/kulso/594905) – Voderady 250, Voderady · **62**
+- [Denná(ý) recepčná(ý) / Nočná(ý) recepčná(ý) pre kaštieľ Voderady](https://haszno.com/hu/allasok/kulso/584495) – Voderady 250, Voderady · **71**
+- [Marketing &amp; Sales manažér pre Kaštieľ Voderady M/Ž](https://haszno.com/hu/allasok/kulso/582425) – Voderady 250, Voderady · **71**
 
 ## Helpol Trans s.r.o. (1)
 
@@ -45,14 +45,14 @@ Haszno Score: **79**/100
 
 ## InoBat Europe j.s.a. (6)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/633690) – Voderady · **74**
-- [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/592391) – Voderady · **65**
-- [Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/592380) – Voderady · **67**
-- [Process Engineer](https://haszno.com/hu/allasok/kulso/592105) – Voderady pri Trnave, Voderady · **67**
-- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **73**
-- [Process Engineer Module and Pack](https://haszno.com/hu/allasok/kulso/585463) – Voderady pri Trnave, Voderady · **71**
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/633690) – Voderady · **76**
+- [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/592391) – Voderady · **67**
+- [Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/592380) – Voderady · **69**
+- [Process Engineer](https://haszno.com/hu/allasok/kulso/592105) – Voderady pri Trnave, Voderady · **69**
+- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **75**
+- [Process Engineer Module and Pack](https://haszno.com/hu/allasok/kulso/585463) – Voderady pri Trnave, Voderady · **73**
 
 ## KNP s.r.o. (1)
 

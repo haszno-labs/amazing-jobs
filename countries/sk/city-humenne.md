@@ -16,9 +16,9 @@ Haszno Score: **81**/100
 
 ## CHETRA SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **74**
+- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **76**
 
 ## ČSOB Finančná skupina (1)
 

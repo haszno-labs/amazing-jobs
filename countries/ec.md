@@ -1,6 +1,6 @@
 # Ecuador
 
-9 open jobs · 6 companies · Haszno Score 72/100
+9 open jobs · 6 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Localpayment (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Customer Support Analyst](https://haszno.com/hu/allasok/kulso/598510) – Ecuador · **66**
+- [Customer Support Analyst](https://haszno.com/hu/allasok/kulso/598510) – Ecuador · **68**
 
 ## Mindrift (4)
 

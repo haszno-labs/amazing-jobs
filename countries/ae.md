@@ -1,21 +1,22 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-32 open jobs · 29 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+33 open jobs · 30 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – Jobgether – United Arab Emirates · remote · **80** · 🆕
+- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – Elevenlabs – United Arab Emirates · remote · **85** · 🆕
 - [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – Binance – United Arab Emirates · remote · **84** · 🆕
-- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – Corpay – United Arab Emirates · **75** · 🆕
+- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – Corpay – United Arab Emirates · **77** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – BRD Holding – United Arab Emirates · **73** · 🆕
 
 ## AE Studio (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **82**
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **80**
 
 ## Al-Futtaim (1)
 
@@ -61,9 +62,9 @@ Haszno Score: **66**/100
 
 ## Corpay (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – United Arab Emirates · **75** · 🆕
+- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – United Arab Emirates · **77** · 🆕
 
 ## CPX (4)
 
@@ -88,15 +89,21 @@ Haszno Score: **73**/100
 
 ## DataRobot (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **69**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **71**
 
 ## dell (1)
 
 Haszno Score: **75**/100
 
 - [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **75**
+
+## Elevenlabs (1)
+
+Haszno Score: **85**/100
+
+- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – United Arab Emirates · remote · **85** · 🆕
 
 ## Elite HR Consultancy (1)
 
@@ -160,9 +167,9 @@ Haszno Score: **88**/100
 
 ## Lloyds Ventures (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **58**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **60**
 
 ## myAlfred (1)
 

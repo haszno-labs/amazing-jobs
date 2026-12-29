@@ -38,9 +38,9 @@ Haszno Score: **74**/100
 
 ## KOLLARDENT, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/584477) – Budovateľská 6, Stará Ľubovňa · **70**
+- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/584477) – Budovateľská 6, Stará Ľubovňa · **72**
 
 ## Leitech s. r. o. (3)
 
@@ -52,15 +52,15 @@ Haszno Score: **67**/100
 
 ## LieXy, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Farmaceut/ka v modernej lekárni (Stará Ľubovňa)](https://haszno.com/hu/allasok/kulso/585759) – Letná 6, Stará Ľubovňa · **66**
+- [Farmaceut/ka v modernej lekárni (Stará Ľubovňa)](https://haszno.com/hu/allasok/kulso/585759) – Letná 6, Stará Ľubovňa · **68**
 
 ## LKQ SK s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **73**
+- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **75**
 
 ## OFTADENT s.r.o. (2)
 

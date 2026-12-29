@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-34 open jobs · 29 companies · Haszno Score 72/100
+34 open jobs · 29 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,15 +36,15 @@ Haszno Score: **69**/100
 
 ## BAM - EKO a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **78**
+- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **80**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Team Leader/Team Leaderka likvidácie poistných udalostí](https://haszno.com/hu/allasok/kulso/580602) – Bottova 7939/2a, Staré Mesto · **75**
+- [Team Leader/Team Leaderka likvidácie poistných udalostí](https://haszno.com/hu/allasok/kulso/580602) – Bottova 7939/2a, Staré Mesto · **77**
 
 ## CONCEPT CLINIC (1)
 
@@ -60,21 +60,21 @@ Haszno Score: **72**/100
 
 ## DENROL s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **74**
+- [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **76**
 
 ## Doklado s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Manažér zákazníckej podpory a infolinky](https://haszno.com/hu/allasok/kulso/592271) – Tallerova, Staré Mesto · **73**
+- [Manažér zákazníckej podpory a infolinky](https://haszno.com/hu/allasok/kulso/592271) – Tallerova, Staré Mesto · **75**
 
 ## Emineo Partners - financial services, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **77**
+- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **79**
 
 ## Eneida s. r. o. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **66**/100
 
 ## FIVESTARLIVING s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **68**
+- [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **70**
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
@@ -97,9 +97,9 @@ Haszno Score: **79**/100
 
 ## Huawei Technologies (Czech) s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [IT Solution Sales Specialist](https://haszno.com/hu/allasok/kulso/592384) – Bottova 7939/2a, Staré Mesto · **72**
+- [IT Solution Sales Specialist](https://haszno.com/hu/allasok/kulso/592384) – Bottova 7939/2a, Staré Mesto · **74**
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
@@ -142,9 +142,9 @@ Haszno Score: **82**/100
 
 ## Precise Group s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **72**
+- [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **74**
 
 ## Prvý Šenk s. r. o. (2)
 

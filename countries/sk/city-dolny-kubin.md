@@ -35,13 +35,13 @@ Haszno Score: **82**/100
 
 ## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Nastavovač/nastavovačka na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592342) – Dolný Kubín · **73**
-- [Procesný inžinier na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592339) – Dolný Kubín · **73**
-- [Údržbár elektrikár s vyhláškou § 21 (práca na zmeny)](https://haszno.com/hu/allasok/kulso/590263) – Dolný Kubín · **79**
-- [Skladník/skladníčka, práca v Dolnom Kubíne( práca na zmeny)](https://haszno.com/hu/allasok/kulso/582226) – Dolný Kubín · **79**
-- [Operátor/operátor výroby (práca na zmeny)](https://haszno.com/hu/allasok/kulso/581934) – Dolný Kubín · **77**
+- [Nastavovač/nastavovačka na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592342) – Dolný Kubín · **75**
+- [Procesný inžinier na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592339) – Dolný Kubín · **75**
+- [Údržbár elektrikár s vyhláškou § 21 (práca na zmeny)](https://haszno.com/hu/allasok/kulso/590263) – Dolný Kubín · **81**
+- [Skladník/skladníčka, práca v Dolnom Kubíne( práca na zmeny)](https://haszno.com/hu/allasok/kulso/582226) – Dolný Kubín · **81**
+- [Operátor/operátor výroby (práca na zmeny)](https://haszno.com/hu/allasok/kulso/581934) – Dolný Kubín · **79**
 
 ## COOP Jednota (2)
 
@@ -100,9 +100,9 @@ Haszno Score: **71**/100
 
 ## MAHLE Powertrain and Charging Slovakia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **66**
+- [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **68**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -119,10 +119,10 @@ Haszno Score: **79**/100
 
 ## Mesto Dolný Kubín – mestský úrad (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vedúci/Vedúca Finančného odboru Mestského úradu Dolný Kubín](https://haszno.com/hu/allasok/kulso/588026) – Dolný Kubín · **67**
-- [Vedúci/Vedúca Odboru školstva, kultúry, mládeže a športu Mestského úradu Dolný Kubín](https://haszno.com/hu/allasok/kulso/588021) – Dolný Kubín · **67**
+- [Vedúci/Vedúca Finančného odboru Mestského úradu Dolný Kubín](https://haszno.com/hu/allasok/kulso/588026) – Dolný Kubín · **69**
+- [Vedúci/Vedúca Odboru školstva, kultúry, mládeže a športu Mestského úradu Dolný Kubín](https://haszno.com/hu/allasok/kulso/588021) – Dolný Kubín · **69**
 
 ## Prima banka Slovensko, a.s. (1)
 

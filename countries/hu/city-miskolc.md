@@ -18,9 +18,9 @@
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **76**
+- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **73**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -85,11 +85,11 @@ Haszno Score: **73**/100
 
 ## Dauch (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **80**
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **76**
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **73**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **82**
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **78**
+- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **75**
 
 ## Deichmann (1)
 
@@ -99,9 +99,9 @@ Haszno Score: **71**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **71**
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **73**
 
 ## ÉSZAK-KELET FLÓRA Kft. (1)
 
@@ -223,15 +223,15 @@ Haszno Score: **79**/100
 
 ## Ten Pao Electronics Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **71**
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **74**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **76**
 
 ## wherewework Jobs (7)
 

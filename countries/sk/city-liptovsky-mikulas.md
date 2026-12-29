@@ -28,9 +28,9 @@ Haszno Score: **68**/100
 
 ## Alexia creative Liptov s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Dentálna hygiena](https://haszno.com/hu/allasok/kulso/582492) – Štúrova 2341/4, Liptovský Mikuláš · **70**
+- [Dentálna hygiena](https://haszno.com/hu/allasok/kulso/582492) – Štúrova 2341/4, Liptovský Mikuláš · **72**
 
 ## ARRIVA (1)
 
@@ -80,9 +80,9 @@ Haszno Score: **76**/100
 
 ## DARA group, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Barman](https://haszno.com/hu/allasok/kulso/591664) – Liptovský Mikuláš · **64**
+- [Barman](https://haszno.com/hu/allasok/kulso/591664) – Liptovský Mikuláš · **66**
 
 ## Fareon-Z Nederland B.V. (1)
 
@@ -111,28 +111,28 @@ Haszno Score: **78**/100
 
 ## Hurricane Factory Tatralandia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **66**
+- [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **68**
 
 ## J&amp;Z Partners s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vodič dodávky - VP skupiny B](https://haszno.com/hu/allasok/kulso/596008) – Liptovský Mikuláš · **71**
+- [Vodič dodávky - VP skupiny B](https://haszno.com/hu/allasok/kulso/596008) – Liptovský Mikuláš · **73**
 
 ## Jozef Baláž s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Sales representative pre pobočku Allianz- TPP](https://haszno.com/hu/allasok/kulso/594857) – Liptovský Mikuláš · **57**
+- [Sales representative pre pobočku Allianz- TPP](https://haszno.com/hu/allasok/kulso/594857) – Liptovský Mikuláš · **59**
 
 ## KOLODOM s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Vedúci/vedúca výroby](https://haszno.com/hu/allasok/kulso/588443) – Liptovský Mikuláš · **67**
-- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585640) – Liptovský Mikuláš · **65**
+- [Vedúci/vedúca výroby](https://haszno.com/hu/allasok/kulso/588443) – Liptovský Mikuláš · **69**
+- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585640) – Liptovský Mikuláš · **67**
 
 ## Lekárne Dr.Max (1)
 
@@ -192,9 +192,9 @@ Haszno Score: **68**/100
 
 ## MOTI s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **63**
+- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **65**
 
 ## MTS, spol. s r.o. (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **71**/100
 
 ## ROBEL shoes&amp;accessories (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Pridajte sa k nášmu tímu ako asistent/ka predaja v Robel shoes – 20 hodinový úväzok](https://haszno.com/hu/allasok/kulso/582422) – Robel shoes &amp; accessories, 1. mája, Liptovský Mikuláš · **66**
+- [Pridajte sa k nášmu tímu ako asistent/ka predaja v Robel shoes – 20 hodinový úväzok](https://haszno.com/hu/allasok/kulso/582422) – Robel shoes &amp; accessories, 1. mája, Liptovský Mikuláš · **68**
 
 ## S.K. - Liptov, s.r.o. (2)
 
@@ -271,9 +271,9 @@ Haszno Score: **65**/100
 
 ## SlovTan Contract Tannery spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Operátor/ka kožiarskej výroby - Mokrá dielňa](https://haszno.com/hu/allasok/kulso/588062) – Liptovský Mikuláš · **62**
+- [Operátor/ka kožiarskej výroby - Mokrá dielňa](https://haszno.com/hu/allasok/kulso/588062) – Liptovský Mikuláš · **64**
 
 ## SNICO, s.r.o. (3)
 
@@ -291,15 +291,15 @@ Haszno Score: **80**/100
 
 ## Stavebniny DEK s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Skladník/skladníčka - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/591949) – Liptovský Mikuláš · **73**
+- [Skladník/skladníčka - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/591949) – Liptovský Mikuláš · **75**
 
 ## T&amp;T Family,s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **68**
+- [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **70**
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
@@ -309,6 +309,6 @@ Haszno Score: **84**/100
 
 ## Zifix Group s. r. o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **58**
+- [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **60**

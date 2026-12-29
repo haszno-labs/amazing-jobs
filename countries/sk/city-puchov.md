@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-21 open jobs · 13 companies · Haszno Score 74/100
+21 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## EKS CONSULT, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **64**
+- [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **66**
 
 ## FAnn-parfumérie, s.r.o. (1)
 
@@ -36,15 +36,15 @@ Haszno Score: **79**/100
 
 ## FUTURUM, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Rádiologický asistent pre pracovisko Magnetickej rezonancie](https://haszno.com/hu/allasok/kulso/595157) – Púchov · **68**
+- [Rádiologický asistent pre pracovisko Magnetickej rezonancie](https://haszno.com/hu/allasok/kulso/595157) – Púchov · **70**
 
 ## GIMA PLUS s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/582263) – Svätoplukova 1015, Púchov · **72**
+- [Účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/582263) – Svätoplukova 1015, Púchov · **74**
 
 ## LAMA SK a. s. (1)
 
@@ -68,9 +68,9 @@ Haszno Score: **76**/100
 
 ## PIMA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **74**
+- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **76**
 
 ## PMB Slovakia, s.r.o. (1)
 

@@ -107,10 +107,10 @@ Haszno Score: **75**/100
 
 ## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **73**
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **73**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **75**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **75**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
@@ -161,9 +161,9 @@ Haszno Score: **64**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **78**
+- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **80**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -202,9 +202,9 @@ Haszno Score: **76**/100
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **71**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **73**
 
 ## intellect (1)
 
@@ -258,9 +258,9 @@ Haszno Score: **78**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **76**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **78**
 
 ## Mohácsi Tankerületi Központ (1)
 

@@ -23,10 +23,10 @@ Haszno Score: **80**/100
 
 ## ATOPS Development Services s. r. o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **58**
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **65**
+- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **60**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **67**
 
 ## AUTO - IMPEX spol. s r.o. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **79**/100
 
 ## BO - DENT s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **74**
+- [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **76**
 
 ## Bombay Express Bratislava, s. r. o. (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **57**/100
 
 ## Bratislavský samosprávny kraj (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **64**
+- [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **66**
 
 ## Brightpick s. r. o. (4)
 
@@ -93,9 +93,9 @@ Haszno Score: **76**/100
 
 ## CAPEXUS SK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Rozpočtár/ka a prípravár/ka stavieb (interiér)](https://haszno.com/hu/allasok/kulso/585532) – Karadžičova 14, Ružinov · **77**
+- [Rozpočtár/ka a prípravár/ka stavieb (interiér)](https://haszno.com/hu/allasok/kulso/585532) – Karadžičova 14, Ružinov · **79**
 
 ## CAVALLO FOOD &amp; WINE, s. r. o. (1)
 
@@ -105,15 +105,15 @@ Haszno Score: **66**/100
 
 ## CED inžinierske staviteľstvo a.s. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Účtovník](https://haszno.com/hu/allasok/kulso/588288) – Galvaniho 15/A, Ružinov · **68**
+- [Účtovník](https://haszno.com/hu/allasok/kulso/588288) – Galvaniho 15/A, Ružinov · **70**
 
 ## CLEVER CONSULTING s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **68**
+- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **70**
 
 ## CONAN, s.r.o. (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **76**/100
 
 ## Copy.sk, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **66**
+- [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **68**
 
 ## CORIS-BRATISLAVA, a.s. (1)
 
@@ -159,15 +159,15 @@ Haszno Score: **69**/100
 
 ## EUROHOTEL a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **65**
+- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **67**
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **60**
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **62**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 
@@ -204,9 +204,9 @@ Haszno Score: **77**/100
 
 ## JUDr. Martina Košťáliková, notárka (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **66**
+- [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **68**
 
 ## Junior Achievement Slovensko (1)
 
@@ -228,16 +228,16 @@ Haszno Score: **76**/100
 
 ## KTM CENTRAL EAST EUROPE s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sales Manager Poland](https://haszno.com/hu/allasok/kulso/592698) – Galvaniho 15/B, Ružinov · **75**
-- [Sales Administration Specialist](https://haszno.com/hu/allasok/kulso/582481) – Galvaniho 15/B, Ružinov · **81**
+- [Sales Manager Poland](https://haszno.com/hu/allasok/kulso/592698) – Galvaniho 15/B, Ružinov · **77**
+- [Sales Administration Specialist](https://haszno.com/hu/allasok/kulso/582481) – Galvaniho 15/B, Ružinov · **83**
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **80**
+- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **82**
 
 ## Letisko M.R.Štefánika - Airport Bratislava, a.s. (BTS) (1)
 
@@ -253,9 +253,9 @@ Haszno Score: **71**/100
 
 ## LMT Group s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **68**
+- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **70**
 
 ## M Concept s. r. o. (1)
 
@@ -271,16 +271,16 @@ Haszno Score: **74**/100
 
 ## Mestský súd Bratislava IV (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **67**
-- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **67**
+- [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **69**
+- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **69**
 
 ## MOVYS, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **70**
+- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **72**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
@@ -290,9 +290,9 @@ Haszno Score: **71**/100
 
 ## Multi Slovakia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Technický manažér/technická manažérka](https://haszno.com/hu/allasok/kulso/582461) – CENTRAL Bratislava, Metodova, Ružinov · **66**
+- [Technický manažér/technická manažérka](https://haszno.com/hu/allasok/kulso/582461) – CENTRAL Bratislava, Metodova, Ružinov · **68**
 
 ## News and Media Holding a.s. (3)
 
@@ -310,10 +310,10 @@ Haszno Score: **57**/100
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Konzultant/ Vizážista (Ž/M) na plný úväzok - NIVY Bratislava](https://haszno.com/hu/allasok/kulso/584500) – Mlynské nivy 19034/5A, Ružinov · **75**
-- [Konzultant/ Vizážista (Ž/M) na plný úväzok - Eurovea Bratislava](https://haszno.com/hu/allasok/kulso/581921) – Pribinova 17191/8, Ružinov · **75**
+- [Konzultant/ Vizážista (Ž/M) na plný úväzok - NIVY Bratislava](https://haszno.com/hu/allasok/kulso/584500) – Mlynské nivy 19034/5A, Ružinov · **77**
+- [Konzultant/ Vizážista (Ž/M) na plný úväzok - Eurovea Bratislava](https://haszno.com/hu/allasok/kulso/581921) – Pribinova 17191/8, Ružinov · **77**
 
 ## Persona Grata HR s.r.o. (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **75**/100
 
 ## SECURITON Servis, spol. s r.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **57**
+- [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **59**
 
 ## SHP SK s.r.o., odštěpný závod (1)
 
@@ -379,9 +379,9 @@ Haszno Score: **68**/100
 
 ## Slavonia CEE (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Office manažér/Office manažérka](https://haszno.com/hu/allasok/kulso/588174) – Trade Center, Mlynské nivy 73, Ružinov · **64**
+- [Office manažér/Office manažérka](https://haszno.com/hu/allasok/kulso/588174) – Trade Center, Mlynské nivy 73, Ružinov · **66**
 
 ## Slovenská inovačná a energetická agentúra (2)
 
@@ -404,9 +404,9 @@ Haszno Score: **66**/100
 
 ## Storge SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pracovník veľkoobchodu a pokladník Storge SK](https://haszno.com/hu/allasok/kulso/609177) – Ružinov · **72**
+- [Pracovník veľkoobchodu a pokladník Storge SK](https://haszno.com/hu/allasok/kulso/609177) – Ružinov · **74**
 
 ## Stredná priemyselná škola dopravná (1)
 
@@ -447,9 +447,9 @@ Haszno Score: **60**/100
 
 ## Univerzitná nemocnica Bratislava (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **65**
+- [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **67**
 
 ## UOUOROSE SK s. r. o. (1)
 
@@ -465,9 +465,9 @@ Haszno Score: **75**/100
 
 ## Úrad verejného zdravotníctva SR (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Hlavný radca/hlavná radkyňa na odbore hygieny výživy, bezpečnosti potravín, obalových materiálov](https://haszno.com/hu/allasok/kulso/584450) – Úrad verejného zdravotníctva SR, Trnavská cesta, Ružinov · **64**
+- [Hlavný radca/hlavná radkyňa na odbore hygieny výživy, bezpečnosti potravín, obalových materiálov](https://haszno.com/hu/allasok/kulso/584450) – Úrad verejného zdravotníctva SR, Trnavská cesta, Ružinov · **66**
 
 ## WELL IN s.r.o. (1)
 
@@ -477,9 +477,9 @@ Haszno Score: **81**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **60**
+- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **62**
 
 ## Wood Service Group, s. r. o. (1)
 

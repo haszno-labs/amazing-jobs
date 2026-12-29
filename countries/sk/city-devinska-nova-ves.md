@@ -1,14 +1,14 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-30 open jobs · 20 companies · Haszno Score 70/100
+30 open jobs · 20 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Across Finance, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pracovník/čka recepcie a baru – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/585155) – Opletalova 110, Devínska Nová Ves · **72**
+- [Pracovník/čka recepcie a baru – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/585155) – Opletalova 110, Devínska Nová Ves · **74**
 
 ## AVE SK odpadové hospodárstvo s.r.o. (2)
 
@@ -25,15 +25,15 @@ Haszno Score: **67**/100
 
 ## Dom sociálnych služieb Senecio,n.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **62**
+- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **64**
 
 ## EAA &amp; recycling s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Vodič VZV a NZV v hale](https://haszno.com/hu/allasok/kulso/594562) – Devínska Nová Ves · **70**
+- [Vodič VZV a NZV v hale](https://haszno.com/hu/allasok/kulso/594562) – Devínska Nová Ves · **72**
 
 ## EUROPERSONAL (2)
 
@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## FragolinoCuisine (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Brigáda čašník-dispečér-šofér univerzálny brigádnik zmeny Piatok, sobota, nedela](https://haszno.com/hu/allasok/kulso/595331) – Opletalova 94, Devínska Nová Ves · **55**
+- [Brigáda čašník-dispečér-šofér univerzálny brigádnik zmeny Piatok, sobota, nedela](https://haszno.com/hu/allasok/kulso/595331) – Opletalova 94, Devínska Nová Ves · **57**
 
 ## FreshBox s.r.o. (1)
 
@@ -63,22 +63,22 @@ Haszno Score: **81**/100
 
 ## GARAY SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Technik kvality - Strojárstvo/ Automobilový priemysel](https://haszno.com/hu/allasok/kulso/582063) – Devínska Nová Ves · **68**
+- [Technik kvality - Strojárstvo/ Automobilový priemysel](https://haszno.com/hu/allasok/kulso/582063) – Devínska Nová Ves · **70**
 
 ## H&amp;O Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **62**
+- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **64**
 
 ## HECHT SK, spol. s r.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Manažér/ka predajne pripravovanej novej predajne záhradnej techniky HECHT - Bratislava; priemerná mesačná mzda na tejto pozícií je 2000€ brutto](https://haszno.com/hu/allasok/kulso/594845) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **58**
-- [Predajný technik/technička záhradnej techniky novej predajne HECHT - Bratislava; priemerná mzda zamestnanca na tejto pozícií je 1800€ brutto](https://haszno.com/hu/allasok/kulso/594844) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **60**
+- [Manažér/ka predajne pripravovanej novej predajne záhradnej techniky HECHT - Bratislava; priemerná mesačná mzda na tejto pozícií je 2000€ brutto](https://haszno.com/hu/allasok/kulso/594845) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **60**
+- [Predajný technik/technička záhradnej techniky novej predajne HECHT - Bratislava; priemerná mzda zamestnanca na tejto pozícií je 1800€ brutto](https://haszno.com/hu/allasok/kulso/594844) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **62**
 
 ## LAMA SK a. s. (1)
 
@@ -123,10 +123,10 @@ Haszno Score: **69**/100
 
 ## Súkromná stredná odborná škola automobilová Duálna akadémia, Jána Jonáša 5, Bratislava (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Školský psychológ](https://haszno.com/hu/allasok/kulso/584426) – Jána Jonáša 5, Devínska Nová Ves · **72**
-- [Učiteľ/ka SŠ - Chémia, Anglický jazyk](https://haszno.com/hu/allasok/kulso/584421) – Jána Jonáša 5, Devínska Nová Ves · **72**
+- [Školský psychológ](https://haszno.com/hu/allasok/kulso/584426) – Jána Jonáša 5, Devínska Nová Ves · **74**
+- [Učiteľ/ka SŠ - Chémia, Anglický jazyk](https://haszno.com/hu/allasok/kulso/584421) – Jána Jonáša 5, Devínska Nová Ves · **74**
 
 ## XXL Servis Slovakia, s. r. o. (1)
 

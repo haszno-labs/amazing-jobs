@@ -34,9 +34,9 @@ Haszno Score: **78**/100
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **71**
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **73**
 
 ## Cnc Partner Kft. (1)
 

@@ -6,9 +6,9 @@
 
 ## Amcor Containers &amp; Closures (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **69**
+- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **71**
 
 ## BILLA s.r.o. (1)
 
@@ -78,15 +78,15 @@ Haszno Score: **83**/100
 
 ## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **70**
+- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **72**
 
 ## SKADENT s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zdravotná sestra / zdravotnícky asistent v zubnej ambulancii](https://haszno.com/hu/allasok/kulso/584478) – Veľký Meder · **72**
+- [Zdravotná sestra / zdravotnícky asistent v zubnej ambulancii](https://haszno.com/hu/allasok/kulso/584478) – Veľký Meder · **74**
 
 ## SUPER ZOO (1)
 
@@ -96,7 +96,7 @@ Haszno Score: **70**/100
 
 ## Webasto Convertibles Slovakia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **79**
-- [Manufacturing Engineer F/M](https://haszno.com/hu/allasok/kulso/579360) – Táborská 66, Veľký Meder · **83**
+- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **81**
+- [Manufacturing Engineer F/M](https://haszno.com/hu/allasok/kulso/579360) – Táborská 66, Veľký Meder · **85**

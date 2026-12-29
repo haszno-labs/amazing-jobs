@@ -19,9 +19,9 @@ Haszno Score: **65**/100
 
 ## Kempinski Hotels (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **62**
+- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **64**
 
 ## VICTUS&amp;T Kft (1)
 

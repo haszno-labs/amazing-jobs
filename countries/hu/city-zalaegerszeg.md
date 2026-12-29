@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-35 open jobs · 19 companies · Haszno Score 77/100
+35 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,9 +66,9 @@ Haszno Score: **76**/100
 
 ## Jobcapital Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **78**
+- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **73**
 
 ## JYSK (1)
 

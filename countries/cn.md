@@ -1,6 +1,6 @@
 # China – Kína
 
-95 open jobs · 54 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+94 open jobs · 53 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## Aghanim (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **80**
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **76**
 
 ## Agilent Technologies (1)
 
@@ -70,9 +70,9 @@ Haszno Score: **75**/100
 
 ## Bausch Health (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **73**
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
 ## BJAK (18)
 
@@ -220,12 +220,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70** · 🆕
-
-## HSBC (1)
-
-Haszno Score: **55**/100
-
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **55**
 
 ## Orange Connex (1)
 

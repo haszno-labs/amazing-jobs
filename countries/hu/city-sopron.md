@@ -40,9 +40,9 @@ Haszno Score: **82**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **71**
+- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **73**
 
 ## Kfc (1)
 

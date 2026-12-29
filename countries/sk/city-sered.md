@@ -12,9 +12,9 @@ Haszno Score: **61**/100
 
 ## BeMi realitná kancelária happy s.r.o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Staň sa súčasťou tímu realitnej kancelárie BeMi ako jej maklér/ka.](https://haszno.com/hu/allasok/kulso/595164) – Sereď, Sereď · **55**
+- [Staň sa súčasťou tímu realitnej kancelárie BeMi ako jej maklér/ka.](https://haszno.com/hu/allasok/kulso/595164) – Sereď, Sereď · **57**
 
 ## BIC Slovakia, s.r.o. (2)
 
@@ -70,15 +70,15 @@ Haszno Score: **81**/100
 
 ## I2M, s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Vodič nákladného vozidla skupiny C](https://haszno.com/hu/allasok/kulso/596107) – Sereď · **55**
+- [Vodič nákladného vozidla skupiny C](https://haszno.com/hu/allasok/kulso/596107) – Sereď · **57**
 
 ## JUDr. Oľga Melišíková PhD., notár (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Hľadáme nového kolegu do kolektívu](https://haszno.com/hu/allasok/kulso/585703) – Cukrovarská 4326/1A, Sereď · **57**
+- [Hľadáme nového kolegu do kolektívu](https://haszno.com/hu/allasok/kulso/585703) – Cukrovarská 4326/1A, Sereď · **59**
 
 ## JYSK s.r.o. (1)
 
@@ -191,10 +191,10 @@ Haszno Score: **76**/100
 
 ## Wangjin Europe s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Finančný manažér/finančná manažérka](https://haszno.com/hu/allasok/kulso/588246) – Sereď · **67**
-- [Manažér kvality/Manažérka kvality](https://haszno.com/hu/allasok/kulso/588245) – Sereď · **67**
+- [Finančný manažér/finančná manažérka](https://haszno.com/hu/allasok/kulso/588246) – Sereď · **69**
+- [Manažér kvality/Manažérka kvality](https://haszno.com/hu/allasok/kulso/588245) – Sereď · **69**
 
 ## ZAPA beton a.s. (1)
 

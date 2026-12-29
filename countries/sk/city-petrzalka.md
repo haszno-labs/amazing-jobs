@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-130 open jobs · 84 companies · Haszno Score 72/100
+130 open jobs · 84 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **69**/100
 
 ## Adviterra s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Daňový poradca/daňová poradkyňa](https://haszno.com/hu/allasok/kulso/595327) – Röntgenova 28, Petržalka · **55**
+- [Daňový poradca/daňová poradkyňa](https://haszno.com/hu/allasok/kulso/595327) – Röntgenova 28, Petržalka · **57**
 
 ## AGEL SK a.s. (2)
 
@@ -25,9 +25,9 @@ Haszno Score: **78**/100
 
 ## AGEM COMPUTERS, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Account Manager (IT distribúcia) / Obchodný zástupca/ Obchodná zástupkyňa – B2B](https://haszno.com/hu/allasok/kulso/587820) – Panónska cesta, Petržalka · **66**
+- [Account Manager (IT distribúcia) / Obchodný zástupca/ Obchodná zástupkyňa – B2B](https://haszno.com/hu/allasok/kulso/587820) – Panónska cesta, Petržalka · **68**
 
 ## ATALIAN SK s. r. o. (2)
 
@@ -38,15 +38,15 @@ Haszno Score: **70**/100
 
 ## ATRON s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **70**
+- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **72**
 
 ## AUTO-KLIMA Bratislava s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Mechanik / Montážny pracovník do autoservisu](https://haszno.com/hu/allasok/kulso/579306) – Petržalka · **72**
+- [Mechanik / Montážny pracovník do autoservisu](https://haszno.com/hu/allasok/kulso/579306) – Petržalka · **74**
 
 ## AUTOPOLIS, a.s. (3)
 
@@ -70,15 +70,15 @@ Haszno Score: **66**/100
 
 ## BARACUDA, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Hľadáme recepčnú do nášho tímu](https://haszno.com/hu/allasok/kulso/588404) – Farského, Petržalka · **77**
+- [Hľadáme recepčnú do nášho tímu](https://haszno.com/hu/allasok/kulso/588404) – Farského, Petržalka · **79**
 
 ## BAVARIA Bratislava s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Predajca/Predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/595069) – Panónska cesta, Petržalka · **57**
+- [Predajca/Predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/595069) – Panónska cesta, Petržalka · **59**
 
 ## Bilingválne gymnázium C. S. LEWISA (1)
 
@@ -106,10 +106,10 @@ Haszno Score: **76**/100
 
 ## Car Route, s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Vodič dodávky do 3,5t - živnosť](https://haszno.com/hu/allasok/kulso/592226) – Kopčianska 92, Petržalka · **63**
-- [Vodič dodávky do 3,5t (BA-W)](https://haszno.com/hu/allasok/kulso/585191) – Kopčianska 92, Petržalka · **67**
+- [Vodič dodávky do 3,5t - živnosť](https://haszno.com/hu/allasok/kulso/592226) – Kopčianska 92, Petržalka · **65**
+- [Vodič dodávky do 3,5t (BA-W)](https://haszno.com/hu/allasok/kulso/585191) – Kopčianska 92, Petržalka · **69**
 
 ## Digital Systems a.s. (1)
 
@@ -132,31 +132,31 @@ Haszno Score: **71**/100
 
 ## Dr. Martin - Zubná klinika (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **55**
+- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **57**
 
 ## DTW, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Servisný/á technik/čka. Záložné zdroje UPS.](https://haszno.com/hu/allasok/kulso/595341) – Gogoľova, Petržalka · **68**
-- [Servisný/á technik/čka. Záložné zdroje a UPS.](https://haszno.com/hu/allasok/kulso/585514) – Gogoľova, Petržalka · **77**
+- [Servisný/á technik/čka. Záložné zdroje UPS.](https://haszno.com/hu/allasok/kulso/595341) – Gogoľova, Petržalka · **70**
+- [Servisný/á technik/čka. Záložné zdroje a UPS.](https://haszno.com/hu/allasok/kulso/585514) – Gogoľova, Petržalka · **79**
 
 ## EHOSS s. r. o. (4)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Менеджер із закупівель / Nákupca pre výrobu (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/593885) – Gogoľova 18, Petržalka · **63**
-- [Програміст 1С\:Підприємство (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587909) – Gogoľova 18, Petržalka · **69**
-- [Комірник виробничого складу / Skladník vo výrobe (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587890) – Gogoľova 18, Petržalka · **67**
-- [Інженер-конструктор промислового обладнання SolidWorks / Konštruktér strojov a zariadení / Mechanical Design Engineer (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587884) – Gogoľova 18, Petržalka · **67**
+- [Менеджер із закупівель / Nákupca pre výrobu (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/593885) – Gogoľova 18, Petržalka · **65**
+- [Програміст 1С\:Підприємство (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587909) – Gogoľova 18, Petržalka · **71**
+- [Комірник виробничого складу / Skladník vo výrobe (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587890) – Gogoľova 18, Petržalka · **69**
+- [Інженер-конструктор промислового обладнання SolidWorks / Konštruktér strojov a zariadení / Mechanical Design Engineer (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587884) – Gogoľova 18, Petržalka · **69**
 
 ## EPC Global Solutions Slovakia, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **73**
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **75**
 
 ## EU Poultry s.r.o. (3)
 
@@ -168,15 +168,15 @@ Haszno Score: **77**/100
 
 ## FYZIOterapia EB s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Fyzioterapeut v súkromnom zariadení](https://haszno.com/hu/allasok/kulso/585851) – Einsteinova, Petržalka · **74**
+- [Fyzioterapeut v súkromnom zariadení](https://haszno.com/hu/allasok/kulso/585851) – Einsteinova, Petržalka · **76**
 
 ## GEPARD FINANCE, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Asistent/-ka a Recepčný/-á](https://haszno.com/hu/allasok/kulso/608959) – Kutlíkova, Petržalka · **80**
+- [Asistent/-ka a Recepčný/-á](https://haszno.com/hu/allasok/kulso/608959) – Kutlíkova, Petržalka · **82**
 
 ## GQsystems, a.s. (1)
 
@@ -186,9 +186,9 @@ Haszno Score: **77**/100
 
 ## GYNEKOLOGIA (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Hľadáme zdravotnú sestru do gynekologickej ambulancie](https://haszno.com/hu/allasok/kulso/587939) – Šustekova 2, Petržalka · **64**
+- [Hľadáme zdravotnú sestru do gynekologickej ambulancie](https://haszno.com/hu/allasok/kulso/587939) – Šustekova 2, Petržalka · **66**
 
 ## Hair Lines s. r. o. (1)
 
@@ -210,10 +210,10 @@ Haszno Score: **75**/100
 
 ## Incheba, a.s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **77**
-- [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **75**
+- [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **79**
+- [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **77**
 
 ## INMODESK s. r. o. (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **78**/100
 
 ## Invest Ness s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **55**
+- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **57**
 
 ## JG INVEST s. r. o. (1)
 
@@ -294,9 +294,9 @@ Haszno Score: **68**/100
 
 ## MASADA s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **66**
+- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **68**
 
 ## Mercedes-Benz Slovakia / Mercedes-Benz Financial Services Slovakia s.r.o. (1)
 
@@ -359,9 +359,9 @@ Haszno Score: **76**/100
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **74**
+- [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **76**
 
 ## Panta Rhei, s.r.o. (1)
 
@@ -371,9 +371,9 @@ Haszno Score: **84**/100
 
 ## Parfumerie Douglas Slovensko, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Konzultant/ Vizážista (Ž/M) na polovičný úväzok - Aupark Bratislava](https://haszno.com/hu/allasok/kulso/587178) – Einsteinova 3541/18, Petržalka · **75**
+- [Konzultant/ Vizážista (Ž/M) na polovičný úväzok - Aupark Bratislava](https://haszno.com/hu/allasok/kulso/587178) – Einsteinova 3541/18, Petržalka · **77**
 
 ## Penta Real Estate, a. s. (1)
 
@@ -383,9 +383,9 @@ Haszno Score: **72**/100
 
 ## ProPrios, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Prevádzkový manažér / Prevádzková manažérka - Súkromná klinika](https://haszno.com/hu/allasok/kulso/585056) – Urpínska 1, Petržalka · **72**
+- [Prevádzkový manažér / Prevádzková manažérka - Súkromná klinika](https://haszno.com/hu/allasok/kulso/585056) – Urpínska 1, Petržalka · **74**
 
 ## REHAU Industries s.r.o. (2)
 
@@ -411,21 +411,21 @@ Haszno Score: **74**/100
 
 ## SF1 CLIPS s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Manažér/ka predajne Victoria´s Secret](https://haszno.com/hu/allasok/kulso/592590) – Aupark, Einsteinova, Petržalka · **68**
+- [Manažér/ka predajne Victoria´s Secret](https://haszno.com/hu/allasok/kulso/592590) – Aupark, Einsteinova, Petržalka · **70**
 
 ## Ski Bekr s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Asistent predaja](https://haszno.com/hu/allasok/kulso/592436) – Kolmá 4, Petržalka · **60**
+- [Asistent predaja](https://haszno.com/hu/allasok/kulso/592436) – Kolmá 4, Petržalka · **62**
 
 ## SLF EAST EUROPE SINGLE MEMBER S.A. FOR TRADE OF COSMETICS PRODUCTS (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Store manager - KIKO MILANO](https://haszno.com/hu/allasok/kulso/588019) – Einsteinova 3541/18, Petržalka · **64**
+- [Store manager - KIKO MILANO](https://haszno.com/hu/allasok/kulso/588019) – Einsteinova 3541/18, Petržalka · **66**
 
 ## Slovakia Auto, s.r.o. (1)
 
@@ -435,9 +435,9 @@ Haszno Score: **74**/100
 
 ## Smart Dental Clinic s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/590249) – Údernícka 7, Petržalka · **77**
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/590249) – Údernícka 7, Petržalka · **79**
 
 ## SPIRIT s.r.o. (1)
 
@@ -460,15 +460,15 @@ Haszno Score: **75**/100
 
 ## SPŠE Hálova 16 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **62**
+- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **64**
 
 ## Stonadent spol. s r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Zubný asistent/ka ; Zdravotná sestra ; Praktická sestra-asistent](https://haszno.com/hu/allasok/kulso/591699) – Rovniankova 14, Petržalka · **66**
+- [Zubný asistent/ka ; Zdravotná sestra ; Praktická sestra-asistent](https://haszno.com/hu/allasok/kulso/591699) – Rovniankova 14, Petržalka · **68**
 
 ## Stredná odborná škola (1)
 
@@ -478,10 +478,10 @@ Haszno Score: **66**/100
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Hľadáme kreatívneho učiteľa/učiteľku do súkromnej materskej školy v Petržalke](https://haszno.com/hu/allasok/kulso/582078) – Vyšehradská 12, Petržalka · **69**
-- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **69**
+- [Hľadáme kreatívneho učiteľa/učiteľku do súkromnej materskej školy v Petržalke](https://haszno.com/hu/allasok/kulso/582078) – Vyšehradská 12, Petržalka · **71**
+- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **71**
 
 ## Súkromná základná škola FELIX (1)
 
@@ -491,9 +491,9 @@ Haszno Score: **66**/100
 
 ## TREVA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hlavná účtovníčka / hlavný účtovník](https://haszno.com/hu/allasok/kulso/581928) – Betliarska 11, Petržalka · **74**
+- [Hlavná účtovníčka / hlavný účtovník](https://haszno.com/hu/allasok/kulso/581928) – Betliarska 11, Petržalka · **76**
 
 ## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
 
@@ -550,6 +550,6 @@ Haszno Score: **62**/100
 
 ## Zemegula, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme kuchárov/kuchárky - UFO watch.taste.groove.](https://haszno.com/hu/allasok/kulso/579416) – UFO watch.taste.groove., Most SNP, Petržalka · **74**
+- [Hľadáme kuchárov/kuchárky - UFO watch.taste.groove.](https://haszno.com/hu/allasok/kulso/579416) – UFO watch.taste.groove., Most SNP, Petržalka · **76**

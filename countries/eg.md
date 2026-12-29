@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-23 open jobs · 19 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,10 +56,10 @@ Haszno Score: **68**/100
 
 ## Docusign (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Egypt · **66**
-- [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Egypt · **66**
+- [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Egypt · **68**
+- [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Egypt · **68**
 
 ## FullStack (1)
 
@@ -117,10 +117,10 @@ Haszno Score: **65**/100
 
 ## TP (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **78**
-- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **76**
+- [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **80**
+- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **78**
 
 ## webook.com (1)
 

@@ -10,9 +10,9 @@
 
 ## Crystalia Glass (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **70**
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **68**
 
 ## JobRack (1)
 

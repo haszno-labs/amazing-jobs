@@ -6,15 +6,15 @@
 
 ## Alza.sk s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Procesný logistik](https://haszno.com/hu/allasok/kulso/587910) – Bernolákovo · **63**
+- [Procesný logistik](https://haszno.com/hu/allasok/kulso/587910) – Bernolákovo · **65**
 
 ## Anders s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Predajca do vzorkovne a obsluha zákazníkov](https://haszno.com/hu/allasok/kulso/582392) – Horný dvor, Bernolákovo · **66**
+- [Predajca do vzorkovne a obsluha zákazníkov](https://haszno.com/hu/allasok/kulso/582392) – Horný dvor, Bernolákovo · **68**
 
 ## BILLA s.r.o. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **79**/100
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **72**
+- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **74**
 
 ## Geis SK s.r.o. (1)
 
@@ -42,16 +42,16 @@ Haszno Score: **82**/100
 
 ## HERZ, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **64**
+- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **66**
 
 ## OBEC Bernolákovo (2)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Učiteľ/učiteľka materskej školy](https://haszno.com/hu/allasok/kulso/595328) – Bernolákovo · **56**
-- [Školník / školníčka – Materská škola Komenského](https://haszno.com/hu/allasok/kulso/592779) – Komenského 1, Bernolákovo · **59**
+- [Učiteľ/učiteľka materskej školy](https://haszno.com/hu/allasok/kulso/595328) – Bernolákovo · **58**
+- [Školník / školníčka – Materská škola Komenského](https://haszno.com/hu/allasok/kulso/592779) – Komenského 1, Bernolákovo · **61**
 
 ## Polnovakia Agrar, s.r.o. (2)
 
@@ -81,6 +81,6 @@ Haszno Score: **77**/100
 
 ## VitaPlanet, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **72**
+- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **74**

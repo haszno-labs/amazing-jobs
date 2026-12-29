@@ -12,9 +12,9 @@ Haszno Score: **75**/100
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **76**
+- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **78**
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
@@ -120,7 +120,7 @@ Haszno Score: **85**/100
 
 ## Vertes Ker Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Tatabánya · **78**
-- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **78**
+- [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Tatabánya · **76**
+- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **76**

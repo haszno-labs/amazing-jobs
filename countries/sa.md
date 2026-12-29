@@ -29,9 +29,9 @@ Haszno Score: **70**/100
 
 ## DataRobot (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **73**
+- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **75**
 
 ## HCLTech (1)
 

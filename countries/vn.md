@@ -10,9 +10,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **80**
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **76**
 
 ## Binance (1)
 

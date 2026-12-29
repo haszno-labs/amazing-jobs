@@ -18,9 +18,9 @@ Haszno Score: **79**/100
 
 ## JKM ŽERIAVY s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Elektrikár/ka - elektromontér/ka – žeriavy a zdvíhacie zariadenia](https://haszno.com/hu/allasok/kulso/581993) – Brezno · **74**
+- [Elektrikár/ka - elektromontér/ka – žeriavy a zdvíhacie zariadenia](https://haszno.com/hu/allasok/kulso/581993) – Brezno · **76**
 
 ## Lummini Expedition s. r. o. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **70**/100
 
 ## Mesto Brezno (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **64**
+- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **66**
 
 ## PLANEO (1)
 

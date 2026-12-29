@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
 - [HR Support Specialist with German and English](https://haszno.com/hu/allasok/kulso/774109) – PPG INDUSTRIES CZECH REPUBLIC, s.r.o. – Holandská 879, Brno-střed-Štýřice, Czechia · **79** · 🆕
@@ -14,8 +14,6 @@
 - [Operátor/ka výroby Kopřivnice](https://haszno.com/hu/allasok/kulso/771886) – HOFMANN WIZARD s.r.o. – Kopřivnice · **84** · 🆕
 - [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/771885) – HOFMANN WIZARD s.r.o. – Znojmo, Okres Znojmo · **86** · 🆕
 - [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **86** · 🆕
-- [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Futuro Invest – Praha · **59** · 🆕
-- [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Dotykačka ČR s.r.o. – Praha · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -563,9 +561,9 @@ Haszno Score: **64**/100
 
 ## ADMASYS CZ s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **75**
+- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **77**
 
 ## ADOCAR s.r.o. (1)
 
@@ -1548,9 +1546,9 @@ Haszno Score: **56**/100
 
 ## Antal International s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Production manager / FMCG – Brno](https://haszno.com/hu/allasok/kulso/581898) – Brno · **72**
+- [Production manager / FMCG – Brno](https://haszno.com/hu/allasok/kulso/581898) – Brno · **74**
 
 ## ANTALON s.r.o. (1)
 
@@ -3687,9 +3685,9 @@ Haszno Score: **70**/100
 
 ## CDN77 (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **67**
+- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **69**
 
 ## CDS holding s.r.o. (1)
 
@@ -3790,10 +3788,10 @@ Haszno Score: **63**/100
 
 ## CentralWork Slovakia, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Nový rok, nová práca! Pridaj sa k nám do skladu s oblečením v Prahe, mzda až 40.000Kč (Skladník/vodič VZV)](https://haszno.com/hu/allasok/kulso/639176) – Praha · **80**
-- [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **71**
+- [Nový rok, nová práca! Pridaj sa k nám do skladu s oblečením v Prahe, mzda až 40.000Kč (Skladník/vodič VZV)](https://haszno.com/hu/allasok/kulso/639176) – Praha · **82**
+- [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **73**
 
 ## CENTROM z. s. (2)
 
@@ -6333,7 +6331,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Praha · **77** · 🆕
+- [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Praha · **77**
 
 ## DP Polívka s.r.o. (1)
 
@@ -6962,9 +6960,9 @@ Haszno Score: **66**/100
 
 ## Electrolux Professional Czech Republic s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Sales Manager, Laundry solutions](https://haszno.com/hu/allasok/kulso/581751) – Budějovická 779, Prague 4-Michle, Czechia · **76**
+- [Sales Manager, Laundry solutions](https://haszno.com/hu/allasok/kulso/581751) – Budějovická 779, Prague 4-Michle, Czechia · **78**
 
 ## ELEKTRIUM CZECH s.r.o. (1)
 
@@ -7321,9 +7319,9 @@ Haszno Score: **73**/100
 
 ## Epico International .s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Praha · **82**
+- [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Praha · **80**
 - [Production &amp; Sourcing Specialist - Apple Accessories](https://haszno.com/hu/allasok/kulso/545230) – Praha · **68**
 
 ## Epifany s.r.o. (2)
@@ -7687,9 +7685,9 @@ Haszno Score: **56**/100
 
 ## Expandeo.com (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **67**
+- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **69**
 
 ## EXPERTDOCK s.r.o. (1)
 
@@ -8633,7 +8631,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **59**/100
 
-- [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Praha · **59** · 🆕
+- [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Praha · **59**
 
 ## G-HELP z.ú. (1)
 
@@ -9225,9 +9223,9 @@ Haszno Score: **64**/100
 
 ## Grand Hotel Kempinski High Tatras (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/614963) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **72**
+- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/614963) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74**
 
 ## Grand Hotel Marienbad Betriebs s.r.o. (1)
 
@@ -10638,3 +10636,18 @@ Haszno Score: **66**/100
 Haszno Score: **60**/100
 
 - [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
+
+## IDEAL UK, družstvo (4)
+
+Haszno Score: **50**/100
+
+- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
+- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
+
+## IDIGO s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**

@@ -1,6 +1,6 @@
 # Rimavská Sobota · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 72/100
+34 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,10 +36,10 @@ Haszno Score: **79**/100
 
 ## GOLD CHOICE s.r.o (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Zástupca manažêra/manažérky](https://haszno.com/hu/allasok/kulso/584484) – Bélu Bartóka 1038, Rimavská Sobota · **77**
-- [Asistent predaja / pokladnička](https://haszno.com/hu/allasok/kulso/582297) – Bélu Bartóka 1038, Rimavská Sobota · **77**
+- [Zástupca manažêra/manažérky](https://haszno.com/hu/allasok/kulso/584484) – Bélu Bartóka 1038, Rimavská Sobota · **79**
+- [Asistent predaja / pokladnička](https://haszno.com/hu/allasok/kulso/582297) – Bélu Bartóka 1038, Rimavská Sobota · **79**
 
 ## Goldrein Plus s.r.o. (1)
 
@@ -62,9 +62,9 @@ Haszno Score: **84**/100
 
 ## MIMESIS NÁBYTOK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **77**
+- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **79**
 
 ## Modivo Slovakia, s. r. o. (2)
 
@@ -87,14 +87,14 @@ Haszno Score: **76**/100
 
 ## reflexGroup Rimavská Sobota k. s. (6)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Operátor/operátorka zvarovne](https://haszno.com/hu/allasok/kulso/596021) – Rimavská Sobota · **62**
-- [Operátor/operátorka predprípravy](https://haszno.com/hu/allasok/kulso/596012) – Rimavská Sobota · **62**
-- [Koordinátor/koordinátorka údržby](https://haszno.com/hu/allasok/kulso/595045) – Rimavská Sobota · **62**
-- [Špecialista/špecialistka internej logistiky](https://haszno.com/hu/allasok/kulso/588105) – Rimavská Sobota · **71**
-- [Mechanik/mechanička strojov a zariadení](https://haszno.com/hu/allasok/kulso/588104) – Rimavská Sobota · **71**
-- [Elektrikár/elektrikárka do tímu – moderné technológie a priateľské pracovné prostredie čakajú na vás](https://haszno.com/hu/allasok/kulso/588101) – Rimavská Sobota · **71**
+- [Operátor/operátorka zvarovne](https://haszno.com/hu/allasok/kulso/596021) – Rimavská Sobota · **64**
+- [Operátor/operátorka predprípravy](https://haszno.com/hu/allasok/kulso/596012) – Rimavská Sobota · **64**
+- [Koordinátor/koordinátorka údržby](https://haszno.com/hu/allasok/kulso/595045) – Rimavská Sobota · **64**
+- [Špecialista/špecialistka internej logistiky](https://haszno.com/hu/allasok/kulso/588105) – Rimavská Sobota · **73**
+- [Mechanik/mechanička strojov a zariadení](https://haszno.com/hu/allasok/kulso/588104) – Rimavská Sobota · **73**
+- [Elektrikár/elektrikárka do tímu – moderné technológie a priateľské pracovné prostredie čakajú na vás](https://haszno.com/hu/allasok/kulso/588101) – Rimavská Sobota · **73**
 
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (1)
 
@@ -136,9 +136,9 @@ Haszno Score: **82**/100
 
 ## TOPPRES D.A., spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Predavač/ka v trafike Rimavská Sobota](https://haszno.com/hu/allasok/kulso/588400) – Rimavská Sobota · **64**
+- [Predavač/ka v trafike Rimavská Sobota](https://haszno.com/hu/allasok/kulso/588400) – Rimavská Sobota · **66**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

@@ -19,9 +19,9 @@ Haszno Score: **77**/100
 
 ## BUILDING ROOFS s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **62**
+- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **64**
 
 ## Hengstler, s.r.o. (4)
 

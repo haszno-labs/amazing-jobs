@@ -26,15 +26,15 @@ Haszno Score: **80**/100
 
 ## GASTRO INTERNATIONAL, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **72**
+- [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **74**
 
 ## Grand Hotel Kempinski High Tatras (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Štrbské Pleso, Vysoké Tatry · **72**
+- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Štrbské Pleso, Vysoké Tatry · **74**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 
@@ -51,15 +51,15 @@ Haszno Score: **72**/100
 
 ## KONTAKT M, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Barman/barmanka - čašník/čašníčka](https://haszno.com/hu/allasok/kulso/594808) – Stará Lesná, Vysoké Tatry · **63**
+- [Barman/barmanka - čašník/čašníčka](https://haszno.com/hu/allasok/kulso/594808) – Stará Lesná, Vysoké Tatry · **65**
 
 ## LONIK, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Čašník/Čašníčka do reštaurácie Furkotka](https://haszno.com/hu/allasok/kulso/582505) – Furkotka, Štrbské Plesa, Vysoké Tatry · **72**
+- [Čašník/Čašníčka do reštaurácie Furkotka](https://haszno.com/hu/allasok/kulso/582505) – Furkotka, Štrbské Plesa, Vysoké Tatry · **74**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
@@ -69,9 +69,9 @@ Haszno Score: **81**/100
 
 ## PK Trading, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Nová prevádzka hľadá nový personál. Hľadá sa Čašník/ čašníčka - aj brigádne](https://haszno.com/hu/allasok/kulso/588110) – Szentiványho, Štrbské Pleso, Vysoké Tatry · **64**
+- [Nová prevádzka hľadá nový personál. Hľadá sa Čašník/ čašníčka - aj brigádne](https://haszno.com/hu/allasok/kulso/588110) – Szentiványho, Štrbské Pleso, Vysoké Tatry · **66**
 
 ## Sanatórium Dr.Guhra n.o. Tatranská Polianka (2)
 
@@ -106,10 +106,10 @@ Haszno Score: **78**/100
 
 ## VPS Vysoké Tatry, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76**
-- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **76**
+- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **78**
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
 
 ## ZAR, a.s. (1)
 
@@ -119,6 +119,6 @@ Haszno Score: **77**/100
 
 ## Zora Family s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Chyžná](https://haszno.com/hu/allasok/kulso/582302) – Tatranská Lomnica, Vysoké Tatry · **64**
+- [Chyžná](https://haszno.com/hu/allasok/kulso/582302) – Tatranská Lomnica, Vysoké Tatry · **66**

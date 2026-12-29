@@ -183,9 +183,9 @@ Haszno Score: **70**/100
 
 ## Cogstate (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **76**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
 
 ## Czinkóczky Implant Központ (1)
 
@@ -269,9 +269,9 @@ Haszno Score: **72**/100
 
 ## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Budapest · **78**
+- [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Budapest · **76**
 
 ## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
 
@@ -281,10 +281,10 @@ Haszno Score: **76**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **81**
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **83**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
 
 ## Goodwill Pharma Nyrt. (1)
 
@@ -409,10 +409,10 @@ Haszno Score: **82**/100
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **88**
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Budapest · **88**
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Budapest · **88**
-- [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Budapest · **88**
-- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **88**
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **88**
+- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Budapest · **86**
+- [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Budapest · **86**
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **86**
+- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **86**
 - [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **81**
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **81**
 - [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Gödöllő · **86**

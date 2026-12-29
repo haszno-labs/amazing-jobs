@@ -1,14 +1,14 @@
 # Prievidza · Slovakia – Szlovákia
 
-58 open jobs · 48 companies · Haszno Score 73/100
+58 open jobs · 48 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## A.A.Service, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Prijímací technik/technička autoservisu pre poistné udalosti](https://haszno.com/hu/allasok/kulso/585828) – Prievidza · **66**
+- [Prijímací technik/technička autoservisu pre poistné udalosti](https://haszno.com/hu/allasok/kulso/585828) – Prievidza · **68**
 
 ## BENU / PHOENIX (1)
 
@@ -91,9 +91,9 @@ Haszno Score: **82**/100
 
 ## Gymnázium V. B. Nedožerského (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **59**
+- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **61**
 
 ## HAPPE s.r.o. (1)
 
@@ -103,16 +103,16 @@ Haszno Score: **80**/100
 
 ## HILKA Point, a. s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **69**
-- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **74**
+- [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **71**
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76**
 
 ## HRman s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **71**
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **73**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **68**/100
 
 ## JRJ Company, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **64**
+- [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **66**
 
 ## Kaufland Slovenská republika v.o.s. (3)
 
@@ -142,9 +142,9 @@ Haszno Score: **76**/100
 
 ## KOVOK PRIEVIDZA, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Technológ zvárania / líder zváračskej výroby](https://haszno.com/hu/allasok/kulso/582415) – Cesta poľnohospodárov, Priemyselný obvod, Prievidza · **72**
+- [Technológ zvárania / líder zváračskej výroby](https://haszno.com/hu/allasok/kulso/582415) – Cesta poľnohospodárov, Priemyselný obvod, Prievidza · **74**
 
 ## LIND MOBLER SLOVAKIA, s.r.o. (1)
 
@@ -209,9 +209,9 @@ Haszno Score: **70**/100
 
 ## PIPE CONTROL s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **74**
+- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **76**
 
 ## PLANEO (3)
 
@@ -229,15 +229,15 @@ Haszno Score: **71**/100
 
 ## REMAX Techreality (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Realitný maklér/ka REMAX v Prievidzi – získaj pre seba hodnotné zaškolenie, podporu skúseného tímu a zázemie úspešnej kancelárie](https://haszno.com/hu/allasok/kulso/595102) – Prievidza, Gustáva Švéniho, Prievidza · **57**
+- [Realitný maklér/ka REMAX v Prievidzi – získaj pre seba hodnotné zaškolenie, podporu skúseného tímu a zázemie úspešnej kancelárie](https://haszno.com/hu/allasok/kulso/595102) – Prievidza, Gustáva Švéniho, Prievidza · **59**
 
 ## SASI group, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **62**
+- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **64**
 
 ## Scheuch s.r.o. (3)
 
@@ -261,9 +261,9 @@ Haszno Score: **71**/100
 
 ## URBIS - predaj a servis, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Predavač/ka lesnej a záhradnej techniky značiek Husqvarna, STIHL a HONDA](https://haszno.com/hu/allasok/kulso/591016) – Šumperská 50, Prievidza · **60**
+- [Predavač/ka lesnej a záhradnej techniky značiek Husqvarna, STIHL a HONDA](https://haszno.com/hu/allasok/kulso/591016) – Šumperská 50, Prievidza · **62**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
@@ -279,9 +279,9 @@ Haszno Score: **77**/100
 
 ## Work care agency s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Obsadzujeme pozíciu Operátor výroby v Prievidzi](https://haszno.com/hu/allasok/kulso/588008) – Prievidza · **74**
+- [Obsadzujeme pozíciu Operátor výroby v Prievidzi](https://haszno.com/hu/allasok/kulso/588008) – Prievidza · **76**
 
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 
@@ -297,7 +297,7 @@ Haszno Score: **74**/100
 
 ## ZDRAVÝ ŽIVOT, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **77**
-- [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **75**
+- [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **79**
+- [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **77**

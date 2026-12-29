@@ -44,9 +44,9 @@ Haszno Score: **73**/100
 
 ## DECA (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **63**
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
 
 ## Game5Mobile (1)
 
@@ -92,10 +92,10 @@ Haszno Score: **70**/100
 
 ## Shippit (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **68**
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **66**
 
 ## Tether Operations Limited (1)
 
@@ -105,9 +105,9 @@ Haszno Score: **83**/100
 
 ## Travelodge Hotels - Asia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **63**
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
 
 ## Wego Pte Ltd (1)
 

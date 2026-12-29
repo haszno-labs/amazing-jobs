@@ -32,9 +32,9 @@ Haszno Score: **75**/100
 
 ## Apex Tool Group Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **73**
+- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **70**
 
 ## Auto Palace Delpest Kft. (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **78**/100
 
 ## Bio-Rad Laboratories (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **69**
+- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **71**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **71**/100
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Budapest · **88**
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Budapest · **83**
 
 ## Doktor Domus Kft. (1)
 
@@ -152,10 +152,10 @@ Haszno Score: **73**/100
 
 ## Dreher Sorgyarak Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **73**
-- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **78**
+- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **76**
 
 ## E Hungary Zrt. (2)
 
@@ -172,9 +172,9 @@ Haszno Score: **81**/100
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **76**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
 
 ## Eaton (1)
 
@@ -222,9 +222,9 @@ Haszno Score: **62**/100
 
 ## Fressnapf Deutschland (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Service Agent - Back office (German-speaking)](https://haszno.com/hu/allasok/kulso/624264) – Budapest · **73**
+- [Customer Service Agent - Back office (German-speaking)](https://haszno.com/hu/allasok/kulso/624264) – Budapest · **75**
 
 ## Frissbeton Kft. (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **75**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Debrecen · **78**
+- [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Debrecen · **80**
 
 ## Gepdepo Hu Kft. (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **65**/100
 
 ## Grafton (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **70**
+- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **72**
 
 ## Griffsoft Zrt. (1)
 
@@ -388,9 +388,9 @@ Haszno Score: **75**/100
 
 ## Merck Life Science Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [IT Service Desk Agent with German](https://haszno.com/hu/allasok/kulso/601501) – Hungary · **63**
+- [IT Service Desk Agent with German](https://haszno.com/hu/allasok/kulso/601501) – Hungary · **65**
 
 ## Mind-Diák Iskolaszövetkezet (10)
 
@@ -421,9 +421,9 @@ Haszno Score: **83**/100
 
 ## Msk Hungary Bt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [IT helpdesk munkatárs](https://haszno.com/hu/allasok/kulso/589086) – Nyirbator · **71**
+- [IT helpdesk munkatárs](https://haszno.com/hu/allasok/kulso/589086) – Nyirbator · **73**
 
 ## MSX International (1)
 
@@ -477,9 +477,9 @@ Haszno Score: **78**/100
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **70**
+- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **65**
 
 ## No Limit Logistics Kft. (1)
 

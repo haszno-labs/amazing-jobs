@@ -25,9 +25,9 @@ Haszno Score: **80**/100
 
 ## Bytový podnik Myjava spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **62**
+- [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **64**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -57,10 +57,10 @@ Haszno Score: **79**/100
 
 ## Nemocnica s poliklinikou Myjava, príspevková organizácia (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Lekár/Lekárka na pracovisko Rádiológie](https://haszno.com/hu/allasok/kulso/594621) – Staromyjavská 59, Myjava · **65**
-- [Lekár/Lekárka na pracovisko Fyziatrie, balneológie a liečebnej rehabilitácie](https://haszno.com/hu/allasok/kulso/594601) – Staromyjavská 59, Myjava · **65**
+- [Lekár/Lekárka na pracovisko Rádiológie](https://haszno.com/hu/allasok/kulso/594621) – Staromyjavská 59, Myjava · **67**
+- [Lekár/Lekárka na pracovisko Fyziatrie, balneológie a liečebnej rehabilitácie](https://haszno.com/hu/allasok/kulso/594601) – Staromyjavská 59, Myjava · **67**
 
 ## Reutter SK s.r.o. (4)
 
@@ -73,28 +73,28 @@ Haszno Score: **82**/100
 
 ## SAMTEK, s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/594812) – Dolná 1256, Myjava · **68**
-- [Odborný predajca/predajkyňa – voda, kúrenie, plyn, sanita (Myjava)](https://haszno.com/hu/allasok/kulso/594554) – M. Marečka 1670/123, Myjava · **73**
+- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/594812) – Dolná 1256, Myjava · **70**
+- [Odborný predajca/predajkyňa – voda, kúrenie, plyn, sanita (Myjava)](https://haszno.com/hu/allasok/kulso/594554) – M. Marečka 1670/123, Myjava · **75**
 
 ## SEISA Europe, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Operátor/Operátorka výroby stentov (jednozmenná prevádzka)](https://haszno.com/hu/allasok/kulso/595078) – Priemyselná 4, Myjava · **65**
+- [Operátor/Operátorka výroby stentov (jednozmenná prevádzka)](https://haszno.com/hu/allasok/kulso/595078) – Priemyselná 4, Myjava · **67**
 
 ## SMARTSHOP 4ka (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **63**
+- [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **65**
 
 ## SUBTIL Slovakia, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Zoraďovač/ka ručného tvarovania pružín](https://haszno.com/hu/allasok/kulso/595151) – Priemyselná 2, Myjava · **63**
+- [Zoraďovač/ka ručného tvarovania pružín](https://haszno.com/hu/allasok/kulso/595151) – Priemyselná 2, Myjava · **65**
 
 ## SYNERGIE (1)
 

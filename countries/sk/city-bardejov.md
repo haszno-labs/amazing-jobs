@@ -12,9 +12,9 @@ Haszno Score: **81**/100
 
 ## Arbeit Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **64**
+- [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **66**
 
 ## BILLA s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **76**/100
 
 ## Fond Židovského Dedičstva v Bardejove n.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **66**
+- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **68**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
@@ -63,9 +63,9 @@ Haszno Score: **61**/100
 
 ## HUDOS s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Účtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/582108) – Bardejov · **72**
+- [Účtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/582108) – Bardejov · **74**
 
 ## Lepšia Práca (1)
 
@@ -93,9 +93,9 @@ Haszno Score: **84**/100
 
 ## Pho Company, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Čašník/čka, Barman/ ka do ázijskej reštaurácie](https://haszno.com/hu/allasok/kulso/588361) – Štefánikova, Bardejov · **62**
+- [Čašník/čka, Barman/ ka do ázijskej reštaurácie](https://haszno.com/hu/allasok/kulso/588361) – Štefánikova, Bardejov · **64**
 
 ## Prima banka Slovensko, a.s. (1)
 
@@ -111,15 +111,15 @@ Haszno Score: **72**/100
 
 ## RC SLOVAK BAU s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **64**
+- [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **66**
 
 ## Richard Matušovský (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Hľadáme spoľahlivého pracovníka do skladu s nástupom ihneď](https://haszno.com/hu/allasok/kulso/594877) – Bardejov · **55**
+- [Hľadáme spoľahlivého pracovníka do skladu s nástupom ihneď](https://haszno.com/hu/allasok/kulso/594877) – Bardejov · **57**
 
 ## RIKOMA s. r. o. (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **69**/100
 
 ## Smile Care, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/582057) – Tačevská 43, Bardejov · **62**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/582057) – Tačevská 43, Bardejov · **64**
 
 ## SUPER ZOO (1)
 

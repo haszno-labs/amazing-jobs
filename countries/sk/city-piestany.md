@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-100 open jobs · 44 companies · Haszno Score 72/100
+100 open jobs · 44 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,32 +60,32 @@ Haszno Score: **79**/100
 
 ## DIPLOMAT DENTAL s.r.o. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Elektrotechnický inžinier/ inžinierka pre oblasť kvality](https://haszno.com/hu/allasok/kulso/596030) – Piešťany · **70**
-- [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **70**
-- [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **68**
-- [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **73**
-- [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **75**
-- [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **77**
+- [Elektrotechnický inžinier/ inžinierka pre oblasť kvality](https://haszno.com/hu/allasok/kulso/596030) – Piešťany · **72**
+- [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **72**
+- [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **70**
+- [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **75**
+- [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **77**
+- [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **79**
 
 ## Dr. Martin - Zubná klinika (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **74**
+- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **76**
 
 ## ECOKLIMA s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Projektový manažér / manažérka pre HVAC](https://haszno.com/hu/allasok/kulso/585495) – Žilinská cesta 126, Piešťany · **74**
+- [Projektový manažér / manažérka pre HVAC](https://haszno.com/hu/allasok/kulso/585495) – Žilinská cesta 126, Piešťany · **76**
 
 ## ELSYS,s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Obchodno-technický zástupca](https://haszno.com/hu/allasok/kulso/594263) – Dopravná 19, Piešťany · **70**
+- [Obchodno-technický zástupca](https://haszno.com/hu/allasok/kulso/594263) – Dopravná 19, Piešťany · **72**
 
 ## EMPIRIA Maráček s. r. o. (1)
 
@@ -95,21 +95,21 @@ Haszno Score: **74**/100
 
 ## goat s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Referentka / Referent predaja zájazdov - invia Piešťany - 1/2 úväzok](https://haszno.com/hu/allasok/kulso/584523) – Piešťany · **74**
+- [Referentka / Referent predaja zájazdov - invia Piešťany - 1/2 úväzok](https://haszno.com/hu/allasok/kulso/584523) – Piešťany · **76**
 
 ## GPV Slovakia (Nova) s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Vývojový test inžinier](https://haszno.com/hu/allasok/kulso/587807) – Vrbovská cesta 8080, Piešťany · **65**
+- [Vývojový test inžinier](https://haszno.com/hu/allasok/kulso/587807) – Vrbovská cesta 8080, Piešťany · **67**
 
 ## Handy SA, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Zdravotná sestra / Praktická sestra](https://haszno.com/hu/allasok/kulso/582013) – Rekreačná 2, Piešťany · **74**
+- [Zdravotná sestra / Praktická sestra](https://haszno.com/hu/allasok/kulso/582013) – Rekreačná 2, Piešťany · **76**
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
@@ -176,24 +176,24 @@ Haszno Score: **69**/100
 
 ## Národný ústav reumatických chorôb (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lekár/Lekárka FBLR a Lekár/Lekárka Reumatológ](https://haszno.com/hu/allasok/kulso/587870) – Piešťany · **66**
+- [Lekár/Lekárka FBLR a Lekár/Lekárka Reumatológ](https://haszno.com/hu/allasok/kulso/587870) – Piešťany · **68**
 
 ## Nemocnica Alexandra Wintera (10)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lekár/ Lekárka - pneumológ (pľúcna ambulancia)](https://haszno.com/hu/allasok/kulso/585383) – Piešťany · **69**
-- [Lekár/ Lekárka - neurológ](https://haszno.com/hu/allasok/kulso/585382) – Piešťany · **69**
-- [Lekár/ Lekárka - pediater a Lekár/ Lekárka - neonatológ](https://haszno.com/hu/allasok/kulso/585381) – Winterova 66, Piešťany · **69**
-- [Pôrodná asistentka/ pôrodný asistent](https://haszno.com/hu/allasok/kulso/585380) – Piešťany · **71**
-- [Sestra m/ž](https://haszno.com/hu/allasok/kulso/585379) – Piešťany · **69**
-- [Praktická sestra (zdravotnícky asistent/ asistentka)](https://haszno.com/hu/allasok/kulso/585378) – Winterova 66, Piešťany · **69**
-- [Lekár/ Lekárka - psychiater](https://haszno.com/hu/allasok/kulso/585366) – Piešťany · **69**
-- [Sanitár/ Sanitárka/ pomocný pracovník/ pracovníčka v zdravotníctve](https://haszno.com/hu/allasok/kulso/585321) – Winterova 66, Piešťany · **67**
-- [Lekár/ Lekárka - chirurg so špecializáciou](https://haszno.com/hu/allasok/kulso/582543) – Piešťany · **69**
-- [Lekár/ Lekárka - chirurg bez špecializácie](https://haszno.com/hu/allasok/kulso/582542) – Piešťany · **69**
+- [Lekár/ Lekárka - pneumológ (pľúcna ambulancia)](https://haszno.com/hu/allasok/kulso/585383) – Piešťany · **71**
+- [Lekár/ Lekárka - neurológ](https://haszno.com/hu/allasok/kulso/585382) – Piešťany · **71**
+- [Lekár/ Lekárka - pediater a Lekár/ Lekárka - neonatológ](https://haszno.com/hu/allasok/kulso/585381) – Winterova 66, Piešťany · **71**
+- [Pôrodná asistentka/ pôrodný asistent](https://haszno.com/hu/allasok/kulso/585380) – Piešťany · **73**
+- [Sestra m/ž](https://haszno.com/hu/allasok/kulso/585379) – Piešťany · **71**
+- [Praktická sestra (zdravotnícky asistent/ asistentka)](https://haszno.com/hu/allasok/kulso/585378) – Winterova 66, Piešťany · **71**
+- [Lekár/ Lekárka - psychiater](https://haszno.com/hu/allasok/kulso/585366) – Piešťany · **71**
+- [Sanitár/ Sanitárka/ pomocný pracovník/ pracovníčka v zdravotníctve](https://haszno.com/hu/allasok/kulso/585321) – Winterova 66, Piešťany · **69**
+- [Lekár/ Lekárka - chirurg so špecializáciou](https://haszno.com/hu/allasok/kulso/582543) – Piešťany · **71**
+- [Lekár/ Lekárka - chirurg bez špecializácie](https://haszno.com/hu/allasok/kulso/582542) – Piešťany · **71**
 
 ## ON Semiconductor Slovakia, a.s. (1)
 

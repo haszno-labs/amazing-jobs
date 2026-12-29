@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-186 open jobs · 113 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+187 open jobs · 113 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,8 +9,8 @@
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
+- [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Mind-Diák Iskolaszövetkezet – Budapest V. · **82** · 🆕
 - [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – DHL – Budapest · **84** · 🆕
-- [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -70,9 +70,9 @@ Haszno Score: **77**/100
 
 ## Banab s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **63**
+- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **65**
 
 ## Birjáni Önkormányzat (1)
 
@@ -155,9 +155,9 @@ Haszno Score: **80**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **69**
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **71**
 
 ## Centre technique Municipal (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **71**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debrecen Metropolitan Area · **76** · 🆕
+- [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debrecen Metropolitan Area · **78**
 
 ## Decathlon (3)
 
@@ -324,9 +324,9 @@ Haszno Score: **77**/100
 
 ## Generali (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **75**
+- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **72**
 
 ## Gondozási Központ Szentendre (1)
 
@@ -336,10 +336,10 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **74**
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **69**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **76**
+- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **71**
 
 ## Groupama (1)
 
@@ -430,16 +430,16 @@ Haszno Score: **70**/100
 
 ## KUMA - Kunstacademie Maldegem (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **62**
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **64**
 
 ## Lidl (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Higiéniai munkatárs - Mezőkövesd, Dohány út 2/A. (4 órás munkarend)](https://haszno.com/hu/allasok/kulso/761027) – Mezőkövesd · **82**
-- [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Körmend · **80**
+- [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Körmend · **75**
 - [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **75**
 
 ## MATERASSO Slovakia s.r.o (1)
@@ -493,10 +493,11 @@ Haszno Score: **84**/100
 
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **84**
 
-## Mind-Diák Iskolaszövetkezet (7)
+## Mind-Diák Iskolaszövetkezet (8)
 
 Haszno Score: **80**/100
 
+- [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Budapest V. · **82** · 🆕
 - [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **84**
 - [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Budapest XVIII. · **70**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **81**
@@ -604,9 +605,9 @@ Haszno Score: **75**/100
 
 ## Rail clinic s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **65**
+- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **67**
 
 ## Randstad Hungary (2)
 

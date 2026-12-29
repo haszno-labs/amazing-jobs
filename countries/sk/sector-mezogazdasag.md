@@ -12,17 +12,17 @@ Haszno Score: **79**/100
 
 ## EXATA GROUP, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Agronóm/agronómka pre zavlažované plochy](https://haszno.com/hu/allasok/kulso/582002) – Orechová Potôň · **79**
-- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581987) – Bracovce · **79**
-- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581969) – Urmince · **79**
+- [Agronóm/agronómka pre zavlažované plochy](https://haszno.com/hu/allasok/kulso/582002) – Orechová Potôň · **81**
+- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581987) – Bracovce · **81**
+- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581969) – Urmince · **81**
 
 ## FARMA INVEST, s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **61**
+- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **63**
 
 ## HardWood VetCare j. s. a. (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **69**/100
 
 ## SANAGRO a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **77**
+- [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **79**
 
 ## Tatra Forest Slovakia, s.r.o. (1)
 

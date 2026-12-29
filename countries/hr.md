@@ -49,9 +49,9 @@ Haszno Score: **64**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **85**
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **83**
 
 ## Welo Global (1)
 

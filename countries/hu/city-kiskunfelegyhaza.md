@@ -44,15 +44,15 @@ Haszno Score: **76**/100
 
 ## Lidl Magyarország (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **71**
+- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **73**
 
 ## McDonald's (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **70**
+- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **67**
 
 ## Raiffeisen Bank Zrt. (1)
 

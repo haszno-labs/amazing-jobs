@@ -27,30 +27,30 @@ Haszno Score: **73**/100
 
 ## CHIRANA Medical, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci strediska výrobnej prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/584401) – Nám. Dr. A. Schweitzera, Stará Turá · **77**
+- [Vedúci strediska výrobnej prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/584401) – Nám. Dr. A. Schweitzera, Stará Turá · **79**
 
 ## CHIRANA T.Injecta, a. s. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
-- [Technik/čka správy budov](https://haszno.com/hu/allasok/kulso/585664) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
-- [Projektový/á manažér/ka](https://haszno.com/hu/allasok/kulso/579369) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
+- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
+- [Technik/čka správy budov](https://haszno.com/hu/allasok/kulso/585664) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
+- [Projektový/á manažér/ka](https://haszno.com/hu/allasok/kulso/579369) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 
 ## DAMANY s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Účtovník/čka v účtovnej firme + mzdár skrátený úväzok](https://haszno.com/hu/allasok/kulso/585392) – Jiráskova 168/16, Stará Turá · **74**
+- [Účtovník/čka v účtovnej firme + mzdár skrátený úväzok](https://haszno.com/hu/allasok/kulso/585392) – Jiráskova 168/16, Stará Turá · **76**
 
 ## EYKON s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/582503) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **70**
-- [Finance Controller - Production site](https://haszno.com/hu/allasok/kulso/581966) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **79**
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/582503) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **72**
+- [Finance Controller - Production site](https://haszno.com/hu/allasok/kulso/581966) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **81**
 
 ## Honeywell Technologies (9)
 

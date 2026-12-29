@@ -169,9 +169,9 @@ Haszno Score: **78**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **73**
+- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **75**
 
 ## Ceva Santé Animale (2)
 
@@ -182,10 +182,10 @@ Haszno Score: **78**/100
 
 ## Cloud Network Technology Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **78**
-- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **75**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
 
 ## Continental Dohanyipari Zrt. (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **73**/100
 
 ## Control X Medical Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Dunakeszi · **76**
+- [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Dunakeszi · **78**
 
 ## Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. (1)
 
@@ -207,9 +207,9 @@ Haszno Score: **73**/100
 
 ## Dauch (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **80**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **82**
 
 ## De Dietrich Hungary Kft. (1)
 
@@ -293,9 +293,9 @@ Haszno Score: **79**/100
 
 ## Eve Power Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **73**
+- [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **70**
 
 ## Everbridge (1)
 
@@ -305,9 +305,9 @@ Haszno Score: **75**/100
 
 ## Express Luck Europe Electric Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **81**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **78**
 
 ## Faurecia (1)
 
@@ -325,9 +325,9 @@ Haszno Score: **85**/100
 
 ## Flowtrio Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **74**
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **76**
 
 ## Fonor Kft. (1)
 
@@ -369,10 +369,10 @@ Haszno Score: **78**/100
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **78**
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **80**
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **80**
 
 ## GARTNER KG (1)
 
@@ -388,9 +388,9 @@ Haszno Score: **69**/100
 
 ## Grafton (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **70**
+- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **72**
 
 ## Green Support Kft. (1)
 
@@ -451,10 +451,10 @@ Haszno Score: **75**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Director General of the Wigner Research Centre for Physics (Wigner RCP)](https://haszno.com/hu/allasok/kulso/750204) – Budapest · **73**
-- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **71**
+- [Director General of the Wigner Research Centre for Physics (Wigner RCP)](https://haszno.com/hu/allasok/kulso/750204) – Budapest · **75**
+- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **73**
 
 ## Hungarocontrol Zrt. (2)
 
@@ -484,9 +484,9 @@ Haszno Score: **72**/100
 
 ## Itech Consult AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Business Engineer Market Operations](https://haszno.com/hu/allasok/kulso/650727) – Hungary · **68**
+- [Business Engineer Market Operations](https://haszno.com/hu/allasok/kulso/650727) – Hungary · **70**
 
 ## J Star Motion Hungary Kft. (1)
 
@@ -677,9 +677,9 @@ Haszno Score: **77**/100
 
 ## Muki Labor Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **76**
+- [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **78**
 
 ## MŰISZ Iskolaszövetkezet (5)
 
@@ -753,21 +753,21 @@ Haszno Score: **88**/100
 
 ## Pc Trade Systems Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **73**
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **71**
 
 ## Perfect Nails Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Termékfejlesztési és portfóliómenedzser](https://haszno.com/hu/allasok/kulso/619621) – Budapest · **78**
+- [Termékfejlesztési és portfóliómenedzser](https://haszno.com/hu/allasok/kulso/619621) – Budapest · **76**
 
 ## Pont Systems Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Intune Engineer](https://haszno.com/hu/allasok/kulso/750299) – Hungary · **73**
+- [Intune Engineer](https://haszno.com/hu/allasok/kulso/750299) – Hungary · **75**
 
 ## PPA CONTROLL, a.s. (1)
 
@@ -891,9 +891,9 @@ Haszno Score: **73**/100
 
 ## Semmelweis Egyetem Biztonsagtechnikai Igazgatosag (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/589056) – Budapest · **71**
+- [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/589056) – Budapest · **73**
 
 ## SEON (1)
 
@@ -935,15 +935,15 @@ Haszno Score: **77**/100
 
 ## SOLARKIT (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **71**
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **73**
 
 ## Spektrum (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **84**
+- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
 
 ## Sph Plusz Kft. (1)
 
@@ -990,9 +990,9 @@ Haszno Score: **75**/100
 
 ## Ten Pao Electronics Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **71**
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
 
 ## Tipographic Kft. (1)
 

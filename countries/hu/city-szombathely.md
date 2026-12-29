@@ -43,10 +43,10 @@ Haszno Score: **82**/100
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **83**
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
+- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **85**
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **80**
 
 ## Jabil Circuit Magyarország Kft. (1)
 

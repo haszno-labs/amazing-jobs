@@ -10,9 +10,9 @@
 
 ## ableneo Slovensko s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior AI Architect (M/F)](https://haszno.com/hu/allasok/kulso/590255) – Mýtna 48, Bratislava · **74**
+- [Senior AI Architect (M/F)](https://haszno.com/hu/allasok/kulso/590255) – Mýtna 48, Bratislava · **76**
 
 ## ATEM Services s. r. o. (1)
 
@@ -47,9 +47,9 @@ Haszno Score: **73**/100
 
 ## CGI Slovakia s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/581971) – Landererova 12, Bratislava · **67**
+- [AI Architect](https://haszno.com/hu/allasok/kulso/581971) – Landererova 12, Bratislava · **69**
 
 ## Cisco (1)
 
@@ -65,9 +65,9 @@ Haszno Score: **69**/100
 
 ## ComAp Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Embedded Software Engineer C/C++ \| Application layer (M/F)](https://haszno.com/hu/allasok/kulso/585676) – Košice · **72**
+- [Embedded Software Engineer C/C++ \| Application layer (M/F)](https://haszno.com/hu/allasok/kulso/585676) – Košice · **74**
 
 ## Dataswans s. r. o. (1)
 
@@ -77,10 +77,10 @@ Haszno Score: **71**/100
 
 ## Dell Technologies (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **64**
-- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **64**
+- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **62**
+- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **62**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (8)
 
@@ -218,9 +218,9 @@ Haszno Score: **76**/100
 
 ## Takeda (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **66**
+- [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **68**
 
 ## Tatra banka, a.s. (3)
 

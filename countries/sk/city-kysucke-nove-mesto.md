@@ -1,6 +1,6 @@
 # Kysucké Nové Mesto · Slovakia – Szlovákia
 
-23 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **76**/100
 
 ## Centrum sociálnych služieb Kamence (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/591800) – Centrum sociálnych služieb, Štúrova, Kysucké Nové Mesto · **67**
-- [Všeobecný/á účtovník/účtovníčka / registratúra](https://haszno.com/hu/allasok/kulso/588251) – Štúrova, Kysucké Nové Mesto · **67**
+- [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/591800) – Centrum sociálnych služieb, Štúrova, Kysucké Nové Mesto · **69**
+- [Všeobecný/á účtovník/účtovníčka / registratúra](https://haszno.com/hu/allasok/kulso/588251) – Štúrova, Kysucké Nové Mesto · **69**
 
 ## Coronis s.r.o. (1)
 
@@ -47,10 +47,10 @@ Haszno Score: **67**/100
 
 ## M Trading Slovakia, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/633597) – Kysucké Nové Mesto · **78**
-- [Zákaznícka podpora pre český a nemecký trh](https://haszno.com/hu/allasok/kulso/581908) – Kysucké Nové Mesto · **77**
+- [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/633597) – Kysucké Nové Mesto · **80**
+- [Zákaznícka podpora pre český a nemecký trh](https://haszno.com/hu/allasok/kulso/581908) – Kysucké Nové Mesto · **79**
 
 ## MTJ Interier, sro (1)
 
@@ -92,6 +92,6 @@ Haszno Score: **73**/100
 
 ## Skanska SK a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Kysucké Nové Mesto)](https://haszno.com/hu/allasok/kulso/582219) – Kysucké Nové Mesto · **79**
+- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Kysucké Nové Mesto)](https://haszno.com/hu/allasok/kulso/582219) – Kysucké Nové Mesto · **81**

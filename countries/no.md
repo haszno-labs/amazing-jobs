@@ -1,14 +1,14 @@
 # Norway – Norvégia
 
-17 open jobs · 10 companies · Haszno Score 74/100
+17 open jobs · 10 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Accenture Nordics (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/637763) – Oslo, Norway · **69**
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/637763) – Oslo, Norway · **64**
 
 ## Armada (1)
 

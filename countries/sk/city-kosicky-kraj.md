@@ -26,9 +26,9 @@ Haszno Score: **81**/100
 
 ## ALTHAN, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný/á zástupca/kyňa](https://haszno.com/hu/allasok/kulso/585841) – Prešovský kraj, Košický kraj · **72**
+- [Obchodný/á zástupca/kyňa](https://haszno.com/hu/allasok/kulso/585841) – Prešovský kraj, Košický kraj · **74**
 
 ## Arthur Hunt s.r.o. (1)
 
@@ -56,16 +56,16 @@ Haszno Score: **69**/100
 
 ## BENA-SERVIS, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/585788) – Košický kraj · **77**
-- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **77**
+- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/585788) – Košický kraj · **79**
+- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **79**
 
 ## Chateau GRAND BARI s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Obchodný zástupca / Sales manager - HORECA](https://haszno.com/hu/allasok/kulso/582233) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **74**
+- [Obchodný zástupca / Sales manager - HORECA](https://haszno.com/hu/allasok/kulso/582233) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **76**
 
 ## CLEVERMONT s.r.o. (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **79**/100
 
 ## CRIF - Slovak Credit Bureau, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **66**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **68**
 
 ## ČSOB Finančná skupina (4)
 
@@ -156,15 +156,15 @@ Haszno Score: **79**/100
 
 ## Finanzpartner reality - Lenka Kavuľová (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Pridajte sa k nám ako realitný maklér/ka - šanca na zaujímavú kariéru.](https://haszno.com/hu/allasok/kulso/582223) – Prešovský kraj, Košický kraj · **56**
+- [Pridajte sa k nám ako realitný maklér/ka - šanca na zaujímavú kariéru.](https://haszno.com/hu/allasok/kulso/582223) – Prešovský kraj, Košický kraj · **58**
 
 ## FIPEK s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Manažér obchodu a predaja / Obchodný zástupca M/Ž](https://haszno.com/hu/allasok/kulso/585704) – Košický kraj · **65**
+- [Manažér obchodu a predaja / Obchodný zástupca M/Ž](https://haszno.com/hu/allasok/kulso/585704) – Košický kraj · **67**
 
 ## FOXXX GROUP, s. r. o. (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **66**/100
 
 ## Förch Slovensko s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **77**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **79**
 
 ## Fresenius Kabi s.r.o., organizačná zložka (1)
 
@@ -200,9 +200,9 @@ Haszno Score: **83**/100
 
 ## HANT BA, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588302) – Prešovský kraj, Košický kraj · **79**
+- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588302) – Prešovský kraj, Košický kraj · **81**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -230,9 +230,9 @@ Haszno Score: **66**/100
 
 ## IBSA Slovakia s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Medicínsky reprezentant - okresy Krupina, Veľký Krtíš, Lučenec, Poltár, Rimavská Sobota, Revúca, Rožňava](https://haszno.com/hu/allasok/kulso/584527) – Banskobystrický kraj, Košický kraj · **74**
+- [Medicínsky reprezentant - okresy Krupina, Veľký Krtíš, Lučenec, Poltár, Rimavská Sobota, Revúca, Rožňava](https://haszno.com/hu/allasok/kulso/584527) – Banskobystrický kraj, Košický kraj · **76**
 
 ## INCAR, s.r.o. (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **71**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodný zástupca/ zástupkyňa pre predaj zdvíhacích zariadení - výťahov (Košický kraj)](https://haszno.com/hu/allasok/kulso/591764) – Košický kraj · **69**
+- [Obchodný zástupca/ zástupkyňa pre predaj zdvíhacích zariadení - výťahov (Košický kraj)](https://haszno.com/hu/allasok/kulso/591764) – Košický kraj · **71**
 
 ## Kofola a.s. (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **72**/100
 
 ## ONDO pekáreň (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Vodič /Predajca - ambulantný predaj. Miesto pracoviska Strážske.](https://haszno.com/hu/allasok/kulso/594809) – Prešovský kraj, Košický kraj · **53**
+- [Vodič /Predajca - ambulantný predaj. Miesto pracoviska Strážske.](https://haszno.com/hu/allasok/kulso/594809) – Prešovský kraj, Košický kraj · **55**
 
 ## OTIS Výťahy s.r.o. (1)
 
@@ -367,15 +367,15 @@ Haszno Score: **52**/100
 
 ## PERKINS, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Regionálny manažér/manažérka predaja región Liptov, Spiš, Gemer, Šariš, Zemplín](https://haszno.com/hu/allasok/kulso/585122) – Žilinský kraj, Prešovský kraj, Košický kraj · **70**
+- [Regionálny manažér/manažérka predaja región Liptov, Spiš, Gemer, Šariš, Zemplín](https://haszno.com/hu/allasok/kulso/585122) – Žilinský kraj, Prešovský kraj, Košický kraj · **72**
 
 ## Persea, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Medicínsky reprezentant (východné SK)](https://haszno.com/hu/allasok/kulso/582335) – Prešovský kraj, Košický kraj · **77**
+- [Medicínsky reprezentant (východné SK)](https://haszno.com/hu/allasok/kulso/582335) – Prešovský kraj, Košický kraj · **79**
 
 ## PETROSTAV SK s.r.o. (6)
 
@@ -439,9 +439,9 @@ Haszno Score: **78**/100
 
 ## SAD Prešov SK, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/594971) – Prešovský kraj, Košický kraj · **63**
+- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/594971) – Prešovský kraj, Košický kraj · **65**
 
 ## SADEX Green Solutions, s.r.o. (1)
 
@@ -451,15 +451,15 @@ Haszno Score: **79**/100
 
 ## Salvena, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Realitný maklér / realitná maklérka \| Aj bez praxe \| Prešov a Košice](https://haszno.com/hu/allasok/kulso/585193) – Prešovský kraj, Košický kraj · **74**
+- [Realitný maklér / realitná maklérka \| Aj bez praxe \| Prešov a Košice](https://haszno.com/hu/allasok/kulso/585193) – Prešovský kraj, Košický kraj · **76**
 
 ## SAMUI, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **66**
+- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **68**
 
 ## SANAS, a.s. (1)
 
@@ -475,9 +475,9 @@ Haszno Score: **76**/100
 
 ## SOLIDWAY, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca pre východné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/585709) – Prešovský kraj, Košický kraj · **75**
+- [Obchodný zástupca pre východné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/585709) – Prešovský kraj, Košický kraj · **77**
 
 ## Stores inSPORTline SK, s. r. o. (1)
 
@@ -544,9 +544,9 @@ Haszno Score: **79**/100
 
 ## VALTEC spol.s r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **72**
+- [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **74**
 
 ## VEDOS, s.r.o. (7)
 

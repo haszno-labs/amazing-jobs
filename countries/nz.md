@@ -52,9 +52,9 @@ Haszno Score: **65**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **72**
+- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **70**
 
 ## Stroke Aotearoa (1)
 

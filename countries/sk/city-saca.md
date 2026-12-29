@@ -50,15 +50,15 @@ Haszno Score: **80**/100
 
 ## GreenPharm s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/594867) – Buzinská, Šaca · **57**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/594867) – Buzinská, Šaca · **59**
 
 ## Look Service s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Žeriavnik/Žeriavnička A3](https://haszno.com/hu/allasok/kulso/582130) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca, Košický kraj · **72**
+- [Žeriavnik/Žeriavnička A3](https://haszno.com/hu/allasok/kulso/582130) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca, Košický kraj · **74**
 
 ## LUGO Trans s.r.o. (1)
 
@@ -88,16 +88,16 @@ Haszno Score: **77**/100
 
 ## RMS Košice s.r.o. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Hutný murár – predák/predáčka](https://haszno.com/hu/allasok/kulso/587155) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Hutný murár/Hutná murárka](https://haszno.com/hu/allasok/kulso/587153) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Troskár/Troskárka](https://haszno.com/hu/allasok/kulso/587152) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Žeriavnik/Žeriavníčka](https://haszno.com/hu/allasok/kulso/587151) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
-- [Strojník - obsluha strojných mechanizmov](https://haszno.com/hu/allasok/kulso/587149) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Hutný murár torkretár](https://haszno.com/hu/allasok/kulso/587147) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Mechanik – opravár strojných mechanizmov](https://haszno.com/hu/allasok/kulso/587144) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **77**
-- [Obsluha termovíznej kamery](https://haszno.com/hu/allasok/kulso/587141) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Hutný murár – predák/predáčka](https://haszno.com/hu/allasok/kulso/587155) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Hutný murár/Hutná murárka](https://haszno.com/hu/allasok/kulso/587153) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Troskár/Troskárka](https://haszno.com/hu/allasok/kulso/587152) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Žeriavnik/Žeriavníčka](https://haszno.com/hu/allasok/kulso/587151) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **81**
+- [Strojník - obsluha strojných mechanizmov](https://haszno.com/hu/allasok/kulso/587149) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Hutný murár torkretár](https://haszno.com/hu/allasok/kulso/587147) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Mechanik – opravár strojných mechanizmov](https://haszno.com/hu/allasok/kulso/587144) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **79**
+- [Obsluha termovíznej kamery](https://haszno.com/hu/allasok/kulso/587141) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **81**
 
 ## SAKER, s.r.o. (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **79**/100
 
 ## Strojzvar BaP spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Žeriavnik](https://haszno.com/hu/allasok/kulso/580647) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **64**
+- [Žeriavnik](https://haszno.com/hu/allasok/kulso/580647) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **66**
 
 ## TMS International Kosice s.r.o (1)
 

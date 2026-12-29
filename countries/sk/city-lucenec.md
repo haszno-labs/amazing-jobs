@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-30 open jobs · 28 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+30 open jobs · 28 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **77**/100
 
 ## ASCOMP spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **67**
+- [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **69**
 
 ## Autocentrum AAA Auto a. s. (1)
 
@@ -29,15 +29,15 @@ Haszno Score: **71**/100
 
 ## Call4U s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **70**
+- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **72**
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **65**
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **67**
 
 ## Čerpacie stanice OMV Slovensko (1)
 
@@ -65,9 +65,9 @@ Haszno Score: **72**/100
 
 ## I.K. Cafe s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **64**
+- [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **66**
 
 ## JYSK s.r.o. (1)
 
@@ -77,9 +77,9 @@ Haszno Score: **76**/100
 
 ## MABE TRADE s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **68**
+- [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **70**
 
 ## Mela-Feed Group Kft. (1)
 
@@ -95,9 +95,9 @@ Haszno Score: **79**/100
 
 ## mobil online, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **68**
+- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **70**
 
 ## Modivo Slovakia, s. r. o. (2)
 
@@ -144,21 +144,21 @@ Haszno Score: **84**/100
 
 ## REALTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **70**
+- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **72**
 
 ## Stredná zdravotnícka škola Lučenec (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [učiteľ/ka informatiky](https://haszno.com/hu/allasok/kulso/581777) – Lúčna 2, Lučenec · **64**
+- [učiteľ/ka informatiky](https://haszno.com/hu/allasok/kulso/581777) – Lúčna 2, Lučenec · **66**
 
 ## Tretia vlna (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Terénny sociálny pracovník/pracovníčka - Lučenec](https://haszno.com/hu/allasok/kulso/580670) – Lučenec · **64**
+- [Terénny sociálny pracovník/pracovníčka - Lučenec](https://haszno.com/hu/allasok/kulso/580670) – Lučenec · **66**
 
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 

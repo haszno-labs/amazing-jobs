@@ -39,9 +39,9 @@ Haszno Score: **70**/100
 
 ## Eurostyle Systems Bánovce (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **60**
+- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **62**
 
 ## Formel D Slovakia s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **80**/100
 
 ## Gi Group HR Services Slovakia s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Nástrojár / Nástrojárka – kovovýroba - nová pozícia](https://haszno.com/hu/allasok/kulso/594636) – Bánovce nad Bebravou · **73**
+- [Nástrojár / Nástrojárka – kovovýroba - nová pozícia](https://haszno.com/hu/allasok/kulso/594636) – Bánovce nad Bebravou · **75**
 
 ## HELLA (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **74**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **69**
+- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **71**
 
 ## Lekárne Dr.Max (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **66**/100
 
 ## MAN Components s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **71**
+- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **73**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
@@ -109,9 +109,9 @@ Haszno Score: **79**/100
 
 ## MILSY a.s. Bánovce nad Bebravou (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **68**
+- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **70**
 
 ## MTA SLOVAKIA s.r.o. (2)
 
@@ -128,9 +128,9 @@ Haszno Score: **72**/100
 
 ## QLF Slovakia s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **65**
+- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **67**
 
 ## SAVYZA, s. r. o. (1)
 

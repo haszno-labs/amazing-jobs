@@ -12,7 +12,7 @@
 - [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – Codekeeper – South Africa · **77** · 🆕
 - [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – ISTA Personnel Solutions – South Africa · **70** · 🆕
 - [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – Bateman Collective – South Africa · **70** · 🆕
-- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – World Fuel Services – South Africa · **75** · 🆕
+- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – World Fuel Services – South Africa · **73** · 🆕
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – ReWorks Solutions – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
@@ -88,9 +88,9 @@ Haszno Score: **68**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **74**
+- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **76**
 
 ## Mediboost (1)
 
@@ -166,7 +166,7 @@ Haszno Score: **77**/100
 
 ## World Fuel Services (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **75** · 🆕
-- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **75**
+- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **73** · 🆕
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **73**

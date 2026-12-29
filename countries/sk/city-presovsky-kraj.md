@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-36 open jobs · 24 companies · Haszno Score 75/100
+36 open jobs · 24 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,10 +38,10 @@ Haszno Score: **69**/100
 
 ## Doprastav, a.s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Stavbyvedúci/stavbyvedúca-vodohospodárska stavba](https://haszno.com/hu/allasok/kulso/585342) – Prešovský kraj · **67**
-- [Hlavný/hlavná stavbyvedúci/stavbyvedúca-vodohospodárska stavba](https://haszno.com/hu/allasok/kulso/585341) – Prešovský kraj · **67**
+- [Stavbyvedúci/stavbyvedúca-vodohospodárska stavba](https://haszno.com/hu/allasok/kulso/585342) – Prešovský kraj · **69**
+- [Hlavný/hlavná stavbyvedúci/stavbyvedúca-vodohospodárska stavba](https://haszno.com/hu/allasok/kulso/585341) – Prešovský kraj · **69**
 
 ## Eco-Pack Logistics s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **79**/100
 
 ## Energetická Agentúra Smart Regiónu PSK (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **66**
+- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **68**
 
 ## ESPIK Group s.r.o. (1)
 
@@ -77,9 +77,9 @@ Haszno Score: **78**/100
 
 ## IMEnergy, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme servisných technikov pre tepelné čerpadlá \| Poď pracovať do IME - najväčšej montážnej firmy na tepelné čerpadlá na SR](https://haszno.com/hu/allasok/kulso/585110) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **74**
+- [Hľadáme servisných technikov pre tepelné čerpadlá \| Poď pracovať do IME - najväčšej montážnej firmy na tepelné čerpadlá na SR](https://haszno.com/hu/allasok/kulso/585110) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **76**
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 

@@ -6,15 +6,15 @@
 
 ## Arimex Bratislava spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Obchodný zástupca/obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/592721) – Michalovce · **62**
+- [Obchodný zástupca/obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/592721) – Michalovce · **64**
 
 ## Chemkostav, a.s. Michalovce (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **74**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **76**
 
 ## Convatec (1)
 
@@ -36,15 +36,15 @@ Haszno Score: **68**/100
 
 ## HECHT SK, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **69**
+- [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **71**
 
 ## HFM k.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/585148) – Michalovce, Tovarenska 2, Michalovce · **62**
+- [Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/585148) – Michalovce, Tovarenska 2, Michalovce · **64**
 
 ## Kerex s.r.o. (2)
 
@@ -67,9 +67,9 @@ Haszno Score: **66**/100
 
 ## Lepal Technik Michalovce, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Predajca / Predajkyňa vodoinštalačného sortimentu v Lepal Technik](https://haszno.com/hu/allasok/kulso/588415) – Okružná 2, Michalovce · **66**
+- [Predajca / Predajkyňa vodoinštalačného sortimentu v Lepal Technik](https://haszno.com/hu/allasok/kulso/588415) – Okružná 2, Michalovce · **68**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -136,15 +136,15 @@ Haszno Score: **79**/100
 
 ## Súkromná bezpečnostná služba SHIELD, spol. s r.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Člen/členka zásahovej jednotky](https://haszno.com/hu/allasok/kulso/594797) – Michalovce · **57**
+- [Člen/členka zásahovej jednotky](https://haszno.com/hu/allasok/kulso/594797) – Michalovce · **59**
 
 ## SYRÁREŇ BEL SLOVENSKO a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Prevádzkový údržbár/ údržbárka](https://haszno.com/hu/allasok/kulso/595227) – Lastomírska 1, Michalovce · **65**
+- [Prevádzkový údržbár/ údržbárka](https://haszno.com/hu/allasok/kulso/595227) – Lastomírska 1, Michalovce · **67**
 
 ## Unomedical s.r.o. (6)
 
@@ -159,9 +159,9 @@ Haszno Score: **82**/100
 
 ## VAVD s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Hľadáme pomocného kuchára/kuchárku do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592052) – Agátová 48, Michalovce · **68**
+- [Hľadáme pomocného kuchára/kuchárku do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592052) – Agátová 48, Michalovce · **70**
 
 ## Veselá veda Slovensko o.z. (1)
 
@@ -178,9 +178,9 @@ Haszno Score: **78**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **64**
+- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **66**
 
 ## XLSK nábytok, s.r.o (1)
 

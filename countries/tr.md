@@ -1,11 +1,12 @@
 # Türkiye – Törökország
 
-21 open jobs · 14 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Docplanner – Türkiye · remote · **78** · 🆕
 - [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Viatris – Turkey · **80** · 🆕
 - [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Sezzle – Turkey · **75** · 🆕
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Manay CPA Inc. – Turkey · **83** · 🆕
@@ -24,15 +25,21 @@ Haszno Score: **70**/100
 
 ## Conduent (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **72**
+- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **70**
 
 ## DigiHyre (1)
 
 Haszno Score: **73**/100
 
 - [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73**
+
+## Docplanner (1)
+
+Haszno Score: **78**/100
+
+- [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Türkiye · remote · **78** · 🆕
 
 ## EverAI (1)
 

@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Express Luck Europe Electric Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **81**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **78**
 
 ## Fiege (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **82**/100
 
 ## Huniroyal Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **71**
+- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **73**
 
 ## Mateco-Hungary Kft. (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **70**/100
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **68**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **70**
 
 ## TR, part of the Trifast plc group (1)
 

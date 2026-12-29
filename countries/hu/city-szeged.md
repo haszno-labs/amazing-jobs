@@ -59,9 +59,9 @@ Haszno Score: **80**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **71**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **73**
 
 ## Cib Bank Zrt. (1)
 
@@ -159,9 +159,9 @@ Haszno Score: **78**/100
 
 ## Metrans Szeged Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **73**
+- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **71**
 
 ## METRO Magyarország (1)
 
@@ -210,9 +210,9 @@ Haszno Score: **86**/100
 
 ## Pc Trade Systems Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **73**
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **71**
 
 ## Rackhost Zrt. (1)
 
@@ -240,9 +240,9 @@ Haszno Score: **73**/100
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **73**
+- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **71**
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 

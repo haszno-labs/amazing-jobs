@@ -6,27 +6,27 @@
 
 ## DACHSER Slovakia a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Referent zákazníckeho servisu - pobočka Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/594258) – DACHSER Slovakia a.s., K letisku, Barca · **65**
+- [Referent zákazníckeho servisu - pobočka Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/594258) – DACHSER Slovakia a.s., K letisku, Barca · **67**
 
 ## Direct Parcel Distribution SK s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **69**
+- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **71**
 
 ## FENEGA east, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Strojník, operátor lisu](https://haszno.com/hu/allasok/kulso/585242) – Barca · **64**
+- [Strojník, operátor lisu](https://haszno.com/hu/allasok/kulso/585242) – Barca · **66**
 
 ## HELI COMPANY s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Junior asistent/asistentka logistiky](https://haszno.com/hu/allasok/kulso/594581) – Medzinárodné letisko Košice - Kosice International Airport, K letisku, Barca · **73**
+- [Junior asistent/asistentka logistiky](https://haszno.com/hu/allasok/kulso/594581) – Medzinárodné letisko Košice - Kosice International Airport, K letisku, Barca · **75**
 
 ## KOSIT a.s. (1)
 
@@ -48,9 +48,9 @@ Haszno Score: **71**/100
 
 ## TANDEM personal partner s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Operátor/ka výroby v Košiciach - víkendy sa nepracuje](https://haszno.com/hu/allasok/kulso/585847) – Priemyselný park pri letisku, Barca · **77**
+- [Operátor/ka výroby v Košiciach - víkendy sa nepracuje](https://haszno.com/hu/allasok/kulso/585847) – Priemyselný park pri letisku, Barca · **79**
 
 ## Uniconn Technology Slovakia s. r. o. (4)
 

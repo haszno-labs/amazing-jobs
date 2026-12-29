@@ -13,9 +13,9 @@ Haszno Score: **70**/100
 
 ## OP Pohjola (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **66**
+- [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **68**
 
 ## Telenor Group (1)
 

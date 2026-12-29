@@ -38,15 +38,15 @@ Haszno Score: **79**/100
 
 ## EKOLEKAREN s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **67**
+- [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **69**
 
 ## IMET, a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brusič - finálne brúsenie a superfinišovanie ložísk (ž/m)](https://haszno.com/hu/allasok/kulso/594647) – AKE Skalica, s.r.o., Nádražná, Skalica · **73**
+- [Brusič - finálne brúsenie a superfinišovanie ložísk (ž/m)](https://haszno.com/hu/allasok/kulso/594647) – AKE Skalica, s.r.o., Nádražná, Skalica · **75**
 
 ## LAMA SK a. s. (1)
 
@@ -88,10 +88,10 @@ Haszno Score: **84**/100
 
 ## PROTHERM PRODUCTION s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Input Quality Teamleader](https://haszno.com/hu/allasok/kulso/587124) – Skalica · **77**
-- [Senior Group Production Engineer -temporary contract](https://haszno.com/hu/allasok/kulso/587109) – Skalica · **79**
+- [Input Quality Teamleader](https://haszno.com/hu/allasok/kulso/587124) – Skalica · **79**
+- [Senior Group Production Engineer -temporary contract](https://haszno.com/hu/allasok/kulso/587109) – Skalica · **81**
 
 ## SPIRIT s.r.o. (1)
 
@@ -101,6 +101,6 @@ Haszno Score: **86**/100
 
 ## TM Sport s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca / servisný technik v športovej predajni](https://haszno.com/hu/allasok/kulso/585686) – Mallého 57, Skalica · **68**
+- [Predajca / servisný technik v športovej predajni](https://haszno.com/hu/allasok/kulso/585686) – Mallého 57, Skalica · **70**

@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-870 open jobs · 508 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+870 open jobs · 508 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## 3H MOBIL s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Hľadáme šikovného prípravára na lakovanie - Pracuj v dynamickom tíme a rozvíjaj svoje zručnosti!](https://haszno.com/hu/allasok/kulso/592667) – Pri prachárni, Košice · **71**
+- [Hľadáme šikovného prípravára na lakovanie - Pracuj v dynamickom tíme a rozvíjaj svoje zručnosti!](https://haszno.com/hu/allasok/kulso/592667) – Pri prachárni, Košice · **73**
 
 ## 3zone s. r. o. (1)
 
@@ -50,9 +50,9 @@ Haszno Score: **80**/100
 
 ## Advokátska kancelária PROFICIO, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Právny asistent](https://haszno.com/hu/allasok/kulso/592605) – Pribinova 25, Bratislava · **68**
+- [Právny asistent](https://haszno.com/hu/allasok/kulso/592605) – Pribinova 25, Bratislava · **70**
 
 ## Advokátska kancelária RULES, s.r.o. (1)
 
@@ -114,15 +114,15 @@ Haszno Score: **80**/100
 
 ## AGRO CS Slovakia, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pracovník/pracovníčka marketingu](https://haszno.com/hu/allasok/kulso/585135) – Veľké Dravce · **74**
+- [Pracovník/pracovníčka marketingu](https://haszno.com/hu/allasok/kulso/585135) – Veľké Dravce · **76**
 
 ## AJ Metal Design a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Skladník príjmu materiálu](https://haszno.com/hu/allasok/kulso/585086) – Trnava · **69**
+- [Skladník príjmu materiálu](https://haszno.com/hu/allasok/kulso/585086) – Trnava · **71**
 
 ## AKMV advokátska kancelária s. r. o. (1)
 
@@ -132,9 +132,9 @@ Haszno Score: **66**/100
 
 ## Alexia Clinic s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Kozmetička na prístrojové ošetrenia](https://haszno.com/hu/allasok/kulso/582214) – Vojtecha Spanyola, Žilina · **70**
+- [Kozmetička na prístrojové ošetrenia](https://haszno.com/hu/allasok/kulso/582214) – Vojtecha Spanyola, Žilina · **72**
 
 ## ALPHA Slovakia s. r. o. (1)
 
@@ -150,21 +150,21 @@ Haszno Score: **77**/100
 
 ## ANJ Nutrition Group s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **72**
+- [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
 
 ## Apertia Tech s.ro. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Obchodník/obchodníčka pre AI &amp; ERP s poľštinou (Apertia.ai, AutoERP.cz) \| Odmena bez stropu \| Práca na diaľku \| Iba akvizícia \| SK/PL](https://haszno.com/hu/allasok/kulso/588129) – Slovakia · remote · **62**
+- [Obchodník/obchodníčka pre AI &amp; ERP s poľštinou (Apertia.ai, AutoERP.cz) \| Odmena bez stropu \| Práca na diaľku \| Iba akvizícia \| SK/PL](https://haszno.com/hu/allasok/kulso/588129) – Slovakia · remote · **64**
 
 ## ARPROG, akciová spoločnosť Poprad (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Rozpočtár/Prípravár stavieb (senior)](https://haszno.com/hu/allasok/kulso/588401) – ARPROG, akciová spoločnosť Poprad, Hodžova, Poprad-Sklady · **69**
+- [Rozpočtár/Prípravár stavieb (senior)](https://haszno.com/hu/allasok/kulso/588401) – ARPROG, akciová spoločnosť Poprad, Hodžova, Poprad-Sklady · **71**
 
 ## Arthur Hunt s.r.o. (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **84**/100
 
 ## ASSET FACTORY s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **57**
+- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **59**
 
 ## ATENA (1)
 
@@ -186,15 +186,15 @@ Haszno Score: **71**/100
 
 ## ATOPS Development Services s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **65**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **67**
 
 ## AuJob s.r.o., Personálna agentúra (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – Banská Bystrica · **82**
+- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – Banská Bystrica · **84**
 
 ## Aureola s.r.o. (2)
 
@@ -205,16 +205,16 @@ Haszno Score: **79**/100
 
 ## AUTOŠTÝL, a.s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Akciová spoločnosť AUTOŠTÝL príjme do servisno-predajného centra v Trenčíne Automechanika / Automechaničku](https://haszno.com/hu/allasok/kulso/594470) – AUTOŠTÝL a.s., Trenčianska Turná · **73**
-- [Akciová spoločnosť AUTOŠTÝL príjme do administratívneho centra v Trenčíne Účtovníčku](https://haszno.com/hu/allasok/kulso/585539) – Trenčianska Turná · **75**
+- [Akciová spoločnosť AUTOŠTÝL príjme do servisno-predajného centra v Trenčíne Automechanika / Automechaničku](https://haszno.com/hu/allasok/kulso/594470) – AUTOŠTÝL a.s., Trenčianska Turná · **75**
+- [Akciová spoločnosť AUTOŠTÝL príjme do administratívneho centra v Trenčíne Účtovníčku](https://haszno.com/hu/allasok/kulso/585539) – Trenčianska Turná · **77**
 
 ## AVA-STAV s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Marketingový pracovník/ marketingová pracovníčka](https://haszno.com/hu/allasok/kulso/587230) – Galanta · **73**
+- [Marketingový pracovník/ marketingová pracovníčka](https://haszno.com/hu/allasok/kulso/587230) – Galanta · **75**
 
 ## AVOS auto (1)
 
@@ -236,9 +236,9 @@ Haszno Score: **76**/100
 
 ## BaK TRANS s.r.o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Hľadáme skúseného vodiča LKV pre stabilnú prácu v overenej firme](https://haszno.com/hu/allasok/kulso/595271) – Zvolen · **56**
+- [Hľadáme skúseného vodiča LKV pre stabilnú prácu v overenej firme](https://haszno.com/hu/allasok/kulso/595271) – Zvolen · **58**
 
 ## Banskobystrický samosprávny kraj (1)
 
@@ -260,15 +260,15 @@ Haszno Score: **63**/100
 
 ## BAUHAUS odborné centrum pre dielňu, dom a záhradu k. s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **61**
+- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **63**
 
 ## Bavaria Motors s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Social Media Manager a Content Creator](https://haszno.com/hu/allasok/kulso/582554) – Bratislava · **66**
+- [Social Media Manager a Content Creator](https://haszno.com/hu/allasok/kulso/582554) – Bratislava · **68**
 
 ## BDO, spol. s r. o. (1)
 
@@ -278,9 +278,9 @@ Haszno Score: **63**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [E-mail Marketing Specialist](https://haszno.com/hu/allasok/kulso/594820) – Žilina · **68**
+- [E-mail Marketing Specialist](https://haszno.com/hu/allasok/kulso/594820) – Žilina · **70**
 
 ## BEGARD - Real Estate HR (2)
 
@@ -291,9 +291,9 @@ Haszno Score: **76**/100
 
 ## BELEVIS Construction, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Prípravár/ka stavieb](https://haszno.com/hu/allasok/kulso/587200) – Bratislava · **77**
+- [Prípravár/ka stavieb](https://haszno.com/hu/allasok/kulso/587200) – Bratislava · **79**
 
 ## Benefit Systems Slovakia s.r.o. (1)
 
@@ -321,9 +321,9 @@ Haszno Score: **64**/100
 
 ## Bestka, o.z. (1)
 
-Haszno Score: **45**/100
+Haszno Score: **47**/100
 
-- [Hľadáš zmysluplnú prácu, ktorá Ťa bude napĺňať? Zlepši ľuďom život vďaka angličtine! (Lektor/lektorka)](https://haszno.com/hu/allasok/kulso/596077) – Dunajská 4, Bratislava · **45**
+- [Hľadáš zmysluplnú prácu, ktorá Ťa bude napĺňať? Zlepši ľuďom život vďaka angličtine! (Lektor/lektorka)](https://haszno.com/hu/allasok/kulso/596077) – Dunajská 4, Bratislava · **47**
 
 ## Bidfood Slovakia s. r. o. (2)
 
@@ -361,9 +361,9 @@ Haszno Score: **79**/100
 
 ## Biutli, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Brand manager - Beauty segment](https://haszno.com/hu/allasok/kulso/591999) – Námestie Mateja Korvína 1, Bratislava · **60**
+- [Brand manager - Beauty segment](https://haszno.com/hu/allasok/kulso/591999) – Námestie Mateja Korvína 1, Bratislava · **62**
 
 ## Bodhi s.r.o. - www&#46;bodhispa.sk (1)
 
@@ -373,9 +373,9 @@ Haszno Score: **79**/100
 
 ## Bóna LABELS s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Pomocný tlačiar/tlačiarka a prípravár/prípravárka](https://haszno.com/hu/allasok/kulso/594732) – Vinohrady 9, Nové Zámky-Pri Bani · **68**
+- [Pomocný tlačiar/tlačiarka a prípravár/prípravárka](https://haszno.com/hu/allasok/kulso/594732) – Vinohrady 9, Nové Zámky-Pri Bani · **70**
 
 ## BOURBON AP Nitra, s.r.o. (4)
 
@@ -388,25 +388,25 @@ Haszno Score: **81**/100
 
 ## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Nastavovač/nastavovačka na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592342) – Dolný Kubín · **73**
-- [Procesný inžinier na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592339) – Dolný Kubín · **73**
-- [Údržbár elektrikár s vyhláškou § 21 (práca na zmeny)](https://haszno.com/hu/allasok/kulso/590263) – Dolný Kubín · **79**
-- [Skladník/skladníčka, práca v Dolnom Kubíne( práca na zmeny)](https://haszno.com/hu/allasok/kulso/582226) – Dolný Kubín · **79**
-- [Operátor/operátor výroby (práca na zmeny)](https://haszno.com/hu/allasok/kulso/581934) – Dolný Kubín · **77**
+- [Nastavovač/nastavovačka na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592342) – Dolný Kubín · **75**
+- [Procesný inžinier na montáži (práca na zmeny)](https://haszno.com/hu/allasok/kulso/592339) – Dolný Kubín · **75**
+- [Údržbár elektrikár s vyhláškou § 21 (práca na zmeny)](https://haszno.com/hu/allasok/kulso/590263) – Dolný Kubín · **81**
+- [Skladník/skladníčka, práca v Dolnom Kubíne( práca na zmeny)](https://haszno.com/hu/allasok/kulso/582226) – Dolný Kubín · **81**
+- [Operátor/operátor výroby (práca na zmeny)](https://haszno.com/hu/allasok/kulso/581934) – Dolný Kubín · **79**
 
 ## Bratislavský samosprávny kraj (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **64**
+- [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **66**
 
 ## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Operátor/ka výroby na jednu zmenu – spoľahlivá práca s možnosťou rastu a stabilným zamestnaním](https://haszno.com/hu/allasok/kulso/590453) – Osloboditeľov 929/15, Krupina · **77**
+- [Operátor/ka výroby na jednu zmenu – spoľahlivá práca s možnosťou rastu a stabilným zamestnaním](https://haszno.com/hu/allasok/kulso/590453) – Osloboditeľov 929/15, Krupina · **79**
 
 ## BRV - búranie, recyklovanie, výkopy s. r. o. (1)
 
@@ -428,15 +428,15 @@ Haszno Score: **79**/100
 
 ## CAPEXUS SK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Rozpočtár/ka a prípravár/ka stavieb (interiér)](https://haszno.com/hu/allasok/kulso/585532) – Karadžičova 14, Ružinov · **77**
+- [Rozpočtár/ka a prípravár/ka stavieb (interiér)](https://haszno.com/hu/allasok/kulso/585532) – Karadžičova 14, Ružinov · **79**
 
 ## CBR,s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Rozpočtár, rozpočtárka / prípravár - prípravárka stavieb](https://haszno.com/hu/allasok/kulso/587198) – Rožkovany · **74**
+- [Rozpočtár, rozpočtárka / prípravár - prípravárka stavieb](https://haszno.com/hu/allasok/kulso/587198) – Rožkovany · **76**
 
 ## Charged Monkey s.r.o. (1)
 
@@ -446,27 +446,27 @@ Haszno Score: **76**/100
 
 ## CHETRA SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **74**
+- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **76**
 
 ## CHIRAMAX, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [prenájom kozmetiky aj s prístrojmi/IPL,Epilačný laser,Oxygen,lymfodrenáž a iné/](https://haszno.com/hu/allasok/kulso/591917) – SNP 110, Trebišov · **66**
+- [prenájom kozmetiky aj s prístrojmi/IPL,Epilačný laser,Oxygen,lymfodrenáž a iné/](https://haszno.com/hu/allasok/kulso/591917) – SNP 110, Trebišov · **68**
 
 ## CHIRANA T.Injecta, a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
+- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
 
 ## Cievna klinika Blumental s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Lekár špecialista – Angiológ / Cievny chirurg (flexibilný rozsah práce)](https://haszno.com/hu/allasok/kulso/591595) – Mýtna 48, Bratislava · **65**
+- [Lekár špecialista – Angiológ / Cievny chirurg (flexibilný rozsah práce)](https://haszno.com/hu/allasok/kulso/591595) – Mýtna 48, Bratislava · **67**
 
 ## CIMBAĽÁK s.r.o. (1)
 
@@ -545,22 +545,22 @@ Haszno Score: **78**/100
 
 ## DACHSER Slovakia a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
+- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **71**
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Wellness manažér/manažérka pre prémiový horský rezort v rámci Accor - Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582106) – Demänovská Dolina · **77**
+- [Wellness manažér/manažérka pre prémiový horský rezort v rámci Accor - Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582106) – Demänovská Dolina · **79**
 
 ## DANTEM Slovensko s. r. o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Flexibilná práca na inventúrach čaká na teba](https://haszno.com/hu/allasok/kulso/594465) – Slovakia · **57**
-- [Flexibilná práca na inventúrach čaká na teba](https://haszno.com/hu/allasok/kulso/588235) – Slovakia · **61**
+- [Flexibilná práca na inventúrach čaká na teba](https://haszno.com/hu/allasok/kulso/594465) – Slovakia · **59**
+- [Flexibilná práca na inventúrach čaká na teba](https://haszno.com/hu/allasok/kulso/588235) – Slovakia · **63**
 
 ## Danucem Slovensko a.s. (1)
 
@@ -614,9 +614,9 @@ Haszno Score: **79**/100
 
 ## Detská fakultná nemocnica s poliklinikou Banská Bystrica (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Lekár bez špecializácie v špecializačnej príprave rádiológia](https://haszno.com/hu/allasok/kulso/592351) – Námestie Ludvíka Svobodu 4, Banská Bystrica · **65**
+- [Lekár bez špecializácie v špecializačnej príprave rádiológia](https://haszno.com/hu/allasok/kulso/592351) – Námestie Ludvíka Svobodu 4, Banská Bystrica · **67**
 
 ## DEVICE s.r.o. (1)
 
@@ -644,9 +644,9 @@ Haszno Score: **69**/100
 
 ## DIPLOMAT DENTAL s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **77**
+- [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **79**
 
 ## DIW s.r.o. (2)
 
@@ -657,9 +657,9 @@ Haszno Score: **79**/100
 
 ## domy od architektov, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Rozpočtár / prípravár stavieb – rodinné domy](https://haszno.com/hu/allasok/kulso/588488) – Kazanská 4, Podunajské Biskupice, Bratislava · **66**
+- [Rozpočtár / prípravár stavieb – rodinné domy](https://haszno.com/hu/allasok/kulso/588488) – Kazanská 4, Podunajské Biskupice, Bratislava · **68**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
 
@@ -685,9 +685,9 @@ Haszno Score: **77**/100
 
 ## DT LEGAL, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Právny/a asistent/ka](https://haszno.com/hu/allasok/kulso/584532) – Bratislava · **77**
+- [Právny/a asistent/ka](https://haszno.com/hu/allasok/kulso/584532) – Bratislava · **79**
 
 ## DUNEA, a.s. (1)
 
@@ -697,9 +697,9 @@ Haszno Score: **77**/100
 
 ## dunnhumby (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **71**
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **73**
 
 ## DYNAMIK HOLDING, a.s. (2)
 
@@ -710,9 +710,9 @@ Haszno Score: **79**/100
 
 ## E.M.A. - ELEKTROMATERIÁL spol s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Pracovník e-shopu na balenie a prípravu objednávok v sklade](https://haszno.com/hu/allasok/kulso/588328) – Kpt. Uhra 2366/7, Galanta · **62**
+- [Pracovník e-shopu na balenie a prípravu objednávok v sklade](https://haszno.com/hu/allasok/kulso/588328) – Kpt. Uhra 2366/7, Galanta · **64**
 
 ## EC Pharmacies s. r. o. (2)
 
@@ -743,9 +743,9 @@ Haszno Score: **79**/100
 
 ## ELKOND HHK, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka výroby v Trstenej - Stabilná práca s atraktívnou mzdou 1 250 – 1 500 € Pridajte sa k ELKOND HHK!](https://haszno.com/hu/allasok/kulso/609036) – Trstená · **80**
+- [Operátor/ka výroby v Trstenej - Stabilná práca s atraktívnou mzdou 1 250 – 1 500 € Pridajte sa k ELKOND HHK!](https://haszno.com/hu/allasok/kulso/609036) – Trstená · **82**
 
 ## ELMAR - SK, s.r.o. (1)
 
@@ -815,9 +815,9 @@ Haszno Score: **66**/100
 
 ## Eurofins (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Technický pracovník/ pracovníčka – laborant/ka na prípravu vzoriek pre LC a GC analýzy](https://haszno.com/hu/allasok/kulso/594763) – Komjatická, Nové Zámky · **65**
+- [Technický pracovník/ pracovníčka – laborant/ka na prípravu vzoriek pre LC a GC analýzy](https://haszno.com/hu/allasok/kulso/594763) – Komjatická, Nové Zámky · **67**
 
 ## EUROGASTROP, s.r.o. (1)
 
@@ -833,9 +833,9 @@ Haszno Score: **69**/100
 
 ## Eurostyle Systems Bánovce (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **60**
+- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **62**
 
 ## EUROVIA SK, a.s. (1)
 
@@ -845,9 +845,9 @@ Haszno Score: **77**/100
 
 ## Evolveum s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/582187) – Slovakia · remote · **69**
+- [Content Specialist](https://haszno.com/hu/allasok/kulso/582187) – Slovakia · remote · **71**
 
 ## Exact Forestall s.r.o. (2)
 
@@ -864,9 +864,9 @@ Haszno Score: **74**/100
 
 ## Fakultná nemocnica s poliklinikou Nové Zámky (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lekár/ka na Ortopedickú kliniku s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/591713) – Nové Zámky · **66**
+- [Lekár/ka na Ortopedickú kliniku s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/591713) – Nové Zámky · **68**
 
 ## Famivel, s. r. o. (1)
 
@@ -897,9 +897,9 @@ Haszno Score: **77**/100
 
 ## FIMABO spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Montážnik/elektromontážnik - práca na rannú zmenu](https://haszno.com/hu/allasok/kulso/585243) – Potvorice · **69**
+- [Montážnik/elektromontážnik - práca na rannú zmenu](https://haszno.com/hu/allasok/kulso/585243) – Potvorice · **71**
 
 ## Finančné riaditeľstvo SR (1)
 
@@ -934,21 +934,21 @@ Haszno Score: **82**/100
 
 ## Fokus Studio spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Social Media Manager / Content Lead](https://haszno.com/hu/allasok/kulso/594639) – Námestovo · **60**
+- [Social Media Manager / Content Lead](https://haszno.com/hu/allasok/kulso/594639) – Námestovo · **62**
 
 ## Fond Židovského Dedičstva v Bardejove n.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **66**
+- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **68**
 
 ## Foss Fibre Optics, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pracovník vo výrobe – pracovník / pracovníčka prípravy kábla, skladanie konektorov](https://haszno.com/hu/allasok/kulso/585177) – Odborárska 52, Bratislava · **74**
+- [Pracovník vo výrobe – pracovník / pracovníčka prípravy kábla, skladanie konektorov](https://haszno.com/hu/allasok/kulso/585177) – Odborárska 52, Bratislava · **76**
 
 ## fpoho, s.r.o. (1)
 
@@ -983,9 +983,9 @@ Haszno Score: **77**/100
 
 ## GATE Slovakia s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Project Manager – eventové a brand experience projekty](https://haszno.com/hu/allasok/kulso/582194) – Slovakia · **66**
+- [Project Manager – eventové a brand experience projekty](https://haszno.com/hu/allasok/kulso/582194) – Slovakia · **68**
 
 ## GBS s.r.o. (1)
 
@@ -995,9 +995,9 @@ Haszno Score: **79**/100
 
 ## GENERAL WASH, s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Manažér/manažérka zmeny v prémiovej detailingovej autoumyvárni](https://haszno.com/hu/allasok/kulso/596086) – ZOC Max, Prielohy, Žilina-Solinky · **55**
+- [Manažér/manažérka zmeny v prémiovej detailingovej autoumyvárni](https://haszno.com/hu/allasok/kulso/596086) – ZOC Max, Prielohy, Žilina-Solinky · **57**
 
 ## GEVORKYAN, a.s. (1)
 
@@ -1023,9 +1023,9 @@ Haszno Score: **77**/100
 
 ## GRAFID, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Servisný technik / Servisná technička – príležitosť pre tých, čo chcú rásť v odbore](https://haszno.com/hu/allasok/kulso/592718) – Dubnica nad Váhom · **73**
+- [Servisný technik / Servisná technička – príležitosť pre tých, čo chcú rásť v odbore](https://haszno.com/hu/allasok/kulso/592718) – Dubnica nad Váhom · **75**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -1062,9 +1062,9 @@ Haszno Score: **81**/100
 
 ## HAGLEITNER HYGIENE SLOVENSKO s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **74**
+- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **76**
 
 ## Hair Lines s. r. o. (1)
 
@@ -1082,9 +1082,9 @@ Haszno Score: **73**/100
 
 ## HANT BA, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Prípravár/ka pre stavebnú výrobu](https://haszno.com/hu/allasok/kulso/588301) – Banskobystrický kraj, Žilinský kraj · **79**
+- [Prípravár/ka pre stavebnú výrobu](https://haszno.com/hu/allasok/kulso/588301) – Banskobystrický kraj, Žilinský kraj · **81**
 
 ## HardWood VetCare j. s. a. (2)
 
@@ -1095,9 +1095,9 @@ Haszno Score: **72**/100
 
 ## HB STEEL, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Skladník/picker - práca v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588095) – Trebatice · **74**
+- [Skladník/picker - práca v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588095) – Trebatice · **76**
 
 ## HEADSCOUT s.r.o. (4)
 
@@ -1122,21 +1122,21 @@ Haszno Score: **76**/100
 
 ## HERZ, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **64**
+- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **66**
 
 ## HOFT PLAST s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Práca predavača v lahôdkach – stabilné zamestnanie a istota](https://haszno.com/hu/allasok/kulso/585131) – Školská 1, Šamorín · **66**
+- [Práca predavača v lahôdkach – stabilné zamestnanie a istota](https://haszno.com/hu/allasok/kulso/585131) – Školská 1, Šamorín · **68**
 
 ## Holiday Inn Žilina \*\*\*\* (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Marketingový pracovník Holiday Inn Žilina \*\*\*\* m/ž](https://haszno.com/hu/allasok/kulso/585393) – Športová 2, Žilina · **61**
+- [Marketingový pracovník Holiday Inn Žilina \*\*\*\* m/ž](https://haszno.com/hu/allasok/kulso/585393) – Športová 2, Žilina · **63**
 
 ## HORTI s.r.o. (1)
 
@@ -1153,9 +1153,9 @@ Haszno Score: **72**/100
 
 ## HRC Slovakia, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Administratívna pracovníčka/pracovník pre obchodné oddelenie/práca na čiastkový úväzok](https://haszno.com/hu/allasok/kulso/591598) – Trenčín · **68**
+- [Administratívna pracovníčka/pracovník pre obchodné oddelenie/práca na čiastkový úväzok](https://haszno.com/hu/allasok/kulso/591598) – Trenčín · **70**
 
 ## HSF System SK, s.r.o. (2)
 
@@ -1172,9 +1172,9 @@ Haszno Score: **77**/100
 
 ## IBO s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/587755) – Trenčín · **74**
+- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/587755) – Trenčín · **76**
 
 ## IDEAL Automotive Malacky, s. r. o. (1)
 
@@ -1269,22 +1269,22 @@ Haszno Score: **74**/100
 
 ## International Mobility Slovakia s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **69**
-- [Zamestnaj sa ako CNC operátor priamo do kmeňa spoločnosti! Práca s atraktívnym platovým ohodnotením a bonusmy! (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/591666) – Nové Mesto nad Váhom · **71**
+- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **71**
+- [Zamestnaj sa ako CNC operátor priamo do kmeňa spoločnosti! Práca s atraktívnym platovým ohodnotením a bonusmy! (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/591666) – Nové Mesto nad Váhom · **73**
 
 ## Invest Ness s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **55**
+- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **57**
 
 ## IPčko (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Hľadáme do IPčka talentovaných odborníkov a odborníčky v oblasti psychológie a sociálnej práce. Staň sa súčasťou nášho tímu.](https://haszno.com/hu/allasok/kulso/592736) – Na vŕšku 6, Bratislava · **60**
+- [Hľadáme do IPčka talentovaných odborníkov a odborníčky v oblasti psychológie a sociálnej práce. Staň sa súčasťou nášho tímu.](https://haszno.com/hu/allasok/kulso/592736) – Na vŕšku 6, Bratislava · **62**
 
 ## ITAPS s. r. o. (1)
 
@@ -1294,15 +1294,15 @@ Haszno Score: **71**/100
 
 ## Izotech Group, spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Príprava stavieb, rozpočtovanie](https://haszno.com/hu/allasok/kulso/585816) – Nové Mesto nad Váhom · **60**
+- [Príprava stavieb, rozpočtovanie](https://haszno.com/hu/allasok/kulso/585816) – Nové Mesto nad Váhom · **62**
 
 ## Jazyková škola Volis Academy (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Hľadáme lektora/ku slovenského jazyka, príp. iných jazykov (anglického, nemeckého, španielskeho a ďalších) - pridaj sa k nášmu tímu lektorov!](https://haszno.com/hu/allasok/kulso/579341) – Štefánikova 19, Bratislava · **64**
+- [Hľadáme lektora/ku slovenského jazyka, príp. iných jazykov (anglického, nemeckého, španielskeho a ďalších) - pridaj sa k nášmu tímu lektorov!](https://haszno.com/hu/allasok/kulso/579341) – Štefánikova 19, Bratislava · **66**
 
 ## JEDEN RODIČ, n.o. (1)
 
@@ -1318,15 +1318,15 @@ Haszno Score: **70**/100
 
 ## JUDr. Barbora Gereg Kubicová, notár (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Práca na Notárskom úrade](https://haszno.com/hu/allasok/kulso/585654) – Partizánska, Turčianske Teplice · **64**
+- [Práca na Notárskom úrade](https://haszno.com/hu/allasok/kulso/585654) – Partizánska, Turčianske Teplice · **66**
 
 ## JUDr. Dominika Doušek, notár (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Asistent/ka príp. Notársky koncipient/ka na Notárskom úrade](https://haszno.com/hu/allasok/kulso/587132) – Medená 18, Bratislava · **66**
+- [Asistent/ka príp. Notársky koncipient/ka na Notárskom úrade](https://haszno.com/hu/allasok/kulso/587132) – Medená 18, Bratislava · **68**
 
 ## Júlia Mikolášová (1)
 
@@ -1342,9 +1342,9 @@ Haszno Score: **76**/100
 
 ## Kabelschlepp-Systemtechnik, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **69**
+- [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **71**
 
 ## Kallis, s.r.o. (1)
 
@@ -1373,9 +1373,9 @@ Haszno Score: **75**/100
 
 ## KATEA s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Máš rád prácu s ľuďmi a telefonovanie ti nerobí problém? Pomôž nám starať sa o zákazníko Zákaznícka podpora /Telefonická komunikácia so zákazníkmi](https://haszno.com/hu/allasok/kulso/591600) – Kolta · **60**
+- [Máš rád prácu s ľuďmi a telefonovanie ti nerobí problém? Pomôž nám starať sa o zákazníko Zákaznícka podpora /Telefonická komunikácia so zákazníkmi](https://haszno.com/hu/allasok/kulso/591600) – Kolta · **62**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -1410,9 +1410,9 @@ Haszno Score: **77**/100
 
 ## kiWision, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Expedovanie objednávok z e-shopu - príjemný tím](https://haszno.com/hu/allasok/kulso/588296) – Stará Vajnorská, Bratislava · **76**
+- [Expedovanie objednávok z e-shopu - príjemný tím](https://haszno.com/hu/allasok/kulso/588296) – Stará Vajnorská, Bratislava · **78**
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
@@ -1434,15 +1434,15 @@ Haszno Score: **79**/100
 
 ## KMT Group, s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Skladník/skladníčka - manipulant/ka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/595338) – Dolný Moštenec 259, Považská Bystrica · **57**
+- [Skladník/skladníčka - manipulant/ka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/595338) – Dolný Moštenec 259, Považská Bystrica · **59**
 
 ## KNAR, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Nová kaviareň, nová príležitosť! Hľadáme čašníčku/čašníka do KNAR Caffe vo Zvolene](https://haszno.com/hu/allasok/kulso/581755) – Námestie SNP 2497, Zvolen · **74**
+- [Nová kaviareň, nová príležitosť! Hľadáme čašníčku/čašníka do KNAR Caffe vo Zvolene](https://haszno.com/hu/allasok/kulso/581755) – Námestie SNP 2497, Zvolen · **76**
 
 ## KO Brands Trading s.r.o. (1)
 
@@ -1452,21 +1452,21 @@ Haszno Score: **77**/100
 
 ## KODIMA s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Obkladač - stavebné a dokončovacie práce](https://haszno.com/hu/allasok/kulso/592654) – Kračúnovce · **71**
+- [Obkladač - stavebné a dokončovacie práce](https://haszno.com/hu/allasok/kulso/592654) – Kračúnovce · **73**
 
 ## Komisár pre osoby so zdravotným postihnutím (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Právnik/Právnička pre oblasť kompenzácií.](https://haszno.com/hu/allasok/kulso/592392) – Bratislava · **62**
+- [Právnik/Právnička pre oblasť kompenzácií.](https://haszno.com/hu/allasok/kulso/592392) – Bratislava · **64**
 
 ## Kosice International School/European Educational Agency, n.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Príležitosť pre učiteľa/ku slovenského jazyka v IB MYP programe](https://haszno.com/hu/allasok/kulso/585821) – Poľná 1, Košice · **64**
+- [Príležitosť pre učiteľa/ku slovenského jazyka v IB MYP programe](https://haszno.com/hu/allasok/kulso/585821) – Poľná 1, Košice · **66**
 
 ## Košík.cz s.r.o. (1)
 
@@ -1537,15 +1537,15 @@ Haszno Score: **74**/100
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Príležitosť pre obchodných zástupcov/kyne - Považie - Bratislava](https://haszno.com/hu/allasok/kulso/596093) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **66**
+- [Príležitosť pre obchodných zástupcov/kyne - Považie - Bratislava](https://haszno.com/hu/allasok/kulso/596093) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **68**
 
 ## LEGRO Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **72**
+- [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **74**
 
 ## Lekárne Dr.Max (1)
 
@@ -1608,9 +1608,9 @@ Haszno Score: **76**/100
 
 ## LMT Group s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **68**
+- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **70**
 
 ## LONGLEGS s. r. o. (1)
 
@@ -1660,9 +1660,9 @@ Haszno Score: **77**/100
 
 ## Lyreco CE, SE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Práca v sklade - Lyreco - jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/585542) – Pezinok · **62**
+- [Práca v sklade - Lyreco - jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/585542) – Pezinok · **64**
 
 ## M&amp;M Personal s. r. o. (2)
 
@@ -1687,9 +1687,9 @@ Haszno Score: **71**/100
 
 ## MAN Truck &amp; Bus Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **79**
+- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **81**
 
 ## ManpowerGroup Slovensko s.r.o. (8)
 
@@ -1724,15 +1724,15 @@ Haszno Score: **72**/100
 
 ## MARIANUM - Pohrebníctvo mesta Bratislavy (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Právnička organizácie / Právnik organizácie](https://haszno.com/hu/allasok/kulso/588215) – Šafárikovo nám., Bratislava · **69**
+- [Právnička organizácie / Právnik organizácie](https://haszno.com/hu/allasok/kulso/588215) – Šafárikovo nám., Bratislava · **71**
 
 ## Marina.fund Slovakia a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Marketingový online stratég pre startupy](https://haszno.com/hu/allasok/kulso/587115) – Landererova 12, Staré Mesto, Bratislava · **75**
+- [Marketingový online stratég pre startupy](https://haszno.com/hu/allasok/kulso/587115) – Landererova 12, Staré Mesto, Bratislava · **77**
 
 ## MATADOR Automotive Vráble, a.s. (2)
 
@@ -1749,16 +1749,16 @@ Haszno Score: **67**/100
 
 ## Mateso s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [CNC frézar/ka - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/588112) – Robotnícka 4539, Považská Bystrica · **69**
-- [TIG / MIG Zvárač/ka zákazková výroba - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/585077) – Považská Bystrica · **67**
+- [CNC frézar/ka - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/588112) – Robotnícka 4539, Považská Bystrica · **71**
+- [TIG / MIG Zvárač/ka zákazková výroba - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/585077) – Považská Bystrica · **69**
 
 ## MATT Consulting, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Právnik a compliance špecialista](https://haszno.com/hu/allasok/kulso/594807) – Bratislava · **65**
+- [Právnik a compliance špecialista](https://haszno.com/hu/allasok/kulso/594807) – Bratislava · **67**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (4)
 
@@ -1771,9 +1771,9 @@ Haszno Score: **76**/100
 
 ## MC POWER, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **68**
+- [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **70**
 
 ## McDonald's (1)
 
@@ -1783,9 +1783,9 @@ Haszno Score: **64**/100
 
 ## MDclinic a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Všeobecný lekár pre dospelých / lekár v atestačnej príprave](https://haszno.com/hu/allasok/kulso/581982) – Lednické Rovne · **72**
+- [Všeobecný lekár pre dospelých / lekár v atestačnej príprave](https://haszno.com/hu/allasok/kulso/581982) – Lednické Rovne · **74**
 
 ## MECOM GROUP s.r.o. (1)
 
@@ -1795,9 +1795,9 @@ Haszno Score: **77**/100
 
 ## Media Creative Production, spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Pracovník/Pracovníčka výroby reklamy / inštalácií (živnosť)](https://haszno.com/hu/allasok/kulso/592065) – Na Karlove 1a, Banská Bystrica · **60**
+- [Pracovník/Pracovníčka výroby reklamy / inštalácií (živnosť)](https://haszno.com/hu/allasok/kulso/592065) – Na Karlove 1a, Banská Bystrica · **62**
 
 ## MEDIAMBULANCIA s. r. o. (1)
 
@@ -1813,9 +1813,9 @@ Haszno Score: **75**/100
 
 ## MEDIPRACTIC s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Pediater–Skvelá príležitosť pre atestovaných aj lekárov v príprave](https://haszno.com/hu/allasok/kulso/594620) – Bratislava · **62**
+- [Pediater–Skvelá príležitosť pre atestovaných aj lekárov v príprave](https://haszno.com/hu/allasok/kulso/594620) – Bratislava · **64**
 
 ## Medirex Group (2)
 
@@ -1833,15 +1833,15 @@ Haszno Score: **61**/100
 
 ## MEGAFLEX Slovakia, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [servisný technik/ servisná technička / práca v office, predajca pečiatok, vizitiek](https://haszno.com/hu/allasok/kulso/585582) – Vajnorská 5, Bratislava · **64**
+- [servisný technik/ servisná technička / práca v office, predajca pečiatok, vizitiek](https://haszno.com/hu/allasok/kulso/585582) – Vajnorská 5, Bratislava · **66**
 
 ## Merck Sharp &amp; Dohme, s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Marketing Intern (Student)](https://haszno.com/hu/allasok/kulso/595053) – Merck Sharp &amp; Dohme s.r.o., Einsteinova, Petržalka-Bratislava - mestská časť · **69**
+- [Marketing Intern (Student)](https://haszno.com/hu/allasok/kulso/595053) – Merck Sharp &amp; Dohme s.r.o., Einsteinova, Petržalka-Bratislava - mestská časť · **71**
 
 ## Mesto Banská Bystrica (1)
 
@@ -1851,15 +1851,15 @@ Haszno Score: **71**/100
 
 ## Mesto Brezno (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **64**
+- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **66**
 
 ## Mesto Dubnica nad Váhom (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Príslušník / príslušníčka Mestskej polície](https://haszno.com/hu/allasok/kulso/594821) – Dubnica nad Váhom · **60**
+- [Príslušník / príslušníčka Mestskej polície](https://haszno.com/hu/allasok/kulso/594821) – Dubnica nad Váhom · **62**
 
 ## Mesto Hlohovec (3)
 
@@ -1901,15 +1901,15 @@ Haszno Score: **61**/100
 
 ## Mgr. Peter Prezbruch, advokát (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Administratívny asistent / administratívna asistentka – práca z domu popri štúdiu](https://haszno.com/hu/allasok/kulso/582384) – Slovakia · remote · **66**
+- [Administratívny asistent / administratívna asistentka – práca z domu popri štúdiu](https://haszno.com/hu/allasok/kulso/582384) – Slovakia · remote · **68**
 
 ## MHM Group s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Prípravár/ka stavby (Nákupca elektroinštalačného materiálu)](https://haszno.com/hu/allasok/kulso/594977) – Nitra · **57**
+- [Prípravár/ka stavby (Nákupca elektroinštalačného materiálu)](https://haszno.com/hu/allasok/kulso/594977) – Nitra · **59**
 
 ## Michal Kurbel - KOVOMK (1)
 
@@ -1919,15 +1919,15 @@ Haszno Score: **71**/100
 
 ## MIKROS trade s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Predajca/predajkyňa so zodpovedným prístupom do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/585478) – Kapitulská, Banská Bystrica · **74**
+- [Predajca/predajkyňa so zodpovedným prístupom do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/585478) – Kapitulská, Banská Bystrica · **76**
 
 ## MIMESIS NÁBYTOK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **77**
+- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **79**
 
 ## Ministerstvo vnútra SR (1)
 
@@ -1964,9 +1964,9 @@ Haszno Score: **65**/100
 
 ## Moja správcovská s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Máte technické myslenie a radi komunikujete? Správa domov hľadá práve Vás.](https://haszno.com/hu/allasok/kulso/581912) – Bratislava · **67**
+- [Máte technické myslenie a radi komunikujete? Správa domov hľadá práve Vás.](https://haszno.com/hu/allasok/kulso/581912) – Bratislava · **69**
 
 ## Motorr Žilina, s. r. o. (1)
 
@@ -2064,9 +2064,9 @@ Haszno Score: **76**/100
 
 ## Nissens Automotive SK, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Operátor/ka výroby - Práca iba na 2 zmeny! - U nás s nástupným bonusom 1000€!](https://haszno.com/hu/allasok/kulso/594868) – Malinovského 1275/113, Čachtice · **65**
+- [Operátor/ka výroby - Práca iba na 2 zmeny! - U nás s nástupným bonusom 1000€!](https://haszno.com/hu/allasok/kulso/594868) – Malinovského 1275/113, Čachtice · **67**
 
 ## Nitriansky samosprávny kraj (1)
 
@@ -2076,28 +2076,28 @@ Haszno Score: **69**/100
 
 ## NORTHON s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **74**
+- [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **76**
 
 ## Notársky úrad JUDr. Iveta Vašková (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **60**
+- [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **62**
 
 ## Novoplast, výrobné družstvo Sereď (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Kompletážnik/Kompletážnička (ž/m) - dokončovacie práce](https://haszno.com/hu/allasok/kulso/585462) – Dolná Streda · **71**
-- [Technický prípravar/ka výroby sklolaminátov v rastúcej firme. Zabezpečte si budúcnosť v perspektívnej firme pôsobiacej pre trhy v západnej Európe!](https://haszno.com/hu/allasok/kulso/582241) – Dolná Streda · **69**
+- [Kompletážnik/Kompletážnička (ž/m) - dokončovacie práce](https://haszno.com/hu/allasok/kulso/585462) – Dolná Streda · **73**
+- [Technický prípravar/ka výroby sklolaminátov v rastúcej firme. Zabezpečte si budúcnosť v perspektívnej firme pôsobiacej pre trhy v západnej Európe!](https://haszno.com/hu/allasok/kulso/582241) – Dolná Streda · **71**
 
 ## NOVOPRINT SLOVENSKO s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **63**
+- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **65**
 
 ## O2 Financial Services s.r.o. (1)
 
@@ -2113,9 +2113,9 @@ Haszno Score: **69**/100
 
 ## Oerlikon Balzers Coating Slovakia s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Fixture Engineer / Konštruktér výrobných prípravkov (m/ž)](https://haszno.com/hu/allasok/kulso/608904) – Veľká Ida 770, Veľká Ida · **72**
+- [Fixture Engineer / Konštruktér výrobných prípravkov (m/ž)](https://haszno.com/hu/allasok/kulso/608904) – Veľká Ida 770, Veľká Ida · **74**
 
 ## OK AMBULANCIA, a. s. (2)
 
@@ -2132,9 +2132,9 @@ Haszno Score: **66**/100
 
 ## Omnicom Media Group, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Media Specialist](https://haszno.com/hu/allasok/kulso/590353) – Pribinova 34, Bratislava · **77**
+- [Media Specialist](https://haszno.com/hu/allasok/kulso/590353) – Pribinova 34, Bratislava · **79**
 
 ## ON Semiconductor Slovakia, a.s. (1)
 
@@ -2144,9 +2144,9 @@ Haszno Score: **81**/100
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [TPP \| mzda od 7.20 €hod. v čistom + tringelty, dovolenky a príplatky – hľadáme čašníka/čku alebo barmana/ku v centre Trenčína - Dubai Cafe](https://haszno.com/hu/allasok/kulso/582380) – Mierové námestie, Trenčín · **74**
+- [TPP \| mzda od 7.20 €hod. v čistom + tringelty, dovolenky a príplatky – hľadáme čašníka/čku alebo barmana/ku v centre Trenčína - Dubai Cafe](https://haszno.com/hu/allasok/kulso/582380) – Mierové námestie, Trenčín · **76**
 
 ## Orange Slovensko, a.s. (1)
 
@@ -2174,9 +2174,9 @@ Haszno Score: **71**/100
 
 ## PADALA a spol., s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Fakturant/prípravar/cenár](https://haszno.com/hu/allasok/kulso/592288) – Žilinská cesta 531/102, Lietavská Lúčka · **64**
+- [Fakturant/prípravar/cenár](https://haszno.com/hu/allasok/kulso/592288) – Žilinská cesta 531/102, Lietavská Lúčka · **66**
 
 ## PadthaiWokBar (1)
 
@@ -2199,10 +2199,10 @@ Haszno Score: **83**/100
 
 ## pelicantravel.com s.r.o (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Growth Marketing Specialist / Manager – SK, CZ &amp; HU Market](https://haszno.com/hu/allasok/kulso/592005) – Eurovea, Pribinova, Bratislava · **71**
-- [Marketing Tech &amp; AI Automation Specialist](https://haszno.com/hu/allasok/kulso/592004) – Eurovea, Pribinova, Bratislava · **71**
+- [Growth Marketing Specialist / Manager – SK, CZ &amp; HU Market](https://haszno.com/hu/allasok/kulso/592005) – Eurovea, Pribinova, Bratislava · **73**
+- [Marketing Tech &amp; AI Automation Specialist](https://haszno.com/hu/allasok/kulso/592004) – Eurovea, Pribinova, Bratislava · **73**
 
 ## Penta Bank, a. s. (8)
 
@@ -2228,9 +2228,9 @@ Haszno Score: **72**/100
 
 ## Pepco Slovakia s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Senior Brand Communication Specialist for Czechia and Slovakia - Maternity leave cover](https://haszno.com/hu/allasok/kulso/587068) – Nevädzová 6, Bratislava · **82**
+- [Senior Brand Communication Specialist for Czechia and Slovakia - Maternity leave cover](https://haszno.com/hu/allasok/kulso/587068) – Nevädzová 6, Bratislava · **84**
 
 ## PERSONALITY, s.r.o. (2)
 
@@ -2241,10 +2241,10 @@ Haszno Score: **80**/100
 
 ## Personálna agentúra MAMUT (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Hľadáme príjemnú posilu na recepciu v Bratislave - Staré Mesto.](https://haszno.com/hu/allasok/kulso/595305) – Bratislava · **58**
-- [Výrobný operátor na kontrolu kvality - práca v Nitre s možnosťou záloh](https://haszno.com/hu/allasok/kulso/582420) – Lužianky · **69**
+- [Hľadáme príjemnú posilu na recepciu v Bratislave - Staré Mesto.](https://haszno.com/hu/allasok/kulso/595305) – Bratislava · **60**
+- [Výrobný operátor na kontrolu kvality - práca v Nitre s možnosťou záloh](https://haszno.com/hu/allasok/kulso/582420) – Lužianky · **71**
 
 ## PETRIO, a.s. (1)
 
@@ -2272,9 +2272,9 @@ Haszno Score: **77**/100
 
 ## PIMA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **74**
+- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **76**
 
 ## PLANEO (1)
 
@@ -2290,9 +2290,9 @@ Haszno Score: **69**/100
 
 ## Plzeňský Prazdroj, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/581846) – Veľký Šariš · **74**
+- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/581846) – Veľký Šariš · **76**
 
 ## PMB Slovakia, s.r.o. (1)
 
@@ -2321,11 +2321,11 @@ Haszno Score: **81**/100
 
 ## Praktická Ambulancia, s.r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m) - Žilina](https://haszno.com/hu/allasok/kulso/594458) – Žilina · **73**
-- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m)- Banská Bystrica](https://haszno.com/hu/allasok/kulso/592550) – Banská Bystrica · **73**
-- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m) Bratislava](https://haszno.com/hu/allasok/kulso/591900) – Bratislava · **77**
+- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m) - Žilina](https://haszno.com/hu/allasok/kulso/594458) – Žilina · **75**
+- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m)- Banská Bystrica](https://haszno.com/hu/allasok/kulso/592550) – Banská Bystrica · **75**
+- [Všeobecný praktický lekár pre dospelých/Lekár v príprave 6 hod/denne (ž/m) Bratislava](https://haszno.com/hu/allasok/kulso/591900) – Bratislava · **79**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
@@ -2335,9 +2335,9 @@ Haszno Score: **52**/100
 
 ## Press Play Media Makers (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Social media manažér/ka – správa sociálnych sietí pre klientov](https://haszno.com/hu/allasok/kulso/588500) – Medený Hámor, Banská Bystrica · **64**
+- [Social media manažér/ka – správa sociálnych sietí pre klientov](https://haszno.com/hu/allasok/kulso/588500) – Medený Hámor, Banská Bystrica · **66**
 
 ## Prince Charming s. r. o. (1)
 
@@ -2420,15 +2420,15 @@ Haszno Score: **70**/100
 
 ## R &amp; D MOLD MACHINING, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Skúsený/á CNC frézar/frézarka - práca v nástrojárni iba na 2 zmeny!](https://haszno.com/hu/allasok/kulso/585272) – Považská Bystrica-Orlové · **74**
+- [Skúsený/á CNC frézar/frézarka - práca v nástrojárni iba na 2 zmeny!](https://haszno.com/hu/allasok/kulso/585272) – Považská Bystrica-Orlové · **76**
 
 ## Rada pre mediálne služby (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Právnik/právnička](https://haszno.com/hu/allasok/kulso/594976) – Palisády, Bratislava · **57**
+- [Právnik/právnička](https://haszno.com/hu/allasok/kulso/594976) – Palisády, Bratislava · **59**
 
 ## RASPB, s.r.o. (2)
 
@@ -2439,9 +2439,9 @@ Haszno Score: **83**/100
 
 ## Ray Service, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Špecialista/ -tka technickej prípravy výroby](https://haszno.com/hu/allasok/kulso/588272) – Veľký Slavkov · **75**
+- [Špecialista/ -tka technickej prípravy výroby](https://haszno.com/hu/allasok/kulso/588272) – Veľký Slavkov · **77**
 
 ## Reas.cz/Ocenujem.sk (2)
 
@@ -2472,27 +2472,27 @@ Haszno Score: **79**/100
 
 ## Ringier Slovakia Media, s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Hľadáme Kameramana/Kameramanku a video editora/ku](https://haszno.com/hu/allasok/kulso/584443) – Bratislava · **70**
+- [Hľadáme Kameramana/Kameramanku a video editora/ku](https://haszno.com/hu/allasok/kulso/584443) – Bratislava · **72**
 
 ## Row &amp; Slide s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Marketing Consultant](https://haszno.com/hu/allasok/kulso/592018) – Košice · **72**
+- [Marketing Consultant](https://haszno.com/hu/allasok/kulso/592018) – Košice · **74**
 
 ## Royal Bays s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Marketing, Events &amp; Client Relations Specialist](https://haszno.com/hu/allasok/kulso/585112) – Royal Bays Golf Club &amp; Bar, Royal Bays, Stará Vajnorská 11, Bratislava · **72**
+- [Marketing, Events &amp; Client Relations Specialist](https://haszno.com/hu/allasok/kulso/585112) – Royal Bays Golf Club &amp; Bar, Royal Bays, Stará Vajnorská 11, Bratislava · **74**
 
 ## RS Mansory s.r.o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **58**
+- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **60**
 
 ## Ružinovský domov seniorov (2)
 
@@ -2503,9 +2503,9 @@ Haszno Score: **67**/100
 
 ## Rübig SK, k.s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Šaržovač - Príprava výroby](https://haszno.com/hu/allasok/kulso/581876) – Západná 50, Prievidza II. Píly · **66**
+- [Šaržovač - Príprava výroby](https://haszno.com/hu/allasok/kulso/581876) – Západná 50, Prievidza II. Píly · **68**
 
 ## S.R.WELDINGSTEEL (2)
 
@@ -2523,15 +2523,15 @@ Haszno Score: **74**/100
 
 ## SALESROUTE s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **73**
+- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **75**
 
 ## SAMUI, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **66**
+- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **68**
 
 ## SANTE beauty and body s.r.o. (1)
 
@@ -2565,9 +2565,9 @@ Haszno Score: **81**/100
 
 ## SERIO s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **75**
+- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **77**
 
 ## SEZ DK a.s. (1)
 
@@ -2577,15 +2577,15 @@ Haszno Score: **80**/100
 
 ## SFC, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [„Právnik / právnička – s možnosťou advokátskej koncipientskej praxe“](https://haszno.com/hu/allasok/kulso/585064) – Račianska 17, Bratislava · **72**
+- [„Právnik / právnička – s možnosťou advokátskej koncipientskej praxe“](https://haszno.com/hu/allasok/kulso/585064) – Račianska 17, Bratislava · **74**
 
 ## SGS Slovakia spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [CRM Backoffice Assistant](https://haszno.com/hu/allasok/kulso/585093) – Košice - mestská časť Západ · **66**
+- [CRM Backoffice Assistant](https://haszno.com/hu/allasok/kulso/585093) – Košice - mestská časť Západ · **68**
 
 ## SHP Group (1)
 
@@ -2620,16 +2620,16 @@ Haszno Score: **71**/100
 
 ## Skanska SK a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Bratislava)](https://haszno.com/hu/allasok/kulso/594945) – Bratislava · **70**
-- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Kysucké Nové Mesto)](https://haszno.com/hu/allasok/kulso/582219) – Kysucké Nové Mesto · **79**
+- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Bratislava)](https://haszno.com/hu/allasok/kulso/594945) – Bratislava · **72**
+- [Prípravár-ka/cenový kalkulant-ka pre inžinierske staviteľstvo (Kysucké Nové Mesto)](https://haszno.com/hu/allasok/kulso/582219) – Kysucké Nové Mesto · **81**
 
 ## SKELETON, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Špecialista/ Špecialistka stavebno - technickej prípravy stavieb (výrobný prípravár/ výrobná prípravárka)](https://haszno.com/hu/allasok/kulso/584399) – Jarovce · **72**
+- [Špecialista/ Špecialistka stavebno - technickej prípravy stavieb (výrobný prípravár/ výrobná prípravárka)](https://haszno.com/hu/allasok/kulso/584399) – Jarovce · **74**
 
 ## Skupina Metrostav (1)
 
@@ -2646,21 +2646,21 @@ Haszno Score: **81**/100
 
 ## Slavia Medical 3, s. r. o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **56**
+- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **58**
 
 ## Slavia Medical 4, s. r. o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594855) – Gelnica · **56**
+- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594855) – Gelnica · **58**
 
 ## Slavia Medical 5, s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594852) – Liesek · **54**
+- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594852) – Liesek · **56**
 
 ## Slofit, s.r.o. (1)
 
@@ -2670,9 +2670,9 @@ Haszno Score: **76**/100
 
 ## SLOSO SERVIS s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Referentka/asistentka obsluhy a príjmu - auto pneu centrum](https://haszno.com/hu/allasok/kulso/588254) – Zvolen · **74**
+- [Referentka/asistentka obsluhy a príjmu - auto pneu centrum](https://haszno.com/hu/allasok/kulso/588254) – Zvolen · **76**
 
 ## SLOVAK PROPERTY GROUP a.s. (2)
 
@@ -2716,9 +2716,9 @@ Haszno Score: **74**/100
 
 ## Slovenská záručná a rozvojová banka, a. s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Príležitosť pre IT nadšenca v oblasti systémovej správy](https://haszno.com/hu/allasok/kulso/587907) – Štefánikova 27, Bratislava · **77**
+- [Príležitosť pre IT nadšenca v oblasti systémovej správy](https://haszno.com/hu/allasok/kulso/587907) – Štefánikova 27, Bratislava · **79**
 
 ## Slovenské elektrárne, a.s. (2)
 
@@ -2775,21 +2775,21 @@ Haszno Score: **75**/100
 
 ## SPIE (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Junior elektro projektant/ka / prípravár/ka cenových ponúk slaboprúd &amp; AI](https://haszno.com/hu/allasok/kulso/588321) – INVIZO s.r.o., Sekurisova, Dúbravka, Bratislava · **67**
+- [Junior elektro projektant/ka / prípravár/ka cenových ponúk slaboprúd &amp; AI](https://haszno.com/hu/allasok/kulso/588321) – INVIZO s.r.o., Sekurisova, Dúbravka, Bratislava · **69**
 
 ## Spišská katolícka charita (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **66**
+- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **68**
 
 ## Správa ciest Trenčianskeho samosprávneho kraja (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Účtovník/Účtovníčka v príspevkovej organizácii](https://haszno.com/hu/allasok/kulso/585639) – Brnianska 3, Zlatovce, Trenčín · **66**
+- [Účtovník/Účtovníčka v príspevkovej organizácii](https://haszno.com/hu/allasok/kulso/585639) – Brnianska 3, Zlatovce, Trenčín · **68**
 
 ## ŠPRINT plus, s.r.o. (1)
 
@@ -2817,21 +2817,21 @@ Haszno Score: **62**/100
 
 ## startsro s.r.o (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme študenta práva do mladého kolektívu](https://haszno.com/hu/allasok/kulso/584503) – SKY PARK Offices I Alto Real Estate, Bottova, Bratislava · **74**
+- [Hľadáme študenta práva do mladého kolektívu](https://haszno.com/hu/allasok/kulso/584503) – SKY PARK Offices I Alto Real Estate, Bottova, Bratislava · **76**
 
 ## Štátny fond rozvoja bývania (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Právnik/právnička - zastupovanie počas materskej a rodičovskej dovolenky](https://haszno.com/hu/allasok/kulso/582484) – Lamačská cesta 8, Bratislava · **69**
+- [Právnik/právnička - zastupovanie počas materskej a rodičovskej dovolenky](https://haszno.com/hu/allasok/kulso/582484) – Lamačská cesta 8, Bratislava · **71**
 
 ## Stav-Shop s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Hľadáme skúseného vodiča kamiónu pre stabilnú prácu v našej firme](https://haszno.com/hu/allasok/kulso/588471) – Štvrtok na Ostrove · **66**
+- [Hľadáme skúseného vodiča kamiónu pre stabilnú prácu v našej firme](https://haszno.com/hu/allasok/kulso/588471) – Štvrtok na Ostrove · **68**
 
 ## STAVEX Košice s.r.o. (1)
 
@@ -2841,9 +2841,9 @@ Haszno Score: **79**/100
 
 ## Steelcon Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Pracovník / pracovníčka vo výrobe - zámočnícke práce](https://haszno.com/hu/allasok/kulso/587948) – Priemyselný park Veľka Ida, E571, Veľká Ida · **77**
+- [Pracovník / pracovníčka vo výrobe - zámočnícke práce](https://haszno.com/hu/allasok/kulso/587948) – Priemyselný park Veľka Ida, E571, Veľká Ida · **79**
 
 ## Stellantis (Trnavská automobilka) (5)
 
@@ -2864,9 +2864,9 @@ Haszno Score: **70**/100
 
 ## Štvorkolky SK s.r.o (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Práca so štvorkolkami](https://haszno.com/hu/allasok/kulso/582227) – Veľký Biel · **72**
+- [Práca so štvorkolkami](https://haszno.com/hu/allasok/kulso/582227) – Veľký Biel · **74**
 
 ## Symprove (1)
 
@@ -2906,11 +2906,11 @@ Haszno Score: **77**/100
 
 ## TANDEM personal partner s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Nový rok – nová príležitosť! Pracuj ako operátor/ka CNC strojov](https://haszno.com/hu/allasok/kulso/633478) – Medzev · **80**
-- [Začni nový rok s novou prácou v automotive!](https://haszno.com/hu/allasok/kulso/633475) – Košice · **82**
-- [Práca vo výrobe - automobilový priemysel](https://haszno.com/hu/allasok/kulso/585451) – Košice · **79**
+- [Nový rok – nová príležitosť! Pracuj ako operátor/ka CNC strojov](https://haszno.com/hu/allasok/kulso/633478) – Medzev · **82**
+- [Začni nový rok s novou prácou v automotive!](https://haszno.com/hu/allasok/kulso/633475) – Košice · **84**
+- [Práca vo výrobe - automobilový priemysel](https://haszno.com/hu/allasok/kulso/585451) – Košice · **81**
 
 ## Tate &amp; Lyle Boleraz, s.r.o. (2)
 
@@ -2962,15 +2962,15 @@ Haszno Score: **74**/100
 
 ## Tiles s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Hľadáme skúseného fasádnika na prácu v stabilnej firme](https://haszno.com/hu/allasok/kulso/595163) – Bratislava · **65**
+- [Hľadáme skúseného fasádnika na prácu v stabilnej firme](https://haszno.com/hu/allasok/kulso/595163) – Bratislava · **67**
 
 ## TODEA, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Špecialista na detailing a prípravu vozidiel na predaj](https://haszno.com/hu/allasok/kulso/587188) – Bratislava · **66**
+- [Špecialista na detailing a prípravu vozidiel na predaj](https://haszno.com/hu/allasok/kulso/587188) – Bratislava · **68**
 
 ## Todos Panónska s. r. o. (2)
 
@@ -2981,15 +2981,15 @@ Haszno Score: **71**/100
 
 ## Todos s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **77**
+- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **79**
 
 ## Tomra (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **66**
+- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **68**
 
 ## Torsus Slovakia, s. r. o. (1)
 
@@ -2999,9 +2999,9 @@ Haszno Score: **73**/100
 
 ## Totuus, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Projektant - Špecialista požiarnej ochrany\: Získaj jedinečnú príležitosť pracovať na veľkých projektoch s odborníkmi!](https://haszno.com/hu/allasok/kulso/585684) – Slovakia · remote · **64**
+- [Projektant - Špecialista požiarnej ochrany\: Získaj jedinečnú príležitosť pracovať na veľkých projektoch s odborníkmi!](https://haszno.com/hu/allasok/kulso/585684) – Slovakia · remote · **66**
 
 ## TRANSFER \| Personálna agentúra (27)
 
@@ -3070,9 +3070,9 @@ Haszno Score: **71**/100
 
 ## TÜV Thüringen Slovakia s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Inšpektor Oprávnenej právnickej osoby - Nitra, Bratislava, Banská Bystrica, Prešov](https://haszno.com/hu/allasok/kulso/587797) – Nitra · **66**
+- [Inšpektor Oprávnenej právnickej osoby - Nitra, Bratislava, Banská Bystrica, Prešov](https://haszno.com/hu/allasok/kulso/587797) – Nitra · **68**
 
 ## TV JOJ (1)
 
@@ -3089,9 +3089,9 @@ Haszno Score: **78**/100
 
 ## UMAKOV Group, a. s. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Práca skladníka/čky s VZV v dynamickej firme – priateľský kolektív a istota zamestnania](https://haszno.com/hu/allasok/kulso/595289) – Hornádska, Krompachy · **57**
+- [Práca skladníka/čky s VZV v dynamickej firme – priateľský kolektív a istota zamestnania](https://haszno.com/hu/allasok/kulso/595289) – Hornádska, Krompachy · **59**
 
 ## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
 
@@ -3117,16 +3117,16 @@ Haszno Score: **69**/100
 
 ## Univerzitná nemocnica Bratislava (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Sestra- Náborový príspevok 4000 EUR !](https://haszno.com/hu/allasok/kulso/595146) – Bratislava, Pažítková, Ružinov · **65**
-- [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **65**
+- [Sestra- Náborový príspevok 4000 EUR !](https://haszno.com/hu/allasok/kulso/595146) – Bratislava, Pažítková, Ružinov · **67**
+- [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **67**
 
 ## Univerzitná nemocnica Martin (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **57**
+- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **59**
 
 ## Úrad pre verejné obstarávanie (1)
 
@@ -3142,22 +3142,22 @@ Haszno Score: **69**/100
 
 ## V + V JASNÁ, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Recepčná / Recepčný – práca v hoteli](https://haszno.com/hu/allasok/kulso/582373) – Demänovská Dolina · **74**
+- [Recepčná / Recepčný – práca v hoteli](https://haszno.com/hu/allasok/kulso/582373) – Demänovská Dolina · **76**
 
 ## VALLOS s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Prípravár (ka) materiálu pre výrobu](https://haszno.com/hu/allasok/kulso/593889) – Žilina · **71**
+- [Prípravár (ka) materiálu pre výrobu](https://haszno.com/hu/allasok/kulso/593889) – Žilina · **73**
 
 ## VALTEC spol.s r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný a technický zástupca/zástupkyňa– Západné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609060) – Bratislavský kraj · **72**
-- [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **72**
+- [Obchodný a technický zástupca/zástupkyňa– Západné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609060) – Bratislavský kraj · **74**
+- [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **74**
 
 ## VEDOS, s.r.o. (2)
 
@@ -3187,17 +3187,17 @@ Haszno Score: **74**/100
 
 ## Vicente Torns Slovakia, a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci/Vedúca zmeny (základná mzda\: 1300€ + 300€ bonus, plus príplatky podľa zákona cca 400 EUR mesačne)](https://haszno.com/hu/allasok/kulso/590257) – Veľké Kosihy · **77**
-- [Technik kvality - nástupný plat brutto 1036€ + 100€ bonus ( plus príplatky podľa zákona cca 450 EUR) + doprava zdarma](https://haszno.com/hu/allasok/kulso/587885) – Veľké Kosihy · **77**
-- [Operátor / operátorka výroby - nástupný plat brutto 1042€ + od 100 do 220€ bonus - plus príplatky podľa zákona cca. 450€ + doprava zdarma](https://haszno.com/hu/allasok/kulso/587878) – Športová 348, Veľké Kosihy · **77**
+- [Vedúci/Vedúca zmeny (základná mzda\: 1300€ + 300€ bonus, plus príplatky podľa zákona cca 400 EUR mesačne)](https://haszno.com/hu/allasok/kulso/590257) – Veľké Kosihy · **79**
+- [Technik kvality - nástupný plat brutto 1036€ + 100€ bonus ( plus príplatky podľa zákona cca 450 EUR) + doprava zdarma](https://haszno.com/hu/allasok/kulso/587885) – Veľké Kosihy · **79**
+- [Operátor / operátorka výroby - nástupný plat brutto 1042€ + od 100 do 220€ bonus - plus príplatky podľa zákona cca. 450€ + doprava zdarma](https://haszno.com/hu/allasok/kulso/587878) – Športová 348, Veľké Kosihy · **79**
 
 ## Victory sport, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Gravírovač - grafik pre laser, gravirovanie a UV potlač - znalosť programu Corel DRAW nevyhnutná.](https://haszno.com/hu/allasok/kulso/585564) – Junácka 6, Bratislava · **64**
+- [Gravírovač - grafik pre laser, gravirovanie a UV potlač - znalosť programu Corel DRAW nevyhnutná.](https://haszno.com/hu/allasok/kulso/585564) – Junácka 6, Bratislava · **66**
 
 ## Viera - Láska - Nádej, o.z. (1)
 
@@ -3207,9 +3207,9 @@ Haszno Score: **62**/100
 
 ## VisionX by FASHIONOPTIC (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Práca v exkluzívnej očnej optike Poprad](https://haszno.com/hu/allasok/kulso/579410) – Forum Poprad, Námestie svätého Egídia, Poprad · **69**
+- [Práca v exkluzívnej očnej optike Poprad](https://haszno.com/hu/allasok/kulso/579410) – Forum Poprad, Námestie svätého Egídia, Poprad · **71**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (1)
 
@@ -3256,9 +3256,9 @@ Haszno Score: **80**/100
 
 ## WAKAKA s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hľadáme spoľahlivého pracovníka do jedálne s príjemným prístupom](https://haszno.com/hu/allasok/kulso/579380) – Košice, Xinquan · **74**
+- [Hľadáme spoľahlivého pracovníka do jedálne s príjemným prístupom](https://haszno.com/hu/allasok/kulso/579380) – Košice, Xinquan · **76**
 
 ## Welding, s.r.o. (3)
 
@@ -3311,18 +3311,18 @@ Haszno Score: **71**/100
 
 ## WINFA, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Obsluha CNC páliaceho stroja - laser, plazma - Práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/585580) – Trnava-Rázcestie · **64**
+- [Obsluha CNC páliaceho stroja - laser, plazma - Práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/585580) – Trnava-Rázcestie · **66**
 
 ## Wolt Slovensko s. r. o. (4)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **62**
-- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **67**
-- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **67**
-- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **67**
+- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **64**
+- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **69**
+- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **69**
+- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **69**
 
 ## woodbard s. r. o. (1)
 
@@ -3344,9 +3344,9 @@ Haszno Score: **79**/100
 
 ## Wüstenrot (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Právnik/čka – likvidátor/ka poistenia právnej ochrany](https://haszno.com/hu/allasok/kulso/587819) – Bratislava · **69**
+- [Právnik/čka – likvidátor/ka poistenia právnej ochrany](https://haszno.com/hu/allasok/kulso/587819) – Bratislava · **71**
 
 ## XENEX, s.r.o. (1)
 

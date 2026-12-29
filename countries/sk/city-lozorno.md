@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-30 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+30 open jobs · 17 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **56**/100
 
 ## DACHSER Slovakia a. s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **65**
-- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
+- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **67**
+- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **71**
 
 ## EF Logistic Services s.r.o. (4)
 
@@ -44,9 +44,9 @@ Haszno Score: **79**/100
 
 ## Hotel \*\*\* Karpatský dvor (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Čašník/Čašníčka s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/590361) – Karpatský dvor Hotel, Námestie sv. Kataríny, Lozorno · **64**
+- [Čašník/Čašníčka s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/590361) – Karpatský dvor Hotel, Námestie sv. Kataríny, Lozorno · **66**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **74**/100
 
 ## Jobteq Solutions, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **68**
+- [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **70**
 
 ## Manuvia, a. s. (2)
 
@@ -75,9 +75,9 @@ Haszno Score: **79**/100
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **75**
 
 ## OPmobility (8)
 
@@ -119,6 +119,6 @@ Haszno Score: **76**/100
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Elektrotechnik / Elektrotechnička údržby](https://haszno.com/hu/allasok/kulso/582191) – Lozorno 1006, Lozorno · **77**
+- [Elektrotechnik / Elektrotechnička údržby](https://haszno.com/hu/allasok/kulso/582191) – Lozorno 1006, Lozorno · **79**

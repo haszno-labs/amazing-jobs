@@ -18,9 +18,9 @@ Haszno Score: **71**/100
 
 ## CROMATOP, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **68**
+- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **70**
 
 ## Danfoss (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **64**/100
 
 ## Desma Slovakia s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [CNC operátor / operátorka](https://haszno.com/hu/allasok/kulso/582358) – Šebešťanová, Považská Bystrica · **74**
+- [CNC operátor / operátorka](https://haszno.com/hu/allasok/kulso/582358) – Šebešťanová, Považská Bystrica · **76**
 
 ## DRB Dongil Rubber Belt Slovakia, s.r.o. (6)
 
@@ -74,9 +74,9 @@ Haszno Score: **77**/100
 
 ## GAJOS, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Bezpečnostný technik/technička, technik/technička PO](https://haszno.com/hu/allasok/kulso/585244) – Považská Bystrica · **74**
+- [Bezpečnostný technik/technička, technik/technička PO](https://haszno.com/hu/allasok/kulso/585244) – Považská Bystrica · **76**
 
 ## GoodWill Recruitment, s.r.o. (1)
 
@@ -128,15 +128,15 @@ Haszno Score: **72**/100
 
 ## KMT Group, s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Skladník/skladníčka - manipulant/ka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/595338) – Dolný Moštenec 259, Považská Bystrica · **57**
+- [Skladník/skladníčka - manipulant/ka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/595338) – Dolný Moštenec 259, Považská Bystrica · **59**
 
 ## Koruna, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Predavač/pokladník - predavačka/pokladníčka KORUNA Považská Bystrica](https://haszno.com/hu/allasok/kulso/595004) – Laca Novomeského, Považská Bystrica · **60**
+- [Predavač/pokladník - predavačka/pokladníčka KORUNA Považská Bystrica](https://haszno.com/hu/allasok/kulso/595004) – Laca Novomeského, Považská Bystrica · **62**
 
 ## KRP, s.r.o. (4)
 
@@ -149,9 +149,9 @@ Haszno Score: **76**/100
 
 ## Lekáreň Tília (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Hľadáme farmaceutického laboranta s vášňou pre dermoporadenstvo](https://haszno.com/hu/allasok/kulso/596054) – Centrum 14/19, Považská Bystrica · **55**
+- [Hľadáme farmaceutického laboranta s vášňou pre dermoporadenstvo](https://haszno.com/hu/allasok/kulso/596054) – Centrum 14/19, Považská Bystrica · **57**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -168,16 +168,16 @@ Haszno Score: **66**/100
 
 ## Mateso s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [CNC frézar/ka - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/588112) – Robotnícka 4539, Považská Bystrica · **69**
-- [TIG / MIG Zvárač/ka zákazková výroba - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/585077) – Považská Bystrica · **67**
+- [CNC frézar/ka - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/588112) – Robotnícka 4539, Považská Bystrica · **71**
+- [TIG / MIG Zvárač/ka zákazková výroba - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/585077) – Považská Bystrica · **69**
 
 ## MB idea SK, s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Senior CAD Engineer – CATIA](https://haszno.com/hu/allasok/kulso/595061) – Považská Bystrica · **59**
+- [Senior CAD Engineer – CATIA](https://haszno.com/hu/allasok/kulso/595061) – Považská Bystrica · **61**
 
 ## MD-MAX s. r. o. (1)
 

@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 34 new in 24 h
+696 open jobs · 97 companies · Haszno Score 75/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Masabi – Poland · remote · **80** · 🆕
 - [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – RubyPlay – Poland · **73** · 🆕
 - [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Specjalistka/Specjalista ds. kultury i rozwoju przywództwa](https://haszno.com/hu/allasok/kulso/772343) – PKO Bank Polski – Polonia · **86** · 🆕
@@ -253,9 +254,9 @@ Haszno Score: **77**/100
 
 ## Codest Ltd. Company No. 12590542, VAT number\: GB363431020 (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Poland · **71**
+- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Poland · **73**
 
 ## CommIT (1)
 
@@ -271,21 +272,21 @@ Haszno Score: **70**/100
 
 ## Consilio LLC (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Poland · **85**
+- [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Poland · **83**
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **70**
+- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **68**
 
 ## Coupa Software, Inc. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **74**
+- [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **76**
 
 ## Description Ciklum (1)
 
@@ -326,9 +327,9 @@ Haszno Score: **80**/100
 
 ## EAGERDEVS.COM (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Digital Workplace SME (MS365)](https://haszno.com/hu/allasok/kulso/598525) – Poland · **63**
+- [Digital Workplace SME (MS365)](https://haszno.com/hu/allasok/kulso/598525) – Poland · **65**
 
 ## Ehvert Engineering Inc. (1)
 
@@ -735,6 +736,12 @@ Haszno Score: **70**/100
 - [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **70**
 - [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **70**
 
+## Masabi (1)
+
+Haszno Score: **80**/100
+
+- [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Poland · remote · **80** · 🆕
+
 ## Mindrift (4)
 
 Haszno Score: **75**/100
@@ -795,9 +802,9 @@ Haszno Score: **81**/100
 
 ## OpenAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Account Director, Central and Eastern Europe / Ukraine](https://haszno.com/hu/allasok/kulso/537331) – Poland · remote · **80**
+- [Account Director, Central and Eastern Europe / Ukraine](https://haszno.com/hu/allasok/kulso/537331) – Poland · remote · **75**
 
 ## OpenX (1)
 
@@ -838,9 +845,9 @@ Haszno Score: **68**/100
 
 ## OX Security (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **73**
+- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **75**
 
 ## Össur (1)
 
@@ -1062,17 +1069,17 @@ Haszno Score: **76**/100
 
 ## Spyrosoft Ltd (3)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **85**
-- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **85**
-- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **85**
+- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **83**
+- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **83**
+- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **83**
 
 ## Steel International Sp. z o.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Asistent/ka obchodného oddelenia – Poznaň, Poľsko](https://haszno.com/hu/allasok/kulso/585238) – Poznaň, Poľsko · **74**
+- [Asistent/ka obchodného oddelenia – Poznaň, Poľsko](https://haszno.com/hu/allasok/kulso/585238) – Poznaň, Poľsko · **76**
 
 ## Storware Sp. z o.o. (1)
 

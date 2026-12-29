@@ -175,9 +175,9 @@ Haszno Score: **74**/100
 
 ## FixDistribution s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Obchodný zástupca pre Rakúsko s nemčinou – čerpacie stanice](https://haszno.com/hu/allasok/kulso/585239) – Rakúsko · **67**
+- [Obchodný zástupca pre Rakúsko s nemčinou – čerpacie stanice](https://haszno.com/hu/allasok/kulso/585239) – Rakúsko · **69**
 
 ## Fusion Consulting (1)
 
@@ -209,9 +209,9 @@ Haszno Score: **79**/100
 
 ## HCMS s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **74**
+- [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **76**
 
 ## hello again GmbH (1)
 
@@ -234,15 +234,15 @@ Haszno Score: **68**/100
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **66**
+- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **68**
 
 ## LAPINTRANS, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Vodič/ Vodička MKD](https://haszno.com/hu/allasok/kulso/592215) – Banskobystrický kraj, Rakúsko · **68**
+- [Vodič/ Vodička MKD](https://haszno.com/hu/allasok/kulso/592215) – Banskobystrický kraj, Rakúsko · **70**
 
 ## Lepšia Práca (1)
 
@@ -265,9 +265,9 @@ Haszno Score: **73**/100
 
 ## MAPEI SK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Technológ betónu](https://haszno.com/hu/allasok/kulso/582346) – Rakúsko · **77**
+- [Technológ betónu](https://haszno.com/hu/allasok/kulso/582346) – Rakúsko · **79**
 
 ## MARKMONT, s.r.o. (2)
 
@@ -415,9 +415,9 @@ Haszno Score: **76**/100
 
 ## SEPS, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **65**
+- [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **67**
 
 ## SPAR Österreich (136)
 

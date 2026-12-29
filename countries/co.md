@@ -51,9 +51,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **72**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
 
 ## Codekeeper (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **70**/100
 
 ## Foundever (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **73**
+- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **68**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -145,17 +145,17 @@ Haszno Score: **65**/100
 
 ## Gorilla Logic (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **66**
-- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **66**
+- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **68**
+- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **68**
 
 ## Happy Agencies (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **66**
-- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **66**
+- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
+- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
 
 ## HIGHSCALE (1)
 
@@ -165,15 +165,15 @@ Haszno Score: **70**/100
 
 ## Localpayment (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **66**
+- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **68**
 
 ## Marketeros Agencia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **68**
+- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **66**
 
 ## Mercado Libre (1)
 
@@ -201,9 +201,9 @@ Haszno Score: **74**/100
 
 ## NetPartners International (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **68**
+- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **70**
 
 ## NTT DATA (13)
 
@@ -238,9 +238,9 @@ Haszno Score: **65**/100
 
 ## Power Digital Marketing (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **77**
+- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **73**
 
 ## Publicis Groupe (9)
 
@@ -361,9 +361,9 @@ Haszno Score: **72**/100
 
 ## Ualá (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **65**
+- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **63**
 
 ## Vozy (1)
 

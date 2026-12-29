@@ -6,10 +6,10 @@
 
 ## AGRO TEAM, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Zástupca vedúceho skladu / Zástupkyňa vedúceho skladu](https://haszno.com/hu/allasok/kulso/633654) – Nové Mesto nad Váhom · **78**
-- [Pridajte sa k nám ako Vodič/skladník (m/ž) a pomôžte nám rozvíjať veľkoobchod so záhradkárskymi potrebami!](https://haszno.com/hu/allasok/kulso/584502) – Nové Mesto nad Váhom · **77**
+- [Zástupca vedúceho skladu / Zástupkyňa vedúceho skladu](https://haszno.com/hu/allasok/kulso/633654) – Nové Mesto nad Váhom · **80**
+- [Pridajte sa k nám ako Vodič/skladník (m/ž) a pomôžte nám rozvíjať veľkoobchod so záhradkárskymi potrebami!](https://haszno.com/hu/allasok/kulso/584502) – Nové Mesto nad Váhom · **79**
 
 ## Baker Hughes Slovakia, s.r.o. (3)
 
@@ -30,9 +30,9 @@ Haszno Score: **75**/100
 
 ## Delikomat Slovensko, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Technik/čka - kávových automatov pre región Nové mesto nad Váhom a okolie](https://haszno.com/hu/allasok/kulso/587846) – Nové Mesto nad Váhom · **64**
+- [Technik/čka - kávových automatov pre región Nové mesto nad Váhom a okolie](https://haszno.com/hu/allasok/kulso/587846) – Nové Mesto nad Váhom · **66**
 
 ## ELIMER, a.s. (1)
 
@@ -42,9 +42,9 @@ Haszno Score: **79**/100
 
 ## EWL Slovakia s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Hľadáme zváračov](https://haszno.com/hu/allasok/kulso/594925) – Nové Mesto nad Váhom · **60**
+- [Hľadáme zváračov](https://haszno.com/hu/allasok/kulso/594925) – Nové Mesto nad Váhom · **62**
 
 ## Flamengo kvety s.r.o. (1)
 
@@ -75,21 +75,21 @@ Haszno Score: **82**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Zamestnaj sa ako CNC operátor priamo do kmeňa spoločnosti! Práca s atraktívnym platovým ohodnotením a bonusmy! (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/591666) – Nové Mesto nad Váhom · **71**
+- [Zamestnaj sa ako CNC operátor priamo do kmeňa spoločnosti! Práca s atraktívnym platovým ohodnotením a bonusmy! (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/591666) – Nové Mesto nad Váhom · **73**
 
 ## Izotech Group, spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Príprava stavieb, rozpočtovanie](https://haszno.com/hu/allasok/kulso/585816) – Nové Mesto nad Váhom · **60**
+- [Príprava stavieb, rozpočtovanie](https://haszno.com/hu/allasok/kulso/585816) – Nové Mesto nad Váhom · **62**
 
 ## KOPEX TRANS s.r.o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Administrativny pracovnik/pracovníčka v dopravnej spolocnosti](https://haszno.com/hu/allasok/kulso/595265) – Nové Mesto nad Váhom · **61**
+- [Administrativny pracovnik/pracovníčka v dopravnej spolocnosti](https://haszno.com/hu/allasok/kulso/595265) – Nové Mesto nad Váhom · **63**
 
 ## Lekárne Dr.Max (1)
 
@@ -151,10 +151,10 @@ Haszno Score: **79**/100
 
 ## Neumann Consulting s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **60**
-- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **69**
+- [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **62**
+- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **71**
 
 ## NT Automation s.r.o. (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **79**/100
 
 ## ROIVIS.sk (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **59**
+- [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **61**
 
 ## Slovenské elektrárne, a.s. (1)
 
@@ -203,9 +203,9 @@ Haszno Score: **79**/100
 
 ## SP Moulding Slovakia s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **63**
+- [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **65**
 
 ## STAJAN Slovakia, s.r.o. (6)
 
@@ -232,9 +232,9 @@ Haszno Score: **73**/100
 
 ## TC CONTACT, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585254) – Nové Mesto nad Váhom · **72**
+- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585254) – Nové Mesto nad Váhom · **74**
 
 ## Vertiv (8)
 
@@ -285,9 +285,9 @@ Haszno Score: **73**/100
 
 ## VIDLIČKA, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca náhradných dielov, skladník (ž/m)](https://haszno.com/hu/allasok/kulso/592059) – Piešťanská 67, Nové Mesto nad Váhom · **68**
+- [Predajca náhradných dielov, skladník (ž/m)](https://haszno.com/hu/allasok/kulso/592059) – Piešťanská 67, Nové Mesto nad Váhom · **70**
 
 ## WERCHEM, spol. s r.o. (2)
 

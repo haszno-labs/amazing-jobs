@@ -93,11 +93,11 @@ Haszno Score: **75**/100
 
 ## FAMIS PRO, s.r.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **73**
-- [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **73**
-- [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **73**
+- [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **75**
+- [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **75**
+- [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **75**
 
 ## FENIX Security s.r.o. (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **73**/100
 
 ## Ferrata s. r. o. (1)
 
-Haszno Score: **50**/100
+Haszno Score: **52**/100
 
-- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **50**
+- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **52**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -133,9 +133,9 @@ Haszno Score: **79**/100
 
 ## HBM Pharma s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **74**
+- [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **76**
 
 ## Ing. Carlos Díaz - EXPORT IMPORT (1)
 
@@ -199,9 +199,9 @@ Haszno Score: **75**/100
 
 ## MAN Components s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **77**
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**
 
 ## Mesto Martin (2)
 
@@ -248,16 +248,16 @@ Haszno Score: **79**/100
 
 ## OMPS, s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [CNC obrábač kovov - frézar / frézarka](https://haszno.com/hu/allasok/kulso/582556) – Martin · **67**
-- [CNC obrábač kovov - sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/582255) – Martin · **67**
+- [CNC obrábač kovov - frézar / frézarka](https://haszno.com/hu/allasok/kulso/582556) – Martin · **69**
+- [CNC obrábač kovov - sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/582255) – Martin · **69**
 
 ## ProAct People Slovensko, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **75**
+- [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **77**
 
 ## PROPLUSCO spol. s r. o. (3)
 
@@ -299,27 +299,27 @@ Haszno Score: **71**/100
 
 ## UNIKOB Martin s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **68**
+- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **70**
 
 ## Univerzitná nemocnica Martin (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **57**
+- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **59**
 
 ## Útvar hlavného architekta mesta Martin (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Architekt/ka, urbanista/ka](https://haszno.com/hu/allasok/kulso/585373) – Námestie Svetozára Hurbana Vajanského, Martin · **66**
+- [Architekt/ka, urbanista/ka](https://haszno.com/hu/allasok/kulso/585373) – Námestie Svetozára Hurbana Vajanského, Martin · **68**
 
 ## Vereš Roman - ROVER (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Pomocná účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/582207) – Martin · **65**
+- [Pomocná účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/582207) – Martin · **67**
 
 ## Veselá veda Slovensko o.z. (1)
 
@@ -335,10 +335,10 @@ Haszno Score: **68**/100
 
 ## VOLZ Filters SK s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **67**
-- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **67**
+- [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **69**
+- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **69**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
@@ -349,9 +349,9 @@ Haszno Score: **78**/100
 
 ## WASABI MT s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **60**
+- ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **62**
 
 ## White Dent s.r.o. (1)
 

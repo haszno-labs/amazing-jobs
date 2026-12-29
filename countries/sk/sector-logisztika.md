@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-147 open jobs · 106 companies · Haszno Score 75/100
+147 open jobs · 106 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,15 +19,15 @@ Haszno Score: **74**/100
 
 ## All Nations Wholesale, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **68**
+- [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **70**
 
 ## ANJ Nutrition Group s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **74**
+- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
 
 ## Arthur Hunt s.r.o. (2)
 
@@ -38,15 +38,15 @@ Haszno Score: **89**/100
 
 ## ARVAL SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **70**
+- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **72**
 
 ## ASAS, a. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior špecialista/špecialistka nákupu / Senior Procurement Specialist](https://haszno.com/hu/allasok/kulso/582467) – Žilina · **66**
+- [Senior špecialista/špecialistka nákupu / Senior Procurement Specialist](https://haszno.com/hu/allasok/kulso/582467) – Žilina · **68**
 
 ## BAU PROJEKT, s.r.o. (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **68**/100
 
 ## Bauer Gear Motor Slovakia s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **63**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **65**
 
 ## BIC Slovakia, s.r.o. (2)
 
@@ -69,9 +69,9 @@ Haszno Score: **81**/100
 
 ## BOSTA TRANS s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Dispečer / disponent – Kamiónová Doprava](https://haszno.com/hu/allasok/kulso/588490) – Pestovateľská, Bratislava · **66**
+- [Dispečer / disponent – Kamiónová Doprava](https://haszno.com/hu/allasok/kulso/588490) – Pestovateľská, Bratislava · **68**
 
 ## CEVA Ground Logistics Slovakia s.r.o. (2)
 
@@ -101,21 +101,21 @@ Haszno Score: **66**/100
 
 ## ČSAD Uherské Hradiště a.s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **71**
+- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **73**
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **74**
+- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **76**
 
 ## DACHSER Slovakia a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **65**
+- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **67**
 
 ## Danfoss (1)
 
@@ -143,9 +143,9 @@ Haszno Score: **69**/100
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **68**
+- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **70**
 
 ## DHL Group (1)
 
@@ -155,15 +155,15 @@ Haszno Score: **76**/100
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Vodič/vodička kamiónu pre MKD](https://haszno.com/hu/allasok/kulso/587779) – Dlhá 248, Senica · **68**
+- [Vodič/vodička kamiónu pre MKD](https://haszno.com/hu/allasok/kulso/587779) – Dlhá 248, Senica · **70**
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **72**
+- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **74**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
 
@@ -192,16 +192,16 @@ Haszno Score: **69**/100
 
 ## Duna Electronics, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/582091) – Komárom · **83**
-- [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **79**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/582091) – Komárom · **85**
+- [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **81**
 
 ## EPC Global Solutions Slovakia, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **73**
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **75**
 
 ## EUROtruck, s.r.o. (2)
 
@@ -252,15 +252,15 @@ Haszno Score: **81**/100
 
 ## GreenChem SK, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **81**
+- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **83**
 
 ## Hanon Systems Slovakia s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **76**
+- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **78**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -323,9 +323,9 @@ Haszno Score: **79**/100
 
 ## InoBat Europe j.s.a. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **73**
+- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 
@@ -396,9 +396,9 @@ Haszno Score: **81**/100
 
 ## MAYSER Slovakia s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **63**
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **65**
 
 ## Mela-Feed Group Kft. (1)
 
@@ -432,9 +432,9 @@ Haszno Score: **84**/100
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **75**
 
 ## O'Reilly Auto Parts (2)
 
@@ -457,9 +457,9 @@ Haszno Score: **77**/100
 
 ## Peek &amp; Cloppenburg (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **66**
+- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **68**
 
 ## PERSONALITY, s.r.o. (1)
 
@@ -469,14 +469,14 @@ Haszno Score: **70**/100
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582032) – Nové Zámky · **77**
-- [Senior dispečer/ka, Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582031) – Nové Zámky · **77**
-- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582030) – Zvolen · **77**
-- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582029) – Poprad · **77**
-- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582028) – Zvolen · **77**
-- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/580643) – Poprad · **77**
+- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582032) – Nové Zámky · **79**
+- [Senior dispečer/ka, Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582031) – Nové Zámky · **79**
+- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582030) – Zvolen · **79**
+- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582029) – Poprad · **79**
+- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582028) – Zvolen · **79**
+- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/580643) – Poprad · **79**
 
 ## PLASTOBAL SK s. r. o. (1)
 
@@ -558,15 +558,15 @@ Haszno Score: **66**/100
 
 ## SOITRON, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **81**
+- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **83**
 
 ## SUPER EXPRES TRADE, s. r. o. (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **53**
+- [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **55**
 
 ## Talent Solutions, s.r.o. (1)
 
@@ -576,9 +576,9 @@ Haszno Score: **81**/100
 
 ## TB transport s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Transport Operations Specialist / Dispečer medzinárodnej dopravy (Диспетчер МДП)](https://haszno.com/hu/allasok/kulso/585270) – Košice · **74**
+- [Transport Operations Specialist / Dispečer medzinárodnej dopravy (Диспетчер МДП)](https://haszno.com/hu/allasok/kulso/585270) – Košice · **76**
 
 ## TE Connectivity Slovakia s.r.o (1)
 
@@ -647,9 +647,9 @@ Haszno Score: **74**/100
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **79**
+- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **81**
 
 ## Wesconi s.r.o. (1)
 
@@ -665,9 +665,9 @@ Haszno Score: **81**/100
 
 ## WINFER spol. s r.o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Vodič kamióna – pomocný pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/582171) – Slovakia · **56**
+- [Vodič kamióna – pomocný pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/582171) – Slovakia · **58**
 
 ## ZF (1)
 

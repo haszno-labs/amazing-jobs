@@ -31,10 +31,10 @@ Haszno Score: **72**/100
 
 ## B N Magyarország Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **75**
-- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **78**
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **73**
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **76**
 
 ## B+N Referencia Zrt. (2)
 
@@ -63,9 +63,9 @@ Haszno Score: **81**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **71**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **73**
 
 ## Civil Zrt. (4)
 
@@ -126,9 +126,9 @@ Haszno Score: **83**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **81**
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **83**
 
 ## Garazs Varazs Kft. (1)
 
@@ -151,9 +151,9 @@ Haszno Score: **79**/100
 
 ## Langved Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **76**
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
 ## Linartech Autoszalon Kft. (1)
 

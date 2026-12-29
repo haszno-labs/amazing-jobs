@@ -73,9 +73,9 @@ Haszno Score: **73**/100
 
 ## BEL USA (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **63**
+- [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **65**
 
 ## Binance (1)
 
@@ -95,9 +95,9 @@ Haszno Score: **75**/100
 
 ## Boogie Consulting &amp; Projects (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **65**
+- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **63**
 
 ## Boomering Inc (2)
 
@@ -108,9 +108,9 @@ Haszno Score: **81**/100
 
 ## C9 Staff (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **63**
+- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **65**
 
 ## CatalyzeX (1)
 
@@ -120,9 +120,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Diamond Support Engineer](https://haszno.com/hu/allasok/kulso/521273) – Philippines · **70**
+- [Diamond Support Engineer](https://haszno.com/hu/allasok/kulso/521273) – Philippines · **68**
 
 ## Circle of Greatness (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **73**/100
 
 ## Clinch (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Philippines · **63**
+- [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Philippines · **65**
 
 ## Codekeeper (1)
 
@@ -259,12 +259,12 @@ Haszno Score: **72**/100
 
 ## Foundry for Good (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **75**
-- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **71**
-- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **75**
-- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **75**
+- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **73**
+- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **69**
+- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **73**
+- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **73**
 
 ## Fresh Prints (4)
 
@@ -562,9 +562,9 @@ Haszno Score: **65**/100
 
 ## Sonic Electronix (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **65**
+- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **63**
 
 ## St Trinity Property Group (2)
 
@@ -633,14 +633,14 @@ Haszno Score: **65**/100
 
 ## Tecspal (6)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Procurement Analyst - APAC](https://haszno.com/hu/allasok/kulso/602867) – Philippines · **68**
-- [Procurement Analyst - (European Time Zone)](https://haszno.com/hu/allasok/kulso/602865) – Philippines · **68**
-- [Fulfillment Analyst - APAC](https://haszno.com/hu/allasok/kulso/602864) – Philippines · **68**
-- [Logistic Analyst - APAC](https://haszno.com/hu/allasok/kulso/602861) – Philippines · **68**
-- [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Philippines · **68**
-- [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Philippines · **68**
+- [Procurement Analyst - APAC](https://haszno.com/hu/allasok/kulso/602867) – Philippines · **70**
+- [Procurement Analyst - (European Time Zone)](https://haszno.com/hu/allasok/kulso/602865) – Philippines · **70**
+- [Fulfillment Analyst - APAC](https://haszno.com/hu/allasok/kulso/602864) – Philippines · **70**
+- [Logistic Analyst - APAC](https://haszno.com/hu/allasok/kulso/602861) – Philippines · **70**
+- [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Philippines · **70**
+- [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Philippines · **70**
 
 ## The Ad Firm (1)
 
@@ -695,10 +695,10 @@ Haszno Score: **72**/100
 
 ## WilsonHCG EMEA Ltd (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Talent Attraction Specialist - Phillipines](https://haszno.com/hu/allasok/kulso/747764) – Philippines · **85**
-- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **85**
+- [Talent Attraction Specialist - Phillipines](https://haszno.com/hu/allasok/kulso/747764) – Philippines · **83**
+- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **83**
 
 ## Winning Assistants (2)
 
@@ -709,10 +709,10 @@ Haszno Score: **71**/100
 
 ## Worldclassly (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/598607) – Philippines · **66**
-- [Sales Manager (US client)](https://haszno.com/hu/allasok/kulso/598598) – Philippines · **66**
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/598607) – Philippines · **68**
+- [Sales Manager (US client)](https://haszno.com/hu/allasok/kulso/598598) – Philippines · **68**
 
 ## XTRM (1)
 

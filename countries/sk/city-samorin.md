@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 72/100
+25 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **71**/100
 
 ## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **63**
+- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **65**
 
 ## Domäsko s.r.o. (1)
 
@@ -61,9 +61,9 @@ Haszno Score: **74**/100
 
 ## HOFT PLAST s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Práca predavača v lahôdkach – stabilné zamestnanie a istota](https://haszno.com/hu/allasok/kulso/585131) – Školská 1, Šamorín · **66**
+- [Práca predavača v lahôdkach – stabilné zamestnanie a istota](https://haszno.com/hu/allasok/kulso/585131) – Školská 1, Šamorín · **68**
 
 ## IBS - SECURITY, s. r. o. (1)
 
@@ -85,15 +85,15 @@ Haszno Score: **64**/100
 
 ## MEVIS Slovakia, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Operátor/ka automatického stroja - zabezpečená doprava](https://haszno.com/hu/allasok/kulso/595005) – Šamorín · **63**
+- [Operátor/ka automatického stroja - zabezpečená doprava](https://haszno.com/hu/allasok/kulso/595005) – Šamorín · **65**
 
 ## Prisma Engineering s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **74**
+- [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **76**
 
 ## SPIRIT s.r.o. (2)
 

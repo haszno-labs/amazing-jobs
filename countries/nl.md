@@ -1,14 +1,13 @@
 # Netherlands – Hollandia
 
-177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/774120) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/773979) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
-- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Autodesk – Netherlands · **75** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -67,7 +66,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75** · 🆕
+- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75**
 
 ## Axon (2)
 
@@ -180,7 +179,7 @@ Haszno Score: **77**/100
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **81**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **73**
-- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **79**
+- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **74**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 
@@ -299,9 +298,9 @@ Haszno Score: **73**/100
 
 ## Mindler AB (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **83**
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **81**
 
 ## Mobility Care Group BV (1)
 
@@ -311,17 +310,17 @@ Haszno Score: **77**/100
 
 ## Mora Montagebedrijf BV (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **70**
+- [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **72**
 
 ## Mozilla (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **72**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **70**
-- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **78**
+- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **73**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **70**
 
 ## NewCold (1)
@@ -380,11 +379,11 @@ Haszno Score: **68**/100
 
 ## Sagius Uitzenders BV (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [CNC Operátor - práca v zlievarni v Holandsku s nástupom ihneď!](https://haszno.com/hu/allasok/kulso/592595) – Nieuw-Bergen, Holandsko · **71**
-- [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **71**
-- [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **75**
+- [CNC Operátor - práca v zlievarni v Holandsku s nástupom ihneď!](https://haszno.com/hu/allasok/kulso/592595) – Nieuw-Bergen, Holandsko · **73**
+- [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **73**
+- [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **77**
 
 ## Samsara (1)
 
@@ -420,9 +419,9 @@ Haszno Score: **62**/100
 
 ## Tatry job group s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Obľúbené firmy na zimnú sezónu v Holandsku štartujú svoju sezónu](https://haszno.com/hu/allasok/kulso/591647) – Holandsko · **57**
+- [Obľúbené firmy na zimnú sezónu v Holandsku štartujú svoju sezónu](https://haszno.com/hu/allasok/kulso/591647) – Holandsko · **59**
 
 ## Time to Hire (1)
 
@@ -432,9 +431,9 @@ Haszno Score: **70**/100
 
 ## Umbrellia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Stolár/Stolárka kuchýň a skríň – Holandsko](https://haszno.com/hu/allasok/kulso/587904) – Holandsko · **66**
+- [Stolár/Stolárka kuchýň a skríň – Holandsko](https://haszno.com/hu/allasok/kulso/587904) – Holandsko · **68**
 
 ## Universal Consulting s.r.o. (26)
 

@@ -6,9 +6,9 @@
 
 ## A Credit Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **79**
+- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
 
 ## Agromilk Co. ltd. (1)
 
@@ -30,10 +30,10 @@ Haszno Score: **78**/100
 
 ## ASSA ABLOY Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **78**
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **76**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **71**
 
 ## Axial Kft. (1)
 
@@ -81,9 +81,9 @@ Haszno Score: **70**/100
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **71**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **73**
 
 ## Futar Hr Kft. (1)
 
@@ -186,9 +186,9 @@ Haszno Score: **86**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **88**
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **86**
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **81**
 
 ## METRO Magyarország (1)
@@ -265,9 +265,9 @@ Haszno Score: **78**/100
 
 ## Spektrum (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **84**
+- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
 
 ## Stx Horseboxes Kft. (1)
 

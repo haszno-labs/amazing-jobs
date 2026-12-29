@@ -1,17 +1,22 @@
 # France – Franciaország
 
-714 open jobs · 89 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+719 open jobs · 90 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
+- [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – Algolia – France · remote · **80** · 🆕
+- [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – Ajax Systems – France · remote · **80** · 🆕
+- [Country Manager - France](https://haszno.com/hu/allasok/kulso/776548) – Ajax Systems – France · remote · **80** · 🆕
+- [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – Precision Medicine Group – France · remote · **85** · 🆕
 - [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – niederwieser – France · **75** · 🆕
 - [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – Tusclasesparticulares – France · **77** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – LegalPlace – France · **70** · 🆕
 - [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – Intetics – France · **75** · 🆕
-- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **74** · 🆕
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **76** · 🆕
 - [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – Walter Learning – France · **75** · 🆕
 - [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – Walter Learning – France · **75** · 🆕
 - [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – Walter Learning – France · **75** · 🆕
@@ -85,10 +90,12 @@ Haszno Score: **68**/100
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618628) – Franta · remote · **67**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618627) – Franta · remote · **67**
 
-## Ajax Systems (1)
+## Ajax Systems (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Country Manager - France](https://haszno.com/hu/allasok/kulso/776548) – France · remote · **80** · 🆕
+- [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – France · remote · **80** · 🆕
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82**
 
 ## Alan (4)
@@ -100,17 +107,19 @@ Haszno Score: **70**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
 
-## Algolia (1)
+## Algolia (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – France · remote · **80** · 🆕
+- [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – France · remote · **80** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **78**
 
 ## ALTEN (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **74** · 🆕
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76** · 🆕
 
 ## ASI ® (1)
 
@@ -132,9 +141,9 @@ Haszno Score: **78**/100
 
 ## BioCatch (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **63**
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
 
 ## BIOCODEX (3)
 
@@ -164,9 +173,9 @@ Haszno Score: **67**/100
 
 ## CODiLOG (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **62**
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
 
 ## Coexya (2)
 
@@ -341,9 +350,9 @@ Haszno Score: **75**/100
 
 ## Intuitive (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **68**
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **70**
 
 ## Kolecto (1)
 
@@ -942,6 +951,12 @@ Haszno Score: **68**/100
 Haszno Score: **82**/100
 
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **82**
+
+## Precision Medicine Group (1)
+
+Haszno Score: **85**/100
+
+- [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – France · remote · **85** · 🆕
 
 ## Q-Tech (1)
 

@@ -1,6 +1,6 @@
 # Malta – Málta
 
-17 open jobs · 3 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+17 open jobs · 3 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,24 +18,24 @@ Haszno Score: **80**/100
 
 ## PlayersBest (10)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **70**
-- [Content Executive (US)](https://haszno.com/hu/allasok/kulso/602847) – Malta · **68**
-- [Senior Web Designer](https://haszno.com/hu/allasok/kulso/602846) – Malta · **68**
-- [Content Editor - Freelancer](https://haszno.com/hu/allasok/kulso/602845) – Malta · **68**
-- [Lead Editor](https://haszno.com/hu/allasok/kulso/602831) – Malta · **68**
-- [Card Rips &amp; TCG News Writer - Freelancer](https://haszno.com/hu/allasok/kulso/602829) – Malta · **68**
-- [Senior SEO Product Owner](https://haszno.com/hu/allasok/kulso/602826) – Malta · **68**
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/602824) – Malta · **68**
-- [MarTech Developer - Part-time](https://haszno.com/hu/allasok/kulso/602822) – Malta · **68**
-- [Head of SEO Operations](https://haszno.com/hu/allasok/kulso/602821) – Malta · **68**
+- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **72**
+- [Content Executive (US)](https://haszno.com/hu/allasok/kulso/602847) – Malta · **70**
+- [Senior Web Designer](https://haszno.com/hu/allasok/kulso/602846) – Malta · **70**
+- [Content Editor - Freelancer](https://haszno.com/hu/allasok/kulso/602845) – Malta · **70**
+- [Lead Editor](https://haszno.com/hu/allasok/kulso/602831) – Malta · **70**
+- [Card Rips &amp; TCG News Writer - Freelancer](https://haszno.com/hu/allasok/kulso/602829) – Malta · **70**
+- [Senior SEO Product Owner](https://haszno.com/hu/allasok/kulso/602826) – Malta · **70**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/602824) – Malta · **70**
+- [MarTech Developer - Part-time](https://haszno.com/hu/allasok/kulso/602822) – Malta · **70**
+- [Head of SEO Operations](https://haszno.com/hu/allasok/kulso/602821) – Malta · **70**
 
 ## Reģ. Nr. 40900041769 (4)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **57**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **57**
-- [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **57**
-- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **60**
+- [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **59**
+- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **59**
+- [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **59**
+- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **62**

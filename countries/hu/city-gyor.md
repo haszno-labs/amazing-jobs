@@ -11,9 +11,9 @@
 
 ## Apex Tool Group Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **73**
+- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **70**
 
 ## Arrabona Burger Kft. (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **76**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **76**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
 ## Bennovum Kft. (1)
 
@@ -110,10 +110,10 @@ Haszno Score: **76**/100
 
 ## Flowtrio Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **74**
-- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **74**
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **76**
+- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **76**
 
 ## Grantool Kft. (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **70**/100
 
 ## Gyhg Nonprofit Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **71**
+- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
 
 ## Gyori Szakkepzesi Centrum (2)
 
@@ -176,9 +176,9 @@ Haszno Score: **80**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **83**
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **81**
 
 ## Kfc (1)
 
@@ -226,9 +226,9 @@ Haszno Score: **82**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **88**
+- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **86**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (2)
 

@@ -1,10 +1,10 @@
 # Peru
 
-72 open jobs · 20 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+72 open jobs · 20 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesor de Call Center / Trabajo remoto desde casa / Gana hasta S/1800 + / Todo V](https://haszno.com/hu/allasok/kulso/771645) – GEA Internacional – Peru · **75** · 🆕
@@ -17,8 +17,6 @@
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – MDY – Peru · **75** · 🆕
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Atento – Peru · **75** · 🆕
 - [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – BairesDev – Peru · remote · **80** · 🆕
-- [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – MDY – Peru · **75** · 🆕
-- [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -103,9 +101,9 @@ Haszno Score: **68**/100
 
 ## Marketeros Agencia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **68**
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **66**
 
 ## MDY (11)
 
@@ -115,8 +113,8 @@ Haszno Score: **75**/100
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/771728) – Peru · **75** · 🆕
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – Peru · **75** · 🆕
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/757778) – Peru · **75**
-- [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – Peru · **75** · 🆕
-- [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – Peru · **75** · 🆕
+- [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – Peru · **75**
+- [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – Peru · **75**
 - [Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/742929) – Peru · **75**
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – Peru · **75**
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **75**
@@ -135,13 +133,13 @@ Haszno Score: **74**/100
 
 ## NetPartners International (5)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **68**
-- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **58**
-- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **58**
-- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **58**
-- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **68**
+- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **70**
+- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **60**
+- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **60**
+- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
+- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
 
 ## Partner Service SAC (17)
 

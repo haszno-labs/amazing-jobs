@@ -1,6 +1,6 @@
 # Ilava · Slovakia – Szlovákia
 
-23 open jobs · 12 companies · Haszno Score 74/100
+23 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,9 +31,9 @@ Haszno Score: **81**/100
 
 ## Hanon Systems Slovakia s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **76**
+- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **78**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
@@ -43,15 +43,15 @@ Haszno Score: **76**/100
 
 ## KlotinkFit s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Kfit hľadá posilu do tímu!](https://haszno.com/hu/allasok/kulso/587775) – Hurbanova 985, Ilava · **70**
+- [Kfit hľadá posilu do tímu!](https://haszno.com/hu/allasok/kulso/587775) – Hurbanova 985, Ilava · **72**
 
 ## medipsyche s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [rehabilitačný asistent/asistentka](https://haszno.com/hu/allasok/kulso/582110) – Košecká 32/25, Ilava · **57**
+- [rehabilitačný asistent/asistentka](https://haszno.com/hu/allasok/kulso/582110) – Košecká 32/25, Ilava · **59**
 
 ## MSM GROUP s.r.o. (4)
 
@@ -64,9 +64,9 @@ Haszno Score: **79**/100
 
 ## PEOPABLE, s. r. o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **56**
+- [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **58**
 
 ## STES spol.s r.o. (1)
 

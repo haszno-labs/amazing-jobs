@@ -55,9 +55,9 @@ Haszno Score: **74**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **72**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
 
 ## Axon (1)
 
@@ -321,9 +321,9 @@ Haszno Score: **65**/100
 
 ## Shura (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **63**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
 
 ## Socket (1)
 
@@ -351,10 +351,10 @@ Haszno Score: **68**/100
 
 ## St Trinity \| Liviti (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **66**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **66**
+- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
 
 ## StackAdapt (2)
 
@@ -408,9 +408,9 @@ Haszno Score: **76**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **76**
+- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **78**
 
 ## Zscaler (3)
 

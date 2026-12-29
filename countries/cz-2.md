@@ -1,25 +1,10 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IDEAL UK, družstvo (4)
-
-Haszno Score: **50**/100
-
-- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
-- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
-
-## IDIGO s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**
 
 ## IDOP + MIDOM s.r.o. (1)
 
@@ -4254,9 +4239,9 @@ Haszno Score: **56**/100
 
 ## MAGNA, občianske združenie (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Operational Finance Technician](https://haszno.com/hu/allasok/kulso/588049) – Kolmá 8, Prague 9-Vysočany, Czechia · **69**
+- [Operational Finance Technician](https://haszno.com/hu/allasok/kulso/588049) – Kolmá 8, Prague 9-Vysočany, Czechia · **71**
 
 ## Magnecoil s.r.o. (1)
 
@@ -8164,9 +8149,9 @@ Haszno Score: **66**/100
 
 ## OPTIMA RECRUITMENT EUROPE, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Operátor výroby pneumatik s ubytováním zdarma nebo příspěvkem na dojíždění](https://haszno.com/hu/allasok/kulso/586406) – Otrokovice · **80**
+- [Operátor výroby pneumatik s ubytováním zdarma nebo příspěvkem na dojíždění](https://haszno.com/hu/allasok/kulso/586406) – Otrokovice · **82**
 
 ## OPTIMIA facility s.r.o. (4)
 
@@ -9552,9 +9537,9 @@ Haszno Score: **70**/100
 
 ## Praktik (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Czechia · remote · **67**
+- [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Czechia · remote · **69**
 
 ## Prasident s.r.o. (1)
 
@@ -10375,3 +10360,23 @@ Haszno Score: **72**/100
 Haszno Score: **56**/100
 
 - [Zedníci](https://haszno.com/hu/allasok/kulso/562127) – Czechia · **56**
+
+## RAPA, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [zpracovatelé ovoce, zeleniny a příbuzných produktů M/Ž](https://haszno.com/hu/allasok/kulso/560846) – Bzenec · **64**
+
+## Rapasol CZ s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
+- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
+
+## RAPO BRNO, s.r.o. (2)
+
+Haszno Score: **74**/100
+
+- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
+- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**

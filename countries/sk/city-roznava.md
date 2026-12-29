@@ -1,6 +1,6 @@
 # Rožňava · Slovakia – Szlovákia
 
-25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **79**/100
 
 ## ČOP-MED s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Lekár/lekárka - atestovaný VLD](https://haszno.com/hu/allasok/kulso/582330) – Jovická, Rožňava · **70**
+- [Lekár/lekárka - atestovaný VLD](https://haszno.com/hu/allasok/kulso/582330) – Jovická, Rožňava · **72**
 
 ## ČSOB Finančná skupina (1)
 
@@ -29,9 +29,9 @@ Haszno Score: **76**/100
 
 ## DarKA Medic s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Všeobecný lekár pre dospelých - Rožňava](https://haszno.com/hu/allasok/kulso/579384) – Rožňava · **72**
+- [Všeobecný lekár pre dospelých - Rožňava](https://haszno.com/hu/allasok/kulso/579384) – Rožňava · **74**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -91,11 +91,11 @@ Haszno Score: **80**/100
 
 ## MAYSER Slovakia s. r. o. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **63**
-- [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **67**
-- [Vedúci zmeny vo výrobe lisovaných dielov](https://haszno.com/hu/allasok/kulso/582486) – Rožňava · **69**
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **65**
+- [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **69**
+- [Vedúci zmeny vo výrobe lisovaných dielov](https://haszno.com/hu/allasok/kulso/582486) – Rožňava · **71**
 
 ## Prima banka Slovensko, a.s. (1)
 
@@ -105,9 +105,9 @@ Haszno Score: **84**/100
 
 ## Regionálny úrad verejného zdravotníctva so sídlom v Rožňave (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [odborný pracovník/odborná pracovníčka na oddelení podpory zdravia a výchovy k zdraviu](https://haszno.com/hu/allasok/kulso/582213) – Regionálny úrad verejného zdravotníctva so sídlom v Rožňave, Špitálska, Rožňava · **66**
+- [odborný pracovník/odborná pracovníčka na oddelení podpory zdravia a výchovy k zdraviu](https://haszno.com/hu/allasok/kulso/582213) – Regionálny úrad verejného zdravotníctva so sídlom v Rožňave, Špitálska, Rožňava · **68**
 
 ## Rímskokatolícka cirkev Biskupstvo Rožňava (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **74**/100
 
 ## Zariadenie pre seniorov FOR REGION, n.o. (1)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/594678) – Nadabula 256, Rožňava · **51**
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/594678) – Nadabula 256, Rožňava · **53**
 
 ## Železnice Slovenskej republiky (1)
 

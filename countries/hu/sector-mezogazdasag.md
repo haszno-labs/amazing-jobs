@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 23 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+26 open jobs · 23 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **68**/100
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **63**
+- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **65**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **81**/100
 
 ## Gyhg Nonprofit Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **71**
+- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
 
 ## Istroseed Zrt. (1)
 
@@ -141,12 +141,12 @@ Haszno Score: **86**/100
 
 ## Top Estate Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **83**
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **78**
 
 ## Tranzit Ker Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **86**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**

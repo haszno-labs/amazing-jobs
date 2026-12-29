@@ -12,15 +12,15 @@ Haszno Score: **81**/100
 
 ## Citrus Systems (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **63**
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **65**
 
 ## Foundever (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **80**
+- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **75**
 
 ## HyperHug (3)
 
@@ -60,6 +60,6 @@ Haszno Score: **71**/100
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **74**
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **76**

@@ -54,15 +54,15 @@ Haszno Score: **73**/100
 
 ## Lalamove (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **76**
+- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **78**
 
 ## Madison Pearl (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **64**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **66**
 
 ## NXP Semiconductors (1)
 

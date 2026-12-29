@@ -23,9 +23,9 @@ Haszno Score: **76**/100
 
 ## Cord Blood Center Laboratories, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Administratívny pracovník v oddelení služieb zákazníkom](https://haszno.com/hu/allasok/kulso/592234) – Dúbravka · **70**
+- [Administratívny pracovník v oddelení služieb zákazníkom](https://haszno.com/hu/allasok/kulso/592234) – Dúbravka · **72**
 
 ## CSSpKM pre deti a dospelých (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **68**/100
 
 ## Miroslav Kaluža - MIKA (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Autolakýrnik + Autoklampiar](https://haszno.com/hu/allasok/kulso/587788) – Agátová 22, Dúbravka · **62**
+- [Autolakýrnik + Autoklampiar](https://haszno.com/hu/allasok/kulso/587788) – Agátová 22, Dúbravka · **64**
 
 ## NÁRUČ Senior &amp; Junior (1)
 

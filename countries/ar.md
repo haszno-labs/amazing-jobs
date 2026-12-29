@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-63 open jobs · 47 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+62 open jobs · 46 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,9 +26,9 @@ Haszno Score: **70**/100
 
 ## Areti Bank (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **73**
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **71**
 
 ## Avenga (1)
 
@@ -50,9 +50,9 @@ Haszno Score: **70**/100
 
 ## Caylent (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **76**
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **71**
 
 ## Codekeeper (1)
 
@@ -93,9 +93,9 @@ Haszno Score: **78**/100
 
 ## EMCD (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **68**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **65**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -105,9 +105,9 @@ Haszno Score: **73**/100
 
 ## Grow UP HR (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **63**
+- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
 
 ## Grupo Ceta (2)
 
@@ -134,9 +134,9 @@ Haszno Score: **72**/100
 
 ## Happy Agencies (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **66**
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -162,9 +162,9 @@ Haszno Score: **68**/100
 
 ## Mize (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **63**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
 
 ## On City (1)
 
@@ -218,12 +218,6 @@ Haszno Score: **70**/100
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
 
-## Software Mind (1)
-
-Haszno Score: **61**/100
-
-- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **61**
-
 ## Sovos (1)
 
 Haszno Score: **73**/100
@@ -232,9 +226,9 @@ Haszno Score: **73**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **80**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **78**
 
 ## Stefanini (1)
 
@@ -258,9 +252,9 @@ Haszno Score: **70**/100
 
 ## Teleperformance (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **75**
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **70**
 
 ## The Ward Law Group (1)
 
@@ -306,6 +300,6 @@ Haszno Score: **73**/100
 
 ## Youtooz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **68**
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **65**

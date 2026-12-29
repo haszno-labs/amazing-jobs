@@ -102,9 +102,9 @@ Haszno Score: **83**/100
 
 ## FOXJOBS AG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **74**
+- [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **76**
 
 ## Genferberg Group (1)
 
@@ -350,9 +350,9 @@ Haszno Score: **70**/100
 
 ## TEAM PARTNERS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **65**
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **63**
 
 ## Tenable (1)
 
@@ -362,9 +362,9 @@ Haszno Score: **71**/100
 
 ## TT Transport AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **68**
+- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **70**
 
 ## UBS (27)
 

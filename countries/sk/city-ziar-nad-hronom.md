@@ -1,6 +1,6 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-39 open jobs · 20 companies · Haszno Score 76/100
+39 open jobs · 20 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **80**/100
 
 ## Alumeco CZ s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Obchodný referent / obchodná referentka](https://haszno.com/hu/allasok/kulso/596063) – Žiar nad Hronom · **63**
+- [Obchodný referent / obchodná referentka](https://haszno.com/hu/allasok/kulso/596063) – Žiar nad Hronom · **65**
 
 ## ATENA (1)
 
@@ -52,9 +52,9 @@ Haszno Score: **79**/100
 
 ## ELMONT - ZH, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Účtovník / Ekonóm](https://haszno.com/hu/allasok/kulso/587175) – Žiar nad Hronom · **66**
+- [Účtovník / Ekonóm](https://haszno.com/hu/allasok/kulso/587175) – Žiar nad Hronom · **68**
 
 ## Fagor Ederlan Slovensko, a.s. (3)
 
@@ -72,9 +72,9 @@ Haszno Score: **84**/100
 
 ## Happy Pets s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **74**
+- [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **76**
 
 ## Hydro Extrusion Slovakia a.s. (1)
 
@@ -109,9 +109,9 @@ Haszno Score: **74**/100
 
 ## Remeslo strojal, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Tavič/tavička indukčnej pece](https://haszno.com/hu/allasok/kulso/590401) – Žiar nad Hronom · **72**
+- [Tavič/tavička indukčnej pece](https://haszno.com/hu/allasok/kulso/590401) – Žiar nad Hronom · **74**
 
 ## Slavia Medical, s. r. o. (1)
 
@@ -130,12 +130,12 @@ Haszno Score: **79**/100
 
 ## TUBAPACK, a.s. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obsluha výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/585404) – Žiar nad Hronom · **77**
-- [Údržbár (m/ž)](https://haszno.com/hu/allasok/kulso/585402) – Žiar nad Hronom · **77**
-- [Zoraďovač hliníkovej výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/585399) – Žiar nad Hronom · **77**
-- [Špecialista IMS](https://haszno.com/hu/allasok/kulso/582573) – Žiar nad Hronom · **77**
+- [Obsluha výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/585404) – Žiar nad Hronom · **79**
+- [Údržbár (m/ž)](https://haszno.com/hu/allasok/kulso/585402) – Žiar nad Hronom · **79**
+- [Zoraďovač hliníkovej výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/585399) – Žiar nad Hronom · **79**
+- [Špecialista IMS](https://haszno.com/hu/allasok/kulso/582573) – Žiar nad Hronom · **79**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

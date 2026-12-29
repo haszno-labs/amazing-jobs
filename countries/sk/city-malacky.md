@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-68 open jobs · 43 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+68 open jobs · 43 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,9 +31,9 @@ Haszno Score: **74**/100
 
 ## AUTO-ŠENY s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **68**
+- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **70**
 
 ## AVA Trade, s. r. o. (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **84**/100
 
 ## DentLife Malacky s.r.o (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zubný asistent / zdravotná sestra/ praktická sestra](https://haszno.com/hu/allasok/kulso/582300) – Malacky · **72**
+- [Zubný asistent / zdravotná sestra/ praktická sestra](https://haszno.com/hu/allasok/kulso/582300) – Malacky · **74**
 
 ## EC Pharmacies s. r. o. (1)
 
@@ -85,16 +85,16 @@ Haszno Score: **73**/100
 
 ## ESKULAPIUS, s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **63**
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **63**
+- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **65**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **65**
 
 ## FirstFarms Agra M s. r. o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **58**
+- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **60**
 
 ## Forbo Siegling s.r.o. (2)
 
@@ -105,9 +105,9 @@ Haszno Score: **78**/100
 
 ## FYTOPHARMA, a. s. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **60**
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **62**
 
 ## HÍLEK a spol. a.s. Senica (3)
 
@@ -147,9 +147,9 @@ Haszno Score: **71**/100
 
 ## LKpoint s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Kuchár/kuchárka - Zámocká Reštaurácia](https://haszno.com/hu/allasok/kulso/585740) – Zámocká 10, Malacky · **67**
+- [Kuchár/kuchárka - Zámocká Reštaurácia](https://haszno.com/hu/allasok/kulso/585740) – Zámocká 10, Malacky · **69**
 
 ## M&amp;M Personal s. r. o. (2)
 
@@ -199,10 +199,10 @@ Haszno Score: **79**/100
 
 ## NAFTA Production s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **60**
-- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **65**
+- [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **62**
+- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **67**
 
 ## NAY a.s. (1)
 
@@ -237,15 +237,15 @@ Haszno Score: **81**/100
 
 ## Šalátovo Hormi s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **55**
+- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **57**
 
 ## Snop Automotive Malacky, a. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Vodič / Vodička vysokozdvižného vozíka](https://haszno.com/hu/allasok/kulso/582038) – Snop Automotive Malacky, a. s., Továrenská, Malacky · **66**
+- [Vodič / Vodička vysokozdvižného vozíka](https://haszno.com/hu/allasok/kulso/582038) – Snop Automotive Malacky, a. s., Továrenská, Malacky · **68**
 
 ## SPIRIT s.r.o. (1)
 
@@ -280,10 +280,10 @@ Haszno Score: **64**/100
 
 ## Volvo Group Slovakia, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Prijímacia technička /Prijímací technik, servis Malacky](https://haszno.com/hu/allasok/kulso/633607) – Malacky · **80**
-- [Skladníčka / Skladník servis Malacky](https://haszno.com/hu/allasok/kulso/581826) – Malacky · **77**
+- [Prijímacia technička /Prijímací technik, servis Malacky](https://haszno.com/hu/allasok/kulso/633607) – Malacky · **82**
+- [Skladníčka / Skladník servis Malacky](https://haszno.com/hu/allasok/kulso/581826) – Malacky · **79**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

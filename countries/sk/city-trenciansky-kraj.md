@@ -55,9 +55,9 @@ Haszno Score: **79**/100
 
 ## BIOXA Therapeutics, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Medicínsky/farmaceutický reprezentant/ka - severné Považie (ZA,BY,PB,IL,TN,NM, Bánovce n/Bebravou, Partizánske, Topoľčany)](https://haszno.com/hu/allasok/kulso/582272) – Trenčiansky kraj · **66**
+- [Medicínsky/farmaceutický reprezentant/ka - severné Považie (ZA,BY,PB,IL,TN,NM, Bánovce n/Bebravou, Partizánske, Topoľčany)](https://haszno.com/hu/allasok/kulso/582272) – Trenčiansky kraj · **68**
 
 ## BK, a.s. (1)
 
@@ -116,9 +116,9 @@ Haszno Score: **79**/100
 
 ## GEPARD FINANCE, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **77**
+- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **79**
 
 ## Greg Hamm, s. r. o. (2)
 
@@ -264,15 +264,15 @@ Haszno Score: **76**/100
 
 ## Solutions HR Specialists (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Regionálny manažér / Regionálna manažérka predaja pre technické produkty - región ZA &amp; TN](https://haszno.com/hu/allasok/kulso/592054) – Žilinský kraj, Trenčiansky kraj · **63**
+- [Regionálny manažér / Regionálna manažérka predaja pre technické produkty - región ZA &amp; TN](https://haszno.com/hu/allasok/kulso/592054) – Žilinský kraj, Trenčiansky kraj · **65**
 
 ## SPAREX SK, spol. s r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Obchodný/á zástupca/zástupkyňa pre servis nákladných vozidiel a predaj ND](https://haszno.com/hu/allasok/kulso/585395) – Trenčiansky kraj · **65**
+- [Obchodný/á zástupca/zástupkyňa pre servis nákladných vozidiel a predaj ND](https://haszno.com/hu/allasok/kulso/585395) – Trenčiansky kraj · **67**
 
 ## Special Service International SK s.r.o. (1)
 
@@ -300,15 +300,15 @@ Haszno Score: **76**/100
 
 ## SynergyKids s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Lektor angličtiny v materských školách](https://haszno.com/hu/allasok/kulso/585269) – Žilinský kraj, Trenčiansky kraj · **64**
+- [Lektor angličtiny v materských školách](https://haszno.com/hu/allasok/kulso/585269) – Žilinský kraj, Trenčiansky kraj · **66**
 
 ## TEXCON s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **70**
+- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **72**
 
 ## TOPA STAV s. r. o. (2)
 
@@ -338,9 +338,9 @@ Haszno Score: **73**/100
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **62**
+- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **64**
 
 ## WHC Slovakia s.r.o. (1)
 

@@ -1,14 +1,14 @@
 # Taiwan – Tajvan
 
-7 open jobs · 6 companies · Haszno Score 69/100
+7 open jobs · 6 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Fiserv (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **70**
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **72**
 
 ## Houzz (1)
 
@@ -37,6 +37,6 @@ Haszno Score: **67**/100
 
 ## Salesforce (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **72**
+- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **68**

@@ -18,9 +18,9 @@ Haszno Score: **82**/100
 
 ## BAM - EKO a.s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Recepčný - recepčná- Concierge](https://haszno.com/hu/allasok/kulso/590350) – Sedlárska 8, Bratislava · **71**
+- [Recepčný - recepčná- Concierge](https://haszno.com/hu/allasok/kulso/590350) – Sedlárska 8, Bratislava · **73**
 
 ## BANCO CASINO SLOVAKIA a.s. (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **77**/100
 
 ## DONGWON SK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **77**
+- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **79**
 
 ## EDYMAX Job Management a.s. (1)
 

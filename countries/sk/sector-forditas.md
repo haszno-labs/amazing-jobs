@@ -24,15 +24,15 @@ Haszno Score: **71**/100
 
 ## EMPIRE SK s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **66**
+- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **68**
 
 ## FREEDU - centrum vzdelávania (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lektorka/lektor v centre vzdelávania Freedu](https://haszno.com/hu/allasok/kulso/582534) – WESTEND TOWER, Dúbravská cesta, Karlova Ves, Bratislava · **66**
+- [Lektorka/lektor v centre vzdelávania Freedu](https://haszno.com/hu/allasok/kulso/582534) – WESTEND TOWER, Dúbravská cesta, Karlova Ves, Bratislava · **68**
 
 ## Inštitút bankového vzdelávania NBS, n. o. (1)
 
@@ -92,9 +92,9 @@ Haszno Score: **71**/100
 
 ## PIPE CONTROL s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **74**
+- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **76**
 
 ## Productive Playhouse (2)
 
@@ -111,21 +111,21 @@ Haszno Score: **79**/100
 
 ## Slovenská poľnohospodárska univerzita (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Vysokoškolský/á učiteľ/ka - funkčné miesto lektor/ka v študijných odboroch Filológia alebo Učiteľstvo a pedagogické vedy pre výučbu anglického jazyka](https://haszno.com/hu/allasok/kulso/582192) – Slovenská poľnohospodárska univerzita v Nitre, Trieda Andreja Hlinku, Chrenová, Nitra · **66**
+- [Vysokoškolský/á učiteľ/ka - funkčné miesto lektor/ka v študijných odboroch Filológia alebo Učiteľstvo a pedagogické vedy pre výučbu anglického jazyka](https://haszno.com/hu/allasok/kulso/582192) – Slovenská poľnohospodárska univerzita v Nitre, Trieda Andreja Hlinku, Chrenová, Nitra · **68**
 
 ## Stredoslovenské múzeum (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Pokladník/pokladníčka-lektor/lektorka](https://haszno.com/hu/allasok/kulso/587214) – Banská Bystrica · **66**
+- [Pokladník/pokladníčka-lektor/lektorka](https://haszno.com/hu/allasok/kulso/587214) – Banská Bystrica · **68**
 
 ## SynergyKids s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Lektor angličtiny v materských školách](https://haszno.com/hu/allasok/kulso/585269) – Žilinský kraj, Trenčiansky kraj · **64**
+- [Lektor angličtiny v materských školách](https://haszno.com/hu/allasok/kulso/585269) – Žilinský kraj, Trenčiansky kraj · **66**
 
 ## TSMG (1)
 

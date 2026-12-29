@@ -1,6 +1,6 @@
 # Belgium
 
-251 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+250 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,9 +59,9 @@ Haszno Score: **80**/100
 
 ## Capyx (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **58**
+- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **60**
 
 ## Car Specialist, s. r. o. (2)
 
@@ -107,9 +107,9 @@ Haszno Score: **72**/100
 
 ## DECRAN-SK s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **60**
+- [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **62**
 
 ## eCarsTrade (1)
 
@@ -436,12 +436,11 @@ Haszno Score: **75**/100
 - [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **74**
 - [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **74**
 
-## Veeam Software (2)
+## Veeam Software (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80**
-- [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **73**
 
 ## Veolia (1)
 

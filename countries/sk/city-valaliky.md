@@ -6,9 +6,9 @@
 
 ## BUILDSYS SK s.r.o (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Zmenový elektrikár/-ka 12 hod. zmena\_Košice](https://haszno.com/hu/allasok/kulso/594645) – Valaliky · **73**
+- [Zmenový elektrikár/-ka 12 hod. zmena\_Košice](https://haszno.com/hu/allasok/kulso/594645) – Valaliky · **75**
 
 ## Delirest Slovakia s. r. o. (3)
 

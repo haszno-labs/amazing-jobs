@@ -13,9 +13,9 @@ Haszno Score: **72**/100
 
 ## BetterMe (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Google Ads Demand Gen Specialist](https://haszno.com/hu/allasok/kulso/517106) – Ukraine · **68**
+- [Google Ads Demand Gen Specialist](https://haszno.com/hu/allasok/kulso/517106) – Ukraine · **65**
 
 ## Binance (1)
 
@@ -39,9 +39,9 @@ Haszno Score: **65**/100
 
 ## Centro.team (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **65**
+- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **63**
 
 ## CommIT (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **76**/100
 
 ## Kyivstar (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **63**
+- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
 
 ## Mindrift (2)
 

@@ -13,9 +13,9 @@
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **81**
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **83**
 
 ## Agroinform Media Kft. (1)
 
@@ -25,9 +25,9 @@ Haszno Score: **78**/100
 
 ## Alveola Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **66**
+- [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **69**
 
 ## Arteus Invest Zrt. (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **70**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **76**
 
 ## Bardi Auto (2)
 
@@ -50,9 +50,9 @@ Haszno Score: **79**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **76**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
 ## Best Beauty Kft. (1)
 
@@ -62,10 +62,10 @@ Haszno Score: **75**/100
 
 ## BioTech Usa Kft (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **71**
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **79**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **73**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **81**
 
 ## Bosch (3)
 
@@ -77,9 +77,9 @@ Haszno Score: **87**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **76**
+- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **78**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **68**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **75**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **81**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **75**
 
 ## Etyeki Tuzep Kft. (1)
 
@@ -236,10 +236,10 @@ Haszno Score: **78**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **65**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **69**
+- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **67**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **71**
 
 ## Hanza Team Kft. (1)
 
@@ -255,9 +255,9 @@ Haszno Score: **78**/100
 
 ## Henkel (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Budapest · **73**
+- [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Budapest · **75**
 
 ## Hiflylabs (1)
 
@@ -303,9 +303,9 @@ Haszno Score: **70**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **83**
+- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **81**
 
 ## Janus Henderson Investors (3)
 
@@ -440,9 +440,9 @@ Haszno Score: **79**/100
 
 ## MOBILFOX (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **66**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **68**
 
 ## MOBILIZE Talent Acquisition (1)
 
@@ -554,9 +554,9 @@ Haszno Score: **63**/100
 
 ## Pharma Print Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **76**
+- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78**
 
 ## Prosec Kft. (1)
 
@@ -637,16 +637,16 @@ Haszno Score: **75**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **71**
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **71**
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **73**
+- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **73**
 
 ## Superz Perfume Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **76**
+- [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **78**
 
 ## Szerencsejatek Zrt. (1)
 
@@ -686,9 +686,9 @@ Haszno Score: **72**/100
 
 ## Unione Hotel Management Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **76**
+- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

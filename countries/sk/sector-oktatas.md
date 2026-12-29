@@ -28,9 +28,9 @@ Haszno Score: **76**/100
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **65**
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **67**
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 
@@ -70,15 +70,15 @@ Haszno Score: **62**/100
 
 ## MIDESTA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **72**
+- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **74**
 
 ## MQM stavebno obchodná spoločnosť s.r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **60**
+- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **62**
 
 ## Mušla eu s.r.o. (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **72**/100
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **69**
+- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **71**
 
 ## Súkromná základná škola BESST (1)
 
@@ -143,9 +143,9 @@ Haszno Score: **71**/100
 
 ## Základná škola, Šarfická 301, Blatné (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **58**
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **60**
 
 ## Západoslovenská energetika, a.s. (2)
 

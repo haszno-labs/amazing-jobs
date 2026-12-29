@@ -1,13 +1,14 @@
 # Portugal – Portugália
 
-71 open jobs · 44 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+72 open jobs · 44 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **71** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **74** · 🆕
 - [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Unit4 – Portugal · **70** · 🆕
 
 ## Accenture (1)
@@ -67,11 +68,12 @@ Haszno Score: **79**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79**
 
-## Closer Consulting (1)
+## Closer Consulting (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **71** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74** · 🆕
 
 ## Cloudbeds (1)
 
@@ -87,9 +89,9 @@ Haszno Score: **70**/100
 
 ## Connexall (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **68**
+- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **70**
 
 ## Critical Software (2)
 
@@ -139,9 +141,9 @@ Haszno Score: **72**/100
 
 ## FARFETCH (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **66**
 
 ## Flosum (1)
 
@@ -160,10 +162,10 @@ Haszno Score: **73**/100
 
 ## Gopuff (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **76**
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **70**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **68**
 
 ## Guesty (1)
 
@@ -191,10 +193,10 @@ Haszno Score: **70**/100
 
 ## Inetum (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **78**
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **66**
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **80**
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **68**
 
 ## Kairos Labs (1)
 
@@ -278,9 +280,9 @@ Haszno Score: **82**/100
 
 ## TLG Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **63**
+- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
 
 ## TripActions (2)
 

@@ -64,9 +64,9 @@ Haszno Score: **63**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **74**
+- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **76**
 
 ## Lux Decor Collection (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **70**/100
 
 ## Taent Sphere 360 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **65**
+- [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **63**
 
 ## VIDIZMO (1)
 
@@ -122,6 +122,6 @@ Haszno Score: **70**/100
 
 ## We Are Working (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **65**
+- [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **63**

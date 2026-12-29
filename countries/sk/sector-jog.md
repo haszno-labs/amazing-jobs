@@ -56,9 +56,9 @@ Haszno Score: **70**/100
 
 ## Evolveum s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Security &amp; Compliance Engineer](https://haszno.com/hu/allasok/kulso/633648) – Slovakia · remote · **72**
+- [Security &amp; Compliance Engineer](https://haszno.com/hu/allasok/kulso/633648) – Slovakia · remote · **74**
 
 ## exe, a.s. (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **69**/100
 
 ## MagnaPharm SK s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **67**
+- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **69**
 
 ## Manuvia, a. s. (2)
 
@@ -99,9 +99,9 @@ Haszno Score: **73**/100
 
 ## MATHISON legal s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **67**
+- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **69**
 
 ## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
 
@@ -155,6 +155,6 @@ Haszno Score: **79**/100
 
 ## XTB S.A., organizačná zložka (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Compliance Specialist](https://haszno.com/hu/allasok/kulso/582120) – Mlynské nivy, Bratislava · **68**
+- [Compliance Specialist](https://haszno.com/hu/allasok/kulso/582120) – Mlynské nivy, Bratislava · **70**

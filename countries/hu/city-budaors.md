@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Auchan Retail Magyarország (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **70**
+- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **72**
 
 ## Bbox Solutions Kft. (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **72**/100
 
 ## Lagermax Autotranszport Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **73**
+- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **70**
 
 ## Lagermax Hungaria Kft. (1)
 
