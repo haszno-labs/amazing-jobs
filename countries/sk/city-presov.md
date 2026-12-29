@@ -190,9 +190,9 @@ Haszno Score: **76**/100
 
 ## Exact Forestall s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Kontrola kvality v Prešove - 9, / hodina](https://haszno.com/hu/allasok/kulso/549542) – Prešov · **82**
+- [Kontrola kvality v Prešove - 9, / hodina](https://haszno.com/hu/allasok/kulso/549542) – Prešov · **77**
 
 ## FMC - dialyzačné služby, s.r.o. (2)
 
@@ -588,9 +588,9 @@ Haszno Score: **77**/100
 
 ## Skyeton s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/594656) – Prešov · **64**
+- [Účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/594656) – Prešov · **59**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -624,10 +624,10 @@ Haszno Score: **69**/100
 
 ## Stavebniny DEK s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Špecialista/ka predaja – Prešov](https://haszno.com/hu/allasok/kulso/594523) – Prešov · **77**
-- [Oblastný/á zástupca/zástupkyňa – Prešov](https://haszno.com/hu/allasok/kulso/594509) – Prešov · **77**
+- [Špecialista/ka predaja – Prešov](https://haszno.com/hu/allasok/kulso/594523) – Prešov · **72**
+- [Oblastný/á zástupca/zástupkyňa – Prešov](https://haszno.com/hu/allasok/kulso/594509) – Prešov · **72**
 
 ## SYNERGIE (2)
 

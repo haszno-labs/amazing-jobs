@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **70** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **74** · 🆕
 
 ## Accenture (1)
 
@@ -67,7 +66,7 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74**
 
 ## Cloudbeds (1)
 
@@ -89,9 +88,9 @@ Haszno Score: **70**/100
 
 ## Critical Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **76**
+- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **73**
 - [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **71**
 
 ## Crossjoin Solutions (1)

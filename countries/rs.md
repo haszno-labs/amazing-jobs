@@ -1589,9 +1589,9 @@ Haszno Score: **56**/100
 
 ## Digitec Galaxus d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Integration Manager](https://haszno.com/hu/allasok/kulso/545656) – Beograd · **59**
+- [Integration Manager](https://haszno.com/hu/allasok/kulso/545656) – Beograd · **54**
 
 ## Divizija automobili d.o.o. (1)
 
@@ -3735,9 +3735,9 @@ Haszno Score: **57**/100
 
 ## M Plus Serbia d.o.o. (5)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Customer Support Specialist (Night shift)](https://haszno.com/hu/allasok/kulso/670582) – Serbia · remote · **68**
+- [Customer Support Specialist (Night shift)](https://haszno.com/hu/allasok/kulso/670582) – Serbia · remote · **63**
 - [Level 3 Technical Support Specialist...](https://haszno.com/hu/allasok/kulso/633211) – Beograd · **64**
 - [Deployment Coordinator](https://haszno.com/hu/allasok/kulso/545448) – Beograd · **64**
 - [Field Support Agent - US](https://haszno.com/hu/allasok/kulso/545440) – Beograd · **64**
@@ -5587,9 +5587,9 @@ Haszno Score: **59**/100
 
 ## Rai urban vege (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Kuvar](https://haszno.com/hu/allasok/kulso/549398) – Beograd · **56**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/549398) – Beograd · **51**
 
 ## Raičević Global Company d.o.o. - Global Fashion (1)
 

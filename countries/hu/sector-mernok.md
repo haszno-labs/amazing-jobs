@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-256 open jobs · 180 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+257 open jobs · 181 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/781680) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **78** · 🆕
@@ -16,6 +16,7 @@
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Affidea SA – Hungary · **70** · 🆕
 - [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
+- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/782645) – EUROAPI – Budapest · **82** · 🆕
 - [Műszaki Vezető](https://haszno.com/hu/allasok/kulso/779495) – gumimax – Dunaújváros · **67** · 🆕
 - [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Kodesage – Budapest · **73** · 🆕
 
@@ -291,6 +292,12 @@ Haszno Score: **83**/100
 Haszno Score: **79**/100
 
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **79**
+
+## EUROAPI (1)
+
+Haszno Score: **82**/100
+
+- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/782645) – Budapest · **82** · 🆕
 
 ## Eve Power Hungary Kft. (1)
 
@@ -725,9 +732,9 @@ Haszno Score: **85**/100
 
 ## MVM (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **82**
+- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **84**
 
 ## Mvm Emasz Aramhalozati Kft. (1)
 
@@ -878,9 +885,9 @@ Haszno Score: **81**/100
 
 ## Richter Gedeon Nyrt. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Szenior kutató-fejlesztő analitikus](https://haszno.com/hu/allasok/kulso/506055) – Hungary · **65**
+- [Szenior kutató-fejlesztő analitikus](https://haszno.com/hu/allasok/kulso/506055) – Hungary · **60**
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/163960) – Budapest · **74**
 
 ## Rolling Wireless (1)

@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-30 open jobs · 28 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+30 open jobs · 28 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,10 @@
 
 ## AGEL SK a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lekár/lekárka do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594628) – Námestie Republiky, Lučenec · **77**
-- [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **77**
+- [Lekár/lekárka do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594628) – Námestie Republiky, Lučenec · **72**
+- [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **72**
 
 ## ASCOMP spol. s r.o. (1)
 
@@ -35,9 +35,9 @@ Haszno Score: **72**/100
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **67**
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **62**
 
 ## Čerpacie stanice OMV Slovensko (1)
 

@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-229 open jobs · 107 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+229 open jobs · 107 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [IA y Automatización de Procesos](https://haszno.com/hu/allasok/kulso/779470) – TIRESUR S.L. – Granada, Andalusia, Spain · **69** · 🆕
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
@@ -21,11 +21,6 @@
 - [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Docplanner – Spain · remote · **78** · 🆕
 - [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – knowmad mood – Spain · **75** · 🆕
 - [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Zexter – Spain · **70** · 🆕
-- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Product Hackers – Spain · **75** · 🆕
-- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Product Hackers – Spain · **75** · 🆕
-- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Product Hackers – Spain · **75** · 🆕
-- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Product Hackers – Spain · **75** · 🆕
-- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Product Hackers – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -237,12 +232,12 @@ Haszno Score: **73**/100
 
 ## Fever (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [AppSec Engineer](https://haszno.com/hu/allasok/kulso/756416) – Spain · remote · **80**
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78**
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80**
-- [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **80**
+- [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **75**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **77**
 - [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **71**
 
@@ -263,9 +258,9 @@ Haszno Score: **72**/100
 
 ## GitLab (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **81**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **76**
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **73**
 
 ## Global Omnium (1)
@@ -496,11 +491,11 @@ Haszno Score: **85**/100
 
 Haszno Score: **75**/100
 
-- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Spain · **75** · 🆕
-- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Spain · **75** · 🆕
-- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Spain · **75** · 🆕
-- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **75** · 🆕
-- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **75** · 🆕
+- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Spain · **75**
+- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Spain · **75**
+- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Spain · **75**
+- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **75**
+- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **75**
 
 ## Productive Playhouse (3)
 

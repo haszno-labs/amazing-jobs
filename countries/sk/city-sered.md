@@ -45,21 +45,21 @@ Haszno Score: **77**/100
 
 ## FM SLOVENSKÁ, s.r.o. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Plánovač - junior v logistike (Sereď) - Pracujte pre medzinárodnú spoločnosť so stabilnými zázemím. (m/ž/x)](https://haszno.com/hu/allasok/kulso/595267) – Priemyselná 1, Sereď · **72**
-- [Hľadáme koordinátora dopravy pre efektívne sledovanie zásielok](https://haszno.com/hu/allasok/kulso/594577) – Sereď · **77**
+- [Hľadáme koordinátora dopravy pre efektívne sledovanie zásielok](https://haszno.com/hu/allasok/kulso/594577) – Sereď · **72**
 - [Pridajte sa k nám ako Koordinátor výroby](https://haszno.com/hu/allasok/kulso/582299) – Sereď · **81**
 - [Zaujíma ťa optimalizácia procesov v sklade? Rozširujeme tím! (m/ž/x)](https://haszno.com/hu/allasok/kulso/579053) – Priemyselná 1, Sereď · **83**
 - [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **83**
 
 ## I.D.C. Holding, a.s. (10)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Customer service specialist s poľským jazykom, Sedita Sereď](https://haszno.com/hu/allasok/kulso/747894) – Sereď · **86**
-- [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **77**
-- [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **77**
+- [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **72**
+- [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **72**
 - [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84**
 - [Vedúci/a Zákazníckeho servisu Sedita Sereď](https://haszno.com/hu/allasok/kulso/581893) – Sereď · **81**
 - [Technik dopravy, Sedita Sereď](https://haszno.com/hu/allasok/kulso/579087) – Sereď · **81**
@@ -106,9 +106,9 @@ Haszno Score: **67**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Inžinier/Inžinierka procesnej kvality (Procesný kontrolór/Procesná kontrolórka)](https://haszno.com/hu/allasok/kulso/594570) – Sereď · **77**
+- [Inžinier/Inžinierka procesnej kvality (Procesný kontrolór/Procesná kontrolórka)](https://haszno.com/hu/allasok/kulso/594570) – Sereď · **72**
 - [Laboratórny technik / Metrológ (m/ž) \| 1 800 – 1 900 € \| Sereď](https://haszno.com/hu/allasok/kulso/575192) – Sereď · **81**
 - [Zarobte 1660€ brutto mesačne s Manpower pre Amazon. K tomu kopec benefitov, doprava až na pracovisko zadarmo a strava za 1€](https://haszno.com/hu/allasok/kulso/552568) – Sereď · **84**
 - [Pracovník/čka logistického centra so mzdou až 1660€ brutto.](https://haszno.com/hu/allasok/kulso/552403) – Sereď · **82**

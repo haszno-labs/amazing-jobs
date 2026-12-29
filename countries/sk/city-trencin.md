@@ -249,9 +249,9 @@ Haszno Score: **72**/100
 
 ## Krannich Solar s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **70**
+- [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **65**
 
 ## Lekárne Dr.Max (1)
 
@@ -372,9 +372,9 @@ Haszno Score: **69**/100
 
 ## OK AMBULANCIA, a. s. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Zdravotná sestra (6 hod/deň; Trenčín)](https://haszno.com/hu/allasok/kulso/585697) – Jesenského 7371, Trenčín · **67**
+- [Zdravotná sestra (6 hod/deň; Trenčín)](https://haszno.com/hu/allasok/kulso/585697) – Jesenského 7371, Trenčín · **62**
 - [Všeobecný praktický lekár pre dospelých / lekár v príprave - 6hod/deň; Trenčín](https://haszno.com/hu/allasok/kulso/579095) – Jesenského, Trenčín · **73**
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)

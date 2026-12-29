@@ -39,9 +39,9 @@ Haszno Score: **70**/100
 
 ## Eurostyle Systems Bánovce (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **62**
+- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **57**
 
 ## Formel D Slovakia s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **80**/100
 
 ## Gi Group HR Services Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Nástrojár / Nástrojárka – kovovýroba - nová pozícia](https://haszno.com/hu/allasok/kulso/594636) – Bánovce nad Bebravou · **75**
+- [Nástrojár / Nástrojárka – kovovýroba - nová pozícia](https://haszno.com/hu/allasok/kulso/594636) – Bánovce nad Bebravou · **70**
 
 ## HELLA (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **72**/100
 
 ## QLF Slovakia s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **67**
+- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **62**
 
 ## SAVYZA, s. r. o. (1)
 

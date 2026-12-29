@@ -43,10 +43,10 @@ Haszno Score: **65**/100
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Lisiar/ka](https://haszno.com/hu/allasok/kulso/578928) – Továrenská 54, Zlaté Moravce · **75**
-- [Nástrojár senior/ka](https://haszno.com/hu/allasok/kulso/578925) – Továrenská 54, Zlaté Moravce · **73**
+- [Nástrojár senior/ka](https://haszno.com/hu/allasok/kulso/578925) – Továrenská 54, Zlaté Moravce · **68**
 
 ## ELYTS Services s. r. o. (1)
 

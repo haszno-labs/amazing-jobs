@@ -1,17 +1,17 @@
 # Veľký Šariš · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 72/100
+15 open jobs · 9 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## GOHR, s.r.o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **75**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **73**
-- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **75**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **73**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **70**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **68**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **70**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **68**
 
 ## KODA Slowakei, s.r.o. (1)
 

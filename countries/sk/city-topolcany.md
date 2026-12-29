@@ -10,9 +10,9 @@
 
 ## AB-COM, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Obchodný manažér / obchodná manažérka](https://haszno.com/hu/allasok/kulso/594600) – Topoľčany · **72**
+- [Obchodný manažér / obchodná manažérka](https://haszno.com/hu/allasok/kulso/594600) – Topoľčany · **67**
 
 ## ALW, s.r.o. (1)
 

@@ -273,9 +273,9 @@ Haszno Score: **77**/100
 
 ## WELL IN s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **77**
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **72**
 
 ## Work care agency s.r.o. (1)
 

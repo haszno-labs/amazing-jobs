@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-97 open jobs · 37 companies · Haszno Score 76/100
+97 open jobs · 37 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,11 +157,11 @@ Haszno Score: **73**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84**
-- [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **79**
+- [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **74**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **79**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **81**
@@ -245,9 +245,9 @@ Haszno Score: **74**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Staňte sa súčasťou nášho tímu na kontrole kvality - Levice - 9 eur/hod.](https://haszno.com/hu/allasok/kulso/594735) – Levice · **75**
+- [Staňte sa súčasťou nášho tímu na kontrole kvality - Levice - 9 eur/hod.](https://haszno.com/hu/allasok/kulso/594735) – Levice · **70**
 
 ## Viale s.r.o. (1)
 

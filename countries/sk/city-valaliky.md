@@ -10,9 +10,9 @@
 
 ## BUILDSYS SK s.r.o (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Zmenový elektrikár/-ka 12 hod. zmena\_Košice](https://haszno.com/hu/allasok/kulso/594645) – Valaliky · **75**
+- [Zmenový elektrikár/-ka 12 hod. zmena\_Košice](https://haszno.com/hu/allasok/kulso/594645) – Valaliky · **70**
 
 ## Delirest Slovakia s. r. o. (3)
 
@@ -24,10 +24,10 @@ Haszno Score: **76**/100
 
 ## OPmobility (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **64**
-- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **71**
+- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **66**
 - [Pracovník/pracovníčka internej logistiky](https://haszno.com/hu/allasok/kulso/582395) – Valaliky Industrial Park, Valaliky · **71**
 - [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **73**
 

@@ -28,9 +28,9 @@ Haszno Score: **76**/100
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **67**
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **62**
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 

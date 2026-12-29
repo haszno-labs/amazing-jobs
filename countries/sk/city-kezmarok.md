@@ -62,6 +62,6 @@ Haszno Score: **72**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Operátor/ka výroby – výroba a balenie koreninových zmesí v blízkosti Popradu.](https://haszno.com/hu/allasok/kulso/587855) – Kežmarok · **67**
+- [Operátor/ka výroby – výroba a balenie koreninových zmesí v blízkosti Popradu.](https://haszno.com/hu/allasok/kulso/587855) – Kežmarok · **62**

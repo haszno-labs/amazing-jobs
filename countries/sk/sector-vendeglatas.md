@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-130 open jobs · 84 companies · Haszno Score 74/100
+130 open jobs · 84 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -248,9 +248,9 @@ Haszno Score: **74**/100
 
 ## KAISAR, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **73**
+- [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **68**
 - [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **79**
 
 ## Kanal1 Group s. r. o. (1)
@@ -291,10 +291,10 @@ Haszno Score: **63**/100
 
 ## Legendhotels Slovakia, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Senior účtovník/čka pre 4\* AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/595197) – AC Hotel Bratislava Old Town, Vysoká 2/A, Bratislava · **70**
-- [Brigáda recepčná/ý pre AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/594618) – Bratislava · **75**
+- [Brigáda recepčná/ý pre AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/594618) – Bratislava · **70**
 
 ## Lepšia Práca (1)
 
@@ -540,10 +540,10 @@ Haszno Score: **74**/100
 
 ## ZAR, a.s. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **77**
-- [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **77**
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **72**
+- [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **72**
 - [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **81**
 - [Interný školiteľ / Lektor pre gastro a hospitality](https://haszno.com/hu/allasok/kulso/574687) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **84**

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
 - [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
@@ -13,8 +13,6 @@
 - [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Prince Rupert Port Authority – Canada · **70** · 🆕
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Softchoice – Greater Toronto Area, Canada · **73** · 🆕
-- [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – AI Fund – Canada · **75** · 🆕
-- [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Helm Operations – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -53,7 +51,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – Canada · **75** · 🆕
+- [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – Canada · **75**
 
 ## Akamai Technologies (2)
 
@@ -182,9 +180,9 @@ Haszno Score: **75**/100
 
 ## AVIDA (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **76**
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **71**
 
 ## Banyan Software (1)
 
@@ -661,7 +659,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Canada · **70** · 🆕
+- [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Canada · **70**
 
 ## Hexion Inc. (1)
 

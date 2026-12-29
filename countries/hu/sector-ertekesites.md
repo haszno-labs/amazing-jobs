@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-453 open jobs · 261 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
+454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Korona Zrt. – Székesfehérvár · **78** · 🆕
 - [Értékesítő - Rész/Teljes munkaidő (Dunakeszi)](https://haszno.com/hu/allasok/kulso/781660) – Media Markt Magyarország Kft. – Dunakeszi · **78** · 🆕
@@ -517,9 +518,9 @@ Haszno Score: **83**/100
 
 ## Erste Magyarország (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Szenior termékmenedzser - Otthon és Támogatások Squad](https://haszno.com/hu/allasok/kulso/525331) – Hungary · **61**
+- [Szenior termékmenedzser - Otthon és Támogatások Squad](https://haszno.com/hu/allasok/kulso/525331) – Hungary · **56**
 
 ## ESAB Corporation (1)
 
@@ -1605,10 +1606,11 @@ Haszno Score: **80**/100
 - [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **80**
 - [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **80**
 
-## Teya (6)
+## Teya (7)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
+- [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Budapest · **81** · 🆕
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **96**
 - [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **78**

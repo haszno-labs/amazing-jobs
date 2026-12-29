@@ -1,11 +1,13 @@
 # IT · Hungary – Magyarország
 
-392 open jobs · 227 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
+394 open jobs · 228 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
+- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – CoolPeople Technology – Budapest · **71** · 🆕
 - [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – BairesDev – Budapest · remote · **80** · 🆕
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/781658) – Pannonjob Kft. – Hungary · **70** · 🆕
 - [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Cloud Network Technology Kft. – Komárom · **78** · 🆕
@@ -23,7 +25,6 @@
 - [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 - [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Nagarro – Hungary · remote · **81** · 🆕
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Fusion Consulting – Budapest · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -259,9 +260,9 @@ Haszno Score: **69**/100
 
 ## Central Médiacsoport Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Application Developer](https://haszno.com/hu/allasok/kulso/506059) – Hungary · **81**
+- [Application Developer](https://haszno.com/hu/allasok/kulso/506059) – Hungary · **76**
 
 ## Civil Rendszertechnika Kft. (1)
 
@@ -310,6 +311,12 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/685104) – Portland, OR · **86**
+
+## CoolPeople Technology (1)
+
+Haszno Score: **71**/100
+
+- [Staff Engineer (44516)](https://haszno.com/hu/allasok/kulso/782093) – Budapest · **71** · 🆕
 
 ## CUJO AI® (1)
 
@@ -453,10 +460,11 @@ Haszno Score: **77**/100
 
 - [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **77**
 
-## Ericsson (1)
+## Ericsson (2)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
+- [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Budapest · **78** · 🆕
 - [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **67**
 
 ## Ernst Young Kft. (1)
@@ -582,7 +590,7 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80** · 🆕
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **80** · 🆕
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **80**
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Budapest · **80**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **80**
 - [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **80**
@@ -764,9 +772,9 @@ Haszno Score: **91**/100
 
 ## Kraken (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **63**
+- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **58**
 
 ## KTKsoft Informatikai és Tanácsadó Kft. (1)
 
@@ -1002,9 +1010,9 @@ Haszno Score: **85**/100
 
 ## MVM (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **82**
+- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **84**
 
 ## Mylife Diabetes Care AG (1)
 

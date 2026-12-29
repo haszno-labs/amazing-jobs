@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 72/100
+11 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,9 +55,9 @@ Haszno Score: **83**/100
 
 ## Welo Global (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **61**
+- [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **56**
 
 ## Zscaler (1)
 

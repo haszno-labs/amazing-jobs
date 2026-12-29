@@ -145,9 +145,9 @@ Haszno Score: **79**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **81**
+- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **76**
 
 ## Lekárne Dr.Max (2)
 
@@ -214,9 +214,9 @@ Haszno Score: **76**/100
 
 ## RS Mansory s.r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **60**
+- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **55**
 
 ## SK Dental - Bratislava Ambulancia, s.r.o. (1)
 

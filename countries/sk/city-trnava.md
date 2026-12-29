@@ -1,11 +1,13 @@
 # Trnava · Slovakia – Szlovákia
 
-279 open jobs · 150 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+281 open jobs · 151 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Woolworth Slovensko s.r.o. – Trnava · **82** · 🆕
+- [Hľadáme Sales asistenta - Predajňa Woolworth The Mall v Trnave - Pridaj sa k nám a buď súčasťou novej značky!](https://haszno.com/hu/allasok/kulso/781796) – Woolworth Slovensko s.r.o. – Trnava · **80** · 🆕
 - [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 
 ## 1.day s.r.o. (2)
@@ -17,9 +19,9 @@ Haszno Score: **80**/100
 
 ## A&amp;A Telepartners s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Telefonický operátor / operátorka – Trnava (4 h denne) + týždenné bonusy až 100 €](https://haszno.com/hu/allasok/kulso/582533) – Trnava · **67**
+- [Telefonický operátor / operátorka – Trnava (4 h denne) + týždenné bonusy až 100 €](https://haszno.com/hu/allasok/kulso/582533) – Trnava · **62**
 
 ## AfB gemeinnützige GmbH (1)
 
@@ -41,9 +43,9 @@ Haszno Score: **74**/100
 
 ## AMY-PLAST, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Poď pracovať do nenáročnej výroby! Priamo v Trnave! Mzda1500€ TPP.](https://haszno.com/hu/allasok/kulso/579319) – Trnava · **72**
+- [Poď pracovať do nenáročnej výroby! Priamo v Trnave! Mzda1500€ TPP.](https://haszno.com/hu/allasok/kulso/579319) – Trnava · **67**
 
 ## AnalytX s.r.o. (1)
 
@@ -188,9 +190,9 @@ Haszno Score: **76**/100
 
 ## CS, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Stavebný majster/stavebná majsterka pre dopravné stavby](https://haszno.com/hu/allasok/kulso/594644) – Trnava · **68**
+- [Stavebný majster/stavebná majsterka pre dopravné stavby](https://haszno.com/hu/allasok/kulso/594644) – Trnava · **63**
 
 ## Daffer spol. s r.o. (1)
 
@@ -249,9 +251,9 @@ Haszno Score: **73**/100
 
 ## DRAFTCOM s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Vodič VZV – 13 EUR/hod](https://haszno.com/hu/allasok/kulso/594748) – Automobilová 1, Trnava · **75**
+- [Vodič VZV – 13 EUR/hod](https://haszno.com/hu/allasok/kulso/594748) – Automobilová 1, Trnava · **70**
 - [U nás rozhodujú schopnosti, nie prekážky-práca pre uchádzačov so ZŤP](https://haszno.com/hu/allasok/kulso/592569) – Automobilová, Trnava · **73**
 - [Hľadáme vodiča/ku vláčika, ťahača – VZV preukaz (C)](https://haszno.com/hu/allasok/kulso/582473) – Automobilová 1, Trnava · **79**
 - [Pridaj sa k nám ako operátor/ka - od 10€ /h + príplatky](https://haszno.com/hu/allasok/kulso/576378) – Automobilová 1, Trnava · **77**
@@ -594,9 +596,9 @@ Haszno Score: **73**/100
 
 ## milim j. s. a. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Pekár/pekárka](https://haszno.com/hu/allasok/kulso/594468) – Trnava · **64**
+- [Pekár/pekárka](https://haszno.com/hu/allasok/kulso/594468) – Trnava · **59**
 
 ## MINIT SLOVAKIA, spol. s r. o. (1)
 
@@ -786,9 +788,9 @@ Haszno Score: **66**/100
 
 ## Slovenská sporiteľňa, a.s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Konzultant/Konzultantka Trnava (City Arena)](https://haszno.com/hu/allasok/kulso/576786) – Trnava · **65**
+- [Konzultant/Konzultantka Trnava (City Arena)](https://haszno.com/hu/allasok/kulso/576786) – Trnava · **60**
 - [Osobný konzultant / Osobná konzultantka Trnava](https://haszno.com/hu/allasok/kulso/574881) – Trnava · **69**
 
 ## Slovenské elektrárne, a.s. (1)
@@ -875,9 +877,9 @@ Haszno Score: **72**/100
 
 ## TextilEco a. s., organizačná zložka (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Asistent/ka predaja - 6h](https://haszno.com/hu/allasok/kulso/594659) – Trnava · **65**
+- [Asistent/ka predaja - 6h](https://haszno.com/hu/allasok/kulso/594659) – Trnava · **60**
 
 ## TOP RELAX, s. r. o. (1)
 
@@ -970,9 +972,9 @@ Haszno Score: **72**/100
 
 ## WHC Slovakia s.r.o. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Stabilná práca vo výrobe 1 735 € /900 € nástupný bonus Nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/588279) – Trnava · **77**
+- [Stabilná práca vo výrobe 1 735 € /900 € nástupný bonus Nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/588279) – Trnava · **72**
 - [Elektromechanik/čka - Údržbár/ka denné zmeny mzda od 1880€ brutto a 13. plat](https://haszno.com/hu/allasok/kulso/585292) – Trnava · **81**
 - [Špecialista/ka operatívy](https://haszno.com/hu/allasok/kulso/584525) – Trnava · **81**
 - [Staňte sa súčasťou tímu údržby - Mzda od 1 700 €](https://haszno.com/hu/allasok/kulso/584515) – Trnava · **81**
@@ -990,9 +992,16 @@ Haszno Score: **79**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **69**
+- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **64**
+
+## Woolworth Slovensko s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Trnava · **82** · 🆕
+- [Hľadáme Sales asistenta - Predajňa Woolworth The Mall v Trnave - Pridaj sa k nám a buď súčasťou novej značky!](https://haszno.com/hu/allasok/kulso/781796) – Trnava · **80** · 🆕
 
 ## YMS, a.s. (3)
 

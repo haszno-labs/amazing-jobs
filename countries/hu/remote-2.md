@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,433 open jobs · 1,248 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
+3,438 open jobs · 1,250 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,10 +8,11 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 [1](remote.md) · **2**
 
-## TransPerfect (17)
+## TransPerfect (18)
 
 Haszno Score: **76**/100
 
+- [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/782273) – remote · **73** · 🆕
 - [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **83**
 - [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
@@ -183,10 +184,11 @@ Haszno Score: **84**/100
 - [Continuous Improvement Project Manager](https://haszno.com/hu/allasok/kulso/595962) – EMEA - Remote · **85**
 - [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **82**
 
-## Turing (2)
+## Turing (3)
 
 Haszno Score: **73**/100
 
+- [Hong Kong Chinese Prompt Quality Evaluator](https://haszno.com/hu/allasok/kulso/782110) – remote · **73** · 🆕
 - [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **74**
 - [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **71**
 
@@ -665,9 +667,9 @@ Haszno Score: **78**/100
 
 ## Wabtec (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **72**
+- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **70**
 
 ## water IT Security GmbH (5)
 
@@ -758,7 +760,7 @@ Haszno Score: **77**/100
 - [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
 - [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **74**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **78**
-- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **73**
+- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **68**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**
@@ -956,7 +958,7 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/766731) – remote · **78** · 🆕
-- [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80** · 🆕
+- [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80**
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **63**
 
 ## Xentral ERP Software (1)

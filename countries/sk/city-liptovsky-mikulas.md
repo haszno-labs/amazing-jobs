@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-77 open jobs · 47 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+77 open jobs · 47 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -274,9 +274,9 @@ Haszno Score: **60**/100
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Konzultant/ka Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/594643) – Liptovský Mikuláš · **65**
+- [Konzultant/ka Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/594643) – Liptovský Mikuláš · **60**
 
 ## SlovTan Contract Tannery spol. s r.o. (1)
 
@@ -318,6 +318,6 @@ Haszno Score: **84**/100
 
 ## Zifix Group s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **60**
+- [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **55**

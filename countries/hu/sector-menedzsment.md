@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-608 open jobs · 378 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+608 open jobs · 378 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Randstad Hungary – Budapest · **80** · 🆕
 - [Lead Production Control Specialist](https://haszno.com/hu/allasok/kulso/781656) – Ge Vernova Hungary Kft. – Százhalombatta · **78** · 🆕
@@ -26,8 +26,6 @@
 - [ügyfélponti tanácsadó - PÁPA](https://haszno.com/hu/allasok/kulso/775554) – K H Bank Zrt. – Pápa · **88** · 🆕
 - [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
 - [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/764417) – Coface – Budapest · **82** · 🆕
-- [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Stranger Soccer – Budapest · **80** · 🆕
-- [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – SCHOTT Pharma – Lukácsháza · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -375,9 +373,9 @@ Haszno Score: **78**/100
 
 ## Calida AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Hungary · **65**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Hungary · **63**
 
 ## Canonical (4)
 
@@ -580,12 +578,12 @@ Haszno Score: **81**/100
 
 ## Diageo (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **78**
 - [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **74**
-- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **71**
+- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **69**
 
 ## Dome Facility Services Kft. (2)
 
@@ -1327,9 +1325,9 @@ Haszno Score: **82**/100
 
 ## MailerLite (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/644147) – Budapest · remote · **71**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/644147) – Budapest · remote · **66**
 
 ## Matchmaking (1)
 
@@ -1542,10 +1540,10 @@ Haszno Score: **90**/100
 
 ## MVM (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **75**
-- [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **75**
+- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
+- [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
 
 ## Mvm Egi Zrt. (1)
 
@@ -1863,9 +1861,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **75**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **70**
 
 ## Randstad Hungary (2)
 
@@ -2032,7 +2030,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **75**/100
 
-- [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – Lukácsháza · **75** · 🆕
+- [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – Lukácsháza · **75**
 
 ## Securitas (1)
 
@@ -2150,7 +2148,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Budapest · **80** · 🆕
+- [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Budapest · **80**
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/754793) – Budapest · **80**
 
 ## Stylers Group (1)
@@ -2203,12 +2201,12 @@ Haszno Score: **73**/100
 
 ## Tessero (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Customer Data Consultant – CDP](https://haszno.com/hu/allasok/kulso/676894) – Budapest · **73**
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Budapest · **73**
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **69**
-- [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **63**
+- [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **58**
 
 ## The Magnum Ice Cream Company (1)
 

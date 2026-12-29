@@ -190,9 +190,9 @@ Haszno Score: **81**/100
 
 ## Zberné suroviny Žilina a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Vodič/ka nákladného motorového vozidla Michalovce](https://haszno.com/hu/allasok/kulso/587858) – Michalovce · **73**
+- [Vodič/ka nákladného motorového vozidla Michalovce](https://haszno.com/hu/allasok/kulso/587858) – Michalovce · **68**
 
 ## Železiarstvo Puškáš, s.r.o. (1)
 

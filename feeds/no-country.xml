@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T18:14:45.629Z</updated>
+  <updated>2026-12-29T19:11:58.907Z</updated>
   <entry>
     <title>Applied AI Software Engineer III – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/780587</id>
@@ -231,14 +231,6 @@
     <summary>Canada, United States · Haszno Score 70/100</summary>
   </entry>
   <entry>
-    <title>AI Engineer – VOLO Health</title>
-    <id>https://haszno.com/hu/allasok/kulso/775029</id>
-    <link href="https://haszno.com/hu/allasok/kulso/775029"/>
-    <published>2026-12-29T10:43:20.765Z</published>
-    <updated>2026-12-29T10:43:20.765Z</updated>
-    <summary>Jupiter, FL · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
     <title>Cloud Migration Engineer - MX – Whitestack</title>
     <id>https://haszno.com/hu/allasok/kulso/777916</id>
     <link href="https://haszno.com/hu/allasok/kulso/777916"/>
@@ -405,5 +397,13 @@
     <published>2026-12-29T05:05:23.000Z</published>
     <updated>2026-12-29T05:05:23.000Z</updated>
     <summary>Canada, Hong Kong, Mexico, Philippines, United Kingdom, United States · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Cloud Migration Engineer - UY – Whitestack</title>
+    <id>https://haszno.com/hu/allasok/kulso/771715</id>
+    <link href="https://haszno.com/hu/allasok/kulso/771715"/>
+    <published>2026-12-29T04:16:38.000Z</published>
+    <updated>2026-12-29T04:16:38.000Z</updated>
+    <summary>Argentina, Chile, Colombia, Mexico, Peru, Uruguay · Haszno Score 73/100</summary>
   </entry>
 </feed>

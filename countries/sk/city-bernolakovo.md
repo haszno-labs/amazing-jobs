@@ -18,9 +18,9 @@ Haszno Score: **68**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Brigádnik (ž/m) - Bernolákovo - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594518) – Bernolákovo · **75**
+- [Brigádnik (ž/m) - Bernolákovo - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594518) – Bernolákovo · **70**
 
 ## Den Braven SK s.r.o. - stavebná chémia profesionálov (1)
 

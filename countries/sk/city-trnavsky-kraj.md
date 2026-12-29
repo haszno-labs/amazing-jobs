@@ -367,6 +367,6 @@ Haszno Score: **69**/100
 
 ## VVISS spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **67**
+- [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **62**

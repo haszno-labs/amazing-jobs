@@ -37,9 +37,9 @@ Haszno Score: **86**/100
 
 ## Baker Mckenzie Switzerland AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **65**
+- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **63**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 

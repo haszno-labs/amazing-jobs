@@ -1,14 +1,15 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-611 open jobs · 164 companies · Haszno Score 79/100 · 🆕 9 new in 24 h
+612 open jobs · 164 companies · Haszno Score 79/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/781657) – MŰISZ Iskolaszövetkezet – Szodliget · **78** · 🆕
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
+- [Munka jó célért! Gyűjts az SOS Gyermekfalunak, 2580 Ft/órás béren!](https://haszno.com/hu/allasok/kulso/781784) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [CSATLAKOZZ HOZZÁNK POLCSZERVIZES DIÁKMUNKÁRA!](https://haszno.com/hu/allasok/kulso/779573) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Márta Mária Otthon – Budakeszi · **77** · 🆕
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/779481) – Bardi Auto – Cegléd · **84** · 🆕
@@ -264,10 +265,11 @@ Haszno Score: **72**/100
 
 - [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **72**
 
-## Diákmunka \| euDiákok Iskolaszövetkezet (44)
+## Diákmunka \| euDiákok Iskolaszövetkezet (45)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Munka jó célért! Gyűjts az SOS Gyermekfalunak, 2580 Ft/órás béren!](https://haszno.com/hu/allasok/kulso/781784) – Budapest · **72** · 🆕
 - [CSATLAKOZZ HOZZÁNK POLCSZERVIZES DIÁKMUNKÁRA!](https://haszno.com/hu/allasok/kulso/779573) – Budapest · **72** · 🆕
 - [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Budapest · **72** · 🆕
 - [AZ MBH BANK CSAPATA TÉGED VÁR!](https://haszno.com/hu/allasok/kulso/761101) – Budapest · **63**
@@ -1201,12 +1203,12 @@ Haszno Score: **82**/100
 
 ## Raiffeisen Bank Polska S.A. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
 - [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **81**
 - [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **77**
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **75**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **70**
 
 ## Rossmann HU (11)
 

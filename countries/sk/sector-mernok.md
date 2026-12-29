@@ -80,9 +80,9 @@ Haszno Score: **71**/100
 
 ## allcore Service &amp; Consulting s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior QA / Test Automation Engineer](https://haszno.com/hu/allasok/kulso/594575) – Remote work · **66**
+- [Senior QA / Test Automation Engineer](https://haszno.com/hu/allasok/kulso/594575) – Remote work · **61**
 
 ## ALPHA Slovakia s. r. o. (2)
 
@@ -163,9 +163,9 @@ Haszno Score: **71**/100
 
 ## AtB Pharma, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Mikrobiológ/mikrobiologička](https://haszno.com/hu/allasok/kulso/594657) – Slovenská Ľupča · **72**
+- [Mikrobiológ/mikrobiologička](https://haszno.com/hu/allasok/kulso/594657) – Slovenská Ľupča · **67**
 
 ## Atlas Copco Group (1)
 
@@ -492,10 +492,10 @@ Haszno Score: **66**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Mechanický inžinier / Mechanická inžinierka](https://haszno.com/hu/allasok/kulso/594556) – Pálenica 53/79, Liptovský Hrádok · **75**
-- [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/594547) – Pálenica 53/79, Liptovský Hrádok · **73**
+- [Mechanický inžinier / Mechanická inžinierka](https://haszno.com/hu/allasok/kulso/594556) – Pálenica 53/79, Liptovský Hrádok · **70**
+- [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/594547) – Pálenica 53/79, Liptovský Hrádok · **68**
 
 ## DIPLOMAT DENTAL s.r.o. (1)
 
@@ -518,9 +518,9 @@ Haszno Score: **59**/100
 
 ## Dopravný podnik mesta Žiliny s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Samostatný referent / referentka - technik/ technička dopravnej infraštruktúry a energetiky](https://haszno.com/hu/allasok/kulso/594598) – Kvačalova, Závodie, Žilina · **73**
+- [Samostatný referent / referentka - technik/ technička dopravnej infraštruktúry a energetiky](https://haszno.com/hu/allasok/kulso/594598) – Kvačalova, Závodie, Žilina · **68**
 
 ## DÔVERA zdravotná poisťovňa, a. s. (1)
 
@@ -795,9 +795,9 @@ Haszno Score: **79**/100
 
 ## FYTOPHARMA, a. s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **62**
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **57**
 
 ## GAJOS, s.r.o. (1)
 
@@ -814,9 +814,9 @@ Haszno Score: **65**/100
 
 ## GARAY SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Technik kvality - Strojárstvo/ Automobilový priemysel](https://haszno.com/hu/allasok/kulso/582063) – Devínska Nová Ves · **70**
+- [Technik kvality - Strojárstvo/ Automobilový priemysel](https://haszno.com/hu/allasok/kulso/582063) – Devínska Nová Ves · **65**
 
 ## Gasolina Company s.r.o. (1)
 
@@ -839,12 +839,12 @@ Haszno Score: **84**/100
 
 ## GIB EnergyX Slovakia s.r.o. (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Technik/čka Kvality pre Laboratória](https://haszno.com/hu/allasok/kulso/584409) – Šurany · **84**
 - [Electrical Engineer - Power Equipment](https://haszno.com/hu/allasok/kulso/584407) – Šurany · **82**
 - [Senior Inžinier/ka potrubných systémov a technických médií](https://haszno.com/hu/allasok/kulso/584405) – Šurany · **84**
-- [Zodpovedný zástupca pre elektroenergetiku](https://haszno.com/hu/allasok/kulso/581942) – Šurany · **75**
+- [Zodpovedný zástupca pre elektroenergetiku](https://haszno.com/hu/allasok/kulso/581942) – Šurany · **70**
 - [Elektrotechnický Inžinier - Stavebné odvetvie](https://haszno.com/hu/allasok/kulso/581926) – Nitriansky kraj · **81**
 - [Inžinier/ka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/581925) – Šurany · **81**
 - [Inžinier/ka výrobných zariadení - zameranie na zváranie](https://haszno.com/hu/allasok/kulso/575196) – Šurany · **81**
@@ -1114,9 +1114,9 @@ Haszno Score: **76**/100
 
 ## KÄRCHER Slovakia, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Aplikačný technik (m,f) autonómnych čistiacich riešení](https://haszno.com/hu/allasok/kulso/594478) – Nitra Region · **75**
+- [Aplikačný technik (m,f) autonómnych čistiacich riešení](https://haszno.com/hu/allasok/kulso/594478) – Nitra Region · **70**
 
 ## KK Group Cooling Slovakia s. r. o. (1)
 
@@ -1288,7 +1288,7 @@ Haszno Score: **71**/100
 - [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **73**
 - [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **73**
 - [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **66**
-- [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **69**
+- [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **64**
 - [Procesný/á technik/technička (12-hodinové zmeny) - oddelenie údržby výrobných zariadení v spoločnosti Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574774) – Kechnec 265, Kechnec · **69**
 - [Technik/technička preventívnej údržby (denné zmeny) pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574773) – Kechnec · **69**
 - [Inžinier/ka údržby pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574772) – Kechnec · **67**
@@ -1318,13 +1318,13 @@ Haszno Score: **79**/100
 
 ## ManpowerGroup Slovensko s.r.o. (26)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Electrical Engineer - Power Equipment](https://haszno.com/hu/allasok/kulso/596079) – Šurany · **72**
 - [Inžinier/Inžinierka údržby](https://haszno.com/hu/allasok/kulso/595348) – Považská Bystrica · **72**
 - [Maintenance technician](https://haszno.com/hu/allasok/kulso/595345) – Voderady · **72**
-- [Inžinier/Inžinierka procesnej kvality (Procesný kontrolór/Procesná kontrolórka)](https://haszno.com/hu/allasok/kulso/594570) – Sereď · **77**
-- [IoT Development Engineer](https://haszno.com/hu/allasok/kulso/594558) – Poprad · **77**
+- [Inžinier/Inžinierka procesnej kvality (Procesný kontrolór/Procesná kontrolórka)](https://haszno.com/hu/allasok/kulso/594570) – Sereď · **72**
+- [IoT Development Engineer](https://haszno.com/hu/allasok/kulso/594558) – Poprad · **72**
 - [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/590317) – Veľký Krtíš · **81**
 - [Procesný inžinier/ka \| Znalosť strojárskych technológii](https://haszno.com/hu/allasok/kulso/590315) – Trenčín · **79**
 - [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **79**
@@ -1386,9 +1386,9 @@ Haszno Score: **69**/100
 
 ## Martinrea Slovakia Fluid Systems s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Konštruktér / Konštruktérka - Automotive](https://haszno.com/hu/allasok/kulso/585306) – Priemyselná 1, Svätý Jur · **75**
+- [Konštruktér / Konštruktérka - Automotive](https://haszno.com/hu/allasok/kulso/585306) – Priemyselná 1, Svätý Jur · **70**
 
 ## Masterklima trade s.r.o. (1)
 
@@ -1398,9 +1398,9 @@ Haszno Score: **67**/100
 
 ## MATADOR Automotive Vráble, a.s. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **77**
+- [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **72**
 - [Technik kvality](https://haszno.com/hu/allasok/kulso/585123) – Nitra · **81**
 - [Inžinier/ka kvality v AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/575403) – Nitra · **81**
 - [Technik(čka) kvality - deštrukčné skúšky](https://haszno.com/hu/allasok/kulso/575201) – Vráble · **81**
@@ -1432,9 +1432,9 @@ Haszno Score: **79**/100
 
 ## MediaTech Central Europe, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Inštalačný technik audio-vizuálnej techniky](https://haszno.com/hu/allasok/kulso/594510) – Bratislava · **72**
+- [Inštalačný technik audio-vizuálnej techniky](https://haszno.com/hu/allasok/kulso/594510) – Bratislava · **67**
 
 ## MEGGLE Slovakia s. r. o. (2)
 
@@ -1716,11 +1716,11 @@ Haszno Score: **76**/100
 
 ## OPmobility (10)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **84**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
-- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **71**
+- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **66**
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**
 - [Process Paint Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/587935) – Lozorno · **73**
 - [Junior Paint Process Engineer (Suitable for Graduates) (m/ž)](https://haszno.com/hu/allasok/kulso/587924) – Lozorno · **75**
@@ -2040,9 +2040,9 @@ Haszno Score: **70**/100
 
 ## Slovenská produkcia a priemysel s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **65**
+- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **60**
 
 ## Slovenská televízia a rozhlas (1)
 
@@ -2217,7 +2217,7 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [Inžinier/inžinierka kvality pre elektroniku a vývoj – od nápadu až po finálny produkt](https://haszno.com/hu/allasok/kulso/594921) – Piešťany · **72**
-- [Inžinier / Inžinierka údržby - Automotive](https://haszno.com/hu/allasok/kulso/592733) – Košice · **77**
+- [Inžinier / Inžinierka údržby - Automotive](https://haszno.com/hu/allasok/kulso/592733) – Košice · **72**
 - [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/588185) – Považská Bystrica · **81**
 - [Kvalita je Vaša parketa? Pridajte sa k nám ako inžinier/inžinierka kvality!](https://haszno.com/hu/allasok/kulso/588183) – Považská Bystrica · **81**
 - [Výrobný inžinier / Výrobná inžinierka - spájanie/zváranie (Automotive E-Mobility)](https://haszno.com/hu/allasok/kulso/588025) – Košice · **79**

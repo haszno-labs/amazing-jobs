@@ -1,10 +1,18 @@
 # Italy – Olaszország
 
-4,353 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
+4,357 open jobs · 1,116 companies · Haszno Score 67/100 · 🆕 134 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–Z**
+
+## Orienta Filiale di Parma (3)
+
+Haszno Score: **62**/100
+
+- [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/617679) – Parma (PR) · **64**
+- [IMPIEGATO/A DI MAGAZZINO PART-TIME](https://haszno.com/hu/allasok/kulso/560529) – Fontevivo (PR) · **60**
+- [ADDETTI/E ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/547240) – Parma (PR) · **62**
 
 ## Orienta Filiale di Pescara (12)
 
@@ -3121,9 +3129,9 @@ Haszno Score: **80**/100
 
 ## Welo Global (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **61**
+- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **56**
 
 ## Work &amp; Work SA (2)
 

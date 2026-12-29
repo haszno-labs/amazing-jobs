@@ -234,9 +234,9 @@ Haszno Score: **68**/100
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **68**
+- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **63**
 
 ## LAPINTRANS, s.r.o. (1)
 
@@ -334,8 +334,8 @@ Haszno Score: **73**/100
 - [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **71**
 - [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **71**
 - [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **71**
-- [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **74**
-- [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **74**
+- [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **71**
+- [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **71**
 - [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **74**
 - [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **74**
 - [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **74**
@@ -347,10 +347,10 @@ Haszno Score: **73**/100
 
 ## pi-jobs GmbH (8)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **75**
-- [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **73**
+- [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **70**
+- [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **68**
 - [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **80**
 - [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **82**
 - [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **80**
@@ -366,11 +366,11 @@ Haszno Score: **69**/100
 
 ## Pytloun Hotels Management s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Operations Manager – nově otevřený Wellness hotel v Rakousku (m/ž)](https://haszno.com/hu/allasok/kulso/591667) – Baden, Österreich · **79**
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **79**
-- [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **73**
+- [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **68**
 
 ## Red Bull GmbH (30)
 
@@ -640,9 +640,9 @@ Haszno Score: **63**/100
 
 ## Wesconi s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **79**
+- [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **74**
 
 ## Wire (1)
 

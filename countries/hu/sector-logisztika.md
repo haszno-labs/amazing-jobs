@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-372 open jobs · 241 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+373 open jobs · 241 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Omterra – Budapest · **82** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 - [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Lego Manufacturing Kft. – Nyíregyháza · **78** · 🆕
 - [Raktáros targoncás](https://haszno.com/hu/allasok/kulso/781608) – Ds Smith Packaging Hungary Kft. – Fuzesabony · **78** · 🆕
@@ -305,9 +306,9 @@ Haszno Score: **71**/100
 
 ## Decathlon (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **67**
+- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **62**
 
 ## Deligo (1)
 
@@ -1136,10 +1137,11 @@ Haszno Score: **81**/100
 
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
 
-## Omterra (1)
+## Omterra (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
+- [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Budapest · **82** · 🆕
 - [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **84**
 
 ## Orbico Hungary Kft. (1)

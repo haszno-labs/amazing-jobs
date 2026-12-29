@@ -18,10 +18,10 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **84**
-- [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **75**
+- [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **70**
 
 ## Bytový podnik Myjava spol. s r.o. (1)
 
@@ -57,10 +57,10 @@ Haszno Score: **79**/100
 
 ## Nemocnica s poliklinikou Myjava, príspevková organizácia (2)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Lekár/Lekárka na pracovisko Rádiológie](https://haszno.com/hu/allasok/kulso/594621) – Staromyjavská 59, Myjava · **67**
-- [Lekár/Lekárka na pracovisko Fyziatrie, balneológie a liečebnej rehabilitácie](https://haszno.com/hu/allasok/kulso/594601) – Staromyjavská 59, Myjava · **67**
+- [Lekár/Lekárka na pracovisko Rádiológie](https://haszno.com/hu/allasok/kulso/594621) – Staromyjavská 59, Myjava · **62**
+- [Lekár/Lekárka na pracovisko Fyziatrie, balneológie a liečebnej rehabilitácie](https://haszno.com/hu/allasok/kulso/594601) – Staromyjavská 59, Myjava · **62**
 
 ## Reutter SK s.r.o. (4)
 
@@ -73,10 +73,10 @@ Haszno Score: **82**/100
 
 ## SAMTEK, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/594812) – Dolná 1256, Myjava · **70**
-- [Odborný predajca/predajkyňa – voda, kúrenie, plyn, sanita (Myjava)](https://haszno.com/hu/allasok/kulso/594554) – M. Marečka 1670/123, Myjava · **75**
+- [Odborný predajca/predajkyňa – voda, kúrenie, plyn, sanita (Myjava)](https://haszno.com/hu/allasok/kulso/594554) – M. Marečka 1670/123, Myjava · **70**
 
 ## SEISA Europe, s.r.o. (1)
 

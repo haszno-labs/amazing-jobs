@@ -309,9 +309,9 @@ Haszno Score: **69**/100
 
 ## UNIKOB Martin s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **70**
+- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **65**
 
 ## Univerzitná nemocnica Martin (1)
 

@@ -85,9 +85,9 @@ Haszno Score: **68**/100
 
 ## BDO, spol. s r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **63**
+- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **58**
 
 ## BENA-SERVIS, s.r.o. (1)
 
@@ -109,9 +109,9 @@ Haszno Score: **77**/100
 
 ## Bosch (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Servisný technik / Servisná technička - priemyselné kotly BOSCH](https://haszno.com/hu/allasok/kulso/594676) – Slovakia · **59**
+- [Servisný technik / Servisná technička - priemyselné kotly BOSCH](https://haszno.com/hu/allasok/kulso/594676) – Slovakia · **54**
 
 ## BRC Slovakia s.r.o. (1)
 
@@ -236,9 +236,9 @@ Haszno Score: **72**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **81**
+- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **76**
 
 ## IVAR SK, spol. s r.o. (1)
 

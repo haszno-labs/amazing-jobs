@@ -18,9 +18,9 @@ Haszno Score: **71**/100
 
 ## CROMATOP, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **70**
+- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **65**
 
 ## Danfoss (1)
 
@@ -155,10 +155,10 @@ Haszno Score: **57**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Inžinier/Inžinierka údržby](https://haszno.com/hu/allasok/kulso/595348) – Považská Bystrica · **72**
-- [Špecialista/Špecialistka optimalizácie výrobných procesov](https://haszno.com/hu/allasok/kulso/594567) – Považská Bystrica · **77**
+- [Špecialista/Špecialistka optimalizácie výrobných procesov](https://haszno.com/hu/allasok/kulso/594567) – Považská Bystrica · **72**
 
 ## Manuvia, a. s. (1)
 

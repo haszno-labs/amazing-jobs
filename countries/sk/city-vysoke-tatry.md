@@ -113,9 +113,9 @@ Haszno Score: **78**/100
 
 ## ZAR, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **77**
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **72**
 
 ## Zora Family s. r. o. (1)
 

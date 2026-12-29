@@ -90,13 +90,13 @@ Haszno Score: **76**/100
 
 ## Banskobystrický samosprávny kraj (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Riaditeľ/ka odboru cestnej infraštruktúry](https://haszno.com/hu/allasok/kulso/587126) – Banská Bystrica · **71**
 - [Odborný/á referent/ka pre investície – pozemné stavby](https://haszno.com/hu/allasok/kulso/581842) – Banská Bystrica · **71**
 - [Odborný/á referent/ka pre investície - cyklodoprava](https://haszno.com/hu/allasok/kulso/581828) – Banská Bystrica · **71**
-- [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **75**
-- [Analytik / analytička Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574696) – Banská Bystrica · **75**
+- [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **70**
+- [Analytik / analytička Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574696) – Banská Bystrica · **70**
 - [Odborný/á referent/ka pre komunikáciu Kancelária predsedu BBSK](https://haszno.com/hu/allasok/kulso/574695) – Banská Bystrica · **71**
 - [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **74**
 - [Odborný/á referent/ka oddelenia majetkovo-právneho usporiadania](https://haszno.com/hu/allasok/kulso/555484) – Banská Bystrica · **67**
@@ -122,9 +122,9 @@ Haszno Score: **79**/100
 
 ## Bystrický lokál s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Kuchár / Kuchárka do tímu Davaj Het (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/594573) – Námestie SNP 2, Banská Bystrica · **72**
+- [Kuchár / Kuchárka do tímu Davaj Het (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/594573) – Námestie SNP 2, Banská Bystrica · **67**
 
 ## candyno s. r. o. (1)
 

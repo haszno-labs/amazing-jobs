@@ -306,9 +306,9 @@ Haszno Score: **66**/100
 
 ## TEXCON s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **72**
+- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **67**
 
 ## TOPA STAV s. r. o. (2)
 

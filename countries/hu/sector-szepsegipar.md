@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-5 open jobs · 4 companies · Haszno Score 71/100
+6 open jobs · 5 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **81**/100
 
 - [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **81**
+
+## EUTALENTS (1)
+
+Haszno Score: **78**/100
+
+- [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
 
 ## Four Seasons (2)
 

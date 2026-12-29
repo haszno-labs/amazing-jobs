@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-373 open jobs · 191 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+373 open jobs · 191 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,16 +81,16 @@ Haszno Score: **62**/100
 
 ## AVION spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/594511) – Bratislavská 2, Nitra · **60**
+- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/594511) – Bratislavská 2, Nitra · **55**
 
 ## B&amp;I Company s.r.o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/596099) – Nitra · **64**
-- [Rozpočtár](https://haszno.com/hu/allasok/kulso/594546) – Nitra · **73**
+- [Rozpočtár](https://haszno.com/hu/allasok/kulso/594546) – Nitra · **68**
 - [Administratívny pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/547890) – Nitra · **80**
 
 ## Beauty Shop s.r.o. - PUPA MILANO (1)
@@ -220,9 +220,9 @@ Haszno Score: **55**/100
 
 ## Datamars Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Globálny špecialista procesov vstrekovania plastov (M / Ž)](https://haszno.com/hu/allasok/kulso/594632) – Datamars Slovakia s. r. o., Dolné hony, Nitra · **70**
+- [Globálny špecialista procesov vstrekovania plastov (M / Ž)](https://haszno.com/hu/allasok/kulso/594632) – Datamars Slovakia s. r. o., Dolné hony, Nitra · **65**
 
 ## DC MEDICAL s.r.o. (1)
 
@@ -313,9 +313,9 @@ Haszno Score: **72**/100
 
 ## ENIPRO, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Technický referent/ka, kalkulant/ka](https://haszno.com/hu/allasok/kulso/576787) – Nitra · **72**
+- [Technický referent/ka, kalkulant/ka](https://haszno.com/hu/allasok/kulso/576787) – Nitra · **67**
 
 ## ENVIROTREE s. r. o. (1)
 
@@ -381,14 +381,14 @@ Haszno Score: **79**/100
 
 ## Foxconn Slovakia, spol. s r.o. (10)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Technický školiteľ (m/ž)](https://haszno.com/hu/allasok/kulso/608449) – Nitra · **64**
 - [Inžinier testovania a uvádzania požiarnych systémov do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/607509) – Nitra · **64**
 - [Technický koordinátor montáže (m/ž)](https://haszno.com/hu/allasok/kulso/607503) – Nitra · **64**
 - [Elektrický inžinier pre integráciu (m/ž)](https://haszno.com/hu/allasok/kulso/556835) – Nitra · **64**
 - [Elektrotechnik montáže (m/ž)](https://haszno.com/hu/allasok/kulso/555594) – Nitra · **52**
-- [Montážny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/555590) – Nitra · **57**
+- [Montážny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/555590) – Nitra · **52**
 - [Inžinier dodávateľskej kvality (m/ž)](https://haszno.com/hu/allasok/kulso/555189) – Nitra · **61**
 - [Vedúci tímu elektrického testovania a kvality (m/ž)](https://haszno.com/hu/allasok/kulso/555075) – Nitra · **61**
 - [Industrial Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/554928) – Nitra · **61**
@@ -594,11 +594,11 @@ Haszno Score: **77**/100
 
 ## KLIMAK, j. s. a. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
 - [Elektrotechnik pre spúšťanie zariadení TZB (M/Ž)](https://haszno.com/hu/allasok/kulso/595107) – Nitra · **64**
-- [Šéfmontér - vodoinštalatér / kúrenár (M/Ž)](https://haszno.com/hu/allasok/kulso/594730) – Štúrova 165, Nitra · **69**
-- [Stavbyvedúci - Technický manažér pre TZB (M/Ž)](https://haszno.com/hu/allasok/kulso/594704) – Štúrova 165, Nitra · **69**
+- [Šéfmontér - vodoinštalatér / kúrenár (M/Ž)](https://haszno.com/hu/allasok/kulso/594730) – Štúrova 165, Nitra · **64**
+- [Stavbyvedúci - Technický manažér pre TZB (M/Ž)](https://haszno.com/hu/allasok/kulso/594704) – Štúrova 165, Nitra · **64**
 
 ## Komunita Kráľovnej pokoja (1)
 
@@ -873,9 +873,9 @@ Haszno Score: **80**/100
 
 ## Nitrianska teplárenská spoločnosť, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **73**
+- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **68**
 - [Údržba KVET (kogeneračných jednotiek)](https://haszno.com/hu/allasok/kulso/594683) – Nitra · **70**
 
 ## Nitriansky samosprávny kraj (1)
@@ -898,9 +898,9 @@ Haszno Score: **71**/100
 
 ## OK AMBULANCIA, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Staničná sestra v ambulancii (6 hod/deň; Nitra)](https://haszno.com/hu/allasok/kulso/585696) – Mostná 5219/23a, Nitra · **67**
+- [Staničná sestra v ambulancii (6 hod/deň; Nitra)](https://haszno.com/hu/allasok/kulso/585696) – Mostná 5219/23a, Nitra · **62**
 
 ## OLIVIA SHOES, s. r. o. (1)
 
@@ -1242,11 +1242,11 @@ Haszno Score: **68**/100
 
 ## TWF Consulting, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zdarma. Nástup 7. január.](https://haszno.com/hu/allasok/kulso/639174) – Nitra · **86**
 - [Manuálna práca vo výrobe - odoberanie výliskov z linky. 3 zmeny, 13. plat, doprava v rámci Nitry zdarma / príspevok na dopravu. Nástup dohodou.](https://haszno.com/hu/allasok/kulso/582502) – Nitra · **74**
-- [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zabezpečená. Nástup január.](https://haszno.com/hu/allasok/kulso/574703) – Nitra · **81**
+- [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zabezpečená. Nástup január.](https://haszno.com/hu/allasok/kulso/574703) – Nitra · **76**
 
 ## UNIQA Group Services (6)
 
@@ -1290,9 +1290,9 @@ Haszno Score: **81**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **69**
+- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **64**
 
 ## Wüstenrot (1)
 

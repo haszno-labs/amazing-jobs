@@ -1,11 +1,13 @@
 # Estonia – Észtország
 
-1,110 open jobs · 356 companies · Haszno Score 58/100 · 🆕 56 new in 24 h
+1,112 open jobs · 357 companies · Haszno Score 58/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
+- [Majapidajanna- koduabiline](https://haszno.com/hu/allasok/kulso/781788) – Sõstrad OÜ – Estonia · **51** · 🆕
+- [Müüja - klienditeenindaja - Nautica JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/781787) – JYSK Linnen\`n Furniture OÜ – Estonia · **58** · 🆕
 - [Laotöötaja (Iru, Harjumaa)](https://haszno.com/hu/allasok/kulso/779586) – Lidl Eesti OÜ – Iru · **64** · 🆕
 - [Mobiilne noorsootöötaja (tähtajaline)](https://haszno.com/hu/allasok/kulso/779585) – Rae Noortekeskus – Estonia · **54** · 🆕
 - [Müügiesindaja](https://haszno.com/hu/allasok/kulso/779584) – KB AUTO EESTI OÜ – Rummu · remote · **62** · 🆕
@@ -44,9 +46,7 @@
 - [Tallinna Mustakivi Lasteaia eripedagoogi](https://haszno.com/hu/allasok/kulso/774104) – Tallinna Mustakivi Lasteaed – Estonia · **54** · 🆕
 - [Kaubakategooriajuht (kauba tellija) Peetri Selveris](https://haszno.com/hu/allasok/kulso/774103) – Selver AS – Estonia · **66** · 🆕
 - [Letimeister Anne Selveris](https://haszno.com/hu/allasok/kulso/774102) – Selver AS – Estonia · **66** · 🆕
-- [Pagar-küpsetaja Keila Selveris](https://haszno.com/hu/allasok/kulso/774101) – Selver AS – Estonia · **66** · 🆕
-- [Pagar-küpsetaja Sepapaja Selver ABC-s](https://haszno.com/hu/allasok/kulso/774100) – Selver AS – Estonia · **66** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 18 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -356,7 +356,7 @@ Haszno Score: **54**/100
 
 ## Coop Eesti Keskühistu (15)
 
-Haszno Score: **55**/100
+Haszno Score: **54**/100
 
 - [Logistikakeskuse allüksuse juht](https://haszno.com/hu/allasok/kulso/651023) – Estonia · **58**
 - [Kvaliteedikontroller (jaheladu)](https://haszno.com/hu/allasok/kulso/612316) – Estonia · **53**
@@ -366,7 +366,7 @@ Haszno Score: **55**/100
 - [Kaubapaigutaja (jaheladu)](https://haszno.com/hu/allasok/kulso/611949) – Estonia · **53**
 - [Kaubapaigutaja (jaheladu)](https://haszno.com/hu/allasok/kulso/611138) – Estonia · **53**
 - [Tõstukijuht (Coopi logistikakeskuses)](https://haszno.com/hu/allasok/kulso/592511) – Estonia · **53**
-- [Komplekteerija (Coopi logistikakeskuses)](https://haszno.com/hu/allasok/kulso/592141) – Estonia · **53**
+- [Komplekteerija (Coopi logistikakeskuses)](https://haszno.com/hu/allasok/kulso/592141) – Estonia · **48**
 - [Laotöötaja (jaheladu)](https://haszno.com/hu/allasok/kulso/592140) – Estonia · **53**
 - [Laotöötaja (öövahetus)](https://haszno.com/hu/allasok/kulso/592139) – Estonia · **53**
 - [Kaubavastuvõtja (Coopi logistikakeskuses)](https://haszno.com/hu/allasok/kulso/591737) – Estonia · **56**
@@ -960,14 +960,15 @@ Haszno Score: **56**/100
 
 - [Logopeed](https://haszno.com/hu/allasok/kulso/592310) – Rae vald · **56**
 
-## JYSK Linnen\`n Furniture OÜ (4)
+## JYSK Linnen\`n Furniture OÜ (5)
 
-Haszno Score: **53**/100
+Haszno Score: **56**/100
 
-- [Müüja - laotöötaja Pärnu JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/611258) – Estonia · **51**
-- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – Estonia · **54**
-- [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **54**
-- [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **54**
+- [Müüja - klienditeenindaja - Nautica JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/781787) – Estonia · **58** · 🆕
+- [Müüja - laotöötaja Pärnu JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/611258) – Estonia · **53**
+- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – Estonia · **56**
+- [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **56**
+- [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **56**
 
 ## Kaitseressursside Amet (65)
 
@@ -2213,6 +2214,12 @@ Haszno Score: **55**/100
 - [Mobiilne heakorratööline Pärnus](https://haszno.com/hu/allasok/kulso/590279) – Estonia · **56**
 - [Õhtune puhastusteenindaja Rakvere kontorisse](https://haszno.com/hu/allasok/kulso/590275) – Estonia · **56**
 
+## Sõstrad OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Majapidajanna- koduabiline](https://haszno.com/hu/allasok/kulso/781788) – Estonia · **51** · 🆕
+
 ## Speero (1)
 
 Haszno Score: **59**/100
@@ -2255,10 +2262,10 @@ Haszno Score: **64**/100
 
 ## Swedbank AS (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [ESG Risk Expert](https://haszno.com/hu/allasok/kulso/611938) – Estonia · remote · **72**
-- [Business Delivery Manager](https://haszno.com/hu/allasok/kulso/590476) – Estonia · remote · **72**
+- [Business Delivery Manager](https://haszno.com/hu/allasok/kulso/590476) – Estonia · remote · **67**
 - [Krediidiriski valdkonna juuniorspetsialist](https://haszno.com/hu/allasok/kulso/590340) – Estonia · remote · **72**
 
 ## SystemTest OÜ (1)

@@ -70,9 +70,9 @@ Haszno Score: **63**/100
 
 ## CoderPad (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **64**
+- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **59**
 
 ## Crowdstrike (1)
 

@@ -321,9 +321,9 @@ Haszno Score: **66**/100
 
 ## T.T. SERVIS (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [Upratovač/Upratovačka](https://haszno.com/hu/allasok/kulso/594616) – Zvolen · **55**
+- [Upratovač/Upratovačka](https://haszno.com/hu/allasok/kulso/594616) – Zvolen · **50**
 
 ## Technická univerzita vo Zvolene (1)
 

@@ -86,16 +86,16 @@ Haszno Score: **73**/100
 
 ## ESKULAPIUS, s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **65**
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **65**
+- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **60**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **60**
 
 ## FirstFarms Agra M s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **60**
+- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **55**
 
 ## Forbo Siegling s.r.o. (2)
 
@@ -106,9 +106,9 @@ Haszno Score: **78**/100
 
 ## FYTOPHARMA, a. s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **62**
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **57**
 
 ## HÍLEK a spol. a.s. Senica (3)
 

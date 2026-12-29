@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-315 open jobs · 191 companies · Haszno Score 71/100 · 🆕 57 new in 24 h
+315 open jobs · 191 companies · Haszno Score 71/100 · 🆕 56 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
 
 - [Analista de Automação com n8n e IA \| Projetos Jurídicos](https://haszno.com/hu/allasok/kulso/779469) – Entelgy Brasil – São Paulo, Brazil · **71** · 🆕
 - [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/777800) – JumpCloud – Brazil · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Data Engineer \[AI-Native\]](https://haszno.com/hu/allasok/kulso/771712) – Zappts – Brazil · **70** · 🆕
 - [Especialista de Mídia de Performance](https://haszno.com/hu/allasok/kulso/771720) – Clicksign – Brazil · **70** · 🆕
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – CI&amp;T – Brazil · **75** · 🆕
-- … 17 more, marked 🆕 in the company list (all parts)
+- … 16 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -280,7 +280,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [FBS Senior Copilot Studio Developer](https://haszno.com/hu/allasok/kulso/763034) – Brazil · **73** · 🆕
+- [FBS Senior Copilot Studio Developer](https://haszno.com/hu/allasok/kulso/763034) – Brazil · **73**
 - [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Brazil · **68**
 
 ## Cargill (4)
@@ -662,9 +662,9 @@ Haszno Score: **61**/100
 
 ## Harvey (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **80**
+- [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **75**
 
 ## Helppi (1)
 
@@ -1245,12 +1245,12 @@ Haszno Score: **73**/100
 
 ## VTEX (5)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **82**
-- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **82**
-- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **78**
-- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **82**
+- [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **77**
+- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **77**
+- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **73**
+- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **77**
 - [Analytics Engineer - Campaign Intelligence](https://haszno.com/hu/allasok/kulso/602370) – Brazil · remote · **73**
 
 ## Way2 Technology (1)

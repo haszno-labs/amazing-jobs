@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-149 open jobs · 107 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+149 open jobs · 107 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,10 +294,10 @@ Haszno Score: **83**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Purchaser for Contract manufacturing and Trading goods (m/f)](https://haszno.com/hu/allasok/kulso/549727) – Bratislava · **78**
-- [GBS+ Supply Chain &amp; Operations Digital Analyst - 1 Year (m/f)](https://haszno.com/hu/allasok/kulso/549706) – Bratislava · **78**
+- [GBS+ Supply Chain &amp; Operations Digital Analyst - 1 Year (m/f)](https://haszno.com/hu/allasok/kulso/549706) – Bratislava · **73**
 
 ## Honeywell Technologies (1)
 
@@ -347,9 +347,9 @@ Haszno Score: **81**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Logistics Specialist – Order management with German/French/Italian/Spanish (Kone Business Services) F/M](https://haszno.com/hu/allasok/kulso/594630) – Tomášikova 64, Bratislava · **71**
+- [Logistics Specialist – Order management with German/French/Italian/Spanish (Kone Business Services) F/M](https://haszno.com/hu/allasok/kulso/594630) – Tomášikova 64, Bratislava · **66**
 
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
@@ -468,9 +468,9 @@ Haszno Score: **77**/100
 
 ## Peek &amp; Cloppenburg (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **68**
+- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **63**
 
 ## PERSONALITY, s.r.o. (1)
 

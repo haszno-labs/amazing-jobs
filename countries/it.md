@@ -1,14 +1,18 @@
 # Italy – Olaszország
 
-4,353 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
+4,357 open jobs · 1,116 companies · Haszno Score 67/100 · 🆕 134 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (134)
 
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
+- [ADDETTO/ADDETTA ALL' ASSEMBLAGGIO ELETTRICO](https://haszno.com/hu/allasok/kulso/781803) – Maw Filiale di Ghedi – Bagnolo Mella (BS) · **60** · 🆕
+- [ADDETTO/ ADDETTA MACCHINISTA ALIMENTARE](https://haszno.com/hu/allasok/kulso/781802) – Maw Filiale di Ghedi – Flero (BS) · **60** · 🆕
+- [OPERAIO/OPERAIA REPARTI PRODUTTIVI SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/781800) – Maw Filiale di Ghedi – Pralboino (BS) · **60** · 🆕
+- [Magazziniere Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/781799) – Iziwork SpA – Palazzolo sull'Oglio (BS) · **78** · 🆕
 - [IMPIEGATO/A COMMERCIALE E GESTIONE DOCUMENTALE RIFIUTI](https://haszno.com/hu/allasok/kulso/779581) – Synergie Filiale di Reggiolo – Italia · **66** · 🆕
 - [MAGAZZINIERE MULETTISTA SETTORE LOGISTICO F/M](https://haszno.com/hu/allasok/kulso/779580) – During S.p.A. Filiale di Desenzano del Garda (BS) – Montichiari (BS) · **62** · 🆕
 - [MAGAZZINIERE AMAZON – ORIGGIO (VA)](https://haszno.com/hu/allasok/kulso/779579) – Adecco Onsite AMZMI – Origgio (VA) · **59** · 🆕
@@ -44,11 +48,7 @@
 - [HSE Manager](https://haszno.com/hu/allasok/kulso/777011) – Adecco Talent Attraction – provincia di Bergamo · **76** · 🆕
 - [ADDETTI AL CARICO / SCARICO DEI MEZZI](https://haszno.com/hu/allasok/kulso/777010) – Direzione Lavoro – Verona (VR) · **66** · 🆕
 - [TECNICO DI LABORATORIO - R&amp;D SETTORE GOMMA](https://haszno.com/hu/allasok/kulso/777009) – Maw Filiale di Bergamo – Adrara San Martino,Villongo,Paratico,Adro,Capriolo · **64** · 🆕
-- [ADDETTI AGLI IMPASTI](https://haszno.com/hu/allasok/kulso/777008) – Just On Business Filiale di Mirano (VE) – Villafranca di Verona (VR) · **57** · 🆕
-- [Operatore/operatrice di produzione - Montecchio Maggiore (VI)](https://haszno.com/hu/allasok/kulso/777007) – Adecco Onsite Senoble Fisher – Montecchio Maggiore (VI) · **67** · 🆕
-- [COMMERCIALE CON TEDESCO](https://haszno.com/hu/allasok/kulso/777006) – Maw Filiale di Bergamo – Capriolo,Bolgare,Corte Franca,Palazzolo sull'Oglio,Grumello del Monte · **64** · 🆕
-- [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Areajob Filiale di Reggio Emilia – Rubiera (RE) · **64** · 🆕
-- … 90 more, marked 🆕 in the company list (all parts)
+- … 94 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -829,7 +829,7 @@ Haszno Score: **72**/100
 - [Magazziniere/a](https://haszno.com/hu/allasok/kulso/544101) – provincia di Bologna · **74**
 - [Addetto/a al Confezionamento Alimentare](https://haszno.com/hu/allasok/kulso/544100) – provincia di Modena · **72**
 - [Progettista meccanico](https://haszno.com/hu/allasok/kulso/544099) – provincia di Siena · **76**
-- [Academy Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/544097) – provincia di Milano · **76**
+- [Academy Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/544097) – provincia di Milano · **71**
 - [OPERAI ADDETTI AL MONTAGGIO \| AZIENDA MULTINAZIONALE](https://haszno.com/hu/allasok/kulso/543446) – provincia di Bergamo · **64**
 
 ## Adecco Tourism &amp; Fashion Malpensa (2)
@@ -4390,10 +4390,11 @@ Haszno Score: **55**/100
 
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **55**
 
-## Iziwork SpA (47)
+## Iziwork SpA (48)
 
 Haszno Score: **75**/100
 
+- [Magazziniere Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/781799) – Palazzolo sull'Oglio (BS) · **78** · 🆕
 - [Operaio/a Generico](https://haszno.com/hu/allasok/kulso/775922) – Calvenzano (BG) · **76** · 🆕
 - [Addetto mensa](https://haszno.com/hu/allasok/kulso/670537) – San Mauro Pascoli (FC) · **78**
 - [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Castelli Calepio (BG) · **76**
@@ -5829,6 +5830,14 @@ Haszno Score: **55**/100
 
 - [ASFALTISTA / RULLISTA](https://haszno.com/hu/allasok/kulso/613936) – Tolmezzo (UD) · **55**
 
+## Maw Filiale di Ghedi (3)
+
+Haszno Score: **60**/100
+
+- [ADDETTO/ADDETTA ALL' ASSEMBLAGGIO ELETTRICO](https://haszno.com/hu/allasok/kulso/781803) – Bagnolo Mella (BS) · **60** · 🆕
+- [ADDETTO/ ADDETTA MACCHINISTA ALIMENTARE](https://haszno.com/hu/allasok/kulso/781802) – Flero (BS) · **60** · 🆕
+- [OPERAIO/OPERAIA REPARTI PRODUTTIVI SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/781800) – Pralboino (BS) · **60** · 🆕
+
 ## Maw Filiale di Imola (2)
 
 Haszno Score: **68**/100
@@ -6811,11 +6820,3 @@ Haszno Score: **63**/100
 
 - [MODELLATORE/TRICE 3D ARCHITETTURALE](https://haszno.com/hu/allasok/kulso/612375) – Rho (MI) · **64**
 - [SUPPORTO NEGOZIO ABBIGLIAMENTO SALDI](https://haszno.com/hu/allasok/kulso/556385) – Castel Guelfo di Bologna (BO) · **62**
-
-## Orienta Filiale di Parma (3)
-
-Haszno Score: **62**/100
-
-- [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/617679) – Parma (PR) · **64**
-- [IMPIEGATO/A DI MAGAZZINO PART-TIME](https://haszno.com/hu/allasok/kulso/560529) – Fontevivo (PR) · **60**
-- [ADDETTI/E ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/547240) – Parma (PR) · **62**

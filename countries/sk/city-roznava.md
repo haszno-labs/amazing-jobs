@@ -79,9 +79,9 @@ Haszno Score: **73**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **63**
+- [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **58**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 

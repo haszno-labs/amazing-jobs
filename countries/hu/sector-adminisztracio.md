@@ -1,16 +1,15 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-338 open jobs · 245 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+338 open jobs · 245 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Marshall Ablakgyar Kft. – Eger · **78** · 🆕
 - [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
 - [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -256,7 +255,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – Szeged · **80** · 🆕
+- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – Szeged · **80**
 
 ## Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ (1)
 
@@ -272,9 +271,9 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/506065) – Hungary · **66**
+- [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/506065) – Hungary · **61**
 
 ## Cielo (1)
 

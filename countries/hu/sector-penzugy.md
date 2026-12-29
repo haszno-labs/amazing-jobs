@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-399 open jobs · 246 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+399 open jobs · 246 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Kereskedelmi és számlázási ügyintéző](https://haszno.com/hu/allasok/kulso/781682) – Dape Trade Kft. – Nyíregyháza · **78** · 🆕
 - [Finance Manager - CFO Services Team](https://haszno.com/hu/allasok/kulso/780134) – Deloitte – Budapest · remote · **84** · 🆕
@@ -18,7 +18,6 @@
 - [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 - [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78** · 🆕
 - [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/769713) – Coplanet AG – Hungary · **70** · 🆕
-- [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/762274) – Raiffeisen Bankengruppe – Budapest · **83** · 🆕
 
 ## ABBYY (15)
 
@@ -366,9 +365,9 @@ Haszno Score: **73**/100
 
 ## Diageo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **80**
+- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **75**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (2)
 
@@ -452,9 +451,9 @@ Haszno Score: **81**/100
 
 ## Erste Magyarország (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **67**
+- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **62**
 
 ## ESAB Corporation (1)
 
@@ -1066,9 +1065,9 @@ Haszno Score: **65**/100
 
 ## MVM (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **71**
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
 
 ## Mvm Informatika Zrt. (1)
 
@@ -1254,7 +1253,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **83**/100
 
-- [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/762274) – Budapest · **83** · 🆕
+- [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/762274) – Budapest · **83**
 
 ## Reckitt (1)
 
@@ -1430,10 +1429,10 @@ Haszno Score: **70**/100
 
 ## Tessero (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **75**
-- [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **64**
+- [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **59**
 
 ## Tettye Forrásház Zrt. (1)
 
@@ -1461,9 +1460,9 @@ Haszno Score: **70**/100
 
 ## TK Elevator (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **67**
+- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **62**
 
 ## TotalEnergies (1)
 

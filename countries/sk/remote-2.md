@@ -1,12 +1,18 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,220 open jobs · 1,213 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
+3,224 open jobs · 1,215 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Volaris Group (1)
+
+Haszno Score: **69**/100
+
+- [Corporate Development – M&amp;A Origination and Founder Relationships](https://haszno.com/hu/allasok/kulso/1727) – remote · **69**
 
 ## Volga Partners (9)
 
@@ -54,9 +60,9 @@ Haszno Score: **78**/100
 
 ## Wabtec (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **72**
+- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **70**
 
 ## water IT Security GmbH (5)
 
@@ -140,7 +146,7 @@ Haszno Score: **78**/100
 - [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
 - [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **78**
-- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **73**
+- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **68**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
@@ -324,7 +330,7 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/766731) – remote · **78** · 🆕
-- [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80** · 🆕
+- [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80**
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **63**
 
 ## Xentral ERP Software (1)

@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-36 open jobs · 24 companies · Haszno Score 76/100
+36 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,10 +83,10 @@ Haszno Score: **76**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Industrial &amp; Tech Supervisor](https://haszno.com/hu/allasok/kulso/594916) – Prešovský kraj · **72**
-- [Farmaceut/ka Po-Pi](https://haszno.com/hu/allasok/kulso/587859) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **77**
+- [Farmaceut/ka Po-Pi](https://haszno.com/hu/allasok/kulso/587859) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **72**
 - [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **77**
 - [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **81**
 

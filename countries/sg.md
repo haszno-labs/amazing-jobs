@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-83 open jobs · 53 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+84 open jobs · 54 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## ABeam Consulting (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [AI Engineering Consultant (Based in Singapore)](https://haszno.com/hu/allasok/kulso/673598) – Singapore · **67**
+- [AI Engineering Consultant (Based in Singapore)](https://haszno.com/hu/allasok/kulso/673598) – Singapore · **62**
 
 ## Airalo (1)
 
@@ -302,6 +302,12 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78**
+
+## Temasek (1)
+
+Haszno Score: **65**/100
+
+- [Senior Associate/Assistant Vice President, Full Stack Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/782615) – Singapore · **65**
 
 ## Temporal Technologies (3)
 

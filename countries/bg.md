@@ -1,13 +1,15 @@
 # Bulgaria – Bulgária
 
-1,205 open jobs · 431 companies · Haszno Score 60/100 · 🆕 64 new in 24 h
+1,207 open jobs · 431 companies · Haszno Score 60/100 · 🆕 66 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – MariaDB – Bulgaria · **78** · 🆕
-- [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – ВАЯНА ЕООД – Нова Загора · **59** · 🆕
+- [КАСИЕР - София, ж.к. Надежда](https://haszno.com/hu/allasok/kulso/781790) – ИЗИ АСЕТ МЕНИДЖМЪНТ АД – София · **66** · 🆕
+- [Багерист](https://haszno.com/hu/allasok/kulso/781789) – ВАЯНА ЕООД – Нова Загора · **62** · 🆕
+- [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – ВАЯНА ЕООД – Нова Загора · **62** · 🆕
 - [Продавач-консултант](https://haszno.com/hu/allasok/kulso/779600) – Гео-Дим 2024 ООД – София · **59** · 🆕
 - [ХИГИЕНИСТ](https://haszno.com/hu/allasok/kulso/779599) – ЕЙЧ АР ТАНЯ СТИЛ-ПЕРСНАЛ МЕНИДЖМЪНТ ЕООД – София · **59** · 🆕
 - [МОНТАЖНИК НА ПОТОЧНА ЛИНИЯ](https://haszno.com/hu/allasok/kulso/779598) – НЮ СТАРТ ЕЙЧ АР СЪРВИСЕС ЕООД – Пловдив · **49** · 🆕
@@ -44,9 +46,7 @@
 - [Багерист / Машинист на строителна техника](https://haszno.com/hu/allasok/kulso/774191) – Александър Пласт ЕООД – Балчик · **62** · 🆕
 - [Общ работник, строителство на сгради](https://haszno.com/hu/allasok/kulso/774190) – Мондекс ЕООД – София · **59** · 🆕
 - [СПЕЦИАЛИСТ ПРОИЗВОДСТВЕНО ПЛАНИРАНЕ](https://haszno.com/hu/allasok/kulso/774189) – Крос соурс ЕООД – Ботевград · **56** · 🆕
-- [QA engineer in Virtualization](https://haszno.com/hu/allasok/kulso/774188) – Крос соурс ЕООД – София · **66** · 🆕
-- [Международен шофьор](https://haszno.com/hu/allasok/kulso/774187) – Лис Мари ООД – Пловдив · **59** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 26 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -1057,11 +1057,12 @@ Haszno Score: **54**/100
 - [ИНЖЕНЕР-КОНСТРУКТОР](https://haszno.com/hu/allasok/kulso/545308) – София · **49**
 - [Шофьор с товаро-разтоварна дейност в мебелна фабрика](https://haszno.com/hu/allasok/kulso/545307) – София · **59**
 
-## ВАЯНА ЕООД (1)
+## ВАЯНА ЕООД (2)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – Нова Загора · **59** · 🆕
+- [Багерист](https://haszno.com/hu/allasok/kulso/781789) – Нова Загора · **62** · 🆕
+- [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – Нова Загора · **62** · 🆕
 
 ## Вегар Логистикс ЕООД (1)
 
@@ -1805,10 +1806,11 @@ Haszno Score: **61**/100
 - [Брокер на Недвижими имоти Наеми](https://haszno.com/hu/allasok/kulso/555448) – Пловдив · **62**
 - [Брокер на Недвижими имоти продажби](https://haszno.com/hu/allasok/kulso/555303) – Пловдив · **59**
 
-## ИЗИ АСЕТ МЕНИДЖМЪНТ АД (48)
+## ИЗИ АСЕТ МЕНИДЖМЪНТ АД (49)
 
 Haszno Score: **54**/100
 
+- [КАСИЕР - София, ж.к. Надежда](https://haszno.com/hu/allasok/kulso/781790) – София · **66** · 🆕
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/624409) – Разлог · **54**
 - [ТЪРГОВСКИ СЪТРУДНИК](https://haszno.com/hu/allasok/kulso/547335) – Казанлък · **51**
 - [ТЪРГОВСКИ СЪТРУДНИК - 4-ЧАСОВ РАБОТЕН ДЕН](https://haszno.com/hu/allasok/kulso/547143) – Несебър · **46**

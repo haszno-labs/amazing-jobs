@@ -170,11 +170,11 @@ Haszno Score: **69**/100
 
 ## Mesto Dubnica nad Váhom (3)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Príslušník / príslušníčka Mestskej polície](https://haszno.com/hu/allasok/kulso/594821) – Dubnica nad Váhom · **62**
 - [Vedúci /vedúca oddelenia informačných technológií](https://haszno.com/hu/allasok/kulso/594810) – Bratislavská 434, Dubnica nad Váhom · **60**
-- [Odborný/á referent/ka vymáhania pohľadávok](https://haszno.com/hu/allasok/kulso/594551) – Bratislavská 434, Dubnica nad Váhom · **67**
+- [Odborný/á referent/ka vymáhania pohľadávok](https://haszno.com/hu/allasok/kulso/594551) – Bratislavská 434, Dubnica nad Váhom · **62**
 
 ## ODIMON s. r. o. (4)
 

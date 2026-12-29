@@ -238,9 +238,9 @@ Haszno Score: **76**/100
 
 ## Kinsta (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **82**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **77**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **70**
 
 ## Language Trainers (1)

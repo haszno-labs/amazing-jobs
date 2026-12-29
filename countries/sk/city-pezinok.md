@@ -12,17 +12,17 @@ Haszno Score: **67**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Špecialista oddelenia (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/594548) – Pezinok · **75**
+- [Špecialista oddelenia (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/594548) – Pezinok · **70**
 - [Brigádnik, práca vhodná pre študenta (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/580683) – Pezinok · **77**
 - [Obchodný pracovník (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/566412) – Pezinok · **79**
 
 ## Casa Slovensko n.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Opatrovateľ bez kurzu / s kurzom 12 hod. zmeny](https://haszno.com/hu/allasok/kulso/594655) – Kučišdorfská Dolina 6, Pezinok · **67**
+- [Opatrovateľ bez kurzu / s kurzom 12 hod. zmeny](https://haszno.com/hu/allasok/kulso/594655) – Kučišdorfská Dolina 6, Pezinok · **62**
 - [Praktická sestra/Sestra v zariadení sociálnych služieb - 8,5 hod. pracovný čas, víkendy voľné](https://haszno.com/hu/allasok/kulso/580623) – Kučišdorfská Dolina 6, Pezinok · **71**
 - [Fyzioterapeut/ka v zariadení sociálnych služieb](https://haszno.com/hu/allasok/kulso/574556) – Kučišdorfská Dolina, Pezinok · **74**
 
@@ -138,9 +138,9 @@ Haszno Score: **71**/100
 
 ## Nova Tissue s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Operátor výroby papierových výrobkov \| Pezinok](https://haszno.com/hu/allasok/kulso/594531) – Bratislavská 87, Pezinok · **75**
+- [Operátor výroby papierových výrobkov \| Pezinok](https://haszno.com/hu/allasok/kulso/594531) – Bratislavská 87, Pezinok · **70**
 
 ## Pernoud Mold CE, s.r.o. (2)
 
@@ -208,10 +208,10 @@ Haszno Score: **84**/100
 
 ## Spojená škola, Myslenická 1, Pezinok (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/633605) – Myslenická 1, Pezinok · **74**
-- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **71**
+- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **66**
 
 ## Tatra banka, a.s. (2)
 

@@ -99,9 +99,9 @@ Haszno Score: **73**/100
 
 ## MATHISON legal s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **69**
+- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **64**
 
 ## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
 

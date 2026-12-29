@@ -1,12 +1,12 @@
 # China – Kína
 
-94 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+95 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **69** · 🆕
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 - [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
@@ -155,11 +155,12 @@ Haszno Score: **70**/100
 
 - [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **70**
 
-## Crown Bioscience (1)
+## Crown Bioscience (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **69** · 🆕
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/782616) – Shanghai, China · **72**
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72** · 🆕
 
 ## Cummins (1)
 

@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-79 open jobs · 53 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+80 open jobs · 54 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
@@ -31,6 +32,12 @@ Haszno Score: **85**/100
 Haszno Score: **73**/100
 
 - [Logisztikai és raktári koordinátor](https://haszno.com/hu/allasok/kulso/641770) – Székesfehérvár · **73**
+
+## Arconic (1)
+
+Haszno Score: **73**/100
+
+- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Székesfehérvár · **73** · 🆕
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
@@ -73,9 +80,9 @@ Haszno Score: **77**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **76**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **78**
 
 ## Fabian Kft. (1)
 

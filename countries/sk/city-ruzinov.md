@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-99 open jobs · 81 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+99 open jobs · 81 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,10 +25,10 @@ Haszno Score: **80**/100
 
 ## ATOPS Development Services s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
 - [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **60**
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **67**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **62**
 
 ## AUTO - IMPEX spol. s r.o. (1)
 
@@ -113,9 +113,9 @@ Haszno Score: **70**/100
 
 ## CLEVER CONSULTING s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **70**
+- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **65**
 
 ## CONAN, s.r.o. (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **67**/100
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **62**
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **57**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 
@@ -255,9 +255,9 @@ Haszno Score: **71**/100
 
 ## LMT Group s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **70**
+- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **65**
 
 ## M Concept s. r. o. (1)
 
@@ -431,9 +431,9 @@ Haszno Score: **68**/100
 
 ## Toolshed Slovakia, spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/555591) – Ružinov · **62**
+- [Účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/555591) – Ružinov · **57**
 
 ## TSS Group a. s. (1)
 

@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-103 open jobs · 74 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+103 open jobs · 74 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -210,9 +210,9 @@ Haszno Score: **74**/100
 
 ## LKQ SK s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Obchodný zástupca/zástupkyňa pobočka Poprad](https://haszno.com/hu/allasok/kulso/594629) – Poprad · **75**
+- [Obchodný zástupca/zástupkyňa pobočka Poprad](https://haszno.com/hu/allasok/kulso/594629) – Poprad · **70**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **80**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [IoT Development Engineer](https://haszno.com/hu/allasok/kulso/594558) – Poprad · **77**
+- [IoT Development Engineer](https://haszno.com/hu/allasok/kulso/594558) – Poprad · **72**
 
 ## Manuvia, a. s. (2)
 
@@ -252,16 +252,16 @@ Haszno Score: **74**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [VZV vodič – naskoč hneď do práce a užívaj si stabilitu aj benefity! (p801)](https://haszno.com/hu/allasok/kulso/594651) – Poprad · **77**
+- [VZV vodič – naskoč hneď do práce a užívaj si stabilitu aj benefity! (p801)](https://haszno.com/hu/allasok/kulso/594651) – Poprad · **72**
 - [Hľadáme vodiča na VZV Poprad - nástup IHNEĎ + príspevok na dopravu (p801)](https://haszno.com/hu/allasok/kulso/579224) – Poprad · **81**
 
 ## Meetpoint s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/594734) – Poprad · **68**
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/594734) – Poprad · **63**
 
 ## Mesto Poprad (4)
 
@@ -402,10 +402,10 @@ Haszno Score: **72**/100
 
 ## Textile House for EURO TRADE, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Predavačka v predajni second hand textilu - Poprad](https://haszno.com/hu/allasok/kulso/633637) – Námestie svätého Egídia, Námestie svätého Egídia, Poprad · **84**
-- [Brigádnik/čka - predavač/ka (študent)Textile House/second hand textil - Poprad](https://haszno.com/hu/allasok/kulso/594504) – Námestie svätého Egídia 112, Poprad · **73**
+- [Brigádnik/čka - predavač/ka (študent)Textile House/second hand textil - Poprad](https://haszno.com/hu/allasok/kulso/594504) – Námestie svätého Egídia 112, Poprad · **68**
 
 ## TRANSFER \| Personálna agentúra (3)
 

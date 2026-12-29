@@ -78,9 +78,9 @@ Haszno Score: **79**/100
 
 ## Eneida s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **66**
+- [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **61**
 
 ## FIVESTARLIVING s.r.o. (1)
 

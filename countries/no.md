@@ -52,11 +52,11 @@ Haszno Score: **77**/100
 
 ## Universal Consulting s.r.o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **69**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **64**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/588167) – Norway · **73**
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **69**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **64**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **73**
 
 ## Welo Global (1)

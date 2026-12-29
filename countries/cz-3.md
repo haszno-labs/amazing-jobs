@@ -1,10 +1,30 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+7,631 open jobs · 4,455 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RAPA, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [zpracovatelé ovoce, zeleniny a příbuzných produktů M/Ž](https://haszno.com/hu/allasok/kulso/560846) – Bzenec · **64**
+
+## Rapasol CZ s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
+- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
+
+## RAPO BRNO, s.r.o. (2)
+
+Haszno Score: **74**/100
+
+- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
+- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**
 
 ## Raurica-Dent zubní keramika, s.r.o. (1)
 
@@ -7195,9 +7215,9 @@ Haszno Score: **56**/100
 
 ## Wultra (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/545512) – Praha · **62**
+- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/545512) – Praha · **57**
 - [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/542141) – Praha · **69**
 - [Sales Development Representative – Inbound &amp; Buyer Intent B2B](https://haszno.com/hu/allasok/kulso/542139) – Praha · **69**
 

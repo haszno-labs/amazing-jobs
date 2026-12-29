@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 367 new in 24 h
+9,763 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 343 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1242,12 +1242,12 @@ Haszno Score: **68**/100
 
 ## Sumo Logic (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Regional Sales Director - West](https://haszno.com/hu/allasok/kulso/675110) – United States · remote · **78**
 - [Senior Solutions Engineer](https://haszno.com/hu/allasok/kulso/675105) – United States · remote · **78**
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/661496) – United States · remote · **80**
-- [PreSales Solutions Engineer](https://haszno.com/hu/allasok/kulso/661490) – United States · remote · **78**
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/661496) – United States · remote · **75**
+- [PreSales Solutions Engineer](https://haszno.com/hu/allasok/kulso/661490) – United States · remote · **73**
 - [Enterprise Account Executive III](https://haszno.com/hu/allasok/kulso/652082) – United States · remote · **75**
 
 ## SUN CASTLE RESORT (1)
@@ -1979,7 +1979,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [VP, Business Development - New Logo Sales](https://haszno.com/hu/allasok/kulso/763047) – United States · **70** · 🆕
+- [VP, Business Development - New Logo Sales](https://haszno.com/hu/allasok/kulso/763047) – United States · **70**
 
 ## TE Connectivity (3)
 

@@ -1,13 +1,15 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+7,631 open jobs · 4,455 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [AI &amp; IT Automation Specialist](https://haszno.com/hu/allasok/kulso/781785) – Elmich Group s.r.o. – Praha · **80** · 🆕
+- [Growth and Marketing Lead](https://haszno.com/hu/allasok/kulso/781786) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
 - [HR Support Specialist with German and English](https://haszno.com/hu/allasok/kulso/774109) – PPG INDUSTRIES CZECH REPUBLIC, s.r.o. – Holandská 879, Brno-střed-Štýřice, Czechia · **79** · 🆕
 - [Seřizovač obráběcích strojů – soustruh/frézka (m/ž) s náborovým příspěvkem 50 000 Kč](https://haszno.com/hu/allasok/kulso/773978) – PŘEDVÝBĚR.CZ a.s. – Chotěboř, Okres Havlíčkův Brod · **86** · 🆕
@@ -487,7 +489,7 @@ Haszno Score: **69**/100
 - [HR Assistant english + german](https://haszno.com/hu/allasok/kulso/548739) – Hlavní město Praha · **71**
 - [HR Assistant english + polish](https://haszno.com/hu/allasok/kulso/548738) – Hlavní město Praha · **71**
 - [Plánovač výroby, Ostrava](https://haszno.com/hu/allasok/kulso/548578) – Moravskoslezský kraj · **69**
-- [Automatizační inženýr](https://haszno.com/hu/allasok/kulso/548565) – Plzeň - jih · **65**
+- [Automatizační inženýr](https://haszno.com/hu/allasok/kulso/548565) – Plzeň - jih · **60**
 - [Mzdová účetní ve výrobní společnosti](https://haszno.com/hu/allasok/kulso/548564) – Bor, Tachov - Bor · **71**
 - [Controller/ka s AJ nebo NJ](https://haszno.com/hu/allasok/kulso/548562) – České Budějovice · **73**
 - [Specialista pro rozvoj dodavatelské sítě \| technický nákup a kooperace](https://haszno.com/hu/allasok/kulso/548407) – Plzeň - jih · **71**
@@ -4459,9 +4461,9 @@ Haszno Score: **59**/100
 
 ## Cohere (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Prague, Czech Republic · remote · **78**
+- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Prague, Czech Republic · remote · **73**
 
 ## Colognia press, a.s. (2)
 
@@ -7092,6 +7094,13 @@ Haszno Score: **59**/100
 
 - [MISTR - SEŘIZOVAČ / MISTROVÁ - SEŘIZOVAČKA (textilní výroba)](https://haszno.com/hu/allasok/kulso/561565) – Velké Poříčí · **59**
 
+## Elmich Group s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Growth and Marketing Lead](https://haszno.com/hu/allasok/kulso/781786) – Praha · **80** · 🆕
+- [AI &amp; IT Automation Specialist](https://haszno.com/hu/allasok/kulso/781785) – Praha · **80** · 🆕
+
 ## ELODY s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -9712,9 +9721,9 @@ Haszno Score: **68**/100
 
 ## Hedepy, online therapy (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Senior B2B Sales Consultant 🇨🇿🤝](https://haszno.com/hu/allasok/kulso/544638) – Czechia · remote · **62**
+- [Senior B2B Sales Consultant 🇨🇿🤝](https://haszno.com/hu/allasok/kulso/544638) – Czechia · remote · **57**
 
 ## HEDERA ZIMA, spol. s r.o. (2)
 
@@ -9956,12 +9965,12 @@ Haszno Score: **80**/100
 - [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **72**
 - [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **72**
 - [Technik chladících okruhů / Pájení](https://haszno.com/hu/allasok/kulso/546708) – Hostomice, Okres Příbram · **70**
-- [Soustružník \| 1 směna \| Brno - Královo pole \| mzda 46 240 Kč](https://haszno.com/hu/allasok/kulso/546705) – Brno · **75**
+- [Soustružník \| 1 směna \| Brno - Královo pole \| mzda 46 240 Kč](https://haszno.com/hu/allasok/kulso/546705) – Brno · **70**
 - [Automechanik/čka, autoelektrikář/ka \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546704) – Brno, Okres Zlín · **70**
-- [Obchodní zástupce \| fixní mzda 45 000 Kč + provize](https://haszno.com/hu/allasok/kulso/546703) – Brno · **77**
-- [Elektromechanik\| 100 000 Kč nábor. příspěvek \| 2 směny \| spěchá](https://haszno.com/hu/allasok/kulso/546702) – Přerov · **77**
+- [Obchodní zástupce \| fixní mzda 45 000 Kč + provize](https://haszno.com/hu/allasok/kulso/546703) – Brno · **72**
+- [Elektromechanik\| 100 000 Kč nábor. příspěvek \| 2 směny \| spěchá](https://haszno.com/hu/allasok/kulso/546702) – Přerov · **72**
 - [Soustružník/ice CNC \| 2 směny \| náborák 50 000 Kč + 13. mzda](https://haszno.com/hu/allasok/kulso/546701) – Přerov · **72**
-- [Vývojový inženýr VZT komponentů (m/ž)](https://haszno.com/hu/allasok/kulso/546700) – Hostomice, Okres Příbram · **77**
+- [Vývojový inženýr VZT komponentů (m/ž)](https://haszno.com/hu/allasok/kulso/546700) – Hostomice, Okres Příbram · **72**
 - [️CNC operátor/ka - 2 směny, náborový příspěvek](https://haszno.com/hu/allasok/kulso/546696) – Velké Meziříčí · **77**
 - [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/546695) – Brno · **77**
 - [Elektromechanik (m/ž)](https://haszno.com/hu/allasok/kulso/546694) – Liberecký kraj · **72**
@@ -10636,18 +10645,3 @@ Haszno Score: **66**/100
 Haszno Score: **60**/100
 
 - [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
-
-## IDEAL UK, družstvo (4)
-
-Haszno Score: **50**/100
-
-- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
-- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
-
-## IDIGO s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**

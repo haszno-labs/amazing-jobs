@@ -148,9 +148,9 @@ Haszno Score: **64**/100
 
 ## VIJOFEL group s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Predavač/ka - pokladník/čka](https://haszno.com/hu/allasok/kulso/575745) – Bardejov · **73**
+- [Predavač/ka - pokladník/čka](https://haszno.com/hu/allasok/kulso/575745) – Bardejov · **68**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

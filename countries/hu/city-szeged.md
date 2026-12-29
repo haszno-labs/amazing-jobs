@@ -1,13 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Szeged · **81** · 🆕
-- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -55,7 +54,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – Szeged · **80** · 🆕
+- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – Szeged · **80**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 

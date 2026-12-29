@@ -1,8 +1,12 @@
 # Petržalka · Slovakia – Szlovákia
 
-130 open jobs · 84 companies · Haszno Score 73/100
+131 open jobs · 85 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Leberfinger s. r. o. – Viedenská cesta 257, Petržalka · **71** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -38,9 +42,9 @@ Haszno Score: **70**/100
 
 ## ATRON s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **72**
+- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **67**
 
 ## AUTO-KLIMA Bratislava s.r.o. (1)
 
@@ -160,10 +164,10 @@ Haszno Score: **75**/100
 
 ## EU Poultry s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Špecialista/Špecialistka pre dovoz a licencie (Import &amp; Licenses Špecialista/ka)](https://haszno.com/hu/allasok/kulso/608869) – Digital Park II, Einsteinova, Petržalka · **80**
-- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **75**
+- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **70**
 - [Sales Manager / Obchodný manažér / Key Account Manager](https://haszno.com/hu/allasok/kulso/582033) – Digital Park II, Einsteinova, Petržalka · **77**
 
 ## FYZIOterapia EB s.r.o. (1)
@@ -283,6 +287,12 @@ Haszno Score: **74**/100
 
 - [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **70**
 - [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **77**
+
+## Leberfinger s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Viedenská cesta 257, Petržalka · **71** · 🆕
 
 ## M a H, spol. s r. o. (3)
 
@@ -460,9 +470,9 @@ Haszno Score: **75**/100
 
 ## SPŠE Hálova 16 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **64**
+- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **59**
 
 ## Stonadent spol. s r. o. (1)
 

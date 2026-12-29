@@ -1,12 +1,8 @@
 # Egypt – Egyiptom
 
-23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+23 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Lamdax – Egypt · **70** · 🆕
 
 ## Borders &amp; Gates (1)
 
@@ -64,7 +60,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Egypt · **70** · 🆕
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Egypt · **70**
 
 ## Mozn (1)
 

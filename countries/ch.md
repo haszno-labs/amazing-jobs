@@ -1,15 +1,14 @@
 # Switzerland – Svájc
 
-246 open jobs · 36 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+246 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
 - [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – PSI CRO – Switzerland · **80** · 🆕
-- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – ANGEHEUERT – Switzerland · **73** · 🆕
 
 ## ABB (21)
 
@@ -54,7 +53,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – Switzerland · **73** · 🆕
+- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – Switzerland · **73**
 
 ## autocentrum gmbh (3)
 
@@ -148,7 +147,7 @@ Haszno Score: **73**/100
 - [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **71**
 - [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **71**
 - [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **71**
-- [Digital &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/622072) – Elvetia · **71**
+- [Digital &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/622072) – Elvetia · **66**
 - [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **73**
 - [Chef de Partie](https://haszno.com/hu/allasok/kulso/617465) – Elvetia · **71**
 - [Crew Leiter/-in Special Products](https://haszno.com/hu/allasok/kulso/617460) – Elvetia · **73**

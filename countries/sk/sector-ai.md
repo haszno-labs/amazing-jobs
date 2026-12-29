@@ -167,9 +167,9 @@ Haszno Score: **61**/100
 
 ## Pro HR (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **73**
+- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **68**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **73**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **69**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **73**

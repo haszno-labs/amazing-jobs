@@ -23,7 +23,7 @@ Haszno Score: **76**/100
 - [Supply Chain Manager, Global Procurement Launch and…](https://haszno.com/hu/allasok/kulso/611046) – Luxemburg · **78**
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Luxemburg · **76**
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Luxemburg · **74**
-- [Sr Engr Design Mgr, MEP, GBDR](https://haszno.com/hu/allasok/kulso/554109) – Luxemburg · **76**
+- [Sr Engr Design Mgr, MEP, GBDR](https://haszno.com/hu/allasok/kulso/554109) – Luxemburg · **73**
 - [Content Policy Counsel](https://haszno.com/hu/allasok/kulso/549473) – Luxemburg · **78**
 - [Legal Counsel, EU Real Estate and Construction](https://haszno.com/hu/allasok/kulso/549472) – Luxemburg · **76**
 - [Sr Partner Co-Sell Program Lead, EMEA Core](https://haszno.com/hu/allasok/kulso/549463) – Luxemburg · **76**
@@ -71,7 +71,7 @@ Haszno Score: **71**/100
 
 - [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72** · 🆕
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
-- [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **69**
+- [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **64**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **71**
 - [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **72**
 - [Opérateur logistique (H/F)](https://haszno.com/hu/allasok/kulso/549080) – Luxemburg · **70**
@@ -108,17 +108,17 @@ Haszno Score: **74**/100
 - [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/622033) – Luxemburg · **75**
 - [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/622032) – Luxemburg · **68**
 - [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/622031) – Luxemburg · **73**
-- [KAM Travel Market](https://haszno.com/hu/allasok/kulso/622030) – Luxemburg · **73**
+- [KAM Travel Market](https://haszno.com/hu/allasok/kulso/622030) – Luxemburg · **68**
 - [Global Category Development Manager - Sweet Spreads](https://haszno.com/hu/allasok/kulso/622028) – Luxemburg · **73**
 - [FSQ System Processes Specialist](https://haszno.com/hu/allasok/kulso/622025) – Luxemburg · **75**
 - [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622024) – Luxemburg · **73**
-- [Luxembourg Entities Customs Manager](https://haszno.com/hu/allasok/kulso/622022) – Luxemburg · **75**
-- [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **73**
+- [Luxembourg Entities Customs Manager](https://haszno.com/hu/allasok/kulso/622022) – Luxemburg · **70**
+- [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **68**
 - [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **75**
 - [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **68**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **73**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**
-- [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76**
+- [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **71**
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76**
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **77**
@@ -143,7 +143,7 @@ Haszno Score: **74**/100
 - [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **78**
 - [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **76**
 - [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**
-- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **78**
+- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **73**
 
 ## Hôpitaux Robert Schuman (2)
 
@@ -179,7 +179,7 @@ Haszno Score: **75**/100
 
 ## RMT Labs (25)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Fractional Chief AI Officer](https://haszno.com/hu/allasok/kulso/622125) – Luxemburg · remote · **71**
 - [Fractional COO](https://haszno.com/hu/allasok/kulso/622122) – Luxemburg · remote · **71**
@@ -198,14 +198,14 @@ Haszno Score: **73**/100
 - [Banking IT Consultant (Payments / SEPA)](https://haszno.com/hu/allasok/kulso/555525) – Luxemburg · remote · **73**
 - [Business Analyst (EU institutions)](https://haszno.com/hu/allasok/kulso/555516) – Luxemburg · **73**
 - [Service Delivery Manager](https://haszno.com/hu/allasok/kulso/555038) – Luxemburg · **71**
-- [Network Engineer](https://haszno.com/hu/allasok/kulso/554911) – Luxemburg · **76**
-- [Business Development Manager (Benelux)](https://haszno.com/hu/allasok/kulso/554909) – Luxemburg · remote · **74**
-- [IT Service Desk Analyst (EN/FR)](https://haszno.com/hu/allasok/kulso/554908) – Luxemburg · remote · **76**
-- [IT Project Manager (PM² / PRINCE2)](https://haszno.com/hu/allasok/kulso/554904) – Luxemburg · **78**
-- [Key Account Manager (EU institutions)](https://haszno.com/hu/allasok/kulso/554892) – Luxemburg · **74**
-- [Identity &amp; Access Management Engineer](https://haszno.com/hu/allasok/kulso/554891) – Luxemburg · remote · **74**
-- [Security Architect](https://haszno.com/hu/allasok/kulso/554890) – Luxemburg · **76**
-- [Database Administrator (Oracle / PostgreSQL)](https://haszno.com/hu/allasok/kulso/554889) – Luxemburg · remote · **74**
+- [Network Engineer](https://haszno.com/hu/allasok/kulso/554911) – Luxemburg · **73**
+- [Business Development Manager (Benelux)](https://haszno.com/hu/allasok/kulso/554909) – Luxemburg · remote · **71**
+- [IT Service Desk Analyst (EN/FR)](https://haszno.com/hu/allasok/kulso/554908) – Luxemburg · remote · **73**
+- [IT Project Manager (PM² / PRINCE2)](https://haszno.com/hu/allasok/kulso/554904) – Luxemburg · **75**
+- [Key Account Manager (EU institutions)](https://haszno.com/hu/allasok/kulso/554892) – Luxemburg · **71**
+- [Identity &amp; Access Management Engineer](https://haszno.com/hu/allasok/kulso/554891) – Luxemburg · remote · **71**
+- [Security Architect](https://haszno.com/hu/allasok/kulso/554890) – Luxemburg · **73**
+- [Database Administrator (Oracle / PostgreSQL)](https://haszno.com/hu/allasok/kulso/554889) – Luxemburg · remote · **71**
 
 ## SES Satellites (4)
 

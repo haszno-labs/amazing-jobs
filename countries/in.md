@@ -1,10 +1,10 @@
 # India
 
-339 open jobs · 222 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
+339 open jobs · 222 companies · Haszno Score 72/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Globex Digital – Hyderabad, Telangana, India · **72** · 🆕
 - [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – Xloud Technologies – New Delhi, Delhi, India · **71** · 🆕
@@ -45,7 +45,6 @@
 - [Global HS Classification Specialist](https://haszno.com/hu/allasok/kulso/767456) – MKS Instruments – India · **73** · 🆕
 - [Area Business Lead CKM](https://haszno.com/hu/allasok/kulso/767461) – Bayer – India · **73** · 🆕
 - [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Kaufman Rossin – Bengaluru, Karnataka, India · **71** · 🆕
-- [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – Civica – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -268,7 +267,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – India · **70** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – India · **70**
 
 ## Claroty (1)
 
@@ -767,10 +766,10 @@ Haszno Score: **71**/100
 
 ## KPMG India (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Generative AI Engineer (6-10 Years)](https://haszno.com/hu/allasok/kulso/686986) – New Delhi, Delhi, India · **72**
-- [Generative AI Engineer (3-6 Years)](https://haszno.com/hu/allasok/kulso/657151) – New Delhi, Delhi, India · **70**
+- [Generative AI Engineer (3-6 Years)](https://haszno.com/hu/allasok/kulso/657151) – New Delhi, Delhi, India · **65**
 
 ## Lighthouse (1)
 
@@ -963,9 +962,9 @@ Haszno Score: **68**/100
 
 ## Optum India (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI or ML Engineer](https://haszno.com/hu/allasok/kulso/525344) – India · **64**
+- [AI or ML Engineer](https://haszno.com/hu/allasok/kulso/525344) – India · **59**
 
 ## OSOME (1)
 

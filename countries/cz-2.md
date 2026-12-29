@@ -1,10 +1,25 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,454 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+7,631 open jobs · 4,455 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDEAL UK, družstvo (4)
+
+Haszno Score: **50**/100
+
+- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
+- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
+
+## IDIGO s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**
 
 ## IDOP + MIDOM s.r.o. (1)
 
@@ -4496,15 +4511,15 @@ Haszno Score: **79**/100
 - [Obchodní ředitel - hojení ran](https://haszno.com/hu/allasok/kulso/544808) – Czechia · **62**
 - [Spěchá! Pracovník expedice / skladník VZV - Uherské Hradiště](https://haszno.com/hu/allasok/kulso/544807) – Zlínský kraj · **70**
 - [Senior finanční účetní \| mezinárodní společnost](https://haszno.com/hu/allasok/kulso/544806) – Moravskoslezský kraj · **74**
-- [Mistr tisku](https://haszno.com/hu/allasok/kulso/544805) – Ústecký kraj · **75**
-- [Projektový Manager](https://haszno.com/hu/allasok/kulso/544804) – Ústecký kraj · **75**
-- [Obsluha velínu výroby](https://haszno.com/hu/allasok/kulso/544803) – Ústecký kraj · **77**
-- [Valeo auto - seřizovač ! Svozová doprava zdarma+nástupní bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544802) – Středočeský kraj · **77**
-- [Výrobní operátor \| Potravinářská výroba \| 32.000 Kč + příplatky](https://haszno.com/hu/allasok/kulso/544801) – Zlínský kraj · **75**
-- [Projektant silnoproudých zařízení \| Praha](https://haszno.com/hu/allasok/kulso/544800) – Praha · **75**
-- [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **75**
-- [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **79**
-- [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **75**
+- [Mistr tisku](https://haszno.com/hu/allasok/kulso/544805) – Ústecký kraj · **70**
+- [Projektový Manager](https://haszno.com/hu/allasok/kulso/544804) – Ústecký kraj · **70**
+- [Obsluha velínu výroby](https://haszno.com/hu/allasok/kulso/544803) – Ústecký kraj · **72**
+- [Valeo auto - seřizovač ! Svozová doprava zdarma+nástupní bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544802) – Středočeský kraj · **72**
+- [Výrobní operátor \| Potravinářská výroba \| 32.000 Kč + příplatky](https://haszno.com/hu/allasok/kulso/544801) – Zlínský kraj · **70**
+- [Projektant silnoproudých zařízení \| Praha](https://haszno.com/hu/allasok/kulso/544800) – Praha · **70**
+- [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **70**
+- [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **74**
+- [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **70**
 - [Fyzioterapeut / Fyzioterapeutka \| Lázně Bělohrad \| Možnost práce v lázních i centru rehabilitace](https://haszno.com/hu/allasok/kulso/544594) – Královéhradecký kraj · **75**
 - [Polní pokusník](https://haszno.com/hu/allasok/kulso/544593) – Jihomoravský kraj · **75**
 - [Specialista technické dokumentace (Elektro) - absolventi vítáni](https://haszno.com/hu/allasok/kulso/544592) – Plzeňský kraj · **79**
@@ -4522,7 +4537,7 @@ Haszno Score: **79**/100
 - [Projektový manažer stavebních zakázek \| Ostrava](https://haszno.com/hu/allasok/kulso/544580) – Moravskoslezský kraj · **75**
 - [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **74**
 - [Vydělej si na Vánoce v tiskárně na Chodově! 200 Kč/hod](https://haszno.com/hu/allasok/kulso/544578) – Praha · **68**
-- [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **77**
+- [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **72**
 - [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **74**
 - [Specialista zákaznické podpory pro logistiku a výrobu](https://haszno.com/hu/allasok/kulso/544575) – Jihomoravský kraj · **75**
 - [PLC &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/544574) – Zlínský kraj · **83**
@@ -9595,11 +9610,11 @@ Haszno Score: **77**/100
 - [Project Manager v Developmentu](https://haszno.com/hu/allasok/kulso/549368) – Karlín, Praha · **70**
 - [Technik správy budov a stavebních projektů](https://haszno.com/hu/allasok/kulso/549359) – Nové Město, Praha · **70**
 - [Šéfkuchař / Šéfkuchařka](https://haszno.com/hu/allasok/kulso/549353) – Plzeňský kraj · **70**
-- [Specialista IT a servisní podpory](https://haszno.com/hu/allasok/kulso/549177) – Libeň, Praha · **77**
-- [Koordinátor zakázek / Vedoucí realizací – bezpečnostní a slaboproudé systémy](https://haszno.com/hu/allasok/kulso/549174) – Praha · **75**
-- [Servisní technik - bankovní techniky](https://haszno.com/hu/allasok/kulso/549173) – Žižkov, Praha · **77**
-- [Produktový manažer pro stomatologické přístroje](https://haszno.com/hu/allasok/kulso/549172) – Žižkov, Praha · **75**
-- [Skladník náhradních dílů \| Automotive](https://haszno.com/hu/allasok/kulso/549170) – Průhonice · **75**
+- [Specialista IT a servisní podpory](https://haszno.com/hu/allasok/kulso/549177) – Libeň, Praha · **72**
+- [Koordinátor zakázek / Vedoucí realizací – bezpečnostní a slaboproudé systémy](https://haszno.com/hu/allasok/kulso/549174) – Praha · **70**
+- [Servisní technik - bankovní techniky](https://haszno.com/hu/allasok/kulso/549173) – Žižkov, Praha · **72**
+- [Produktový manažer pro stomatologické přístroje](https://haszno.com/hu/allasok/kulso/549172) – Žižkov, Praha · **70**
+- [Skladník náhradních dílů \| Automotive](https://haszno.com/hu/allasok/kulso/549170) – Průhonice · **70**
 - [Graphic Designer – AI &amp; Creative Marketing](https://haszno.com/hu/allasok/kulso/549164) – Okres Ostrava · **70**
 - [Specialista kvality / QMS Specialista](https://haszno.com/hu/allasok/kulso/549163) – Libeň, Praha · **70**
 - [Skladník - jedna směna](https://haszno.com/hu/allasok/kulso/549157) – Praha - západ · **75**
@@ -9630,7 +9645,7 @@ Haszno Score: **77**/100
 - [Junior Sales Representative - Automotive – příležitost i pro šikovné absolventy](https://haszno.com/hu/allasok/kulso/548406) – Okres Příbram · **79**
 - [Vedoucí oddělení automatizačních zařízení – energetické technologie](https://haszno.com/hu/allasok/kulso/548404) – Brno - město · **79**
 - [Tajemník / Tajemnice Úřadu městské části Praha-Zbraslav](https://haszno.com/hu/allasok/kulso/548403) – Zbraslav, Praha · **79**
-- [Specialista zákaznického servisu](https://haszno.com/hu/allasok/kulso/548400) – Hořovice · **75**
+- [Specialista zákaznického servisu](https://haszno.com/hu/allasok/kulso/548400) – Hořovice · **70**
 - [Vedoucí obchodního týmu](https://haszno.com/hu/allasok/kulso/548399) – Praha · **81**
 - [IT Technik - televizní technologie](https://haszno.com/hu/allasok/kulso/548398) – Břevnov, Praha · **79**
 - [IT Manager](https://haszno.com/hu/allasok/kulso/548394) – Žižkov, Praha · **79**
@@ -9642,8 +9657,8 @@ Haszno Score: **77**/100
 - [Operátor CNC ohraňovacího lisu – Nástupní mzda až 50 000Kč + Prémie až do výše 13. platu](https://haszno.com/hu/allasok/kulso/548203) – Brno - město · **79**
 - [Finanční účetní – zkrácený úvazek (0,5)](https://haszno.com/hu/allasok/kulso/548201) – Vinohrady, Praha · **81**
 - [Mzdová účetní](https://haszno.com/hu/allasok/kulso/548200) – Praha · **81**
-- [Pracovník/ce v Order managementu / Logistik – až 55 000 Kč](https://haszno.com/hu/allasok/kulso/548193) – Brno - venkov · **75**
-- [Pracovník oddělení kvality](https://haszno.com/hu/allasok/kulso/548192) – Libčice nad Vltavou · **75**
+- [Pracovník/ce v Order managementu / Logistik – až 55 000 Kč](https://haszno.com/hu/allasok/kulso/548193) – Brno - venkov · **70**
+- [Pracovník oddělení kvality](https://haszno.com/hu/allasok/kulso/548192) – Libčice nad Vltavou · **70**
 - [Projektový manažer / Site Manager (junior - senior)](https://haszno.com/hu/allasok/kulso/548030) – Praha · **79**
 - [Odborný konzultant fotovoltaických systémů](https://haszno.com/hu/allasok/kulso/548029) – Košíře, Praha · **79**
 - [Měřící technik - elektro](https://haszno.com/hu/allasok/kulso/548028) – Okres Prachatice · **79**
@@ -9750,9 +9765,9 @@ Haszno Score: **64**/100
 
 ## primehammer 🚀 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **62**
+- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **57**
 
 ## PRIMO CAR Cheb s.r.o. (1)
 
@@ -10360,23 +10375,3 @@ Haszno Score: **72**/100
 Haszno Score: **56**/100
 
 - [Zedníci](https://haszno.com/hu/allasok/kulso/562127) – Czechia · **56**
-
-## RAPA, s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [zpracovatelé ovoce, zeleniny a příbuzných produktů M/Ž](https://haszno.com/hu/allasok/kulso/560846) – Bzenec · **64**
-
-## Rapasol CZ s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
-- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
-
-## RAPO BRNO, s.r.o. (2)
-
-Haszno Score: **74**/100
-
-- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
-- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**
