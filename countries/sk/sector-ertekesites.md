@@ -1,11 +1,14 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-498 open jobs · 253 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+501 open jobs · 254 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Key Account Manager (m/ž) – Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/779617) – Packeta Slovakia s.r.o. – Slovakia · **64** · 🆕
+- [Špecialista/špecialistka marketingu pre e-commerce](https://haszno.com/hu/allasok/kulso/779613) – Lekáreň RPT, s. r. o. – Bojnice · **69** · 🆕
+- [Zástupca vedúceho predajne (M/Ž) Terno Pukanec](https://haszno.com/hu/allasok/kulso/779602) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
 - [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/778089) – Lidl Slovenská republika, s.r.o. – Moldava nad Bodvou · **74** · 🆕
 - [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – ML CZECH REPUBLIC s.r.o. – Moldavská cesta 2700/32, Košice - Juh · **77** · 🆕
 - [Zástupca manažéra predajne (m/ž) - Férová odmena od 1650 EUR mesačne](https://haszno.com/hu/allasok/kulso/774129) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Palárikovo · **76** · 🆕
@@ -888,6 +891,12 @@ Haszno Score: **71**/100
 
 - [Strážnik SBS-exkluzívne predajne v obchodných centrách](https://haszno.com/hu/allasok/kulso/579021) – Bratislava · **71**
 
+## Lekáreň RPT, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Špecialista/špecialistka marketingu pre e-commerce](https://haszno.com/hu/allasok/kulso/779613) – Bojnice · **69** · 🆕
+
 ## Lenovo (Slovakia) s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -1200,10 +1209,11 @@ Haszno Score: **76**/100
 
 - [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **76**
 
-## Packeta Slovakia s.r.o. (2)
+## Packeta Slovakia s.r.o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
+- [Key Account Manager (m/ž) – Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/779617) – Slovakia · **64** · 🆕
 - [Sales Support (m/ž)](https://haszno.com/hu/allasok/kulso/756891) – Bratislava · **72**
 - [Account Manager (m/ž) - Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/549335) – Slovakia · **62**
 
@@ -1551,10 +1561,11 @@ Haszno Score: **77**/100
 - [Predavač / Pokladník (m/ž) maloobchodnej predajne TEDi - Bratislava Rača (STOP Shop)](https://haszno.com/hu/allasok/kulso/567248) – Bratislava · **79**
 - [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Poprad (Tatry Shopping Centre)](https://haszno.com/hu/allasok/kulso/565669) – Poprad · **79**
 
-## TERNO real estate s.r.o. (60)
+## TERNO real estate s.r.o. (61)
 
 Haszno Score: **82**/100
 
+- [Zástupca vedúceho predajne (M/Ž) Terno Pukanec](https://haszno.com/hu/allasok/kulso/779602) – Pukanec · **86** · 🆕
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Lehnice](https://haszno.com/hu/allasok/kulso/756885) – Lehnice · **86**
 - [Vedúci predajne (M/Ž) Terno Láb](https://haszno.com/hu/allasok/kulso/756883) – Láb · **86**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/756863) – Bratislava · **86**

@@ -1,14 +1,15 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 114 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+170 open jobs · 114 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Trenkwalder – Kecskemét · **77** · 🆕
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Decathlon – Budaörs · **75** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -122,10 +123,11 @@ Haszno Score: **78**/100
 
 - [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Dunaharaszti · **78**
 
-## Decathlon (1)
+## Decathlon (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Budaörs · **75** · 🆕
 - [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **82**
 
 ## DeutschAkademie (1)

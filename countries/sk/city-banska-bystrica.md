@@ -1,12 +1,13 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-191 open jobs · 131 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+192 open jobs · 132 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
+- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – BPS MONAREX audit, s.r.o. – Banská Bystrica · **79** · 🆕
 - [Hľadáme energickú predavača/predavačku do nášho tímu NUTI v SC Európa BanskáBystrica-staňte sa súčasťou úspešnej značky!](https://haszno.com/hu/allasok/kulso/778113) – candyno s. r. o. – Banská Bystrica · **62** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774112) – Lepšia Práca – Družby 14, Banská Bystrica · **78** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
@@ -112,6 +113,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Kuriér pre Bistro.sk v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/566176) – Banská Bystrica · **73**
+
+## BPS MONAREX audit, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – Banská Bystrica · **79** · 🆕
 
 ## Bystrický lokál s.r.o. (1)
 

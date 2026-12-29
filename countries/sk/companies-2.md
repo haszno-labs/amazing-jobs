@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## ELE - holding s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Hľadáme hlavného kuchára do dynamického tímu novej reštaurácie v Nitre](https://haszno.com/hu/allasok/kulso/590465) – Nitra · **76**
+
 ## Electronic components manufacturing, s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -771,6 +777,12 @@ Haszno Score: **75**/100
 - [Konštruktér/ka - Automatizácia vo výrobe](https://haszno.com/hu/allasok/kulso/579129) – Uherský Ostroh · **73**
 - [Elektrikár/ka - provozný/á údržbár/ka](https://haszno.com/hu/allasok/kulso/578875) – Na Zámecké 725/725, Uherský Ostroh · **76**
 - [Programátor/ka zariadenia AOI - 2 směny](https://haszno.com/hu/allasok/kulso/578861) – Kollárova 1670, Veselí nad Moravou · **76**
+
+## Eurotron component, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Montážny pracovník (operátor) / Montážna pracovníčka (operátorka) elektronických zariadení](https://haszno.com/hu/allasok/kulso/779612) – Nižná · **79** · 🆕
 
 ## EUROtruck, s.r.o. (2)
 
@@ -4155,10 +4167,13 @@ Haszno Score: **78**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **79**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **77**
 
-## INDEX NOSLUŠ s.r.o. (101)
+## INDEX NOSLUŠ s.r.o. (104)
 
 Haszno Score: **79**/100
 
+- [Senior Executive Assistant pre CCO s anglickým jazykom (m/ž)](https://haszno.com/hu/allasok/kulso/779611) – Dunajská Streda · **84** · 🆕
+- [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – Nitra · **84** · 🆕
+- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – Nové Mesto nad Váhom · **88** · 🆕
 - [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – Liptovský Mikuláš, okres Liptovský Mikuláš · **80** · 🆕
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/778099) – Nitra · **80** · 🆕
 - [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – Vrbové · **80** · 🆕
@@ -6606,6 +6621,12 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Farmaceut/ka so záujmom o pacienta](https://haszno.com/hu/allasok/kulso/582003) – Lekáreň Kamilka, Krížna, Heľpa · **74**
+
+## Lekáreň RPT, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Špecialista/špecialistka marketingu pre e-commerce](https://haszno.com/hu/allasok/kulso/779613) – Bojnice · **69** · 🆕
 
 ## Lekáreň Tília (1)
 

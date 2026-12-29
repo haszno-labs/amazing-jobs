@@ -1,11 +1,13 @@
 # Senec · Slovakia – Szlovákia
 
-87 open jobs · 61 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+89 open jobs · 62 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – SPANDEX, s.r.o. – Senec · **80** · 🆕
+- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – SPANDEX, s.r.o. – Diaľničná cesta, Senec · **80** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Lepšia Práca – Trnavská 11, Senec · **78** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
@@ -299,6 +301,13 @@ Haszno Score: **66**/100
 Haszno Score: **66**/100
 
 - [Hľadáme administratívnu pracovníčku s účtovníckymi znalosťami](https://haszno.com/hu/allasok/kulso/575429) – Senec · **66**
+
+## SPANDEX, s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – Senec · **80** · 🆕
+- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – Diaľničná cesta, Senec · **80** · 🆕
 
 ## Stavebniny DEK s.r.o. (3)
 

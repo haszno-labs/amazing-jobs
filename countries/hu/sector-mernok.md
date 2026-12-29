@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-252 open jobs · 176 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+252 open jobs · 176 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – MOL Group – Budapest · **80** · 🆕
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Dauch – Miskolc · **78** · 🆕
@@ -14,8 +14,6 @@
 - [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 - [Műszaki Vezető](https://haszno.com/hu/allasok/kulso/779495) – gumimax – Dunaújváros · **67** · 🆕
 - [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Kodesage – Budapest · **73** · 🆕
-- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – MVM – Budapest · **82** · 🆕
-- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -707,7 +705,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **82**/100
 
-- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **82** · 🆕
+- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **82**
 
 ## Mvm Emasz Aramhalozati Kft. (1)
 
@@ -899,7 +897,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **73**/100
 
-- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73** · 🆕
+- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73**
 
 ## Semmelweis Egyetem Biztonsagtechnikai Igazgatosag (1)
 
@@ -959,9 +957,9 @@ Haszno Score: **86**/100
 
 ## Sph Plusz Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Méréstechnikus (Forgácsolt alkatrészek)](https://haszno.com/hu/allasok/kulso/212958) – Esztergom · **70**
+- [Méréstechnikus (Forgácsolt alkatrészek)](https://haszno.com/hu/allasok/kulso/212958) – Esztergom · **66**
 
 ## Starjobs Magyarország Kft. (2)
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,352 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
+4,353 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2700,14 +2700,14 @@ Haszno Score: **65**/100
 
 ## Synergie Filiale di Reggiolo (6)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [IMPIEGATO/A COMMERCIALE E GESTIONE DOCUMENTALE RIFIUTI](https://haszno.com/hu/allasok/kulso/779581) – Italia · **66** · 🆕
-- [Addetto/a alla saldatura](https://haszno.com/hu/allasok/kulso/613860) – Novi di Modena (MO) · **72**
-- [Addetto/a alla programmazione taglio laser](https://haszno.com/hu/allasok/kulso/612960) – Campagnola Emilia (RE) · **70**
-- [Addetto/a ufficio gare d'appalto](https://haszno.com/hu/allasok/kulso/612665) – Campagnola Emilia (RE) · **72**
-- [Addetto/a al controllo qualità](https://haszno.com/hu/allasok/kulso/612361) – Campagnola Emilia (RE) · **72**
-- [IMP. UFFICIO ACQUISTI](https://haszno.com/hu/allasok/kulso/612260) – Campagnola Emilia (RE) · **62**
+- [Addetto/a alla saldatura](https://haszno.com/hu/allasok/kulso/613860) – Novi di Modena (MO) · **74**
+- [Addetto/a alla programmazione taglio laser](https://haszno.com/hu/allasok/kulso/612960) – Campagnola Emilia (RE) · **72**
+- [Addetto/a ufficio gare d'appalto](https://haszno.com/hu/allasok/kulso/612665) – Campagnola Emilia (RE) · **74**
+- [Addetto/a al controllo qualità](https://haszno.com/hu/allasok/kulso/612361) – Campagnola Emilia (RE) · **74**
+- [IMP. UFFICIO ACQUISTI](https://haszno.com/hu/allasok/kulso/612260) – Campagnola Emilia (RE) · **64**
 
 ## Synergie Filiale di Rho (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -400,9 +400,9 @@ Haszno Score: **78**/100
 
 ## Edwards Lifesciences (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Specialist, Clinical Imaging, TMTT](https://haszno.com/hu/allasok/kulso/622377) – United States · **65**
+- [Senior Specialist, Clinical Imaging, TMTT](https://haszno.com/hu/allasok/kulso/622377) – United States · **63**
 
 ## Eftsure (4)
 
@@ -2607,7 +2607,7 @@ Haszno Score: **73**/100
 
 - [Major Account Manager, Strategics](https://haszno.com/hu/allasok/kulso/747700) – United States · **75**
 - [Sales Engineer, SLED](https://haszno.com/hu/allasok/kulso/747603) – United States · **75**
-- [Named Regional Account Manager](https://haszno.com/hu/allasok/kulso/622340) – United States · **70**
+- [Named Regional Account Manager](https://haszno.com/hu/allasok/kulso/622340) – United States · **68**
 
 ## Fortive (27)
 
@@ -3377,7 +3377,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Business Development Representative, Provider](https://haszno.com/hu/allasok/kulso/763078) – United States · **75** · 🆕
+- [Business Development Representative, Provider](https://haszno.com/hu/allasok/kulso/763078) – United States · **75**
 - [Business Development Representative, Provider](https://haszno.com/hu/allasok/kulso/533462) – United States · remote · **67**
 
 ## Garner Lawn and Construction (1)
@@ -4150,9 +4150,9 @@ Haszno Score: **73**/100
 
 ## GM Financial (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Auto Physical Damage Sr Appraiser - General Motors Insurance](https://haszno.com/hu/allasok/kulso/622387) – United States · **65**
+- [Auto Physical Damage Sr Appraiser - General Motors Insurance](https://haszno.com/hu/allasok/kulso/622387) – United States · **63**
 
 ## Go Up Logistics (1)
 
@@ -6436,9 +6436,9 @@ Haszno Score: **78**/100
 
 ## HireVue Inc (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Customer Success Manager \| Fully Remote US](https://haszno.com/hu/allasok/kulso/622401) – United States · **73**
+- [Customer Success Manager \| Fully Remote US](https://haszno.com/hu/allasok/kulso/622401) – United States · **71**
 
 ## Hispanic Women Farmers (1)
 
@@ -7206,7 +7206,7 @@ Haszno Score: **77**/100
 - [Director, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/647419) – United States · remote · **73**
 - [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/647415) – United States · remote · **77**
 - [Director of Commercial Marketing](https://haszno.com/hu/allasok/kulso/647413) – United States · remote · **71**
-- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – United States · **72**
+- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – United States · **70**
 
 ## Ignite Human Capital (1)
 
@@ -8779,7 +8779,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [CDO - Chief Development Officer (Fundraising)](https://haszno.com/hu/allasok/kulso/763089) – United States · **70** · 🆕
+- [CDO - Chief Development Officer (Fundraising)](https://haszno.com/hu/allasok/kulso/763089) – United States · **70**
 
 ## JFT Harvesting, Inc. (1)
 

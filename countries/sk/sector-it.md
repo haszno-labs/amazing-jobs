@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-536 open jobs · 245 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+537 open jobs · 245 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/779609) – SOFTEC – Bratislavský kraj · **69** · 🆕
 - [Fullstack Developer (M/Ž) (Angular / Java / Spring / Tomcat / AWS)](https://haszno.com/hu/allasok/kulso/772029) – Tatra banka, a.s. – Bratislava · **86** · 🆕
 
 ## 91 s.r.o. (1)
@@ -1414,10 +1415,11 @@ Haszno Score: **73**/100
 
 - [Správca prevádzky IT ( Správca IT systémov a používateľskej podpory )](https://haszno.com/hu/allasok/kulso/575222) – Záhradnícka, Bratislava · **73**
 
-## SOFTEC (3)
+## SOFTEC (4)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
+- [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/779609) – Bratislavský kraj · **69** · 🆕
 - [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/585117) – Bratislavský kraj · **64**
 - [IT Solution Architect (F/M) – poď s nami tvoriť riešenia, ktoré ľudia reálne používajú](https://haszno.com/hu/allasok/kulso/578951) – Bratislava · **61**
 - [IT Analyst / Business Consultant (F/M) - buď partnerom pri tvorbe riešení, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/578949) – Bratislava · **61**

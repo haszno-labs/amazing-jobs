@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,7 +242,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **69**/100
 
-- [Customer Engagement Executive - Pub Sec EAST](https://haszno.com/hu/allasok/kulso/763066) – United States · **73** · 🆕
+- [Customer Engagement Executive - Pub Sec EAST](https://haszno.com/hu/allasok/kulso/763066) – United States · **73**
 - [Customer Success Advisor - East](https://haszno.com/hu/allasok/kulso/671069) – United States · **68**
 - [Lead Policy Analytics &amp; AI Product Analyst](https://haszno.com/hu/allasok/kulso/666360) – United States · **68**
 - [Senior Finance Analyst, DataFin AI Transformation](https://haszno.com/hu/allasok/kulso/652697) – United States · **68**
@@ -4875,10 +4875,10 @@ Haszno Score: **63**/100
 
 ## OneForma (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/626941) – United States · **68**
-- [Operations Analyst-2](https://haszno.com/hu/allasok/kulso/622352) – United States · **68**
+- [Operations Analyst-2](https://haszno.com/hu/allasok/kulso/622352) – United States · **66**
 
 ## Oneida Innovations Group (1)
 
@@ -5137,8 +5137,8 @@ Haszno Score: **81**/100
 - [Lead Physician, Virtual Health Assessment](https://haszno.com/hu/allasok/kulso/770655) – United States · remote · **82** · 🆕
 - [Manager, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/770654) – United States · remote · **82** · 🆕
 - [Manager, Network Contracting](https://haszno.com/hu/allasok/kulso/770640) – United States · remote · **82** · 🆕
-- [Advanced Practice Provider - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/766395) – United States · remote · **82** · 🆕
-- [Associate, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/766394) – United States · remote · **80** · 🆕
+- [Advanced Practice Provider - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/766395) – United States · remote · **82**
+- [Associate, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/766394) – United States · remote · **80**
 - [Bilingual Behavioral Health Care Manager](https://haszno.com/hu/allasok/kulso/766371) – United States · remote · **82** · 🆕
 - [Bilingual Medical Assistant (Part-Time)](https://haszno.com/hu/allasok/kulso/766368) – United States · remote · **82** · 🆕
 - [Bilingual Nurse Practitioner / Physician Assistant - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/766356) – United States · remote · **82** · 🆕
@@ -5182,9 +5182,9 @@ Haszno Score: **72**/100
 
 ## Otsuka Pharmaceutical (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Associate Director, PKU Marketing](https://haszno.com/hu/allasok/kulso/622403) – United States · **70**
+- [Associate Director, PKU Marketing](https://haszno.com/hu/allasok/kulso/622403) – United States · **68**
 - [Associate Director, Enterprise Integration, Strategic Planning &amp; Operations](https://haszno.com/hu/allasok/kulso/573405) – United States · **68**
 - [Senior Manager, Process Optimization](https://haszno.com/hu/allasok/kulso/569284) – United States · **68**
 
@@ -9854,7 +9854,7 @@ Haszno Score: **67**/100
 Haszno Score: **71**/100
 
 - [Talent Acquistion Sourcer](https://haszno.com/hu/allasok/kulso/771747) – United States · **73** · 🆕
-- [Senior Associate, HR Technology Operational Excellence](https://haszno.com/hu/allasok/kulso/763094) – United States · **73** · 🆕
+- [Senior Associate, HR Technology Operational Excellence](https://haszno.com/hu/allasok/kulso/763094) – United States · **73**
 - [Payroll Services Supervisor (Workday) - Location Flexible](https://haszno.com/hu/allasok/kulso/648011) – United States · **68**
 - [Workday Reporting Sr Associate](https://haszno.com/hu/allasok/kulso/638002) – United States · **68**
 

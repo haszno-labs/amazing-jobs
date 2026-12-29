@@ -406,9 +406,9 @@ Haszno Score: **70**/100
 
 ## dell (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **73**
+- [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **71**
 
 ## Deloitte (1)
 
@@ -757,9 +757,9 @@ Haszno Score: **71**/100
 
 ## Kognitiv Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **73**
+- [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **71**
 
 ## KPMG India (2)
 
@@ -882,9 +882,9 @@ Haszno Score: **73**/100
 
 ## Motive (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – India · **72**
+- [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – India · **70**
 - [Security Engineer (Product Security)](https://haszno.com/hu/allasok/kulso/569225) – India · **70**
 
 ## MSD (4)
@@ -935,9 +935,9 @@ Haszno Score: **78**/100
 
 ## Numerix (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Market Data Product Specialist](https://haszno.com/hu/allasok/kulso/622402) – India · **65**
+- [Market Data Product Specialist](https://haszno.com/hu/allasok/kulso/622402) – India · **63**
 
 ## Nurdsoft (1)
 

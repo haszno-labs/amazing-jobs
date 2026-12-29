@@ -5465,9 +5465,9 @@ Haszno Score: **69**/100
 
 ## ULTRA MARINE EUROPE s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [R&amp;D Technical Lead](https://haszno.com/hu/allasok/kulso/542136) – Praha · **77**
+- [R&amp;D Technical Lead](https://haszno.com/hu/allasok/kulso/542136) – Praha · **74**
 
 ## UNEX a.s. (1)
 

@@ -6,6 +6,31 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Vortech s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pracovník poruchovej ( havarijnej) služby](https://haszno.com/hu/allasok/kulso/556193) – Bratislava · **77**
+
+## VPS Vysoké Tatry, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **78**
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
+
+## Vrátna Dolina, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Kuchár/kuchárka - horský hotel, Vrátna Dolina](https://haszno.com/hu/allasok/kulso/588117) – Terchová-Vrátna · **74**
+
+## VSD s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Správca bytových domov – Bratislava](https://haszno.com/hu/allasok/kulso/651029) – Trebišovská 3, Bratislava · **79**
+
 ## VSE (13)
 
 Haszno Score: **71**/100

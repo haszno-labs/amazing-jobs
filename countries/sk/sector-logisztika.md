@@ -1,12 +1,13 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-148 open jobs · 107 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+149 open jobs · 107 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – DHL Express – Bratislava · **76** · 🆕
+- [Production Planner / Koordinátor výroby (m/ž) pre montážne linky a čalúnenie](https://haszno.com/hu/allasok/kulso/779615) – TECHNOGYM E.E., s. r.o. – Malý Krtíš · **76** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -596,10 +597,11 @@ Haszno Score: **85**/100
 
 - [Tactical Buyer](https://haszno.com/hu/allasok/kulso/588389) – Rimavská Sobota · **85**
 
-## TECHNOGYM E.E., s. r.o. (1)
+## TECHNOGYM E.E., s. r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Production Planner / Koordinátor výroby (m/ž) pre montážne linky a čalúnenie](https://haszno.com/hu/allasok/kulso/779615) – Malý Krtíš · **76** · 🆕
 - [Senior Nákupca/Senior Buyer (m/ž)](https://haszno.com/hu/allasok/kulso/576801) – Malý Krtíš · **73**
 
 ## TEKMAR SLOVENSKO s.r.o. (1)

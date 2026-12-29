@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-388 open jobs · 225 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
+389 open jobs · 225 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – BairesDev – Budapest · remote · **80** · 🆕
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 - [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Coface – Hungary · remote · **82** · 🆕
 - [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hapa AG – Hungary · **70** · 🆕
@@ -20,7 +21,6 @@
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 - [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/778883) – Nagarro – Hungary · remote · **81** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Fusion Consulting – Budapest · **80** · 🆕
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – IdomSoft Zrt. – 13th district of Budapest · **86** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -98,11 +98,12 @@ Haszno Score: **65**/100
 
 - [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **65**
 
-## BairesDev (1)
+## BairesDev (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **73**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – Budapest · remote · **80** · 🆕
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **68**
 
 ## Balatonfüredi Tankerületi Központ (1)
 
@@ -547,7 +548,7 @@ Haszno Score: **89**/100
 - [Technical Support Specialist - Italian speaking](https://haszno.com/hu/allasok/kulso/44041) – Budapest, Hungary · **89**
 - [Technical Support Specialist - German speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44040) – Budapest, Hungary · **87**
 - [Technical Support Specialist - French speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44038) – Budapest, Hungary · **87**
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/44033) – Budapest, Hungary · **86**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/44033) – Budapest, Hungary · **83**
 
 ## Fortrea (1)
 
@@ -647,7 +648,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – 13th district of Budapest · **86** · 🆕
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – 13th district of Budapest · **86**
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84**
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **73**
 
@@ -816,9 +817,9 @@ Haszno Score: **83**/100
 
 ## Luware AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer AI Services](https://haszno.com/hu/allasok/kulso/619693) – Hungary · **65**
+- [Senior Software Engineer AI Services](https://haszno.com/hu/allasok/kulso/619693) – Hungary · **63**
 
 ## Magnum Icc Hungary Supply Kft. (1)
 

@@ -422,9 +422,9 @@ Haszno Score: **77**/100
 
 ## Outsource Access (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Philippines · **70**
+- [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Philippines · **68**
 
 ## Outsource Recruiter (1)
 
@@ -478,9 +478,9 @@ Haszno Score: **65**/100
 
 ## RecruitGo (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **70**
+- [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **68**
 - [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **68**
 
 ## RecruitNest Consulting (1)
@@ -661,9 +661,9 @@ Haszno Score: **80**/100
 
 ## Verified First (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **65**
+- [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **63**
 
 ## Voyager Internet (1)
 

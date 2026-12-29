@@ -1,11 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-90 open jobs · 50 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+91 open jobs · 50 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Executive Assistant pre CCO s anglickým jazykom (m/ž)](https://haszno.com/hu/allasok/kulso/779611) – INDEX NOSLUŠ s.r.o. – Dunajská Streda · **84** · 🆕
 - [Pokladník / pokladníčka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/778100) – CBG MR, spol. s r.o. – Casino ADMIRAL Dunajská Streda, Galantská cesta, Dunajská Streda · **76** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
@@ -124,10 +125,11 @@ Haszno Score: **72**/100
 
 - [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/591646) – Dunajská Streda · **72**
 
-## INDEX NOSLUŠ s.r.o. (2)
+## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Senior Executive Assistant pre CCO s anglickým jazykom (m/ž)](https://haszno.com/hu/allasok/kulso/779611) – Dunajská Streda · **84** · 🆕
 - [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **79**
 - [Executive Assistant - podpora obchodu, reportingu a zahraničných aktivít - (m/ž)](https://haszno.com/hu/allasok/kulso/554210) – Dunajská Streda · **82**
 

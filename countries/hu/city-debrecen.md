@@ -1,13 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-112 open jobs · 73 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+112 open jobs · 73 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -174,7 +173,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83** · 🆕
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83**
 
 ## Ecofamily (1)
 

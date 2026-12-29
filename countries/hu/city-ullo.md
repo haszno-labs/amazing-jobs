@@ -34,7 +34,7 @@ Haszno Score: **79**/100
 
 ## Rossmann Magyarország Kft. (12)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **85**
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85**
@@ -46,7 +46,7 @@ Haszno Score: **83**/100
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **83**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
-- [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **83**
+- [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **80**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **75**
 
 ## Spar Magyarország Kft. (2)

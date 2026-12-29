@@ -1,16 +1,23 @@
 # Marketing · Hungary – Magyarország
 
-172 open jobs · 110 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+173 open jobs · 111 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – 4flow – Budapest · remote · **78** · 🆕
 - [System Architect - Technical Marketing](https://haszno.com/hu/allasok/kulso/773646) – Rolling Wireless – Budapest · remote · **74** · 🆕
 - [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/779483) – MOL Group – Budapest · **82** · 🆕
+
+## 4flow (1)
+
+Haszno Score: **78**/100
+
+- [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – Budapest · remote · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 

@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,10 +14,11 @@ Haszno Score: **70**/100
 
 - [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70**
 
-## Cleopatra Hospitals Group (1)
+## Cleopatra Hospitals Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/780579) – Cairo, Egypt · **75**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **73**
 
 ## Dawam Business Solutions (1)

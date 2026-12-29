@@ -1,11 +1,12 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-109 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+110 open jobs · 39 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **88** · 🆕
 - [Interný tréner (m/ž) - Vaše skúsenosti môžu byť kľúčom k úspechu niekoho ďalšieho](https://haszno.com/hu/allasok/kulso/778111) – Vertiv Slovakia, a. s. – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **76** · 🆕
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/778110) – Vertiv Slovakia, a. s. – Nové Mesto nad Váhom · **76** · 🆕
 
@@ -70,10 +71,11 @@ Haszno Score: **80**/100
 - [Projektový nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/585775) – Greatech Mechatronics s.r.o., Rybárska, Nové Mesto nad Váhom · **77**
 - [Montážny mechanik/mechanička s praxou](https://haszno.com/hu/allasok/kulso/552253) – Rybárska 4, Nové Mesto nad Váhom · **82**
 
-## INDEX NOSLUŠ s.r.o. (3)
+## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – Nové Mesto nad Váhom · **88** · 🆕
 - [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – Nové Mesto nad Váhom · **82**
 - [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/576511) – Nové Mesto nad Váhom · **83**
 - [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/546381) – Nové Mesto nad Váhom · **80**

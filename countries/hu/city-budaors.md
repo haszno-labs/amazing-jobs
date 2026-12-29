@@ -1,11 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-48 open jobs · 31 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+50 open jobs · 32 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Decathlon – Budaörs · **75** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Decathlon – Budaörs · **75** · 🆕
 - [Eladó munkatárs (újrahasznosítás) - Budaörs](https://haszno.com/hu/allasok/kulso/779492) – IKEA – Budaörs · **82** · 🆕
 - [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – IKEA – Budaörs · **80** · 🆕
 
@@ -33,6 +35,13 @@ Haszno Score: **71**/100
 
 - [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **71**
 
+## Decathlon (2)
+
+Haszno Score: **75**/100
+
+- [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Budaörs · **75** · 🆕
+- [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **75** · 🆕
+
 ## Envirotis Holding Zrt. (1)
 
 Haszno Score: **83**/100
@@ -53,9 +62,9 @@ Haszno Score: **78**/100
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **79**
 
 ## IKEA (2)
 

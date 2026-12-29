@@ -1,11 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-873 open jobs · 510 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+875 open jobs · 511 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
+- [Internal &amp; External Communication Specialist](https://haszno.com/hu/allasok/kulso/779605) – Raiffeisen Processing Centre (RPC) – Bratislava · **80** · 🆕
 - [Technik/technička logistiky - príležitosť pre absolventov naštartovať kariéru v svetovej firme](https://haszno.com/hu/allasok/kulso/778116) – Volvo Car Slovakia s. r. o. – Volvo Car Košice, Valaliky · **78** · 🆕
 - [Obchodník/obchodníčka v teréne – vyhľadávanie obchodných príležitostí](https://haszno.com/hu/allasok/kulso/778103) – D&amp;D Energy s.r.o. – Slovakia · **74** · 🆕
 - [Hľadáme obchodníka/čku, ktorý/á chce uspieť, nie len chodiť do práce - Revúca/Rožňava (trvalý pracovný pomer)](https://haszno.com/hu/allasok/kulso/778093) – KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group – Rožňava · **84** · 🆕
@@ -1213,10 +1215,11 @@ Haszno Score: **75**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **75**
 
-## INDEX NOSLUŠ s.r.o. (27)
+## INDEX NOSLUŠ s.r.o. (28)
 
 Haszno Score: **79**/100
 
+- [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – Nitra · **84** · 🆕
 - [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – Prešov · **84**
 - [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – Prešov · **86**
 - [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – Nitra · **84**
@@ -2444,6 +2447,12 @@ Haszno Score: **76**/100
 Haszno Score: **59**/100
 
 - [Právnik/právnička](https://haszno.com/hu/allasok/kulso/594976) – Palisády, Bratislava · **59**
+
+## Raiffeisen Processing Centre (RPC) (1)
+
+Haszno Score: **80**/100
+
+- [Internal &amp; External Communication Specialist](https://haszno.com/hu/allasok/kulso/779605) – Bratislava · **80** · 🆕
 
 ## RASPB, s.r.o. (2)
 

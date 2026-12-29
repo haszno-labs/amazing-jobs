@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-358 open jobs · 229 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+359 open jobs · 230 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -456,9 +456,9 @@ Haszno Score: **83**/100
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **79**
 
 ## Flamstop Kft. (1)
 
@@ -1226,10 +1226,10 @@ Haszno Score: **79**/100
 
 ## Rossmann HU (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **77**
-- [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
+- [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **64**
 
 ## Rudi Transport Kft (1)
 
@@ -1301,6 +1301,12 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **70**
+
+## Spx Trade Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Beszerző](https://haszno.com/hu/allasok/kulso/780116) – Dunakeszi · **85**
 
 ## Stanley Electric Hungary Kft. (1)
 

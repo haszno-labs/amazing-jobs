@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,441 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+3,436 open jobs · 1,248 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TrafficGuard (1)
-
-Haszno Score: **71**/100
-
-- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **71**
-
-## Translated Srl (1)
-
-Haszno Score: **83**/100
-
-- [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **83**
 
 ## TransPerfect (17)
 
@@ -885,9 +873,9 @@ Haszno Score: **76**/100
 
 ## WorkMotion (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Account Executive DACH (Swiss German-speaking) / (German + French-speaking)](https://haszno.com/hu/allasok/kulso/474339) – remote · **78**
+- [Account Executive DACH (Swiss German-speaking) / (German + French-speaking)](https://haszno.com/hu/allasok/kulso/474339) – remote · **75**
 
 ## WorkNomads (1)
 
@@ -936,7 +924,7 @@ Haszno Score: **76**/100
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
-- [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
+- [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **75**
 - [Senior Project Manager - CNS (Central/Eastern Europe)](https://haszno.com/hu/allasok/kulso/351667) – remote · **75**
 - [Category Vendor Manager (Europe/LATAM)](https://haszno.com/hu/allasok/kulso/300769) – remote · **75**
 - [Manager, Regulatory Affairs (Europe)](https://haszno.com/hu/allasok/kulso/266728) – remote · **75**
@@ -1094,9 +1082,9 @@ Haszno Score: **67**/100
 
 ## Zazz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **73**
+- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **70**
 
 ## ZBD (1)
 

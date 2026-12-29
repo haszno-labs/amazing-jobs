@@ -1,17 +1,16 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-187 open jobs · 92 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+187 open jobs · 92 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Accor – Budapest · **97** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. – Dany · **78** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
 - [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Ballia Kft. – Pécs · **78** · 🆕
-- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Yves Chantre Hungary Kft. – Kecskemét · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -658,4 +657,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Kecskemét · **78** · 🆕
+- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Kecskemét · **78**

@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+55 open jobs · 41 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **75** · 🆕
 
 ## Accor (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75** · 🆕
+- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75**
 - [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **68**
 
 ## B N Magyarország Kft. (2)

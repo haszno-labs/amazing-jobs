@@ -1,8 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-278 open jobs · 150 companies · Haszno Score 75/100
+279 open jobs · 150 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 
 ## 1.day s.r.o. (2)
 
@@ -881,10 +885,11 @@ Haszno Score: **68**/100
 
 - [Vodič/skladník](https://haszno.com/hu/allasok/kulso/590309) – Jaslovské Bohunice, Trnava · **68**
 
-## TRANSFER \| Personálna agentúra (8)
+## TRANSFER \| Personálna agentúra (9)
 
 Haszno Score: **72**/100
 
+- [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – Trnava · **74** · 🆕
 - [Hľadáme šikovné ruky na pomocné práce na január a február! Mzda 1000+bonusy\| Cífer](https://haszno.com/hu/allasok/kulso/761105) – Trnava · **76**
 - [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **76**
 - [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **65**

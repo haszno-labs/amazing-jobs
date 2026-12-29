@@ -66,7 +66,7 @@ Haszno Score: **72**/100
 - [Instandhaltungstechniker - Infrastruktur (m/w/d)](https://haszno.com/hu/allasok/kulso/612346) – Austria · **74**
 - [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Austria · **74**
 - [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **73**
-- [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **74**
+- [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **71**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **76**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **74**
 - [Support Engineer für SCADA- und OT-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/548298) – Austria · **69**
@@ -118,7 +118,7 @@ Haszno Score: **71**/100
 
 ## Erste Group (40)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76** · 🆕
 - [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76** · 🆕
@@ -143,10 +143,10 @@ Haszno Score: **74**/100
 - [Expert\:in Conduct Compliance](https://haszno.com/hu/allasok/kulso/557070) – Austria · **71**
 - [Assistent\:in Kommerzcenter](https://haszno.com/hu/allasok/kulso/557069) – Austria · **71**
 - [FH-/Uni-Praktikant\:in IT Strategy und Transformation](https://haszno.com/hu/allasok/kulso/556968) – Austria · **66**
-- [AI Controller (all genders)](https://haszno.com/hu/allasok/kulso/556296) – Austria · **78**
-- [Teamleiter\:in Geschäftsstellen Unteres Lavanttal](https://haszno.com/hu/allasok/kulso/556294) – Austria · **74**
-- [Kreditsachbearbeiter\:in](https://haszno.com/hu/allasok/kulso/556293) – Austria · **74**
-- [Teamleiter\:in Retail Raum Klagenfurt](https://haszno.com/hu/allasok/kulso/556284) – Austria · **74**
+- [AI Controller (all genders)](https://haszno.com/hu/allasok/kulso/556296) – Austria · **75**
+- [Teamleiter\:in Geschäftsstellen Unteres Lavanttal](https://haszno.com/hu/allasok/kulso/556294) – Austria · **71**
+- [Kreditsachbearbeiter\:in](https://haszno.com/hu/allasok/kulso/556293) – Austria · **71**
+- [Teamleiter\:in Retail Raum Klagenfurt](https://haszno.com/hu/allasok/kulso/556284) – Austria · **71**
 - [Payroll &amp; HR Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/548309) – Austria · **74**
 - [Facility Manager (w/m/d) Bautechnik](https://haszno.com/hu/allasok/kulso/548305) – Austria · **74**
 - [Traineeprogramm Future Banking (all genders)](https://haszno.com/hu/allasok/kulso/548304) – Austria · **74**
@@ -400,9 +400,9 @@ Haszno Score: **83**/100
 - [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **84**
 - [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **79**
 - [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **81**
-- [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **84**
-- [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **82**
-- [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **82**
+- [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **81**
+- [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **79**
+- [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **79**
 - [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
 - [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
 - [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**

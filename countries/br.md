@@ -240,9 +240,9 @@ Haszno Score: **65**/100
 
 ## Berlitz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **70**
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **68**
 
 ## Binance (2)
 
@@ -471,7 +471,7 @@ Haszno Score: **68**/100
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Brazil · **68**
 - [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **68**
 - [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
-- [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **68**
+- [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **66**
 
 ## Entelgy Brasil (1)
 

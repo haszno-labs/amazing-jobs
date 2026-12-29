@@ -1,12 +1,8 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+66 open jobs · 50 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -297,7 +293,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **73**/100
 
-- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73** · 🆕
+- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73**
 
 ## Teya (2)
 

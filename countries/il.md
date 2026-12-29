@@ -21,9 +21,9 @@ Haszno Score: **71**/100
 
 ## Helfy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Junior AI Full Stack Developer](https://haszno.com/hu/allasok/kulso/677990) – Herzliya, Tel Aviv District, Israel · **73**
+- [Junior AI Full Stack Developer](https://haszno.com/hu/allasok/kulso/677990) – Herzliya, Tel Aviv District, Israel · **68**
 
 ## LightForce (1)
 

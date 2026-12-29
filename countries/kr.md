@@ -65,10 +65,10 @@ Haszno Score: **76**/100
 
 ## Harper (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Seoul, South Korea · **78** · 🆕
-- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **63**
+- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **58**
 
 ## Hyundai AutoEver (1)
 

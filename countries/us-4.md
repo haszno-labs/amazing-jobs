@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1913,11 +1913,11 @@ Haszno Score: **71**/100
 
 ## Taubman Financial Management (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Life and Annuity Insurance Sales Agent](https://haszno.com/hu/allasok/kulso/684410) – United States · **77**
 - [Life &amp; Annuity Advisor \| Work From Anywhere \| Real Mentorship](https://haszno.com/hu/allasok/kulso/622412) – United States · **70**
-- [Senior Life &amp; Annuity Sales Agent \| 100% Remote, Live &amp; Work Anywhere](https://haszno.com/hu/allasok/kulso/622396) – United States · **72**
+- [Senior Life &amp; Annuity Sales Agent \| 100% Remote, Live &amp; Work Anywhere](https://haszno.com/hu/allasok/kulso/622396) – United States · **70**
 - [Life &amp; Annuity Sales Agent - Remote, Training Provided](https://haszno.com/hu/allasok/kulso/582888) – United States · **70**
 - [Experienced Life Insurance Agent \| Remote \| Own Your Book](https://haszno.com/hu/allasok/kulso/582887) – United States · **70**
 
@@ -2423,13 +2423,13 @@ Haszno Score: **65**/100
 
 ## The Cigna Group (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Claims Systems Configuration Specialist - EviCore - Remote](https://haszno.com/hu/allasok/kulso/777897) – United States · **75** · 🆕
 - [Senior Supervisor, Claims Integration Support - EviCore - Remote](https://haszno.com/hu/allasok/kulso/763138) – United States · **75**
 - [Enrollment/Billing Representative - CarepathRx - Remote](https://haszno.com/hu/allasok/kulso/643381) – United States · **70**
 - [Director, Evernorth Wholesale Distribution &amp; Manufacturer Relations - Remote](https://haszno.com/hu/allasok/kulso/622505) – United States · **68**
-- [Encore - Resource Planning Sr. Advisor - Evernorth - Remote](https://haszno.com/hu/allasok/kulso/622371) – United States · **70**
+- [Encore - Resource Planning Sr. Advisor - Evernorth - Remote](https://haszno.com/hu/allasok/kulso/622371) – United States · **68**
 
 ## The Cotton Farm (1)
 
@@ -4385,10 +4385,10 @@ Haszno Score: **68**/100
 
 ## UltraViolet Cyber (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622364) – United States · **68**
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622350) – United States · **68**
+- [Senior Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622364) – United States · **66**
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622350) – United States · **66**
 
 ## Umdasch Group (1)
 
@@ -4536,9 +4536,9 @@ Haszno Score: **75**/100
 
 ## unybrands (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Senior Creator Partnerships Specialist](https://haszno.com/hu/allasok/kulso/622385) – United States · **68**
+- [Senior Creator Partnerships Specialist](https://haszno.com/hu/allasok/kulso/622385) – United States · **66**
 - [TikTok Shop Affiliate Coordinator (Sparkpod)](https://haszno.com/hu/allasok/kulso/609616) – United States · **66**
 
 ## UOH UPS Inc (Ohio) (2)
@@ -4645,9 +4645,9 @@ Haszno Score: **65**/100
 
 ## US Rowing Association (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Leadership Annual Giving](https://haszno.com/hu/allasok/kulso/622397) – United States · **65**
+- [Director of Leadership Annual Giving](https://haszno.com/hu/allasok/kulso/622397) – United States · **63**
 
 ## USA TODAY (1)
 
@@ -4843,9 +4843,9 @@ Haszno Score: **69**/100
 
 ## Vastian (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Junior Full Stack Web Developer\: C\#, ASP.NET (SaaS)](https://haszno.com/hu/allasok/kulso/622392) – United States · **65**
+- [Junior Full Stack Web Developer\: C\#, ASP.NET (SaaS)](https://haszno.com/hu/allasok/kulso/622392) – United States · **63**
 
 ## VaxCare (1)
 
@@ -5584,7 +5584,7 @@ Haszno Score: **72**/100
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **72**
 - [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – United States · **72**
 - [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **70**
-- [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **72**
+- [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **70**
 - [(USA) Distinguished, Technical Program Manager](https://haszno.com/hu/allasok/kulso/582897) – United States · **70**
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **70**
 - [Manager, Data Analytics](https://haszno.com/hu/allasok/kulso/582886) – United States · **70**
@@ -7236,7 +7236,7 @@ Haszno Score: **71**/100
 - [Principal Machine Learning Engineer, Agentic AI](https://haszno.com/hu/allasok/kulso/666435) – United States · **72**
 - [HR Process Analyst](https://haszno.com/hu/allasok/kulso/638025) – United States · **72**
 - [Software Development Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/637984) – United States · **72**
-- [Software Engineering, Full Stack](https://haszno.com/hu/allasok/kulso/622398) – United States · **72**
+- [Software Engineering, Full Stack](https://haszno.com/hu/allasok/kulso/622398) – United States · **70**
 - [Mortgage Pricing &amp; Margin Management Manager](https://haszno.com/hu/allasok/kulso/609487) – United States · **70**
 - [Senior Manager, Strategic Sourcing](https://haszno.com/hu/allasok/kulso/525722) – United States · **70**
 - [Workforce Capability Insights Strategist](https://haszno.com/hu/allasok/kulso/525658) – United States · **70**

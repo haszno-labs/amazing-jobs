@@ -486,9 +486,9 @@ Haszno Score: **66**/100
 
 ## Emauzer Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Budapest · **78**
+- [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Budapest · **76**
 
 ## Emerson (1)
 
@@ -832,9 +832,9 @@ Haszno Score: **76**/100
 
 ## Keller Executive Search (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **73**
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **70**
 
 ## Ketoil BT (1)
 
@@ -1664,11 +1664,11 @@ Haszno Score: **78**/100
 
 ## Veeva Systems (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Hungary · remote · **80**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **85**
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/671708) – Hungary - Budapest · remote · **69**
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/671708) – Hungary - Budapest · remote · **67**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **80**
 
 ## Velux Magyarország Lkr Kft. (1)

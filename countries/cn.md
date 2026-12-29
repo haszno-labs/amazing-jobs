@@ -21,10 +21,10 @@ Haszno Score: **75**/100
 
 ## Abbott (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **72**
-- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **72**
+- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 
 ## AbbVie (3)
 
@@ -48,9 +48,9 @@ Haszno Score: **76**/100
 
 ## Agilent Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **72**
+- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **70**
 
 ## Airbnb (2)
 
@@ -178,11 +178,11 @@ Haszno Score: **76**/100
 
 ## Deloitte (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **80**
 - [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **78**
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **73**
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **71**
 
 ## Ergomed (1)
 

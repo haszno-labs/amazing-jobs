@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-176 open jobs · 64 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+177 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **73** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/774120) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/773979) – Universal Consulting s.r.o. – Netherlands · **76** · 🆕
 
@@ -112,10 +113,11 @@ Haszno Score: **77**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **77**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **81**
 
-## Deloitte (2)
+## Deloitte (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **73** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
 

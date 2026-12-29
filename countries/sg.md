@@ -142,9 +142,9 @@ Haszno Score: **77**/100
 
 ## GovTech Singapore (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **66**
+- [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **61**
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68**
 
 ## H2O.ai (1)
@@ -272,10 +272,10 @@ Haszno Score: **65**/100
 
 ## SAP (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68** · 🆕
-- [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **66**
+- [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **61**
 
 ## Sea (3)
 

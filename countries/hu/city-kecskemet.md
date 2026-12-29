@@ -1,10 +1,10 @@
 # Kecskemét · Hungary – Magyarország
 
-61 open jobs · 37 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+61 open jobs · 37 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -13,7 +13,6 @@
 - [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
 - [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Royal Traktor Zrt. – Kecskemét · **88** · 🆕
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Graboplast Zrt. – Kecskemét · **78** · 🆕
-- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Yves Chantre Hungary Kft. – Kecskemét · **78** · 🆕
 
 ## ABB (1)
 
@@ -259,4 +258,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Kecskemét · **78** · 🆕
+- [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Kecskemét · **78**

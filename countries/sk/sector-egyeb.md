@@ -1,14 +1,21 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,718 open jobs · 2,173 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+4,725 open jobs · 2,176 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (52)
 
 - [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – 동희 – Greater Zilina Area · **65** · 🆕
+- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – SPANDEX, s.r.o. – Senec · **80** · 🆕
+- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – SPANDEX, s.r.o. – Diaľničná cesta, Senec · **80** · 🆕
+- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – BPS MONAREX audit, s.r.o. – Banská Bystrica · **79** · 🆕
+- [Zmenový kuchár](https://haszno.com/hu/allasok/kulso/779616) – ARIETES RESORT s. r. o. – ARIETES MARMONT Resort, Lúčna, Tatranská Štrba · **71** · 🆕
+- [Mechanik/čka – krátky/dlhý týždeň](https://haszno.com/hu/allasok/kulso/779610) – VEDOS, s.r.o. – Petrovany - vysielač · **84** · 🆕
+- [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
+- [Predavač Pokladník (M/Ž) TERNO Pukanec](https://haszno.com/hu/allasok/kulso/779603) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
 - [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – HOFMANN WIZARD s.r.o. – Bratislava · **86** · 🆕
 - [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Special Service International SK s.r.o. – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
 - [Pracovník/pracovníčka mliekarne - balenie a etiketovanie](https://haszno.com/hu/allasok/kulso/778114) – AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) – Agrofarma, s.r.o., Červený Kameň · **74** · 🆕
@@ -41,14 +48,7 @@
 - [Pomocná sila do kuchyne (m/ž)](https://haszno.com/hu/allasok/kulso/772302) – Potraviny KLAS - OMIDA, spol. s r.o. – Košice · **69** · 🆕
 - [Objektová/ý vedúca/i Bratislava](https://haszno.com/hu/allasok/kulso/772301) – Goldrein Plus s.r.o. – Bratislava · **82** · 🆕
 - [Stavbyvedúci/stavbyvedúca](https://haszno.com/hu/allasok/kulso/772039) – Vema Trade s.r.o. – Bratislava · **75** · 🆕
-- [Farmaceut/Farmaceutka](https://haszno.com/hu/allasok/kulso/772038) – DR Medical s. r. o. – Hanušovce nad Topľou · **67** · 🆕
-- [Inštruktor / Inštruktorka v autoškole](https://haszno.com/hu/allasok/kulso/772034) – Carvard, s. r. o. – Bratislavský kraj · **67** · 🆕
-- [Vzťahový manažér pre externé siete pre ČSOB Poisťovňu Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772024) – ČSOB Finančná skupina – Košice · **80** · 🆕
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/772022) – ČSOB Finančná skupina – Rožňava · **76** · 🆕
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/772021) – ČSOB Finančná skupina – Lučenec · **76** · 🆕
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Liptovský Mikuláš (M/Ž)](https://haszno.com/hu/allasok/kulso/772020) – ČSOB Finančná skupina – Liptovský Mikuláš · **76** · 🆕
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/772019) – ČSOB Finančná skupina – Košice · **76** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 12 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -895,6 +895,12 @@ Haszno Score: **75**/100
 Haszno Score: **58**/100
 
 - [Pracujte ako realitný maklér/maklérka REMAX a zarábajte neobmedzene vo flexibilnom pracovnom čase!](https://haszno.com/hu/allasok/kulso/574833) – Košická 56, Ružinov, Bratislava · **58**
+
+## ARIETES RESORT s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zmenový kuchár](https://haszno.com/hu/allasok/kulso/779616) – ARIETES MARMONT Resort, Lúčna, Tatranská Štrba · **71** · 🆕
 
 ## Arimex Bratislava spol. s r.o. (1)
 
@@ -2002,6 +2008,12 @@ Haszno Score: **81**/100
 Haszno Score: **68**/100
 
 - [Oftalmológ / očný lekár – súkromná očná ambulancia](https://haszno.com/hu/allasok/kulso/591815) – Okres Nitra · **68**
+
+## BPS MONAREX audit, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – Banská Bystrica · **79** · 🆕
 
 ## Brantner Nové Zámky s.r.o. (1)
 

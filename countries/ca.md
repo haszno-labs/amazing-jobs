@@ -363,22 +363,22 @@ Haszno Score: **76**/100
 
 ## Disability Management Institute (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **68**
-- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **68**
+- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **66**
+- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **66**
 
 ## Doctors of BC (7)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **70**
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **70**
-- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **70**
-- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **70**
-- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **70**
-- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **70**
-- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **70**
+- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **68**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **68**
+- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **68**
+- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **68**
+- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **68**
+- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **68**
+- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **68**
 
 ## Dordar Inc. (1)
 
@@ -1035,9 +1035,9 @@ Haszno Score: **71**/100
 
 ## NQX Canada (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **65**
+- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **63**
 
 ## ODESIA INTELLIGENCE (1)
 
@@ -1346,10 +1346,10 @@ Haszno Score: **65**/100
 
 ## The CWB Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **68**
-- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **68**
+- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **66**
+- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **66**
 
 ## Thinkific (2)
 
@@ -1473,9 +1473,9 @@ Haszno Score: **85**/100
 
 ## Vessi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **65**
+- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **63**
 
 ## Virtual Assistant Canada LLC. (1)
 

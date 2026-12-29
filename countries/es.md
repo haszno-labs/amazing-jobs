@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-228 open jobs · 107 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+229 open jobs · 107 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [IA y Automatización de Procesos](https://haszno.com/hu/allasok/kulso/779470) – TIRESUR S.L. – Granada, Andalusia, Spain · **69** · 🆕
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
@@ -26,7 +26,6 @@
 - [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Product Hackers – Spain · **75** · 🆕
 - [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Product Hackers – Spain · **75** · 🆕
 - [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Product Hackers – Spain · **75** · 🆕
-- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Omilia – Spain · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -190,9 +189,9 @@ Haszno Score: **62**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **72**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **70**
 
 ## Dexcom (1)
 
@@ -210,10 +209,11 @@ Haszno Score: **77**/100
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **71**
 
-## Domingo Alonso Group (1)
+## Domingo Alonso Group (2)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **69**
 - [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **64**
 
 ## Exoticca (1)
@@ -453,7 +453,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **78** · 🆕
+- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **78**
 
 ## Open Assessment Technologies (1)
 

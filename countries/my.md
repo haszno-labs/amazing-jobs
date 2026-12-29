@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-25 open jobs · 21 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+25 open jobs · 21 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,9 +21,9 @@ Haszno Score: **70**/100
 
 ## Berlitz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **70**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **68**
 
 ## Binance (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **68**/100
 
 ## Parexel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **75**
+- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **73**
 
 ## Pavebank (1)
 

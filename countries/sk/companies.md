@@ -1640,6 +1640,12 @@ Haszno Score: **58**/100
 
 - [Pracujte ako realitný maklér/maklérka REMAX a zarábajte neobmedzene vo flexibilnom pracovnom čase!](https://haszno.com/hu/allasok/kulso/574833) – Košická 56, Ružinov, Bratislava · **58**
 
+## ARIETES RESORT s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zmenový kuchár](https://haszno.com/hu/allasok/kulso/779616) – ARIETES MARMONT Resort, Lúčna, Tatranská Štrba · **71** · 🆕
+
 ## Arimex Bratislava spol. s r.o. (1)
 
 Haszno Score: **64**/100
@@ -3565,6 +3571,12 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **65**
+
+## BPS MONAREX audit, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – Banská Bystrica · **79** · 🆕
 
 ## BPS Tax, s. r. o. (1)
 
@@ -7252,9 +7264,3 @@ Haszno Score: **78**/100
 
 - [Realitný maklér/ka – začni podnikať s najúspešnejšou kanceláriou REMAX na Slovensku](https://haszno.com/hu/allasok/kulso/608454) – Nitra · **80**
 - [Začni podnikať v realitách s podporou najúspešnejšej kancelárie REMAX na Slovensku](https://haszno.com/hu/allasok/kulso/592067) – Nitra · **75**
-
-## ELE - holding s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [Hľadáme hlavného kuchára do dynamického tímu novej reštaurácie v Nitre](https://haszno.com/hu/allasok/kulso/590465) – Nitra · **76**

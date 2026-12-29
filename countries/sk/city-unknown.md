@@ -1042,10 +1042,11 @@ Haszno Score: **73**/100
 
 - [Company Secretarial Specialist](https://haszno.com/hu/allasok/kulso/633538) – Remote work · **73**
 
-## Packeta Slovakia s.r.o. (1)
+## Packeta Slovakia s.r.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Key Account Manager (m/ž) – Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/779617) – Slovakia · **64** · 🆕
 - [Account Manager (m/ž) - Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/549335) – Slovakia · **62**
 
 ## PADALA a spol., s.r.o. (1)

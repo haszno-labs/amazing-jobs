@@ -444,7 +444,7 @@ Haszno Score: **75**/100
 - [Ślusarz - mechanik pod ziemią](https://haszno.com/hu/allasok/kulso/612935) – Polonia · **76**
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/608916) – Polonia · **76**
 - [Sztygar zmianowy górniczy pod ziemią](https://haszno.com/hu/allasok/kulso/608915) – Polonia · **76**
-- [Konserwator urządzeń i instalacji grzewczych](https://haszno.com/hu/allasok/kulso/556274) – Polonia · **76**
+- [Konserwator urządzeń i instalacji grzewczych](https://haszno.com/hu/allasok/kulso/556274) – Polonia · **73**
 - [Referent ds. handlowych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/548928) – Polonia · **76**
 - [Magazynier - pomocnik](https://haszno.com/hu/allasok/kulso/548921) – Polonia · **76**
 - [Elektromonter](https://haszno.com/hu/allasok/kulso/548914) – Polonia · **76**
@@ -459,10 +459,10 @@ Haszno Score: **75**/100
 
 ## Knowit Group (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **75**
-- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **75**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **73**
+- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **73**
 - [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **73**
 - [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **70**
 
@@ -716,9 +716,9 @@ Haszno Score: **72**/100
 - [Lekarz/Lekarka Seksuolog](https://haszno.com/hu/allasok/kulso/556950) – Polonia · **73**
 - [Specjalista / Specjalistka ds. Zarządzania Incydentami…](https://haszno.com/hu/allasok/kulso/556944) – Polonia · **64**
 - [Elektroradiolog / Elektroladiolożka](https://haszno.com/hu/allasok/kulso/556818) – Polonia · **71**
-- [Analityk / Analityczka Kampanii Marketingowych](https://haszno.com/hu/allasok/kulso/556295) – Polonia · **74**
-- [Ekspert / Ekspertka ds. Automatyzacji Marketingu i…](https://haszno.com/hu/allasok/kulso/556283) – Polonia · **74**
-- [Ekspert / Ekspertka ds. narzędzi analitycznych](https://haszno.com/hu/allasok/kulso/556280) – Polonia · **74**
+- [Analityk / Analityczka Kampanii Marketingowych](https://haszno.com/hu/allasok/kulso/556295) – Polonia · **71**
+- [Ekspert / Ekspertka ds. Automatyzacji Marketingu i…](https://haszno.com/hu/allasok/kulso/556283) – Polonia · **71**
+- [Ekspert / Ekspertka ds. narzędzi analitycznych](https://haszno.com/hu/allasok/kulso/556280) – Polonia · **71**
 - [Asystent Medyczny / Asystentka Medyczna](https://haszno.com/hu/allasok/kulso/548301) – Polonia · **76**
 - [Menedżer / Menedżerka Projektów Inwestycyjnych](https://haszno.com/hu/allasok/kulso/548300) – Polonia · **74**
 - [Dyrektor / Dyrektorka Medyczna](https://haszno.com/hu/allasok/kulso/548297) – Polonia · **74**
@@ -904,8 +904,8 @@ Haszno Score: **82**/100
 - [Dyrektorka/Dyrektor Zarządzania Siecią Bankowości Prywatnej](https://haszno.com/hu/allasok/kulso/611062) – Polonia · **82**
 - [Zleceniobiorczyni/Zleceniobiorca - wsparcie administracyjne…](https://haszno.com/hu/allasok/kulso/608921) – Polonia · **84**
 - [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/557571) – Polonia · **81**
-- [Specjalistka/Specjalista ds. wniosków cenowych i wsparcia…](https://haszno.com/hu/allasok/kulso/556273) – Polonia · **84**
-- [Stażystka/Stażysta - cyfryzacja procesów bankowości…](https://haszno.com/hu/allasok/kulso/556272) – Polonia · **84**
+- [Specjalistka/Specjalista ds. wniosków cenowych i wsparcia…](https://haszno.com/hu/allasok/kulso/556273) – Polonia · **81**
+- [Stażystka/Stażysta - cyfryzacja procesów bankowości…](https://haszno.com/hu/allasok/kulso/556272) – Polonia · **81**
 - [Specjalistka/Specjalista ds. analiz sprzedaży](https://haszno.com/hu/allasok/kulso/555965) – Polonia · **84**
 - [Product Owner ds. cyfrowej sprzedaży produktów…](https://haszno.com/hu/allasok/kulso/555963) – Polonia · **82**
 - [Starsza specjalistka/Starszy specjalista ds. analiz…](https://haszno.com/hu/allasok/kulso/555962) – Polonia · **84**

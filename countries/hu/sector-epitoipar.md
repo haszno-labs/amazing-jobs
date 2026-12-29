@@ -132,9 +132,9 @@ Haszno Score: **68**/100
 
 ## Bkk Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **78**
+- [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **73**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
 
@@ -275,9 +275,9 @@ Haszno Score: **70**/100
 
 ## Doll Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Hegesztőmérnök / Schweißingenieur](https://haszno.com/hu/allasok/kulso/619581) – Gyongyosfalu · **73**
+- [Hegesztőmérnök / Schweißingenieur](https://haszno.com/hu/allasok/kulso/619581) – Gyongyosfalu · **71**
 
 ## Domi Kft. (1)
 
@@ -683,9 +683,9 @@ Haszno Score: **81**/100
 
 ## Luna Park East Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/619657) – Hungary · **70**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/619657) – Hungary · **68**
 
 ## Magyar Vagon Vasuti Kft. (3)
 
@@ -1060,9 +1060,9 @@ Haszno Score: **77**/100
 
 ## Sharp Invest Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Építésvezető / Munkahelyi mérnök (magasépítés)](https://haszno.com/hu/allasok/kulso/458999) – Budapest · **81**
+- [Építésvezető / Munkahelyi mérnök (magasépítés)](https://haszno.com/hu/allasok/kulso/458999) – Budapest · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (3)
 

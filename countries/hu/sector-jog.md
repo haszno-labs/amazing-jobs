@@ -1,13 +1,13 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 54 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+65 open jobs · 54 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – VOIS – Budapest · remote · **76** · 🆕
 - [Compliance Manager](https://haszno.com/hu/allasok/kulso/769740) – Borsodi Sorgyar Kft. – Bocs · **83** · 🆕
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -119,7 +119,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83** · 🆕
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83**
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **81**
 
 ## Egis Gyogyszergyar Zrt. (1)
@@ -319,10 +319,11 @@ Haszno Score: **61**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **61**
 
-## VOIS (1)
+## VOIS (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **76** · 🆕
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **67**
 
 ## WHC Ltd (1)

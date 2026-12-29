@@ -707,9 +707,9 @@ Haszno Score: **82**/100
 
 ## Mirelite Mirsa Zrt. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Termelésvezető](https://haszno.com/hu/allasok/kulso/500494) – Hungary · **72**
+- [Termelésvezető](https://haszno.com/hu/allasok/kulso/500494) – Hungary · **67**
 
 ## MOL Group (2)
 
@@ -947,9 +947,9 @@ Haszno Score: **87**/100
 
 ## Sharp Invest Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Projektmérnök / Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/459000) – Budapest · **81**
+- [Projektmérnök / Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/459000) – Budapest · **78**
 
 ## Smp Hungary (1)
 

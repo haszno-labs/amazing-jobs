@@ -1,10 +1,10 @@
 # France – Franciaország
 
-714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
 - [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
@@ -17,21 +17,12 @@
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – LegalPlace – France · **70** · 🆕
 - [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – Intetics – France · **75** · 🆕
-- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – Walter Learning – France · **75** · 🆕
-- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – Walter Learning – France · **75** · 🆕
-- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – Walter Learning – France · **75** · 🆕
-- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – Walter Learning – France · **75** · 🆕
-- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – Walter Learning – France · **75** · 🆕
-- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – Walter Learning – France · **75** · 🆕
-- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – Walter Learning – France · **75** · 🆕
-- [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – Filigran – France · remote · **78** · 🆕
-- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Theodo – Paris, Île-de-France, France · **72** · 🆕
 
 ## Accenture France (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **58**
+- [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **53**
 
 ## ACENSI (1)
 
@@ -254,7 +245,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78** · 🆕
+- [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78**
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
@@ -286,9 +277,9 @@ Haszno Score: **74**/100
 
 ## Golden Hire (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **65**
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **63**
 
 ## Grafana Labs (3)
 
@@ -902,10 +893,10 @@ Haszno Score: **73**/100
 - [Chef de projet MOE Confirmé F/H](https://haszno.com/hu/allasok/kulso/557199) – Franta · **71**
 - [Technicien support N1](https://haszno.com/hu/allasok/kulso/557197) – Franta · **71**
 - [Stage - Diagnostic de l'entraînement distribué de modèles…](https://haszno.com/hu/allasok/kulso/557090) – Franta · **66**
-- [Pilote d'activité client et réseau contrat Atlas F/H](https://haszno.com/hu/allasok/kulso/556282) – Franta · **69**
-- [Stage Data Science - Traces de mobilité et indicateurs…](https://haszno.com/hu/allasok/kulso/556278) – Franta · **69**
-- [Ingénieur Exploitation Réseaux (F/H)](https://haszno.com/hu/allasok/kulso/556276) – Franta · **74**
-- [Stage - Traces de mobilité synthétiques pour l'analyse de…](https://haszno.com/hu/allasok/kulso/556275) – Franta · **69**
+- [Pilote d'activité client et réseau contrat Atlas F/H](https://haszno.com/hu/allasok/kulso/556282) – Franta · **66**
+- [Stage Data Science - Traces de mobilité et indicateurs…](https://haszno.com/hu/allasok/kulso/556278) – Franta · **66**
+- [Ingénieur Exploitation Réseaux (F/H)](https://haszno.com/hu/allasok/kulso/556276) – Franta · **71**
+- [Stage - Traces de mobilité synthétiques pour l'analyse de…](https://haszno.com/hu/allasok/kulso/556275) – Franta · **66**
 - [Responsable facturation client Grand Compte F/H](https://haszno.com/hu/allasok/kulso/555652) – Franta · **74**
 - [Directrice / Directeur de magasin](https://haszno.com/hu/allasok/kulso/555651) – Franta · **74**
 - [Stage Assistant chef de projet portefolio H/F](https://haszno.com/hu/allasok/kulso/555650) – Franta · **74**
@@ -1138,7 +1129,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **72** · 🆕
+- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **72**
 
 ## TransPerfect (2)
 
@@ -1163,13 +1154,13 @@ Haszno Score: **63**/100
 
 Haszno Score: **75**/100
 
-- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – France · **75** · 🆕
-- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – France · **75** · 🆕
-- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – France · **75** · 🆕
-- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – France · **75** · 🆕
-- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – France · **75** · 🆕
-- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **75** · 🆕
-- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **75** · 🆕
+- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – France · **75**
+- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – France · **75**
+- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – France · **75**
+- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – France · **75**
+- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – France · **75**
+- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **75**
+- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **75**
 
 ## Welo Global (3)
 

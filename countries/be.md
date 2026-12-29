@@ -1,14 +1,13 @@
 # Belgium
 
-250 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+250 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Altia – Belgium · **73** · 🆕
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – AB InBev – Belgia · **82** · 🆕
-- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Welo Global – Belgium, Morocco · **80** · 🆕
 
 ## AB InBev (13)
 
@@ -30,9 +29,9 @@ Haszno Score: **81**/100
 
 ## Alan (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **68**
+- [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **63**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 
@@ -79,9 +78,9 @@ Haszno Score: **72**/100
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **66**
 - [Menuisier/monteur](https://haszno.com/hu/allasok/kulso/618094) – Belgia · **69**
 - [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **71**
-- [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **74**
-- [Boucher Lokeren](https://haszno.com/hu/allasok/kulso/556133) – Belgia · **74**
-- [Treasury &amp; Working Capital Analyst](https://haszno.com/hu/allasok/kulso/556132) – Belgia · **74**
+- [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **71**
+- [Boucher Lokeren](https://haszno.com/hu/allasok/kulso/556133) – Belgia · **71**
+- [Treasury &amp; Working Capital Analyst](https://haszno.com/hu/allasok/kulso/556132) – Belgia · **71**
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/555637) – Belgia · **74**
 - [Boucher Sint-Niklaas](https://haszno.com/hu/allasok/kulso/555045) – Belgia · **74**
 - [Boucher Temse](https://haszno.com/hu/allasok/kulso/555044) – Belgia · **74**
@@ -217,8 +216,8 @@ Haszno Score: **74**/100
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
 - [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **69**
-- [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **71**
-- [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **69**
+- [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **68**
+- [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **66**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **73**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **69**
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **71**
@@ -452,5 +451,5 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Belgium, Morocco · **80** · 🆕
+- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Belgium, Morocco · **80**
 - [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **61**

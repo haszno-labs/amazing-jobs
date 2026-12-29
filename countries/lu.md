@@ -54,7 +54,7 @@ Haszno Score: **75**/100
 
 ## CACEIS Bank (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [CDD - Regulatory Reporting Officer H/F](https://haszno.com/hu/allasok/kulso/621335) – Luxemburg · **79**
 - [STAGE - Fund Accountant - Private Equity &amp; Real Estate…](https://haszno.com/hu/allasok/kulso/621334) – Luxemburg · **79**
@@ -62,7 +62,7 @@ Haszno Score: **81**/100
 - [STAGE - Chargé de développement IT H/F](https://haszno.com/hu/allasok/kulso/618086) – Luxemburg · **79**
 - [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **79**
 - [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **79**
-- [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **82**
+- [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **79**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
 
 ## Cactus (10)
@@ -179,14 +179,14 @@ Haszno Score: **75**/100
 
 ## RMT Labs (25)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Fractional Chief AI Officer](https://haszno.com/hu/allasok/kulso/622125) – Luxemburg · remote · **71**
 - [Fractional COO](https://haszno.com/hu/allasok/kulso/622122) – Luxemburg · remote · **71**
 - [Fractional Financial Controller](https://haszno.com/hu/allasok/kulso/617543) – Luxemburg · remote · **73**
 - [Fractional Chief Revenue Officer](https://haszno.com/hu/allasok/kulso/617478) – Luxemburg · remote · **71**
 - [Fractional Head of Public Sector Sales (EU institutions)](https://haszno.com/hu/allasok/kulso/617296) – Luxemburg · remote · **73**
-- [Microsoft 365 &amp; Windows Administrator](https://haszno.com/hu/allasok/kulso/556130) – Luxemburg · remote · **74**
+- [Microsoft 365 &amp; Windows Administrator](https://haszno.com/hu/allasok/kulso/556130) – Luxemburg · remote · **71**
 - [HR &amp; Payroll Specialist (Luxembourg)](https://haszno.com/hu/allasok/kulso/556123) – Luxemburg · **74**
 - [Senior Business Analyst / Requirements Engineer](https://haszno.com/hu/allasok/kulso/555960) – Luxemburg · **76**
 - [Bid &amp; Tender Manager (EU public procurement)](https://haszno.com/hu/allasok/kulso/555959) – Luxemburg · remote · **76**

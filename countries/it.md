@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,352 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
+4,353 open jobs · 1,115 companies · Haszno Score 67/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1692,13 +1692,13 @@ Haszno Score: **63**/100
 
 ## Areajob Filiale di Reggio Emilia (5)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
 - [TECNICO COMMERCIALE - SETTORE IMPIANTI ELETTRICI](https://haszno.com/hu/allasok/kulso/779578) – Reggio Emilia (RE) · **64** · 🆕
 - [OPERAIO/A DI PRODUZIONE/IMBALLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/777005) – Rubiera (RE) · **64** · 🆕
-- [IMPIEGATA/O AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586716) – Reggio Emilia (RE) · **62**
-- [RESPONSABILE AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586713) – Reggio Emilia (RE) · **62**
-- [OPERAIO/A ADD. ASSEMBLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/544319) – Reggio Emilia (RE) · **60**
+- [IMPIEGATA/O AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586716) – Reggio Emilia (RE) · **64**
+- [RESPONSABILE AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/586713) – Reggio Emilia (RE) · **64**
+- [OPERAIO/A ADD. ASSEMBLAGGIO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/544319) – Reggio Emilia (RE) · **62**
 
 ## Areajob Filiale di Rimini (1)
 
@@ -2089,11 +2089,12 @@ Haszno Score: **72**/100
 
 - [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **72**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **67**
+- [Experienced - AI Developer - NextHub Bari](https://haszno.com/hu/allasok/kulso/780583) – Bari, Apulia, Italy · **75**
+- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **62**
 
 ## Dinamica Jobs - Agenzia per il Lavoro 7 (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,762 open jobs · 6,821 companies · Haszno Score 72/100 · 🆕 373 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (383)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (373)
 
 - [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/777785) – Rise8 – United States · **75** · 🆕
 - [Copywriter, Commerce](https://haszno.com/hu/allasok/kulso/777793) – Homestead Studio – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/777858) – Sherpa 6 – United States · **70** · 🆕
 - [Robotics Data Collection Specialist (CA, U.S)](https://haszno.com/hu/allasok/kulso/777859) – micro1 – United States · **80** · 🆕
 - [Robotics Data Collection Specialist (California)](https://haszno.com/hu/allasok/kulso/777860) – micro1 – United States · **80** · 🆕
-- … 343 more, marked 🆕 in the company list (all parts)
+- … 333 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1268,9 +1268,9 @@ Haszno Score: **65**/100
 
 ## Airbnb (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Backend Engineer, GraphQL](https://haszno.com/hu/allasok/kulso/622382) – United States · **68**
+- [Senior Backend Engineer, GraphQL](https://haszno.com/hu/allasok/kulso/622382) – United States · **66**
 
 ## AJAIA (1)
 
@@ -2422,9 +2422,9 @@ Haszno Score: **70**/100
 
 ## Aramark (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director - Business Development, Facilities - West (Remote Location = West or Ce](https://haszno.com/hu/allasok/kulso/622359) – United States · **65**
+- [Director - Business Development, Facilities - West (Remote Location = West or Ce](https://haszno.com/hu/allasok/kulso/622359) – United States · **63**
 
 ## ARC Aquaservices LLC (1)
 
@@ -2855,10 +2855,10 @@ Haszno Score: **65**/100
 
 ## Atlas Technica (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Associate Director, Professional Services](https://haszno.com/hu/allasok/kulso/771702) – United States · **73** · 🆕
-- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/622389) – United States · **68**
+- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/622389) – United States · **66**
 
 ## Atomic (3)
 
@@ -3241,10 +3241,10 @@ Haszno Score: **62**/100
 
 ## B5 Recruiting (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671053) – United States · **68**
-- [Health Care Architect - Consulting](https://haszno.com/hu/allasok/kulso/622404) – United States · **68**
+- [Health Care Architect - Consulting](https://haszno.com/hu/allasok/kulso/622404) – United States · **66**
 
 ## Bachman Land &amp; Livestock, LLC (1)
 
@@ -3741,9 +3741,9 @@ Haszno Score: **76**/100
 
 ## BeautyHealth (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/622376) – United States · **65**
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/622376) – United States · **63**
 
 ## Beaverhead Ranch, LLC (1)
 
@@ -4171,7 +4171,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Real Estate Data Entry Operator](https://haszno.com/hu/allasok/kulso/763080) – United States · **70** · 🆕
+- [Real Estate Data Entry Operator](https://haszno.com/hu/allasok/kulso/763080) – United States · **70**
 
 ## Better Lawns and Gardens Inc. (1)
 
@@ -4931,9 +4931,9 @@ Haszno Score: **70**/100
 
 ## Bluefire Insurance Services, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Claims Adjuster III](https://haszno.com/hu/allasok/kulso/622365) – United States · **73**
+- [Claims Adjuster III](https://haszno.com/hu/allasok/kulso/622365) – United States · **71**
 
 ## BMK Concessions, Inc. (1)
 
@@ -5750,7 +5750,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Head of Operations - DTC](https://haszno.com/hu/allasok/kulso/763081) – United States · **73** · 🆕
+- [Head of Operations - DTC](https://haszno.com/hu/allasok/kulso/763081) – United States · **73**
 
 ## Breakway Farm LLC (1)
 
@@ -6424,7 +6424,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Integrated Marketing Specialist](https://haszno.com/hu/allasok/kulso/763091) – United States · **70** · 🆕
+- [Integrated Marketing Specialist](https://haszno.com/hu/allasok/kulso/763091) – United States · **70**
 
 ## Buynomics (1)
 
@@ -8007,7 +8007,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Senior / Principal Product Manager](https://haszno.com/hu/allasok/kulso/763093) – United States · **73** · 🆕
+- [Senior / Principal Product Manager](https://haszno.com/hu/allasok/kulso/763093) – United States · **73**
 
 ## CHS Inc. (3)
 
@@ -9177,9 +9177,9 @@ Haszno Score: **73**/100
 
 ## Contentstack (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/605227) – Remote - US or Europe (including the UK) · **89**
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/605227) – Remote - US or Europe (including the UK) · **86**
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/591375) – United States · remote · **69**
 - [Sr. Demand Generation Manager](https://haszno.com/hu/allasok/kulso/591371) – United States · remote · **69**
 
@@ -9344,9 +9344,9 @@ Haszno Score: **73**/100
 
 ## Core &amp; Main (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Mgr, Enterprise Automation](https://haszno.com/hu/allasok/kulso/622384) – United States · **65**
+- [Mgr, Enterprise Automation](https://haszno.com/hu/allasok/kulso/622384) – United States · **63**
 
 ## CoreWeave (5)
 

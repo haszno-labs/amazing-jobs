@@ -46,9 +46,9 @@ Haszno Score: **73**/100
 
 ## Livestock Improvement Corporation (LIC) (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **65**
+- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **63**
 
 ## Productive Playhouse (1)
 
