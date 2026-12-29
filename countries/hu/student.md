@@ -1,15 +1,14 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-604 open jobs · 163 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+604 open jobs · 163 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
 - [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Mind-Diák Iskolaszövetkezet – Kecskemét · **85** · 🆕
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -804,7 +803,7 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85** · 🆕
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85** · 🆕
+- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/758074) – Budapest · **82**
 - [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/755395) – Budapest · **71**
@@ -1358,7 +1357,7 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Hungary · **73**
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **76**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **74**
 - [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **66**
 - [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **66**
 

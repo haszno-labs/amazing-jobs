@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,628 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+4,624 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2070,13 +2070,11 @@ Haszno Score: **71**/100
 
 - [Temporary Reception cover](https://haszno.com/hu/allasok/kulso/734013) – City of London · **71**
 
-## Valsoft Corporation (3)
+## Valsoft Corporation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **73**
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/470062) – UK Only · remote · **70**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **68**
 
 ## Vanden Recycling (1)
 

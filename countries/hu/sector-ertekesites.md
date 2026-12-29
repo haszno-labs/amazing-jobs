@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-436 open jobs · 252 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+436 open jobs · 252 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1149,9 +1149,9 @@ Haszno Score: **69**/100
 
 ## Pannonjob Kft. (1)
 
-Haszno Score: **95**/100
+Haszno Score: **90**/100
 
-- [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
+- [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **90**
 
 ## Pappas Auto Magyarország Kft. (1)
 

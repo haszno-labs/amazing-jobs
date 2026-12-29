@@ -1963,9 +1963,9 @@ Haszno Score: **75**/100
 
 ## Datacolor (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **80**
+- [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **75**
 
 ## Datadog (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4537,7 +4537,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/757700) – United States · **77** · 🆕
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/757700) – United States · **77**
 - [Managed Care Contracting and Performance Advisor](https://haszno.com/hu/allasok/kulso/747695) – United States · **77**
 - [Supervisor Clinical Denials/UM](https://haszno.com/hu/allasok/kulso/675721) – United States · **77**
 - [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **72**
@@ -6548,9 +6548,9 @@ Haszno Score: **65**/100
 
 ## IESF AG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Web3 Back End Engineer](https://haszno.com/hu/allasok/kulso/598471) – United States · **74**
+- [Senior Web3 Back End Engineer](https://haszno.com/hu/allasok/kulso/598471) – United States · **76**
 
 ## IFF (1)
 

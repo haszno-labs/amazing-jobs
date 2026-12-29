@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-986 open jobs
+987 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -187,7 +187,7 @@
 
 ## Biatorbagy FC (2)
 
-- [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Rohlik Group – Biatorbagy FC · **85**
+- [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Rohlik Group – Biatorbagy FC · **82**
 - [Fleet Team Leader Biatorbágy](https://haszno.com/hu/allasok/kulso/577410) – Rohlik Group – Biatorbagy FC · **88**
 
 ## Bicske (9)
@@ -483,7 +483,7 @@
 
 ## Deg (1)
 
-- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Szent Istvan Gorogkatolikus Gyermekvedelmi Központ – Deg · **70** · 🆕
+- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Szent Istvan Gorogkatolikus Gyermekvedelmi Központ – Deg · **70**
 
 ## Detk (2)
 
@@ -802,7 +802,7 @@
 
 ## Gyula (9)
 
-- [Business unit manager](https://haszno.com/hu/allasok/kulso/769794) – Eurofins Food And Feed Testing Gyula Kft. – Gyula · **78** · 🆕
+- [Business unit manager](https://haszno.com/hu/allasok/kulso/769794) – Eurofins Food And Feed Testing Gyula Kft. – Gyula · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Mads Marton Aron Iskolaszövetkezet – Gyula · **80**
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629867) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **78**
 - [Bolti dolgozó-Gyula (6 órás munkarend)](https://haszno.com/hu/allasok/kulso/644072) – Lidl – Gyula · **82**
@@ -1238,7 +1238,7 @@
 
 - [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Zalaco Zrt – Marcali · **78**
 - [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Cégcsoport\: Bonafarm Csoport – Marcali · **73**
-- [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Drv Zrt. – Marcali · **78**
+- [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Drv Zrt. – Marcali · **75**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Ziehl Abegg Kft. – Marcali · **75**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Humán Centrum Kft. – Marcali · **72**
 
@@ -1730,6 +1730,10 @@
 ## Solymar (1)
 
 - [Gyorséttermi munkatárs a KFC-ben! - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/601422) – Mads Marton Aron Iskolaszövetkezet – Solymar · **78**
+
+## Sopronkövesd (1)
+
+- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Autoliv – Sopronkövesd · **69**
 
 ## Soroksár (1)
 

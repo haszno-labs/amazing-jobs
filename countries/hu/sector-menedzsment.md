@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-597 open jobs · 375 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+598 open jobs · 375 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/773645) – EUROAPI – Budapest · **80** · 🆕
 - [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Trenkwalder – Hungary · **69** · 🆕
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Trenkwalder – Pécs · **77** · 🆕
 - [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Mf Group AG – Hungary · **70** · 🆕
@@ -29,8 +30,6 @@
 - [Biztonsági és reziliencia vezető](https://haszno.com/hu/allasok/kulso/755445) – UNIQA Biztosító – Budapest · **76** · 🆕
 - [Növénytermesztési ágazatvezető](https://haszno.com/hu/allasok/kulso/769661) – Toltestavai Mezogazdasagi Zrt. – Toltestava · **78** · 🆕
 - [Vezető jegyvizsgáló](https://haszno.com/hu/allasok/kulso/769771) – Mav Szemelyszallitasi Zrt. – Hungary · **75** · 🆕
-- [Közbeszerzési menedzser](https://haszno.com/hu/allasok/kulso/760941) – Varosliget Zrt. – Budapest · **81** · 🆕
-- [Business unit manager](https://haszno.com/hu/allasok/kulso/769794) – Eurofins Food And Feed Testing Gyula Kft. – Gyula · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -697,12 +696,13 @@ Haszno Score: **78**/100
 
 - [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **78**
 
-## EUROAPI (2)
+## EUROAPI (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **80**
-- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **69**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/773645) – Budapest · **80** · 🆕
+- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **82**
+- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **71**
 
 ## Eurofins (1)
 
@@ -714,7 +714,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Business unit manager](https://haszno.com/hu/allasok/kulso/769794) – Gyula · **78** · 🆕
+- [Business unit manager](https://haszno.com/hu/allasok/kulso/769794) – Gyula · **78**
 
 ## EWOR (2)
 
@@ -725,9 +725,9 @@ Haszno Score: **90**/100
 
 ## Eximbank Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **73**
+- [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **71**
 
 ## EY (2)
 
@@ -951,9 +951,9 @@ Haszno Score: **73**/100
 
 ## Hiya (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Product Support Specialist](https://haszno.com/hu/allasok/kulso/173831) – Budapest, HU · remote · **87**
+- [Product Support Specialist](https://haszno.com/hu/allasok/kulso/173831) – Budapest, HU · remote · **84**
 
 ## Hoforras Udulo és Lakasszovetkezet (1)
 
@@ -1405,7 +1405,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **80**
+- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **78**
 - [LEAN Szakértő (Folyamatfejlesztés)](https://haszno.com/hu/allasok/kulso/532492) – Gyál · **86**
 - [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **75**
 
@@ -2203,9 +2203,9 @@ Haszno Score: **73**/100
 
 ## Thyssenkrupp Components Technology Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
+- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **75**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Jászfényszaru · **80**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Jászfényszaru · **80**
 
@@ -2326,7 +2326,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Közbeszerzési menedzser](https://haszno.com/hu/allasok/kulso/760941) – Budapest · **81** · 🆕
+- [Közbeszerzési menedzser](https://haszno.com/hu/allasok/kulso/760941) – Budapest · **81**
 
 ## VAS MEGYEI KORMÁNYHIVATAL (1)
 
@@ -2433,11 +2433,11 @@ Haszno Score: **82**/100
 
 ## Wise (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Senior Operations Solutions Specialist](https://haszno.com/hu/allasok/kulso/577460) – Budapest · **86**
 - [Payment Operations Team Lead (Global Processing)](https://haszno.com/hu/allasok/kulso/577459) – Budapest · **88**
-- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **83**
+- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **78**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **81**
 - [Privacy Operations Specialist](https://haszno.com/hu/allasok/kulso/577450) – Budapest · **84**
 - [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/577449) – Budapest · **82**

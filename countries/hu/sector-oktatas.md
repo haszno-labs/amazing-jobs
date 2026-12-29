@@ -1,13 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-88 open jobs · 62 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+88 open jobs · 62 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
-- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Szent Istvan Gorogkatolikus Gyermekvedelmi Központ – Deg · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -356,7 +355,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Deg · **70** · 🆕
+- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Deg · **70**
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 

@@ -1,15 +1,15 @@
 # Marketing · Hungary – Magyarország
 
-171 open jobs · 110 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+172 open jobs · 111 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [System Architect - Technical Marketing](https://haszno.com/hu/allasok/kulso/773646) – Rolling Wireless – Budapest · remote · **74** · 🆕
 - [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 - [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Hanza Team Kft. – Debrecen · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -251,7 +251,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Debrecen · **78** · 🆕
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Debrecen · **78**
 
 ## Hc Linear Kft. (1)
 
@@ -515,10 +515,10 @@ Haszno Score: **78**/100
 
 ## Nemzeti Media és Hirkozlesi Hatosag (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83**
-- [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **81**
+- [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **78**
 
 ## Opella (3)
 
@@ -610,6 +610,12 @@ Haszno Score: **69**/100
 - [Digital Campaign Delivery Specialist](https://haszno.com/hu/allasok/kulso/761047) – Budapest · **78**
 - [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **67**
 - [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **63**
+
+## Rolling Wireless (1)
+
+Haszno Score: **74**/100
+
+- [System Architect - Technical Marketing](https://haszno.com/hu/allasok/kulso/773646) – Budapest · remote · **74** · 🆕
 
 ## Rossmann HU (1)
 

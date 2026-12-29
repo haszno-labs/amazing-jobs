@@ -1,11 +1,12 @@
 # India
 
-316 open jobs · 215 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+319 open jobs · 216 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Globex Digital – Hyderabad, Telangana, India · **69** · 🆕
 - [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – Customertimes – India · **80** · 🆕
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – Syneos Health India Private Limited – India · **88** · 🆕
 - [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – phData – India · **70** · 🆕
@@ -25,10 +26,6 @@
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – BrowserStack – India · **73** · 🆕
 - [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – Red Hat – India · **73** · 🆕
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – EXL – India · **77** · 🆕
-- [Lead Backend Engineer - Platform Data](https://haszno.com/hu/allasok/kulso/757699) – HighLevel – India · **73** · 🆕
-- [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – Datavail – India · **73** · 🆕
-- [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – Mondelēz International – India · **77** · 🆕
-- [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – EXL – Bengaluru, Karnataka, India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -260,9 +257,9 @@ Haszno Score: **78**/100
 
 ## Codal (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **67**
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **72**
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
@@ -361,7 +358,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – India · **73** · 🆕
+- [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – India · **73**
 - [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **68**
 
 ## dell (1)
@@ -443,14 +440,16 @@ Haszno Score: **80**/100
 
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **80**
 
-## EXL (15)
+## EXL (17)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [CAT Modeler](https://haszno.com/hu/allasok/kulso/773654) – Gurugram, Haryana, India · **73**
+- [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **76**
 - [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **72**
 - [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **69**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **77** · 🆕
-- [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73** · 🆕
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73**
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78**
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76**
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **76**
@@ -567,6 +566,12 @@ Haszno Score: **70**/100
 
 - [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **70**
 
+## Globex Digital (1)
+
+Haszno Score: **69**/100
+
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **69** · 🆕
+
 ## Gold Standard (1)
 
 Haszno Score: **65**/100
@@ -595,7 +600,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Lead Backend Engineer - Platform Data](https://haszno.com/hu/allasok/kulso/757699) – India · **73** · 🆕
+- [Lead Backend Engineer - Platform Data](https://haszno.com/hu/allasok/kulso/757699) – India · **73**
 - [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **68**
 - [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **68**
 - [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **66**
@@ -811,7 +816,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **77** · 🆕
+- [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **77**
 - [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **72**
 
 ## MoneyGram (1)

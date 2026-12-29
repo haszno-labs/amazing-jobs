@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 9 companies · Haszno Score 72/100
+19 open jobs · 9 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,6 +64,6 @@ Haszno Score: **70**/100
 
 ## Xe.com (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **74**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **69**

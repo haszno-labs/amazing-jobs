@@ -1,12 +1,11 @@
 # Country not given – Ország nincs megadva
 
-1,629 open jobs · 678 companies · Haszno Score 74/100 · 🆕 74 new in 24 h
+1,628 open jobs · 677 companies · Haszno Score 74/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (70)
 
-- [Head of Sales (m/f/d) - Remote, Europe](https://haszno.com/hu/allasok/kulso/771593) – DRIMCO GmbH – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **78** · 🆕
 - [Bilingual Medical Biller](https://haszno.com/hu/allasok/kulso/771597) – Winning Assistants – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/771598) – Revalize – Austria, Germany, Switzerland · **70** · 🆕
 - [Customer Service Representative (LATAM, Remote)](https://haszno.com/hu/allasok/kulso/771610) – ALOHAS – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
@@ -46,7 +45,8 @@
 - [Strategisch Project Inkoper](https://haszno.com/hu/allasok/kulso/763335) – TenneT · **68** · 🆕
 - [Asset Specialist Overhead Lines](https://haszno.com/hu/allasok/kulso/763337) – TenneT · **68** · 🆕
 - [Opzichter / Werkverantwoordelijke - West Noord](https://haszno.com/hu/allasok/kulso/763338) – TenneT · **68** · 🆕
-- … 34 more, marked 🆕 in the company list (all parts)
+- [Technical Specialist Offshore Cable Monitoring DTS/DAS](https://haszno.com/hu/allasok/kulso/763339) – TenneT · **70** · 🆕
+- … 30 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -737,9 +737,9 @@ Haszno Score: **90**/100
 - [Product Designer \| Logos](https://haszno.com/hu/allasok/kulso/604708) – Remote, Europe; Remote, Ukraine · **89**
 - [Motion Designer \| Embody](https://haszno.com/hu/allasok/kulso/604707) – Remote, Europe; Remote, Ukraine · **91**
 - [Middle UI/UX Designer (iOS/Android) \| Traffic7](https://haszno.com/hu/allasok/kulso/604706) – Remote, Global; Remote, Ukraine · **96**
-- [Middle Project Manager \| Traffic7](https://haszno.com/hu/allasok/kulso/604705) – Remote, Global; Remote, Ukraine · **96**
+- [Middle Project Manager \| Traffic7](https://haszno.com/hu/allasok/kulso/604705) – Remote, Global; Remote, Ukraine · **93**
 - [Middle Creative Marketing Manager \| Brainer](https://haszno.com/hu/allasok/kulso/604704) – Remote, Global; Remote, Ukraine · **91**
-- [Middle Creative Designer \| Traffic7](https://haszno.com/hu/allasok/kulso/604703) – Remote, Global; Remote, Ukraine · **96**
+- [Middle Creative Designer \| Traffic7](https://haszno.com/hu/allasok/kulso/604703) – Remote, Global; Remote, Ukraine · **93**
 - [Media Buyer (FB) \| Partner Company](https://haszno.com/hu/allasok/kulso/604702) – Remote, Europe; Remote, Ukraine · **78**
 - [Investment Analyst \| Rebels](https://haszno.com/hu/allasok/kulso/604701) – Remote, Europe; Remote, Ukraine · **81**
 - [Human Resources Director \| Head Office](https://haszno.com/hu/allasok/kulso/604700) – Remote, Global · **81**
@@ -841,9 +841,9 @@ Haszno Score: **81**/100
 
 ## Canonical (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/619578) – Belize City, Belize · **73**
+- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/619578) – Belize City, Belize · **68**
 - [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/510875) – Home based - Worldwide · remote · **96**
 - [Senior Site Reliability Engineer - Public Cloud](https://haszno.com/hu/allasok/kulso/415612) – Home Based - Americas; Home based - EMEA · remote · **89**
 
@@ -1230,9 +1230,9 @@ Haszno Score: **76**/100
 
 ## CTG Consulting GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Ingenieure (all genders) Architektur / Bauingenieurwesen / Wirtschaftsingenieurwesen](https://haszno.com/hu/allasok/kulso/609311) – Bremervörde · **72**
+- [Ingenieure (all genders) Architektur / Bauingenieurwesen / Wirtschaftsingenieurwesen](https://haszno.com/hu/allasok/kulso/609311) – Bremervörde · **70**
 
 ## Cube Care (5)
 
@@ -1507,12 +1507,6 @@ Haszno Score: **79**/100
 
 - [Management Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/738167) – Hagen · **79**
 
-## DRIMCO GmbH (1)
-
-Haszno Score: **78**/100
-
-- [Head of Sales (m/f/d) - Remote, Europe](https://haszno.com/hu/allasok/kulso/771593) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **78** · 🆕
-
 ## Easyship (5)
 
 Haszno Score: **87**/100
@@ -1538,9 +1532,9 @@ Haszno Score: **75**/100
 
 ## Eggersmann - Gruppe (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [SPS-Programmierer für Service und OT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/609307) – Bad Oeynhausen · **71**
+- [SPS-Programmierer für Service und OT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/609307) – Bad Oeynhausen · **69**
 
 ## Elastic (2)
 
@@ -2626,7 +2620,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Content Creator &amp; Live-Shopping Host (m/w/d)](https://haszno.com/hu/allasok/kulso/757480) – Tegernheim · **79** · 🆕
+- [Content Creator &amp; Live-Shopping Host (m/w/d)](https://haszno.com/hu/allasok/kulso/757480) – Tegernheim · **79**
 
 ## LOGISTEED Slovakia s. r. o. (1)
 
@@ -2744,13 +2738,13 @@ Haszno Score: **65**/100
 
 ## MetaMask (5)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Visual and Motion Designer](https://haszno.com/hu/allasok/kulso/604688) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **89**
-- [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/604687) – United States - Remote, EMEA - Remote · **84**
-- [Senior Systems Administrator](https://haszno.com/hu/allasok/kulso/604686) – UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote · **81**
-- [Product Designer, Money](https://haszno.com/hu/allasok/kulso/604685) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **88**
-- [Engineering Manager, Rewards](https://haszno.com/hu/allasok/kulso/604684) – EMEA - Remote, UNITED STATES - Remote · **88**
+- [Visual and Motion Designer](https://haszno.com/hu/allasok/kulso/604688) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **91**
+- [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/604687) – United States - Remote, EMEA - Remote · **86**
+- [Senior Systems Administrator](https://haszno.com/hu/allasok/kulso/604686) – UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote · **83**
+- [Product Designer, Money](https://haszno.com/hu/allasok/kulso/604685) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **90**
+- [Engineering Manager, Rewards](https://haszno.com/hu/allasok/kulso/604684) – EMEA - Remote, UNITED STATES - Remote · **90**
 
 ## Metrea (3)
 
@@ -3028,9 +3022,9 @@ Haszno Score: **73**/100
 
 ## Nerlich &amp; Lesser KG (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Ausbildung Kaufleute für Digitalisierungsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/609306) – Deggendorf · **62**
+- [Ausbildung Kaufleute für Digitalisierungsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/609306) – Deggendorf · **60**
 
 ## NetBird (1)
 
@@ -3275,11 +3269,11 @@ Haszno Score: **71**/100
 
 ## Oyster (3)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/518879) – EMEA · remote · **82**
+- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/518879) – EMEA · remote · **77**
 - [Payroll Specialist (France)](https://haszno.com/hu/allasok/kulso/518878) – EMEA · remote · **91**
-- [Lead Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/518877) – Global · remote · **74**
+- [Lead Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/518877) – Global · remote · **69**
 
 ## PACT Belize (3)
 
@@ -4708,13 +4702,13 @@ Haszno Score: **72**/100
 
 ## Ultratendency (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Resident Solutions Architect – Databricks (m/f/d)](https://haszno.com/hu/allasok/kulso/689015) – Magdeburg, Saxony-Anhalt · **76**
 - [Senior Solutions Consultant – Databricks (m/f/d)](https://haszno.com/hu/allasok/kulso/689012) – Magdeburg, Saxony-Anhalt · **76**
 - [Agentic Databricks Engineer – Data Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/657216) – Magdeburg, Saxony-Anhalt · **76**
-- [Databricks Resident Solutions Architect (m/f/\*)](https://haszno.com/hu/allasok/kulso/609319) – Magdeburg, Saxony-Anhalt · **75**
-- [Senior Databricks Consulting Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/609318) – Magdeburg, Saxony-Anhalt · **75**
+- [Databricks Resident Solutions Architect (m/f/\*)](https://haszno.com/hu/allasok/kulso/609319) – Magdeburg, Saxony-Anhalt · **73**
+- [Senior Databricks Consulting Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/609318) – Magdeburg, Saxony-Anhalt · **73**
 - [Business Development &amp; Alliances Lead – Databricks, EMEA (m/w/\*)](https://haszno.com/hu/allasok/kulso/551314) – Magdeburg, Saxony-Anhalt · **73**
 - [Data Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/551313) – Magdeburg, Saxony-Anhalt · **75**
 - [Senior Technical Project Manager – Databricks Client Projects (m/f/d)](https://haszno.com/hu/allasok/kulso/551312) – Magdeburg, Saxony-Anhalt · **73**
@@ -5000,8 +4994,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [TMF Operations Associate I - Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/757710) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
-- [Senior Associate I, TMF Operations (LATAM)](https://haszno.com/hu/allasok/kulso/757707) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
+- [TMF Operations Associate I - Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/757710) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77**
+- [Senior Associate I, TMF Operations (LATAM)](https://haszno.com/hu/allasok/kulso/757707) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77**
 - [Senior Clinician, Clinical Assessment Technologies (UK/Europe)](https://haszno.com/hu/allasok/kulso/675710) – Bulgaria, Croatia, Poland, Romania, Serbia, Spain, United Kingdom · **77**
 - [Senior Project Manager - Cardiovascular/Obesity](https://haszno.com/hu/allasok/kulso/626909) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domin · **72**
 - [Associate Director, Digital Marketing US/UK](https://haszno.com/hu/allasok/kulso/551679) – United Kingdom, United States · **70**

@@ -124,11 +124,11 @@ Haszno Score: **72**/100
 
 ## Betsson (3)
 
-Haszno Score: **94**/100
+Haszno Score: **89**/100
 
-- [Sportsbook - AI Tech Lead](https://haszno.com/hu/allasok/kulso/757876) – Budapest · **96**
-- [Data Engineer - Real-Time](https://haszno.com/hu/allasok/kulso/263994) – Budapest · **93**
-- [Backend QA Engineer](https://haszno.com/hu/allasok/kulso/253249) – Budapest · **93**
+- [Sportsbook - AI Tech Lead](https://haszno.com/hu/allasok/kulso/757876) – Budapest · **91**
+- [Data Engineer - Real-Time](https://haszno.com/hu/allasok/kulso/263994) – Budapest · **88**
+- [Backend QA Engineer](https://haszno.com/hu/allasok/kulso/253249) – Budapest · **88**
 
 ## Bkk Zrt. (3)
 
@@ -308,9 +308,9 @@ Haszno Score: **78**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [SAP MM/Manufacturing (French) - Hungary](https://haszno.com/hu/allasok/kulso/661740) – Budapest · remote · **76**
+- [SAP MM/Manufacturing (French) - Hungary](https://haszno.com/hu/allasok/kulso/661740) – Budapest · remote · **71**
 
 ## DATAPAO (1)
 
@@ -461,10 +461,10 @@ Haszno Score: **78**/100
 
 ## EUROAPI (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **71**
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **76**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **73**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **78**
 
 ## Eurofins (1)
 
@@ -1512,8 +1512,8 @@ Haszno Score: **84**/100
 
 ## Zocks (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **72**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **74**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **75**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **70**

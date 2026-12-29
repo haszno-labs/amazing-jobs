@@ -1690,9 +1690,9 @@ Haszno Score: **70**/100
 
 ## Maxwell Biosystems AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **65**
+- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **63**
 
 ## Mbh Bank Nyrt. (4)
 
@@ -1725,9 +1725,9 @@ Haszno Score: **71**/100
 
 ## Menton Jobs Kft. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **80**
+- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **78**
 - [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **73**
 - [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **75**
 - [Üzletági értékesítő](https://haszno.com/hu/allasok/kulso/178464) – Hungary · **66**
@@ -2196,7 +2196,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Orvos- és patikalátogató / Területi képviselő](https://haszno.com/hu/allasok/kulso/769787) – Hungary · **70** · 🆕
+- [Orvos- és patikalátogató / Területi képviselő](https://haszno.com/hu/allasok/kulso/769787) – Hungary · **70**
 
 ## Prohuman Zrt. (7)
 
@@ -2701,10 +2701,10 @@ Haszno Score: **74**/100
 
 ## Thyssenkrupp Components Technology Hungary Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/760826) – Hungary · **77** · 🆕
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
+- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **75**
 - [General Accountant (GL, ICO, AR, AP)](https://haszno.com/hu/allasok/kulso/601405) – Hungary · **70**
 
 ## Tipographic Kft. (1)

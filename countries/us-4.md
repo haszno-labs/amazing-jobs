@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Stuart D. Nielsen (1)
-
-Haszno Score: **68**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705577) – New England, ND · **68**
 
 ## Stuckey Planting Partnership (1)
 
@@ -1907,8 +1901,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Senior Cyber Threat Analyst-Incident Response Forensics](https://haszno.com/hu/allasok/kulso/757709) – United States · **77** · 🆕
-- [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://haszno.com/hu/allasok/kulso/757702) – United States · **77** · 🆕
+- [Senior Cyber Threat Analyst-Incident Response Forensics](https://haszno.com/hu/allasok/kulso/757709) – United States · **77**
+- [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://haszno.com/hu/allasok/kulso/757702) – United States · **77**
 - [HomeGoods Buyer Opportunities](https://haszno.com/hu/allasok/kulso/684567) – United States · **77**
 - [VP Corporate Tax](https://haszno.com/hu/allasok/kulso/675730) – United States · **77**
 - [Background Screening Compliance Investigator](https://haszno.com/hu/allasok/kulso/525683) – United States · **70**

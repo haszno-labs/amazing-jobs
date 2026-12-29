@@ -290,9 +290,9 @@ Haszno Score: **65**/100
 
 ## Drv Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Marcali · **78**
+- [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Marcali · **75**
 
 ## Duna Aszfalt Zrt. (2)
 

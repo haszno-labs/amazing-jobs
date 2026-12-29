@@ -1,13 +1,14 @@
 # Greece – Görögország
 
-21 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Lifted (an Upwork Company) – Greece · **80** · 🆕
-- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Capture One – Athens, Attiki, Greece · **71** · 🆕
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 
 ## 3Y Health (1)
 
@@ -33,11 +34,12 @@ Haszno Score: **73**/100
 
 - [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **73**
 
-## Capture One (1)
+## Capture One (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **71** · 🆕
+- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74** · 🆕
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **74** · 🆕
 
 ## Deloitte (2)
 
@@ -88,9 +90,9 @@ Haszno Score: **70**/100
 
 ## Netcompany (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **76**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 
 ## SGS (1)

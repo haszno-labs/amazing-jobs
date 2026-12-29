@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-83 open jobs · 55 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+84 open jobs · 55 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -228,10 +228,11 @@ Haszno Score: **70**/100
 
 - [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **70**
 
-## OKX (2)
+## OKX (3)
 
 Haszno Score: **70**/100
 
+- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
 - [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **73**
 - [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **66**
 

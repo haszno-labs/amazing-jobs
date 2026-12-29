@@ -1199,7 +1199,7 @@ Haszno Score: **67**/100
 Haszno Score: **87**/100
 
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Budapest HQ · remote · **87**
-- [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Biatorbagy FC · **85**
+- [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Biatorbagy FC · **82**
 - [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **92**
 - [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/577413) – Budapest FC · **84**
 - [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/577411) – Budapest FC · **88**

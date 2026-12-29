@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2277,34 +2277,34 @@ Haszno Score: **75**/100
 
 - [IS Area Director - Technology Partner API Enablement Workplace Solutions](https://haszno.com/hu/allasok/kulso/757749) – Puerto Rico, United States · **75**
 - [Sr QA Automation Enablement Engineer](https://haszno.com/hu/allasok/kulso/757746) – United States · **75**
-- [Finance Director &amp; Actuary](https://haszno.com/hu/allasok/kulso/757744) – United States · **75** · 🆕
-- [Director, Delivery Enablement Platforms – Workplace Solutions](https://haszno.com/hu/allasok/kulso/757743) – Puerto Rico, United States · **75** · 🆕
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/757742) – Puerto Rico, United States · **75** · 🆕
-- [Segment Competitive Intelligence Analyst](https://haszno.com/hu/allasok/kulso/757741) – United States · **75** · 🆕
-- [Business Systems Analyst/Consultant - Salesforce and Call Center Technology](https://haszno.com/hu/allasok/kulso/757740) – United States · **75** · 🆕
-- [Manager FDS Development](https://haszno.com/hu/allasok/kulso/757739) – United States · **75** · 🆕
-- [Director - Solution Train Engineer](https://haszno.com/hu/allasok/kulso/757738) – United States · **75** · 🆕
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/757737) – United States · **75** · 🆕
-- [Bus Intelligence Architect](https://haszno.com/hu/allasok/kulso/757736) – United States · **75** · 🆕
-- [Staff / Sr. Internal Auditor](https://haszno.com/hu/allasok/kulso/757734) – United States · **75** · 🆕
-- [Integration Platform Engineer (MuleSoft/AWS/Java) – Remote](https://haszno.com/hu/allasok/kulso/757733) – United States · **75** · 🆕
-- [Engineer II/III (Full Stack)](https://haszno.com/hu/allasok/kulso/757732) – United States · **75** · 🆕
-- [AWS Platform Engineer – CDK &amp; Developer Tooling](https://haszno.com/hu/allasok/kulso/757731) – United States · **75** · 🆕
-- [Leadership &amp; Professional Development Consultant](https://haszno.com/hu/allasok/kulso/757730) – Puerto Rico, United States · **75** · 🆕
-- [Sr Investment Analyst - Project Finance &amp; Infrastructure](https://haszno.com/hu/allasok/kulso/757729) – United States · **75** · 🆕
-- [Lead Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/757728) – Puerto Rico, United States · **75** · 🆕
-- [Derivatives Portfolio Manager](https://haszno.com/hu/allasok/kulso/757727) – United States · **75** · 🆕
-- [Full Stack Engineer (III)](https://haszno.com/hu/allasok/kulso/757725) – United States · **75** · 🆕
-- [Architect III](https://haszno.com/hu/allasok/kulso/757724) – United States · **75** · 🆕
-- [MongoDB Engineer II and Java experience](https://haszno.com/hu/allasok/kulso/757723) – United States · **75** · 🆕
-- [Lead Business Intelligence Developer - Data Pipelines](https://haszno.com/hu/allasok/kulso/757722) – United States · **75** · 🆕
-- [Manager, Marketing Portfolio &amp; Project Management](https://haszno.com/hu/allasok/kulso/757720) – United States · **75** · 🆕
-- [Business Architect III](https://haszno.com/hu/allasok/kulso/757718) – Puerto Rico, United States · **75** · 🆕
-- [Inbound Insurance Sales Consultant](https://haszno.com/hu/allasok/kulso/757717) – United States · **75** · 🆕
-- [Retail Solutions Internal Wholesaler](https://haszno.com/hu/allasok/kulso/757716) – United States · **75** · 🆕
-- [Meeting &amp; Event Manager](https://haszno.com/hu/allasok/kulso/757715) – Puerto Rico, United States · **75** · 🆕
-- [Full Stack Engineer (Java, React)](https://haszno.com/hu/allasok/kulso/757713) – Puerto Rico, United States · **75** · 🆕
-- [Advisor Network Sales Recruiter](https://haszno.com/hu/allasok/kulso/757712) – Puerto Rico, United States · **75** · 🆕
+- [Finance Director &amp; Actuary](https://haszno.com/hu/allasok/kulso/757744) – United States · **75**
+- [Director, Delivery Enablement Platforms – Workplace Solutions](https://haszno.com/hu/allasok/kulso/757743) – Puerto Rico, United States · **75**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/757742) – Puerto Rico, United States · **75**
+- [Segment Competitive Intelligence Analyst](https://haszno.com/hu/allasok/kulso/757741) – United States · **75**
+- [Business Systems Analyst/Consultant - Salesforce and Call Center Technology](https://haszno.com/hu/allasok/kulso/757740) – United States · **75**
+- [Manager FDS Development](https://haszno.com/hu/allasok/kulso/757739) – United States · **75**
+- [Director - Solution Train Engineer](https://haszno.com/hu/allasok/kulso/757738) – United States · **75**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/757737) – United States · **75**
+- [Bus Intelligence Architect](https://haszno.com/hu/allasok/kulso/757736) – United States · **75**
+- [Staff / Sr. Internal Auditor](https://haszno.com/hu/allasok/kulso/757734) – United States · **75**
+- [Integration Platform Engineer (MuleSoft/AWS/Java) – Remote](https://haszno.com/hu/allasok/kulso/757733) – United States · **75**
+- [Engineer II/III (Full Stack)](https://haszno.com/hu/allasok/kulso/757732) – United States · **75**
+- [AWS Platform Engineer – CDK &amp; Developer Tooling](https://haszno.com/hu/allasok/kulso/757731) – United States · **75**
+- [Leadership &amp; Professional Development Consultant](https://haszno.com/hu/allasok/kulso/757730) – Puerto Rico, United States · **75**
+- [Sr Investment Analyst - Project Finance &amp; Infrastructure](https://haszno.com/hu/allasok/kulso/757729) – United States · **75**
+- [Lead Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/757728) – Puerto Rico, United States · **75**
+- [Derivatives Portfolio Manager](https://haszno.com/hu/allasok/kulso/757727) – United States · **75**
+- [Full Stack Engineer (III)](https://haszno.com/hu/allasok/kulso/757725) – United States · **75**
+- [Architect III](https://haszno.com/hu/allasok/kulso/757724) – United States · **75**
+- [MongoDB Engineer II and Java experience](https://haszno.com/hu/allasok/kulso/757723) – United States · **75**
+- [Lead Business Intelligence Developer - Data Pipelines](https://haszno.com/hu/allasok/kulso/757722) – United States · **75**
+- [Manager, Marketing Portfolio &amp; Project Management](https://haszno.com/hu/allasok/kulso/757720) – United States · **75**
+- [Business Architect III](https://haszno.com/hu/allasok/kulso/757718) – Puerto Rico, United States · **75**
+- [Inbound Insurance Sales Consultant](https://haszno.com/hu/allasok/kulso/757717) – United States · **75**
+- [Retail Solutions Internal Wholesaler](https://haszno.com/hu/allasok/kulso/757716) – United States · **75**
+- [Meeting &amp; Event Manager](https://haszno.com/hu/allasok/kulso/757715) – Puerto Rico, United States · **75**
+- [Full Stack Engineer (Java, React)](https://haszno.com/hu/allasok/kulso/757713) – Puerto Rico, United States · **75**
+- [Advisor Network Sales Recruiter](https://haszno.com/hu/allasok/kulso/757712) – Puerto Rico, United States · **75**
 
 ## MW Maxwell Honey, LLC (1)
 
@@ -3527,9 +3527,9 @@ Haszno Score: **74**/100
 
 ## Nuitée (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [VP, Agentic AI](https://haszno.com/hu/allasok/kulso/604695) – Europe / US (remote) · **84**
+- [VP, Agentic AI](https://haszno.com/hu/allasok/kulso/604695) – Europe / US (remote) · **79**
 
 ## Nursery Trail (1)
 
@@ -12193,3 +12193,9 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/702136) – St. Louis, MO · **76**
+
+## Stuart D. Nielsen (1)
+
+Haszno Score: **68**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705577) – New England, ND · **68**

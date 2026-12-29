@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-178 open jobs · 104 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+178 open jobs · 104 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **70** · 🆕
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
@@ -23,10 +23,6 @@
 - [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 - [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Palmetto Clean Technology – Philippines · remote · **71** · 🆕
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Kinsta – Philippines · remote · **80** · 🆕
-- [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
-- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Unilever – Philippines · **77** · 🆕
-- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Unilever – Philippines · **77** · 🆕
-- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Unilever – Philippines · **77** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -666,9 +662,9 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Philippines · **77** · 🆕
-- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **77** · 🆕
-- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **77** · 🆕
+- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Philippines · **77**
+- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **77**
+- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **77**
 
 ## Vector Outsourcing Solutions Phils. Inc. (4)
 
@@ -676,7 +672,7 @@ Haszno Score: **80**/100
 
 - [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Philippines · **81** · 🆕
 - [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **81** · 🆕
-- [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81** · 🆕
+- [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81**
 - [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**
 
 ## Verified First (1)

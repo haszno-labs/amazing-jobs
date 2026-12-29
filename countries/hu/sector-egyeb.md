@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-184 open jobs · 111 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+185 open jobs · 112 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
@@ -12,7 +12,6 @@
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Everbridge – Hungary · remote · **87** · 🆕
-- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Decathlon – Pécs · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -44,6 +43,12 @@ Haszno Score: **77**/100
 Haszno Score: **85**/100
 
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85**
+
+## Autoliv (1)
+
+Haszno Score: **69**/100
+
+- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Sopronkövesd · **69**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -195,7 +200,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77** · 🆕
+- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 

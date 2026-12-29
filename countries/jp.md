@@ -1,11 +1,12 @@
 # Japan – Japán
 
-49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+50 open jobs · 30 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Celebal Technologies – Tokyo, Japan · **77** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Binance – Japan · remote · **80** · 🆕
@@ -13,7 +14,6 @@
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Keywords Studios Plc – Japan · **85** · 🆕
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Keywords Studios Plc – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Keywords Studios Plc – Japan · **85** · 🆕
-- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -60,6 +60,12 @@ Haszno Score: **76**/100
 
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
 
+## Celebal Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **77** · 🆕
+
 ## Chaos (1)
 
 Haszno Score: **70**/100
@@ -76,7 +82,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **76** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **76**
 
 ## Cresta (1)
 

@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-143 open jobs · 93 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+144 open jobs · 94 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **74** · 🆕
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
@@ -116,6 +117,12 @@ Haszno Score: **86**/100
 Haszno Score: **77**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/767453) – Mexico · **77** · 🆕
+
+## CommandLink (1)
+
+Haszno Score: **74**/100
+
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **74** · 🆕
 
 ## Consultec-TI (2)
 

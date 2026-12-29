@@ -1113,10 +1113,10 @@ Haszno Score: **81**/100
 
 ## Wise (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [WiseWomenCode - Budapest](https://haszno.com/hu/allasok/kulso/577463) – Budapest · **81**
-- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **79**
+- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **74**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

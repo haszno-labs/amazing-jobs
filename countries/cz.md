@@ -457,9 +457,9 @@ Haszno Score: **75**/100
 
 ## Adastra, s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Python/DevSecOps Engineer - od backendu až po CI/CD a security](https://haszno.com/hu/allasok/kulso/544389) – Praha · **69**
+- [Python/DevSecOps Engineer - od backendu až po CI/CD a security](https://haszno.com/hu/allasok/kulso/544389) – Praha · **65**
 
 ## Addict Agency (1)
 
@@ -1616,10 +1616,10 @@ Haszno Score: **67**/100
 
 ## Apify (7)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Backend Engineer, Actors](https://haszno.com/hu/allasok/kulso/545507) – Praha · **64**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/545506) – Praha · **67**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/545506) – Praha · **64**
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/544893) – Praha · **62**
 - [Senior Search and Recommendations Engineer, Store](https://haszno.com/hu/allasok/kulso/544884) – Praha · remote · **62**
 - [Senior Marketing Analytics Engineer](https://haszno.com/hu/allasok/kulso/544128) – Praha · **71**

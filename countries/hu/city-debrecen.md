@@ -1,10 +1,10 @@
 # Debrecen · Hungary – Magyarország
 
-111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+111 open jobs · 72 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
@@ -12,7 +12,6 @@
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/760987) – Dp World Logistics Hungary Kft. – Debrecen · **83** · 🆕
 - [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Reformatus Szeretetszolgalat – Debrecen · **75** · 🆕
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Hanza Team Kft. – Debrecen · **78** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -222,9 +221,9 @@ Haszno Score: **73**/100
 
 ## Flowserve Corporation (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
+- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **75**
 
 ## Furge Diak Iskolaszövetkezet (1)
 
@@ -248,7 +247,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Debrecen · **78** · 🆕
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Debrecen · **78**
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 

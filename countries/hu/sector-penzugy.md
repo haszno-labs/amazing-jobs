@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-388 open jobs · 238 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+389 open jobs · 239 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -505,9 +505,9 @@ Haszno Score: **67**/100
 
 ## Flowserve Corporation (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
+- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **75**
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **75**
 
 ## Fmmd Kft. (1)
@@ -925,9 +925,9 @@ Haszno Score: **83**/100
 
 ## Maxwell Biosystems AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **65**
+- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **63**
 
 ## Mbh Bank Nyrt. (8)
 
@@ -1107,6 +1107,12 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **76**
+
+## Opella (1)
+
+Haszno Score: **78**/100
+
+- [Financial Performance Lead Germany ( all genders )](https://haszno.com/hu/allasok/kulso/773638) – Budapest · **78**
 
 ## Optesz Opus Zrt. (1)
 

@@ -2086,11 +2086,11 @@ Haszno Score: **65**/100
 
 ## Sky Czech Republic (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/542145) – Praha · **72**
-- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/542144) – Praha · **72**
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/542143) – Praha · **72**
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/542145) – Praha · **69**
+- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/542144) – Praha · **69**
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/542143) – Praha · **69**
 
 ## Sky Group Slovakia, s.r.o. (2)
 
@@ -3929,10 +3929,10 @@ Haszno Score: **64**/100
 
 ## Systemart s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [🚀 Lead Generation Specialist \| Full remote](https://haszno.com/hu/allasok/kulso/545509) – Praha · **73**
-- [🚀 Seniorní akviziční obchodník \| Full remote \| Provize bez stropu](https://haszno.com/hu/allasok/kulso/545508) – Praha · **73**
+- [🚀 Lead Generation Specialist \| Full remote](https://haszno.com/hu/allasok/kulso/545509) – Praha · **70**
+- [🚀 Seniorní akviziční obchodník \| Full remote \| Provize bez stropu](https://haszno.com/hu/allasok/kulso/545508) – Praha · **70**
 
 ## T &amp; T - trade Holding EU SE (3)
 

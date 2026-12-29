@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Betsson (1)
 
-Haszno Score: **91**/100
+Haszno Score: **86**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **91**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **86**
 
 ## Bosch (3)
 

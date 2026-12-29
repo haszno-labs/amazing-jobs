@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-694 open jobs · 96 companies · Haszno Score 75/100 · 🆕 36 new in 24 h
+695 open jobs · 96 companies · Haszno Score 75/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -346,10 +346,11 @@ Haszno Score: **78**/100
 - [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **78**
 - [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **78**
 
-## Euroclear (2)
+## Euroclear (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
+- [Lead Expert Software Engineer](https://haszno.com/hu/allasok/kulso/773655) – Cracow, Małopolskie, Poland · remote · **74**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Cracow, Małopolskie, Poland · remote · **78**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Cracow, Małopolskie, Poland · remote · **76**
 

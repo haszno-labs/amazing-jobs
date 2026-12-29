@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,628 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+4,624 open jobs · 1,081 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,7 +79,7 @@ Haszno Score: **87**/100
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/162175) – London · **84**
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/162173) – London · remote · **83**
 - [Senior Legal Operations Manager](https://haszno.com/hu/allasok/kulso/162170) – London · **83**
-- [Engineering Lead](https://haszno.com/hu/allasok/kulso/162168) – London · **79**
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/162168) – London · **74**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/162167) – London · **79**
 
 ## 360 Resourcing Solutions (4)
@@ -2747,15 +2747,14 @@ Haszno Score: **77**/100
 - [Category Manager](https://haszno.com/hu/allasok/kulso/555835) – Lincoln · **74**
 - [Mechanical Maintenance Engineer](https://haszno.com/hu/allasok/kulso/555350) – Doncaster · **80**
 
-## Elevenlabs (5)
+## Elevenlabs (4)
 
-Haszno Score: **84**/100
+Haszno Score: **89**/100
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **90**
 - [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **85**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **93**
-- [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/470064) – UK Only · remote · **67**
 
 ## Elix Sourcing Solutions Limited (7)
 
@@ -6051,9 +6050,9 @@ Haszno Score: **74**/100
 - [School Nurse - Japanese &amp; English Speaking](https://haszno.com/hu/allasok/kulso/555344) – Horsham · **74**
 - [Registered Veterinary Nurse](https://haszno.com/hu/allasok/kulso/554832) – Godalming · **74**
 
-## NVIDIA (7)
+## NVIDIA (6)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Senior Quantum Algorithm Researcher](https://haszno.com/hu/allasok/kulso/747785) – United Kingdom · **77**
 - [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **71**
@@ -6061,7 +6060,6 @@ Haszno Score: **70**/100
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **70**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **70**
 - [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **69**
-- [Senior Forward Deployed Engineer, Post-Training](https://haszno.com/hu/allasok/kulso/470060) – UK Only · remote · **61**
 
 ## Nxtgen Recruitment (14)
 

@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,034 open jobs · 1,573 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
+5,031 open jobs · 1,573 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -183,10 +183,10 @@ Haszno Score: **73**/100
 
 ## NATURTREU (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Creative Advertising Strategist (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/764559) – remote · **74** · 🆕
-- [CRM Manager\*in (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/456416) – remote · **72**
+- [CRM Manager\*in (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/456416) – remote · **69**
 - [Senior PPC Manager (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/264911) – remote · **69**
 
 ## Natuvion (16)
@@ -469,9 +469,9 @@ Haszno Score: **75**/100
 
 ## Novotech (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – remote · **73**
+- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – remote · **71**
 
 ## NRB Group (1)
 
@@ -2284,12 +2284,11 @@ Haszno Score: **72**/100
 
 - [Lešenár – Holandsko - Tarif až 28 -32 €hod.](https://haszno.com/hu/allasok/kulso/581834) – Belgicko, Holandsko · **72**
 
-## ScaleJet (2)
+## ScaleJet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Marketing Manager (Online Products, Europe &amp; US Markets)](https://haszno.com/hu/allasok/kulso/442728) – remote · **73**
-- [Media Buyer/ Account Executive](https://haszno.com/hu/allasok/kulso/228259) – remote · **75**
 
 ## Scalify (1)
 
@@ -4056,13 +4055,12 @@ Haszno Score: **76**/100
 
 - [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
-## Tulip Interfaces (3)
+## Tulip Interfaces (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
 - [Continuous Improvement Project Manager](https://haszno.com/hu/allasok/kulso/595962) – EMEA - Remote · **85**
 - [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **82**
-- [Senior Customer Success Manager, Life Sciences](https://haszno.com/hu/allasok/kulso/2463) – remote · **76**
 
 ## Turing (3)
 
@@ -4858,10 +4856,11 @@ Haszno Score: **73**/100
 
 - [Mantle Squad - Global](https://haszno.com/hu/allasok/kulso/516596) – remote · **73**
 
-## Wintermeyer Ventures (1)
+## Wintermeyer Ventures (2)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80** · 🆕
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **71**
 
 ## WIRE IT (19)
@@ -5310,12 +5309,6 @@ Haszno Score: **79**/100
 
 - [Lead Generation Specialists](https://haszno.com/hu/allasok/kulso/698276) – remote · **80**
 - [Media Buyer (Remote, iFX)](https://haszno.com/hu/allasok/kulso/698275) – remote · **78**
-
-## Zoom (1)
-
-Haszno Score: **60**/100
-
-- [Account Executive, Commercial, KSA](https://haszno.com/hu/allasok/kulso/470066) – EMEA · remote · **60**
 
 ## ZTS TEES VOS,a.s. (1)
 

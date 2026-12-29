@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 362 new in 24 h
+9,470 open jobs · 6,591 companies · Haszno Score 72/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (362)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (326)
 
 - [Regional Vice President (RVP) of Sales - US](https://haszno.com/hu/allasok/kulso/771590) – Quantum Metric – United States · **77** · 🆕
 - [Director, Human Resources Business Partnerships](https://haszno.com/hu/allasok/kulso/771591) – CannonDesign – United States · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Product Manager, Policies and Compliance](https://haszno.com/hu/allasok/kulso/771649) – Traliant – United States · **70** · 🆕
 - [Medical Records &amp; Documentation Assistant (Contractor) (Fully Remote)](https://haszno.com/hu/allasok/kulso/771650) – Aspirion – United States · **70** · 🆕
 - [Director, Health and Nutrition (DACVIM (Nutrition))](https://haszno.com/hu/allasok/kulso/771651) – Ollie Pets – United States · **70** · 🆕
-- … 322 more, marked 🆕 in the company list (all parts)
+- … 286 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2668,11 +2668,11 @@ Haszno Score: **75**/100
 - [Summer 2027 Intern\: Employee Relations &amp; People Partner Intern](https://haszno.com/hu/allasok/kulso/757754) – United States · **75**
 - [Director, People AI Engineering &amp; Innovation](https://haszno.com/hu/allasok/kulso/757750) – United States · **75**
 - [Associate Sales Manager, Commercial Equipment](https://haszno.com/hu/allasok/kulso/757747) – United States · **75**
-- [Business System Manager](https://haszno.com/hu/allasok/kulso/757735) – United States · **75** · 🆕
-- [Virtual Associate Customer Care Representative](https://haszno.com/hu/allasok/kulso/757726) – United States · **75** · 🆕
-- [Performance Marketing &amp; ABM Manager](https://haszno.com/hu/allasok/kulso/757721) – United States · **75** · 🆕
-- [Customer Care Representative](https://haszno.com/hu/allasok/kulso/757719) – United States · **75** · 🆕
-- [Sr. Workforce Analyst](https://haszno.com/hu/allasok/kulso/757714) – United States · **75** · 🆕
+- [Business System Manager](https://haszno.com/hu/allasok/kulso/757735) – United States · **75**
+- [Virtual Associate Customer Care Representative](https://haszno.com/hu/allasok/kulso/757726) – United States · **75**
+- [Performance Marketing &amp; ABM Manager](https://haszno.com/hu/allasok/kulso/757721) – United States · **75**
+- [Customer Care Representative](https://haszno.com/hu/allasok/kulso/757719) – United States · **75**
+- [Sr. Workforce Analyst](https://haszno.com/hu/allasok/kulso/757714) – United States · **75**
 - [Bilingual Customer Care Representative](https://haszno.com/hu/allasok/kulso/707584) – United States · **75**
 
 ## ASSYST (1)

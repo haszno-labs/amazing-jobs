@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-309 open jobs · 188 companies · Haszno Score 71/100 · 🆕 47 new in 24 h
+309 open jobs · 188 companies · Haszno Score 71/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
 
 - [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Stefanini – Brazil · **77** · 🆕
 - [Consultor Senior SAP ABAP/BTP](https://haszno.com/hu/allasok/kulso/771604) – EcomIT – Brazil · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Frontend Software Engineer \| Fraud Services](https://haszno.com/hu/allasok/kulso/770686) – Wellhub – Brazil · remote · **80** · 🆕
 - [Financial Systems Senior Manager (NetSuite)](https://haszno.com/hu/allasok/kulso/770687) – Wellhub – Brazil · remote · **82** · 🆕
 - [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Sezzle – Brazil · **75** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -1275,7 +1275,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Strategic Finance Manager (LATAM)](https://haszno.com/hu/allasok/kulso/757708) – Brazil · **77** · 🆕
+- [Strategic Finance Manager (LATAM)](https://haszno.com/hu/allasok/kulso/757708) – Brazil · **77**
 
 ## Zallpy Software LTDA (3)
 

@@ -1,12 +1,8 @@
 # Békéscsaba · Hungary – Magyarország
 
-22 open jobs · 15 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **85** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -64,7 +60,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **85**/100
 
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85** · 🆕
+- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84**
 
 ## Mlr Studio Tervezo és Lebonyolito Kft. (2)
