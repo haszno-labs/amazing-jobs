@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-611 open jobs · 379 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+613 open jobs · 380 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
 - [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – foodora – Budapest · **78** · 🆕
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Randstad Hungary – Budapest · **80** · 🆕
@@ -13,7 +14,7 @@
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Processhunt Kft. – Pest · **86** · 🆕
 - [univerzális tanácsadó - Nagykanizsa](https://haszno.com/hu/allasok/kulso/781731) – K H Bank Zrt. – Nagykanizsa · **78** · 🆕
 - [Telepi koordinátor](https://haszno.com/hu/allasok/kulso/781723) – Bovinia Kft. – Takacsi · **78** · 🆕
-- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Diageo – Budapest · **76** · 🆕
+- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Diageo – Budapest · **78** · 🆕
 - [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Cib Bank Zrt. – Hungary · **70** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/773645) – EUROAPI – Budapest · **80** · 🆕
 - [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Rheinmetall – Zalaegerszeg · **70** · 🆕
@@ -586,12 +587,12 @@ Haszno Score: **81**/100
 
 ## Diageo (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **76** · 🆕
-- [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **78**
-- [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **74**
-- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **69**
+- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **78** · 🆕
+- [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **80**
+- [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **76**
+- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **71**
 
 ## Dome Facility Services Kft. (2)
 
@@ -948,11 +949,11 @@ Haszno Score: **76**/100
 
 ## Hiflylabs (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Lead Consultant - Data &amp; AI](https://haszno.com/hu/allasok/kulso/569878) – Budapest · **84**
 - [Data Pipeline Migration Team Lead](https://haszno.com/hu/allasok/kulso/569877) – Budapest · **86**
-- [Internal Reporting &amp; AI Operations Coordinator](https://haszno.com/hu/allasok/kulso/569873) – Budapest · **83**
+- [Internal Reporting &amp; AI Operations Coordinator](https://haszno.com/hu/allasok/kulso/569873) – Budapest · **78**
 - [Junior Data Pipeline Analyst - Snowflake Migration](https://haszno.com/hu/allasok/kulso/569871) – Budapest · **82**
 
 ## Hilti Hungaria Kft. (1)
@@ -1097,6 +1098,12 @@ Haszno Score: **76**/100
 Haszno Score: **85**/100
 
 - [Senior Operations Project Manager](https://haszno.com/hu/allasok/kulso/686425) – Tiszaújváros · **85**
+
+## Janus Henderson Investors (1)
+
+Haszno Score: **84**/100
+
+- [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Budapest · **84** · 🆕
 
 ## Jobcapital Kft. (1)
 
@@ -1505,11 +1512,11 @@ Haszno Score: **83**/100
 
 ## MOL Group (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – Budapest Metropolitan Area · **84**
 - [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – Tiszaújváros · **84**
-- [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **82**
+- [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **77**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **73**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **77**
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **77**
@@ -1927,10 +1934,11 @@ Haszno Score: **68**/100
 
 - [Head of Foundation Services](https://haszno.com/hu/allasok/kulso/672365) – Budapest · **68**
 
-## Roche (2)
+## Roche (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Employee Lifecycle Management Specialist - German speaking ( Maternity cover)](https://haszno.com/hu/allasok/kulso/783417) – Budapest · **84**
 - [Product Owner (Martech &amp; AI)](https://haszno.com/hu/allasok/kulso/743663) – Budapest · **78**
 - [Global SHE Audit Manager](https://haszno.com/hu/allasok/kulso/710003) – Budapest · **80**
 

@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,019 open jobs · 553 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
@@ -22,7 +22,6 @@
 - [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – BT Mic – București · **78** · 🆕
 - [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Masabi – Romania · remote · **78** · 🆕
 - [Jurnalist de Economic - Media Relations Specialist](https://haszno.com/hu/allasok/kulso/772340) – CONFIDENT GROUP COMMUNICATION &amp; COMMERCE SRL – București · **77** · 🆕
-- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Codekeeper – Romania · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -902,7 +901,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **77** · 🆕
+- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **77**
 
 ## Cognizant (4)
 
@@ -1244,12 +1243,6 @@ Haszno Score: **62**/100
 Haszno Score: **74**/100
 
 - [Instructor de dans Sportiv &amp; Dans latino sau Dans Popular](https://haszno.com/hu/allasok/kulso/621562) – București · **74**
-
-## DISTRIBUŢIE ENERGIE ELECTRICĂ ROMANIA S.A. (1)
-
-Haszno Score: **69**/100
-
-- [Auditor Intern](https://haszno.com/hu/allasok/kulso/633343) – Cluj-Napoca · **69**
 
 ## DJILI-SOY (1)
 

@@ -170,9 +170,9 @@ Haszno Score: **80**/100
 
 ## Asana (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Vancouver, British Columbia, Canada · remote · **80**
+- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Vancouver, British Columbia, Canada · remote · **82**
 
 ## AutoFi (1)
 

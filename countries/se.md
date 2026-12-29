@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,410 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,410)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,401)
 
 - [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
 - [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – OnePartnerGroup GGVV AB – Värnamo · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Gymmedarbetare (50%) till Fitness24Seven Kalmar](https://haszno.com/hu/allasok/kulso/781822) – Fitness 24Seven AB – Kalmar · **84** · 🆕
 - [Expert industriell cybersäkerhet CRA och IEC 62443 (Örebro)](https://haszno.com/hu/allasok/kulso/781823) – Soros Consulting AB – Örebro · **84** · 🆕
 - [Vårdenhetschef vuxenpsykiatriska mottagningen Strömstad](https://haszno.com/hu/allasok/kulso/781824) – VÄSTRA GÖTALANDSREGIONEN – Strömstad · **76** · 🆕
-- … 1,370 more, marked 🆕 in the company list (all parts)
+- … 1,361 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2061,9 +2061,9 @@ Haszno Score: **83**/100
 
 - [AnnSam söker sjuksköterskor omg-vecka 22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783371) – Uppsala · **84** · 🆕
 - [AnnSam söker opssk v.10-22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783370) – Uppsala · **84** · 🆕
-- [AnnSam söker veterinär till Kiruna under 2027](https://haszno.com/hu/allasok/kulso/764527) – Kiruna · **84** · 🆕
-- [AnnSam söker veterinär inom kirurgi till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764526) – Skellefteå · **84** · 🆕
-- [AnnSam söker veterinär med odontologisk kompetens till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764525) – Skellefteå · **84** · 🆕
+- [AnnSam söker veterinär till Kiruna under 2027](https://haszno.com/hu/allasok/kulso/764527) – Kiruna · **84**
+- [AnnSam söker veterinär inom kirurgi till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764526) – Skellefteå · **84**
+- [AnnSam söker veterinär med odontologisk kompetens till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764525) – Skellefteå · **84**
 - [AnnSam söker sjuksköterska till operation Hsv/säbo i Gävle v4-v13](https://haszno.com/hu/allasok/kulso/634460) – Gävle · **84**
 - [AnnSam söker sjuksköterska till Eksjö v5-v13](https://haszno.com/hu/allasok/kulso/584305) – Eksjö · **82**
 - [AnnSam söker sjuksköterska till Nyköping v2-v7](https://haszno.com/hu/allasok/kulso/584227) – Nyköping · **82**
@@ -2770,13 +2770,13 @@ Haszno Score: **69**/100
 
 ## Avarn Security AB (12)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Avarn Security söker väktare till Södertälje](https://haszno.com/hu/allasok/kulso/774258) – Södertälje · **84** · 🆕
 - [Avarn Security söker hundförare till Tillsyn Göteborg](https://haszno.com/hu/allasok/kulso/634530) – Göteborg · **84**
 - [Avarn Security söker serviceinriktade väktare!](https://haszno.com/hu/allasok/kulso/632929) – Borlänge · **84**
-- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624425) – Örnsköldsvik · **84**
-- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624424) – Östersund · **84**
+- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624425) – Örnsköldsvik · **82**
+- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624424) – Östersund · **82**
 - [Avarn Security söker väktare till Skellefteå](https://haszno.com/hu/allasok/kulso/608431) – Skellefteå · **82**
 - [Avarn Security söker väktare till Kiruna](https://haszno.com/hu/allasok/kulso/607074) – Kiruna · **77**
 - [Avarn Security söker EDD-team till objekt i Oskarshamn, Deltid](https://haszno.com/hu/allasok/kulso/606607) – Oskarshamn · **77**
@@ -4230,9 +4230,9 @@ Haszno Score: **78**/100
 
 ## Broshans Barber AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Bli herrfrisör hos Broshans Barber i Uppsala](https://haszno.com/hu/allasok/kulso/624421) – Uppsala · **68**
+- [Bli herrfrisör hos Broshans Barber i Uppsala](https://haszno.com/hu/allasok/kulso/624421) – Uppsala · **66**
 
 ## Brottsförebyggande Rådet (5)
 

@@ -1,15 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 25 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+36 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – Brandtech+ – South Africa · **70** · 🆕
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – Codekeeper – South Africa · **77** · 🆕
-- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – Codekeeper – South Africa · **77** · 🆕
-- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – Codekeeper – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
@@ -52,9 +49,9 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **77**
-- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **77** · 🆕
-- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **77** · 🆕
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **77** · 🆕
+- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **77**
+- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **77**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **77**
 
 ## Exclusively Remote (3)
 

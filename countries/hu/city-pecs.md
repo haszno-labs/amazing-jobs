@@ -1,10 +1,10 @@
 # Pécs · Hungary – Magyarország
 
-57 open jobs · 42 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+57 open jobs · 42 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 - [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Prodiák Iskolaszövetkezet – Pécs · **90** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Szabo Nandor Belane – Pécs · **70** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -236,7 +235,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70**
 
 ## Tettye Forrásház Zrt. (2)
 

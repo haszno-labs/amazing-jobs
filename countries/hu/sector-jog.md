@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 54 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+66 open jobs · 55 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -233,10 +233,10 @@ Haszno Score: **75**/100
 
 ## MOL Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Group Compliance gyakornok](https://haszno.com/hu/allasok/kulso/740331) – Budapest · **80**
-- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **84**
+- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **79**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -306,6 +306,12 @@ Haszno Score: **75**/100
 Haszno Score: **90**/100
 
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **90**
+
+## Veolia ￨ Hungary (1)
+
+Haszno Score: **75**/100
+
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/783416) – Budaörs · **75**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

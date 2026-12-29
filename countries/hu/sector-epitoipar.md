@@ -863,11 +863,11 @@ Haszno Score: **75**/100
 
 ## MOL Group (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **80**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **84**
-- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **84**
+- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **79**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **79**
 
 ## Molnar (1)

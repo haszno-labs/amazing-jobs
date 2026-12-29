@@ -1,18 +1,16 @@
 # China – Kína
 
-97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **77** · 🆕
 - [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 - [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
-- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
-- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
 
 ## ABB (2)
 
@@ -32,7 +30,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77** · 🆕
+- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
 
@@ -233,7 +231,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70** · 🆕
+- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70**
 
 ## Orange Connex (1)
 
@@ -287,9 +285,9 @@ Haszno Score: **86**/100
 
 ## TCL.Online Services Incorporated (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **72**
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **67**
 
 ## TransPerfect (1)
 

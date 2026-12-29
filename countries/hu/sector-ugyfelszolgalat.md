@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-172 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+173 open jobs · 116 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
 - [Senior Ügyfélkapcsolati Specialista](https://haszno.com/hu/allasok/kulso/781637) – Adecco Kft. – Salgótarján · **78** · 🆕
@@ -419,10 +420,11 @@ Haszno Score: **78**/100
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **75**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
+- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – Budapest · **84** · 🆕
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **77**
 
 ## Mol Nyrt. (1)
@@ -549,9 +551,9 @@ Haszno Score: **73**/100
 
 ## Prezi (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
 
 ## Prodiák Iskolaszövetkezet (1)
 

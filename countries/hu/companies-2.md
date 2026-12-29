@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## MVM (7)
+
+Haszno Score: **79**/100
+
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82** · 🆕
+- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **84**
+- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **84**
+- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
+- [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
+- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
+
 ## Mvm Demasz Aramhalozati Kft. (2)
 
 Haszno Score: **81**/100
@@ -298,11 +310,12 @@ Haszno Score: **87**/100
 - [Product Solutions Specialist](https://haszno.com/hu/allasok/kulso/599246) – Budapest · **88**
 - [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **92**
 
-## Nilfisk (1)
+## Nilfisk (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **73**
+- [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nagykanizsa District · **78** · 🆕
+- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **76**
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
@@ -1259,9 +1272,9 @@ Haszno Score: **78**/100
 
 ## Prezi (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
 
 ## Primark (5)
 
@@ -1852,10 +1865,11 @@ Haszno Score: **73**/100
 
 - [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **73**
 
-## Roche (6)
+## Roche (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Employee Lifecycle Management Specialist - German speaking ( Maternity cover)](https://haszno.com/hu/allasok/kulso/783417) – Budapest · **84**
 - [Digital Campaign Delivery Specialist](https://haszno.com/hu/allasok/kulso/761047) – Budapest · **78**
 - [Product Owner (Martech &amp; AI)](https://haszno.com/hu/allasok/kulso/743663) – Budapest · **78**
 - [Global SHE Audit Manager](https://haszno.com/hu/allasok/kulso/710003) – Budapest · **80**
@@ -2124,7 +2138,7 @@ Haszno Score: **73**/100
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **71**
-- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
+- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **71**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **73**
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76**
 - [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **73**
@@ -3024,7 +3038,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70**
 
 ## Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (1)
 
@@ -4329,6 +4343,12 @@ Haszno Score: **89**/100
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Dorog · **86**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **92**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **69**
+
+## Veolia ￨ Hungary (1)
+
+Haszno Score: **75**/100
+
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/783416) – Budaörs · **75**
 
 ## Veolia Energia Magyarország Zrt. (4)
 

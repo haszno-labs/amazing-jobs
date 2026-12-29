@@ -1,11 +1,12 @@
 # India
 
-342 open jobs · 225 companies · Haszno Score 72/100 · 🆕 39 new in 24 h
+343 open jobs · 226 companies · Haszno Score 72/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
+- [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Foundrings LLP – Bhopal, Madhya Pradesh, India · remote · **73** · 🆕
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Globex Digital – Hyderabad, Telangana, India · **72** · 🆕
 - [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – Xloud Technologies – New Delhi, Delhi, India · **71** · 🆕
 - [Data Analytics and Optimization Specialist](https://haszno.com/hu/allasok/kulso/782945) – Learntastic – India · **73** · 🆕
@@ -43,8 +44,6 @@
 - [Senior Product Designer- Brand Experience](https://haszno.com/hu/allasok/kulso/767352) – Spreetail Inc. – India · **78** · 🆕
 - [Launch Lead, India\: AI oral exams or AI job interviews (monthly pay + bonuses)](https://haszno.com/hu/allasok/kulso/767394) – NOUS AI, Inc. – India · **83** · 🆕
 - [Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)](https://haszno.com/hu/allasok/kulso/767406) – WeboConnect – India · **70** · 🆕
-- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – BairesDev – Ludhiana, Punjab, India · remote · **80** · 🆕
-- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – Vertex Inc. – India · **85** · 🆕
 
 ## 30 Sundays (1)
 
@@ -162,7 +161,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80** · 🆕
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80**
 
 ## Bayard Vacations (1)
 
@@ -563,6 +562,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **75**
+
+## Foundrings LLP (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Bhopal, Madhya Pradesh, India · remote · **73** · 🆕
 
 ## Freightos (1)
 
@@ -1414,7 +1419,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **85**/100
 
-- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **85** · 🆕
+- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **85**
 
 ## Vertis Digital (1)
 

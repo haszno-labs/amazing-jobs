@@ -365,9 +365,9 @@ Haszno Score: **73**/100
 
 ## Diageo (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **75**
+- [Customer Investment Specialist - German speaking](https://haszno.com/hu/allasok/kulso/679762) – Budapest · **77**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (2)
 

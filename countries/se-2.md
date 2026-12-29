@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,410 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1175,9 +1175,9 @@ Haszno Score: **69**/100
 
 ## Föreningen Greepeace - Norden (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [People &amp; Culture Advisor](https://haszno.com/hu/allasok/kulso/624422) – Stockholm · **66**
+- [People &amp; Culture Advisor](https://haszno.com/hu/allasok/kulso/624422) – Stockholm · **64**
 
 ## Föreningen Solåkrabyn (1)
 
@@ -1661,7 +1661,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Yrkeslärare lantbruksmaskiner och växtodling](https://haszno.com/hu/allasok/kulso/764534) – Bollnäs · **77** · 🆕
+- [Yrkeslärare lantbruksmaskiner och växtodling](https://haszno.com/hu/allasok/kulso/764534) – Bollnäs · **77**
 
 ## Friskolan Stellatus Ekonomisk förening (1)
 
@@ -3916,9 +3916,9 @@ Haszno Score: **72**/100
 
 ## Höörs kommun (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Specialpedagog till Ringsjöskolan](https://haszno.com/hu/allasok/kulso/624423) – Höör · **69**
+- [Specialpedagog till Ringsjöskolan](https://haszno.com/hu/allasok/kulso/624423) – Höör · **67**
 - [Stödpedagog till LSS-boende i Höör](https://haszno.com/hu/allasok/kulso/577669) – Höör · **67**
 - [Rektor till förskola i Höör](https://haszno.com/hu/allasok/kulso/541007) – Höör · **67**
 
@@ -4301,7 +4301,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Förbättringsledare](https://haszno.com/hu/allasok/kulso/764537) – Hultsfred · **80** · 🆕
+- [Förbättringsledare](https://haszno.com/hu/allasok/kulso/764537) – Hultsfred · **80**
 - [Sommarvikarier IKEA Industry Hultsfred](https://haszno.com/hu/allasok/kulso/608071) – Hultsfred · **78**
 
 ## IKEA Property AB (1)
@@ -6094,9 +6094,9 @@ Haszno Score: **80**/100
 
 ## Klipperiet Bromma AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Frisör](https://haszno.com/hu/allasok/kulso/624433) – Stockholm · **68**
+- [Frisör](https://haszno.com/hu/allasok/kulso/624433) – Stockholm · **66**
 
 ## Klobogård AB (1)
 
@@ -6393,15 +6393,15 @@ Haszno Score: **69**/100
 
 ## Kraftplan AB (7)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624434) – Falun · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624432) – Rättvik · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624431) – Malung-Sälen · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624430) – Karlskrona · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624429) – Kristianstad · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624428) – Karlshamn · **79**
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624427) – Ronneby · **79**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624434) – Falun · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624432) – Rättvik · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624431) – Malung-Sälen · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624430) – Karlskrona · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624429) – Kristianstad · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624428) – Karlshamn · **77**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624427) – Ronneby · **77**
 
 ## Kraftsam Rekrytering &amp; Bemanning AB (84)
 

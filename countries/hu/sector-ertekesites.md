@@ -786,9 +786,9 @@ Haszno Score: **70**/100
 
 ## INNIO Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **72**
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **70**
 
 ## Interspar (2)
 
@@ -891,9 +891,9 @@ Haszno Score: **71**/100
 
 ## Knoblauch GmbH (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **66**
+- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **61**
 
 ## Kodano Optyk Sp Z O (1)
 

@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 32 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+51 open jobs · 33 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -212,6 +212,12 @@ Haszno Score: **89**/100
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **90**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
+
+## Veolia ￨ Hungary (1)
+
+Haszno Score: **75**/100
+
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/783416) – Budaörs · **75**
 
 ## Veolia Energia Magyarország Zrt. (3)
 

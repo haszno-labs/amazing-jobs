@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – TECDATA ENGINEERING – Spain · **80** · 🆕
@@ -24,9 +24,6 @@
 - [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Affirm – Spain · remote · **80** · 🆕
 - [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Affirm – Spain · remote · **82** · 🆕
 - [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Experience IT – Spain · **75** · 🆕
-- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Twtspain – Spain · **75** · 🆕
-- [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Docplanner – Spain · remote · **78** · 🆕
-- [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – knowmad mood – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -206,7 +203,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Spain · remote · **76** · 🆕
-- [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Spain · remote · **78** · 🆕
+- [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Spain · remote · **78**
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Spain · remote · **80**
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **71**
@@ -369,7 +366,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **75** · 🆕
+- [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **75**
 - [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **70**
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **70**
 
@@ -736,7 +733,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **75** · 🆕
+- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **75**
 
 ## Utopia Co-Living (1)
 

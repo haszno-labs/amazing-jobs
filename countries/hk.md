@@ -1,12 +1,8 @@
 # Hong Kong SAR China – Hongkong KKT
 
-31 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+31 open jobs · 11 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Binance – Hong Kong SAR China · remote · **82** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
-- [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **82** · 🆕
+- [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **82**
 - [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **75**
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **75**

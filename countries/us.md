@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 427 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (427)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (421)
 
 - [Senior Applied AI Engineer, Agentic Systems](https://haszno.com/hu/allasok/kulso/783409) – Thresh Consulting – Greater Chicago Area · **75** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783078) – Capital Group – Los Angeles, CA · **72** · 🆕
@@ -48,7 +48,7 @@
 - [Group Director, Product Management - Delivery Excellence](https://haszno.com/hu/allasok/kulso/782929) – Walmart - Internal – United States · **77** · 🆕
 - [Referral Specialist - Remote](https://haszno.com/hu/allasok/kulso/782933) – Valley Medical Center – United States · **70** · 🆕
 - [Data Quality and Integrity Lead](https://haszno.com/hu/allasok/kulso/782932) – Humana – United States · **77** · 🆕
-- … 387 more, marked 🆕 in the company list (all parts)
+- … 381 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2018,9 +2018,9 @@ Haszno Score: **74**/100
 
 ## Ande (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Software Engineer, AI (Early Career)](https://haszno.com/hu/allasok/kulso/658092) – New York, NY · **69**
+- [Software Engineer, AI (Early Career)](https://haszno.com/hu/allasok/kulso/658092) – New York, NY · **64**
 
 ## Andersen Farm (1)
 
@@ -2683,10 +2683,10 @@ Haszno Score: **65**/100
 
 ## Asana (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/767447) – United States · **75** · 🆕
-- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **68**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/767447) – United States · **77**
+- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **70**
 
 ## ASCAPE LANDSCAPING &amp; CONSTRUCTION CORP (2)
 
@@ -7923,7 +7923,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Data Analyst III](https://haszno.com/hu/allasok/kulso/767429) – United States · **70** · 🆕
+- [Data Analyst III](https://haszno.com/hu/allasok/kulso/767429) – United States · **70**
 
 ## Chiles Enterprises, LLC (1)
 
@@ -9520,7 +9520,7 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Client Analyst](https://haszno.com/hu/allasok/kulso/777877) – United States · **73** · 🆕
-- [Vice President, Management Consulting](https://haszno.com/hu/allasok/kulso/767432) – United States · **73** · 🆕
+- [Vice President, Management Consulting](https://haszno.com/hu/allasok/kulso/767432) – United States · **73**
 - [ROI Medical Records Specialist - Remote](https://haszno.com/hu/allasok/kulso/671105) – United States · **68**
 
 ## Corson County Feeders (1)

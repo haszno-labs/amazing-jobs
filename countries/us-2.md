@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 427 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7169,7 +7169,7 @@ Haszno Score: **74**/100
 - [Data Quality and Integrity Lead](https://haszno.com/hu/allasok/kulso/782932) – United States · **77** · 🆕
 - [Agency Management Professional](https://haszno.com/hu/allasok/kulso/782869) – United States · **77** · 🆕
 - [Associate Director, Product Management (Medicaid)](https://haszno.com/hu/allasok/kulso/771730) – United States · **77** · 🆕
-- [Senior Value-Based Programs Professional](https://haszno.com/hu/allasok/kulso/767444) – United States · **77** · 🆕
+- [Senior Value-Based Programs Professional](https://haszno.com/hu/allasok/kulso/767444) – United States · **77**
 - [Senior Product Owner](https://haszno.com/hu/allasok/kulso/757693) – United States · **77**
 - [Associate Director, Network Support](https://haszno.com/hu/allasok/kulso/742927) – United States · **77**
 - [UM Compliance Coordinator](https://haszno.com/hu/allasok/kulso/742921) – United States · **77**

@@ -1,12 +1,11 @@
 # AI – MI · Hungary – Magyarország
 
-55 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+55 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/777993) – Lenovo – Budapest · **80** · 🆕
 - [MLOps Engineer](https://haszno.com/hu/allasok/kulso/778055) – Larkin Lane Films Budapest Kft. – Budapest, Hungary · **95** · 🆕
 
 ## Axelera AI (1)
@@ -130,7 +129,7 @@ Haszno Score: **95**/100
 
 Haszno Score: **80**/100
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/777993) – Budapest · **80** · 🆕
+- [AI Developer](https://haszno.com/hu/allasok/kulso/777993) – Budapest · **80**
 
 ## Lifelancer (1)
 
@@ -180,14 +179,14 @@ Haszno Score: **66**/100
 
 ## SAP (8)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
 - [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **71**
-- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
+- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **71**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **73**
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76**
 

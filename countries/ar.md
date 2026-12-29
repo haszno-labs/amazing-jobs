@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
@@ -12,7 +12,6 @@
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **75** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
 - [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
-- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Codekeeper – Argentina · **77** · 🆕
 
 ## Allata (1)
 
@@ -60,7 +59,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **77** · 🆕
+- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **77**
 
 ## CommandLink (1)
 

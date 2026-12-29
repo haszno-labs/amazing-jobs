@@ -1,10 +1,10 @@
 # Peru
 
-79 open jobs · 21 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+79 open jobs · 21 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – GEA Internacional – Peru · **65** · 🆕
 - [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – GEA Internacional – Peru · **65** · 🆕
@@ -24,8 +24,6 @@
 - [Trabajo desde Casa / A.T.C](https://haszno.com/hu/allasok/kulso/771750) – MDY – Peru · **75** · 🆕
 - [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Konecta Brasil – Peru · **75** · 🆕
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – MDY – Peru · **75** · 🆕
-- [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Atento – Peru · **75** · 🆕
-- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – BairesDev – Peru · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -51,7 +49,7 @@ Haszno Score: **74**/100
 
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **75** · 🆕
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **75** · 🆕
-- [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **75** · 🆕
+- [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **75**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Peru · **75**
 - [Trabaja desde casa/Atención al cliente/Planilla Completa + Comisiones](https://haszno.com/hu/allasok/kulso/738412) – Peru · **75**
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **70**
@@ -61,7 +59,7 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Agentic AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783069) – Peru · remote · **80**
-- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80** · 🆕
+- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80**
 - [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **73**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **75**
 

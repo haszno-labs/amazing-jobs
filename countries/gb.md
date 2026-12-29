@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
+4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Capital One – Cambridge, MA · **80** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – UBS – London, England, UK · **78** · 🆕
@@ -16,7 +16,6 @@
 - [Principal Account Executive - FSI UK&amp;Ireland](https://haszno.com/hu/allasok/kulso/782994) – Cloud Software Group – United Kingdom · **73** · 🆕
 - [Global Head of Business Partnering](https://haszno.com/hu/allasok/kulso/783013) – Acclaro – United Kingdom · **73** · 🆕
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – TJX – United Kingdom · **77** · 🆕
-- [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/775541) – RES – Glasgow, Scotland, UK · **74** · 🆕
 - [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – Unit21 – United Kingdom · **73** · 🆕
 - [Software Engineer II, Backend](https://haszno.com/hu/allasok/kulso/776541) – Affirm – United Kingdom · remote · **82** · 🆕
 - [Field Marketing Manager - UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/776545) – Five9 – United Kingdom · remote · **78** · 🆕
@@ -5851,10 +5850,10 @@ Haszno Score: **75**/100
 
 ## n8n (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Partner Enablement Manager (Remote EMEA)](https://haszno.com/hu/allasok/kulso/518865) – United Kingdom · remote · **89**
-- [Customer Success Programs &amp; Enablement Manager](https://haszno.com/hu/allasok/kulso/518861) – United Kingdom · remote · **79**
+- [Customer Success Programs &amp; Enablement Manager](https://haszno.com/hu/allasok/kulso/518861) – United Kingdom · remote · **74**
 
 ## NAHL Group PLC (1)
 

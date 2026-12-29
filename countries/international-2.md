@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,989 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+4,987 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,7 +98,7 @@ Haszno Score: **76**/100
 
 ## Nebius (67)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – remote · **79**
 - [Senior/Staff Site Reliability Engineer (Server Infrastructure)](https://haszno.com/hu/allasok/kulso/737185) – remote · **81**
@@ -156,7 +156,7 @@ Haszno Score: **79**/100
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/243390) – remote · **82**
 - [AI Science Writer, Nebius Academy (Contract)](https://haszno.com/hu/allasok/kulso/243334) – remote · **76**
 - [Technical Program Manager, Data Centers](https://haszno.com/hu/allasok/kulso/228310) – remote · **80**
-- [Security Analyst (compliance and controls)](https://haszno.com/hu/allasok/kulso/214243) – remote · **80**
+- [Security Analyst (compliance and controls)](https://haszno.com/hu/allasok/kulso/214243) – remote · **76**
 - [Senior Machine Learning Engineer, LLM Inference Optimization](https://haszno.com/hu/allasok/kulso/185245) – remote · **74**
 - [Technical Product Manager - AI Compute Platform](https://haszno.com/hu/allasok/kulso/67237) – remote · **74**
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/65339) – remote · **72**
@@ -1239,11 +1239,11 @@ Haszno Score: **79**/100
 
 ## Precision Medicine Group (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/776439) – remote · **85** · 🆕
 - [Principal/Senior Clinical Data Scientist](https://haszno.com/hu/allasok/kulso/776438) – remote · **83** · 🆕
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/639661) – remote · **85**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/639661) – remote · **83**
 - [Principal Clinical Scientist](https://haszno.com/hu/allasok/kulso/444199) – remote · **74**
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243442) – remote · **78**
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243392) – remote · **78**
@@ -1458,10 +1458,10 @@ Haszno Score: **73**/100
 
 ## R2 (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Legal &amp; Compliance Senior Lead (Europe Only)](https://haszno.com/hu/allasok/kulso/651677) – remote · **78**
-- [Risk Portafolio Manager (Europe Only)](https://haszno.com/hu/allasok/kulso/641484) – remote · **78**
+- [Risk Portafolio Manager (Europe Only)](https://haszno.com/hu/allasok/kulso/641484) – remote · **76**
 
 ## Race Service (1)
 
@@ -2615,10 +2615,10 @@ Haszno Score: **72**/100
 
 ## Software Mind (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **83**
-- [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **80**
+- [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **76**
 - [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **76**
 
 ## Softworld (1)
@@ -2739,7 +2739,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/641688) – remote · **84**
+- [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/641688) – remote · **82**
 - [Analytics Implementation Consultant](https://haszno.com/hu/allasok/kulso/534652) – remote · **80**
 - [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/492670) – remote · **80**
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/455438) – remote · **70**
@@ -3864,7 +3864,7 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://haszno.com/hu/allasok/kulso/776436) – remote · **76** · 🆕
-- [Partnerships Operations Associate](https://haszno.com/hu/allasok/kulso/770439) – Ireland, United Kingdom, United States · remote · **80** · 🆕
+- [Partnerships Operations Associate](https://haszno.com/hu/allasok/kulso/770439) – Ireland, United Kingdom, United States · remote · **80**
 - [Technical Recruiter - Engineering](https://haszno.com/hu/allasok/kulso/746653) – Brazil, United States · remote · **82**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/696324) – Brazil, United States · remote · **76**
 - [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **84**

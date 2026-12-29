@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+71 open jobs · 45 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – act digital – Lisbon, Portugal · **73** · 🆕
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/782939) – Ergomed – Portugal · **80** · 🆕
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **73** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
@@ -15,6 +16,12 @@
 Haszno Score: **75**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **75**
+
+## act digital (1)
+
+Haszno Score: **73**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – Lisbon, Portugal · **73** · 🆕
 
 ## Adentis Portugal (4)
 
@@ -51,9 +58,9 @@ Haszno Score: **69**/100
 
 ## BNP Paribas CIB (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **66**
+- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **61**
 
 ## Canonical (1)
 

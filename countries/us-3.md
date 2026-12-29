@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 427 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4726,7 +4726,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Client Account Representative](https://haszno.com/hu/allasok/kulso/767435) – United States · **75** · 🆕
+- [Client Account Representative](https://haszno.com/hu/allasok/kulso/767435) – United States · **75**
 - [Client Onboarding Specialist](https://haszno.com/hu/allasok/kulso/569285) – United States · **68**
 - [Client Account Representative](https://haszno.com/hu/allasok/kulso/569277) – United States · **68**
 
@@ -5956,7 +5956,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Client Services Project Manager](https://haszno.com/hu/allasok/kulso/767442) – United States · **78** · 🆕
+- [Client Services Project Manager](https://haszno.com/hu/allasok/kulso/767442) – United States · **78**
 
 ## Paradise Farms Partnership (1)
 

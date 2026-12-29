@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 37 new in 24 h
+705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Lux Med – Polonia · **78** · 🆕
 - [Lekarz Dyżurujący / Lekarz Internista / Lekarz Onkolog /…](https://haszno.com/hu/allasok/kulso/783396) – Lux Med – Polonia · **76** · 🆕
@@ -42,7 +42,6 @@
 - [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Affirm – Poland · remote · **82** · 🆕
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Affirm – Poland · remote · **82** · 🆕
 - [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Affirm – Poland · remote · **82** · 🆕
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Akamai Technologies – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -75,7 +74,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Poland · **77** · 🆕
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Poland · **77**
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **77**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **70**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **70**

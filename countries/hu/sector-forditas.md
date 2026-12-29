@@ -68,9 +68,9 @@ Haszno Score: **46**/100
 
 ## Invisible Technologies (2)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **46**
+- [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **42**
 - [Pavement Condition Index (PCI) Survey &amp; Annotation Specialist – Freelance AI Tra](https://haszno.com/hu/allasok/kulso/214190) – Hungary · remote · **66**
 
 ## KPMG Global Services Hungary (1)

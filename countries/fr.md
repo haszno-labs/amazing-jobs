@@ -1,10 +1,10 @@
 # France – Franciaország
 
-714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
 - [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
@@ -16,7 +16,6 @@
 - [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – Tusclasesparticulares – France · **77** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – LegalPlace – France · **70** · 🆕
-- [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – Intetics – France · **75** · 🆕
 
 ## Accenture France (1)
 
@@ -114,9 +113,9 @@ Haszno Score: **76**/100
 
 ## ASI ® (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **58**
+- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **53**
 
 ## B.T.D., s.r.o. (1)
 
@@ -330,7 +329,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – France · **75** · 🆕
+- [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – France · **75**
 
 ## Intuitive (1)
 

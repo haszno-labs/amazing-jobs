@@ -1,16 +1,15 @@
 # Colombia – Kolumbia
 
-107 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+107 open jobs · 53 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
 - [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **70** · 🆕
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
-- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Codekeeper – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -60,7 +59,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **77** · 🆕
+- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **77**
 
 ## Conduent (1)
 

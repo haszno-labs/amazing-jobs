@@ -1,15 +1,12 @@
 # Singapore – Szingapúr
 
-84 open jobs · 54 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+84 open jobs · 54 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Temporal Technologies – Singapore · remote · **82** · 🆕
-- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Echodyne – Singapore · remote · **71** · 🆕
-- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – SAP – Singapore · **68** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Binance – Singapore · remote · **82** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -27,7 +24,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82**
 
 ## BJAK (7)
 
@@ -97,7 +94,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **71** · 🆕
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **71**
 
 ## Elliott Moss Consulting (1)
 
@@ -274,7 +271,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **65**/100
 
-- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68** · 🆕
+- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68**
 - [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **61**
 
 ## Sea (3)

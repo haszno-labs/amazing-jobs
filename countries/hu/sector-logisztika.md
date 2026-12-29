@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-373 open jobs · 241 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+374 open jobs · 242 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nilfisk – Nagykanizsa District · **78** · 🆕
 - [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Omterra – Budapest · **82** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 - [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Lego Manufacturing Kft. – Nyíregyháza · **78** · 🆕
@@ -1046,10 +1047,10 @@ Haszno Score: **72**/100
 
 ## MOL Group (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **82**
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **82**
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **77**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
 
@@ -1094,6 +1095,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/546190) – Debrecen · **73**
+
+## Nilfisk (1)
+
+Haszno Score: **78**/100
+
+- [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nagykanizsa District · **78** · 🆕
 
 ## Nitrogenmuvek Zrt. (1)
 

@@ -125,6 +125,12 @@ Haszno Score: **72**/100
 
 - [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **72**
 
+## AMCS Group (1)
+
+Haszno Score: **65**/100
+
+- [Adatrögzítő asszisztens (Távmunka)](https://haszno.com/hu/allasok/kulso/783421) – Hungary · **65** · 🆕
+
 ## Amgen (1)
 
 Haszno Score: **65**/100
@@ -1303,9 +1309,9 @@ Haszno Score: **67**/100
 
 ## Invisible Technologies (2)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **46**
+- [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **42**
 - [Pavement Condition Index (PCI) Survey &amp; Annotation Specialist – Freelance AI Tra](https://haszno.com/hu/allasok/kulso/214190) – Hungary · remote · **66**
 
 ## Ipackchem Kft. (4)
@@ -1418,9 +1424,9 @@ Haszno Score: **71**/100
 
 ## Knoblauch GmbH (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **66**
+- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **61**
 
 ## Kolmar Group AG (1)
 
@@ -2158,9 +2164,9 @@ Haszno Score: **74**/100
 
 ## Prezi (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
 
 ## Pro Coffee Gear (1)
 

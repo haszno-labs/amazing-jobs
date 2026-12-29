@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T21:11:49.144Z</updated>
+  <updated>2026-12-29T22:11:33.327Z</updated>
+  <entry>
+    <title>Senior AI Engineer – act digital</title>
+    <id>https://haszno.com/hu/allasok/kulso/783430</id>
+    <link href="https://haszno.com/hu/allasok/kulso/783430"/>
+    <published>2026-12-29T21:44:50.894Z</published>
+    <updated>2026-12-29T21:44:50.894Z</updated>
+    <summary>Lisbon, Portugal · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Quality Specialist - Client Quality Management (pharmacovigilance experience req – Ergomed</title>
     <id>https://haszno.com/hu/allasok/kulso/782939</id>
@@ -397,13 +405,5 @@
     <published>2026-12-21T10:12:39.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Portugal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Azure Developer (.NET &amp; C#) – Codit</title>
-    <id>https://haszno.com/hu/allasok/kulso/641747</id>
-    <link href="https://haszno.com/hu/allasok/kulso/641747"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-28T00:11:35.868Z</updated>
-    <summary>Lisbon, Portugal · Haszno Score 70/100</summary>
   </entry>
 </feed>

@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,671 open jobs · 695 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
+1,671 open jobs · 695 companies · Haszno Score 74/100 · 🆕 87 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (87)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Orion – Omaha, NE · **76** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
@@ -35,7 +35,6 @@
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/783058) – Welo Global – Germany, Switzerland · **80** · 🆕
 - [Projektleiter/in](https://haszno.com/hu/allasok/kulso/782714) – DEBA Badsysteme GmbH – Salzwedel · **77** · 🆕
 - [Senior Software Engineer - AI, CoCounsel International](https://haszno.com/hu/allasok/kulso/777996) – Thomson Reuters – Eagan, MN · **82** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/777994) – Next Engineering – Lisbon Metropolitan Area · **71** · 🆕
 - [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/778003) – Oyster – EMEA · remote · **89** · 🆕
 - [Data Protection &amp; Quality Management Officer](https://haszno.com/hu/allasok/kulso/777574) – orcristtechnologies · **74** · 🆕
 - [Creative Strategist \| Remote \| LATAM Only \| 81189](https://haszno.com/hu/allasok/kulso/777817) – Remote Talent LATAM – Argentina, Brazil, Colombia, Ecuador, Mexico, Nicaragua · **73** · 🆕
@@ -46,7 +45,8 @@
 - [Head of Partnerships](https://haszno.com/hu/allasok/kulso/777854) – Unit21 – Canada, United States · **73** · 🆕
 - [Senior Manager, Head of Talent Acquisition](https://haszno.com/hu/allasok/kulso/777864) – Travelodge Hotels - Asia – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **75** · 🆕
 - [Paid Media Manager](https://haszno.com/hu/allasok/kulso/777872) – Level Agency – Canada, United States · **75** · 🆕
-- … 52 more, marked 🆕 in the company list (all parts)
+- [SEO Manager](https://haszno.com/hu/allasok/kulso/777873) – Level Agency – Canada, United States · **75** · 🆕
+- … 47 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -94,10 +94,10 @@ Haszno Score: **65**/100
 
 ## Acceleration Partners (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Enterprise Account Executive, New Business Development](https://haszno.com/hu/allasok/kulso/697273) – Germany, United Kingdom, United States · **73**
-- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626627) · **63**
+- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626627) · **61**
 
 ## ACI Worldwide (1)
 
@@ -178,7 +178,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Principal Software Engineer Lead - Remote](https://haszno.com/hu/allasok/kulso/767449) – Czechia, Poland, Spain · **77** · 🆕
+- [Principal Software Engineer Lead - Remote](https://haszno.com/hu/allasok/kulso/767449) – Czechia, Poland, Spain · **77**
 - [Site Reliability Engineer II - Remote](https://haszno.com/hu/allasok/kulso/573572) – Costa Rica · **70**
 - [Security Consultant II](https://haszno.com/hu/allasok/kulso/573538) – Costa Rica · **70**
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/573516) – Costa Rica · **70**
@@ -1461,7 +1461,7 @@ Haszno Score: **76**/100
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Houston, TX · **75**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – San Antonio, TX · **75**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/654127) – Arlington, VA · **73**
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Honolulu, HI · **78**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Honolulu, HI · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Louisville, KY · **75**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641207) – Jersey City, NJ · **75**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641205) – Wichita, KS · **75**
@@ -2675,7 +2675,7 @@ Haszno Score: **77**/100
 
 - [Agentic Ontology Software Engineer](https://haszno.com/hu/allasok/kulso/775537) – Two Rivers, AK · **82**
 - [Agentic Ontology Software Engineer](https://haszno.com/hu/allasok/kulso/775536) – Brandon, FL · **82**
-- [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/764431) – Arvada, CO · **80** · 🆕
+- [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/764431) – Arvada, CO · **80**
 - [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/757869) – Littleton, CO · **80**
 - [A/AI Machine Learning Engineering Sr - E3](https://haszno.com/hu/allasok/kulso/680688) – Littleton, CO · **75**
 - [A/AI Machine Learning Engineering - E2](https://haszno.com/hu/allasok/kulso/674142) – Orlando, FL · **75**
@@ -3114,7 +3114,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/777994) – Lisbon Metropolitan Area · **71** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/777994) – Lisbon Metropolitan Area · **71**
 
 ## niederwieser (1)
 
@@ -3793,7 +3793,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Operations &amp; Delivery Manager](https://haszno.com/hu/allasok/kulso/767427) – Bangladesh, India · **70** · 🆕
+- [Operations &amp; Delivery Manager](https://haszno.com/hu/allasok/kulso/767427) – Bangladesh, India · **70**
 
 ## Remote People (6)
 
@@ -4335,7 +4335,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Bilingual Lien Negotiator - Chiropractic](https://haszno.com/hu/allasok/kulso/767433) – Nicaragua · **73** · 🆕
+- [Bilingual Lien Negotiator - Chiropractic](https://haszno.com/hu/allasok/kulso/767433) – Nicaragua · **73**
 
 ## STARHEAD GmbH (1)
 
@@ -4664,9 +4664,9 @@ Haszno Score: **72**/100
 
 ## Think Cell (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/626623) · **60**
+- [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/626623) · **58**
 
 ## thinkcellsoftware (1)
 
