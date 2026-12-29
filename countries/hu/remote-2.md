@@ -1,26 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,437 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+3,436 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Trax (1)
-
-Haszno Score: **70**/100
-
-- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **70**
-
-## Trax Technologies (3)
-
-Haszno Score: **70**/100
-
-- [Data Architect](https://haszno.com/hu/allasok/kulso/107996) – remote · **70**
-- [Principal Engineer](https://haszno.com/hu/allasok/kulso/103603) – remote · **68**
-- [Product Manager, Transformation](https://haszno.com/hu/allasok/kulso/100944) – remote · **72**
 
 ## TRB Executive Search Limited (1)
 
@@ -527,7 +513,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74** · 🆕
+- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74**
 
 ## Victoria Metrics Inc (6)
 

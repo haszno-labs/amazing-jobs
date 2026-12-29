@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,872 open jobs · 6,867 companies · Haszno Score 71/100 · 🆕 450 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3320,6 +3320,12 @@ Haszno Score: **71**/100
 
 - [General Ranch Hand](https://haszno.com/hu/allasok/kulso/773880) – Bridgeville, CA · **71**
 
+## Thresh Consulting (1)
+
+Haszno Score: **75**/100
+
+- [Senior Applied AI Engineer, Agentic Systems](https://haszno.com/hu/allasok/kulso/783409) – Greater Chicago Area · **75** · 🆕
+
 ## Thriveworks (3)
 
 Haszno Score: **70**/100
@@ -4706,7 +4712,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Associate Attorney](https://haszno.com/hu/allasok/kulso/766362) – United States · remote · **73** · 🆕
+- [Associate Attorney](https://haszno.com/hu/allasok/kulso/766362) – United States · remote · **73**
 
 ## Tyson J Cooper (1)
 
@@ -6890,7 +6896,7 @@ Haszno Score: **77**/100
 - [Senior Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/782916) – United States · **77** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/777917) – United States · **77** · 🆕
 - [Senior Full-Stack Engineer, AI Applications](https://haszno.com/hu/allasok/kulso/771759) – United States · **77** · 🆕
-- [Senior / Tech Lead Mobile App Developer (React Native)](https://haszno.com/hu/allasok/kulso/767472) – United States · **77** · 🆕
+- [Senior / Tech Lead Mobile App Developer (React Native)](https://haszno.com/hu/allasok/kulso/767472) – United States · **77**
 - [Senior Forward-Deployed Strategist](https://haszno.com/hu/allasok/kulso/767469) – United States · **77** · 🆕
 - [Senior Software Engineer, Optimizer](https://haszno.com/hu/allasok/kulso/767467) – United States · **77** · 🆕
 - [Lead Application Security Engineer](https://haszno.com/hu/allasok/kulso/767466) – United States · **77** · 🆕

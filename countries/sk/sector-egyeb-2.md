@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,728 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+4,729 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -271,10 +271,11 @@ Haszno Score: **75**/100
 
 - [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **75**
 
-## McDonald's (12)
+## McDonald's (13)
 
 Haszno Score: **60**/100
 
+- [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – Bratislava · **66** · 🆕
 - [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66**
 - [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **66**
 - [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – Lúka · **52**

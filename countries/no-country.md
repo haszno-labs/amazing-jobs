@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,670 open jobs · 695 companies · Haszno Score 74/100 · 🆕 96 new in 24 h
+1,671 open jobs · 695 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (96)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Orion – Omaha, NE · **76** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
 - [Cloud Migration Engineer - PE](https://haszno.com/hu/allasok/kulso/782900) – Whitestack – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
 - [SPS-Programmierer / Steuerungstechniker (w/m/d)](https://haszno.com/hu/allasok/kulso/782670) – NOVAPAC Verpackungsmaschinen GmbH – Wangen im Allgäu · **77** · 🆕
@@ -45,8 +46,7 @@
 - [Head of Partnerships](https://haszno.com/hu/allasok/kulso/777854) – Unit21 – Canada, United States · **73** · 🆕
 - [Senior Manager, Head of Talent Acquisition](https://haszno.com/hu/allasok/kulso/777864) – Travelodge Hotels - Asia – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **75** · 🆕
 - [Paid Media Manager](https://haszno.com/hu/allasok/kulso/777872) – Level Agency – Canada, United States · **75** · 🆕
-- [SEO Manager](https://haszno.com/hu/allasok/kulso/777873) – Level Agency – Canada, United States · **75** · 🆕
-- … 56 more, marked 🆕 in the company list (all parts)
+- … 52 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -599,7 +599,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [AI Compiler Engineer - Remote (US &amp; Canada)](https://haszno.com/hu/allasok/kulso/767487) – Canada, United States · **81** · 🆕
+- [AI Compiler Engineer - Remote (US &amp; Canada)](https://haszno.com/hu/allasok/kulso/767487) – Canada, United States · **81**
 
 ## BeiGene (2)
 
@@ -952,9 +952,9 @@ Haszno Score: **68**/100
 
 ## Cercina Studio (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **64**
+- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **62**
 
 ## Cerence (2)
 
@@ -2059,7 +2059,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **88**/100
 
-- [Healthcare Recruiter (Provider / Corporate)](https://haszno.com/hu/allasok/kulso/771790) – Remote - Anywhere in US · **91** · 🆕
+- [Healthcare Recruiter (Provider / Corporate)](https://haszno.com/hu/allasok/kulso/771790) – Remote - Anywhere in US · **91**
 - [Senior Associate, Brand, Content and Insights](https://haszno.com/hu/allasok/kulso/631903) – Remote - Anywhere in US · **85**
 
 ## Hespress (1)
@@ -2170,7 +2170,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - Expansión](https://haszno.com/hu/allasok/kulso/767471) – Argentina, Mexico · **70** · 🆕
+- [Account Executive - Expansión](https://haszno.com/hu/allasok/kulso/767471) – Argentina, Mexico · **70**
 
 ## HumanSignal (1)
 
@@ -3321,10 +3321,11 @@ Haszno Score: **67**/100
 - [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/533654) · **65**
 - [Software Engineer/Architect](https://haszno.com/hu/allasok/kulso/533653) · **63**
 
-## Orion (1)
+## Orion (2)
 
-Haszno Score: **61**/100
+Haszno Score: **69**/100
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Omaha, NE · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507592) · **61**
 
 ## OSOME (1)
@@ -4040,7 +4041,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767479) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **75** · 🆕
+- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767479) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **75**
 
 ## ShareGate (1)
 
@@ -5092,7 +5093,7 @@ Haszno Score: **77**/100
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/782917) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
 - [Founding Head of Product](https://haszno.com/hu/allasok/kulso/771719) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
 - [Founding Head of Operations](https://haszno.com/hu/allasok/kulso/771633) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
-- [Head of Applied AI Engineering](https://haszno.com/hu/allasok/kulso/767474) – Israel, United States · **77** · 🆕
+- [Head of Applied AI Engineering](https://haszno.com/hu/allasok/kulso/767474) – Israel, United States · **77**
 
 ## WNS Global Services (1)
 

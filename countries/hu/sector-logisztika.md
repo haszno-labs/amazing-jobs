@@ -392,9 +392,9 @@ Haszno Score: **79**/100
 
 ## Dr. Répási Gábor e.v. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **64**
+- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **59**
 
 ## DS Smith (1)
 
@@ -551,9 +551,9 @@ Haszno Score: **68**/100
 
 ## Ganz EEG Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **70**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **65**
 
 ## GE HealthCare (2)
 
@@ -1568,10 +1568,10 @@ Haszno Score: **66**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
-- [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **84**
+- [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **79**
 
 ## Wise (1)
 

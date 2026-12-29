@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T20:11:26.903Z</updated>
+  <updated>2026-12-29T21:11:49.144Z</updated>
+  <entry>
+    <title>Senior AI Engineer – Orion</title>
+    <id>https://haszno.com/hu/allasok/kulso/783407</id>
+    <link href="https://haszno.com/hu/allasok/kulso/783407"/>
+    <published>2026-12-29T20:41:50.234Z</published>
+    <updated>2026-12-29T20:41:50.234Z</updated>
+    <summary>Omaha, NE · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>AI Engineer Lead – Capital Group</title>
     <id>https://haszno.com/hu/allasok/kulso/783075</id>
@@ -397,13 +405,5 @@
     <published>2026-12-29T11:00:39.000Z</published>
     <updated>2026-12-29T11:00:39.000Z</updated>
     <summary>Bad Friedrichshall · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Mitarbeiter im Vertrieb und Kundenbetreuung Schwerpunkt Trinkwasserhygiene gesucht – Labor für Mikrobiologie und Hygiene</title>
-    <id>https://haszno.com/hu/allasok/kulso/777600</id>
-    <link href="https://haszno.com/hu/allasok/kulso/777600"/>
-    <published>2026-12-29T11:00:38.000Z</published>
-    <updated>2026-12-29T11:00:38.000Z</updated>
-    <summary>Hoyerswerda · Haszno Score 69/100</summary>
   </entry>
 </feed>

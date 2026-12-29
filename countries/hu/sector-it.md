@@ -1520,9 +1520,9 @@ Haszno Score: **72**/100
 
 ## World of Books (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **69**
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **64**
 
 ## WorldQuant (3)
 

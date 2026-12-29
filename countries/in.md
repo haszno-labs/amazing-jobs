@@ -1,10 +1,10 @@
 # India
 
-342 open jobs · 225 companies · Haszno Score 72/100 · 🆕 42 new in 24 h
+342 open jobs · 225 companies · Haszno Score 72/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Globex Digital – Hyderabad, Telangana, India · **72** · 🆕
 - [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – Xloud Technologies – New Delhi, Delhi, India · **71** · 🆕
@@ -46,7 +46,7 @@
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – BairesDev – Ludhiana, Punjab, India · remote · **80** · 🆕
 - [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – Vertex Inc. – India · **85** · 🆕
 - [Global HS Classification Specialist](https://haszno.com/hu/allasok/kulso/767456) – MKS Instruments – India · **73** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -758,7 +758,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Bengaluru, Karnataka, India · **71** · 🆕
+- [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Bengaluru, Karnataka, India · **71**
 
 ## Kognitiv Inc. (1)
 

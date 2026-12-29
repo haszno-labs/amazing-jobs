@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,412 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1062,7 +1062,7 @@ Haszno Score: **70**/100
 - [Specialist VVS - Linköping](https://haszno.com/hu/allasok/kulso/633103) – Linköping · **71**
 - [Specialist VVS - Eskilstuna](https://haszno.com/hu/allasok/kulso/633102) – Eskilstuna · **71**
 - [Specialist VVS - Uppsala](https://haszno.com/hu/allasok/kulso/633101) – Uppsala · **71**
-- [Investeringsledare NSIP - Eskilstuna](https://haszno.com/hu/allasok/kulso/623096) – Eskilstuna · **71**
+- [Investeringsledare NSIP - Eskilstuna](https://haszno.com/hu/allasok/kulso/623096) – Eskilstuna · **69**
 - [Upphandlare inom IT- Eskilstuna](https://haszno.com/hu/allasok/kulso/608344) – Eskilstuna · **69**
 - [Upphandlare inom varor och tjänster - Eskilstuna](https://haszno.com/hu/allasok/kulso/608314) – Eskilstuna · **69**
 - [Drifttekniker-Karlsborg](https://haszno.com/hu/allasok/kulso/607356) – Karlsborg · **69**
@@ -3523,10 +3523,10 @@ Haszno Score: **85**/100
 
 ## Hemnet AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Data Engineer MarTech](https://haszno.com/hu/allasok/kulso/623095) – Stockholm · **75**
-- [Fullstack Node Developer](https://haszno.com/hu/allasok/kulso/623094) – Stockholm · **75**
+- [Data Engineer MarTech](https://haszno.com/hu/allasok/kulso/623095) – Stockholm · **73**
+- [Fullstack Node Developer](https://haszno.com/hu/allasok/kulso/623094) – Stockholm · **73**
 
 ## HemoCue Aktiebolag (2)
 
@@ -3581,6 +3581,12 @@ Haszno Score: **80**/100
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/607699) – Stockholm · **77**
 - [Privacy Advisor](https://haszno.com/hu/allasok/kulso/543048) – Stockholm · **77**
 - [CRM Manager till Hallon](https://haszno.com/hu/allasok/kulso/543047) – Stockholm · **77**
+
+## High coast solutions AB (1)
+
+Haszno Score: **73**/100
+
+- [Bergarbetare](https://haszno.com/hu/allasok/kulso/783377) – Örnsköldsvik · **73** · 🆕
 
 ## HiQ (1)
 
@@ -4665,9 +4671,9 @@ Haszno Score: **80**/100
 
 ## INSTITUTET FÖR RYMDFYSIK (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Postdoktor inom radarsignalbehandling och rymdlägesbild](https://haszno.com/hu/allasok/kulso/623098) – Kiruna · **64**
+- [Postdoktor inom radarsignalbehandling och rymdlägesbild](https://haszno.com/hu/allasok/kulso/623098) – Kiruna · **62**
 
 ## Inte Bara Post Bemanning AB (2)
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,357 open jobs · 1,116 companies · Haszno Score 67/100 · 🆕 134 new in 24 h
+4,358 open jobs · 1,117 companies · Haszno Score 67/100 · 🆕 135 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1547,6 +1547,12 @@ Haszno Score: **57**/100
 Haszno Score: **69**/100
 
 - [Impiegato Commerciale (F/M/NB)](https://haszno.com/hu/allasok/kulso/552709) – provincia di Reggio Calabria · **69**
+
+## Randstad Talent Selection Cremona (1)
+
+Haszno Score: **59**/100
+
+- [TECNICO MANUTENTORE DI IMPIANTI ROBOTIZZATI](https://haszno.com/hu/allasok/kulso/783358) – provincia di Cremona · **59** · 🆕
 
 ## Randstad Talent Selection Cuneo Technical (1)
 

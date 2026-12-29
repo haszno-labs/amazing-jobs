@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-9,872 open jobs · 6,867 companies · Haszno Score 71/100 · 🆕 450 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (450)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (434)
 
+- [Senior Applied AI Engineer, Agentic Systems](https://haszno.com/hu/allasok/kulso/783409) – Thresh Consulting – Greater Chicago Area · **75** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783078) – Capital Group – Los Angeles, CA · **72** · 🆕
 - [Sr. Contract Operations Administrator](https://haszno.com/hu/allasok/kulso/782867) – Aledade – United States · **77** · 🆕
 - [Agency Management Professional](https://haszno.com/hu/allasok/kulso/782869) – Humana – United States · **77** · 🆕
@@ -47,8 +48,7 @@
 - [Group Director, Product Management - Delivery Excellence](https://haszno.com/hu/allasok/kulso/782929) – Walmart - Internal – United States · **77** · 🆕
 - [Referral Specialist - Remote](https://haszno.com/hu/allasok/kulso/782933) – Valley Medical Center – United States · **70** · 🆕
 - [Data Quality and Integrity Lead](https://haszno.com/hu/allasok/kulso/782932) – Humana – United States · **77** · 🆕
-- [Manager, Workday Integrations](https://haszno.com/hu/allasok/kulso/782935) – FORTNA – United States · **70** · 🆕
-- … 410 more, marked 🆕 in the company list (all parts)
+- … 394 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -66,7 +66,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [AI Product Manager, Agents &amp; Orchestration](https://haszno.com/hu/allasok/kulso/766358) – United States · remote · **73** · 🆕
+- [AI Product Manager, Agents &amp; Orchestration](https://haszno.com/hu/allasok/kulso/766358) – United States · remote · **73**
 
 ## 2 Diamonds Landscaping (1)
 
@@ -700,8 +700,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Board Certified Behavior Analyst (BCBA) REMOTE](https://haszno.com/hu/allasok/kulso/766366) – United States · remote · **80** · 🆕
-- [Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!](https://haszno.com/hu/allasok/kulso/766357) – United States · remote · **70** · 🆕
+- [Board Certified Behavior Analyst (BCBA) REMOTE](https://haszno.com/hu/allasok/kulso/766366) – United States · remote · **80**
+- [Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!](https://haszno.com/hu/allasok/kulso/766357) – United States · remote · **70**
 
 ## Abram Klassen (1)
 
@@ -5657,7 +5657,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Security Engineer, AI Platform](https://haszno.com/hu/allasok/kulso/766360) – United States · remote · **74** · 🆕
+- [Security Engineer, AI Platform](https://haszno.com/hu/allasok/kulso/766360) – United States · remote · **74**
 - [Technical Support Engineer, Spanish Bilingual (6 Month Contract, Remote)](https://haszno.com/hu/allasok/kulso/573008) – United States · remote · **69**
 
 ## BRAMER/SEARCY SOD INC. (1)
@@ -5958,7 +5958,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Medical Director, Child and Adolescent Psychiatrist](https://haszno.com/hu/allasok/kulso/766361) – United States · remote · **76** · 🆕
+- [Medical Director, Child and Adolescent Psychiatrist](https://haszno.com/hu/allasok/kulso/766361) – United States · remote · **76**
 - [Contract Recruiter](https://haszno.com/hu/allasok/kulso/647424) – United States · remote · **75**
 
 ## Brightwater Cattle Company, LLC (1)
@@ -8129,7 +8129,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Field Manager](https://haszno.com/hu/allasok/kulso/767509) – United States · **80** · 🆕
+- [Field Manager](https://haszno.com/hu/allasok/kulso/767509) – United States · **80**
 - [Senior Analyst II, Client Sales &amp; Insights - Foodservice](https://haszno.com/hu/allasok/kulso/529764) – United States · **73**
 
 ## Circle 4 Ranch (1)
@@ -9150,7 +9150,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [FP&amp;A Analyst](https://haszno.com/hu/allasok/kulso/767482) – United States · **70** · 🆕
+- [FP&amp;A Analyst](https://haszno.com/hu/allasok/kulso/767482) – United States · **70**
 
 ## Connexions (1)
 
@@ -11942,7 +11942,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/767510) – United States · **77** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/767510) – United States · **77**
 - [Account Executive, Growth](https://haszno.com/hu/allasok/kulso/675119) – United States · remote · **80**
 - [Backend Product Software Engineer, Product Trust](https://haszno.com/hu/allasok/kulso/675115) – United States · remote · **80**
 - [Customer Success Business Operations Manager](https://haszno.com/hu/allasok/kulso/602944) – United States · **70**

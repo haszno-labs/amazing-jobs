@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,412 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,10 +196,11 @@ Haszno Score: **72**/100
 - [Bli timvikarie inom vård och omsorg i Krokoms kommun](https://haszno.com/hu/allasok/kulso/610331) – Krokom · **74**
 - [Sommarvikarie, vård och omsorg, Krokom med möjlighet till 7000 kr bonus](https://haszno.com/hu/allasok/kulso/584128) – Krokom · **76**
 
-## Kronans Apotek AB (13)
+## Kronans Apotek AB (14)
 
 Haszno Score: **79**/100
 
+- [Farmaceut till Kronans Apotek i Västra Frölunda nr1 AB (Vipan, Franchise)](https://haszno.com/hu/allasok/kulso/783378) – Göteborg · **84** · 🆕
 - [Farmaceut till Kronans Apotek i Falkenberg - Vi hjälper dig med ditt CSN!](https://haszno.com/hu/allasok/kulso/772211) – Falkenberg · **84** · 🆕
 - [Farmaceut till Kronans Apotek i Åtvidaberg - Vi hjälper dig med ditt](https://haszno.com/hu/allasok/kulso/755690) – Åtvidaberg · **84**
 - [Farmaceut till Kronans Apotek nyetablering Söderhallarna](https://haszno.com/hu/allasok/kulso/639012) – Stockholm · **84**
@@ -2588,6 +2589,12 @@ Haszno Score: **68**/100
 - [Personlig assistent sökes till kvinna i Älmhult! Refnr\: 255-2026](https://haszno.com/hu/allasok/kulso/610819) – Älmhult · **65**
 - [Vill du ha ett jobb med glädje, variation och mening? Refnr\: 228-2026](https://haszno.com/hu/allasok/kulso/607153) – Kristianstad · **70**
 
+## MELLERUD'S BRANDSERVICE (1)
+
+Haszno Score: **65**/100
+
+- [Lastbilschaufförer sökes för extraarbete inom vinterväghållning](https://haszno.com/hu/allasok/kulso/783369) – Åmål · **65** · 🆕
+
 ## Melleruds kommun (4)
 
 Haszno Score: **73**/100
@@ -4527,12 +4534,12 @@ Haszno Score: **78**/100
 
 ## Nurrse Bemanning AB (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Sjuksköterska i Västerås, dag-, kvälls- och helgpass, vecka 2–9](https://haszno.com/hu/allasok/kulso/623088) – Västerås · **75**
-- [Sjuksköterska i Västerås, dag-, kvälls- och helgpass, vecka 2–9](https://haszno.com/hu/allasok/kulso/623087) – Västerås · **75**
-- [Sjuksköterska till korttidsboende i Västerås, vecka 2–11](https://haszno.com/hu/allasok/kulso/623085) – Västerås · **75**
-- [Sjuksköterska till korttidsboende i Västerås, vecka 3–10](https://haszno.com/hu/allasok/kulso/623084) – Västerås · **75**
+- [Sjuksköterska i Västerås, dag-, kvälls- och helgpass, vecka 2–9](https://haszno.com/hu/allasok/kulso/623088) – Västerås · **73**
+- [Sjuksköterska i Västerås, dag-, kvälls- och helgpass, vecka 2–9](https://haszno.com/hu/allasok/kulso/623087) – Västerås · **73**
+- [Sjuksköterska till korttidsboende i Västerås, vecka 2–11](https://haszno.com/hu/allasok/kulso/623085) – Västerås · **73**
+- [Sjuksköterska till korttidsboende i Västerås, vecka 3–10](https://haszno.com/hu/allasok/kulso/623084) – Västerås · **73**
 
 ## Nutronic Nuclear Services AB (1)
 
@@ -4809,7 +4816,7 @@ Haszno Score: **81**/100
 - [S&amp;OE Lead till internationellt bolag i Lund](https://haszno.com/hu/allasok/kulso/636405) – Lund · **84**
 - [Interim gruppchef inom lokalvård – Lund och Malmö](https://haszno.com/hu/allasok/kulso/636308) – Malmö · **84**
 - [Ekonomiansvarig till Sparq Technology AB](https://haszno.com/hu/allasok/kulso/634627) – Göteborg · **84**
-- [Registrator till offentlig verksamhet](https://haszno.com/hu/allasok/kulso/623092) – Göteborg · **84**
+- [Registrator till offentlig verksamhet](https://haszno.com/hu/allasok/kulso/623092) – Göteborg · **82**
 - [Customer Care Agent - Czech and/or Slovak Speaking](https://haszno.com/hu/allasok/kulso/615501) – Göteborg · **79**
 - [Junior redovisningsekonom till riktigt roligt företag!](https://haszno.com/hu/allasok/kulso/615372) – Haninge · **77**
 - [Lager- och logistikchef](https://haszno.com/hu/allasok/kulso/615371) – Göteborg · **77**
@@ -4933,12 +4940,17 @@ Haszno Score: **75**/100
 - [Projektör inom radio och sambandssystem för samhällsviktig infrastruktur](https://haszno.com/hu/allasok/kulso/584367) – Huddinge · **75**
 - [Projektledare – materiel och byggtekniska installationer](https://haszno.com/hu/allasok/kulso/580205) – Huddinge · **75**
 
-## OnePartnerGroup GGVV AB (2)
+## OnePartnerGroup GGVV AB (7)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
-- [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **75**
-- [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **75**
+- [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – Vaggeryd · **84** · 🆕
+- [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – Värnamo · **84** · 🆕
+- [Vi söker maskinoperatör till vår kund!](https://haszno.com/hu/allasok/kulso/783376) – Vaggeryd · **84** · 🆕
+- [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – Värnamo · **84** · 🆕
+- [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – Vaggeryd · **84** · 🆕
+- [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **77**
+- [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **77**
 
 ## OnePartnerGroup Halland AB (5)
 
@@ -5648,7 +5660,7 @@ Haszno Score: **79**/100
 - [IVA-Sjuksköterska \| Övik 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/735346) – Örnsköldsvik · **82**
 - [IVA-Sjuksköterska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624437) – Sundsvall · **77**
 - [Barnmorska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624436) – Sundsvall · **77**
-- [Kommunuppdrag i Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/623086) – Västerås · **77**
+- [Kommunuppdrag i Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/623086) – Västerås · **75**
 - [Sommarens Kommunuppdrag i Vilhelmina \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541123) – Vilhelmina · **75**
 - [Leg. Sjuksköterska \| Gällivare 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541114) – Gällivare · **75**
 - [Leg. Sjuksköterska \| Kiruna 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541113) – Kiruna · **75**
@@ -6009,8 +6021,8 @@ Haszno Score: **54**/100
 
 Haszno Score: **78**/100
 
-- [Vi söker lagermedarbetare till kund i Jönköping](https://haszno.com/hu/allasok/kulso/763305) – Jönköping · **82** · 🆕
-- [Erfaren skjutstativförare sökes!](https://haszno.com/hu/allasok/kulso/763304) – Jönköping · **82** · 🆕
+- [Vi söker lagermedarbetare till kund i Jönköping](https://haszno.com/hu/allasok/kulso/763305) – Jönköping · **82**
+- [Erfaren skjutstativförare sökes!](https://haszno.com/hu/allasok/kulso/763304) – Jönköping · **82**
 - [Industrimedarbetare till Ljungby](https://haszno.com/hu/allasok/kulso/578047) – Ljungby · **75**
 - [PULS söker Pressoperatörer till Ljungby](https://haszno.com/hu/allasok/kulso/578011) – Ljungby · **77**
 - [PULS söker Underhållstekniker till Ljungby](https://haszno.com/hu/allasok/kulso/578007) – Ljungby · **77**
@@ -6395,31 +6407,3 @@ Haszno Score: **75**/100
 Haszno Score: **60**/100
 
 - [Gårdskarl / Traktorförare / Travtränare](https://haszno.com/hu/allasok/kulso/607802) – Heby · **60**
-
-## Praktikertjänst Aktiebolag (23)
-
-Haszno Score: **71**/100
-
-- [Är du vår nya kollega? Luleå Tandvård söker tandsköterska!](https://haszno.com/hu/allasok/kulso/772161) – Luleå · **74** · 🆕
-- [Specialistläkare i allmänmedicin till Johannesvården](https://haszno.com/hu/allasok/kulso/758307) – Göteborg · **76**
-- [Undersköterska (tim anställd) sökes till Lidingödoktorn](https://haszno.com/hu/allasok/kulso/700274) – Lidingö · **74**
-- [Vällingby Vårdcentral](https://haszno.com/hu/allasok/kulso/639075) – Stockholm · **76**
-- [Receptionist/Tandsköterska till vår familjära klinik i centrala Ekerö!](https://haszno.com/hu/allasok/kulso/636306) – Ekerö · **76**
-- [ST-läkare i allmänmedicin](https://haszno.com/hu/allasok/kulso/636216) – Kävlinge · **76**
-- [Tandhygienist till Storsjötandläkarna i Östersund](https://haszno.com/hu/allasok/kulso/634587) – Östersund · **76**
-- [Biträdande dataskyddsjurist](https://haszno.com/hu/allasok/kulso/615765) – Stockholm · **69**
-- [ST-läkare](https://haszno.com/hu/allasok/kulso/615558) – Burlöv · **69**
-- [Distrikts/sjuksköterskor på timvikariat till Öregrund vårdcentral](https://haszno.com/hu/allasok/kulso/608605) – Östhammar · **74**
-- [Specialistläkare i allmänmedicin till Öregrund vårdcentral](https://haszno.com/hu/allasok/kulso/608526) – Östhammar · **69**
-- [Ortodontiassistent till Praktikertjänst Stadion Tandvård Malmö](https://haszno.com/hu/allasok/kulso/595992) – Malmö · **69**
-- [Tandhygienist till Praktikertjänst Laxen Tandvård](https://haszno.com/hu/allasok/kulso/590225) – Halmstad · **69**
-- [Distriktssköterska till nyöppnade Orminge Vårdcentral](https://haszno.com/hu/allasok/kulso/580415) – Nacka · **69**
-- [Distriktssköterska med BVC kompetens sökes till Viskaforskliniken](https://haszno.com/hu/allasok/kulso/580158) – Borås · **69**
-- [Praktikertjänst VC Norra Hamn i Luleå söker Allmänspecialist](https://haszno.com/hu/allasok/kulso/580133) – Luleå · **69**
-- [Praktikertjänst Bollnäs Hälsocentral söker specialistläkare i Allmänmedicin](https://haszno.com/hu/allasok/kulso/580099) – Bollnäs · **69**
-- [Rehab Kusten söker legitimerad Sjukgymnast/Fysioterapeut](https://haszno.com/hu/allasok/kulso/574106) – Kungälv · **69**
-- [Fysioterapeut sökes till Praktikertjänst Koppardalens VC i Avesta](https://haszno.com/hu/allasok/kulso/542508) – Avesta · **69**
-- [Tandsköterska till växande klinik - Ängelholm](https://haszno.com/hu/allasok/kulso/541251) – Ängelholm · **69**
-- [Tandläkare, till växande klinik - Tandvårdsgruppen Ängelholm](https://haszno.com/hu/allasok/kulso/541249) – Ängelholm · **69**
-- [Logoped till Praktikertjänst Rehab Haninge – vikariat 100 %](https://haszno.com/hu/allasok/kulso/541067) – Haninge · **69**
-- [Mall - Tandhygienist](https://haszno.com/hu/allasok/kulso/540967) – Nyköping · **69**

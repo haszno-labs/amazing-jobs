@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,990 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+4,989 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1252,15 +1252,15 @@ Haszno Score: **81**/100
 
 Haszno Score: **84**/100
 
-- [Senior Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/774784) – remote · **84** · 🆕
+- [Senior Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/774784) – remote · **84**
 - [Partner Growth Specialist (B2B SaaS)](https://haszno.com/hu/allasok/kulso/631927) – remote · **84**
 
 ## PriceLabs (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Solutions Consultant - Italy](https://haszno.com/hu/allasok/kulso/532085) – remote · **78**
-- [Solutions Consultant (Sales-Focused) - France](https://haszno.com/hu/allasok/kulso/463275) – remote · **78**
+- [Solutions Consultant (Sales-Focused) - France](https://haszno.com/hu/allasok/kulso/463275) – remote · **75**
 - [Solutions Consultant (Sales-Focused) - Spain](https://haszno.com/hu/allasok/kulso/411936) – remote · **75**
 
 ## PriceShape (1)
@@ -2114,11 +2114,11 @@ Haszno Score: **71**/100
 
 ## Salve.Inno Consulting (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Affiliate Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/631922) – remote · **82**
 - [AI/LLM Engineer (Model Fine-Tuning &amp; Conversational AI)](https://haszno.com/hu/allasok/kulso/406654) – remote · **73**
-- [Senior Product Designer (AI &amp; Consumer Experiences)](https://haszno.com/hu/allasok/kulso/348993) – remote · **68**
+- [Senior Product Designer (AI &amp; Consumer Experiences)](https://haszno.com/hu/allasok/kulso/348993) – remote · **63**
 
 ## Sam Media (1)
 
@@ -3360,9 +3360,9 @@ Haszno Score: **73**/100
 
 ## team.blue (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83**
+- [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **81**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **79**
 - [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **77**
 - [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **79**
@@ -4393,7 +4393,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74** · 🆕
+- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74**
 
 ## Victoria Metrics Inc (6)
 
@@ -5082,7 +5082,7 @@ Haszno Score: **63**/100
 Haszno Score: **75**/100
 
 - [Business Development Manager - AdTech](https://haszno.com/hu/allasok/kulso/628683) – remote · **80**
-- [Product Manager - AdTech](https://haszno.com/hu/allasok/kulso/624591) – remote · **80**
+- [Product Manager - AdTech](https://haszno.com/hu/allasok/kulso/624591) – remote · **78**
 - [Producer – Indie PC &amp; Console](https://haszno.com/hu/allasok/kulso/355475) – remote · **75**
 - [Game Lead / General Manager](https://haszno.com/hu/allasok/kulso/264028) – remote · **73**
 - [Head of Product - AdTech](https://haszno.com/hu/allasok/kulso/247560) – remote · **75**

@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-609 open jobs · 379 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+611 open jobs · 379 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
+- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – foodora – Budapest · **78** · 🆕
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Randstad Hungary – Budapest · **80** · 🆕
 - [Lead Production Control Specialist](https://haszno.com/hu/allasok/kulso/781656) – Ge Vernova Hungary Kft. – Százhalombatta · **78** · 🆕
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Processhunt Kft. – Pest · **86** · 🆕
@@ -722,9 +724,9 @@ Haszno Score: **78**/100
 
 ## Eurofins (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **67**
+- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **62**
 
 ## Eurofins Food And Feed Testing Gyula Kft. (1)
 
@@ -794,10 +796,11 @@ Haszno Score: **73**/100
 
 - [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **73**
 
-## foodora (1)
+## foodora (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **78** · 🆕
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **73**
 
 ## Ford Magyarország (1)
@@ -842,9 +845,9 @@ Haszno Score: **71**/100
 
 ## Fressnapf International Business Services (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **67**
+- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **62**
 
 ## Furge Diak Iskolaszövetkezet (1)
 
@@ -1545,10 +1548,11 @@ Haszno Score: **90**/100
 
 - [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **90**
 
-## MVM (2)
+## MVM (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82** · 🆕
 - [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
 - [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
 
@@ -2441,10 +2445,10 @@ Haszno Score: **75**/100
 
 ## wherewework Jobs (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **75**
-- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **80**
+- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **75**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **73**
 
 ## Wilhelm AG (1)

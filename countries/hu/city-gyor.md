@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-71 open jobs · 53 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+72 open jobs · 53 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,10 +80,11 @@ Haszno Score: **74**/100
 - [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
 - [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **73**
 
-## DS Smith (1)
+## DS Smith (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **80**
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **82**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)

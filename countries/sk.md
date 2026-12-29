@@ -1,21 +1,21 @@
 # Slovakia – Szlovákia
 
-10,718 open jobs · 3,682 companies · Haszno Score 74/100 · 🆕 125 new in 24 h
+10,720 open jobs · 3,682 companies · Haszno Score 74/100 · 🆕 127 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,223)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,222)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,560 | 29 |
+| [Bratislava](sk/city-bratislava.md) | 2,561 | 30 |
 | [Košice](sk/city-kosice.md) | 542 | 9 |
 | [Nitra](sk/city-nitra.md) | 373 | 3 |
 | [Trnava](sk/city-trnava.md) | 281 | 3 |
-| [Žilina](sk/city-zilina.md) | 268 | 5 |
+| [Žilina](sk/city-zilina.md) | 269 | 6 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 192 | 6 |
 | [Prešov](sk/city-presov.md) | 192 | 1 |
 | [Trenčín](sk/city-trencin.md) | 151 | 3 |
@@ -113,9 +113,9 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 | 7 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,728 | 54 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,729 | 55 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,097 | 14 |
-| [Marketing](sk/sector-marketing.md) | 876 | 10 |
+| [Marketing](sk/sector-marketing.md) | 877 | 11 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 734 | 3 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 566 | 10 |
 | [IT](sk/sector-it.md) | 541 | 5 |
@@ -135,7 +135,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
 
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
 - [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
@@ -151,6 +151,8 @@
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
+- [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – fpoho, s.r.o. – Kálov 356, Žilina · **82** · 🆕
+- [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – McDonald's – Bratislava · **66** · 🆕
 - [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Woolworth Slovensko s.r.o. – Trnava · **82** · 🆕
 - [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Leberfinger s. r. o. – Viedenská cesta 257, Petržalka · **71** · 🆕
 - [Hľadáme Zástupcu/kyňu vedúceho pre predajňu BORY MALL - Woolworth SK – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781797) – Woolworth Slovensko s.r.o. – Bratislava · **80** · 🆕
@@ -175,6 +177,4 @@
 - [Internal &amp; External Communication Specialist](https://haszno.com/hu/allasok/kulso/779605) – Raiffeisen Processing Centre (RPC) – Bratislava · **80** · 🆕
 - [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 - [Predavač Pokladník (M/Ž) TERNO Pukanec](https://haszno.com/hu/allasok/kulso/779603) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
-- [Zástupca vedúceho predajne (M/Ž) Terno Pukanec](https://haszno.com/hu/allasok/kulso/779602) – TERNO real estate s.r.o. – Pukanec · **86** · 🆕
-- [Samostatný technický obchodník na Slovensku](https://haszno.com/hu/allasok/kulso/779575) – HOFMANN WIZARD s.r.o. – Bratislava · **86** · 🆕
-- … 85 more, marked 🆕 in [the company list](sk/companies.md)
+- … 87 more, marked 🆕 in [the company list](sk/companies.md)

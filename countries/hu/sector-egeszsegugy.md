@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-180 open jobs · 107 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
+182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
@@ -359,6 +360,18 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **71**
+
+## Katholische Kirche in Oberösterreich (1)
+
+Haszno Score: **74**/100
+
+- [Klinikseelsorger\:in im Klinikum Wels-Grieskirchen](https://haszno.com/hu/allasok/kulso/783360) – Dömös · **74**
+
+## Katolikus Szeretetszolgálat (1)
+
+Haszno Score: **75**/100
+
+- [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Csákvár · **75** · 🆕
 
 ## Kodano Kft. (1)
 

@@ -50,9 +50,9 @@ Haszno Score: **77**/100
 
 ## ABBYY (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/681222) – Budapest · remote · **79**
+- [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/681222) – Budapest · remote · **74**
 - [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/253246) – Budapest, Hungary (Hybrid) · **91**
 
 ## ABT Hungária Tanácsadó Kft. (1)
@@ -1783,10 +1783,10 @@ Haszno Score: **68**/100
 
 ## Yusen Logistics (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
 - [HEAD OF BUSINESS DEVELOPMENT – LAND TRANSPORT (HU)](https://haszno.com/hu/allasok/kulso/526796) – Budapest · **61**
-- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **63**
+- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **58**
 
 ## Zalaco Zrt (1)
 

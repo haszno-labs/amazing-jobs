@@ -1,21 +1,21 @@
 # Hungary – Magyarország
 
-4,686 open jobs · 1,883 companies · Haszno Score 77/100 · 🆕 240 new in 24 h
+4,694 open jobs · 1,885 companies · Haszno Score 77/100 · 🆕 245 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,437)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,436)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,711 | 49 |
-| [Debrecen](hu/city-debrecen.md) | 116 | 5 |
+| [Budapest](hu/city-budapest.md) | 1,715 | 52 |
+| [Debrecen](hu/city-debrecen.md) | 117 | 6 |
 | [Miskolc](hu/city-miskolc.md) | 80 | 10 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 8 |
-| [Győr](hu/city-gyor.md) | 71 | 4 |
+| [Győr](hu/city-gyor.md) | 72 | 4 |
 | [Kecskemét](hu/city-kecskemet.md) | 62 | 8 |
 | [Pécs](hu/city-pecs.md) | 57 | 7 |
 | [Szeged](hu/city-szeged.md) | 51 | 1 |
@@ -46,7 +46,7 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 16 | 2 |
 | [Veresegyház](hu/city-veresegyhaz.md) | 16 |  |
 | [Sopron](hu/city-sopron.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 996 | 65 |
+| [Other places – Többi település](hu/city-other.md) | 998 | 66 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 812 | 37 |
 
 ## By sector – Szakterület szerint
@@ -54,18 +54,18 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 615 | 12 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 609 | 21 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 611 | 23 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 454 | 28 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 401 | 12 |
 | [IT](hu/sector-it.md) | 395 | 18 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 373 | 24 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 339 | 5 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 307 | 28 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 295 | 18 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 257 | 13 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 203 | 21 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 29 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 18 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 13 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 204 | 22 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 189 | 6 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 180 | 26 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 182 | 27 |
 | [Marketing](hu/sector-marketing.md) | 173 | 5 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 172 | 6 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 88 |  |
@@ -76,8 +76,13 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 5 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (240)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (245)
 
+- [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
+- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
+- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – foodora – Budapest · **78** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
@@ -113,9 +118,4 @@
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 - [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78** · 🆕
 - [Hegesztőtechnológus / hegesztőmérnök](https://haszno.com/hu/allasok/kulso/781616) – Ferro Press Femipari Szolgáltató Kft. – Jászberény · **78** · 🆕
-- [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/781576) – Erste Bank Hungary Zrt. – Mosonmagyaróvár · **78** · 🆕
-- [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/781593) – Landewyck Magyarország Kft. – Debrecen · **78** · 🆕
-- [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Lego Manufacturing Kft. – Nyíregyháza · **78** · 🆕
-- [Minőségellenőr (teszt labor)](https://haszno.com/hu/allasok/kulso/781705) – Isi Automotive Hungary Kft. – Szombathely · **78** · 🆕
-- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/781568) – Trimetrik Kft. – Székesfehérvár · **78** · 🆕
-- … 200 more, marked 🆕 in [the company list](hu/companies.md)
+- … 205 more, marked 🆕 in [the company list](hu/companies.md)

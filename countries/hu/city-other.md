@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-996 open jobs
+998 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -411,7 +411,7 @@
 - [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **78**
 - [Beépítő asztalos](https://haszno.com/hu/allasok/kulso/669389) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **78**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601381) – Trenkwalder – Cegléd · **70**
-- [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ – Cegléd · **75**
+- [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ – Cegléd · **70**
 - [Ügyvezető](https://haszno.com/hu/allasok/kulso/589104) – Cegled Varos Onkormanyzata – Cegléd · **78**
 - [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **76**
 - [HR és bérszámfejtési koordinátor](https://haszno.com/hu/allasok/kulso/426160) – Szido Kft. – Cegléd · **65**
@@ -431,8 +431,9 @@
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598212) – Cloudbeds – Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia · **84**
 
-## Csákvár (3)
+## Csákvár (4)
 
+- [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
 - [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Szent Vince Otthon – Csákvár · **80** · 🆕
 - [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Szent Vince Otthon – Csákvár · **78** · 🆕
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/703517) – Lingurar Ep Kft. – Csakvar · **78**
@@ -530,12 +531,13 @@
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Veolia – Dorog · **86**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Richter Gedeon Nyrt. – Dorog · **83**
 
-## Dömös (7)
+## Dömös (8)
 
+- [Klinikseelsorger\:in im Klinikum Wels-Grieskirchen](https://haszno.com/hu/allasok/kulso/783360) – Katholische Kirche in Oberösterreich – Dömös · **74**
 - [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78**
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **80**
 - [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – DITEP Marx Dormoy – Dömös · **69**
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **66**
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **69**
 - [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Fortes Education – Dömös · **64**
 - [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Energy, Ports &amp; Projects - Blue Water Shipping – Dömös · **62**
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **64**

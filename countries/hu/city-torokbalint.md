@@ -59,10 +59,10 @@ Haszno Score: **78**/100
 
 ## wherewework Jobs (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **77**
-- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **80**
+- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **75**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **73**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **73**

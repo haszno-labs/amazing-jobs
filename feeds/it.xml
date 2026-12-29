@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T19:11:58.907Z</updated>
+  <updated>2026-12-29T21:11:49.144Z</updated>
   <entry>
     <title>AI Engineer | Generative AI &amp; AI Agents – MatchGuru</title>
     <id>https://haszno.com/hu/allasok/kulso/777053</id>
@@ -13,6 +13,14 @@
     <published>2026-12-29T12:40:14.945Z</published>
     <updated>2026-12-29T12:40:14.945Z</updated>
     <summary>Rome, Latium, Italy · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>TECNICO MANUTENTORE DI IMPIANTI ROBOTIZZATI – Randstad Talent Selection Cremona</title>
+    <id>https://haszno.com/hu/allasok/kulso/783358</id>
+    <link href="https://haszno.com/hu/allasok/kulso/783358"/>
+    <published>2026-12-29T00:00:00.000Z</published>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>provincia di Cremona · Haszno Score 59/100</summary>
   </entry>
   <entry>
     <title>ADDETTO/ADDETTA ALL' ASSEMBLAGGIO ELETTRICO – Maw Filiale di Ghedi</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T00:00:00.000Z</published>
     <updated>2026-12-29T00:00:00.000Z</updated>
     <summary>provincia di Pordenone · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Receptionist part time – Gi Group SpA Filiale di Milano IV Novembre</title>
-    <id>https://haszno.com/hu/allasok/kulso/776999</id>
-    <link href="https://haszno.com/hu/allasok/kulso/776999"/>
-    <published>2026-12-29T00:00:00.000Z</published>
-    <updated>2026-12-29T00:00:00.000Z</updated>
-    <summary>provincia di Milano · Haszno Score 76/100</summary>
   </entry>
 </feed>

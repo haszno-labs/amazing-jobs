@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/782939) – Ergomed – Portugal · **80** · 🆕
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **73** · 🆕
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 
 ## Accenture (1)
@@ -66,7 +65,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74**
 
 ## Cloudbeds (1)

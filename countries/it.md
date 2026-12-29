@@ -1,14 +1,15 @@
 # Italy – Olaszország
 
-4,357 open jobs · 1,116 companies · Haszno Score 67/100 · 🆕 134 new in 24 h
+4,358 open jobs · 1,117 companies · Haszno Score 67/100 · 🆕 135 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (134)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (135)
 
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
+- [TECNICO MANUTENTORE DI IMPIANTI ROBOTIZZATI](https://haszno.com/hu/allasok/kulso/783358) – Randstad Talent Selection Cremona – provincia di Cremona · **59** · 🆕
 - [ADDETTO/ADDETTA ALL' ASSEMBLAGGIO ELETTRICO](https://haszno.com/hu/allasok/kulso/781803) – Maw Filiale di Ghedi – Bagnolo Mella (BS) · **60** · 🆕
 - [ADDETTO/ ADDETTA MACCHINISTA ALIMENTARE](https://haszno.com/hu/allasok/kulso/781802) – Maw Filiale di Ghedi – Flero (BS) · **60** · 🆕
 - [OPERAIO/OPERAIA REPARTI PRODUTTIVI SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/781800) – Maw Filiale di Ghedi – Pralboino (BS) · **60** · 🆕
@@ -47,8 +48,7 @@
 - [ADDETTO/A ALLA PRODUZIONE E/O CONFEZIONAMENTO - Cavedine (TN)](https://haszno.com/hu/allasok/kulso/777012) – Manpower ARCO Filzi – provincia di Trento · **72** · 🆕
 - [HSE Manager](https://haszno.com/hu/allasok/kulso/777011) – Adecco Talent Attraction – provincia di Bergamo · **76** · 🆕
 - [ADDETTI AL CARICO / SCARICO DEI MEZZI](https://haszno.com/hu/allasok/kulso/777010) – Direzione Lavoro – Verona (VR) · **66** · 🆕
-- [TECNICO DI LABORATORIO - R&amp;D SETTORE GOMMA](https://haszno.com/hu/allasok/kulso/777009) – Maw Filiale di Bergamo – Adrara San Martino,Villongo,Paratico,Adro,Capriolo · **64** · 🆕
-- … 94 more, marked 🆕 in the company list (all parts)
+- … 95 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 

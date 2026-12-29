@@ -1,11 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-876 open jobs · 511 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+877 open jobs · 511 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – fpoho, s.r.o. – Kálov 356, Žilina · **82** · 🆕
 - [Social Media Content &amp; Analytics Expert](https://haszno.com/hu/allasok/kulso/781795) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
 - [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
 - [Internal &amp; External Communication Specialist](https://haszno.com/hu/allasok/kulso/779605) – Raiffeisen Processing Centre (RPC) – Bratislava · **80** · 🆕
@@ -963,10 +964,11 @@ Haszno Score: **76**/100
 
 - [Pracovník vo výrobe – pracovník / pracovníčka prípravy kábla, skladanie konektorov](https://haszno.com/hu/allasok/kulso/585177) – Odborárska 52, Bratislava · **76**
 
-## fpoho, s.r.o. (1)
+## fpoho, s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
+- [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – Kálov 356, Žilina · **82** · 🆕
 - [Marketingový manažér / marketingová manažérka](https://haszno.com/hu/allasok/kulso/645371) – Kálov 356, Žilina · **84**
 
 ## G1 MONITOR, s.r.o. (2)
@@ -2522,9 +2524,9 @@ Haszno Score: **55**/100
 
 ## Ružinovský domov seniorov (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Opatrovateľ / Opatrovateľka (možnosť výberu zmien\: 8 hod. alebo 12 hod. úväzok) + náborový príspevok 1 400,00 EUR](https://haszno.com/hu/allasok/kulso/609203) – Sklenárova, Bratislava · **62**
+- [Opatrovateľ / Opatrovateľka (možnosť výberu zmien\: 8 hod. alebo 12 hod. úväzok) + náborový príspevok 1 400,00 EUR](https://haszno.com/hu/allasok/kulso/609203) – Sklenárova, Bratislava · **67**
 - [Zdravotná sestra/Praktická sestra + náborový príspevok vo výške 1650 eur 11,5/7,5 hodinový pracovný čas](https://haszno.com/hu/allasok/kulso/576380) – Sklenárova, Bratislava · **71**
 
 ## Rübig SK, k.s. (1)

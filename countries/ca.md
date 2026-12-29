@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-396 open jobs · 235 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+396 open jobs · 235 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Check Point Software – Canada · **75** · 🆕
 - [Actuarial Analyst Intern](https://haszno.com/hu/allasok/kulso/782949) – Coalition – Canada · **75** · 🆕
@@ -15,8 +15,6 @@
 - [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Fortinet – Canada · **75** · 🆕
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Samsara – Canada · **77** · 🆕
 - [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Prince Rupert Port Authority – Canada · **70** · 🆕
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Softchoice – Greater Toronto Area, Canada · **73** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -1251,7 +1249,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Greater Toronto Area, Canada · **73** · 🆕
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Greater Toronto Area, Canada · **73**
 
 ## Sonatype (1)
 
@@ -1522,7 +1520,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77**
 
 ## Workleap (4)
 

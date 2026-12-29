@@ -1,12 +1,13 @@
 # Bulgaria – Bulgária
 
-1,207 open jobs · 431 companies · Haszno Score 60/100 · 🆕 66 new in 24 h
+1,208 open jobs · 431 companies · Haszno Score 60/100 · 🆕 67 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (67)
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – MariaDB – Bulgaria · **78** · 🆕
+- [Складов служител „Опаковане и подреждане на компоненти“](https://haszno.com/hu/allasok/kulso/783167) – Bulwork First IT/ ITES Recruitment Agency – София · **66** · 🆕
 - [КАСИЕР - София, ж.к. Надежда](https://haszno.com/hu/allasok/kulso/781790) – ИЗИ АСЕТ МЕНИДЖМЪНТ АД – София · **66** · 🆕
 - [Багерист](https://haszno.com/hu/allasok/kulso/781789) – ВАЯНА ЕООД – Нова Загора · **62** · 🆕
 - [Автомонтьор](https://haszno.com/hu/allasok/kulso/779601) – ВАЯНА ЕООД – Нова Загора · **62** · 🆕
@@ -45,8 +46,7 @@
 - [Продавач - консултант](https://haszno.com/hu/allasok/kulso/774192) – Александър Пласт ЕООД – Варна · **62** · 🆕
 - [Багерист / Машинист на строителна техника](https://haszno.com/hu/allasok/kulso/774191) – Александър Пласт ЕООД – Балчик · **62** · 🆕
 - [Общ работник, строителство на сгради](https://haszno.com/hu/allasok/kulso/774190) – Мондекс ЕООД – София · **59** · 🆕
-- [СПЕЦИАЛИСТ ПРОИЗВОДСТВЕНО ПЛАНИРАНЕ](https://haszno.com/hu/allasok/kulso/774189) – Крос соурс ЕООД – Ботевград · **56** · 🆕
-- … 26 more, marked 🆕 in the company list (all parts)
+- … 27 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -91,10 +91,11 @@ Haszno Score: **56**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **56**
 
-## Bulwork First IT/ ITES Recruitment Agency (40)
+## Bulwork First IT/ ITES Recruitment Agency (41)
 
 Haszno Score: **59**/100
 
+- [Складов служител „Опаковане и подреждане на компоненти“](https://haszno.com/hu/allasok/kulso/783167) – София · **66** · 🆕
 - [Технически Ръководител - Строителен обект](https://haszno.com/hu/allasok/kulso/655993) – София · **66**
 - [LEAN EXPERT](https://haszno.com/hu/allasok/kulso/655986) – София · **66**
 - [Финансов консултант – инвестиции и спестявания](https://haszno.com/hu/allasok/kulso/636186) – София · **66**

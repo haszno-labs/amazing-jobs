@@ -1711,10 +1711,11 @@ Haszno Score: **79**/100
 - [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Lučenec, Rimavská Sobota, Poltár, Detva](https://haszno.com/hu/allasok/kulso/588418) – Banskobystrický kraj · **79**
 - [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Liptovský Mikuláš, Ružomberok, Dolný Kubín, Námestovo, Trstená](https://haszno.com/hu/allasok/kulso/585634) – Žilinský kraj · **79**
 
-## fpoho, s.r.o. (3)
+## fpoho, s.r.o. (4)
 
 Haszno Score: **82**/100
 
+- [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – Kálov 356, Žilina · **82** · 🆕
 - [Marketingový manažér / marketingová manažérka](https://haszno.com/hu/allasok/kulso/645371) – Kálov 356, Žilina · **84**
 - [Obchodný zástupca / obchodná zástupkyňa \| Stredné Slovensko](https://haszno.com/hu/allasok/kulso/588212) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **79**
 - [Technology / Development Lead (TypeScript, Next.js)](https://haszno.com/hu/allasok/kulso/578319) – Kálov 356, Žilina · **82**

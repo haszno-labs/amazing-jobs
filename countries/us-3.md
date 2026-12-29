@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,872 open jobs · 6,867 companies · Haszno Score 71/100 · 🆕 450 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1128,7 +1128,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Certified Peer - Delaware](https://haszno.com/hu/allasok/kulso/766364) – United States · remote · **77** · 🆕
+- [Certified Peer - Delaware](https://haszno.com/hu/allasok/kulso/766364) – United States · remote · **77**
 
 ## Marion Ymker dba Ymker Greenhouse (1)
 
@@ -3620,7 +3620,7 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Biopharma Business Development Manager](https://haszno.com/hu/allasok/kulso/783012) – United States · **77** · 🆕
-- [Senior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/767480) – United States · **77** · 🆕
+- [Senior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/767480) – United States · **77**
 - [Regional Customer Support Specialist - Temp-to-Hire Opportunity](https://haszno.com/hu/allasok/kulso/652715) – United States · **77**
 - [QC Reagent Associate 3](https://haszno.com/hu/allasok/kulso/627016) – United States · **72**
 - [Patient Coordinator](https://haszno.com/hu/allasok/kulso/602943) – United States · **70**
@@ -5293,7 +5293,7 @@ Haszno Score: **75**/100
 - [Applied AI Engineer, Codex Core Agent](https://haszno.com/hu/allasok/kulso/782619) – Seattle, WA · **82** · 🆕
 - [Senior Technical Program Manager - Security](https://haszno.com/hu/allasok/kulso/751228) – United States · remote · **80**
 - [Software Engineer, Security Observability](https://haszno.com/hu/allasok/kulso/751226) – United States · remote · **80**
-- [Applied AI Engineer, Codex Core Agent](https://haszno.com/hu/allasok/kulso/644699) – San Francisco, CA · **82**
+- [Applied AI Engineer, Codex Core Agent](https://haszno.com/hu/allasok/kulso/644699) – San Francisco, CA · **77**
 - [Infrastructure Partnership Delivery Lead](https://haszno.com/hu/allasok/kulso/537590) – United States · remote · **77**
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/537576) – United States · remote · **73**
 - [Applied AI Delivery Lead](https://haszno.com/hu/allasok/kulso/537569) – United States · remote · **73**
@@ -5463,8 +5463,8 @@ Haszno Score: **81**/100
 - [Associate, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/766394) – United States · remote · **80**
 - [Bilingual Behavioral Health Care Manager](https://haszno.com/hu/allasok/kulso/766371) – United States · remote · **82**
 - [Bilingual Medical Assistant (Part-Time)](https://haszno.com/hu/allasok/kulso/766368) – United States · remote · **82**
-- [Bilingual Nurse Practitioner / Physician Assistant - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/766356) – United States · remote · **82** · 🆕
-- [Bilingual Registered Nurse - Oscar Virtual Care](https://haszno.com/hu/allasok/kulso/766355) – United States · remote · **82** · 🆕
+- [Bilingual Nurse Practitioner / Physician Assistant - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/766356) – United States · remote · **82**
+- [Bilingual Registered Nurse - Oscar Virtual Care](https://haszno.com/hu/allasok/kulso/766355) – United States · remote · **82**
 - [APP - Oscar Virtual Care (Part-time)](https://haszno.com/hu/allasok/kulso/762022) – United States · remote · **82**
 - [Associate, Payment Integrity](https://haszno.com/hu/allasok/kulso/762021) – United States · remote · **82**
 - [1099 Bilingual NP/PA - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/762020) – United States · remote · **82**
@@ -7490,8 +7490,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Head of Sales - Inference](https://haszno.com/hu/allasok/kulso/766367) – United States · remote · **80** · 🆕
-- [Strategic Account Executive - Inference](https://haszno.com/hu/allasok/kulso/766359) – United States · remote · **80** · 🆕
+- [Head of Sales - Inference](https://haszno.com/hu/allasok/kulso/766367) – United States · remote · **80**
+- [Strategic Account Executive - Inference](https://haszno.com/hu/allasok/kulso/766359) – United States · remote · **80**
 - [Head of Product](https://haszno.com/hu/allasok/kulso/751251) – United States · remote · **80**
 - [Member of Technical Staff - Product Engineering](https://haszno.com/hu/allasok/kulso/751245) – United States · remote · **80**
 - [Research Engineer - RL Infrastructure](https://haszno.com/hu/allasok/kulso/742052) – United States · remote · **78**
@@ -12142,9 +12142,9 @@ Haszno Score: **73**/100
 
 ## Skadden, Arps, Slate, Meagher &amp; Flom LLP and Affiliates (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer, Knowledge Systems](https://haszno.com/hu/allasok/kulso/644698) – New York, NY · remote · **73**
+- [AI Engineer, Knowledge Systems](https://haszno.com/hu/allasok/kulso/644698) – New York, NY · remote · **68**
 
 ## Skagit Valley Farm, LLC (1)
 

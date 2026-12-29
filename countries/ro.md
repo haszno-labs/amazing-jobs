@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+2,019 open jobs · 553 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
 - [Beauty Sales Consultant - Showroom Băneasa](https://haszno.com/hu/allasok/kulso/774131) – eMAG – București · **72** · 🆕
 - [Șofer marfă internațional cat. B – cerințe\: tahograf și CPP](https://haszno.com/hu/allasok/kulso/774132) – TRANS GLOBAL CONECT S.R.L. – București · **67** · 🆕
@@ -2733,6 +2734,12 @@ Haszno Score: **81**/100
 - [Manager Magazin, Manager Adjunct si Responsabil Tura- Tulcea](https://haszno.com/hu/allasok/kulso/556689) – Brăila · **79**
 - [Dispacher - Bucuresti](https://haszno.com/hu/allasok/kulso/547853) – București · **82**
 
+## Lux Med (1)
+
+Haszno Score: **74**/100
+
+- [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Romania · remote · **74** · 🆕
+
 ## LYONSHIELD S.R.L. (1)
 
 Haszno Score: **60**/100
@@ -4029,7 +4036,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Working Student - Organization and Workforce Transformation](https://haszno.com/hu/allasok/kulso/710118) – București · **74**
-- [Working Student – Digital Grid Tendering Support](https://haszno.com/hu/allasok/kulso/708872) – București · **76**
+- [Working Student – Digital Grid Tendering Support](https://haszno.com/hu/allasok/kulso/708872) – București · **74**
 - [Substation Solution Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/645430) – București · **76**
 - [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – București · **78**
 - [Buyer](https://haszno.com/hu/allasok/kulso/645427) – București · **78**

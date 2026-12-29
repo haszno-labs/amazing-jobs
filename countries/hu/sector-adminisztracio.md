@@ -260,9 +260,9 @@ Haszno Score: **80**/100
 
 ## Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Cegléd · **75**
+- [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Cegléd · **70**
 
 ## Cellcomp Kft. (1)
 
@@ -731,9 +731,9 @@ Haszno Score: **78**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **66**
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **69**
 
 ## Kazincbarcikai Tankerületi Központ (1)
 

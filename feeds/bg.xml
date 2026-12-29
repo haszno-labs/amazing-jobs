@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T19:11:58.907Z</updated>
+  <updated>2026-12-29T21:11:49.144Z</updated>
   <entry>
     <title>Project Manager – MariaDB</title>
     <id>https://haszno.com/hu/allasok/kulso/777924</id>
@@ -13,6 +13,14 @@
     <published>2026-12-29T10:33:47.000Z</published>
     <updated>2026-12-29T10:33:47.000Z</updated>
     <summary>Bulgaria · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Складов служител „Опаковане и подреждане на компоненти“ – Bulwork First IT/ ITES Recruitment Agency</title>
+    <id>https://haszno.com/hu/allasok/kulso/783167</id>
+    <link href="https://haszno.com/hu/allasok/kulso/783167"/>
+    <published>2026-12-29T00:00:00.000Z</published>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>София · Haszno Score 66/100</summary>
   </entry>
   <entry>
     <title>КАСИЕР - София, ж.к. Надежда – ИЗИ АСЕТ МЕНИДЖМЪНТ АД</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T00:00:00.000Z</published>
     <updated>2026-12-29T00:00:00.000Z</updated>
     <summary>София · Haszno Score 49/100</summary>
-  </entry>
-  <entry>
-    <title>Машинен оператор, гр. Разград – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/772429</id>
-    <link href="https://haszno.com/hu/allasok/kulso/772429"/>
-    <published>2026-12-29T00:00:00.000Z</published>
-    <updated>2026-12-29T00:00:00.000Z</updated>
-    <summary>Разград · Haszno Score 66/100</summary>
   </entry>
 </feed>

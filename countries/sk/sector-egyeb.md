@@ -1,14 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,728 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+4,729 open jobs · 2,179 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
 - [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – 동희 – Greater Zilina Area · **65** · 🆕
+- [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – McDonald's – Bratislava · **66** · 🆕
 - [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Leberfinger s. r. o. – Viedenská cesta 257, Petržalka · **71** · 🆕
 - [Fakturantka](https://haszno.com/hu/allasok/kulso/781794) – ETENIA, s.r.o. – Riečna 1, Nitra-Staré Mesto · **82** · 🆕
 - [Development of Risk Decisioning Systems Senior Specialist](https://haszno.com/hu/allasok/kulso/781793) – mBank S.A., pobočka zahraničnej banky – Bratislava · **75** · 🆕
@@ -47,8 +48,7 @@
 - [Manažér/Manažérka tímu Prime](https://haszno.com/hu/allasok/kulso/774115) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
 - [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Kaufland Slovenská republika v.o.s. – Malacky · **78** · 🆕
 - [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/772305) – Skymat s. r. o. – Polus, Vajnorská, Bratislava · **74** · 🆕
-- [Hľadá sa skúsený vodič/čka VZV do jednozmennej prevádzky s voľnými víkendami!](https://haszno.com/hu/allasok/kulso/772304) – EF Logistic Services s.r.o. – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **84** · 🆕
-- … 14 more, marked 🆕 in the company list (all parts)
+- … 15 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -3670,10 +3670,10 @@ Haszno Score: **59**/100
 
 ## DÔVERA zdravotná poisťovňa, a. s. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Solution architekt/ka - BA alebo KE](https://haszno.com/hu/allasok/kulso/595113) – Bratislava · **64**
-- [Enterprise architekt/ka - BA alebo KE](https://haszno.com/hu/allasok/kulso/595067) – Bratislava · **64**
+- [Solution architekt/ka - BA alebo KE](https://haszno.com/hu/allasok/kulso/595113) – Bratislava · **69**
+- [Enterprise architekt/ka - BA alebo KE](https://haszno.com/hu/allasok/kulso/595067) – Bratislava · **69**
 - [Bezpečnostný analytik/analytička (Soc/Siem/Microsoft Sentinel) - KE alebo BA](https://haszno.com/hu/allasok/kulso/574882) – Bratislava · **73**
 
 ## DOXXbet, s. r. o. (1)

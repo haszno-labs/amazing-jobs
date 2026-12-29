@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-182 open jobs · 104 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+182 open jobs · 104 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Real Estate Executive VA - Compass CRM, Admin Operations &amp; Lead Management](https://haszno.com/hu/allasok/kulso/782874) – Scale Virtually – Philippines · **70** · 🆕
 - [Executive/Admin Assistant](https://haszno.com/hu/allasok/kulso/782876) – ASG Company – Philippines · **73** · 🆕
@@ -23,7 +23,6 @@
 - [AI Safety Evaluator – Indonesian](https://haszno.com/hu/allasok/kulso/766728) – Deccan AI – Philippines · remote · **78** · 🆕
 - [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Codekeeper – Philippines · **77** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Fresh Prints – Philippines · remote · **80** · 🆕
-- [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – AtlasBrands – Philippines · **73** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -73,7 +72,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – Philippines · **73** · 🆕
+- [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – Philippines · **73**
 
 ## BEL USA (1)
 

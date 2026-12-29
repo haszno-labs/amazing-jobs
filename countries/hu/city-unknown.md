@@ -707,9 +707,9 @@ Haszno Score: **70**/100
 
 ## Dr. Répási Gábor e.v. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **64**
+- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **59**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -824,10 +824,10 @@ Haszno Score: **78**/100
 
 ## Eurofins (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/527313) – Hungary · **69**
-- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **67**
+- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **62**
 - [Financial Business Analyst with Power BI / Data Analysis experience](https://haszno.com/hu/allasok/kulso/214200) – Hungary · remote · **77**
 
 ## Europe Tanacsado Kft. (3)
@@ -954,10 +954,10 @@ Haszno Score: **77**/100
 
 ## Four Seasons (2)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
-- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **61**
+- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **56**
+- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **56**
 
 ## Foxpost Kft. (1)
 
@@ -979,9 +979,9 @@ Haszno Score: **62**/100
 
 ## Fressnapf International Business Services (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **67**
+- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **62**
 
 ## Fusion Consulting (6)
 
@@ -996,9 +996,9 @@ Haszno Score: **78**/100
 
 ## Ganz EEG Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **70**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **65**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 
@@ -1186,11 +1186,11 @@ Haszno Score: **61**/100
 
 ## HumanField Executive and Specialist Search (3)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **65**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **65**
-- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **67**
+- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **62**
 
 ## Humanfield Kft. (13)
 
@@ -1363,9 +1363,9 @@ Haszno Score: **70**/100
 
 ## JYSK (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **59**
+- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **54**
 - [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/500493) – Hungary · **59**
 
 ## Kazincbarcikai Tankerületi Központ (1)
@@ -2176,12 +2176,12 @@ Haszno Score: **69**/100
 
 ## Prodiák Iskolaszövetkezet (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Hungary · **70**
 - [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **70**
 - [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **75**
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **70**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
 
 ## Profession Services (12)
@@ -3007,9 +3007,9 @@ Haszno Score: **64**/100
 
 ## World of Books (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **69**
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **64**
 
 ## Xeropan (1)
 
@@ -3029,9 +3029,9 @@ Haszno Score: **80**/100
 
 ## Yusen Logistics (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **63**
+- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **58**
 
 ## Zala Cerealia Kft. (1)
 

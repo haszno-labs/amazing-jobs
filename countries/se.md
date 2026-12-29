@@ -1,13 +1,36 @@
 # Sweden – Svédország
 
-14,843 open jobs · 3,042 companies · Haszno Score 75/100 · 🆕 1,391 new in 24 h
+14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,412 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,391)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,412)
 
+- [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
+- [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – OnePartnerGroup GGVV AB – Värnamo · **84** · 🆕
+- [Almia söker sjuksköterska till Skövde](https://haszno.com/hu/allasok/kulso/783384) – Almia AB – Skövde · **86** · 🆕
+- [Almia söker psykiatrisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783383) – Almia AB – Luleå · **86** · 🆕
+- [Almia söker kirurgisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783382) – Almia AB – Luleå · **86** · 🆕
+- [Almia söker barnmorska till Luleå](https://haszno.com/hu/allasok/kulso/783381) – Almia AB – Luleå · **86** · 🆕
+- [Almia söker barnsjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783380) – Almia AB – Luleå · **86** · 🆕
+- [Almia söker operationssjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783379) – Almia AB – Luleå · **86** · 🆕
+- [Farmaceut till Kronans Apotek i Västra Frölunda nr1 AB (Vipan, Franchise)](https://haszno.com/hu/allasok/kulso/783378) – Kronans Apotek AB – Göteborg · **84** · 🆕
+- [Bergarbetare](https://haszno.com/hu/allasok/kulso/783377) – High coast solutions AB – Örnsköldsvik · **73** · 🆕
+- [Vi söker maskinoperatör till vår kund!](https://haszno.com/hu/allasok/kulso/783376) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/783375) – Digental AB – Örebro · **76** · 🆕
+- [Auktoriserad hudterapeut med det lilla extra \| 80-100 %](https://haszno.com/hu/allasok/kulso/783374) – Advanced Clinic Sverige AB – Göteborg · **77** · 🆕
+- [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – OnePartnerGroup GGVV AB – Värnamo · **84** · 🆕
+- [Lastbilschaufförer sökes för extraarbete inom vinterväghållning](https://haszno.com/hu/allasok/kulso/783369) – MELLERUD'S BRANDSERVICE – Åmål · **65** · 🆕
+- [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
+- [AnnSam söker opssk v.10-22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783370) – Annsam AB – Uppsala · **84** · 🆕
+- [AnnSam söker sjuksköterskor omg-vecka 22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783371) – Annsam AB – Uppsala · **84** · 🆕
+- [Lärare till Allmän kurs med polisprofil Väddö och Kista](https://haszno.com/hu/allasok/kulso/783387) – Stift Väddö och Södertörn Folkhögskolor – Norrtälje · **72** · 🆕
+- [Circio is currently seeking a Translational Scientist, Gene Therapy](https://haszno.com/hu/allasok/kulso/783388) – Circio AB – Huddinge · **79** · 🆕
+- [Maskinkonstruktör till Brokk](https://haszno.com/hu/allasok/kulso/783389) – Clockwork Bemanning &amp; Rekrytering AB – Skellefteå · **84** · 🆕
+- [2st Socialpedagoglärare](https://haszno.com/hu/allasok/kulso/783390) – Stift Väddö och Södertörn Folkhögskolor – Norrtälje · **72** · 🆕
+- [Leg. audionom till Stockholms bästa hörselklinik](https://haszno.com/hu/allasok/kulso/783391) – Audioteket Sverige AB – Stockholm · **75** · 🆕
 - [Lärare i Ma/NO/Tk till Högalidskolan åk 4-6](https://haszno.com/hu/allasok/kulso/781821) – Kiruna kommun – Kiruna · **76** · 🆕
 - [Holmen Board and Paper - Produktionschef](https://haszno.com/hu/allasok/kulso/781820) – Infinity Industry Solutions Sweden AB – Hudiksvall · **77** · 🆕
 - [Säljare, Småland](https://haszno.com/hu/allasok/kulso/781819) – OpiFlex Solutions AB – Jönköping · **82** · 🆕
@@ -25,30 +48,7 @@
 - [Gymmedarbetare (50%) till Fitness24Seven Kalmar](https://haszno.com/hu/allasok/kulso/781822) – Fitness 24Seven AB – Kalmar · **84** · 🆕
 - [Expert industriell cybersäkerhet CRA och IEC 62443 (Örebro)](https://haszno.com/hu/allasok/kulso/781823) – Soros Consulting AB – Örebro · **84** · 🆕
 - [Vårdenhetschef vuxenpsykiatriska mottagningen Strömstad](https://haszno.com/hu/allasok/kulso/781824) – VÄSTRA GÖTALANDSREGIONEN – Strömstad · **76** · 🆕
-- [Senior IT Specialist – IT Lead, Microsoft Environment &amp; AI Adoption](https://haszno.com/hu/allasok/kulso/781825) – Veritaz AB – Uppsala · **86** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/781826) – Agile Resources AB – Göteborg · **84** · 🆕
-- [Bli en del av Tavernan på Rival - vi söker serveringspersonal och runners!](https://haszno.com/hu/allasok/kulso/781804) – Hotel Rival AB – Stockholm · **77** · 🆕
-- [Arbetsterapeut till Fokushuset \| Tiohundra](https://haszno.com/hu/allasok/kulso/781827) – Tiohundra AB – Norrtälje · **84** · 🆕
-- [Molnutvecklare serverless i TypeScript och AWS (Karlskrona)](https://haszno.com/hu/allasok/kulso/781828) – Soros Consulting AB – Karlskrona · **84** · 🆕
-- [Keemchi, köksbiträde Deltid Uppsala 11-14 /17-21](https://haszno.com/hu/allasok/kulso/781854) – Keemchi AB – Uppsala · **75** · 🆕
-- [IT-projektledare för webbplatser och digitala tjänster (Stockholm)](https://haszno.com/hu/allasok/kulso/781855) – Soros Consulting AB – Stockholm · **84** · 🆕
-- [Electronics Hardware Engineer to Quantum-Sensor Electronics Startup](https://haszno.com/hu/allasok/kulso/781856) – AdamanT Quanta AB – Malmö · **77** · 🆕
-- [Stabschef till Statens musikverk](https://haszno.com/hu/allasok/kulso/781857) – Statens Musikverk – Stockholm · **69** · 🆕
-- [Kvalitetsingenjör elektronikproduktion med IPC-kunskap (Järfälla)](https://haszno.com/hu/allasok/kulso/781858) – Soros Consulting AB – Järfälla · **84** · 🆕
-- [Timanställda till hemtjänsten i Rimbo \| Tiohundra](https://haszno.com/hu/allasok/kulso/781805) – Tiohundra AB – Norrtälje · **84** · 🆕
-- [Personliga assistenter sökes, fast schema 65% och en timvikarie.](https://haszno.com/hu/allasok/kulso/781859) – Classistans i Östersund AB – Sandviken · **77** · 🆕
-- [Diskare](https://haszno.com/hu/allasok/kulso/781860) – Compass Group AB – Jönköping · **82** · 🆕
-- [Kvalitetsingenjör för nya produkter i produktion FMEA och MSA (Linköping)](https://haszno.com/hu/allasok/kulso/781861) – Soros Consulting AB – Linköping · **84** · 🆕
-- [AssistansExperten söker löneadministratör som kan arbeta extra](https://haszno.com/hu/allasok/kulso/781862) – AssistansExperten i Norden AB – Örebro · **82** · 🆕
-- [Företagssköterska till Feelgood i Stockholm](https://haszno.com/hu/allasok/kulso/781863) – Feelgood Företagshälsovård AB – Stockholm · **84** · 🆕
-- [Butikssäljare - Strömstad](https://haszno.com/hu/allasok/kulso/781864) – Lidl Sverige Kommanditbolag – Strömstad · **76** · 🆕
-- [Sushi head Chef](https://haszno.com/hu/allasok/kulso/781865) – Nicola Grendele AB – Göteborg · **77** · 🆕
-- [RESTAURANGCHEF till Pappa Grappa Linköping](https://haszno.com/hu/allasok/kulso/781866) – VINCIT Inc. AB – Linköping · **80** · 🆕
-- [Sjuksköterska till Villa Solhem 75%](https://haszno.com/hu/allasok/kulso/781867) – Vardaga AB – Stockholm · **84** · 🆕
-- [Extrajobb för studenter – Terminalarbete på dagtid i Fosie!](https://haszno.com/hu/allasok/kulso/781868) – StudentConsulting Sweden AB (publ) – Malmö · **84** · 🆕
-- [Servitör/Servitris till Pappa Grappa Linköping](https://haszno.com/hu/allasok/kulso/781869) – VINCIT Inc. AB – Linköping · **80** · 🆕
-- [Industriarbetare till tillverkande industri i Ätran](https://haszno.com/hu/allasok/kulso/781870) – Pauder &amp; People Bemanning AB – Falkenberg · **84** · 🆕
-- … 1,351 more, marked 🆕 in the company list (all parts)
+- … 1,372 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -868,6 +868,12 @@ Haszno Score: **56**/100
 
 - [B2B-mötesbokare på distans Konsultuppdrag](https://haszno.com/hu/allasok/kulso/541144) – Sweden · **56**
 
+## Advanced Clinic Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Auktoriserad hudterapeut med det lilla extra \| 80-100 %](https://haszno.com/hu/allasok/kulso/783374) – Göteborg · **77** · 🆕
+
 ## Advokatbyrån Kaiding AB (1)
 
 Haszno Score: **72**/100
@@ -1658,10 +1664,16 @@ Haszno Score: **75**/100
 - [Sommarvikarier till funktionsstöd i Älmhults kommun](https://haszno.com/hu/allasok/kulso/610462) – Älmhult · **74**
 - [Sommarvikarier till vård och omsorg i Älmhults kommun](https://haszno.com/hu/allasok/kulso/606033) – Älmhult · **74**
 
-## Almia AB (113)
+## Almia AB (119)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Almia söker sjuksköterska till Skövde](https://haszno.com/hu/allasok/kulso/783384) – Skövde · **86** · 🆕
+- [Almia söker psykiatrisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783383) – Luleå · **86** · 🆕
+- [Almia söker kirurgisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783382) – Luleå · **86** · 🆕
+- [Almia söker barnmorska till Luleå](https://haszno.com/hu/allasok/kulso/783381) – Luleå · **86** · 🆕
+- [Almia söker barnsjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783380) – Luleå · **86** · 🆕
+- [Almia söker operationssjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783379) – Luleå · **86** · 🆕
 - [Almia söker kirurgisjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/778200) – Gotland · **86** · 🆕
 - [Almia söker akutsjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/778199) – Gotland · **86** · 🆕
 - [Almia söker akutsjuksköterska till Varberg](https://haszno.com/hu/allasok/kulso/778198) – Varberg · **86** · 🆕
@@ -2043,10 +2055,12 @@ Haszno Score: **70**/100
 
 - [Medarbetare sökes till städföretag i Åkersberga](https://haszno.com/hu/allasok/kulso/541202) – Österåker · **70**
 
-## Annsam AB (11)
+## Annsam AB (13)
 
 Haszno Score: **83**/100
 
+- [AnnSam söker sjuksköterskor omg-vecka 22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783371) – Uppsala · **84** · 🆕
+- [AnnSam söker opssk v.10-22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783370) – Uppsala · **84** · 🆕
 - [AnnSam söker veterinär till Kiruna under 2027](https://haszno.com/hu/allasok/kulso/764527) – Kiruna · **84** · 🆕
 - [AnnSam söker veterinär inom kirurgi till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764526) – Skellefteå · **84** · 🆕
 - [AnnSam söker veterinär med odontologisk kompetens till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764525) – Skellefteå · **84** · 🆕
@@ -2681,6 +2695,12 @@ Haszno Score: **69**/100
 - [Sommarvikarier till vård och omsorg](https://haszno.com/hu/allasok/kulso/608046) – Åtvidaberg · **74**
 - [HR-assistent](https://haszno.com/hu/allasok/kulso/578125) – Åtvidaberg · **67**
 - [Miljöinspektör](https://haszno.com/hu/allasok/kulso/577542) – Åtvidaberg · **67**
+
+## Audioteket Sverige AB (1)
+
+Haszno Score: **75**/100
+
+- [Leg. audionom till Stockholms bästa hörselklinik](https://haszno.com/hu/allasok/kulso/783391) – Stockholm · **75** · 🆕
 
 ## Aug. Jacobssons Bokhandel Aktiebolag (1)
 
@@ -4846,6 +4866,12 @@ Haszno Score: **82**/100
 - [Sushi kock i Värnamo](https://haszno.com/hu/allasok/kulso/583825) – Värnamo · **77**
 - [Restaurangmedarbetare ChopChop Farsta](https://haszno.com/hu/allasok/kulso/577923) – Stockholm · **77**
 
+## Circio AB (1)
+
+Haszno Score: **79**/100
+
+- [Circio is currently seeking a Translational Scientist, Gene Therapy](https://haszno.com/hu/allasok/kulso/783388) – Huddinge · **79** · 🆕
+
 ## Circle K Detaljist AB (2)
 
 Haszno Score: **78**/100
@@ -4944,10 +4970,11 @@ Haszno Score: **80**/100
 - [Säljsupport](https://haszno.com/hu/allasok/kulso/634616) – Stockholm · **82**
 - [AI Business Developer till Arvid Nordquist](https://haszno.com/hu/allasok/kulso/586425) – Järfälla · **75**
 
-## Clockwork Bemanning &amp; Rekrytering AB (34)
+## Clockwork Bemanning &amp; Rekrytering AB (35)
 
 Haszno Score: **79**/100
 
+- [Maskinkonstruktör till Brokk](https://haszno.com/hu/allasok/kulso/783389) – Skellefteå · **84** · 🆕
 - [Nattpersonal sökes till lager i södra Stockholm!](https://haszno.com/hu/allasok/kulso/779854) – Stockholm · **84** · 🆕
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701603) – Gävle · **79**
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701602) – Ludvika · **79**
@@ -5702,10 +5729,11 @@ Haszno Score: **79**/100
 - [Lärare i musik](https://haszno.com/hu/allasok/kulso/634519) – Helsingborg · **82**
 - [Elevassistent](https://haszno.com/hu/allasok/kulso/541079) – Sollentuna · **75**
 
-## Digental AB (3)
+## Digental AB (4)
 
 Haszno Score: **76**/100
 
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/783375) – Örebro · **76** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/761146) – Uppsala · **76**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/761134) – Malmö · **76**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/761125) – Stockholm · **76**

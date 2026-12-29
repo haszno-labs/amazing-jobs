@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-295 open jobs · 182 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+296 open jobs · 183 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,6 +294,12 @@ Haszno Score: **73**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
+## DS Smith (1)
+
+Haszno Score: **80**/100
+
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **80**
+
 ## Duvenbeck Immo Kft. (1)
 
 Haszno Score: **73**/100
@@ -570,9 +576,9 @@ Haszno Score: **78**/100
 
 ## JYSK (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **59**
+- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **54**
 - [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/500493) – Hungary · **59**
 
 ## Kaiser Food Kft. (1)

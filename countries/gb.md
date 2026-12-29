@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
+4,648 open jobs · 1,089 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Capital One – Cambridge, MA · **80** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – UBS – London, England, UK · **78** · 🆕
 - [Customer Success Manager - Remote, United Kingdom](https://haszno.com/hu/allasok/kulso/782898) – Okendo – United Kingdom · **73** · 🆕
 - [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – Zero Networks – United Kingdom · **70** · 🆕
@@ -124,10 +125,10 @@ Haszno Score: **68**/100
 
 ## ABL Recruitment (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/633257) – Milton Keynes · **74**
-- [Marketing Executive - Creative and Brand](https://haszno.com/hu/allasok/kulso/633253) – Milton Keynes · **76**
+- [Marketing Executive - Creative and Brand](https://haszno.com/hu/allasok/kulso/633253) – Milton Keynes · **74**
 
 ## Academics (18)
 
@@ -519,9 +520,9 @@ Haszno Score: **84**/100
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/608651) – Basingstoke · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608646) – Basingstoke · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **83**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **80**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **80**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **80**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **83**
@@ -1597,6 +1598,12 @@ Haszno Score: **70**/100
 - [Electrical Onsite Assessor](https://haszno.com/hu/allasok/kulso/617282) – North London · **72**
 - [Learning Support Assistant - Hourly Paid](https://haszno.com/hu/allasok/kulso/557439) – North London · **69**
 - [Curriculum Manager- Health and Social Care](https://haszno.com/hu/allasok/kulso/556903) – London · **69**
+
+## Capital One (1)
+
+Haszno Score: **80**/100
+
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Cambridge, MA · **80** · 🆕
 
 ## Capital Private Finance (1)
 
@@ -4119,10 +4126,10 @@ Haszno Score: **76**/100
 
 ## Howells Recruitment (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Divisional Manager M&amp;E](https://haszno.com/hu/allasok/kulso/633256) – London · **72**
-- [Disrepair Director](https://haszno.com/hu/allasok/kulso/633255) – Bedford · **74**
+- [Divisional Manager M&amp;E](https://haszno.com/hu/allasok/kulso/633256) – London · **70**
+- [Disrepair Director](https://haszno.com/hu/allasok/kulso/633255) – Bedford · **72**
 
 ## HR EMPLOYMENT BUREAU LIMITED (1)
 
@@ -4388,10 +4395,10 @@ Haszno Score: **70**/100
 
 ## IPS Group (12)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/633263) – London · **70**
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/633254) – Keighley · **80**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/633254) – Keighley · **78**
 - [Housing Disrepair Solicitor](https://haszno.com/hu/allasok/kulso/616244) – Greater Manchester · **76**
 - [Family Solicitor](https://haszno.com/hu/allasok/kulso/616022) – Oxfordshire · **74**
 - [Corporate Solicitor](https://haszno.com/hu/allasok/kulso/614253) – Greater Manchester · **78**

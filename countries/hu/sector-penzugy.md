@@ -675,9 +675,9 @@ Haszno Score: **80**/100
 
 ## HumanField Executive and Specialist Search (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **67**
+- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **62**
 
 ## Humanfield Kft. (1)
 

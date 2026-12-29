@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,990 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+4,989 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/781553) – CommandLink – Garabito, Puntarenas, Costa Rica · remote · **76** · 🆕
 - [Acquisitions Manager, US Commercial Real Estate (Part-Time)](https://haszno.com/hu/allasok/kulso/782937) – WestWind Partners – Remote (worldwide) · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Mobile App Developer](https://haszno.com/hu/allasok/kulso/766720) – Yestonite LTD – remote · **82** · 🆕
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/766719) – Yestonite LTD – remote · **82** · 🆕
 - [AI Safety Evaluator – Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/766725) – Deccan AI – remote · **78** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 13 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (6)
 
@@ -129,7 +129,7 @@ Haszno Score: **86**/100
 - [Safety Scientist II, Serbia/ Bulgaria](https://haszno.com/hu/allasok/kulso/319227) – remote · **86**
 - [Senior CTM, Internal Medicine (Dermatology, Nephrology, Cardiovascular, Women's](https://haszno.com/hu/allasok/kulso/215197) – remote · **88**
 - [Regional Director, Engineering - Clinical Trials](https://haszno.com/hu/allasok/kulso/214249) – remote · **82**
-- [Sr. Staff Supplier Quality Specialist](https://haszno.com/hu/allasok/kulso/214245) – remote · **86**
+- [Sr. Staff Supplier Quality Specialist](https://haszno.com/hu/allasok/kulso/214245) – remote · **82**
 - [Medical Director - Nephrology/ Internal Medicine, EMEA (Client - dedicated)](https://haszno.com/hu/allasok/kulso/214238) – remote · **84**
 - [Comparator Sourcing Lead - Clinical Supplies FSP](https://haszno.com/hu/allasok/kulso/214216) – remote · **88**
 - [Senior Research Associate – Clinical Outcomes Assessment (COA) &amp; In-Trial Resear](https://haszno.com/hu/allasok/kulso/214208) – remote · **83**
@@ -564,11 +564,11 @@ Haszno Score: **75**/100
 
 ## All Your BI (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/680181) – remote · **83**
 - [Data Engineering Manager](https://haszno.com/hu/allasok/kulso/399300) – remote · **78**
-- [Senior UX/UI Designer](https://haszno.com/hu/allasok/kulso/327555) – remote · **73**
+- [Senior UX/UI Designer](https://haszno.com/hu/allasok/kulso/327555) – remote · **68**
 - [Recruiter](https://haszno.com/hu/allasok/kulso/90646) – remote · **69**
 
 ## Allocator One (3)
@@ -1065,7 +1065,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [e-Builder Analyst - APAC](https://haszno.com/hu/allasok/kulso/774724) – remote · **78** · 🆕
+- [e-Builder Analyst - APAC](https://haszno.com/hu/allasok/kulso/774724) – remote · **78**
 
 ## AVIDA (1)
 
@@ -1190,10 +1190,10 @@ Haszno Score: **75**/100
 
 ## BairesDev (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior AI Full-Stack Engineer - Remote Work \| REF\#301377](https://haszno.com/hu/allasok/kulso/677995) – Honduras · remote · **75**
-- [Senior Agentic AI Engineer - Remote Work \| REF\#313055](https://haszno.com/hu/allasok/kulso/637762) – Greater Curitiba · remote · **78**
+- [Senior Agentic AI Engineer - Remote Work \| REF\#313055](https://haszno.com/hu/allasok/kulso/637762) – Greater Curitiba · remote · **73**
 
 ## Banco Plata, S.A., Institución de Banca Múltiple (15)
 
@@ -3547,11 +3547,10 @@ Haszno Score: **71**/100
 
 - [Senior UICC/eUICC/eSIM Engineer](https://haszno.com/hu/allasok/kulso/602156) – remote · **71**
 
-## Empleo joven \| powered by aurorajobs (2)
+## Empleo joven \| powered by aurorajobs (1)
 
 Haszno Score: **68**/100
 
-- [Sales Development Representative - Europe (B2B SaaS)](https://haszno.com/hu/allasok/kulso/2431) – remote · **68**
 - [Gerente de proyecto](https://haszno.com/hu/allasok/kulso/2408) – remote · **68**
 
 ## EMSU (1)
@@ -3630,9 +3629,9 @@ Haszno Score: **73**/100
 
 ## envelio (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Customer Support Manager - AI &amp; Automation (all genders)](https://haszno.com/hu/allasok/kulso/266732) – remote · **67**
+- [Customer Support Manager - AI &amp; Automation (all genders)](https://haszno.com/hu/allasok/kulso/266732) – remote · **62**
 - [Technical Project Lead (all genders)](https://haszno.com/hu/allasok/kulso/90647) – remote · **68**
 - [Partner Enablement Manager (all genders)](https://haszno.com/hu/allasok/kulso/70578) – remote · **72**
 
@@ -6239,10 +6238,10 @@ Haszno Score: **75**/100
 
 ## lemon.io (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior React Full-stack Developer](https://haszno.com/hu/allasok/kulso/622634) – remote · **76**
-- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/463368) – remote · **74**
+- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/463368) – remote · **71**
 
 ## Lemonade (1)
 

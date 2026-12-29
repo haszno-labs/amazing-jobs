@@ -1,11 +1,14 @@
 # Germany – Németország
 
-2,414 open jobs · 902 companies · Haszno Score 75/100 · 🆕 161 new in 24 h
+2,417 open jobs · 902 companies · Haszno Score 75/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (161)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
 
+- [Mitarbeiter Küche/Service Restaurant Experimenta (m/w/d)](https://haszno.com/hu/allasok/kulso/783393) – STACKIT – Germania · **76** · 🆕
+- [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/783394) – STACKIT – Germania · **76** · 🆕
+- [Werkstudent Kundenservice &amp; Altersvorsorge (m/w/d)](https://haszno.com/hu/allasok/kulso/783392) – Allianz – Germania · **76** · 🆕
 - [Creative Strategist (d/w/m)](https://haszno.com/hu/allasok/kulso/782868) – Mawave Marketing GmbH – Germany · **78** · 🆕
 - [Electronics Test Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/782657) – Agilerobotsse – Munich, Bavaria · **82** · 🆕
 - [Working Student KYC Operations (f/m/d)](https://haszno.com/hu/allasok/kulso/782658) – raisin – Berlin, Berlin · **77** · 🆕
@@ -43,10 +46,7 @@
 - [Senior Integration Consultant (m/f/d)](https://haszno.com/hu/allasok/kulso/782688) – soficonv – München, Bavaria · **80** · 🆕
 - [Werkstudent\:in – Account Management &amp; Kundensupport (m/w/d)](https://haszno.com/hu/allasok/kulso/782691) – idealo internet GmbH – Berlin, Berlin, Deutschland · **80** · 🆕
 - [Senior Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/782690) – Chaos – Karlsruhe, Baden-Württemberg, Germany · **78** · 🆕
-- [Cyber Security Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/782693) – TYTAN Technologies GmbH – Berlin, Berlin, Germany · **84** · 🆕
-- [Flight Simulation Software Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/782692) – TYTAN Technologies GmbH – Munich, Bayern, Germany · **84** · 🆕
-- [Werkstudent IT-System-Management / IT &amp; Business (m/w/d)](https://haszno.com/hu/allasok/kulso/782694) – OctoGate IT Security Systems GmbH – 33100, Nordrhein-Westfalen, Deutschland · **82** · 🆕
-- … 121 more, marked 🆕 in the company list (all parts)
+- … 110 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -286,10 +286,11 @@ Haszno Score: **74**/100
 
 - [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/622161) – Berlin · **74**
 
-## Allianz (116)
+## Allianz (117)
 
 Haszno Score: **73**/100
 
+- [Werkstudent Kundenservice &amp; Altersvorsorge (m/w/d)](https://haszno.com/hu/allasok/kulso/783392) – Germania · **76** · 🆕
 - [Working student - Allianz Consulting - Project Management…](https://haszno.com/hu/allasok/kulso/772329) – Germania · **78** · 🆕
 - [Werkstudent im Bereich Kraft Schaden (Personenschaden)…](https://haszno.com/hu/allasok/kulso/763324) – Germania · **76**
 - [Working Student (m/f/d) in Real Assets](https://haszno.com/hu/allasok/kulso/763323) – Germania · **80**
@@ -1645,18 +1646,18 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Creative Designer mit Fokus Performance &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/767507) – Germany · **80** · 🆕
-- [SIS\: Dozent (m/w/d) im Bereich Kita und Schule - voll remote](https://haszno.com/hu/allasok/kulso/767506) – Germany · **80** · 🆕
-- [Founders Associate - Education &amp; Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/767505) – Germany · **80** · 🆕
-- [Founders Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/767504) – Germany · **80** · 🆕
-- [Head of Sales (m/w/d) - voll remote](https://haszno.com/hu/allasok/kulso/767503) – Germany · **80** · 🆕
-- [Sales Development Representative (SDR) - Türkisch / Arabisch / Russisch / Farsi](https://haszno.com/hu/allasok/kulso/767501) – Germany · **80** · 🆕
-- [SIS\: Sales Manager / Bildungsberater (m/w/d)](https://haszno.com/hu/allasok/kulso/767499) – Germany · **80** · 🆕
-- [Teacher (m/w/d) Data Engineer](https://haszno.com/hu/allasok/kulso/767495) – Germany · **80** · 🆕
-- [Teacher/Lehrer (m/w/d) Digital Accounting](https://haszno.com/hu/allasok/kulso/767494) – Germany · **80** · 🆕
-- [Teacher/Lehrer (m/w/d) HR-Consultant/People &amp; Culture](https://haszno.com/hu/allasok/kulso/767493) – Germany · **80** · 🆕
-- [Lehrer / Dozent (all genders) für SAP ABAP/S4 HANA](https://haszno.com/hu/allasok/kulso/767491) – Germany · **80** · 🆕
-- [Teacher/Lehrer Systemadministration &amp; Cyber Security (m/w/d) - 100 % remote](https://haszno.com/hu/allasok/kulso/767485) – Germany · **80** · 🆕
+- [Senior Creative Designer mit Fokus Performance &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/767507) – Germany · **80**
+- [SIS\: Dozent (m/w/d) im Bereich Kita und Schule - voll remote](https://haszno.com/hu/allasok/kulso/767506) – Germany · **80**
+- [Founders Associate - Education &amp; Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/767505) – Germany · **80**
+- [Founders Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/767504) – Germany · **80**
+- [Head of Sales (m/w/d) - voll remote](https://haszno.com/hu/allasok/kulso/767503) – Germany · **80**
+- [Sales Development Representative (SDR) - Türkisch / Arabisch / Russisch / Farsi](https://haszno.com/hu/allasok/kulso/767501) – Germany · **80**
+- [SIS\: Sales Manager / Bildungsberater (m/w/d)](https://haszno.com/hu/allasok/kulso/767499) – Germany · **80**
+- [Teacher (m/w/d) Data Engineer](https://haszno.com/hu/allasok/kulso/767495) – Germany · **80**
+- [Teacher/Lehrer (m/w/d) Digital Accounting](https://haszno.com/hu/allasok/kulso/767494) – Germany · **80**
+- [Teacher/Lehrer (m/w/d) HR-Consultant/People &amp; Culture](https://haszno.com/hu/allasok/kulso/767493) – Germany · **80**
+- [Lehrer / Dozent (all genders) für SAP ABAP/S4 HANA](https://haszno.com/hu/allasok/kulso/767491) – Germany · **80**
+- [Teacher/Lehrer Systemadministration &amp; Cyber Security (m/w/d) - 100 % remote](https://haszno.com/hu/allasok/kulso/767485) – Germany · **80**
 - [Teacher/Lehrer (m/w/d) KI im Berufsalltag - 100% remote, freelance](https://haszno.com/hu/allasok/kulso/494126) – deutschlandweit/germany-wide · **80**
 - [Teacher/Lehrer (m/w/d) Automatisierungstechnik und Robotik - 100% remote](https://haszno.com/hu/allasok/kulso/494121) – deutschlandweit/germany-wide · **80**
 - [Werkstudent IT-Support &amp;amp; Operations (m/w/d)](https://haszno.com/hu/allasok/kulso/453916) – Berlin · **70**
@@ -2499,7 +2500,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Senior AI Engineer (all genders)](https://haszno.com/hu/allasok/kulso/763895) – Berlin, Germany · **71** · 🆕
+- [Senior AI Engineer (all genders)](https://haszno.com/hu/allasok/kulso/763895) – Berlin, Germany · **71**
 
 ## GENO Broker GmbH (2)
 
@@ -3073,7 +3074,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/767483) – Germany · **70** · 🆕
+- [Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/767483) – Germany · **70**
 
 ## Integral De (1)
 
@@ -5879,10 +5880,12 @@ Haszno Score: **76**/100
 
 - [Founders Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/582634) – Berlin · **76**
 
-## STACKIT (61)
+## STACKIT (63)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/783394) – Germania · **76** · 🆕
+- [Mitarbeiter Küche/Service Restaurant Experimenta (m/w/d)](https://haszno.com/hu/allasok/kulso/783393) – Germania · **76** · 🆕
 - [Junior Data Analyst Mobility - Fuhrpark (w/m/d)](https://haszno.com/hu/allasok/kulso/763329) – Germania · **76**
 - [Junior Einkäufer Beschaffung international - Automation &amp;…](https://haszno.com/hu/allasok/kulso/763328) – Germania · **76**
 - [Junior Einkäufer Beschaffung international -…](https://haszno.com/hu/allasok/kulso/763327) – Germania · **76**

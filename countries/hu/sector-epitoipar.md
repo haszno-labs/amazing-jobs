@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-307 open jobs · 211 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
+308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/781684) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/781657) – MŰISZ Iskolaszövetkezet – Szodliget · **78** · 🆕
@@ -159,6 +160,12 @@ Haszno Score: **75**/100
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **73**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
+
+## BMW Group (1)
+
+Haszno Score: **78**/100
+
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78** · 🆕
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 

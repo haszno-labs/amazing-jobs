@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,872 open jobs · 6,867 companies · Haszno Score 71/100 · 🆕 450 new in 24 h
+9,873 open jobs · 6,868 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1501,12 +1501,12 @@ Haszno Score: **75**/100
 
 ## Evlo AI (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/763887) – Austin, TX · **80**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/687509) – Chicago, IL · **82**
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682464) – Boston, MA · **80**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Boston, MA · **77**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Boston, MA · **75**
 
 ## Evolv Technology (1)
 
@@ -9952,7 +9952,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **76** · 🆕
+- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **76**
 - [GTM - AI](https://haszno.com/hu/allasok/kulso/573052) – United States · remote · **71**
 
 ## Kamada (1)

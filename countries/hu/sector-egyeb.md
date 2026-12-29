@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-203 open jobs · 120 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
+204 open jobs · 121 companies · Haszno Score 75/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 - [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – REIZ TECH UAB – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Randstad Hungary – Budapest · **82** · 🆕
@@ -134,9 +135,9 @@ Haszno Score: **95**/100
 
 ## BMW Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **68**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **71**
 
 ## Bonafarm Csoport (1)
 
@@ -646,9 +647,9 @@ Haszno Score: **77**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **70**
 
 ## Puppetworks Budapest Produkcios Kft. (2)
 
@@ -656,6 +657,12 @@ Haszno Score: **75**/100
 
 - [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75** · 🆕
 - [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75** · 🆕
+
+## Quaker Houghton (1)
+
+Haszno Score: **77**/100
+
+- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Budapest · **77** · 🆕
 
 ## Rail clinic s.r.o. (1)
 

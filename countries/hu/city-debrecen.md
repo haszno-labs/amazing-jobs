@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-116 open jobs · 74 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+117 open jobs · 75 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/781593) – Landewyck Magyarország Kft. – Debrecen · **78** · 🆕
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Trenkwalder – Debrecen · **70** · 🆕
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **78** · 🆕
@@ -67,6 +68,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **73**
+
+## BMW Group (1)
+
+Haszno Score: **78**/100
+
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78** · 🆕
 
 ## CATL Debrecen (4)
 

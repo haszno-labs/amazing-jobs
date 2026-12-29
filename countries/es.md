@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+236 open jobs · 109 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – TECDATA ENGINEERING – Spain · **80** · 🆕
@@ -27,7 +27,6 @@
 - [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Twtspain – Spain · **75** · 🆕
 - [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Docplanner – Spain · remote · **78** · 🆕
 - [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – knowmad mood – Spain · **75** · 🆕
-- [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Zexter – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -802,7 +801,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Spain · **70** · 🆕
+- [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Spain · **70**
 
 ## Zone &amp;\#038; Co (1)
 

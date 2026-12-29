@@ -1,11 +1,17 @@
 # Poland – Lengyelország
 
-699 open jobs · 97 companies · Haszno Score 74/100 · 🆕 32 new in 24 h
+705 open jobs · 97 companies · Haszno Score 74/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
+- [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Lux Med – Polonia · **78** · 🆕
+- [Lekarz Dyżurujący / Lekarz Internista / Lekarz Onkolog /…](https://haszno.com/hu/allasok/kulso/783396) – Lux Med – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Gastroenterolog](https://haszno.com/hu/allasok/kulso/783398) – Lux Med – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Endokrynolog](https://haszno.com/hu/allasok/kulso/783399) – Lux Med – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Lux Med – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Lux Med – Polonia · **78** · 🆕
 - [\[MSO\] Senior OpenStack Engineer](https://haszno.com/hu/allasok/kulso/782925) – Software Mind – Poland · **80** · 🆕
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Lingaro – Poland · **77** · 🆕
 - [Customer Success Manager - Remote, Poland](https://haszno.com/hu/allasok/kulso/783000) – Okendo – Poland · **73** · 🆕
@@ -501,7 +507,7 @@ Haszno Score: **69**/100
 
 ## LPP (110)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **76**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **76**
@@ -593,17 +599,17 @@ Haszno Score: **72**/100
 - [Sprzedawca - Sprzedawczyni 0,5 etatu / Sinsay / Park…](https://haszno.com/hu/allasok/kulso/554738) – Polonia · **66**
 - [Category Manager (Beauty)](https://haszno.com/hu/allasok/kulso/550010) – Polonia · **66**
 - [Sprzedawca – Sprzedawczyni 0,88/0,75/0,5/0,25 etatu /…](https://haszno.com/hu/allasok/kulso/550008) – Polonia · **71**
-- [Junior Social Media Specialist (TikTok)](https://haszno.com/hu/allasok/kulso/550006) – Polonia · **74**
-- [PO Dekoratora - Dekoratorki / Reserved / Wiślanka / Żor](https://haszno.com/hu/allasok/kulso/550005) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,75 etatu / Sinsay / Pogoria /…](https://haszno.com/hu/allasok/kulso/550004) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Plaza /…](https://haszno.com/hu/allasok/kulso/550003) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0.88/0,75 etatu / Sinsay / OTO…](https://haszno.com/hu/allasok/kulso/550002) – Polonia · **69**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu](https://haszno.com/hu/allasok/kulso/550001) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Cropp / Retail Park…](https://haszno.com/hu/allasok/kulso/549999) – Polonia · **69**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Galeria…](https://haszno.com/hu/allasok/kulso/549997) – Polonia · **69**
-- [Category Manager (Pets)](https://haszno.com/hu/allasok/kulso/549996) – Polonia · **69**
-- [Lider – Liderka Zmiany / Sinsay / Retail Park / Rypin /…](https://haszno.com/hu/allasok/kulso/549995) – Polonia · **74**
-- [Lider – Liderka Zmiany / Sinsay / Będzin A Centrum / Będzin…](https://haszno.com/hu/allasok/kulso/549994) – Polonia · **74**
+- [Junior Social Media Specialist (TikTok)](https://haszno.com/hu/allasok/kulso/550006) – Polonia · **71**
+- [PO Dekoratora - Dekoratorki / Reserved / Wiślanka / Żor](https://haszno.com/hu/allasok/kulso/550005) – Polonia · **71**
+- [Sprzedawca - Sprzedawczyni 0,75 etatu / Sinsay / Pogoria /…](https://haszno.com/hu/allasok/kulso/550004) – Polonia · **71**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Plaza /…](https://haszno.com/hu/allasok/kulso/550003) – Polonia · **71**
+- [Sprzedawca – Sprzedawczyni 0.88/0,75 etatu / Sinsay / OTO…](https://haszno.com/hu/allasok/kulso/550002) – Polonia · **66**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu](https://haszno.com/hu/allasok/kulso/550001) – Polonia · **71**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Cropp / Retail Park…](https://haszno.com/hu/allasok/kulso/549999) – Polonia · **66**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Galeria…](https://haszno.com/hu/allasok/kulso/549997) – Polonia · **66**
+- [Category Manager (Pets)](https://haszno.com/hu/allasok/kulso/549996) – Polonia · **66**
+- [Lider – Liderka Zmiany / Sinsay / Retail Park / Rypin /…](https://haszno.com/hu/allasok/kulso/549995) – Polonia · **71**
+- [Lider – Liderka Zmiany / Sinsay / Będzin A Centrum / Będzin…](https://haszno.com/hu/allasok/kulso/549994) – Polonia · **71**
 - [Sprzedawca – Sprzedawczyni 0,75/0,5 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/546670) – Polonia · **74**
 - [Category Manager (Toys)](https://haszno.com/hu/allasok/kulso/546669) – Polonia · **69**
 - [Category Manager – Sinsay Quick Home &amp; Accessories](https://haszno.com/hu/allasok/kulso/546668) – Polonia · **74**
@@ -614,10 +620,16 @@ Haszno Score: **72**/100
 - [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **74**
 
-## Lux Med (114)
+## Lux Med (120)
 
 Haszno Score: **72**/100
 
+- [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Polonia · **78** · 🆕
+- [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Endokrynolog](https://haszno.com/hu/allasok/kulso/783399) – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Gastroenterolog](https://haszno.com/hu/allasok/kulso/783398) – Polonia · **76** · 🆕
+- [Lekarz Dyżurujący / Lekarz Internista / Lekarz Onkolog /…](https://haszno.com/hu/allasok/kulso/783396) – Polonia · **76** · 🆕
+- [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Polonia · **78** · 🆕
 - [Konsultant / Konsultantka Infolinii LUX MED](https://haszno.com/hu/allasok/kulso/763336) – Polonia · **76**
 - [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Polonia · **76**
 - [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Polonia · **76**
