@@ -1,20 +1,13 @@
 # Egypt – Egyiptom
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cleopatra Hospitals Group – Cairo, Egypt · **73** · 🆕
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Lamdax – Egypt · **70** · 🆕
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Deloitte – Cairo, Egypt · **80** · 🆕
-
-## Believe (1)
-
-Haszno Score: **65**/100
-
-- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **65**
 
 ## Borders &amp; Gates (1)
 
@@ -26,7 +19,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **73** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **73**
 
 ## Dawam Business Solutions (1)
 
@@ -99,9 +92,9 @@ Haszno Score: **65**/100
 
 ## RE Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **70**
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **65**
 
 ## Rebootmonkey (1)
 

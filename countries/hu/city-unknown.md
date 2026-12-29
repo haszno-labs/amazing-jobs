@@ -36,11 +36,11 @@ Haszno Score: **76**/100
 
 ## Adecco Kft. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77**
-- [Projektvezető](https://haszno.com/hu/allasok/kulso/629733) – Hungary · **72**
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **72**
+- [Projektvezető](https://haszno.com/hu/allasok/kulso/629733) – Hungary · **70**
+- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **70**
 - [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Hungary · **72**
 - [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Hungary · **72**
 
@@ -169,9 +169,9 @@ Haszno Score: **65**/100
 
 ## Avantor (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Account Manager- Nyugat Magyarország (m/f/d)](https://haszno.com/hu/allasok/kulso/475684) – Hungary · **65**
+- [Account Manager- Nyugat Magyarország (m/f/d)](https://haszno.com/hu/allasok/kulso/475684) – Hungary · **67**
 
 ## Axelera AI (1)
 
@@ -746,7 +746,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **82**/100
 
-- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Hungary · remote · **82** · 🆕
+- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Hungary · remote · **82**
 
 ## Emerson (1)
 
@@ -990,9 +990,9 @@ Haszno Score: **62**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **65**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **68**
 
 ## GE HealthCare (1)
 
@@ -1144,9 +1144,9 @@ Haszno Score: **78**/100
 
 ## Huawei Technologies Hungary Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **77**
+- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **75**
 
 ## Humán Centrum Kft. (1)
 
@@ -2276,6 +2276,12 @@ Haszno Score: **64**/100
 Haszno Score: **70**/100
 
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Hungary · **70**
+
+## REIZ TECH UAB (1)
+
+Haszno Score: **65**/100
+
+- [GERMAN-SPEAKING SERVICE DELIVERY MANAGER (EU ONLY)](https://haszno.com/hu/allasok/kulso/777802) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 
 ## Rgm Solution Kft. (2)
 

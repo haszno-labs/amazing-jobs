@@ -1,21 +1,18 @@
 # Ukraine – Ukrajna
 
-28 open jobs · 21 companies · Haszno Score 72/100
+25 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Alcor (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **72**/100
+- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Sigma Software – Ukraine · **73** · 🆕
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **75**
-- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
+## Alcor (1)
 
-## BetterMe (1)
+Haszno Score: **70**/100
 
-Haszno Score: **65**/100
-
-- [Google Ads Demand Gen Specialist](https://haszno.com/hu/allasok/kulso/517106) – Ukraine · **65**
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **70**
 
 ## Binance (1)
 
@@ -23,13 +20,12 @@ Haszno Score: **77**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **77**
 
-## Boosta (3)
+## Boosta (2)
 
 Haszno Score: **74**/100
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **75**
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **73**
-- [VIP Manager \| Partner Company](https://haszno.com/hu/allasok/kulso/517087) – Ukraine · **73**
 
 ## BrainStack (1)
 
@@ -112,11 +108,12 @@ Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **71**
 
-## Sigma Software (1)
+## Sigma Software (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **70**
+- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **73** · 🆕
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **68**
 
 ## Tieto (2)
 
@@ -124,12 +121,6 @@ Haszno Score: **78**/100
 
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78**
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **78**
-
-## Uptech (1)
-
-Haszno Score: **65**/100
-
-- [Rust Engineer](https://haszno.com/hu/allasok/kulso/521340) – Ukraine · **65**
 
 ## Valtech (1)
 

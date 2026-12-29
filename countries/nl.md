@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+176 open jobs · 64 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -403,12 +403,6 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **70**
-
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [Ervaren CRA Nederland (FSP-model)](https://haszno.com/hu/allasok/kulso/517092) – Netherlands · **81**
 
 ## T.W.S Tig Welding Support B.V. (2)
 

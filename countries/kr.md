@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-33 open jobs · 17 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+34 open jobs · 18 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – Inco Network – South Korea · **73** · 🆕
 - [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Harper – Seoul, South Korea · **78** · 🆕
 - [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – New Energy Nexus – South Korea · **73** · 🆕
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Toss – Seoul, South Korea · **72** · 🆕
@@ -86,6 +87,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **78**
+
+## Inco Network (1)
+
+Haszno Score: **73**/100
+
+- [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – South Korea · **73** · 🆕
 
 ## Karrot (1)
 

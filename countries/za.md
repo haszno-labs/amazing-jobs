@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 24 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+36 open jobs · 25 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – Brandtech+ – South Africa · **70** · 🆕
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – Codekeeper – South Africa · **77** · 🆕
 - [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – Codekeeper – South Africa · **77** · 🆕
 - [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – Codekeeper – South Africa · **77** · 🆕
@@ -44,6 +45,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – South Africa · **70** · 🆕
+
+## Brandtech+ (1)
+
+Haszno Score: **70**/100
+
+- [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – South Africa · **70** · 🆕
 
 ## Codekeeper (4)
 
@@ -144,13 +151,12 @@ Haszno Score: **65**/100
 
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
 
-## ReWorks Solutions (3)
+## ReWorks Solutions (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75** · 🆕
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75**
-- [B2B Appointment Setter](https://haszno.com/hu/allasok/kulso/521374) – South Africa · **68**
 
 ## TMA Proactive Partners (1)
 

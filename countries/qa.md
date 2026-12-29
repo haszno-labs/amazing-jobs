@@ -1,6 +1,6 @@
 # Qatar – Katar
 
-2 open jobs · 2 companies · Haszno Score 69/100
+2 open jobs · 2 companies · Haszno Score 67/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,6 @@ Haszno Score: **68**/100
 
 ## PPL Dynamics (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Microsoft Azure Systems Administrator](https://haszno.com/hu/allasok/kulso/675653) – Qatar · **70**
+- [Microsoft Azure Systems Administrator](https://haszno.com/hu/allasok/kulso/675653) – Qatar · **65**

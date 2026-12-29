@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
+- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
+- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Docplanner – Spain · remote · **76** · 🆕
 - [Enterprise GTM Strategist (Europe)](https://haszno.com/hu/allasok/kulso/771630) – Wisor.AI – Spain · **70** · 🆕
 - [Ingeniero/a Sénior en Fiabilidad Humana (HRA)](https://haszno.com/hu/allasok/kulso/771756) – Intertek – Spain · **78** · 🆕
@@ -112,6 +115,12 @@ Haszno Score: **69**/100
 
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **69**
 
+## BMAT (1)
+
+Haszno Score: **70**/100
+
+- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **70** · 🆕
+
 ## Boston Scientific (1)
 
 Haszno Score: **75**/100
@@ -143,23 +152,11 @@ Haszno Score: **69**/100
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **69**
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **69**
 
-## CloudPay (1)
-
-Haszno Score: **70**/100
-
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/521286) – Spain · **70**
-
 ## COMEXI GROUP (1)
 
 Haszno Score: **62**/100
 
 - [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **62**
-
-## Cremanski &amp; Company (1)
-
-Haszno Score: **65**/100
-
-- [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **65**
 
 ## Cresta (1)
 
@@ -175,9 +172,9 @@ Haszno Score: **68**/100
 
 ## Crowdstrike (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Spain · **77**
+- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Spain · **72**
 
 ## CTI (1)
 
@@ -218,6 +215,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **64**
+
+## Exoticca (1)
+
+Haszno Score: **70**/100
+
+- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **70** · 🆕
 
 ## Experience IT (2)
 
@@ -297,12 +300,11 @@ Haszno Score: **73**/100
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Spain · **73**
 - [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **73**
 
-## Grupo NS (2)
+## Grupo NS (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **70**
-- [Cisco Network Engineer (Teletrabajo)](https://haszno.com/hu/allasok/kulso/517094) – Spain · **68**
 
 ## Hopper (1)
 
@@ -695,10 +697,11 @@ Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75**
 
-## Tusclasesparticulares (5)
+## Tusclasesparticulares (6)
 
 Haszno Score: **73**/100
 
+- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **72**

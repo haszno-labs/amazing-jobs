@@ -1,17 +1,16 @@
 # China – Kína
 
-94 open jobs · 53 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+94 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **69** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 - [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – Global LT – China · **70** · 🆕
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – AbbVie – China · **77** · 🆕
-- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
 
 ## ABB (2)
 
@@ -64,7 +63,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77** · 🆕
+- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77**
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **72**
 

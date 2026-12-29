@@ -1,12 +1,8 @@
 # Sopron · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+15 open jobs · 12 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Soproni Vizmu Zrt. – Sopron · **83** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -54,7 +50,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **83** · 🆕
+- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **83**
 - [Rendszerüzemeltető mérnök (diszpécser)](https://haszno.com/hu/allasok/kulso/375420) – Sopron · **78**
 
 ## Tedi Arukereskedelmi Kft. (2)

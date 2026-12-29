@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-243 open jobs · 34 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – PSI CRO – Switzerland · **80** · 🆕
 - [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – ANGEHEUERT – Switzerland · **73** · 🆕
 - [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Genferberg Group – Switzerland · **70** · 🆕
@@ -124,11 +125,17 @@ Haszno Score: **82**/100
 
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **82**
 
+## ifeel (1)
+
+Haszno Score: **70**/100
+
+- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – Switzerland · **70** · 🆕
+
 ## Luware (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **71**
+- [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
 ## Nestlé (36)
 

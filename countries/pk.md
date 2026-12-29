@@ -1,11 +1,13 @@
 # Pakistan – Pakisztán
 
-27 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Mashreq – Pakistan · **75** · 🆕
+- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – HR Ways – Pakistan · **75** · 🆕
 - [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Motive – Pakistan · **77** · 🆕
 - [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – AceCPAs – Pakistan · **75** · 🆕
 
@@ -56,11 +58,12 @@ Haszno Score: **73**/100
 
 - [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **73**
 
-## HR Ways (1)
+## HR Ways (2)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
-- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **63**
+- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75** · 🆕
+- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **68**
 
 ## JWC Distribution Inc. (1)
 
@@ -70,22 +73,23 @@ Haszno Score: **76**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73**
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **68**
 
-## Mashreq (2)
+## Mashreq (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **75** · 🆕
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **70**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **68**
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **77**
+- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **72**
 
 ## Mohsyn (1)
 

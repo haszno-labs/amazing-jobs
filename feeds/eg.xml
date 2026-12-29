@@ -5,15 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T13:11:35.613Z</updated>
-  <entry>
-    <title>AI Engineer – Cleopatra Hospitals Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/763206</id>
-    <link href="https://haszno.com/hu/allasok/kulso/763206"/>
-    <published>2026-12-28T19:44:38.157Z</published>
-    <updated>2026-12-28T19:44:38.157Z</updated>
-    <summary>Cairo, Egypt · Haszno Score 73/100</summary>
-  </entry>
+  <updated>2026-12-29T13:56:01.446Z</updated>
   <entry>
     <title>Marketing Specialist – Lamdax</title>
     <id>https://haszno.com/hu/allasok/kulso/763016</id>
@@ -29,6 +21,14 @@
     <published>2026-12-28T15:45:25.112Z</published>
     <updated>2026-12-28T15:45:25.112Z</updated>
     <summary>Cairo, Egypt · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer – Cleopatra Hospitals Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/763206</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763206"/>
+    <published>2026-12-28T00:00:00.000Z</published>
+    <updated>2026-12-29T13:56:01.446Z</updated>
+    <summary>Cairo, Egypt · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>AI/ML Developer – TP</title>
@@ -75,8 +75,8 @@
     <id>https://haszno.com/hu/allasok/kulso/675610</id>
     <link href="https://haszno.com/hu/allasok/kulso/675610"/>
     <published>2026-12-25T12:09:25.000Z</published>
-    <updated>2026-12-25T12:09:25.000Z</updated>
-    <summary>Egypt · Haszno Score 70/100</summary>
+    <updated>2026-12-29T13:56:01.446Z</updated>
+    <summary>Egypt · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Senior Graphic Designer – webook.com</title>
@@ -181,13 +181,5 @@
     <published>2026-12-19T18:45:51.000Z</published>
     <updated>2026-12-26T19:11:36.471Z</updated>
     <summary>Egypt · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Project Manager (Based in Lebanon, Egypt or Morocco) – Believe</title>
-    <id>https://haszno.com/hu/allasok/kulso/521309</id>
-    <link href="https://haszno.com/hu/allasok/kulso/521309"/>
-    <published>2026-12-19T11:51:14.000Z</published>
-    <updated>2026-12-27T11:11:38.560Z</updated>
-    <summary>Egypt, Lebanon, Morocco · Haszno Score 65/100</summary>
   </entry>
 </feed>

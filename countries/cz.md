@@ -91,9 +91,9 @@ Haszno Score: **64**/100
 
 ## 3DDen s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – Praha · **79**
+- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – Praha · **77**
 
 ## 3K - PROFIL s.r.o. (2)
 

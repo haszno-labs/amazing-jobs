@@ -10131,9 +10131,9 @@ Haszno Score: **67**/100
 
 ## Qest technologies s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **80**
+- [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **77**
 - [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **80**
 
 ## QING DAO YU YANG s.r.o. (1)

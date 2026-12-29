@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-384 open jobs · 225 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+384 open jobs · 225 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 - [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Coface – Hungary · remote · **82** · 🆕
@@ -22,9 +22,6 @@
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 - [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/769686) – Scania Hungaria Kft. – Biatorbágy · **86** · 🆕
 - [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
-- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Unix Auto Kft. – Budapest · **88** · 🆕
-- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Elevenlabs – Hungary · remote · **82** · 🆕
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -232,11 +229,11 @@ Haszno Score: **69**/100
 
 ## Canonical (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/693667) – Budapest · remote · **79**
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/693666) – Budapest · remote · **81**
-- [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **81**
+- [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **76**
 
 ## Capgemini Magyarország Kft. (2)
 
@@ -412,9 +409,9 @@ Haszno Score: **67**/100
 
 ## ecosio (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85**
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **80**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -426,7 +423,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Hungary · remote · **82** · 🆕
+- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Hungary · remote · **82**
 
 ## Enet Magyarország Kft. (1)
 
@@ -1038,7 +1035,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80**
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **89**
 
 ## Pannon Viz Zrt. (1)
@@ -1279,9 +1276,9 @@ Haszno Score: **75**/100
 
 ## Swiss Medical Services Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **85**
+- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **83**
 - [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **83**
 - [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **78**
 
@@ -1432,7 +1429,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **86**/100
 
-- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Budapest · **88** · 🆕
+- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Budapest · **88**
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **83**
 
 ## Valeo (1)

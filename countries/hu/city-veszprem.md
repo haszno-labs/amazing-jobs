@@ -1,12 +1,8 @@
 # Veszprém · Hungary – Magyarország
 
-41 open jobs · 33 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+41 open jobs · 33 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **80** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -34,9 +30,9 @@ Haszno Score: **78**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **81**
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **79**
 
 ## Commit Smart Kft. (1)
 
@@ -132,7 +128,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **80**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **76**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
 

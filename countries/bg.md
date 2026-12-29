@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,189 open jobs · 422 companies · Haszno Score 60/100 · 🆕 49 new in 24 h
+1,189 open jobs · 422 companies · Haszno Score 60/100 · 🆕 50 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – MariaDB – Bulgaria · **78** · 🆕
 - [Сервитьор/ка](https://haszno.com/hu/allasok/kulso/775652) – ЕТ БОЙКО ХРИСТОВ – Шумен · **59** · 🆕
 - [Администратор в студио за красота – Бургас](https://haszno.com/hu/allasok/kulso/775651) – А.П.Бюти компани ЕООД – Бургас · **59** · 🆕
 - [Камериер/ка](https://haszno.com/hu/allasok/kulso/775650) – Голден ЕООД – Априлци · **59** · 🆕
@@ -45,8 +46,7 @@
 - [Контрольор качество / Химик – Разград](https://haszno.com/hu/allasok/kulso/772066) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
 - [Оператор ферментация – Разград](https://haszno.com/hu/allasok/kulso/772065) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
 - [Оператор химическо очистване – Разград](https://haszno.com/hu/allasok/kulso/772064) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Разград · **66** · 🆕
-- [Специалист дигитален маркетинг – София](https://haszno.com/hu/allasok/kulso/772063) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **66** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 10 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -300,6 +300,12 @@ Haszno Score: **51**/100
 
 - [Общи работници в сладоледена фабрика, оператори на машини в Словения](https://haszno.com/hu/allasok/kulso/633395) – Bulgaria · **51**
 
+## MariaDB (1)
+
+Haszno Score: **78**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – Bulgaria · **78** · 🆕
+
 ## MAX STREICHER GmbH &amp; Co. KG auf Aktien (1)
 
 Haszno Score: **59**/100
@@ -319,12 +325,6 @@ Haszno Score: **77**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77**
-
-## MMDSmart Ltd (1)
-
-Haszno Score: **73**/100
-
-- [Telecom SIP Engineer](https://haszno.com/hu/allasok/kulso/521348) – Bulgaria · **73**
 
 ## MV Reinigungsservice GmbH (1)
 

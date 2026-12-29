@@ -1,14 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+46 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Adok Kft. – Budaörs · **78** · 🆕
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Veolia Energia Magyarország Zrt. – Budaörs · **86** · 🆕
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Veolia – Budaörs · **93** · 🆕
 
 ## Adok Kft. (1)
 
@@ -30,9 +29,9 @@ Haszno Score: **72**/100
 
 ## Bbox Solutions Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **73**
+- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **71**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -192,7 +191,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **89**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93** · 🆕
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **90**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**

@@ -290,9 +290,9 @@ Haszno Score: **76**/100
 
 ## Nachhilfeunterricht (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Austria · **77**
+- [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Austria · **72**
 
 ## Navy Federal Credit Union (1)
 

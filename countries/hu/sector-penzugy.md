@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-391 open jobs · 241 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+391 open jobs · 241 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
@@ -17,12 +17,6 @@
 - [Bankfióki tanácsadó - Kiskunhalas (határozott idő)](https://haszno.com/hu/allasok/kulso/760842) – Erste Bank Hungary Zrt. – Kiskunhalas · **88** · 🆕
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Veolia Energia Magyarország Zrt. – Budaörs · **86** · 🆕
 - [Biztosítási ügyintéző](https://haszno.com/hu/allasok/kulso/760844) – Grawe Eletbiztosito Zrt. – Budapest · **78** · 🆕
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Veolia – Budaörs · **93** · 🆕
-- [Kontroller](https://haszno.com/hu/allasok/kulso/760999) – Sanner Hungaria Kft. – Budapest · **78** · 🆕
-- [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761000) – Mol Gbs Magyarország Kft. – Budapest · **83** · 🆕
-- [Vevő folyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761002) – Mol Gbs Magyarország Kft. – Budapest · **83** · 🆕
-- [Group Downstream Trading Finance Senior Business Partner](https://haszno.com/hu/allasok/kulso/761003) – Mol Nyrt. – Budapest · **85** · 🆕
-- [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/761004) – Ilogistic Kft. – Biatorbágy · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -281,7 +275,7 @@ Haszno Score: **79**/100
 
 - [Lakossági banki tanácsadó, pénzkezelő (XIX. kerület, KÖKI Bevásárlóközpont)](https://haszno.com/hu/allasok/kulso/678539) – Budapest · **81**
 - [Valuta-és forintpénztáros (XIV. kerület, Bosnyák téri Fiók)](https://haszno.com/hu/allasok/kulso/660575) – Budapest · **76**
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **81**
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **79**
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
@@ -686,7 +680,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/761004) – Biatorbágy · **78** · 🆕
+- [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/761004) – Biatorbágy · **78**
 
 ## Img Solution Zrt. (1)
 
@@ -1010,8 +1004,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Vevő folyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761002) – Budapest · **83** · 🆕
-- [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761000) – Budapest · **83** · 🆕
+- [Vevő folyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761002) – Budapest · **83**
+- [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761000) – Budapest · **83**
 
 ## MOL Group (6)
 
@@ -1022,13 +1016,13 @@ Haszno Score: **80**/100
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **80**
 - [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **84**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **73**
-- [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **77**
+- [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **75**
 
 ## Mol Nyrt. (1)
 
 Haszno Score: **85**/100
 
-- [Group Downstream Trading Finance Senior Business Partner](https://haszno.com/hu/allasok/kulso/761003) – Budapest · **85** · 🆕
+- [Group Downstream Trading Finance Senior Business Partner](https://haszno.com/hu/allasok/kulso/761003) – Budapest · **85**
 
 ## Msci Kft. (2)
 
@@ -1280,7 +1274,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Kontroller](https://haszno.com/hu/allasok/kulso/760999) – Budapest · **78** · 🆕
+- [Kontroller](https://haszno.com/hu/allasok/kulso/760999) – Budapest · **78**
 
 ## Sanofi (1)
 
@@ -1513,7 +1507,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **93**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93** · 🆕
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 
 ## Veolia Energia Magyarország Zrt. (1)

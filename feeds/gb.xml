@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-29T13:11:35.613Z</updated>
+  <updated>2026-12-29T13:56:01.446Z</updated>
+  <entry>
+    <title>Senior Retail Estates Surveyor – TJX</title>
+    <id>https://haszno.com/hu/allasok/kulso/777784</id>
+    <link href="https://haszno.com/hu/allasok/kulso/777784"/>
+    <published>2026-12-29T13:04:18.000Z</published>
+    <updated>2026-12-29T13:04:18.000Z</updated>
+    <summary>United Kingdom · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Senior Lead - AI Engineer - LLM's and Agents – RES</title>
     <id>https://haszno.com/hu/allasok/kulso/775541</id>
@@ -13,6 +21,14 @@
     <published>2026-12-29T11:43:48.615Z</published>
     <updated>2026-12-29T11:43:48.615Z</updated>
     <summary>Glasgow, Scotland, UK · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Solutions Engineer(London) – Unit21</title>
+    <id>https://haszno.com/hu/allasok/kulso/777844</id>
+    <link href="https://haszno.com/hu/allasok/kulso/777844"/>
+    <published>2026-12-29T11:36:11.000Z</published>
+    <updated>2026-12-29T11:36:11.000Z</updated>
+    <summary>United Kingdom · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Software Engineer II, Backend – Affirm</title>
@@ -389,21 +405,5 @@
     <published>2026-12-27T21:26:31.000Z</published>
     <updated>2026-12-27T21:26:31.000Z</updated>
     <summary>United Kingdom · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Scientific Director – BOLDSCIENCE</title>
-    <id>https://haszno.com/hu/allasok/kulso/747752</id>
-    <link href="https://haszno.com/hu/allasok/kulso/747752"/>
-    <published>2026-12-27T21:24:55.000Z</published>
-    <updated>2026-12-27T21:24:55.000Z</updated>
-    <summary>United Kingdom · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Backend Engineer II – Monzo</title>
-    <id>https://haszno.com/hu/allasok/kulso/747751</id>
-    <link href="https://haszno.com/hu/allasok/kulso/747751"/>
-    <published>2026-12-27T21:24:55.000Z</published>
-    <updated>2026-12-27T21:24:55.000Z</updated>
-    <summary>United Kingdom · Haszno Score 77/100</summary>
   </entry>
 </feed>

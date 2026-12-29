@@ -1,11 +1,12 @@
 # France – Franciaország
 
-719 open jobs · 90 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+714 open jobs · 90 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
 - [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
 - [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – Algolia – France · remote · **80** · 🆕
 - [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – Ajax Systems – France · remote · **80** · 🆕
@@ -159,12 +160,6 @@ Haszno Score: **78**/100
 
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78**
 
-## Cloud Software Group (1)
-
-Haszno Score: **68**/100
-
-- [Principal Application Development Engineer](https://haszno.com/hu/allasok/kulso/521289) – France · **68**
-
 ## Codex (1)
 
 Haszno Score: **67**/100
@@ -284,11 +279,10 @@ Haszno Score: **75**/100
 
 - [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **75**
 
-## GitLab (2)
+## GitLab (1)
 
 Haszno Score: **74**/100
 
-- [Strategic Account Executive, France](https://haszno.com/hu/allasok/kulso/521383) – France · **73**
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **74**
 
 ## Golden Hire (1)
@@ -325,9 +319,9 @@ Haszno Score: **78**/100
 
 ## Hubency (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **60**
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **55**
 
 ## Inato (2)
 
@@ -654,6 +648,12 @@ Haszno Score: **85**/100
 - [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **83**
 - [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **87**
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **84**
+
+## Nagarro (1)
+
+Haszno Score: **80**/100
+
+- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – France · **80** · 🆕
 
 ## niederwieser (1)
 
@@ -1052,17 +1052,13 @@ Haszno Score: **76**/100
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 
-## SEIDOR (7)
+## SEIDOR (3)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77**
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
-- [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
-- [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **70**
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **70**
 
 ## Semperis (2)
 

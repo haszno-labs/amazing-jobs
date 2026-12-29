@@ -1,6 +1,6 @@
 # Japan – Japán
 
-50 open jobs · 31 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+48 open jobs · 29 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,12 +88,6 @@ Haszno Score: **82**/100
 
 - [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82**
 
-## Executive Language Training (1)
-
-Haszno Score: **65**/100
-
-- [Live Online Japanese Language Trainer](https://haszno.com/hu/allasok/kulso/517105) – Japan · **65**
-
 ## Filigran (1)
 
 Haszno Score: **73**/100
@@ -132,12 +126,6 @@ Haszno Score: **80**/100
 Haszno Score: **63**/100
 
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **63**
-
-## Intel Corporation (1)
-
-Haszno Score: **68**/100
-
-- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
 ## Keywords Studios Plc (6)
 

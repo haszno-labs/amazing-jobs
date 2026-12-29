@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-443 open jobs · 255 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+443 open jobs · 255 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -156,9 +156,9 @@ Haszno Score: **55**/100
 
 ## Avantor (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Account Manager- Nyugat Magyarország (m/f/d)](https://haszno.com/hu/allasok/kulso/475684) – Hungary · **65**
+- [Account Manager- Nyugat Magyarország (m/f/d)](https://haszno.com/hu/allasok/kulso/475684) – Hungary · **67**
 
 ## Bardi Auto (5)
 
@@ -291,10 +291,10 @@ Haszno Score: **75**/100
 
 ## Canonical (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/676265) – Budapest · **73**
-- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/676261) – Budapest · remote · **79**
+- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/676265) – Budapest · **68**
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/676261) – Budapest · remote · **74**
 
 ## Carbide Tools Kft. (1)
 

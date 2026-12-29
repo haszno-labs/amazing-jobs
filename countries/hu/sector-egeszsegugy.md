@@ -1,12 +1,11 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-167 open jobs · 103 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+167 open jobs · 103 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/774550) – W Hotels – Budapest · remote · **78** · 🆕
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
@@ -697,7 +696,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/774550) – Budapest · remote · **78** · 🆕
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/777565) – Budapest · remote · **78**
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)
 

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 199 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+290 open jobs · 199 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -21,7 +21,6 @@
 - [Gépész karbantartó](https://haszno.com/hu/allasok/kulso/769649) – Budapesti Gazdasagtudomanyi Egyetem – Budapest · **81** · 🆕
 - [Karbantartó mérnök (Maintenance Engineer)](https://haszno.com/hu/allasok/kulso/760817) – Prysmian Mkm Magyar Kabel Muvek Kft. – Kistelek · **81** · 🆕
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/760990) – Padthaiwokbar Kft. – Budapest · **85** · 🆕
-- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Soproni Vizmu Zrt. – Sopron · **83** · 🆕
 
 ## AFRY (1)
 
@@ -707,9 +706,9 @@ Haszno Score: **78**/100
 
 ## Mateco-Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **84**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **79**
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **79**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
@@ -793,9 +792,9 @@ Haszno Score: **81**/100
 
 ## Mohu Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
+- [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **75**
 
 ## MOL Group (4)
 
@@ -1098,7 +1097,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **83**/100
 
-- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **83** · 🆕
+- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **83**
 
 ## Stadler Magyarország Kft. (1)
 
@@ -1207,7 +1206,7 @@ Haszno Score: **71**/100
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **64**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **64**
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **72**
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **72**
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **70**
 - [Vezetőgépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/572060) – Dunaharaszti · **70**
 - [Gépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/571976) – Dunaharaszti · **70**
 

@@ -1,13 +1,12 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+66 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
-- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Melecs Ews GmbH Magyarországi Fióktelepe – Győr · **83** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -234,7 +233,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **81**/100
 
-- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Győr · **83** · 🆕
+- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Győr · **83**
 - [Funkcionális tesztmérnök](https://haszno.com/hu/allasok/kulso/276505) – Győr · **78**
 
 ## Menton Jobs Kft. (1)

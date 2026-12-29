@@ -1,11 +1,12 @@
 # Indonesia – Indonézia
 
-21 open jobs · 18 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+22 open jobs · 18 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **73** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **73** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **73** · 🆕
@@ -105,9 +106,9 @@ Haszno Score: **83**/100
 
 ## Travelodge Hotels - Asia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **68**
 
 ## Wego Pte Ltd (1)
 
@@ -115,9 +116,10 @@ Haszno Score: **76**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
 
-## WRS Health (2)
+## WRS Health (3)
 
 Haszno Score: **73**/100
 
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **73** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **73** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **73** · 🆕

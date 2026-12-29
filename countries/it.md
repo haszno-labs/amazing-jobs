@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,342 open jobs · 1,113 companies · Haszno Score 67/100 · 🆕 121 new in 24 h
+4,342 open jobs · 1,113 companies · Haszno Score 67/100 · 🆕 120 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (120)
 
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
 - [CASSIERE SETTORE GDO (F/M/NB) - BORGO VIRGILIO (MN)](https://haszno.com/hu/allasok/kulso/777033) – Randstad Divisione E-Search – provincia di Mantova · **66** · 🆕
@@ -48,7 +48,7 @@
 - [MANUTENTORE ELETTRICO JUNIOR](https://haszno.com/hu/allasok/kulso/776997) – ADHR GROUP Monfalcone – Italia · **62** · 🆕
 - [ADDETTO AMMINISTRAZIONE E CONTABILITA'](https://haszno.com/hu/allasok/kulso/776996) – ADHR GROUP Monfalcone – Italia · **62** · 🆕
 - [PROJECT MANAGER TECNICO](https://haszno.com/hu/allasok/kulso/776995) – Adecco Talent Attraction – provincia di Bergamo · **66** · 🆕
-- … 81 more, marked 🆕 in the company list (all parts)
+- … 80 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -3944,7 +3944,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **71**/100
 
-- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74** · 🆕
+- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74**
 - [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **67**
 
 ## Hofmann Services Bergamo (1)
@@ -4738,7 +4738,7 @@ Haszno Score: **52**/100
 Haszno Score: **72**/100
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
-- [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
+- [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **72**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **72**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **72**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **72**

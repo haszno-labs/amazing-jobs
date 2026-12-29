@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+4,642 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -406,12 +406,6 @@ Haszno Score: **77**/100
 - [Time Critical Export Operator](https://haszno.com/hu/allasok/kulso/610979) – West Drayton · **78**
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/554825) – Hounslow · **80**
 - [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **75**
-
-## Ripjar (1)
-
-Haszno Score: **65**/100
-
-- [Principal Engineer - Ripjar Screening](https://haszno.com/hu/allasok/kulso/521239) – United Kingdom · **65**
 
 ## Rise Technical Recruitment Limited (36)
 
@@ -1104,12 +1098,6 @@ Haszno Score: **79**/100
 
 - [Client Account Administrator](https://haszno.com/hu/allasok/kulso/556918) – London · **79**
 
-## Sterlington, PLLC (1)
-
-Haszno Score: **70**/100
-
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521382) – United Kingdom · **70**
-
 ## Stonebridge Executive Search (1)
 
 Haszno Score: **71**/100
@@ -1236,10 +1224,10 @@ Haszno Score: **70**/100
 
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75**
-- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **70**
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **70**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **70**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **70**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
@@ -1765,12 +1753,13 @@ Haszno Score: **82**/100
 - [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **82**
 - [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **82**
 
-## TJX (4)
+## TJX (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77**
-- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77**
+- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **72**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **70**
 
@@ -2030,6 +2019,12 @@ Haszno Score: **76**/100
 
 - [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **76**
 
+## Unit21 (1)
+
+Haszno Score: **73**/100
+
+- [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – United Kingdom · **73** · 🆕
+
 ## University College Birmingham (3)
 
 Haszno Score: **75**/100
@@ -2160,9 +2155,9 @@ Haszno Score: **71**/100
 
 ## Version 1 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **68**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **63**
 
 ## Version 1 Solutions Limited (1)
 
@@ -2322,9 +2317,9 @@ Haszno Score: **79**/100
 
 ## watchTowr (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **70**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **65**
 
 ## Waterworks (1)
 

@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-72 open jobs · 44 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **70** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Closer Consulting – Lisbon, Portugal · remote · **76** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Closer Consulting – Lisbon, Portugal · remote · **74** · 🆕
@@ -43,12 +44,6 @@ Haszno Score: **78**/100
 Haszno Score: **84**/100
 
 - [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Portugal · remote · **84**
-
-## Bitsight (1)
-
-Haszno Score: **68**/100
-
-- [Forward Deployed Engineer Consultant, Professional Services](https://haszno.com/hu/allasok/kulso/521265) – Portugal · **68**
 
 ## BJAK (1)
 
@@ -112,12 +107,11 @@ Haszno Score: **66**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **66**
 
-## Devoteam (2)
+## Devoteam (1)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **78**
-- [Nearshore Sector \| Full Stack &amp; Mobile Engineer (.NET Core, React, Capacitor)](https://haszno.com/hu/allasok/kulso/521253) – Portugal · **70**
 
 ## EDP (1)
 
@@ -231,6 +225,12 @@ Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
 
+## Okendo (1)
+
+Haszno Score: **70**/100
+
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **70** · 🆕
+
 ## Recruityard (1)
 
 Haszno Score: **70**/100
@@ -271,12 +271,11 @@ Haszno Score: **70**/100
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **71**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **69**
 
-## Tether Operations Limited (2)
+## Tether Operations Limited (1)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **83**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **81**
 
 ## TLG Global (1)
 
@@ -296,9 +295,3 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **70** · 🆕
-
-## Velocix Solutions USA Inc. (1)
-
-Haszno Score: **73**/100
-
-- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **73**

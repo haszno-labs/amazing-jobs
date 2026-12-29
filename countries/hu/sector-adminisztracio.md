@@ -546,9 +546,9 @@ Haszno Score: **78**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **65**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **68**
 
 ## GE HealthCare (1)
 
@@ -889,9 +889,9 @@ Haszno Score: **78**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Toborzási szakember](https://haszno.com/hu/allasok/kulso/459192) – Budapest · **86**
+- [Toborzási szakember](https://haszno.com/hu/allasok/kulso/459192) – Budapest · **83**
 
 ## Mbm Auto Kft. (1)
 

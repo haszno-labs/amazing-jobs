@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-248 open jobs · 174 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+248 open jobs · 174 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Rolling Wireless – Budapest · **76** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
@@ -17,7 +17,6 @@
 - [Munkavédelmi specialista](https://haszno.com/hu/allasok/kulso/760907) – Dr Oetker Kft. – Janossomorja · **78** · 🆕
 - [Junior Electrical Engineer - Fresh Graduate](https://haszno.com/hu/allasok/kulso/760816) – Huawei Technologies Hungary Kft. – Budapest · **85** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/760991) – De Dietrich Hungary Kft. – Dunaharaszti · **78** · 🆕
-- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Melecs Ews GmbH Magyarországi Fióktelepe – Győr · **83** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -74,9 +73,9 @@ Haszno Score: **78**/100
 
 ## Bbox Solutions Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **73**
+- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **71**
 
 ## Beck And Partners Kft. (1)
 
@@ -151,9 +150,9 @@ Haszno Score: **71**/100
 
 ## Canonical (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior Site Reliability / Gitops Engineer](https://haszno.com/hu/allasok/kulso/676263) – Budapest · **83**
+- [Senior Site Reliability / Gitops Engineer](https://haszno.com/hu/allasok/kulso/676263) – Budapest · **78**
 
 ## Carsystem Hungaria Kft. (1)
 
@@ -434,7 +433,7 @@ Haszno Score: **82**/100
 
 - [Junior Telecommunication Engineer - Fresh Graduate](https://haszno.com/hu/allasok/kulso/760996) – Budapest · **85** · 🆕
 - [Junior Electrical Engineer - Fresh Graduate](https://haszno.com/hu/allasok/kulso/760816) – Budapest · **85** · 🆕
-- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **77**
+- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **75**
 
 ## HumanField Executive and Specialist Search (1)
 
@@ -616,7 +615,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Győr · **83** · 🆕
+- [Ipari mérnök](https://haszno.com/hu/allasok/kulso/760825) – Győr · **83**
 
 ## Menton Jobs Kft. (1)
 
@@ -645,7 +644,7 @@ Haszno Score: **81**/100
 
 ## MOL Group (9)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Drilling and Workover Engineer](https://haszno.com/hu/allasok/kulso/748521) – Budapest · **82**
 - [LTE projekt szakmérnök](https://haszno.com/hu/allasok/kulso/748518) – Százhalombatta · **84**
@@ -653,9 +652,9 @@ Haszno Score: **81**/100
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **84**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **82**
 - [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **84**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **77**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **77**
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **79**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **75**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **75**
+- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **77**
 
 ## Mol Nyrt. (1)
 

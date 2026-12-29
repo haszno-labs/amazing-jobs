@@ -1,40 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,023 open jobs · 1,576 companies · Haszno Score 73/100 · 🆕 66 new in 24 h
+5,015 open jobs · 1,577 companies · Haszno Score 73/100 · 🆕 69 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## MOKOŠÁK s.r.o. (1)
-
-Haszno Score: **75**/100
-
-- [Vodič/vodička dodávky do 3,5 t – EÚ / Priemerný príjem 2 000 – 3 000 € mesačne. / Hľadáme spoľahlivých vodičov na medzinárodnú dopravu v rámci EÚ](https://haszno.com/hu/allasok/kulso/594757) – Nemecko, Zahraničie - ostatné, Francúzsko · **75**
-
-## molecule.xyz (1)
-
-Haszno Score: **64**/100
-
-- [AI Scientist - Entrepreneur in Residence](https://haszno.com/hu/allasok/kulso/107997) – remote · **64**
-
-## MONEGASQUE LLC (1)
-
-Haszno Score: **83**/100
-
-- [Social Media &amp; Content Manager](https://haszno.com/hu/allasok/kulso/497095) – remote · **83**
-
-## Monetum Group AG (1)
-
-Haszno Score: **73**/100
-
-- [Business Development / Sales](https://haszno.com/hu/allasok/kulso/183580) – remote · **73**
-
-## MoneyGram (1)
-
-Haszno Score: **71**/100
-
-- [Affiliate Program Manager](https://haszno.com/hu/allasok/kulso/601010) – remote · **71**
 
 ## MoneyHash (4)
 
@@ -832,10 +802,10 @@ Haszno Score: **72**/100
 
 ## OXG Glasfaser GmbH (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Category Lead – Material und NE4 (m/w/d)](https://haszno.com/hu/allasok/kulso/671174) – remote · **85**
-- [Kreditorenbuchhalter (m/w/d)](https://haszno.com/hu/allasok/kulso/75131) – remote · **78**
+- [Category Lead – Material und NE4 (m/w/d)](https://haszno.com/hu/allasok/kulso/671174) – remote · **87**
+- [Kreditorenbuchhalter (m/w/d)](https://haszno.com/hu/allasok/kulso/75131) – remote · **80**
 
 ## Oximio (1)
 
@@ -1055,7 +1025,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Staff Platform Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/762043) – Canada, United States · remote · **80** · 🆕
+- [Staff Platform Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/762043) – Canada, United States · remote · **80**
 - [Staff Product Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/737183) – Canada, United Kingdom, United States · remote · **80**
 - [Staff DevOps Engineer (Platform)](https://haszno.com/hu/allasok/kulso/455440) – remote · **70**
 
@@ -1783,12 +1753,13 @@ Haszno Score: **76**/100
 
 - [Quality Assurance Specialist, Global Underwriting Philosophy (18 months, fixed t](https://haszno.com/hu/allasok/kulso/509321) – remote · **76**
 
-## REIZ TECH UAB (2)
+## REIZ TECH UAB (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [GERMAN-SPEAKING ACTIVE DIRECTORY &amp; IDENTITY MANAGEMENT SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/770884) – remote · **68** · 🆕
-- [GERMAN-SPEAKING IT DATABASE ADMINISTRATOR (EU ONLY)](https://haszno.com/hu/allasok/kulso/770883) – remote · **68** · 🆕
+- [GERMAN-SPEAKING SERVICE DELIVERY MANAGER (EU ONLY)](https://haszno.com/hu/allasok/kulso/777059) – remote · **70** · 🆕
+- [GERMAN-SPEAKING ACTIVE DIRECTORY &amp; IDENTITY MANAGEMENT SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/770884) – remote · **70** · 🆕
+- [GERMAN-SPEAKING IT DATABASE ADMINISTRATOR (EU ONLY)](https://haszno.com/hu/allasok/kulso/770883) – remote · **70** · 🆕
 
 ## Religiate Interactive Brand Consulting Pvt Ltd (1)
 
@@ -2515,9 +2486,9 @@ Haszno Score: **78**/100
 
 ## Sigma Software (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/643502) – remote · **76**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/643502) – remote · **74**
 
 ## Sika AG (2)
 
@@ -2862,9 +2833,9 @@ Haszno Score: **73**/100
 
 ## Spotter Labs (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Sales Rep -- Logistics](https://haszno.com/hu/allasok/kulso/609638) – remote · **82**
+- [Sales Rep -- Logistics](https://haszno.com/hu/allasok/kulso/609638) – remote · **80**
 - [Freight Dispatcher \| Remote \| US Logistics \| Immediate Start](https://haszno.com/hu/allasok/kulso/335435) – remote · **70**
 - [Remote FullStack Engineer – React + Django – AI Systems](https://haszno.com/hu/allasok/kulso/256503) – remote · **75**
 - [Remote Backend Django Engineer – AI &amp; Algorithmic Systems](https://haszno.com/hu/allasok/kulso/256501) – remote · **75**
@@ -3222,9 +3193,9 @@ Haszno Score: **62**/100
 
 ## Synthesia (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **62**
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **60**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/631905) – Europe · remote · **60**
 
 ## Synthlane Technologies Private Limited (1)
@@ -3560,9 +3531,9 @@ Haszno Score: **75**/100
 
 ## Tenstorrent (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **69**
+- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **72**
 
 ## Terraformation (1)
 
@@ -4233,10 +4204,12 @@ Haszno Score: **75**/100
 - [Sales Development Representative (SDR) - Virtual Data Rooms\: Europe](https://haszno.com/hu/allasok/kulso/351672) – remote · **75**
 - [Account Executive - Virtual Data Rooms (Europe)](https://haszno.com/hu/allasok/kulso/351640) – remote · **75**
 
-## VAme Ltd (7)
+## VAme Ltd (9)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
+- [B2B Marketing Specialist – Demand Generation &amp; Outbound Campaigns](https://haszno.com/hu/allasok/kulso/777812) – Remote (worldwide) · **81** · 🆕
+- [Media Buyer &amp; Planner](https://haszno.com/hu/allasok/kulso/777810) – Remote (worldwide) · **81** · 🆕
 - [Experienced Freight Agent](https://haszno.com/hu/allasok/kulso/295369) – remote · **83**
 - [DIGITAL GROWTH INTERN – LUXURY RETAIL](https://haszno.com/hu/allasok/kulso/295368) – remote · **83**
 - [B2B Marketing Specialist – Demand Generation &amp; Outbound Campaigns](https://haszno.com/hu/allasok/kulso/295367) – remote · **83**

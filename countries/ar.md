@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-62 open jobs · 46 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+63 open jobs · 47 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **73** · 🆕
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **73** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
 - [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
@@ -59,6 +60,12 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **77** · 🆕
+
+## CommandLink (1)
+
+Haszno Score: **73**/100
+
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **73** · 🆕
 
 ## Consultec-TI (1)
 

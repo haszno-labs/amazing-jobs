@@ -159,9 +159,9 @@ Haszno Score: **72**/100
 
 ## Flosum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **77**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **72**
 
 ## Fusion Consulting (1)
 

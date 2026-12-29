@@ -568,9 +568,9 @@ Haszno Score: **65**/100
 
 ## RockFast (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **68**
+- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **64**
 
 ## ROFAK Solution s.r.o. (1)
 

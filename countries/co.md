@@ -19,10 +19,10 @@ Haszno Score: **83**/100
 
 ## Abbott (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67** · 🆕
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77**
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **72**
 
 ## Applaudo (2)
 
@@ -109,9 +109,9 @@ Haszno Score: **65**/100
 
 ## First Line Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **70**
+- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **65**
 
 ## Five9 (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **70**/100
 
 ## Foundever (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **68**
+- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **70**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **64**/100
 
 ## Mercy Corps (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **70**
+- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
 
 ## Mindrift (7)
 

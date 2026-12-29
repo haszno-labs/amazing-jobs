@@ -1,11 +1,12 @@
 # Philippines – Fülöp-szigetek
 
-178 open jobs · 104 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+176 open jobs · 102 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **70** · 🆕
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
 - [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Level 9 Virtual – Philippines · **70** · 🆕
@@ -20,7 +21,6 @@
 - [Senior Five9 Telephony Admin](https://haszno.com/hu/allasok/kulso/766392) – Inizio Medical – Philippines · remote · **75** · 🆕
 - [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Phil-Am Insurance LLC – Philippines · **78** · 🆕
 - [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
-- [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -118,12 +118,6 @@ Haszno Score: **70**/100
 
 - [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **70**
 
-## Check Point Software (1)
-
-Haszno Score: **68**/100
-
-- [Diamond Support Engineer](https://haszno.com/hu/allasok/kulso/521273) – Philippines · **68**
-
 ## Circle of Greatness (1)
 
 Haszno Score: **65**/100
@@ -200,9 +194,9 @@ Haszno Score: **78**/100
 
 ## Deluxe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **70**
+- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **65**
 
 ## Dexcom (1)
 
@@ -347,10 +341,11 @@ Haszno Score: **65**/100
 
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **65**
 
-## Kinsta (1)
+## Kinsta (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Philippines · **77** · 🆕
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **80**
 
 ## LEVEL (2)
@@ -479,9 +474,9 @@ Haszno Score: **73**/100
 
 ## Quality Home Care\: Michigan Private Duty Aides (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Philippines · **70**
+- [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Philippines · **65**
 
 ## RecruitGo (2)
 
@@ -524,7 +519,7 @@ Haszno Score: **42**/100
 
 - [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **42**
 
-## Satellite Office (6)
+## Satellite Office (5)
 
 Haszno Score: **71**/100
 
@@ -533,7 +528,6 @@ Haszno Score: **71**/100
 - [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **72**
 - [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **70**
 
 ## Scalify (2)
 
@@ -593,12 +587,6 @@ Haszno Score: **68**/100
 
 - [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **68**
 - [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **68**
-
-## Sterlington, PLLC (1)
-
-Haszno Score: **70**/100
-
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521384) – Philippines · **70**
 
 ## Study.com (2)
 
@@ -668,7 +656,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Philippines · **81** · 🆕
+- [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Philippines · **81**
 - [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **81** · 🆕
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81**
 - [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**

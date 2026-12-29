@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## Mateco-Hungary Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **84**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **79**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **74**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **72**
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **70**
 
 ## WHC Reloc (1)
 

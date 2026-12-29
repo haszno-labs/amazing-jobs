@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-101 open jobs · 62 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+99 open jobs · 60 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -159,9 +159,9 @@ Haszno Score: **70**/100
 
 ## FICO (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **77**
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **72**
 
 ## FullStory (1)
 
@@ -199,10 +199,10 @@ Haszno Score: **77**/100
 
 ## Harris (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77**
-- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **77**
+- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **72**
 
 ## Humanforce (1)
 
@@ -313,12 +313,6 @@ Haszno Score: **71**/100
 
 - [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **71**
 
-## ShiftCare (1)
-
-Haszno Score: **65**/100
-
-- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/521274) – Australia · **65**
-
 ## Shura (1)
 
 Haszno Score: **65**/100
@@ -342,12 +336,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **65**
-
-## SS&amp;C Technologies (1)
-
-Haszno Score: **68**/100
-
-- [Sr VMware/Openshift Engineer](https://haszno.com/hu/allasok/kulso/521249) – Australia · **68**
 
 ## St Trinity \| Liviti (2)
 

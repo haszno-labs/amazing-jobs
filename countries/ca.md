@@ -1,11 +1,14 @@
 # Canada – Kanada
 
-394 open jobs · 236 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+392 open jobs · 234 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
+- [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+- [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Fortinet – Canada · **75** · 🆕
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Samsara – Canada · **77** · 🆕
 - [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Prince Rupert Port Authority – Canada · **70** · 🆕
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
@@ -97,12 +100,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **65**
-
-## Amazing Business Results (1)
-
-Haszno Score: **65**/100
-
-- [Marketing Account Manager](https://haszno.com/hu/allasok/kulso/521379) – Canada · **65**
 
 ## AmerisourceBergen (3)
 
@@ -224,9 +221,9 @@ Haszno Score: **76**/100
 
 ## BTA Design Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **70**
+- [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **65**
 
 ## Canada Soccer (1)
 
@@ -254,9 +251,9 @@ Haszno Score: **65**/100
 
 ## CBI Home Health (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – Canada · **70**
+- [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – Canada · **65**
 
 ## Chainguard (1)
 
@@ -288,18 +285,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Director, Client Sales &amp; Insights - Home Durables](https://haszno.com/hu/allasok/kulso/638026) – Canada · **75**
-
-## Clarius Mobile Health (1)
-
-Haszno Score: **65**/100
-
-- [Account Executive](https://haszno.com/hu/allasok/kulso/521338) – Canada · **65**
-
-## Clever Digital Marketing (1)
-
-Haszno Score: **65**/100
-
-- [Account Director, Enterprise](https://haszno.com/hu/allasok/kulso/521396) – Canada · **65**
 
 ## Clipboard (1)
 
@@ -350,12 +335,6 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Canada · **65**
-
-## Crescendo.ai (1)
-
-Haszno Score: **65**/100
-
-- [Solutions Engineer (Canada)](https://haszno.com/hu/allasok/kulso/521260) – Canada · **65**
 
 ## Cresta (1)
 
@@ -482,15 +461,15 @@ Haszno Score: **73**/100
 
 ## Ethicrithm (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Foundry Deployment Strategist - Canada](https://haszno.com/hu/allasok/kulso/675745) – Canada · **70**
+- [Foundry Deployment Strategist - Canada](https://haszno.com/hu/allasok/kulso/675745) – Canada · **65**
 
 ## Ethos Veterinary Health (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sr. Manager of Veterinary Nursing Operations, Canada](https://haszno.com/hu/allasok/kulso/675739) – Canada · **70**
+- [Sr. Manager of Veterinary Nursing Operations, Canada](https://haszno.com/hu/allasok/kulso/675739) – Canada · **65**
 
 ## EvenUp (1)
 
@@ -545,6 +524,12 @@ Haszno Score: **78**/100
 
 - [Technology Lead](https://haszno.com/hu/allasok/kulso/697327) – Canada · **78**
 
+## Fortinet (1)
+
+Haszno Score: **75**/100
+
+- [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Canada · **75** · 🆕
+
 ## Fortive (1)
 
 Haszno Score: **70**/100
@@ -597,9 +582,9 @@ Haszno Score: **80**/100
 
 ## Geseron Employment Consulting Ltd. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **78**
+- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **73**
 
 ## Global Payments (1)
 
@@ -679,6 +664,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Canada · **70** · 🆕
+
+## Hexion Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 
 ## Hopper (1)
 
@@ -920,9 +911,9 @@ Haszno Score: **78**/100
 
 ## Medavie Blue Cross (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Canada · **70**
+- [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Canada · **65**
 
 ## Meter (1)
 
@@ -1147,9 +1138,9 @@ Haszno Score: **72**/100
 
 ## Q4 Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **78**
+- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **73**
 
 ## Resource Environmental Solutions LLC (1)
 
@@ -1182,14 +1173,13 @@ Haszno Score: **66**/100
 
 - [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **66**
 
-## Samsara (4)
+## Samsara (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77** · 🆕
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **75**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **70**
-- [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **70**
 
 ## Sargent &amp; Lundy (1)
 
@@ -1288,11 +1278,12 @@ Haszno Score: **70**/100
 - [Senior Oracle WebLogic/Fusion Middleware Administrator](https://haszno.com/hu/allasok/kulso/573556) – Canada · **70**
 - [Program Management Information Systems (PMIS) Coordinator](https://haszno.com/hu/allasok/kulso/573474) – Canada · **70**
 
-## Staples (1)
+## Staples (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **70**
+- [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Canada · **73** · 🆕
+- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **73**
 
 ## StoreForce (1)
 

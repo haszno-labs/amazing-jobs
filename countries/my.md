@@ -1,17 +1,16 @@
 # Malaysia – Malajzia
 
-25 open jobs · 21 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+25 open jobs · 21 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Manager, Security Engineering and Operations](https://haszno.com/hu/allasok/kulso/771733) – Jonas Software – Malaysia · **80** · 🆕
 - [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – New Energy Nexus – Malaysia · **73** · 🆕
 - [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – NOUS AI, Inc. – Malaysia · **83** · 🆕
 - [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – PRISM – Malaysia · **70** · 🆕
 - [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Binance – Malaysia · remote · **84** · 🆕
-- [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Elsa Talent Solutions Sdn. Bhd. – Malaysia · **70** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -55,7 +54,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Malaysia · **70** · 🆕
+- [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Malaysia · **70**
 
 ## Jonas Software (1)
 
