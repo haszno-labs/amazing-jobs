@@ -4364,9 +4364,9 @@ Haszno Score: **79**/100
 - [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **70**
 - [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **79**
 - [Hľadáme detailistov \| Kontrola kvality Košice \| Mzda 6,30€/hod. (m,ž)](https://haszno.com/hu/allasok/kulso/575081) – Košice · **70**
-- [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – Záborské · **79**
-- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **79**
-- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **79**
+- [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – Záborské · **74**
+- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **74**
+- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **74**
 - [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – Modra · **72**
 - [Pracuj ako teamleader pri výmene foriem v Zavare so skvelou mzdou 1750€.](https://haszno.com/hu/allasok/kulso/574996) – Zavar · **75**
 - [Práca v stabilnej spoločnosti v Hlohovci na 12-hodinové zmeny, prax nie je potrebná.](https://haszno.com/hu/allasok/kulso/574994) – Hlohovec · **75**
@@ -4383,7 +4383,7 @@ Haszno Score: **79**/100
 - [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **86**
 - [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/554195) – Bratislava · **84**
 - [Vianočná brigáda\: Ľahké balenie kníh a hračiek s poobednou zmenou (15\:00 – 21\:45) \| Výplata každý týždeň!](https://haszno.com/hu/allasok/kulso/553757) – na Pantoch, Bratislava, Bratislava · **80**
-- [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **73**
+- [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **68**
 - [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **73**
 - [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **79**
 - [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **77**
@@ -6398,6 +6398,12 @@ Haszno Score: **66**/100
 - [Skladový Manipulant/Skladová Manipulantka - práca v Senci](https://haszno.com/hu/allasok/kulso/582567) – Diaľničná cesta 24, Senec · **66**
 - [Skladník/Skladníčka VZV (2 zmenná prevádzka) - príspevok na dopravu do zamestnania 87,50 - 122,50 €](https://haszno.com/hu/allasok/kulso/579075) – Diaľničná cesta 10C, Senec · **66**
 
+## Kufferath, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Nitra · **73** · 🆕
+
 ## KUGLUF spol. s r.o. (1)
 
 Haszno Score: **64**/100
@@ -7283,12 +7289,12 @@ Haszno Score: **69**/100
 
 ## LOGISTEED Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Obchodník pre logistiku](https://haszno.com/hu/allasok/kulso/580613) – Diaľničná cesta 12, Senec · **75**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/580612) – Diaľničná cesta 12, Senec · **75**
 - [Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/580611) – Diaľničná cesta 12, Senec · **73**
-- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **68**
+- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **73**
 
 ## LOKO TRANS Slovakia, s.r.o. (1)
 

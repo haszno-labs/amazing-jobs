@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 455 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (455)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (443)
 
 - [Specialist, Appeals &amp; Grievances Members - Remote](https://haszno.com/hu/allasok/kulso/784066) – Molina Healthcare – United States · **73** · 🆕
 - [Sr. Coder Abstractor - Inpatient ($4,500 sign on bonus!)](https://haszno.com/hu/allasok/kulso/784069) – Munson Healthcare – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [.NET Application Development Consultant](https://haszno.com/hu/allasok/kulso/784146) – Trility Consulting – United States · **70** · 🆕
 - [Project Services and Installations](https://haszno.com/hu/allasok/kulso/784147) – Prysmian Group – United States · **75** · 🆕
 - [Marketing Specialist, Corporate Brand](https://haszno.com/hu/allasok/kulso/784148) – Henry Schein – United States · **78** · 🆕
-- … 415 more, marked 🆕 in the company list (all parts)
+- … 403 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -548,9 +548,9 @@ Haszno Score: **68**/100
 
 ## A&amp;D Mortgage (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [TPO - Account Executive](https://haszno.com/hu/allasok/kulso/638130) – United States · **65**
+- [TPO - Account Executive](https://haszno.com/hu/allasok/kulso/638130) – United States · **63**
 
 ## A&amp;E Farms (1)
 
@@ -1834,9 +1834,9 @@ Haszno Score: **65**/100
 
 ## American Avenue (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Evictions Manager](https://haszno.com/hu/allasok/kulso/638117) – United States · **68**
+- [Evictions Manager](https://haszno.com/hu/allasok/kulso/638117) – United States · **66**
 
 ## American Bureau of Shipping (1)
 
@@ -3128,8 +3128,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/776767) – United States · remote · **68** · 🆕
-- [Senior Manager, Sales Technology &amp; AI Enablement](https://haszno.com/hu/allasok/kulso/776763) – United States · remote · **80** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/776767) – United States · remote · **68**
+- [Senior Manager, Sales Technology &amp; AI Enablement](https://haszno.com/hu/allasok/kulso/776763) – United States · remote · **80**
 
 ## Axion (2)
 
@@ -8746,9 +8746,9 @@ Haszno Score: **68**/100
 
 ## Clearway Health (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Trauma Registrar (Per Diem, Days)](https://haszno.com/hu/allasok/kulso/638128) – United States · **65**
+- [Trauma Registrar (Per Diem, Days)](https://haszno.com/hu/allasok/kulso/638128) – United States · **63**
 
 ## Cleavs Family Market LLC (1)
 
@@ -9138,9 +9138,9 @@ Haszno Score: **67**/100
 
 ## Collage Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Research Analyst, Custom Insights &amp; Strategy](https://haszno.com/hu/allasok/kulso/638147) – United States · **65**
+- [Research Analyst, Custom Insights &amp; Strategy](https://haszno.com/hu/allasok/kulso/638147) – United States · **63**
 
 ## Collectively (1)
 
@@ -10846,14 +10846,14 @@ Haszno Score: **75**/100
 
 ## Databricks (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/766387) – United States · remote · **80**
 - [Enterprise Account Executive, Federal Civilian](https://haszno.com/hu/allasok/kulso/766385) – United States · remote · **80**
 - [Enterprise Account Executive, Federal Financials](https://haszno.com/hu/allasok/kulso/766383) – United States · remote · **80**
 - [Enterprise Account Executive - Financial Services](https://haszno.com/hu/allasok/kulso/766381) – United States · remote · **80**
 - [Enterprise Account Executive - Retail](https://haszno.com/hu/allasok/kulso/766380) – United States · remote · **80**
-- [Sr. Specialist Solutions Architect - AI Natives](https://haszno.com/hu/allasok/kulso/638123) – United States · **72**
+- [Sr. Specialist Solutions Architect - AI Natives](https://haszno.com/hu/allasok/kulso/638123) – United States · **70**
 
 ## DataCore (1)
 
@@ -11358,9 +11358,9 @@ Haszno Score: **74**/100
 
 ## Deluxe Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/638119) – United States · **65**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/638119) – United States · **63**
 
 ## Demand Drive Solutions LLC (1)
 

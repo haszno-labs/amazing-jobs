@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T05:11:34.813Z</updated>
+  <updated>2026-12-30T09:11:27.213Z</updated>
+  <entry>
+    <title>AI Developer – CAA Club Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/786532</id>
+    <link href="https://haszno.com/hu/allasok/kulso/786532"/>
+    <published>2026-12-30T08:43:31.144Z</published>
+    <updated>2026-12-30T08:43:31.144Z</updated>
+    <summary>Vaughan, Ontario, Canada · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Graphic Web Designer – AI Talent Hire</title>
     <id>https://haszno.com/hu/allasok/kulso/784119</id>
@@ -397,13 +405,5 @@
     <published>2026-12-27T16:22:58.000Z</published>
     <updated>2026-12-29T13:11:35.613Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Full Stack Engineer – 3Y Health</title>
-    <id>https://haszno.com/hu/allasok/kulso/746672</id>
-    <link href="https://haszno.com/hu/allasok/kulso/746672"/>
-    <published>2026-12-27T16:22:54.000Z</published>
-    <updated>2026-12-27T16:22:54.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

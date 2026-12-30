@@ -1,11 +1,13 @@
 # Romania – Románia
 
-2,017 open jobs · 551 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+2,019 open jobs · 552 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Concentrix Romania – Iași (Iași) · **76** · 🆕
+- [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL – București · **81** · 🆕
 - [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
@@ -172,7 +174,7 @@ Haszno Score: **75**/100
 
 ## Airbus (41)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/710178) – București · **80**
 - [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/710177) – Brașov · **74**
@@ -194,7 +196,7 @@ Haszno Score: **74**/100
 - [ERP S4HANA BASIS Expert (On-Premise - Cloud)](https://haszno.com/hu/allasok/kulso/681928) – Brașov · **78**
 - [Montator subansamble - Celule](https://haszno.com/hu/allasok/kulso/681926) – Brașov · **74**
 - [Controlor-Inspector-Calitate-Assembly](https://haszno.com/hu/allasok/kulso/645440) – Brașov · **76**
-- [Practicant-Logistica](https://haszno.com/hu/allasok/kulso/645439) – Brașov · **76**
+- [Practicant-Logistica](https://haszno.com/hu/allasok/kulso/645439) – Brașov · **71**
 - [Installation and Commissioning Engineer](https://haszno.com/hu/allasok/kulso/623131) – București · **71**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/623130) – București · **73**
 - [Talent Acquisition Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/613831) – București · **68**
@@ -210,7 +212,7 @@ Haszno Score: **74**/100
 - [Operator-MUSA-strungar](https://haszno.com/hu/allasok/kulso/547268) – Brașov · **70**
 - [Document Management Specialist](https://haszno.com/hu/allasok/kulso/547267) – București · **76**
 - [Position-NC-Machine-Operator](https://haszno.com/hu/allasok/kulso/547078) – Brașov · **70**
-- [Logistician-Iesire-Marfa](https://haszno.com/hu/allasok/kulso/547077) – Brașov · **74**
+- [Logistician-Iesire-Marfa](https://haszno.com/hu/allasok/kulso/547077) – Brașov · **69**
 - [Montator Subasansamble Spante](https://haszno.com/hu/allasok/kulso/547074) – Brașov · **65**
 - [Montator subansamble - Process Line](https://haszno.com/hu/allasok/kulso/547070) – Brașov · **72**
 - [Stivuitorist](https://haszno.com/hu/allasok/kulso/547068) – Brașov · **69**
@@ -554,9 +556,9 @@ Haszno Score: **72**/100
 
 ## Autonom (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Inginer Software Piatra Neamt](https://haszno.com/hu/allasok/kulso/612939) – Piatra-Neamț · **57**
+- [Inginer Software Piatra Neamt](https://haszno.com/hu/allasok/kulso/612939) – Piatra-Neamț · **54**
 
 ## AUTOWORLD SRL (1)
 
@@ -946,11 +948,12 @@ Haszno Score: **74**/100
 
 - [Inginer ofertare instalatii mecanice/electrice](https://haszno.com/hu/allasok/kulso/556432) – București · **74**
 
-## Concentrix Romania (1)
+## Concentrix Romania (2)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
-- [Customer Representative with German – Bucharest](https://haszno.com/hu/allasok/kulso/607163) – București · **67**
+- [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Iași (Iași) · **76** · 🆕
+- [Customer Representative with German – Bucharest](https://haszno.com/hu/allasok/kulso/607163) – București · **72**
 
 ## Concord (1)
 
@@ -1157,7 +1160,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Piatra-Neamț · **82**
+- [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Piatra-Neamț · **80**
 - [Electrician (606)](https://haszno.com/hu/allasok/kulso/613146) – Iași (Iași) · **64**
 - [Electrician Exploatare Sisteme de Măsurare Inteligentă (669)](https://haszno.com/hu/allasok/kulso/612642) – Suceava · **80**
 - [Operator Distribuție Gaze Naturale (1752)](https://haszno.com/hu/allasok/kulso/612640) – Timișoara · **80**
@@ -2611,9 +2614,9 @@ Haszno Score: **67**/100
 
 ## Libra Internet Bank (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Timișoara · **80**
+- [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Timișoara · **78**
 - [Reporting Specialist - Divizia Administrarea Riscurilor](https://haszno.com/hu/allasok/kulso/612950) – București · **75**
 
 ## LIBRA INTERNET BANK SA (1)
@@ -2727,6 +2730,12 @@ Haszno Score: **60**/100
 Haszno Score: **67**/100
 
 - [Manager / Director Magazin (Store Manager) Made By Society - Salariu NET pana la 13.000RON](https://haszno.com/hu/allasok/kulso/612644) – București · **67**
+
+## MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL (1)
+
+Haszno Score: **81**/100
+
+- [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – București · **81** · 🆕
 
 ## MAHLE (2)
 
@@ -3568,9 +3577,9 @@ Haszno Score: **66**/100
 
 ## Regnology (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **70**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **68**
 
 ## Remote Labs SRL (24)
 
@@ -4347,11 +4356,11 @@ Haszno Score: **67**/100
 
 ## THYSSENKRUPP BILSTEIN S.A. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Prototype shop Technician / Engineer](https://haszno.com/hu/allasok/kulso/633323) – Sibiu · **74**
-- [Test Engineer / Validation Engineer](https://haszno.com/hu/allasok/kulso/633322) – Sibiu · **76**
-- [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – Sibiu · **72**
+- [Prototype shop Technician / Engineer](https://haszno.com/hu/allasok/kulso/633323) – Sibiu · **72**
+- [Test Engineer / Validation Engineer](https://haszno.com/hu/allasok/kulso/633322) – Sibiu · **74**
+- [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – Sibiu · **70**
 
 ## TIAB (1)
 
@@ -4628,10 +4637,10 @@ Haszno Score: **77**/100
 
 ## Weidmuller (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Baia Mare · **70**
-- [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Baia Mare · **70**
+- [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Baia Mare · **68**
+- [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Baia Mare · **68**
 
 ## Welo Global (1)
 

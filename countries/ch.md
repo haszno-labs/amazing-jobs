@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+250 open jobs · 35 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – adesso Schweiz AG – Basel, Switzerland · **84** · 🆕
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Nestlé – Elvetia · **78** · 🆕
 - [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – SBB CFF FFS – Elvetia · **76** · 🆕
@@ -47,10 +48,11 @@ Haszno Score: **74**/100
 
 - [Senior Software Engineer - C Sharp / dot NET](https://haszno.com/hu/allasok/kulso/556394) – Zurich · **74**
 
-## adesso Schweiz AG (2)
+## adesso Schweiz AG (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **84** · 🆕
 - [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **84**
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **71**
 

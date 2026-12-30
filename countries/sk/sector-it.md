@@ -911,9 +911,9 @@ Haszno Score: **81**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **71**
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **66**
 - [IT špecialista/špecialistka pre Power BI](https://haszno.com/hu/allasok/kulso/543940) – Trenčiansky kraj · **65**
 
 ## LYNX s.r.o. (1)

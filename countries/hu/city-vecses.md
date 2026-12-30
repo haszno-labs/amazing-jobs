@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-28 open jobs · 19 companies · Haszno Score 75/100
+27 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,16 +18,10 @@ Haszno Score: **71**/100
 
 ## Bosch (2)
 
-Haszno Score: **95**/100
+Haszno Score: **94**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **95**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **95**
-
-## Bosch Group (1)
-
-Haszno Score: **59**/100
-
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **59**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **92**
 
 ## CEVA Logistics (4)
 

@@ -1,11 +1,12 @@
 # India
 
-344 open jobs · 218 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
+345 open jobs · 218 companies · Haszno Score 72/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
+- [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Deloitte – Pune Division, Maharashtra, India · **78** · 🆕
 - [IT Associate - AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/785778) – Kaplan Middle East &amp; North Africa – Mumbai, Maharashtra, India · remote · **73** · 🆕
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/784768) – BairesDev – Bhopal, Madhya Pradesh, India · remote · **80** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – Sun King – India · **73** · 🆕
@@ -45,8 +46,7 @@
 - [Frontend Developer Fresher](https://haszno.com/hu/allasok/kulso/777933) – Rezifi – India · **75** · 🆕
 - [AI Engineer Fresher](https://haszno.com/hu/allasok/kulso/777934) – Rezifi – India · **75** · 🆕
 - [Backend Developer Fresher](https://haszno.com/hu/allasok/kulso/777935) – Rezifi – India · **75** · 🆕
-- [Full Stack Node.js Developer](https://haszno.com/hu/allasok/kulso/777936) – Rezifi – India · **75** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -396,10 +396,11 @@ Haszno Score: **71**/100
 
 - [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **71**
 
-## Deloitte (1)
+## Deloitte (2)
 
 Haszno Score: **78**/100
 
+- [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Pune Division, Maharashtra, India · **78** · 🆕
 - [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/777995) – Chennai, Tamil Nadu, India · **78** · 🆕
 
 ## Delta Exchange (1)
@@ -1229,9 +1230,9 @@ Haszno Score: **73**/100
 
 ## SkyCell AG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – India · **74**
+- [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – India · **76**
 
 ## Solvative (1)
 
@@ -1269,10 +1270,10 @@ Haszno Score: **81**/100
 
 ## Sprinto (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/657509) – India · **73**
-- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **73**
+- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **71**
 
 ## SS&amp;C Technologies (2)
 

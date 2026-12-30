@@ -1229,7 +1229,7 @@ Haszno Score: **70**/100
 - [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **64**
 - [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **62**
 - [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **62**
-- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **67**
+- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **62**
 - [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **62**
 - [Elektrotechnický/á Inžinier/ka](https://haszno.com/hu/allasok/kulso/544171) – Žilina · **67**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **67**
@@ -1352,8 +1352,8 @@ Haszno Score: **72**/100
 - [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Nitriansky kraj · **78**
 - [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **76**
 - [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **64**
-- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **69**
-- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **69**
+- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **64**
+- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **64**
 - [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **67**
 - [Učiteľ Biológie s aktívnou angličtinou pre súkromné gymnázium m/ž](https://haszno.com/hu/allasok/kulso/545614) – Trnava · **69**
 - [Process Quality Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/545604) – Košice · **73**

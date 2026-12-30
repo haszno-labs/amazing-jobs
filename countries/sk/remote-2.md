@@ -1,12 +1,98 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,192 open jobs · 1,212 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+3,202 open jobs · 1,217 companies · Haszno Score 73/100 · 🆕 36 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## water IT Security GmbH (5)
+
+Haszno Score: **83**/100
+
+- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
+- [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **84**
+- [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
+- [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
+- [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
+
+## Wavelength Network (1)
+
+Haszno Score: **64**/100
+
+- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
+
+## Wayflyer (4)
+
+Haszno Score: **66**/100
+
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **68**
+- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **64**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **64**
+- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **66**
+
+## Wazo (1)
+
+Haszno Score: **67**/100
+
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/185242) – remote · **67**
+
+## We are Tims (1)
+
+Haszno Score: **65**/100
+
+- [Fullstack Engineer (AI Product)](https://haszno.com/hu/allasok/kulso/101287) – remote · **65**
+
+## We Love X (1)
+
+Haszno Score: **67**/100
+
+- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **67**
+
+## Webio (2)
+
+Haszno Score: **75**/100
+
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/243417) – remote · **75**
+- [Data Scientist - Full Time\_](https://haszno.com/hu/allasok/kulso/243370) – remote · **75**
+
+## WebPros (1)
+
+Haszno Score: **72**/100
+
+- [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **72**
+
+## WeCookIT (1)
+
+Haszno Score: **72**/100
+
+- [Partner Investor / Sales Director (management buy-in, joint ventures)](https://haszno.com/hu/allasok/kulso/392000) – remote · **72**
+
+## Weflow (1)
+
+Haszno Score: **72**/100
+
+- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **72**
+
+## Weiler Consult GmbH (1)
+
+Haszno Score: **76**/100
+
+- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **76**
+
+## Welo Global (7)
+
+Haszno Score: **79**/100
+
+- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
+- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
+- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
+- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **78**
+- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
+- [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
+- [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
 
 ## WeRobot - Beyond digital (2)
 
@@ -154,7 +240,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
+- [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **78**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **75**
@@ -206,9 +292,9 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (6)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
+- [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **71**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **67**

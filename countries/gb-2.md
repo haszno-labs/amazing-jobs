@@ -1,17 +1,23 @@
 # United Kingdom – Egyesült Királyság
 
-4,612 open jobs · 1,080 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,635 open jobs · 1,084 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
 
-## Reed (272)
+## Reed (278)
 
 Haszno Score: **76**/100
 
+- [Retail Media Manager (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785825) – Plymouth · **80**
+- [New Business Lead (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785824) – Plymouth · **78**
+- [Compliance Executive (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785823) – Plymouth · **78**
+- [Stock Analyst - Loss Prevention Temp-Perm](https://haszno.com/hu/allasok/kulso/785822) – Plymouth · **74**
+- [Tax Manager Temp-Perm](https://haszno.com/hu/allasok/kulso/785821) – Plymouth · **78**
+- [Administrator- temp 6 weeks](https://haszno.com/hu/allasok/kulso/785811) – Tewkesbury · **76**
 - [Temporary Credit Controller needed ASAP!](https://haszno.com/hu/allasok/kulso/784775) – Wokingham · **73**
-- [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **80**
+- [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **78**
 - [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **80**
 - [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **76**
 - [Customer Services Temporary - 6 Months](https://haszno.com/hu/allasok/kulso/753938) – Crawley · **80**
@@ -374,10 +380,11 @@ Haszno Score: **73**/100
 
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – United Kingdom · **73** · 🆕
 
-## RGB Recruitment (3)
+## RGB Recruitment (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Senior Design Manager Temporary Works](https://haszno.com/hu/allasok/kulso/785863) – Bristol · **76**
 - [Working Site Supervisor](https://haszno.com/hu/allasok/kulso/606238) – Okehampton · **72**
 - [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557301) – Longbridge · **71**
 - [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557298) – Bristol · **69**
@@ -813,11 +820,12 @@ Haszno Score: **78**/100
 
 - [External Quality Auditor](https://haszno.com/hu/allasok/kulso/553523) – Buxton · remote · **78**
 
-## Sharp Consultancy (1)
+## Sharp Consultancy (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
-- [Assistant Accountant](https://haszno.com/hu/allasok/kulso/620013) – Sheffield · **69**
+- [Temporary Purchase Ledger Clerk](https://haszno.com/hu/allasok/kulso/785807) – Bradford · **74**
+- [Assistant Accountant](https://haszno.com/hu/allasok/kulso/620013) – Sheffield · **74**
 
 ## SHEER JOBS LIMITED (1)
 
@@ -868,11 +876,12 @@ Haszno Score: **69**/100
 
 - [Experienced Scientist \| Semiconductor Materials &amp; Device R&amp;D](https://haszno.com/hu/allasok/kulso/613002) – Stockport · **69**
 
-## Sizewell C (1)
+## Sizewell C (2)
 
-Haszno Score: **66**/100
+Haszno Score: **70**/100
 
-- [Groundworker Sizewell C](https://haszno.com/hu/allasok/kulso/555127) – Sizewell · **66**
+- [Temporary Works &amp; MEWP Coordinator Sizewell C](https://haszno.com/hu/allasok/kulso/785806) – Sizewell · **71**
+- [Groundworker Sizewell C](https://haszno.com/hu/allasok/kulso/555127) – Sizewell · **69**
 
 ## SJC Partners (4)
 
@@ -2596,11 +2605,12 @@ Haszno Score: **84**/100
 - [Professional Indemnity Solicitor](https://haszno.com/hu/allasok/kulso/557567) – Bristol · **81**
 - [Graduate Project Support Engineer](https://haszno.com/hu/allasok/kulso/556407) – Port Talbot · **81**
 
-## YourRecruit Ltd (1)
+## YourRecruit Ltd (2)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [Lettings Negotiator - Part-time](https://haszno.com/hu/allasok/kulso/612189) – Caterham · **79**
+- [Finance Assistant - Part-time/Temp](https://haszno.com/hu/allasok/kulso/785862) – Whyteleafe · **82**
+- [Lettings Negotiator - Part-time](https://haszno.com/hu/allasok/kulso/612189) – Caterham · **84**
 
 ## Zachary Daniels (24)
 

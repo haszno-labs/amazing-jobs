@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,802 open jobs · 3,704 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+10,803 open jobs · 3,705 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,192)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,202)
 
 ## By city – Települések szerint
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,589 | 12 |
 | [Košice](sk/city-kosice.md) | 546 |  |
-| [Nitra](sk/city-nitra.md) | 374 | 1 |
+| [Nitra](sk/city-nitra.md) | 375 | 2 |
 | [Trnava](sk/city-trnava.md) | 282 |  |
 | [Žilina](sk/city-zilina.md) | 271 | 1 |
 | [Prešov](sk/city-presov.md) | 195 | 1 |
@@ -120,7 +120,7 @@
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 568 | 3 |
 | [IT](sk/sector-it.md) | 542 | 5 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 509 | 1 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 475 |  |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 476 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 294 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 254 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 149 | 1 |
@@ -135,11 +135,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Devoteam – Bratislava · **84** · 🆕
 - [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Devoteam – Bratislava · **82** · 🆕
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Revalize – Slovakia · remote · **78** · 🆕
+- [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/784807) – BENU / PHOENIX – Topoľčany · **78** · 🆕
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/784806) – ČSOB Finančná skupina – Zvolen · **78** · 🆕
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/784805) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **86** · 🆕

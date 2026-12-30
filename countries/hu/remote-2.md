@@ -1,12 +1,93 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,403 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+3,413 open jobs · 1,252 companies · Haszno Score 73/100 · 🆕 37 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Tricentis (1)
+
+Haszno Score: **58**/100
+
+- [Lead Customer Value Consultant - Germany](https://haszno.com/hu/allasok/kulso/486511) – Europe · remote · **58**
+
+## Trimble (2)
+
+Haszno Score: **75**/100
+
+- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Hungary, Portugal, Spain · remote · **80**
+- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **69**
+
+## Trindent Consulting (1)
+
+Haszno Score: **63**/100
+
+- [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**
+
+## Tripledot Studios (3)
+
+Haszno Score: **76**/100
+
+- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **76**
+- [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
+
+## TripleTen (1)
+
+Haszno Score: **74**/100
+
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **74**
+
+## TRM Labs (3)
+
+Haszno Score: **78**/100
+
+- [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://haszno.com/hu/allasok/kulso/776436) – remote · **76**
+- [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **84**
+- [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **74**
+
+## TrueCommerce (1)
+
+Haszno Score: **71**/100
+
+- [Manager, TechOps](https://haszno.com/hu/allasok/kulso/199785) – remote · **71**
+
+## TrueContext (1)
+
+Haszno Score: **69**/100
+
+- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
+
+## Trustpair (1)
+
+Haszno Score: **71**/100
+
+- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/733894) – remote · **71**
+
+## Truvio (3)
+
+Haszno Score: **71**/100
+
+- [Solution Advisory](https://haszno.com/hu/allasok/kulso/319239) – remote · **76**
+- [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/2138) – remote · **68**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/2004) – remote · **70**
+
+## TryHackMe (3)
+
+Haszno Score: **75**/100
+
+- [Machine Learning Engineer (Mid/Senior)](https://haszno.com/hu/allasok/kulso/566834) – remote · **71**
+- [Growth &amp; Product Marketing Manager](https://haszno.com/hu/allasok/kulso/553230) – remote · **76**
+- [B2B CRM &amp; Lifecycle Contractor (6-month FTC)](https://haszno.com/hu/allasok/kulso/553219) – remote · **78**
+
+## TS Imagine (1)
+
+Haszno Score: **72**/100
+
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **72**
 
 ## TSMG (2)
 
@@ -27,10 +108,11 @@ Haszno Score: **76**/100
 
 - [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
-## Tulip Interfaces (2)
+## Tulip Interfaces (3)
 
 Haszno Score: **84**/100
 
+- [Senior Customer Success Manager, Life Sciences](https://haszno.com/hu/allasok/kulso/786248) – remote · **85** · 🆕
 - [Continuous Improvement Project Manager](https://haszno.com/hu/allasok/kulso/595962) – EMEA - Remote · **85**
 - [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **82**
 
@@ -42,10 +124,11 @@ Haszno Score: **76**/100
 - [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **76**
 - [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **73**
 
-## Twtspain (2)
+## Twtspain (3)
 
 Haszno Score: **77**/100
 
+- [Cybersecurity IT Specialist, EU (100% remote) - International client](https://haszno.com/hu/allasok/kulso/786179) – remote · **78** · 🆕
 - [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/785660) – remote · **78**
 - [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **76**
 
@@ -775,7 +858,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
+- [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **78**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **75**
@@ -828,9 +911,9 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (7)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
+- [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **71**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **67**

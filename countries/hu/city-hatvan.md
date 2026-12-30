@@ -33,9 +33,9 @@ Haszno Score: **73**/100
 
 ## Johnson Electric Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **73**
+- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **71**
 
 ## Lidl (1)
 

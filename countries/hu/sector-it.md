@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-384 open jobs · 223 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+384 open jobs · 223 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Head of IT Security](https://haszno.com/hu/allasok/kulso/783418) – IdomSoft Zrt. – 13th district of Budapest · **88** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
@@ -14,7 +14,6 @@
 - [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Cloud Network Technology Kft. – Komárom · **78** · 🆕
 - [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/781693) – Baromfi Coop Kft. – Nyirkercs · **78** · 🆕
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
-- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Coface – Hungary · remote · **82** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -228,9 +227,9 @@ Haszno Score: **69**/100
 
 ## Canonical (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/693667) – Budapest · remote · **79**
+- [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/693667) – Budapest · remote · **74**
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/693666) – Budapest · remote · **81**
 - [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **74**
 
@@ -281,7 +280,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Hungary · remote · **82** · 🆕
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Hungary · remote · **82**
 
 ## Commit Smart Kft. (1)
 
@@ -534,7 +533,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **89**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **96**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **94**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **94**
 - [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/604607) – Budapest, Hungary · **96**
 - [Senior C++ Software Engineer, 3D Desktop Application](https://haszno.com/hu/allasok/kulso/373187) – Budapest, Hungary · **93**
@@ -1481,9 +1480,9 @@ Haszno Score: **62**/100
 
 ## WorldQuant (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Low Latency C++ Developer](https://haszno.com/hu/allasok/kulso/693665) – Budapest · **80**
+- [Low Latency C++ Developer](https://haszno.com/hu/allasok/kulso/693665) – Budapest · **75**
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – Budapest · **80**
 - [Software Engineer (Java/Python)](https://haszno.com/hu/allasok/kulso/216879) – Budapest · **88**
 

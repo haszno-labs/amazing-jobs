@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-374 open jobs · 192 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+375 open jobs · 193 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
@@ -620,6 +621,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Kontrolór/ka kvality - Potravinárska výroba](https://haszno.com/hu/allasok/kulso/553893) – Na Priehon 50, Dolné Krškany, Nitra · **77**
+
+## Kufferath, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Nitra · **73** · 🆕
 
 ## L &amp; Š, s.r.o. (1)
 

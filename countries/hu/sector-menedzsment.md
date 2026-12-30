@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-583 open jobs · 367 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+583 open jobs · 367 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
@@ -17,7 +17,6 @@
 - [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Diageo – Budapest · **78** · 🆕
 - [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Cib Bank Zrt. – Hungary · **70** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/773645) – EUROAPI – Budapest · **80** · 🆕
-- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Rheinmetall – Zalaegerszeg · **70** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1819,7 +1818,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **70** · 🆕
+- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **70**
 - [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/575340) – Várpalota · **75**
 - [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **73**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**
@@ -2407,9 +2406,9 @@ Haszno Score: **89**/100
 
 ## WorldQuant (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Specialist Portfolio Manager](https://haszno.com/hu/allasok/kulso/693663) – Budapest · **78**
+- [Specialist Portfolio Manager](https://haszno.com/hu/allasok/kulso/693663) – Budapest · **73**
 
 ## Yettel Hungary (3)
 

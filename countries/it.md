@@ -1,13 +1,31 @@
 # Italy – Olaszország
 
-4,344 open jobs · 1,110 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,353 open jobs · 1,111 companies · Haszno Score 67/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [ADDETTA/O VENDITA FULL TIME](https://haszno.com/hu/allasok/kulso/785804) – Staff S.p.A. Filiale di Brescia – Brescia (BS) · **64** · 🆕
+- [BARISTA](https://haszno.com/hu/allasok/kulso/785803) – Staff S.p.A. Filiale di Brescia – Brescia (BS) · **74** · 🆕
+- [ADDETTI AL CONFEZIONAMENTO ALIMENTARE](https://haszno.com/hu/allasok/kulso/785802) – Staff S.p.A. Filiale di Brescia – Torbole Casaglia (BS) · **64** · 🆕
+- [IMPIEGATO/IMPIEGATA AREA LOGISTICA](https://haszno.com/hu/allasok/kulso/785801) – During S.p.A. Filiale di Alba – Ceva (CN) · **66** · 🆕
+- [EDUCATORE PROFESSIONALE](https://haszno.com/hu/allasok/kulso/785800) – During S.p.A. Filiale di Alba – Nizza Monferrato (AT) · **66** · 🆕
+- [EDUCATORE/EDUCATRICE L19](https://haszno.com/hu/allasok/kulso/785799) – During S.p.A. Filiale di Alba – Incisa Scapaccino (AT) · **66** · 🆕
+- [BEAUTY CONSULTANT - LUGO (RA)](https://haszno.com/hu/allasok/kulso/785798) – Humangest SpA Filiale di Bologna – Lugo (RA) · **64** · 🆕
+- [ELETTRICISTA INDUSTRIALE m/f](https://haszno.com/hu/allasok/kulso/785797) – During S.p.A. Filiale di Alba – Alba (CN) · **76** · 🆕
+- [INFERMIERA/INFERMIERE](https://haszno.com/hu/allasok/kulso/785796) – During S.p.A. Filiale di Alba – Alba (CN) · **64** · 🆕
+- [TECNICO AVVIAMENTO IMPIANTI FOTOVOLTAICI](https://haszno.com/hu/allasok/kulso/785795) – During S.p.A. Filiale di Alba – Castello di Annone (AT) · **66** · 🆕
+- [CASARO](https://haszno.com/hu/allasok/kulso/785794) – LavoroMio S.p.A. - Filiale di Crema – Crema (CR) · **72** · 🆕
+- [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/785793) – During S.p.A. Filiale di Alba – Monchiero (CN) · **64** · 🆕
+- [CONTABILE SENIOR](https://haszno.com/hu/allasok/kulso/785792) – Staff S.p.A. Filiale di Brescia – Concesio (BS) · **64** · 🆕
+- [ADDETTO/ADDETTA ALLA MANUTENZIONE ELETTROMECCANICA](https://haszno.com/hu/allasok/kulso/785791) – During S.p.A. Filiale di Alba – Monasterolo di Savigliano (CN) · **66** · 🆕
+- [OPERATORE LOGISTICO](https://haszno.com/hu/allasok/kulso/785790) – Staff S.p.A. Filiale di Brescia – Ospitaletto (BS) · **64** · 🆕
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/785789) – Staff S.p.A. Filiale di Brescia – Bovezzo (BS) · **64** · 🆕
+- [OPERATORI SALA CONTROLLO IMPIANTI](https://haszno.com/hu/allasok/kulso/785788) – Staff S.p.A. Filiale di Brescia – Castel Mella (BS) · **64** · 🆕
+- [AUTISTA PATENTE C + CQC](https://haszno.com/hu/allasok/kulso/785787) – Staff S.p.A. Filiale di Brescia – Milzano (BS) · **64** · 🆕
 - [AI Engineer \| Generative AI &amp; AI Agents](https://haszno.com/hu/allasok/kulso/777053) – MatchGuru – Rome, Latium, Italy · **69** · 🆕
 
 ## AB Lavoro (12)
@@ -2088,41 +2106,41 @@ Haszno Score: **67**/100
 
 ## During S.p.A. Filiale di Alba (33)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [PROGRAMMATORE PLC](https://haszno.com/hu/allasok/kulso/621731) – Alba (CN) · **62**
-- [ADDETTO/ADDETTA ALLA MANUTENZIONE ELETTROMECCANICA](https://haszno.com/hu/allasok/kulso/621724) – Monasterolo di Savigliano (CN) · **62**
-- [IMPIEGATO/IMPIEGATA AREA LOGISTICA](https://haszno.com/hu/allasok/kulso/621719) – Ceva (CN) · **62**
-- [MONTATORE MECCANICO](https://haszno.com/hu/allasok/kulso/621684) – Narzole (CN) · **62**
-- [OPERAIO/OPERAIA SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/621678) – Santo Stefano Belbo (CN) · **60**
-- [OPERAIO/OPERAIA FINE LINEA/PALLETTIZZAZIONE](https://haszno.com/hu/allasok/kulso/621611) – Costigliole d'Asti (AT) · **62**
-- [OPERAIO/OPERAIA settore METALMECCANICO](https://haszno.com/hu/allasok/kulso/621598) – Montegrosso d'Asti (AT) · **72**
-- [OSS - OPERATORE/OPERATRICE SOCIO SANITARIO](https://haszno.com/hu/allasok/kulso/621589) – Alba (CN) · **60**
-- [POSATORE DI CARPENTERIA (m/f)](https://haszno.com/hu/allasok/kulso/620002) – Santo Stefano Roero (CN) · **70**
-- [OSS - OPERATORE/OPERATRICE SOCIO SANITARIO](https://haszno.com/hu/allasok/kulso/618887) – Bra (CN) · **60**
-- [IMPIEGATA/IMPIEGATO HR &amp; MARKETING](https://haszno.com/hu/allasok/kulso/618885) – Santo Stefano Belbo (CN) · **62**
-- [MANUTENTORE STAMPI](https://haszno.com/hu/allasok/kulso/618882) – Asti (AT) · **62**
-- [SABBIATORE](https://haszno.com/hu/allasok/kulso/618881) – Alba (CN) · **70**
-- [ADDETTO/ADDETTA ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/618879) – Montegrosso d'Asti (AT) · **60**
-- [INFERMIERA/INFERMIERE](https://haszno.com/hu/allasok/kulso/618878) – Alba (CN) · **60**
-- [TECNICO AVVIAMENTO IMPIANTI FOTOVOLTAICI](https://haszno.com/hu/allasok/kulso/618877) – Castello di Annone (AT) · **62**
-- [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/618819) – Monchiero (CN) · **60**
-- [EDUCATORE/EDUCATRICE L19](https://haszno.com/hu/allasok/kulso/618818) – Incisa Scapaccino (AT) · **62**
-- [EDUCATORE PROFESSIONALE](https://haszno.com/hu/allasok/kulso/618817) – Nizza Monferrato (AT) · **62**
-- [ELETTRICISTA INDUSTRIALE m/f](https://haszno.com/hu/allasok/kulso/618816) – Alba (CN) · **72**
-- [ELETTRICISTA INDUSTRIALE f/m](https://haszno.com/hu/allasok/kulso/618815) – Bra (CN) · **72**
-- [AUTISTA PATENTE C, CE, CQC E SCHEDA TACHIGRAFICA](https://haszno.com/hu/allasok/kulso/618814) – Costigliole d'Asti (AT) · **60**
-- [AUTISTA DI BETONIERE (f/m)](https://haszno.com/hu/allasok/kulso/618801) – Genova (GE) · **70**
-- [AUTISTA patente CE CQC](https://haszno.com/hu/allasok/kulso/618800) – Lagnasco (CN) · **70**
-- [AUTISTA patente CE CQC](https://haszno.com/hu/allasok/kulso/618799) – Sant'Albano Stura (CN) · **70**
-- [AUTISTA PATENTE C, CE, CQC E SCHEDA TACHIGRAFICA](https://haszno.com/hu/allasok/kulso/618798) – Asti (AT) · **60**
-- [OPERAIO/OPERAIA - MANOVALE](https://haszno.com/hu/allasok/kulso/618797) – Castellazzo Bormida (AL) · **60**
-- [MAGAZZINIERE/CARRELLISTA (f/m)](https://haszno.com/hu/allasok/kulso/618745) – Monticello d'Alba (CN) · **70**
-- [CARRELLISTA 4 FORCHE f/m](https://haszno.com/hu/allasok/kulso/618744) – Narzole (CN) · **70**
-- [IMPIEGATO/IMPIEGATA ufficio TESORERIA](https://haszno.com/hu/allasok/kulso/618743) – Sant'Albano Stura (CN) · **70**
-- [OPERAIO/OPERAIA METALMECCANICO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/618667) – Montegrosso d'Asti (AT) · **60**
-- [ADDETTO/ADDETTA ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/618666) – Alba (CN) · **60**
-- [ADDETTA/ADDETTO ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/618665) – Saluzzo (CN) · **60**
+- [IMPIEGATO/IMPIEGATA AREA LOGISTICA](https://haszno.com/hu/allasok/kulso/785801) – Ceva (CN) · **66** · 🆕
+- [EDUCATORE PROFESSIONALE](https://haszno.com/hu/allasok/kulso/785800) – Nizza Monferrato (AT) · **66** · 🆕
+- [EDUCATORE/EDUCATRICE L19](https://haszno.com/hu/allasok/kulso/785799) – Incisa Scapaccino (AT) · **66** · 🆕
+- [ELETTRICISTA INDUSTRIALE m/f](https://haszno.com/hu/allasok/kulso/785797) – Alba (CN) · **76** · 🆕
+- [INFERMIERA/INFERMIERE](https://haszno.com/hu/allasok/kulso/785796) – Alba (CN) · **64** · 🆕
+- [TECNICO AVVIAMENTO IMPIANTI FOTOVOLTAICI](https://haszno.com/hu/allasok/kulso/785795) – Castello di Annone (AT) · **66** · 🆕
+- [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/785793) – Monchiero (CN) · **64** · 🆕
+- [ADDETTO/ADDETTA ALLA MANUTENZIONE ELETTROMECCANICA](https://haszno.com/hu/allasok/kulso/785791) – Monasterolo di Savigliano (CN) · **66** · 🆕
+- [PROGRAMMATORE PLC](https://haszno.com/hu/allasok/kulso/621731) – Alba (CN) · **64**
+- [MONTATORE MECCANICO](https://haszno.com/hu/allasok/kulso/621684) – Narzole (CN) · **64**
+- [OPERAIO/OPERAIA SETTORE METALMECCANICO](https://haszno.com/hu/allasok/kulso/621678) – Santo Stefano Belbo (CN) · **62**
+- [OPERAIO/OPERAIA FINE LINEA/PALLETTIZZAZIONE](https://haszno.com/hu/allasok/kulso/621611) – Costigliole d'Asti (AT) · **64**
+- [OPERAIO/OPERAIA settore METALMECCANICO](https://haszno.com/hu/allasok/kulso/621598) – Montegrosso d'Asti (AT) · **74**
+- [OSS - OPERATORE/OPERATRICE SOCIO SANITARIO](https://haszno.com/hu/allasok/kulso/621589) – Alba (CN) · **62**
+- [POSATORE DI CARPENTERIA (m/f)](https://haszno.com/hu/allasok/kulso/620002) – Santo Stefano Roero (CN) · **72**
+- [OSS - OPERATORE/OPERATRICE SOCIO SANITARIO](https://haszno.com/hu/allasok/kulso/618887) – Bra (CN) · **62**
+- [IMPIEGATA/IMPIEGATO HR &amp; MARKETING](https://haszno.com/hu/allasok/kulso/618885) – Santo Stefano Belbo (CN) · **64**
+- [MANUTENTORE STAMPI](https://haszno.com/hu/allasok/kulso/618882) – Asti (AT) · **64**
+- [SABBIATORE](https://haszno.com/hu/allasok/kulso/618881) – Alba (CN) · **72**
+- [ADDETTO/ADDETTA ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/618879) – Montegrosso d'Asti (AT) · **62**
+- [ELETTRICISTA INDUSTRIALE f/m](https://haszno.com/hu/allasok/kulso/618815) – Bra (CN) · **74**
+- [AUTISTA PATENTE C, CE, CQC E SCHEDA TACHIGRAFICA](https://haszno.com/hu/allasok/kulso/618814) – Costigliole d'Asti (AT) · **62**
+- [AUTISTA DI BETONIERE (f/m)](https://haszno.com/hu/allasok/kulso/618801) – Genova (GE) · **72**
+- [AUTISTA patente CE CQC](https://haszno.com/hu/allasok/kulso/618800) – Lagnasco (CN) · **72**
+- [AUTISTA patente CE CQC](https://haszno.com/hu/allasok/kulso/618799) – Sant'Albano Stura (CN) · **72**
+- [AUTISTA PATENTE C, CE, CQC E SCHEDA TACHIGRAFICA](https://haszno.com/hu/allasok/kulso/618798) – Asti (AT) · **62**
+- [OPERAIO/OPERAIA - MANOVALE](https://haszno.com/hu/allasok/kulso/618797) – Castellazzo Bormida (AL) · **62**
+- [MAGAZZINIERE/CARRELLISTA (f/m)](https://haszno.com/hu/allasok/kulso/618745) – Monticello d'Alba (CN) · **72**
+- [CARRELLISTA 4 FORCHE f/m](https://haszno.com/hu/allasok/kulso/618744) – Narzole (CN) · **72**
+- [IMPIEGATO/IMPIEGATA ufficio TESORERIA](https://haszno.com/hu/allasok/kulso/618743) – Sant'Albano Stura (CN) · **72**
+- [OPERAIO/OPERAIA METALMECCANICO - CATEGORIA PROTETTA](https://haszno.com/hu/allasok/kulso/618667) – Montegrosso d'Asti (AT) · **62**
+- [ADDETTO/ADDETTA ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/618666) – Alba (CN) · **62**
+- [ADDETTA/ADDETTO ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/618665) – Saluzzo (CN) · **62**
 
 ## During S.p.A. Filiale di Ascoli Piceno (AP) (2)
 
@@ -3966,6 +3984,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **63**/100
 
+- [BEAUTY CONSULTANT - LUGO (RA)](https://haszno.com/hu/allasok/kulso/785798) – Lugo (RA) · **64** · 🆕
 - [BUYER (SETTORE METALMECCANICO) - VALSAMOGGIA (BO)](https://haszno.com/hu/allasok/kulso/552702) – Bologna Provincia · **64**
 - [OPERAIO DI PRODUZIONE (ART. 1 L. 68/99) - CASALECCHIO DI RENO (BO)](https://haszno.com/hu/allasok/kulso/552372) – Casalecchio di Reno (BO) · **62**
 - [ADDETTO/A ALLA VIGILANZA NON ARMATA - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/552371) – Bologna (BO) · **62**
@@ -3975,7 +3994,6 @@ Haszno Score: **63**/100
 - [O.S.S. - FAENZA (RA)](https://haszno.com/hu/allasok/kulso/549810) – Faenza (RA) · **64**
 - [MANUTENTORE ELETTROMECCANICO – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548878) – Granarolo dell'Emilia (BO) · **64**
 - [IMPIEGATO LOGISTICO – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548470) – Granarolo dell'Emilia (BO) · **62**
-- [BEAUTY CONSULTANT - LUGO (RA)](https://haszno.com/hu/allasok/kulso/548468) – Lugo (RA) · **62**
 - [LOGISTIC SPECIALIST – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548466) – Bologna (BO) · **64**
 - [OPERAIO DI PRODUZIONE - CASTENASO (BO)](https://haszno.com/hu/allasok/kulso/548271) – Castenaso (BO) · **62**
 - [HR GENERALIST (SOST. MATERNITA') - IMOLA (BO)](https://haszno.com/hu/allasok/kulso/548042) – Imola (BO) · **64**
@@ -4634,11 +4652,12 @@ Haszno Score: **55**/100
 
 - [ADDETTO/A ALLE VENDITE - SETTORE ABBIGLIAMENTO](https://haszno.com/hu/allasok/kulso/617812) – Venaria Reale (TO) · **55**
 
-## LavoroMio S.p.A. - Filiale di Crema (1)
+## LavoroMio S.p.A. - Filiale di Crema (2)
 
-Haszno Score: **57**/100
+Haszno Score: **66**/100
 
-- [SEGRETARIO/A D'UFFICIO](https://haszno.com/hu/allasok/kulso/549981) – Offanengo (CR) · **57**
+- [CASARO](https://haszno.com/hu/allasok/kulso/785794) – Crema (CR) · **72** · 🆕
+- [SEGRETARIO/A D'UFFICIO](https://haszno.com/hu/allasok/kulso/549981) – Offanengo (CR) · **60**
 
 ## LavoroMio S.p.A. - Filiale di Gallarate (1)
 

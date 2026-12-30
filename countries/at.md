@@ -136,7 +136,7 @@ Haszno Score: **73**/100
 - [Payroll &amp; HR Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/548309) – Austria · **74**
 - [Facility Manager (w/m/d) Bautechnik](https://haszno.com/hu/allasok/kulso/548305) – Austria · **74**
 - [Traineeprogramm Future Banking (all genders)](https://haszno.com/hu/allasok/kulso/548304) – Austria · **74**
-- [Internship Group Retail Transformation (all genders)](https://haszno.com/hu/allasok/kulso/548303) – Austria · **78**
+- [Internship Group Retail Transformation (all genders)](https://haszno.com/hu/allasok/kulso/548303) – Austria · **73**
 - [Privatkundenbetreuer\:in Wohnbau](https://haszno.com/hu/allasok/kulso/548287) – Austria · **74**
 - [Kommerzkundenberater\:in Junior](https://haszno.com/hu/allasok/kulso/545888) – Austria · **76**
 - [Junior-Kundenbetreuer\:in (mit erster Bankerfahrung)](https://haszno.com/hu/allasok/kulso/544544) – Austria · **74**

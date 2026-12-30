@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-201 open jobs · 118 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+201 open jobs · 118 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
@@ -15,7 +15,6 @@
 - [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Acronis – Hungary · **72** · 🆕
 - [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Mav Palyamukodtetesi Zrt. – Hungary · **70** · 🆕
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -695,7 +694,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78** · 🆕
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78**
 
 ## Semmelweis University (1)
 

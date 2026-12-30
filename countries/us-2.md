@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 455 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4444,7 +4444,7 @@ Haszno Score: **78**/100
 - [Solutions Architect (SMB)](https://haszno.com/hu/allasok/kulso/675667) – United States · **75**
 - [Senior Revenue Analytics Analyst](https://haszno.com/hu/allasok/kulso/671101) – United States · **75**
 - [Regional Sales Director, Federal Civilian](https://haszno.com/hu/allasok/kulso/643364) – United States · **75**
-- [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **75**
+- [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **73**
 - [Strategic Account Executive - Texas](https://haszno.com/hu/allasok/kulso/626953) – United States · **73**
 - [New Business Account Executive - East](https://haszno.com/hu/allasok/kulso/626861) – United States · **73**
 - [Staff Product Manager, Secrets Manager](https://haszno.com/hu/allasok/kulso/598424) – United States · **73**
@@ -4574,9 +4574,9 @@ Haszno Score: **63**/100
 
 ## Globus Family of Brands (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Product Owner](https://haszno.com/hu/allasok/kulso/638115) – United States · **65**
+- [Data Product Owner](https://haszno.com/hu/allasok/kulso/638115) – United States · **63**
 
 ## Glover Nursery Inc (1)
 
@@ -4754,9 +4754,9 @@ Haszno Score: **79**/100
 
 ## Gordon Brothers (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sales, Procurement &amp; Inventory Coordinator](https://haszno.com/hu/allasok/kulso/638126) – United States · **65**
+- [Sales, Procurement &amp; Inventory Coordinator](https://haszno.com/hu/allasok/kulso/638126) – United States · **63**
 
 ## Gordon Cattle Company (1)
 
@@ -5379,9 +5379,9 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/776768) – United States · remote · **78** · 🆕
-- [Associate Business Development Representative](https://haszno.com/hu/allasok/kulso/776764) – United States · remote · **78** · 🆕
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/776761) – United States · remote · **78** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/776768) – United States · remote · **78**
+- [Associate Business Development Representative](https://haszno.com/hu/allasok/kulso/776764) – United States · remote · **78**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/776761) – United States · remote · **78**
 
 ## Grinkevich Lawn &amp; Landscape (1)
 
@@ -5593,7 +5593,7 @@ Haszno Score: **75**/100
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/757700) – United States · **77**
 - [Managed Care Contracting and Performance Advisor](https://haszno.com/hu/allasok/kulso/747695) – United States · **77**
 - [Supervisor Clinical Denials/UM](https://haszno.com/hu/allasok/kulso/675721) – United States · **72**
-- [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **72**
+- [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **70**
 - [Healthcare Financial Transformation - Automation &amp; Analytics - Consultant](https://haszno.com/hu/allasok/kulso/626923) – United States · **70**
 
 ## Guideline (1)
@@ -6632,13 +6632,13 @@ Haszno Score: **67**/100
 
 ## Hercules (5)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/752401) – United States · **80**
-- [Technical Customer Support Engineer, North America (Weekend Coverage)](https://haszno.com/hu/allasok/kulso/752388) – United States · **80**
-- [AI-native Growth Hacker](https://haszno.com/hu/allasok/kulso/747594) – United States · **80**
-- [Creator Partnerships Lead](https://haszno.com/hu/allasok/kulso/747592) – United States · **80**
-- [Staff Technical Product Manager, Evals](https://haszno.com/hu/allasok/kulso/598422) – United States · **73**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/752401) – United States · **77**
+- [Technical Customer Support Engineer, North America (Weekend Coverage)](https://haszno.com/hu/allasok/kulso/752388) – United States · **77**
+- [AI-native Growth Hacker](https://haszno.com/hu/allasok/kulso/747594) – United States · **77**
+- [Creator Partnerships Lead](https://haszno.com/hu/allasok/kulso/747592) – United States · **77**
+- [Staff Technical Product Manager, Evals](https://haszno.com/hu/allasok/kulso/598422) – United States · **70**
 
 ## Herd Co (1)
 
@@ -8114,7 +8114,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Senior Enrollment Manager](https://haszno.com/hu/allasok/kulso/776770) – United States · remote · **76** · 🆕
+- [Senior Enrollment Manager](https://haszno.com/hu/allasok/kulso/776770) – United States · remote · **76**
 - [Senior Academic Advisor](https://haszno.com/hu/allasok/kulso/665901) – United States · remote · **71**
 
 ## Inspired Solutions, Inc. (1)

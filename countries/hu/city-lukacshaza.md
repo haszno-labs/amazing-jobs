@@ -1,13 +1,8 @@
 # Lukacshaza · Hungary – Magyarország
 
-16 open jobs · 3 companies · Haszno Score 82/100 · 🆕 2 new in 24 h
+16 open jobs · 3 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
-- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781716) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
 
 ## SCHOTT (4)
 
@@ -22,8 +17,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **84**/100
 
-- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781716) – Lukacshaza · **78** · 🆕
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78** · 🆕
+- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781716) – Lukacshaza · **78**
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78**
 - [Gépmester (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760992) – Lukacshaza · **88**
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760855) – Lukacshaza · **88**
 - [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Lukacshaza · **86**

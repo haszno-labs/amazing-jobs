@@ -3431,7 +3431,7 @@
 - [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **84**
 - [Inžinier/ka údržby](https://haszno.com/hu/allasok/kulso/565013) – Prysmian Kablo s.r.o. – Záborské · **79**
 - [Inžinier/ka kvality](https://haszno.com/hu/allasok/kulso/574966) – Prysmian Kablo s.r.o. – Záborské · **79**
-- [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – INDEX NOSLUŠ s.r.o. – Záborské · **79**
+- [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – INDEX NOSLUŠ s.r.o. – Záborské · **74**
 - [Procesný technik - príležitosť pre nadšených odborníkov v oblasti výroby](https://haszno.com/hu/allasok/kulso/576674) – Garrett Motion Slovakia s. r. o. – Záborské · **68**
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582040) – Prysmian Kablo s.r.o. – Záborské · **77**
 - [Laboratory Supervisor/ka](https://haszno.com/hu/allasok/kulso/581885) – Prysmian Kablo s.r.o. – Záborské · **79**
@@ -3492,7 +3492,7 @@
 - [Operátor / operátorka výroby peliet a odliatkov](https://haszno.com/hu/allasok/kulso/567076) – CMK, s.r.o. – Sandrická 30, Žarnovica · **79**
 - [Inžinier kvality / Inžinierka kvality (Industry a automotive)](https://haszno.com/hu/allasok/kulso/580678) – Neuman Aluminium Components s.r.o. – Žarnovica · **74**
 - [Farmaceut/ka - Žarnovica](https://haszno.com/hu/allasok/kulso/588309) – Lekárne Dr.Max – Žarnovica · **73**
-- [Servisný technik/ Servisná technička CNC strojov](https://haszno.com/hu/allasok/kulso/544174) – Lugera &amp; Maklér spol.s r.o. – Žarnovica · **65**
+- [Servisný technik/ Servisná technička CNC strojov](https://haszno.com/hu/allasok/kulso/544174) – Lugera &amp; Maklér spol.s r.o. – Žarnovica · **60**
 - [Hľadáme šikovného údržbára kokíl - Pridaj sa k nášmu tímu](https://haszno.com/hu/allasok/kulso/592598) – Illichmann Castalloy s. r. o. – Partizánska 81, Žarnovica · **64**
 - [Manažér / manažérka analytického laboratória](https://haszno.com/hu/allasok/kulso/592379) – WHC Slovakia s.r.o. – Žarnovica · **75**
 - [Vedúci/ vedúca analytického oddelenia - zaujímavé benefity, stabilná spoločnosť, práca priamo do kmeňa spoločnosti](https://haszno.com/hu/allasok/kulso/594904) – Talent Solutions, s.r.o. – Žarnovica · **72**

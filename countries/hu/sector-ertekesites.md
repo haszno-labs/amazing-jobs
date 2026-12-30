@@ -1,12 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-440 open jobs · 254 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+441 open jobs · 255 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
+- [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – SPH Engineering – Hungary · remote · **73** · 🆕
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Korona Zrt. – Székesfehérvár · **78** · 🆕
@@ -228,10 +229,10 @@ Haszno Score: **83**/100
 
 ## Bosch (2)
 
-Haszno Score: **94**/100
+Haszno Score: **92**/100
 
 - [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/599178) – Budapest · **92**
-- [Sales Operations &amp; Data Management Specialist](https://haszno.com/hu/allasok/kulso/599162) – Budapest · **95**
+- [Sales Operations &amp; Data Management Specialist](https://haszno.com/hu/allasok/kulso/599162) – Budapest · **92**
 
 ## Boseg Trade Kft. (1)
 
@@ -1231,9 +1232,9 @@ Haszno Score: **76**/100
 
 ## Phoenix Pharma Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **70**
+- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **68**
 
 ## Plantart Kft. (1)
 
@@ -1483,6 +1484,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/450661) – Bicske · **75**
+
+## SPH Engineering (1)
+
+Haszno Score: **73**/100
+
+- [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – Hungary · remote · **73** · 🆕
 
 ## Stadler Magyarország Kft. (1)
 

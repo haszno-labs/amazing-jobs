@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,612 open jobs · 1,080 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,635 open jobs · 1,084 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -225,10 +225,12 @@ Haszno Score: **69**/100
 
 - [Purchase Ledger Liverpool Full-Time - Temporary](https://haszno.com/hu/allasok/kulso/774160) – Liverpool · **69**
 
-## Adecco (29)
+## Adecco (31)
 
 Haszno Score: **77**/100
 
+- [Customer Contact Repairs Advisor (temp\: South-East London)](https://haszno.com/hu/allasok/kulso/785826) – South East London · **74**
+- [Finance Assistant - Temporary](https://haszno.com/hu/allasok/kulso/785817) – Hull · **80**
 - [Housing Options Officer (temp\: Haywards Heath, Sussex)](https://haszno.com/hu/allasok/kulso/753944) – Haywards Heath · **76**
 - [Production Operative- Shifts](https://haszno.com/hu/allasok/kulso/633533) – Salford · **80**
 - [Chef](https://haszno.com/hu/allasok/kulso/620010) – Bromley · **78**
@@ -1122,10 +1124,12 @@ Haszno Score: **73**/100
 
 - [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/602898) – United Kingdom · **73**
 
-## Berry Recruitment (2)
+## Berry Recruitment (4)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Temporary Cleaner (6am - 2pm)](https://haszno.com/hu/allasok/kulso/785810) – Witney · **74**
+- [Temporary Lab Operations Assistant](https://haszno.com/hu/allasok/kulso/785808) – Abingdon · **78**
 - [Packer Mon- Thur](https://haszno.com/hu/allasok/kulso/565206) – Leighton Buzzard · **65**
 - [Merchandiser](https://haszno.com/hu/allasok/kulso/557303) – St. Albans · **77**
 
@@ -1446,10 +1450,11 @@ Haszno Score: **67**/100
 
 - [Limited Company Driver with Luton Van Required - Dundee Area](https://haszno.com/hu/allasok/kulso/617638) – Dundee · **67**
 
-## Brook Street (7)
+## Brook Street (8)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Part time Temporary Cleaners x 2](https://haszno.com/hu/allasok/kulso/785809) – Perth · **76**
 - [Senior Support Worker - Children's Residential](https://haszno.com/hu/allasok/kulso/556778) – Pontypool · **75**
 - [Call Handler](https://haszno.com/hu/allasok/kulso/556776) – Northampton · **71**
 - [Admin Officer - Leicester Crown Court](https://haszno.com/hu/allasok/kulso/556775) – Leicester · **68**
@@ -2220,12 +2225,13 @@ Haszno Score: **74**/100
 - [Residential Conveyancer](https://haszno.com/hu/allasok/kulso/622008) – Leeds · **76**
 - [Financial Litigation Solicitor](https://haszno.com/hu/allasok/kulso/621946) – Manchester · **72**
 
-## Creative Support Ltd (2)
+## Creative Support Ltd (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Female Relief Extra Care Support Worker](https://haszno.com/hu/allasok/kulso/772054) – Orpington · **77**
-- [Female Bengali-Speaking Relief Extra Care Worker](https://haszno.com/hu/allasok/kulso/616411) – Tower Hamlets · **82**
+- [Extra Care Registered Manager](https://haszno.com/hu/allasok/kulso/785815) – East Newton · **80**
+- [Female Relief Extra Care Support Worker](https://haszno.com/hu/allasok/kulso/772054) – Orpington · **79**
+- [Female Bengali-Speaking Relief Extra Care Worker](https://haszno.com/hu/allasok/kulso/616411) – Tower Hamlets · **84**
 
 ## CreativeX (1)
 
@@ -3493,6 +3499,12 @@ Haszno Score: **74**/100
 - [Project Officer - Great Outdoors](https://haszno.com/hu/allasok/kulso/619040) – Burnley · **74**
 - [Corporate Tax Assistant Manager - FTSE 100](https://haszno.com/hu/allasok/kulso/565342) – Surrey · **71**
 
+## Gordon Yates Recruiting &amp; Training Ltd (1)
+
+Haszno Score: **81**/100
+
+- [Customer Service Temp](https://haszno.com/hu/allasok/kulso/785818) – Middlesex · **81**
+
 ## Grafana Labs (7)
 
 Haszno Score: **74**/100
@@ -3683,6 +3695,12 @@ Haszno Score: **64**/100
 
 - [Senior Underwriter - Political Violence &amp; Terrorism](https://haszno.com/hu/allasok/kulso/555346) – London · **64**
 
+## HarrisonParrott Ltd (1)
+
+Haszno Score: **79**/100
+
+- [Qualified Accountant - Part time, Temporary](https://haszno.com/hu/allasok/kulso/785866) – London · **79**
+
 ## Harvey Beric Associates (2)
 
 Haszno Score: **70**/100
@@ -3715,19 +3733,18 @@ Haszno Score: **83**/100
 - [Treasury &amp; Accounts Receivable](https://haszno.com/hu/allasok/kulso/563817) – Basingstoke · remote · **86**
 - [Senior Software Architect](https://haszno.com/hu/allasok/kulso/563815) – United Kingdom · remote · **80**
 
-## Hawksworth (4)
+## Hawksworth (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Senior AI &amp; Automation Engineer (Agentic AI) -Investment Banking - £125k to £140k+ Great Package - London Hybrid](https://haszno.com/hu/allasok/kulso/785777) – London Area, United Kingdom · **76** · 🆕
 - [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/785776) – London Area, United Kingdom · remote · **80** · 🆕
-- [Senior AI &amp; Automation Engineer (Agentic AI) -Investment Banking - £125k to £140k+ Great Package - London Hybrid](https://haszno.com/hu/allasok/kulso/614887) – London Area, United Kingdom · **69**
-- [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – London Area, United Kingdom · remote · **73**
 
-## Hays Specialist Recruitment Limited (147)
+## Hays Specialist Recruitment Limited (148)
 
 Haszno Score: **84**/100
 
+- [Temporary Secretary](https://haszno.com/hu/allasok/kulso/785865) – Wakefield · **84**
 - [Temporary Administrator](https://haszno.com/hu/allasok/kulso/784773) – Leeds · **79**
 - [Temporary School Caretaker](https://haszno.com/hu/allasok/kulso/784771) – Blyth · **83**
 - [Temporary Digital Marketing Executive/ Marketing Coordinator](https://haszno.com/hu/allasok/kulso/772046) – Knaresborough · **86**
@@ -4463,11 +4480,13 @@ Haszno Score: **77**/100
 
 - [Accounts Assistant](https://haszno.com/hu/allasok/kulso/610891) – Barnstaple · **77**
 
-## ISE Partners (1)
+## ISE Partners (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Temporary Executive Assistant, Investment Firm](https://haszno.com/hu/allasok/kulso/753922) – London · **75**
+- [Temporary Executive Administrative Assistant, Financial Services](https://haszno.com/hu/allasok/kulso/785819) – Birmingham · **74**
+- [Temporary Junior Workplace Facilities &amp; Operations Coordinator, Investment Management](https://haszno.com/hu/allasok/kulso/785816) – London · **70**
+- [Temporary Executive Assistant, Investment Firm](https://haszno.com/hu/allasok/kulso/753922) – London · **78**
 
 ## Isio (1)
 
@@ -4585,6 +4604,12 @@ Haszno Score: **68**/100
 
 - [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **68**
 
+## Jobshop UK Limited (1)
+
+Haszno Score: **76**/100
+
+- [Temporary Senior Administrator](https://haszno.com/hu/allasok/kulso/785805) – Bournemouth · **76**
+
 ## Journey recruitment (1)
 
 Haszno Score: **71**/100
@@ -4643,6 +4668,12 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Employee Relations Advisor](https://haszno.com/hu/allasok/kulso/557674) – Birmingham · **74**
+
+## Katie Bard &amp; Angela Mortimer Plc (1)
+
+Haszno Score: **73**/100
+
+- [Finance &amp; Data Administrator – Temporary Role](https://haszno.com/hu/allasok/kulso/785864) – Solihull · **73**
 
 ## Kautec Recruitment Ltd (4)
 
@@ -5066,9 +5097,9 @@ Haszno Score: **74**/100
 
 ## M3USA (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/486510) – UK Only · remote · **63**
+- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/486510) – UK Only · remote · **58**
 
 ## Macildowie Recruitment and Retention (5)
 
@@ -5291,10 +5322,11 @@ Haszno Score: **71**/100
 
 - [Entry-Level Sales Executive](https://haszno.com/hu/allasok/kulso/544272) – London Bridge · **71**
 
-## Marc Daniels (5)
+## Marc Daniels (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
+- [Temporary Billings Role - Business Central](https://haszno.com/hu/allasok/kulso/785814) – London · **71**
 - [Fixed Assets Project - Temp](https://haszno.com/hu/allasok/kulso/734015) – Manchester · **76**
 - [French Accounts Assistant - Temp to Perm](https://haszno.com/hu/allasok/kulso/618843) – High Wycombe · **74**
 - [French Accounts Assistant](https://haszno.com/hu/allasok/kulso/618766) – High Wycombe · **78**
@@ -5448,10 +5480,11 @@ Haszno Score: **81**/100
 - [Senior Accountant - Real Estate Investment](https://haszno.com/hu/allasok/kulso/618464) – London · **82**
 - [FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/557184) – London · **77**
 
-## Michael Page Business Support (11)
+## Michael Page Business Support (12)
 
 Haszno Score: **72**/100
 
+- [Temporary Operations Administrator](https://haszno.com/hu/allasok/kulso/785820) – Leatherhead · **78**
 - [Purchase Ledger Clerk (Temp)](https://haszno.com/hu/allasok/kulso/772047) – Glasgow · **74**
 - [Purchase Ledger Clerk (Temp)](https://haszno.com/hu/allasok/kulso/772040) – Glasgow · **74**
 - [People Co-Ordinator](https://haszno.com/hu/allasok/kulso/618375) – Manchester · **74**
@@ -6086,14 +6119,14 @@ Haszno Score: **71**/100
 
 ## NVIDIA (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Quantum Algorithm Researcher](https://haszno.com/hu/allasok/kulso/747785) – United Kingdom · **77**
 - [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **71**
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – United Kingdom · **70**
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **70**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **70**
-- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **69**
+- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **64**
 
 ## Nxtgen Recruitment (14)
 
@@ -6154,8 +6187,8 @@ Haszno Score: **77**/100
 - [Temporary Housing Customer Service](https://haszno.com/hu/allasok/kulso/774154) – Hemel Hempstead · **78**
 - [Temporary EA](https://haszno.com/hu/allasok/kulso/774153) – Leeds · **80**
 - [Temp Part time - Clinic Administrator](https://haszno.com/hu/allasok/kulso/772051) – London · **73**
-- [Temporary Supply Chain Co-ordinator](https://haszno.com/hu/allasok/kulso/772049) – South West London · **78**
-- [Temporary Customer Care Executive](https://haszno.com/hu/allasok/kulso/772048) – South West London · **76**
+- [Temporary Supply Chain Co-ordinator](https://haszno.com/hu/allasok/kulso/772049) – South West London · **75**
+- [Temporary Customer Care Executive](https://haszno.com/hu/allasok/kulso/772048) – South West London · **73**
 - [Customer Service Scheduler \| Temp to Perm](https://haszno.com/hu/allasok/kulso/772042) – Folkestone · **78**
 - [Temporary Information Governance Lead \| Hybrid role](https://haszno.com/hu/allasok/kulso/754174) – Ramsgate · **77**
 - [Delivery Administrator- Temp to Perm - Team Valley](https://haszno.com/hu/allasok/kulso/620094) – Gateshead · **76**

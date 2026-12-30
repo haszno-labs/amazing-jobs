@@ -1,8 +1,19 @@
 # Estonia – Észtország
 
-1,083 open jobs · 346 companies · Haszno Score 58/100
+1,092 open jobs · 351 companies · Haszno Score 58/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [Turvatöötaja Maardu Maximasse](https://haszno.com/hu/allasok/kulso/785957) – Forus – Estonia · **58** · 🆕
+- [Tarneahelajuht](https://haszno.com/hu/allasok/kulso/785835) – Standwood OÜ – Estonia · **51** · 🆕
+- [Lasteaed Mesipuu abiõpetaja](https://haszno.com/hu/allasok/kulso/785834) – Lasteaed Mesipuu – Estonia · **51** · 🆕
+- [Psühholoog](https://haszno.com/hu/allasok/kulso/785833) – TALLINNA MUUSIKA- JA BALLETIKOOL – Estonia · **51** · 🆕
+- [E-poe komplekteerija - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785832) – Rimi Eesti Food AS – Estonia · remote · **74** · 🆕
+- [Kaubapaigutaja - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785831) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Nõrkvoolusüsteemide projektijuht](https://haszno.com/hu/allasok/kulso/785830) – Forus – Estonia · **58** · 🆕
+- [Toote koordinaator](https://haszno.com/hu/allasok/kulso/785829) – AS Palmako – Estonia · **59** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -87,6 +98,12 @@ Haszno Score: **69**/100
 - [Head of Sales Development &amp; New Markets](https://haszno.com/hu/allasok/kulso/592518) – Estonia · remote · **67**
 - [Information Security Lead](https://haszno.com/hu/allasok/kulso/590284) – Estonia · remote · **70**
 - [Finnish-speaking Client Support Specialist - Regular Hours/ days](https://haszno.com/hu/allasok/kulso/590277) – Estonia · remote · **70**
+
+## AS Palmako (1)
+
+Haszno Score: **59**/100
+
+- [Toote koordinaator](https://haszno.com/hu/allasok/kulso/785829) – Estonia · **59** · 🆕
 
 ## Avaeksperdid OÜ (1)
 
@@ -594,10 +611,12 @@ Haszno Score: **56**/100
 - [Maru Grupi IT-juht](https://haszno.com/hu/allasok/kulso/591889) – Estonia · **56**
 - [Müügijuht (Filter Plus)](https://haszno.com/hu/allasok/kulso/591771) – Estonia · **56**
 
-## Forus (21)
+## Forus (23)
 
-Haszno Score: **53**/100
+Haszno Score: **54**/100
 
+- [Turvatöötaja Maardu Maximasse](https://haszno.com/hu/allasok/kulso/785957) – Estonia · **58** · 🆕
+- [Nõrkvoolusüsteemide projektijuht](https://haszno.com/hu/allasok/kulso/785830) – Estonia · **58** · 🆕
 - [Turvatöötaja kesklinna hotellis](https://haszno.com/hu/allasok/kulso/612511) – Estonia · **53**
 - [Turvatöötaja Imavere Saeveskis Järvamaal](https://haszno.com/hu/allasok/kulso/612426) – Estonia · **53**
 - [Turvatöötaja Combimill Sakala tootmisettevõttes Viljandis](https://haszno.com/hu/allasok/kulso/612423) – Estonia · **53**
@@ -994,6 +1013,12 @@ Haszno Score: **49**/100
 
 - [Õpiabi õpetaja](https://haszno.com/hu/allasok/kulso/611025) – Estonia · **49**
 
+## Kehtna Vallavalitsus (1)
+
+Haszno Score: **46**/100
+
+- [Tule aita Kehtna Vallavalitsuse vallasekretärina kujundada õiguspärast omavalitsust](https://haszno.com/hu/allasok/kulso/785836) – Estonia · **46**
+
 ## Kesko Senukai Estonia (4)
 
 Haszno Score: **57**/100
@@ -1105,6 +1130,12 @@ Haszno Score: **54**/100
 
 - [Õpetaja abi](https://haszno.com/hu/allasok/kulso/591692) – Estonia · **54**
 - [Liikumisõpetaja](https://haszno.com/hu/allasok/kulso/591625) – Estonia · **54**
+
+## Lasteaed Mesipuu (1)
+
+Haszno Score: **51**/100
+
+- [Lasteaed Mesipuu abiõpetaja](https://haszno.com/hu/allasok/kulso/785834) – Estonia · **51** · 🆕
 
 ## Lasteaed Naeratus (2)
 
@@ -1712,10 +1743,12 @@ Haszno Score: **59**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **59**
 
-## Rimi Eesti Food AS (60)
+## Rimi Eesti Food AS (62)
 
 Haszno Score: **71**/100
 
+- [E-poe komplekteerija - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785832) – Estonia · remote · **74** · 🆕
+- [Kaubapaigutaja - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785831) – Estonia · **74** · 🆕
 - [Teenindaja (osaline koormus) - Uku Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774095) – Estonia · **74**
 - [Teenindaja - Viimsi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/774094) – Estonia · **74**
 - [Teenindaja - Põhja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/772080) – Estonia · **74**
@@ -2125,6 +2158,12 @@ Haszno Score: **51**/100
 
 - [Konstruktor- eelarvestaja](https://haszno.com/hu/allasok/kulso/591633) – Estonia · **51**
 
+## Standwood OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Tarneahelajuht](https://haszno.com/hu/allasok/kulso/785835) – Estonia · **51** · 🆕
+
 ## Statistikaamet (2)
 
 Haszno Score: **62**/100
@@ -2504,6 +2543,12 @@ Haszno Score: **49**/100
 Haszno Score: **46**/100
 
 - [Logopeed (osalise koormusega)](https://haszno.com/hu/allasok/kulso/612141) – Estonia · **46**
+
+## TALLINNA MUUSIKA- JA BALLETIKOOL (1)
+
+Haszno Score: **51**/100
+
+- [Psühholoog](https://haszno.com/hu/allasok/kulso/785833) – Estonia · **51** · 🆕
 
 ## Tallinna Mürakaru Lasteaed (1)
 

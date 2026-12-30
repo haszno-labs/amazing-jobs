@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 202 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+290 open jobs · 202 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
@@ -22,8 +22,6 @@
 - [Víz-gáz-fűtésszerelő / épületgépész technikus](https://haszno.com/hu/allasok/kulso/781667) – Jakab Kft. – Siófok · **78** · 🆕
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/781668) – Mav Palyamukodtetesi Zrt. – Fonyod · **78** · 🆕
 - [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Mubea Aerostructures Zrt. – Eger · **78** · 🆕
-- [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
-- [Festő üzemi csoportvezető](https://haszno.com/hu/allasok/kulso/781700) – Dkc Ungheria Kft. – Tolna · **78** · 🆕
 
 ## AFRY (1)
 
@@ -277,7 +275,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Festő üzemi csoportvezető](https://haszno.com/hu/allasok/kulso/781700) – Tolna · **78** · 🆕
+- [Festő üzemi csoportvezető](https://haszno.com/hu/allasok/kulso/781700) – Tolna · **78**
 
 ## Dolce Mia Casa Kft. (1)
 
@@ -638,11 +636,11 @@ Haszno Score: **80**/100
 
 ## Kuka Hungaria Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/740986) – Fuzesgyarmat · **85**
 - [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/650777) – Fuzesgyarmat · **80**
-- [Épület-és gépkarbantartó](https://haszno.com/hu/allasok/kulso/484137) – Fuzesgyarmat · **83**
+- [Épület-és gépkarbantartó](https://haszno.com/hu/allasok/kulso/484137) – Fuzesgyarmat · **80**
 - [Power Electrical Engineer (Erősáramú villamosmérnök)](https://haszno.com/hu/allasok/kulso/241856) – Fuzesgyarmat · **75**
 
 ## Kuka Systems GMBH Branch Office Paris (1)
@@ -1005,7 +1003,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **72**/100
 
-- [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Budapest · **72** · 🆕
+- [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Budapest · **72**
 
 ## Rossmann Magyarország Kft. (1)
 

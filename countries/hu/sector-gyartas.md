@@ -81,9 +81,9 @@ Haszno Score: **73**/100
 
 ## Anton Paar (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **75**
+- [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **70**
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (1)
 

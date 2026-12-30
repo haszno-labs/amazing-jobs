@@ -325,10 +325,10 @@ Haszno Score: **93**/100
 
 ## Deloitte (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Finance Manager - CFO Services Team](https://haszno.com/hu/allasok/kulso/780134) – Budapest · remote · **84** · 🆕
-- [Attorney - Specialized in Commercial Dispute Resolution and Tax Controversy](https://haszno.com/hu/allasok/kulso/693662) – Budapest · **84**
+- [Attorney - Specialized in Commercial Dispute Resolution and Tax Controversy](https://haszno.com/hu/allasok/kulso/693662) – Budapest · **79**
 
 ## Deutsche Telekom Tsi Hungary Kft. (1)
 
@@ -378,9 +378,9 @@ Haszno Score: **80**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Albertirsa · **80**
+- [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Albertirsa · **78**
 
 ## Ebury (2)
 
@@ -1250,10 +1250,10 @@ Haszno Score: **90**/100
 
 ## Shapr3D (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **74**
-- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **86**
+- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **82**
 
 ## Sherry Tavasz Kft. (1)
 
@@ -1269,9 +1269,9 @@ Haszno Score: **75**/100
 
 ## Slovnaft (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Corporate M&amp;S Finance Business Partner](https://haszno.com/hu/allasok/kulso/693668) – Budapest · **82**
+- [Corporate M&amp;S Finance Business Partner](https://haszno.com/hu/allasok/kulso/693668) – Budapest · **77**
 
 ## Spice Communication Kft. (1)
 

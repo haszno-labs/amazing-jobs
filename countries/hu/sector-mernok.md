@@ -1,18 +1,16 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-247 open jobs · 172 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+247 open jobs · 172 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/781680) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **78** · 🆕
 - [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – MOL Group – Budapest · **80** · 🆕
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Dauch – Miskolc · **78** · 🆕
 - [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/781583) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
-- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Raba Nyrt. – Sárvár · **78** · 🆕
-- [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Rolling Wireless – Budapest · **76** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -515,9 +513,9 @@ Haszno Score: **81**/100
 
 ## Johnson Electric Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **73**
+- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **71**
 
 ## Jost Hungaria Kft. (1)
 
@@ -826,7 +824,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Sárvár · **78** · 🆕
+- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Sárvár · **78**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -844,7 +842,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Budapest · **76** · 🆕
+- [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Budapest · **76**
 
 ## Sanofi (3)
 
@@ -1003,9 +1001,9 @@ Haszno Score: **71**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **73**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **70**
 
 ## Trenkwalder (3)
 

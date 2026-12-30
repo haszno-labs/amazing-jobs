@@ -705,9 +705,9 @@ Haszno Score: **75**/100
 
 ## base.com (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Specialista zákaznické podpory - Maďarština a slovenština](https://haszno.com/hu/allasok/kulso/544635) – Bratislava · **65**
+- [Specialista zákaznické podpory - Maďarština a slovenština](https://haszno.com/hu/allasok/kulso/544635) – Bratislava · **60**
 
 ## BAU holding - rodinné domy, s. r. o. (2)
 
@@ -3811,7 +3811,7 @@ Haszno Score: **66**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (20)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Junior projektant/-ka -mosty/cesty](https://haszno.com/hu/allasok/kulso/544418) – Bratislava · **71**
 - [Produktový/á manažér/ka](https://haszno.com/hu/allasok/kulso/544404) – Bratislava · **66**
@@ -3819,7 +3819,7 @@ Haszno Score: **71**/100
 - [Manažér/ka kľúčových zákazníkov](https://haszno.com/hu/allasok/kulso/544190) – Bratislava · **62**
 - [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/544188) – Bratislava · **62**
 - [Junior Projektant / Projektantka – nosné konštrukcie a statika](https://haszno.com/hu/allasok/kulso/544184) – Bratislava · **62**
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **71**
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **66**
 - [Stavbyvedúci / Stavbyvedúca](https://haszno.com/hu/allasok/kulso/543930) – Bratislava · **73**
 - [Vedúci/a stavebnej divízie - železobetónové stavby](https://haszno.com/hu/allasok/kulso/543929) – Bratislava · **73**
 - [Technik/Technička pre výrobu](https://haszno.com/hu/allasok/kulso/543742) – Bratislava · **71**

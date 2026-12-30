@@ -204,9 +204,9 @@ Haszno Score: **85**/100
 
 ## Fortive (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **72**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **70**
 
 ## GE HealthCare (1)
 
@@ -371,6 +371,6 @@ Haszno Score: **67**/100
 
 ## 阿尔特 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **69**
+- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **64**

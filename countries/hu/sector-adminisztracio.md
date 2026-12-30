@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-328 open jobs · 242 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+327 open jobs · 241 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -191,17 +191,11 @@ Haszno Score: **83**/100
 
 ## Bosch (3)
 
-Haszno Score: **94**/100
+Haszno Score: **93**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **95**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599185) – Budapest · **92**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **95**
-
-## Bosch Group (1)
-
-Haszno Score: **59**/100
-
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **59**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **92**
 
 ## BT Group (1)
 
@@ -391,9 +385,9 @@ Haszno Score: **73**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Albertirsa · **80**
+- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Albertirsa · **78**
 
 ## Eco Tech Vision Kft. (1)
 
@@ -859,9 +853,9 @@ Haszno Score: **76**/100
 
 ## MANGO (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [STOCK ASSISTANT](https://haszno.com/hu/allasok/kulso/644700) – Budapest · **64**
+- [STOCK ASSISTANT](https://haszno.com/hu/allasok/kulso/644700) – Budapest · **59**
 
 ## Mania Fitness Kft. (1)
 
@@ -1512,9 +1506,9 @@ Haszno Score: **75**/100
 
 ## Wise (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/577457) – Budapest · **91**
+- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/577457) – Budapest · **88**
 
 ## Wolt (1)
 

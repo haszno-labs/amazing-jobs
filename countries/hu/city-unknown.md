@@ -505,7 +505,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Hungary · remote · **82** · 🆕
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Hungary · remote · **82**
 - [Country Commercial Analytics Specialist](https://haszno.com/hu/allasok/kulso/319234) – Hungary · remote · **77**
 
 ## Cogstate (1)
@@ -1912,9 +1912,9 @@ Haszno Score: **73**/100
 
 ## Phoenix Pharma Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **70**
+- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **68**
 
 ## Planet Energy Magyarország Mernoki Tanacsado és Szolgáltató Kft. (1)
 
@@ -1972,9 +1972,9 @@ Haszno Score: **74**/100
 
 ## Prezi (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
 
 ## Pro Coffee Gear (1)
 
@@ -2276,6 +2276,12 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **65**
+
+## SPH Engineering (1)
+
+Haszno Score: **73**/100
+
+- [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – Hungary · remote · **73** · 🆕
 
 ## Sportserve (1)
 

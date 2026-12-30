@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 455 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,7 +40,7 @@ Haszno Score: **75**/100
 - [Transmission Line Engineer](https://haszno.com/hu/allasok/kulso/697268) – United States · **77**
 - [DEVSECOPS Infrastructure Automation Engineer - Senior](https://haszno.com/hu/allasok/kulso/697266) – United States · **77**
 - [Substation Senior Structural Engineer](https://haszno.com/hu/allasok/kulso/684531) – United States · **72**
-- [IT Project Manager](https://haszno.com/hu/allasok/kulso/638139) – United States · **72**
+- [IT Project Manager](https://haszno.com/hu/allasok/kulso/638139) – United States · **70**
 - [Logistician](https://haszno.com/hu/allasok/kulso/626933) – United States · **70**
 - [Senior Transmission Line Engineer](https://haszno.com/hu/allasok/kulso/622417) – United States · **70**
 - [Access Management Infrastructure Engineer-Junior](https://haszno.com/hu/allasok/kulso/609584) – United States · **70**
@@ -3585,9 +3585,9 @@ Haszno Score: **76**/100
 - [Perception Engineer](https://haszno.com/hu/allasok/kulso/783701) – United States · **77** · 🆕
 - [Senior Engineer](https://haszno.com/hu/allasok/kulso/776781) – United States · remote · **80**
 - [Senior Motion Planning Engineer](https://haszno.com/hu/allasok/kulso/776779) – United States · remote · **82**
-- [Senior Motion Planning Engineer - Safety-Layer](https://haszno.com/hu/allasok/kulso/776771) – United States · remote · **82** · 🆕
-- [Senior Software Engineer, Autonomy Actions Sustaining](https://haszno.com/hu/allasok/kulso/776766) – United States · remote · **78** · 🆕
-- [Staff Engineer, Data &amp; ML Infrastructure](https://haszno.com/hu/allasok/kulso/776762) – United States · remote · **80** · 🆕
+- [Senior Motion Planning Engineer - Safety-Layer](https://haszno.com/hu/allasok/kulso/776771) – United States · remote · **82**
+- [Senior Software Engineer, Autonomy Actions Sustaining](https://haszno.com/hu/allasok/kulso/776766) – United States · remote · **78**
+- [Staff Engineer, Data &amp; ML Infrastructure](https://haszno.com/hu/allasok/kulso/776762) – United States · remote · **80**
 - [Safety Case Engineering Technical Lead](https://haszno.com/hu/allasok/kulso/751259) – United States · remote · **80**
 - [Senior Engineer - Perception Modeling](https://haszno.com/hu/allasok/kulso/751254) – United States · remote · **80**
 - [Principal Software Engineer, Team Lead - Perception Platforms](https://haszno.com/hu/allasok/kulso/746650) – United States · remote · **80**
@@ -4178,7 +4178,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Director, Independent Distribution (External Wholesaler)](https://haszno.com/hu/allasok/kulso/776769) – United States · remote · **82** · 🆕
+- [Director, Independent Distribution (External Wholesaler)](https://haszno.com/hu/allasok/kulso/776769) – United States · remote · **82**
 - [AVP, UW Innovation](https://haszno.com/hu/allasok/kulso/751218) – United States · remote · **82**
 - [Key Account, Life Sales Development – Bilingual (English/Spanish)](https://haszno.com/hu/allasok/kulso/751211) – United States · remote · **82**
 - [External Wholesaler (Life and Annuity Distribution)](https://haszno.com/hu/allasok/kulso/572960) – United States · remote · **75**
@@ -4447,9 +4447,9 @@ Haszno Score: **72**/100
 
 ## Neogen Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Manager, IT Strategy and Planning Lead](https://haszno.com/hu/allasok/kulso/638149) – United States · **65**
+- [Sr. Manager, IT Strategy and Planning Lead](https://haszno.com/hu/allasok/kulso/638149) – United States · **63**
 
 ## Neolytix (1)
 
@@ -5968,8 +5968,8 @@ Haszno Score: **81**/100
 - [Market Medical Officer, Central](https://haszno.com/hu/allasok/kulso/776778) – United States · remote · **82**
 - [Market Medical Officer, Texas + West](https://haszno.com/hu/allasok/kulso/776777) – United States · remote · **82**
 - [Medical Director Scientific Affairs](https://haszno.com/hu/allasok/kulso/776773) – United States · remote · **82**
-- [Part-Time Physician (Bilingual Spanish) - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/776772) – United States · remote · **82** · 🆕
-- [Physician (3\:00pm - 11\:00pm ET) - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/776760) – United States · remote · **82** · 🆕
+- [Part-Time Physician (Bilingual Spanish) - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/776772) – United States · remote · **82**
+- [Physician (3\:00pm - 11\:00pm ET) - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/776760) – United States · remote · **82**
 - [Bilingual (Spanish) Advanced Practice Provider - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/770684) – United States · remote · **72**
 - [Director, Actuarial - Risk Adjustment](https://haszno.com/hu/allasok/kulso/770672) – United States · remote · **82**
 - [Head of Network Development (Senior Director)](https://haszno.com/hu/allasok/kulso/770671) – United States · remote · **82**
@@ -6629,12 +6629,12 @@ Haszno Score: **79**/100
 
 ## Parsons Corporation (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/784239) – United States · **73** · 🆕
 - [Senior Risk Specialist](https://haszno.com/hu/allasok/kulso/784082) – United States · **73** · 🆕
 - [Director, Strategic Competitive Intelligence and Price-To-Win](https://haszno.com/hu/allasok/kulso/777972) – United States · **73** · 🆕
-- [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **68**
+- [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **66**
 
 ## Parsons Nursery Inc. (1)
 
@@ -9651,9 +9651,9 @@ Haszno Score: **68**/100
 
 ## RethinkFirst (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Product Manager – Multidisciplinary Therapy Solutions](https://haszno.com/hu/allasok/kulso/638127) – United States · **65**
+- [Senior Product Manager – Multidisciplinary Therapy Solutions](https://haszno.com/hu/allasok/kulso/638127) – United States · **63**
 
 ## Reuman Seed Farm Inc (1)
 
@@ -9769,16 +9769,16 @@ Haszno Score: **72**/100
 
 ## Rezifi (8)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [New Grad Software Engineer](https://haszno.com/hu/allasok/kulso/638145) – United States · **75**
-- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/638141) – United States · **70**
-- [New Grad AI Engineer](https://haszno.com/hu/allasok/kulso/638138) – United States · **75**
-- [Junior Backend Developer](https://haszno.com/hu/allasok/kulso/638137) – United States · **70**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/638135) – United States · **70**
-- [React Engineer](https://haszno.com/hu/allasok/kulso/638133) – United States · **70**
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/638132) – United States · **70**
-- [Node.js Engineer](https://haszno.com/hu/allasok/kulso/638131) – United States · **70**
+- [New Grad Software Engineer](https://haszno.com/hu/allasok/kulso/638145) – United States · **73**
+- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/638141) – United States · **68**
+- [New Grad AI Engineer](https://haszno.com/hu/allasok/kulso/638138) – United States · **73**
+- [Junior Backend Developer](https://haszno.com/hu/allasok/kulso/638137) – United States · **68**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/638135) – United States · **68**
+- [React Engineer](https://haszno.com/hu/allasok/kulso/638133) – United States · **68**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/638132) – United States · **68**
+- [Node.js Engineer](https://haszno.com/hu/allasok/kulso/638131) – United States · **68**
 
 ## Rezilient Health (1)
 

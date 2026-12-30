@@ -1,6 +1,6 @@
 # France – Franciaország
 
-724 open jobs · 85 companies · Haszno Score 75/100 · 🆕 23 new in 24 h
+725 open jobs · 85 companies · Haszno Score 75/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1116,11 +1116,12 @@ Haszno Score: **70**/100
 
 - [Assistant(e) virtuel(le) freelance (H/F)](https://haszno.com/hu/allasok/kulso/784136) – France · **70** · 🆕
 
-## Theodo (1)
+## Theodo (2)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
-- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **72**
+- [Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech](https://haszno.com/hu/allasok/kulso/786529) – Paris, Île-de-France, France · **76**
+- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **76**
 
 ## TransPerfect (2)
 

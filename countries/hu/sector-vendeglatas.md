@@ -135,9 +135,9 @@ Haszno Score: **65**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **90**
+- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **88**
 
 ## education (1)
 

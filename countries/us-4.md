@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 455 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3972,11 +3972,11 @@ Haszno Score: **70**/100
 
 ## The Standard (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Sales Consultant - National Accounts – Life &amp; Disability](https://haszno.com/hu/allasok/kulso/684445) – United States · **68**
 - [Impact Manager I - AHL Producer Services](https://haszno.com/hu/allasok/kulso/680154) – United States · **68**
-- [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **68**
+- [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **66**
 - [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **66**
 
 ## The Stunned Mullet, LLC (1)

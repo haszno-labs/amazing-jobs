@@ -7383,9 +7383,9 @@ Haszno Score: **75**/100
 
 ## Výdejní-Automaty.com (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [B2B Sales Representative (HW + SaaS)](https://haszno.com/hu/allasok/kulso/544632) – Praha · **62**
+- [B2B Sales Representative (HW + SaaS)](https://haszno.com/hu/allasok/kulso/544632) – Praha · **57**
 
 ## VYKOV CZ s.r.o. (1)
 

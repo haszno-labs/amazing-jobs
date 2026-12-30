@@ -523,9 +523,9 @@ Haszno Score: **73**/100
 
 ## Prezi (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
 
 ## Raiffeisen Bank Zrt. (1)
 

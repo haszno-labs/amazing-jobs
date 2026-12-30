@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## Accenture Greece (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **71**
+- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **66**
 
 ## Ajax Systems (1)
 

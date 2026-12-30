@@ -212,12 +212,12 @@ Haszno Score: **69**/100
 
 ## LOGISTEED Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Obchodník pre logistiku](https://haszno.com/hu/allasok/kulso/580613) – Diaľničná cesta 12, Senec · **75**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/580612) – Diaľničná cesta 12, Senec · **75**
 - [Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/580611) – Diaľničná cesta 12, Senec · **73**
-- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **68**
+- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **73**
 
 ## LUMAX, s. r. o. (1)
 

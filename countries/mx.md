@@ -551,9 +551,9 @@ Haszno Score: **65**/100
 
 ## Trend Micro (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **68**
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **66**
 
 ## Truelogic (3)
 

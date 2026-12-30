@@ -3701,9 +3701,9 @@ Haszno Score: **63**/100
 
 ## Carvago s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Fullstack Engineer – Omnetic](https://haszno.com/hu/allasok/kulso/544633) – Czechia · remote · **70**
+- [Fullstack Engineer – Omnetic](https://haszno.com/hu/allasok/kulso/544633) – Czechia · remote · **65**
 
 ## Caster CZ s.r.o. (2)
 
@@ -7281,9 +7281,9 @@ Haszno Score: **59**/100
 
 ## ElredoVoice (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [People &amp; Office Specialist for Audiobooks 🎧](https://haszno.com/hu/allasok/kulso/544636) – Praha · **64**
+- [People &amp; Office Specialist for Audiobooks 🎧](https://haszno.com/hu/allasok/kulso/544636) – Praha · **59**
 
 ## ELTAS AUTO s.r.o. (1)
 
@@ -7307,15 +7307,15 @@ Haszno Score: **69**/100
 
 ## Ematiq a.s. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **75**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **67**
 - [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **70**
-- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **75**
-- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **75**
-- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **75**
-- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **73**
+- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **70**
+- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **70**
+- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **70**
+- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **68**
 
 ## EMERGE, a.s. (1)
 
@@ -7375,9 +7375,9 @@ Haszno Score: **60**/100
 
 ## Enehano Solutions s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/544629) – 's-Hertogenbosch · **72**
+- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/544629) – 's-Hertogenbosch · **67**
 
 ## ENERGIE Holding a.s. (2)
 
@@ -7945,9 +7945,9 @@ Haszno Score: **59**/100
 
 ## FaceUp 💙 (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Customer Support &amp; Onboarding Specialist for FaceUp 💙](https://haszno.com/hu/allasok/kulso/544631) – Praha · **65**
+- [Customer Support &amp; Onboarding Specialist for FaceUp 💙](https://haszno.com/hu/allasok/kulso/544631) – Praha · **60**
 - [Chief Product Officer for FaceUp 💙](https://haszno.com/hu/allasok/kulso/543819) – Praha · **69**
 
 ## Fachstav, s.r.o. (1)
@@ -8312,9 +8312,9 @@ Haszno Score: **63**/100
 
 ## FitKitchen (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Influencer &amp; Community Specialist (spolupráce na IČO, hybridně)](https://haszno.com/hu/allasok/kulso/545248) – Praha · **64**
+- [Influencer &amp; Community Specialist (spolupráce na IČO, hybridně)](https://haszno.com/hu/allasok/kulso/545248) – Praha · **59**
 
 ## FIV Engineering s.r.o. (1)
 
@@ -9446,9 +9446,9 @@ Haszno Score: **63**/100
 
 ## Granotic (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Sales Manager pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/542149) – Czechia · remote · **69**
+- [Sales Manager pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/542149) – Czechia · remote · **66**
 
 ## GRANSON s.r.o. (5)
 

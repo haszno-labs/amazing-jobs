@@ -6516,9 +6516,9 @@ Haszno Score: **59**/100
 
 ## mime digital (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **62**
+- [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **57**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **71**
 
 ## Mindrift (4)

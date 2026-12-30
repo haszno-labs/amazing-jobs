@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,344 open jobs · 1,110 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,353 open jobs · 1,111 companies · Haszno Score 67/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2052,6 +2052,19 @@ Haszno Score: **69**/100
 
 - [Picking / magazzino](https://haszno.com/hu/allasok/kulso/577771) – Albano Sant'Alessandro (BG) · **72**
 - [Operai/e ciclo continuo](https://haszno.com/hu/allasok/kulso/552523) – Verdellino (BG) · **65**
+
+## Staff S.p.A. Filiale di Brescia (8)
+
+Haszno Score: **65**/100
+
+- [ADDETTA/O VENDITA FULL TIME](https://haszno.com/hu/allasok/kulso/785804) – Brescia (BS) · **64** · 🆕
+- [BARISTA](https://haszno.com/hu/allasok/kulso/785803) – Brescia (BS) · **74** · 🆕
+- [ADDETTI AL CONFEZIONAMENTO ALIMENTARE](https://haszno.com/hu/allasok/kulso/785802) – Torbole Casaglia (BS) · **64** · 🆕
+- [CONTABILE SENIOR](https://haszno.com/hu/allasok/kulso/785792) – Concesio (BS) · **64** · 🆕
+- [OPERATORE LOGISTICO](https://haszno.com/hu/allasok/kulso/785790) – Ospitaletto (BS) · **64** · 🆕
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/785789) – Bovezzo (BS) · **64** · 🆕
+- [OPERATORI SALA CONTROLLO IMPIANTI](https://haszno.com/hu/allasok/kulso/785788) – Castel Mella (BS) · **64** · 🆕
+- [AUTISTA PATENTE C + CQC](https://haszno.com/hu/allasok/kulso/785787) – Milzano (BS) · **64** · 🆕
 
 ## Staff S.p.A. Filiale di Busto Arsizio (2)
 

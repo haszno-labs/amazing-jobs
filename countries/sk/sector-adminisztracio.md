@@ -1250,9 +1250,9 @@ Haszno Score: **74**/100
 
 ## LOGISTEED Slovakia s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **68**
+- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **73**
 
 ## LPP Slovakia, s.r.o. (8)
 

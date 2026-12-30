@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-384 open jobs · 230 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
+385 open jobs · 231 companies · Haszno Score 71/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
 - [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – AI Talent Hire – Canada · **73** · 🆕
 - [User Interface Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784138) – AI Talent Hire – Canada · **73** · 🆕
 - [Product Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784141) – AI Talent Hire – Canada · **73** · 🆕
@@ -235,6 +236,12 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **65**
+
+## CAA Club Group (1)
+
+Haszno Score: **73**/100
+
+- [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – Vaughan, Ontario, Canada · **73** · 🆕
 
 ## Canada Soccer (1)
 
@@ -725,9 +732,9 @@ Haszno Score: **66**/100
 
 ## Innodata (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **70**
+- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **68**
 
 ## insightsoftware (1)
 

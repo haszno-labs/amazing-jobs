@@ -272,9 +272,9 @@ Haszno Score: **59**/100
 
 ## Medtronic (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **70**
+- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **68**
 
 ## Mindrift (3)
 

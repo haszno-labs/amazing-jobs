@@ -1106,9 +1106,9 @@ Haszno Score: **76**/100
 
 ## Strada (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **75**
+- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **73**
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **73**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)
