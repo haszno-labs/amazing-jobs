@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,213 open jobs · 1,212 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+3,213 open jobs · 1,212 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Weiler Consult GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **76**
 
 ## Welo Global (8)
 
@@ -224,14 +218,14 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **72**
-- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **72**
-- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **72**
+- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **67**
+- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 
 ## Xsolla (1)
 

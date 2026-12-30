@@ -1,10 +1,10 @@
 # France – Franciaország
 
-717 open jobs · 93 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+717 open jobs · 93 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Assistant(e) virtuel(le) freelance (H/F)](https://haszno.com/hu/allasok/kulso/784136) – TheAssistant – France · **70** · 🆕
 - [Chargé(e) de Clientèle – Logistique Import Chine - Freelance](https://haszno.com/hu/allasok/kulso/783728) – Y Strategie – France · **70** · 🆕
@@ -14,7 +14,6 @@
 - [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – Algolia – France · remote · **80** · 🆕
 - [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – Ajax Systems – France · remote · **80** · 🆕
 - [Country Manager - France](https://haszno.com/hu/allasok/kulso/776548) – Ajax Systems – France · remote · **80** · 🆕
-- [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – Precision Medicine Group – France · remote · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -413,7 +412,7 @@ Haszno Score: **81**/100
 - [HR Intern](https://haszno.com/hu/allasok/kulso/683099) – Franta · **84**
 - [Head of Marketing EMEA](https://haszno.com/hu/allasok/kulso/683098) – Franta · **86**
 - [Stage – Assistant.e Chef.fe de Produit Joaillerie (F/H) –…](https://haszno.com/hu/allasok/kulso/683079) – Franta · **82**
-- [Stage Assistant.e Merchandising EMEA - Joaillerie &amp;…](https://haszno.com/hu/allasok/kulso/683078) – Franta · **84**
+- [Stage Assistant.e Merchandising EMEA - Joaillerie &amp;…](https://haszno.com/hu/allasok/kulso/683078) – Franta · **82**
 - [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – Franta · **86**
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **88**
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **86**
@@ -768,7 +767,7 @@ Haszno Score: **71**/100
 - [CDD - Data Scientist F/H](https://haszno.com/hu/allasok/kulso/651057) – Franta · **76**
 - [Optimisation conjointe des déploiements réseau &amp; stratégies…](https://haszno.com/hu/allasok/kulso/651056) – Franta · **76**
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Franta · **76**
-- [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Franta · **76**
+- [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Franta · **74**
 - [Architecte technique Enablers SIM et Services Mobiles F/H](https://haszno.com/hu/allasok/kulso/622128) – Franta · **68**
 - [OW - Stage Product Owner &amp; QA Order Management F/H](https://haszno.com/hu/allasok/kulso/622119) – Franta · **68**
 - [Responsable de la Sécurité des Systèmes d'Information…](https://haszno.com/hu/allasok/kulso/622092) – Franta · **66**
@@ -950,7 +949,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **85**/100
 
-- [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – France · remote · **85** · 🆕
+- [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – France · remote · **85**
 
 ## Q-Tech (1)
 

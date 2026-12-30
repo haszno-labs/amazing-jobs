@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,719 open jobs · 716 companies · Haszno Score 73/100 · 🆕 121 new in 24 h
+1,719 open jobs · 716 companies · Haszno Score 73/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
 
 - [CRM Platform Lead](https://haszno.com/hu/allasok/kulso/784076) – Hire Hangar – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **77** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/784087) – Hire Hangar – Egypt, Ethiopia, Mexico, South Africa · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Orion – Omaha, NE · **76** · 🆕
 - [\#22 Forward Deployed Airflow Specialist](https://haszno.com/hu/allasok/kulso/783793) – Mutt Data – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
-- … 81 more, marked 🆕 in the company list (all parts)
+- … 77 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -151,11 +151,11 @@ Haszno Score: **63**/100
 
 ## Ahold Delhaize (20)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Stage Retail Marketing](https://haszno.com/hu/allasok/kulso/683090) · **68**
 - [Director Corporate Strategy](https://haszno.com/hu/allasok/kulso/670647) · **68**
-- [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **68**
+- [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66**
 - [Stage Content specialist](https://haszno.com/hu/allasok/kulso/621323) · **63**
 - [Manager Value Chain Decarbonization](https://haszno.com/hu/allasok/kulso/621322) · **58**
 - [Junior Software Engineer - Tech Analytics](https://haszno.com/hu/allasok/kulso/621321) · **63**
@@ -2026,9 +2026,9 @@ Haszno Score: **75**/100
 
 ## goFLUENT (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Corporate English Trainer](https://haszno.com/hu/allasok/kulso/469039) – Costa Rica · **78**
+- [Corporate English Trainer](https://haszno.com/hu/allasok/kulso/469039) – Costa Rica · **75**
 
 ## Google (1)
 
@@ -4006,7 +4006,7 @@ Haszno Score: **63**/100
 Haszno Score: **64**/100
 
 - [Global Digital Pathology SSD Leader](https://haszno.com/hu/allasok/kulso/686447) · **68**
-- [Global CT Product Marketing Manager - Premium](https://haszno.com/hu/allasok/kulso/633433) · **68**
+- [Global CT Product Marketing Manager - Premium](https://haszno.com/hu/allasok/kulso/633433) · **66**
 - [HRBP Integrated Supply Chain Personal Health](https://haszno.com/hu/allasok/kulso/620121) · **65**
 - [Sr. Global Digital Innovation &amp; Experience Lead, Beauty](https://haszno.com/hu/allasok/kulso/620052) · **65**
 - [Head of Service Product Management (CLV)](https://haszno.com/hu/allasok/kulso/617476) · **58**
@@ -4124,7 +4124,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Gaming Client \#1 \| Senior UI / 2D Artist (EU)](https://haszno.com/hu/allasok/kulso/771648) – Poland, Romania, Serbia · **70** · 🆕
+- [Gaming Client \#1 \| Senior UI / 2D Artist (EU)](https://haszno.com/hu/allasok/kulso/771648) – Poland, Romania, Serbia · **70**
 
 ## Se3 (1)
 
@@ -4483,7 +4483,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Scrum Master - PM](https://haszno.com/hu/allasok/kulso/771666) – Honduras · **77** · 🆕
+- [Scrum Master - PM](https://haszno.com/hu/allasok/kulso/771666) – Honduras · **77**
 
 ## Steward Web Development (1)
 
@@ -5233,7 +5233,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Bilingual Medical Receptionist - Multispecialty Practice](https://haszno.com/hu/allasok/kulso/771625) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
+- [Bilingual Medical Receptionist - Multispecialty Practice](https://haszno.com/hu/allasok/kulso/771625) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 - [Bilingual Medical Biller](https://haszno.com/hu/allasok/kulso/771597) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
 
 ## Wintermeyer Ventures (7)
@@ -5245,7 +5245,7 @@ Haszno Score: **77**/100
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/782919) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **77** · 🆕
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/782917) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
 - [Founding Head of Product](https://haszno.com/hu/allasok/kulso/771719) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77**
-- [Founding Head of Operations](https://haszno.com/hu/allasok/kulso/771633) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
+- [Founding Head of Operations](https://haszno.com/hu/allasok/kulso/771633) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77**
 - [Head of Applied AI Engineering](https://haszno.com/hu/allasok/kulso/767474) – Israel, United States · **77**
 
 ## WNS Global Services (1)

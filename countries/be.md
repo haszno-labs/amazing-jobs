@@ -1,10 +1,10 @@
 # Belgium
 
-256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – iTutorOnline – Belgium · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – iTutorOnline – Belgium · **77** · 🆕
 - [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – ARHS – Belgium · **70** · 🆕
-- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Altia – Belgium · **73** · 🆕
 
 ## AB InBev (13)
 
@@ -44,7 +43,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **69**/100
 
-- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73** · 🆕
+- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73**
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **68**
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **68**
@@ -129,9 +128,9 @@ Haszno Score: **78**/100
 
 ## ELAN Languages (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **65**
+- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **62**
 
 ## Elia Group (17)
 
@@ -416,7 +415,7 @@ Haszno Score: **73**/100
 
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Belgia · **76**
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76**
-- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **76**
+- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **71**
 - [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **73**
 - [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **73**

@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-23 open jobs · 16 companies · Haszno Score 78/100
+23 open jobs · 16 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,10 +24,10 @@ Haszno Score: **78**/100
 
 ## Hovany Csoport (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75**
-- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **70**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **70**
+- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **65**
 
 ## Koros Plazma Kft. (1)
 
@@ -43,18 +43,18 @@ Haszno Score: **77**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **78**
+- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **73**
 
 ## Mbh Bank Nyrt. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Békéscsaba · **88**
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **81**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **74**
-- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **74**
+- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **69**
+- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **69**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -72,9 +72,9 @@ Haszno Score: **81**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **83**
+- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **78**
 
 ## Royal Traktor Zrt. (1)
 
@@ -84,15 +84,15 @@ Haszno Score: **88**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **77**
+- [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **72**
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **83**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **78**
 
 ## UniCredit Group (1)
 

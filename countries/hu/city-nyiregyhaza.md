@@ -15,10 +15,10 @@
 
 ## Axpel Composite Hungary Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Nyíregyháza · **86**
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **72**
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **67**
 
 ## Beck And Partners Kft. (2)
 
@@ -78,9 +78,9 @@ Haszno Score: **78**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **78**
+- [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **73**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -115,9 +115,9 @@ Haszno Score: **75**/100
 
 ## Nyir Lift Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **75**
+- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **70**
 
 ## Nyíregyházi Tankerületi Központ (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **73**/100
 
 ## Nyirsegviz Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **76**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **76**
 
 ## Opus Titasz Zrt. (2)

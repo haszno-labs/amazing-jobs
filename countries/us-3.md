@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 455 new in 24 h
+10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1310,7 +1310,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Program Manager, Revenue Strategy](https://haszno.com/hu/allasok/kulso/771662) – United States · **77** · 🆕
+- [Program Manager, Revenue Strategy](https://haszno.com/hu/allasok/kulso/771662) – United States · **77**
 - [Market Associate, Eastern US](https://haszno.com/hu/allasok/kulso/670977) – United States · **72**
 - [Associate Principal, Strategic Finance &amp; Analytics](https://haszno.com/hu/allasok/kulso/569159) – United States · **70**
 - [Market Coordinator, US East](https://haszno.com/hu/allasok/kulso/551508) – United States · **70**
@@ -1983,7 +1983,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [NJ Title Examiner](https://haszno.com/hu/allasok/kulso/771620) – United States · **78** · 🆕
+- [NJ Title Examiner](https://haszno.com/hu/allasok/kulso/771620) – United States · **78**
 
 ## McCarty Farms (1)
 
@@ -3312,7 +3312,7 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Specialist, Appeals &amp; Grievances Members - Remote](https://haszno.com/hu/allasok/kulso/784066) – United States · **73** · 🆕
-- [Supervisor, Pharmacy Operations/Call Center, CPhT Required](https://haszno.com/hu/allasok/kulso/771628) – United States · **73** · 🆕
+- [Supervisor, Pharmacy Operations/Call Center, CPhT Required](https://haszno.com/hu/allasok/kulso/771628) – United States · **73**
 
 ## Molitor Brothers Farm (1)
 
@@ -3742,7 +3742,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Managing Director of Program Finance](https://haszno.com/hu/allasok/kulso/771667) – United States · **70** · 🆕
+- [Managing Director of Program Finance](https://haszno.com/hu/allasok/kulso/771667) – United States · **70**
 
 ## Multiquip Inc. (1)
 
@@ -4171,7 +4171,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Security Engineer (ISSO/Infrastructure)](https://haszno.com/hu/allasok/kulso/771622) – United States · **73** · 🆕
+- [Senior Security Engineer (ISSO/Infrastructure)](https://haszno.com/hu/allasok/kulso/771622) – United States · **73**
 - [Senior/ Principal Product Manager](https://haszno.com/hu/allasok/kulso/609514) – United States · **66**
 
 ## Navan (1)
@@ -4437,7 +4437,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/771647) – United States · **70** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/771647) – United States · **70**
 
 ## NetSpeek (3)
 
@@ -4577,7 +4577,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Senior Representative, Dedicated Customer Service Advocate (Remote, any state, U](https://haszno.com/hu/allasok/kulso/771631) – United States · **73** · 🆕
+- [Senior Representative, Dedicated Customer Service Advocate (Remote, any state, U](https://haszno.com/hu/allasok/kulso/771631) – United States · **73**
 - [Corporate Vice President, Sr. Advanced Planning Consultant](https://haszno.com/hu/allasok/kulso/626956) – United States · **66**
 
 ## Newberry Farms LLC (1)
@@ -4792,7 +4792,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Senior Manager, Lifecycle Marketing](https://haszno.com/hu/allasok/kulso/771644) – United States · **70** · 🆕
+- [Senior Manager, Lifecycle Marketing](https://haszno.com/hu/allasok/kulso/771644) – United States · **70**
 
 ## Nira Energy (3)
 
@@ -5480,7 +5480,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Director, Health and Nutrition (DACVIM (Nutrition))](https://haszno.com/hu/allasok/kulso/771651) – United States · **70** · 🆕
+- [Director, Health and Nutrition (DACVIM (Nutrition))](https://haszno.com/hu/allasok/kulso/771651) – United States · **70**
 
 ## OLSEN AGRI-LIVESTOCK (1)
 
@@ -5794,7 +5794,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Senior Software Engineer, Full-Stack](https://haszno.com/hu/allasok/kulso/771637) – United States · **83** · 🆕
+- [Senior Software Engineer, Full-Stack](https://haszno.com/hu/allasok/kulso/771637) – United States · **83**
 
 ## OREADY LLC (1)
 
@@ -5874,7 +5874,7 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Physician - Virtual Urgent Care (Part-Time)](https://haszno.com/hu/allasok/kulso/783004) – United States · **75** · 🆕
-- [Market Medical Officer, Atlantic](https://haszno.com/hu/allasok/kulso/776788) – United States · remote · **82** · 🆕
+- [Market Medical Officer, Atlantic](https://haszno.com/hu/allasok/kulso/776788) – United States · remote · **82**
 - [Market Medical Officer, Central](https://haszno.com/hu/allasok/kulso/776778) – United States · remote · **82** · 🆕
 - [Market Medical Officer, Texas + West](https://haszno.com/hu/allasok/kulso/776777) – United States · remote · **82** · 🆕
 - [Medical Director Scientific Affairs](https://haszno.com/hu/allasok/kulso/776773) – United States · remote · **82** · 🆕
@@ -6337,11 +6337,11 @@ Haszno Score: **74**/100
 
 ## Panopto (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Integrated Campaign Manager, Corporate](https://haszno.com/hu/allasok/kulso/647399) – United States · remote · **74**
-- [Event Marketing Manager, Americas](https://haszno.com/hu/allasok/kulso/637530) – United States · remote · **74**
-- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/637527) – United States · remote · **72**
+- [Event Marketing Manager, Americas](https://haszno.com/hu/allasok/kulso/637530) – United States · remote · **72**
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/637527) – United States · remote · **70**
 
 ## PANTALEONS FARM INC (1)
 
@@ -9463,7 +9463,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Vice President, Enterprise &amp; Mid-Market Sales](https://haszno.com/hu/allasok/kulso/771623) – United States · **70** · 🆕
+- [Vice President, Enterprise &amp; Mid-Market Sales](https://haszno.com/hu/allasok/kulso/771623) – United States · **70**
 
 ## Restoration Agriculture (1)
 
@@ -9792,8 +9792,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Senior Consultant, Back Office](https://haszno.com/hu/allasok/kulso/771635) – United States · **73** · 🆕
-- [Senior Project Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/771634) – United States · **73** · 🆕
+- [Senior Consultant, Back Office](https://haszno.com/hu/allasok/kulso/771635) – United States · **73**
+- [Senior Project Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/771634) – United States · **73**
 
 ## Ridgely Farm Vineyards, LLC (1)
 
@@ -12058,3 +12058,9 @@ Haszno Score: **71**/100
 - [Senior Product Manager IATF 16949](https://haszno.com/hu/allasok/kulso/662105) – United States · **72**
 - [Sr Director, Business Development, NAM Agri Trade Services](https://haszno.com/hu/allasok/kulso/626849) – United States · **70**
 - [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **70**
+
+## SH MASONRY (1)
+
+Haszno Score: **64**/100
+
+- [Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile](https://haszno.com/hu/allasok/kulso/704580) – Jackson, TN · **64**

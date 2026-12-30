@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 455 new in 24 h
+10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -440,7 +440,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Director, Medical Writing](https://haszno.com/hu/allasok/kulso/771640) – United States · **70** · 🆕
+- [Director, Medical Writing](https://haszno.com/hu/allasok/kulso/771640) – United States · **70**
 
 ## Dyverse (1)
 
@@ -1813,7 +1813,7 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Data Scientist, NLP and Azure](https://haszno.com/hu/allasok/kulso/783048) – United States · **77** · 🆕
-- [Credit Risk Strategy Manager - Commercial &amp; Small Business Lending](https://haszno.com/hu/allasok/kulso/771621) – United States · **77** · 🆕
+- [Credit Risk Strategy Manager - Commercial &amp; Small Business Lending](https://haszno.com/hu/allasok/kulso/771621) – United States · **77**
 - [VP, Marketing Solutions Strategy &amp; Client Services Lead](https://haszno.com/hu/allasok/kulso/675676) – United States · **72**
 - [GCP Data Engineer](https://haszno.com/hu/allasok/kulso/602928) – United States · **70**
 - [Production Engineer](https://haszno.com/hu/allasok/kulso/538189) – United States · **70**
@@ -2212,9 +2212,9 @@ Haszno Score: **75**/100
 - [Project Administration/Analyst](https://haszno.com/hu/allasok/kulso/771678) – United States · **75**
 - [Transcriptionist](https://haszno.com/hu/allasok/kulso/771676) – United States · **75**
 - [Instructional Designer, Senior](https://haszno.com/hu/allasok/kulso/771672) – United States · **75**
-- [Senior C++ Software Engineer](https://haszno.com/hu/allasok/kulso/771671) – United States · **75** · 🆕
-- [Policy/Research Analyst](https://haszno.com/hu/allasok/kulso/771669) – United States · **75** · 🆕
-- [Weather Forecast Modeling Scientist](https://haszno.com/hu/allasok/kulso/771668) – United States · **75** · 🆕
+- [Senior C++ Software Engineer](https://haszno.com/hu/allasok/kulso/771671) – United States · **75**
+- [Policy/Research Analyst](https://haszno.com/hu/allasok/kulso/771669) – United States · **75**
+- [Weather Forecast Modeling Scientist](https://haszno.com/hu/allasok/kulso/771668) – United States · **75**
 
 ## Feeney's Wholesale Nursery Inc. (1)
 
@@ -2700,19 +2700,19 @@ Haszno Score: **77**/100
 
 ## Flight Centre Travel Group (12)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [FCM - Corporate Travel Consultant (Chicago Team) - USA](https://haszno.com/hu/allasok/kulso/469026) – United States · **78**
-- [FCM - Corporate Travel Consultant (SFO Team) - USA](https://haszno.com/hu/allasok/kulso/469025) – United States · **78**
-- [FCM - Corporate Travel Consultant (T.Rowe Price Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469023) – United States · **78**
-- [FCM - Corporate Travel Consultant (Philadelphia Team) - USA](https://haszno.com/hu/allasok/kulso/469016) – United States · **78**
-- [FCM - Corporate Travel Consultant (Parexel Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469009) – United States · **78**
-- [FCM - Corporate Travel Consultant (Sandia) - Remote, USA](https://haszno.com/hu/allasok/kulso/469005) – United States · **78**
-- [FCM - Corporate Travel Consultant (Truist Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469003) – United States · **78**
-- [FCM - Corporate Travel Consultant (Marlboro Team) - USA](https://haszno.com/hu/allasok/kulso/469002) – United States · **78**
-- [FCM - Corporate Travel Consultant (Warwick Team) - USA](https://haszno.com/hu/allasok/kulso/469001) – United States · **78**
-- [FCM - Assistant Team Leader (ECC Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/468999) – United States · **78**
-- [FCM - Dedicated Corporate Travel Consultant (CAP Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/468991) – United States · **78**
+- [FCM - Corporate Travel Consultant (Chicago Team) - USA](https://haszno.com/hu/allasok/kulso/469026) – United States · **75**
+- [FCM - Corporate Travel Consultant (SFO Team) - USA](https://haszno.com/hu/allasok/kulso/469025) – United States · **75**
+- [FCM - Corporate Travel Consultant (T.Rowe Price Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469023) – United States · **75**
+- [FCM - Corporate Travel Consultant (Philadelphia Team) - USA](https://haszno.com/hu/allasok/kulso/469016) – United States · **75**
+- [FCM - Corporate Travel Consultant (Parexel Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469009) – United States · **75**
+- [FCM - Corporate Travel Consultant (Sandia) - Remote, USA](https://haszno.com/hu/allasok/kulso/469005) – United States · **75**
+- [FCM - Corporate Travel Consultant (Truist Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/469003) – United States · **75**
+- [FCM - Corporate Travel Consultant (Marlboro Team) - USA](https://haszno.com/hu/allasok/kulso/469002) – United States · **75**
+- [FCM - Corporate Travel Consultant (Warwick Team) - USA](https://haszno.com/hu/allasok/kulso/469001) – United States · **75**
+- [FCM - Assistant Team Leader (ECC Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/468999) – United States · **75**
+- [FCM - Dedicated Corporate Travel Consultant (CAP Team) - Remote, USA](https://haszno.com/hu/allasok/kulso/468991) – United States · **75**
 - [FCM - Corporate Travel Consultant (Bechtel) - Remote, USA](https://haszno.com/hu/allasok/kulso/329890) – United States · **75**
 
 ## Flint River Produce, LLC (1)
@@ -5517,8 +5517,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Bilingual Customer Service Representative](https://haszno.com/hu/allasok/kulso/771659) – United States · **73** · 🆕
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/771655) – United States · **73** · 🆕
+- [Bilingual Customer Service Representative](https://haszno.com/hu/allasok/kulso/771659) – United States · **73**
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/771655) – United States · **73**
 
 ## Grove Collaborative (2)
 
@@ -6393,7 +6393,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Electrical Estimator - Industrial](https://haszno.com/hu/allasok/kulso/771658) – United States · **73** · 🆕
+- [Electrical Estimator - Industrial](https://haszno.com/hu/allasok/kulso/771658) – United States · **73**
 - [Electrical Estimator - Commercial](https://haszno.com/hu/allasok/kulso/767462) – United States · **73**
 
 ## Hazel Health (1)

@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 455 new in 24 h
+10,049 open jobs · 6,970 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## SH MASONRY (1)
-
-Haszno Score: **64**/100
-
-- [Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile](https://haszno.com/hu/allasok/kulso/704580) – Jackson, TN · **64**
 
 ## Shade Landscaping Supply, LLC. (1)
 
@@ -1805,9 +1799,9 @@ Haszno Score: **72**/100
 
 ## Starfish Partners (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/469032) – United States · **65**
+- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/469032) – United States · **62**
 
 ## Starkville Country Club (1)
 
@@ -2712,7 +2706,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Operations Analyst](https://haszno.com/hu/allasok/kulso/771624) – United States · **75** · 🆕
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/771624) – United States · **75**
 - [Commercial Mortgage Loan Servicing Manager – Remote](https://haszno.com/hu/allasok/kulso/569232) – United States · **68**
 - [Unit Manager - Retirement Inforce - Remote](https://haszno.com/hu/allasok/kulso/569218) – United States · **68**
 
@@ -3497,7 +3491,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Brand and Web Designer](https://haszno.com/hu/allasok/kulso/771641) – United States · **70** · 🆕
+- [Brand and Web Designer](https://haszno.com/hu/allasok/kulso/771641) – United States · **70**
 
 ## The Branch Ranch Inc (1)
 
@@ -4686,9 +4680,9 @@ Haszno Score: **67**/100
 
 ## Trader Interactive (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/469024) – United States · **70**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/469024) – United States · **67**
 
 ## Tradewater LLC (1)
 
@@ -4712,7 +4706,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Product Manager, Policies and Compliance](https://haszno.com/hu/allasok/kulso/771649) – United States · **70** · 🆕
+- [Product Manager, Policies and Compliance](https://haszno.com/hu/allasok/kulso/771649) – United States · **70**
 
 ## Tranel Ranch (1)
 
@@ -6202,7 +6196,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/771639) – United States · **70** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/771639) – United States · **70**
 
 ## Vercel (1)
 
@@ -7968,7 +7962,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Specialist, Information System Security III (E2 Code\: SISS3)](https://haszno.com/hu/allasok/kulso/771657) – United States · **70** · 🆕
+- [Specialist, Information System Security III (E2 Code\: SISS3)](https://haszno.com/hu/allasok/kulso/771657) – United States · **70**
 
 ## Woodcrest Genetics LLC (1)
 
@@ -8459,7 +8453,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Sales Coordinator](https://haszno.com/hu/allasok/kulso/771660) – United States · **78** · 🆕
+- [Sales Coordinator](https://haszno.com/hu/allasok/kulso/771660) – United States · **78**
 
 ## Zayo Group (3)
 

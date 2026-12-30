@@ -6,9 +6,9 @@
 
 ## ABACUS MEDICINE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **62**
+- [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **57**
 
 ## ASC Global (1)
 

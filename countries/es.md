@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-238 open jobs · 110 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+238 open jobs · 110 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Docplanner – Spain · remote · **76** · 🆕
-- [Enterprise GTM Strategist (Europe)](https://haszno.com/hu/allasok/kulso/771630) – Wisor.AI – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -796,7 +795,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise GTM Strategist (Europe)](https://haszno.com/hu/allasok/kulso/771630) – Spain · **70** · 🆕
+- [Enterprise GTM Strategist (Europe)](https://haszno.com/hu/allasok/kulso/771630) – Spain · **70**
 
 ## Zexter (1)
 

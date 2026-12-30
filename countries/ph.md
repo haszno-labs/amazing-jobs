@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-191 open jobs · 111 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+191 open jobs · 111 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Legal Administrative Assistant](https://haszno.com/hu/allasok/kulso/784218) – Peoplegig – Philippines · **70** · 🆕
 - [Property Services Coordinator](https://haszno.com/hu/allasok/kulso/784234) – Evernest – Philippines · **75** · 🆕
@@ -23,7 +23,6 @@
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Fresh Prints – Philippines · **77** · 🆕
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **73** · 🆕
-- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -748,7 +747,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **73** · 🆕
+- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **73**
 - [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **68**
 
 ## Worldclassly (2)

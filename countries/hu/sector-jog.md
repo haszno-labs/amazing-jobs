@@ -177,9 +177,9 @@ Haszno Score: **69**/100
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
+- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **76**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

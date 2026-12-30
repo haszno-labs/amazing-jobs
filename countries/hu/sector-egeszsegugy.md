@@ -22,11 +22,11 @@ Haszno Score: **80**/100
 
 ## Affidea Group Kft. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **73**
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **73**
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **73**
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **68**
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **68**
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **68**
 
 ## Alimentiv (1)
 
@@ -230,9 +230,9 @@ Haszno Score: **73**/100
 
 ## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **73**
+- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **68**
 
 ## Fagron Magyarország Kft. (1)
 
@@ -279,9 +279,9 @@ Haszno Score: **83**/100
 
 ## Goodwill Pharma Nyrt. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **67**
+- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **62**
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
@@ -585,9 +585,9 @@ Haszno Score: **76**/100
 
 ## Sarvari Szent Laszlo Kórház (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **78**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **73**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 

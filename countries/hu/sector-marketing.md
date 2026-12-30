@@ -177,9 +177,9 @@ Haszno Score: **66**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **75**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **70**
 
 ## Etyeki Tuzep Kft. (1)
 
@@ -252,9 +252,9 @@ Haszno Score: **78**/100
 
 ## Hc Linear Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **78**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **73**
 
 ## Henkel (1)
 
@@ -455,9 +455,9 @@ Haszno Score: **71**/100
 
 ## Mobilredfox Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **81**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **76**
 
 ## Mokeropt Zrt. (1)
 
@@ -635,9 +635,9 @@ Haszno Score: **82**/100
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **75**
+- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **70**
 
 ## Sandoz Hungária (2)
 

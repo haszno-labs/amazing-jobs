@@ -278,9 +278,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **81**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **76**
 
 ## Reformatus Szeretetszolgalat (1)
 
@@ -316,9 +316,9 @@ Haszno Score: **86**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **76**
 
 ## Szederinda Óvoda és Konyha (1)
 
@@ -328,9 +328,9 @@ Haszno Score: **66**/100
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **78**
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
 
 ## Székesfehérvári Tankerületi Központ (1)
 

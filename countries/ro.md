@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
@@ -20,7 +20,6 @@
 - [Customer Support - French - Hybrid Brasov](https://haszno.com/hu/allasok/kulso/772337) – TP Romania – Romania · remote · **82** · 🆕
 - [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772338) – BT Mic – Pitești · **78** · 🆕
 - [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – BT Mic – București · **78** · 🆕
-- [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Masabi – Romania · remote · **78** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2857,7 +2856,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Romania · remote · **78** · 🆕
+- [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Romania · remote · **78**
 - [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Romania · remote · **78**
 - [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **73**
 
@@ -3546,9 +3545,9 @@ Haszno Score: **77**/100
 
 ## RECONS SA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **77**
+- [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **75**
 
 ## Recruitee (1)
 

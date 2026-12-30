@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+28 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,9 +46,9 @@ Haszno Score: **68**/100
 
 ## Faber Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **75**
+- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **70**
 
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **76**/100
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **73**
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **68**
 
 ## Lidea Hungary Kft. (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **80**/100
 
 ## Nyirsegviz Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **76**
 
 ## Pest Megyei Kormányhivatal (2)
 
@@ -122,9 +122,9 @@ Haszno Score: **89**/100
 
 ## Staphyt Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **75**
+- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **70**
 
 ## Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (1)
 

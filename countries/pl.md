@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-712 open jobs · 102 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+712 open jobs · 102 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Ledgebrook – Poland · **75** · 🆕
 - [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Orbus Software – Poland · **70** · 🆕
@@ -25,7 +25,6 @@
 - [\[MSO\] Senior Python Developer (Infrastructure)](https://haszno.com/hu/allasok/kulso/783009) – Software Mind – Poland · **80** · 🆕
 - [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – JLL – Poland · **75** · 🆕
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Lingaro – Poland · **77** · 🆕
-- [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Masabi – Poland · remote · **80** · 🆕
 
 ## 360dialog (3)
 
@@ -102,8 +101,8 @@ Haszno Score: **74**/100
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **76**
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **78**
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **80**
-- [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **76**
-- [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **78**
+- [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74**
+- [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **76**
 - [Senior Machine Learning Engineer - Data Platform](https://haszno.com/hu/allasok/kulso/622134) – Polonia · **77**
 - [Manager, Business Process Management](https://haszno.com/hu/allasok/kulso/622060) – Polonia · **71**
 - [UX Researcher - Consumer Experience](https://haszno.com/hu/allasok/kulso/620129) – Polonia · **71**
@@ -442,7 +441,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – Polonia · **76**
+- [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – Polonia · **74**
 - [Specjalista Konstruktor Elektryk](https://haszno.com/hu/allasok/kulso/617629) – Polonia · **71**
 - [Ślusarz - mechanik pod ziemią](https://haszno.com/hu/allasok/kulso/612935) – Polonia · **76**
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/608916) – Polonia · **76**
@@ -751,7 +750,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Poland · remote · **80** · 🆕
+- [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Poland · remote · **80**
 
 ## Mindrift (4)
 

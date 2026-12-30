@@ -65,9 +65,9 @@ Haszno Score: **80**/100
 
 ## Google (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **76**
+- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **71**
 
 ## Harper (2)
 
@@ -78,9 +78,9 @@ Haszno Score: **68**/100
 
 ## Hyundai AutoEver (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **67**
+- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **62**
 
 ## Hyundai Motor Company (1)
 

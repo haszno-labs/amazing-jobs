@@ -1,32 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,424 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+3,424 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TrueContext (1)
-
-Haszno Score: **69**/100
-
-- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
-
-## Trustpair (1)
-
-Haszno Score: **71**/100
-
-- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/733894) – remote · **71**
-
-## Truvio (3)
-
-Haszno Score: **71**/100
-
-- [Solution Advisory](https://haszno.com/hu/allasok/kulso/319239) – remote · **76**
-- [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/2138) – remote · **68**
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/2004) – remote · **70**
 
 ## TryHackMe (3)
 
@@ -860,15 +840,15 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (7)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **72**
-- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **72**
-- [Senior Video Editor](https://haszno.com/hu/allasok/kulso/2311) – remote · **74**
-- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **72**
+- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **67**
+- [Senior Video Editor](https://haszno.com/hu/allasok/kulso/2311) – remote · **69**
+- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 
 ## Xsolla (1)
 

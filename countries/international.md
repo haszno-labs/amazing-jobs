@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,982 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+4,982 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Science Expert - AI Research Project](https://haszno.com/hu/allasok/kulso/784078) – G2i Inc. – Remote (worldwide) · **88** · 🆕
 - [Computational Chemistry &amp; Materials Expert - AI Research Project](https://haszno.com/hu/allasok/kulso/784129) – G2i Inc. – Remote (worldwide) · **88** · 🆕
@@ -32,11 +32,6 @@
 - [Lead Observability Engineer](https://haszno.com/hu/allasok/kulso/776546) – capital.com – Bulgaria, Cyprus, Poland · remote · **77** · 🆕
 - [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/776437) – Consensys – remote · **81** · 🆕
 - [Head of Sales (m/f/d) - Remote, Europe](https://haszno.com/hu/allasok/kulso/773232) – DRIMCO GmbH – remote · **82** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/771632) – Salescode.ai – Remote (worldwide) · **73** · 🆕
-- [GERMAN-SPEAKING IT DATABASE ADMINISTRATOR (EU ONLY)](https://haszno.com/hu/allasok/kulso/770883) – REIZ TECH UAB – remote · **70** · 🆕
-- [Principal/Senior Clinical Data Scientist](https://haszno.com/hu/allasok/kulso/776438) – Precision Medicine Group – remote · **83** · 🆕
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/776439) – Precision Medicine Group – remote · **85** · 🆕
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/776440) – HackerOne – remote · **76** · 🆕
 
 ## 1Password (6)
 
@@ -3171,10 +3166,10 @@ Haszno Score: **82**/100
 
 ## Drivetrain (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Account Executive - CFO Solutions](https://haszno.com/hu/allasok/kulso/601705) – remote · **76**
-- [Partnerships Manager - CFO Solutions](https://haszno.com/hu/allasok/kulso/451173) – remote · **71**
+- [Partnerships Manager - CFO Solutions](https://haszno.com/hu/allasok/kulso/451173) – remote · **66**
 
 ## Dropbox (1)
 
@@ -4035,9 +4030,9 @@ Haszno Score: **66**/100
 
 ## Flight Centre Travel Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [CT Out of Hours Emergency Assist Consultant](https://haszno.com/hu/allasok/kulso/474285) – remote · **81**
+- [CT Out of Hours Emergency Assist Consultant](https://haszno.com/hu/allasok/kulso/474285) – remote · **78**
 - [Out of Hours - Business Travel Consultant - Remote, UK (Part Time)](https://haszno.com/hu/allasok/kulso/163215) – remote · **74**
 
 ## Flosum (2)
@@ -4602,7 +4597,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/776440) – remote · **76** · 🆕
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/776440) – remote · **76**
 
 ## HackerRank (1)
 
@@ -5760,9 +5755,9 @@ Haszno Score: **72**/100
 
 ## Jooble (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Customer Success Specialist Serbia](https://haszno.com/hu/allasok/kulso/475089) – remote · **69**
+- [Customer Success Specialist Serbia](https://haszno.com/hu/allasok/kulso/475089) – remote · **66**
 
 ## Jouster (4)
 
@@ -5958,7 +5953,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Principal Engineer, In-Store Retail Media](https://haszno.com/hu/allasok/kulso/631929) – remote · **81**
+- [Principal Engineer, In-Store Retail Media](https://haszno.com/hu/allasok/kulso/631929) – remote · **79**
 - [Director of Product Design](https://haszno.com/hu/allasok/kulso/442790) – remote · **72**
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/2517) – remote · **72**
 - [Senior Post-Sale Solutions Architect](https://haszno.com/hu/allasok/kulso/2136) – remote · **72**
@@ -7764,3 +7759,11 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Enterprise Solutions Consultant, ANZ](https://haszno.com/hu/allasok/kulso/602397) – Australia, New Zealand · remote · **71**
+
+## NATURTREU (3)
+
+Haszno Score: **71**/100
+
+- [Creative Advertising Strategist (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/764559) – remote · **74**
+- [CRM Manager\*in (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/456416) – remote · **69**
+- [Senior PPC Manager (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/264911) – remote · **69**

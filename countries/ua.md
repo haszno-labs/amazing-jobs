@@ -75,9 +75,9 @@ Haszno Score: **71**/100
 
 ## GT (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **76**
+- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **74**
 
 ## Kyivstar (1)
 

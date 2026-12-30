@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,462 open jobs · 918 companies · Haszno Score 75/100 · 🆕 157 new in 24 h
+2,462 open jobs · 918 companies · Haszno Score 75/100 · 🆕 156 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (157)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (156)
 
 - [Senior Global Mobility Manager (all genders)](https://haszno.com/hu/allasok/kulso/783856) – hellofresh – Berlin, Berlin · **84** · 🆕
 - [Build Your Own Role – m/f/d](https://haszno.com/hu/allasok/kulso/783859) – Langdock – Berlin · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Schülerpraktikant (m/w/d)](https://haszno.com/hu/allasok/kulso/783452) – Wortmann KG Internationale Schuhproduktionen – Detmold, Nordrhein-Westfalen, Deutschland · **69** · 🆕
 - [Mitarbeiter Küche/Service Restaurant Experimenta (m/w/d)](https://haszno.com/hu/allasok/kulso/783393) – STACKIT – Germania · **76** · 🆕
 - [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/783394) – STACKIT – Germania · **76** · 🆕
-- … 117 more, marked 🆕 in the company list (all parts)
+- … 116 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -2475,7 +2475,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Solution Architect](https://haszno.com/hu/allasok/kulso/771665) – Germany · **70** · 🆕
+- [Senior Solution Architect](https://haszno.com/hu/allasok/kulso/771665) – Germany · **70**
 
 ## Founders Factory (1)
 
@@ -6500,8 +6500,8 @@ Haszno Score: **78**/100
 Haszno Score: **74**/100
 
 - [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/670665) – Germania · **78**
-- [IT Applikation Spezialist / Product Owner für Bahn…](https://haszno.com/hu/allasok/kulso/633428) – Germania · **76**
-- [Kundenberater (m/w/d) Bad Hersfeld in Teilzeit](https://haszno.com/hu/allasok/kulso/633427) – Germania · **78**
+- [IT Applikation Spezialist / Product Owner für Bahn…](https://haszno.com/hu/allasok/kulso/633428) – Germania · **74**
+- [Kundenberater (m/w/d) Bad Hersfeld in Teilzeit](https://haszno.com/hu/allasok/kulso/633427) – Germania · **76**
 - [Kundenbetreuer\:in / Zugbegleiter\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/621331) – Germania · **73**
 - [Kundenberater (m/w/d) für unser Kundencenter in Essen](https://haszno.com/hu/allasok/kulso/621330) – Germania · **71**
 - [Kundenberater mit Springerfunktion für unsere Kundencenter…](https://haszno.com/hu/allasok/kulso/621329) – Germania · **73**

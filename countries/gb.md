@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,637 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,636 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Prospect Research and Resource Officer](https://haszno.com/hu/allasok/kulso/784106) – Blue Cross – United Kingdom · **70** · 🆕
 - [Property Consultant](https://haszno.com/hu/allasok/kulso/784184) – Host &amp; Stay – United Kingdom · **70** · 🆕
@@ -32,10 +32,6 @@
 - [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – Unit21 – United Kingdom · **73** · 🆕
 - [Software Engineer II, Backend](https://haszno.com/hu/allasok/kulso/776541) – Affirm – United Kingdom · remote · **82** · 🆕
 - [Field Marketing Manager - UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/776545) – Five9 – United Kingdom · remote · **78** · 🆕
-- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – Samsara – United Kingdom · remote · **80** · 🆕
-- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – Samsara – United Kingdom · remote · **80** · 🆕
-- [Data Engineer, AI &amp; Analytics (FTC)](https://haszno.com/hu/allasok/kulso/776553) – Masabi – United Kingdom · remote · **82** · 🆕
-- [AI Engineer (FTC)](https://haszno.com/hu/allasok/kulso/776555) – Masabi – United Kingdom · remote · **80** · 🆕
 
 ## 1Password (1)
 
@@ -1224,8 +1220,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Christmas Customer Advisor - Zone A](https://haszno.com/hu/allasok/kulso/554108) – Leeds · **74**
-- [Manager](https://haszno.com/hu/allasok/kulso/554107) – Basingstoke · **78**
+- [Christmas Customer Advisor - Zone A](https://haszno.com/hu/allasok/kulso/554108) – Leeds · **71**
+- [Manager](https://haszno.com/hu/allasok/kulso/554107) – Basingstoke · **75**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/548361) – Harpenden · **74**
 - [Dispenser](https://haszno.com/hu/allasok/kulso/548183) – Hull · **78**
 - [Trainee Dispenser](https://haszno.com/hu/allasok/kulso/548182) – Dundee · **78**
@@ -2483,7 +2479,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Senior Legal Counsel Express &amp; DGFF](https://haszno.com/hu/allasok/kulso/554251) – Milton Keynes · **76**
+- [Senior Legal Counsel Express &amp; DGFF](https://haszno.com/hu/allasok/kulso/554251) – Milton Keynes · **73**
 - [(Warehouse Operative)-Warehouse Team Leader-HMP Birmingham](https://haszno.com/hu/allasok/kulso/553533) – Birmingham · **76**
 - [Warehouse Operative](https://haszno.com/hu/allasok/kulso/553532) – Belfast · **80**
 - [Courier](https://haszno.com/hu/allasok/kulso/553531) – Aylesford · **78**
@@ -4545,9 +4541,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Director of Practice - Plymouth](https://haszno.com/hu/allasok/kulso/554106) – Plymouth · **76**
-- [Client Care Team Leader](https://haszno.com/hu/allasok/kulso/554105) – London · **76**
-- [Clinical Director – Plymouth and surrounding areas](https://haszno.com/hu/allasok/kulso/553730) – Saltash · **74**
+- [Director of Practice - Plymouth](https://haszno.com/hu/allasok/kulso/554106) – Plymouth · **73**
+- [Client Care Team Leader](https://haszno.com/hu/allasok/kulso/554105) – London · **73**
+- [Clinical Director – Plymouth and surrounding areas](https://haszno.com/hu/allasok/kulso/553730) – Saltash · **71**
 - [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546962) – Brighton · **76**
 - [Registered Veterinary Nurse](https://haszno.com/hu/allasok/kulso/546961) – Kilmarnock · **76**
 - [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546959) – Skegness · **76**
@@ -5136,54 +5132,54 @@ Haszno Score: **75**/100
 
 ## Maid2Clean (West Lancs) Ltd (169)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Cleaners](https://haszno.com/hu/allasok/kulso/554104) – Broadstairs · **78**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/554103) – Hawick · **84**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554102) – Crediton · **80**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/554101) – St. Helens · **80**
-- [Cleaner](https://haszno.com/hu/allasok/kulso/554100) – Milton Keynes · **82**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/554099) – Workington · **80**
-- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/554098) – Bedford · **82**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/554097) – Carlisle · **78**
-- [Cleaner](https://haszno.com/hu/allasok/kulso/554096) – Hexham · **80**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/554095) – Crewe · **84**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554094) – Bracknell · **82**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/554093) – Sidcup · **78**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/554092) – Peterborough · **84**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/554091) – Cheadle · **80**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/554090) – London · **80**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/554089) – Minehead · **78**
-- [Flexible Cleaner](https://haszno.com/hu/allasok/kulso/554088) – Exmouth · **78**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554087) – Leeds · **80**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/554086) – Marlow · **84**
-- [Cleaner - Part-time - Torquay, Devon](https://haszno.com/hu/allasok/kulso/554085) – Torquay · **82**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/554084) – Worksop · **84**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553934) – London · **78**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553933) – Reading · **78**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553932) – Skegness · **86**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/553931) – Edgware · **78**
-- [Cleaner - Part-time - Heaton Mersey, Greater Manchester](https://haszno.com/hu/allasok/kulso/553930) – Stockport · **78**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553929) – Ingatestone · **84**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/553928) – Paignton · **80**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/553927) – Totnes · **86**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553926) – Brackley · **82**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553925) – Carnforth · **82**
-- [Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553924) – Cambridge · **78**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553923) – Hersham · **86**
-- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553922) – Ossett · **78**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/553921) – Orpington · **80**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553920) – Lincoln · **86**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553919) – Edinburgh · **84**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/553918) – Gainsborough · **78**
-- [Cleaner - Part-time - Ash, Surrey](https://haszno.com/hu/allasok/kulso/553917) – Aldershot · **80**
-- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553916) – Lyndhurst · **82**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/553915) – Harrogate · **78**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/553914) – Solihull · **82**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553913) – Manchester · **80**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/553912) – Swansea · **78**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/553911) – Newton Abbot · **82**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/553910) – Swansea · **82**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/554104) – Broadstairs · **75**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/554103) – Hawick · **81**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554102) – Crediton · **77**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/554101) – St. Helens · **77**
+- [Cleaner](https://haszno.com/hu/allasok/kulso/554100) – Milton Keynes · **79**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/554099) – Workington · **77**
+- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/554098) – Bedford · **79**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/554097) – Carlisle · **75**
+- [Cleaner](https://haszno.com/hu/allasok/kulso/554096) – Hexham · **77**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/554095) – Crewe · **81**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554094) – Bracknell · **79**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/554093) – Sidcup · **75**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/554092) – Peterborough · **81**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/554091) – Cheadle · **77**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/554090) – London · **77**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/554089) – Minehead · **75**
+- [Flexible Cleaner](https://haszno.com/hu/allasok/kulso/554088) – Exmouth · **75**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/554087) – Leeds · **77**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/554086) – Marlow · **81**
+- [Cleaner - Part-time - Torquay, Devon](https://haszno.com/hu/allasok/kulso/554085) – Torquay · **79**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/554084) – Worksop · **81**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553934) – London · **75**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553933) – Reading · **75**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553932) – Skegness · **83**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/553931) – Edgware · **75**
+- [Cleaner - Part-time - Heaton Mersey, Greater Manchester](https://haszno.com/hu/allasok/kulso/553930) – Stockport · **75**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553929) – Ingatestone · **81**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/553928) – Paignton · **77**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/553927) – Totnes · **83**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553926) – Brackley · **79**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553925) – Carnforth · **79**
+- [Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553924) – Cambridge · **75**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553923) – Hersham · **83**
+- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553922) – Ossett · **75**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/553921) – Orpington · **77**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553920) – Lincoln · **83**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/553919) – Edinburgh · **81**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/553918) – Gainsborough · **75**
+- [Cleaner - Part-time - Ash, Surrey](https://haszno.com/hu/allasok/kulso/553917) – Aldershot · **77**
+- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/553916) – Lyndhurst · **79**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/553915) – Harrogate · **75**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/553914) – Solihull · **79**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/553913) – Manchester · **77**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/553912) – Swansea · **75**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/553911) – Newton Abbot · **79**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/553910) – Swansea · **79**
 - [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/552860) – Rugby · **82**
 - [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/552859) – Bembridge · **82**
 - [Cleaners](https://haszno.com/hu/allasok/kulso/552858) – Hull · **82**
@@ -5376,8 +5372,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [AI Engineer (FTC)](https://haszno.com/hu/allasok/kulso/776555) – United Kingdom · remote · **80** · 🆕
-- [Data Engineer, AI &amp; Analytics (FTC)](https://haszno.com/hu/allasok/kulso/776553) – United Kingdom · remote · **82** · 🆕
+- [AI Engineer (FTC)](https://haszno.com/hu/allasok/kulso/776555) – United Kingdom · remote · **80**
+- [Data Engineer, AI &amp; Analytics (FTC)](https://haszno.com/hu/allasok/kulso/776553) – United Kingdom · remote · **82**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/533167) – United Kingdom · remote · **75**
 
 ## Matched Group (3)
@@ -6871,11 +6867,10 @@ Haszno Score: **75**/100
 
 - [Vehicle Technician](https://haszno.com/hu/allasok/kulso/616195) – Gillingham · **75**
 
-## Prime Life (6)
+## Prime Life (5)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/553717) – Scunthorpe · **78**
 - [Admin Assistant - 19.25 hours per week](https://haszno.com/hu/allasok/kulso/552305) – Solihull · **80**
 - [Full time Night Care Assistant](https://haszno.com/hu/allasok/kulso/552303) – Boston · **80**
 - [Admin Assistant](https://haszno.com/hu/allasok/kulso/549323) – Sutton-in-Ashfield · **80**

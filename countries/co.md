@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
@@ -14,7 +14,6 @@
 - [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Okendo – Colombia · **73** · 🆕
 - [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
 - [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **73** · 🆕
-- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -315,7 +314,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **77** · 🆕
+- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **77**
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **77**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **77**
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **72**

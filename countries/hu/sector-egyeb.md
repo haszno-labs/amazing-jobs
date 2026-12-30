@@ -20,9 +20,9 @@
 
 ## ABACUS MEDICINE (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **60**
+- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **55**
 
 ## ABB (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **67**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **65**
 
 ## CS Outsource (1)
 
@@ -391,9 +391,9 @@ Haszno Score: **77**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
 
 ## Hotel Ozon Kft. (1)
 
@@ -436,9 +436,9 @@ Haszno Score: **68**/100
 
 ## Joyson Safety Systems Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
+- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **78**
 
 ## Kardex (1)
 
@@ -584,9 +584,9 @@ Haszno Score: **78**/100
 
 ## Nestle Enterprises SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **60**
 
 ## Nestlé USA (1)
 

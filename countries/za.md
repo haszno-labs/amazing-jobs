@@ -65,9 +65,9 @@ Haszno Score: **72**/100
 
 ## Flight Centre Travel Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **78**
+- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **75**
 
 ## INFUSE (1)
 

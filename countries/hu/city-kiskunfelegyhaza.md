@@ -1,6 +1,6 @@
 # Kiskunfélegyháza · Hungary – Magyarország
 
-16 open jobs · 11 companies · Haszno Score 76/100
+16 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,9 +46,9 @@ Haszno Score: **73**/100
 
 ## McDonald's (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **67**
+- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **62**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -64,10 +64,10 @@ Haszno Score: **75**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **78**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **78**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **73**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **73**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-80 open jobs · 30 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+80 open jobs · 30 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,15 +10,15 @@
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **73**
+- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **68**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **78**
+- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
 
 ## Beck And Partners Kft. (1)
 
@@ -110,10 +110,10 @@ Haszno Score: **76**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
 - [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
 - [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
@@ -132,16 +132,16 @@ Haszno Score: **81**/100
 
 ## Jasztej Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **73**
+- [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **68**
 
 ## Joyson Safety Systems Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
-- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **76**
+- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **78**
+- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **71**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 
 ## JYSK (1)
@@ -152,10 +152,10 @@ Haszno Score: **78**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **85**
-- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **85**
+- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **80**
+- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **80**
 
 ## Ketoil BT (1)
 
@@ -165,9 +165,9 @@ Haszno Score: **74**/100
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77**
+- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **72**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -201,18 +201,18 @@ Haszno Score: **83**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **81**
-- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **76**
+- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **69**
 
 ## Sanofi (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **80**
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **80**
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **77**
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **72**
 
 ## Ten Pao Electronics Hungary Kft. (1)
 

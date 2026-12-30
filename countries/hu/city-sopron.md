@@ -12,9 +12,9 @@ Haszno Score: **85**/100
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **78**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **73**
 
 ## Eatrend Kft. (1)
 
@@ -74,7 +74,7 @@ Haszno Score: **73**/100
 
 ## Velux Magyarország Lkr Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **81**
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81**
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **76**

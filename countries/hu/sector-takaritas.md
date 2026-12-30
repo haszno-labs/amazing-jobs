@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 78/100
+55 open jobs · 41 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,12 +63,12 @@ Haszno Score: **73**/100
 
 ## Civil Zrt. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **85**
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
-- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **80**
+- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **75**
 
 ## Debreceni Javítóintézet (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **75**/100
 
 ## ITS Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **78**
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **73**
 - [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **75**
 
 ## Langved Kft. (1)
@@ -151,9 +151,9 @@ Haszno Score: **78**/100
 
 ## Linartech Autoszalon Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **70**
+- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **65**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
@@ -223,9 +223,9 @@ Haszno Score: **89**/100
 
 ## Sun Palace Fitness Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **68**
+- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **63**
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 
@@ -235,9 +235,9 @@ Haszno Score: **60**/100
 
 ## The St Regis Budapest Hotel (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **70**
+- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **65**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
 ## Top Clean 87 Kft (1)

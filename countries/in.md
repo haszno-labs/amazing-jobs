@@ -1204,10 +1204,10 @@ Haszno Score: **60**/100
 
 ## Sage (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – India · **70**
-- [Associate Managing Editor](https://haszno.com/hu/allasok/kulso/468997) – India · **73**
+- [Associate Managing Editor](https://haszno.com/hu/allasok/kulso/468997) – India · **70**
 
 ## SAP (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,637 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,636 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -567,12 +567,12 @@ Haszno Score: **80**/100
 
 ## Royal Mail Group Plc (31)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554241) – Harlow · **86**
-- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554240) – Amersham · **86**
-- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554239) – Chippenham · **86**
-- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554238) – Leigh · **86**
+- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554241) – Harlow · **83**
+- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554240) – Amersham · **83**
+- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554239) – Chippenham · **83**
+- [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/554238) – Leigh · **83**
 - [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/553512) – Loughton · **86**
 - [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/553511) – London · **86**
 - [Postal Delivery Driver (Postie)](https://haszno.com/hu/allasok/kulso/552863) – Weybridge · **86**
@@ -667,8 +667,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80** · 🆕
-- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80** · 🆕
+- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
+- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **72**
@@ -1044,18 +1044,18 @@ Haszno Score: **71**/100
 
 ## Stantec (28)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Principal Process Engineer -Water](https://haszno.com/hu/allasok/kulso/553731) – Edinburgh · **78**
-- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553729) – Edinburgh · **76**
-- [Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553728) – Glasgow · **74**
-- [Digital Designer -3D / Revit - Water Sector](https://haszno.com/hu/allasok/kulso/553726) – Glasgow · **80**
-- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553725) – Glasgow · **76**
-- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553724) – Glasgow · **76**
-- [Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553723) – Edinburgh · **74**
-- [Digital Designer -3D / Revit - Water Sector](https://haszno.com/hu/allasok/kulso/553722) – Edinburgh · **80**
-- [Principal Process Engineer -Water](https://haszno.com/hu/allasok/kulso/553721) – Glasgow · **78**
-- [Graduate Geotechnical / Geoenvironmental Engineer - Birmingham - Immediate Start](https://haszno.com/hu/allasok/kulso/553719) – Birmingham · **78**
+- [Principal Process Engineer -Water](https://haszno.com/hu/allasok/kulso/553731) – Edinburgh · **75**
+- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553729) – Edinburgh · **73**
+- [Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553728) – Glasgow · **71**
+- [Digital Designer -3D / Revit - Water Sector](https://haszno.com/hu/allasok/kulso/553726) – Glasgow · **77**
+- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553725) – Glasgow · **73**
+- [Senior Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553724) – Glasgow · **73**
+- [Process Engineer - Water Sector](https://haszno.com/hu/allasok/kulso/553723) – Edinburgh · **71**
+- [Digital Designer -3D / Revit - Water Sector](https://haszno.com/hu/allasok/kulso/553722) – Edinburgh · **77**
+- [Principal Process Engineer -Water](https://haszno.com/hu/allasok/kulso/553721) – Glasgow · **75**
+- [Graduate Geotechnical / Geoenvironmental Engineer - Birmingham - Immediate Start](https://haszno.com/hu/allasok/kulso/553719) – Birmingham · **75**
 - [National BIM &amp; Digital Delivery Lead](https://haszno.com/hu/allasok/kulso/552668) – Ashford · **76**
 - [National BIM &amp; Digital Delivery Lead](https://haszno.com/hu/allasok/kulso/552486) – Ashford · **76**
 - [Senior Civil Engineer, Expression of Interest](https://haszno.com/hu/allasok/kulso/552484) – Birmingham · **76**
@@ -2118,9 +2118,9 @@ Haszno Score: **71**/100
 
 ## Verisure (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [SALES EXECUTIVE](https://haszno.com/hu/allasok/kulso/553734) – Hockley · **63**
+- [SALES EXECUTIVE](https://haszno.com/hu/allasok/kulso/553734) – Hockley · **60**
 
 ## Veritas Education Recruitment Ltd (9)
 
@@ -2547,9 +2547,9 @@ Haszno Score: **79**/100
 
 ## WSP (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/554242) – Cambridge · **72**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/554242) – Cambridge · **69**
 - [Assistant Project Manager - Renewables (Energy)](https://haszno.com/hu/allasok/kulso/547160) – Scotland · **76**
 
 ## WSP Africa (1)

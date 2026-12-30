@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,700 open jobs · 1,887 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
+4,700 open jobs · 1,887 companies · Haszno Score 76/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -46,7 +46,7 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 16 | 2 |
 | [Veresegyház](hu/city-veresegyhaz.md) | 16 |  |
 | [Sopron](hu/city-sopron.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 999 | 35 |
+| [Other places – Többi település](hu/city-other.md) | 999 | 34 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 813 | 12 |
 
 ## By sector – Szakterület szerint
@@ -61,7 +61,7 @@
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 18 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 340 | 2 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 18 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 14 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 13 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 7 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 203 | 11 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 189 | 2 |
@@ -76,7 +76,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
@@ -118,4 +118,4 @@
 - [Értékesítő - Rész/Teljes munkaidő (Dunakeszi)](https://haszno.com/hu/allasok/kulso/781660) – Media Markt Magyarország Kft. – Dunakeszi · **78** · 🆕
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/781588) – Fixdistribution S R – O · **70** · 🆕
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/781614) – Dometic Zrt. – Jászberény · **78** · 🆕
-- … 74 more, marked 🆕 in [the company list](hu/companies.md)
+- … 73 more, marked 🆕 in [the company list](hu/companies.md)

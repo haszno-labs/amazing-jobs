@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-340 open jobs · 204 companies · Haszno Score 70/100 · 🆕 48 new in 24 h
+340 open jobs · 204 companies · Haszno Score 70/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/784085) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/784092) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – FCamara – Brazil · **80** · 🆕
 - [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – FCamara – Brazil · **80** · 🆕
 - [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Stefanini – Brazil · **77** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -90,7 +90,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Brazil · **73** · 🆕
+- [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Brazil · **73**
 - [Desenvolvedor Fullstack](https://haszno.com/hu/allasok/kulso/671065) – Brazil · **68**
 - [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **66**
 
@@ -305,7 +305,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/771675) – Brazil · **73**
-- [Software Engineer (Mid-Level)](https://haszno.com/hu/allasok/kulso/771670) – Brazil · **73** · 🆕
+- [Software Engineer (Mid-Level)](https://haszno.com/hu/allasok/kulso/771670) – Brazil · **73**
 
 ## Central Ailos (1)
 
@@ -385,8 +385,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Analista de Marketing](https://haszno.com/hu/allasok/kulso/771661) – Brazil · **73** · 🆕
-- [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Brazil · **73** · 🆕
+- [Analista de Marketing](https://haszno.com/hu/allasok/kulso/771661) – Brazil · **73**
+- [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Brazil · **73**
 
 ## Contabilizei (5)
 
@@ -596,7 +596,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **60**/100
 
-- [FULLSTACK SÊNIOR, PRODUTO \| PJ \| REMOTO](https://haszno.com/hu/allasok/kulso/771627) – Brazil · **60** · 🆕
+- [FULLSTACK SÊNIOR, PRODUTO \| PJ \| REMOTO](https://haszno.com/hu/allasok/kulso/771627) – Brazil · **60**
 
 ## Genesys (1)
 
@@ -1394,7 +1394,7 @@ Haszno Score: **73**/100
 - [Pessoa Desenvolvedora Back-end Java Sênior](https://haszno.com/hu/allasok/kulso/784227) – Brazil · **73** · 🆕
 - [SR FullStack Node.js/React](https://haszno.com/hu/allasok/kulso/771683) – Brazil · **73**
 - [Pessoa Especialista ServiceNow](https://haszno.com/hu/allasok/kulso/771674) – Brazil · **73**
-- [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Brazil · **73** · 🆕
+- [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Brazil · **73**
 
 ## Zappts (1)
 

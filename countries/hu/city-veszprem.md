@@ -152,9 +152,9 @@ Haszno Score: **75**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **78**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **73**
 
 ## Szerencsejatek Zrt. (1)
 
