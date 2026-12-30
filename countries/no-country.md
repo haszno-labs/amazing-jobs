@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,700 open jobs · 711 companies · Haszno Score 73/100 · 🆕 107 new in 24 h
+1,700 open jobs · 711 companies · Haszno Score 73/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
 - [Data Platform &amp; BI Lead (f/m/d)](https://haszno.com/hu/allasok/kulso/783446) – isaraerospace – Parsdorf, Bavaria · **78** · 🆕
 - [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/783447) – thinkcellsoftware · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Deloitte – Boise, ID · **78** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/782977) – Lingokids – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **73** · 🆕
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/782984) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
-- … 67 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -165,8 +165,8 @@ Haszno Score: **65**/100
 - [Product Owner - DevAI &amp; Software Development](https://haszno.com/hu/allasok/kulso/608987) · **66**
 - [Stage Brand Creation](https://haszno.com/hu/allasok/kulso/608985) · **66**
 - [Stage Commercie Etos](https://haszno.com/hu/allasok/kulso/608981) · **66**
-- [Category Assistent](https://haszno.com/hu/allasok/kulso/549283) · **61**
-- [Stage Inkoop Maaltijdtoevoegingen](https://haszno.com/hu/allasok/kulso/549281) · **66**
+- [Category Assistent](https://haszno.com/hu/allasok/kulso/549283) · **58**
+- [Stage Inkoop Maaltijdtoevoegingen](https://haszno.com/hu/allasok/kulso/549281) · **63**
 - [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **61**
 - [Stage Campus Recruitment](https://haszno.com/hu/allasok/kulso/545466) · **66**
 - [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **66**
@@ -1076,9 +1076,9 @@ Haszno Score: **72**/100
 
 ## Clera (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Founding GTM Lead](https://haszno.com/hu/allasok/kulso/631365) – Poland, Serbia · **72**
+- [Founding GTM Lead](https://haszno.com/hu/allasok/kulso/631365) – Poland, Serbia · **70**
 - [Founding B2B Sales Lead, AI](https://haszno.com/hu/allasok/kulso/626835) – Bermuda, Canada, Greenland, Saint Pierre and Miquelon, United States · **70**
 
 ## Cleveland-Cliffs (1)
@@ -1803,7 +1803,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [M&amp;E Officer](https://haszno.com/hu/allasok/kulso/771734) – Liberia · **70** · 🆕
+- [M&amp;E Officer](https://haszno.com/hu/allasok/kulso/771734) – Liberia · **70**
 
 ## Finom (2)
 
@@ -2080,11 +2080,11 @@ Haszno Score: **69**/100
 
 ## Heineken (4)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Operator](https://haszno.com/hu/allasok/kulso/670644) · **68**
 - [Internship - AI &amp; BI Change &amp; Communications](https://haszno.com/hu/allasok/kulso/618020) · **60**
-- [Internship - European CS&amp;L Excellence &amp; Productivity](https://haszno.com/hu/allasok/kulso/549280) · **66**
+- [Internship - European CS&amp;L Excellence &amp; Productivity](https://haszno.com/hu/allasok/kulso/549280) · **63**
 - [Internship - HEINEKEN Business Services](https://haszno.com/hu/allasok/kulso/545459) · **66**
 
 ## Hercules (1)
@@ -2120,9 +2120,9 @@ Haszno Score: **69**/100
 
 ## Hire Hangar (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Workflow Implementation Engineer](https://haszno.com/hu/allasok/kulso/631360) – Argentina, Bolivia, Chile, Colombia, Dominican Republic, Haiti, Honduras, Mexico, Panama, Paraguay, Peru, South Africa · **70**
+- [Workflow Implementation Engineer](https://haszno.com/hu/allasok/kulso/631360) – Argentina, Bolivia, Chile, Colombia, Dominican Republic, Haiti, Honduras, Mexico, Panama, Paraguay, Peru, South Africa · **68**
 - [Senior Sales Development Representative (EU, Remote)](https://haszno.com/hu/allasok/kulso/631314) – France, Italy, Poland, South Africa, Ukraine, United Kingdom · **70**
 - [WordPress Developer](https://haszno.com/hu/allasok/kulso/626925) – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **68**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/626828) – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay · **68**

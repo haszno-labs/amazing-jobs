@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1763,9 +1763,9 @@ Haszno Score: **66**/100
 
 ## Mattress Firm (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Creative Director](https://haszno.com/hu/allasok/kulso/631334) – United States · **65**
+- [Creative Director](https://haszno.com/hu/allasok/kulso/631334) – United States · **63**
 
 ## Maurice H. Eckert &amp; Sons, Inc. (1)
 
@@ -3949,9 +3949,9 @@ Haszno Score: **76**/100
 
 ## National University (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Enrollment Advisor I (February Start)](https://haszno.com/hu/allasok/kulso/631335) – United States · **68**
+- [Enrollment Advisor I (February Start)](https://haszno.com/hu/allasok/kulso/631335) – United States · **66**
 - [Academic and Finance Counselor I (February Start)](https://haszno.com/hu/allasok/kulso/609477) – United States · **66**
 
 ## NationsBenefits, LLC (1)
@@ -4282,9 +4282,9 @@ Haszno Score: **71**/100
 
 ## NETGEAR (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Territory Account Manager, Enterprise Sales - Great Lakes, US](https://haszno.com/hu/allasok/kulso/630771) – United States · remote · **73**
+- [Territory Account Manager, Enterprise Sales - Great Lakes, US](https://haszno.com/hu/allasok/kulso/630771) – United States · remote · **71**
 
 ## Netrist Solutions (1)
 
@@ -4665,10 +4665,10 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Senior Product Manager - Growth](https://haszno.com/hu/allasok/kulso/770651) – United States · remote · **74** · 🆕
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/770648) – United States · remote · **74** · 🆕
-- [Senior Product Manager, Pricing](https://haszno.com/hu/allasok/kulso/770645) – United States · remote · **74** · 🆕
-- [Staff product designer](https://haszno.com/hu/allasok/kulso/770643) – United States · remote · **80** · 🆕
+- [Senior Product Manager - Growth](https://haszno.com/hu/allasok/kulso/770651) – United States · remote · **74**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/770648) – United States · remote · **74**
+- [Senior Product Manager, Pricing](https://haszno.com/hu/allasok/kulso/770645) – United States · remote · **74**
+- [Staff product designer](https://haszno.com/hu/allasok/kulso/770643) – United States · remote · **80**
 
 ## Nixtla (5)
 
@@ -5137,9 +5137,9 @@ Haszno Score: **67**/100
 
 ## Oberon (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/685803) – Los Angeles, CA · **71**
+- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/685803) – Los Angeles, CA · **66**
 
 ## Ocean Star International (1)
 
@@ -5188,11 +5188,11 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/770649) – United States · remote · **82** · 🆕
-- [Digital Solutions Architect](https://haszno.com/hu/allasok/kulso/770646) – United States · remote · **82** · 🆕
-- [Front End Accessibility Engineer](https://haszno.com/hu/allasok/kulso/770644) – United States · remote · **82** · 🆕
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/770642) – United States · remote · **82** · 🆕
-- [QA/Test Engineer](https://haszno.com/hu/allasok/kulso/770641) – United States · remote · **82** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/770649) – United States · remote · **82**
+- [Digital Solutions Architect](https://haszno.com/hu/allasok/kulso/770646) – United States · remote · **82**
+- [Front End Accessibility Engineer](https://haszno.com/hu/allasok/kulso/770644) – United States · remote · **82**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/770642) – United States · remote · **82**
+- [QA/Test Engineer](https://haszno.com/hu/allasok/kulso/770641) – United States · remote · **82**
 - [Capture Manager](https://haszno.com/hu/allasok/kulso/737387) – United States · remote · **80**
 - [Database Developer](https://haszno.com/hu/allasok/kulso/737382) – United States · remote · **82**
 - [Digital Solutions Architect](https://haszno.com/hu/allasok/kulso/666501) – United States · **72**
@@ -5733,7 +5733,7 @@ Haszno Score: **81**/100
 - [Itemized Bill Reviewer](https://haszno.com/hu/allasok/kulso/770667) – United States · remote · **80**
 - [Lead Physician, Virtual Health Assessment](https://haszno.com/hu/allasok/kulso/770655) – United States · remote · **82**
 - [Manager, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/770654) – United States · remote · **82**
-- [Manager, Network Contracting](https://haszno.com/hu/allasok/kulso/770640) – United States · remote · **82** · 🆕
+- [Manager, Network Contracting](https://haszno.com/hu/allasok/kulso/770640) – United States · remote · **82**
 - [Advanced Practice Provider - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/766395) – United States · remote · **82**
 - [Associate, Insurance Product Strategy &amp; Innovation](https://haszno.com/hu/allasok/kulso/766394) – United States · remote · **80**
 - [Bilingual Behavioral Health Care Manager](https://haszno.com/hu/allasok/kulso/766371) – United States · remote · **82**
@@ -8112,9 +8112,9 @@ Haszno Score: **70**/100
 
 ## Protective Life (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/652417) – Nebraska, United States · **74**
+- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/652417) – Nebraska, United States · **69**
 
 ## Protos Security (2)
 
@@ -8301,7 +8301,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Sr. AI Customer Success Manager](https://haszno.com/hu/allasok/kulso/771739) – United States · **81** · 🆕
+- [Sr. AI Customer Success Manager](https://haszno.com/hu/allasok/kulso/771739) – United States · **81**
 - [Revenue Marketing Manager](https://haszno.com/hu/allasok/kulso/680065) – United States · **76**
 
 ## QbDVision, Inc. (1)
@@ -8432,10 +8432,10 @@ Haszno Score: **67**/100
 
 ## Quest Analytics (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/766413) – United States · remote · **80**
-- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/630766) – United States · remote · **71**
+- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/630766) – United States · remote · **69**
 
 ## Quest Defense Systems &amp;\#038; Solutions, Inc. (1)
 
@@ -10514,7 +10514,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Talent Acquistion Sourcer](https://haszno.com/hu/allasok/kulso/771747) – United States · **73** · 🆕
+- [Talent Acquistion Sourcer](https://haszno.com/hu/allasok/kulso/771747) – United States · **73**
 - [Senior Associate, HR Technology Operational Excellence](https://haszno.com/hu/allasok/kulso/763094) – United States · **73**
 - [Payroll Services Supervisor (Workday) - Location Flexible](https://haszno.com/hu/allasok/kulso/648011) – United States · **68**
 - [Workday Reporting Sr Associate](https://haszno.com/hu/allasok/kulso/638002) – United States · **68**
@@ -12234,3 +12234,9 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Power Make-Ready Design Supervisor](https://haszno.com/hu/allasok/kulso/631291) – United States · **73**
+
+## Signature Event Rentals LLC (1)
+
+Haszno Score: **76**/100
+
+- [Event Delivery Crew](https://haszno.com/hu/allasok/kulso/702914) – Fredericksburg, VA · **76**

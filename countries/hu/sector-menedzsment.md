@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-613 open jobs · 380 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+613 open jobs · 380 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -554,7 +554,7 @@ Haszno Score: **84**/100
 - [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
-- [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **82**
+- [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **77**
 - [Senior Resource Manager / Traffic Manager](https://haszno.com/hu/allasok/kulso/602997) – Budapest, Skopje, Zagreb · **84**
 - [Senior Influencer Strategist](https://haszno.com/hu/allasok/kulso/602994) – Budapest, Skopje · **83**
 - [Project Manager - Senior level](https://haszno.com/hu/allasok/kulso/602992) – Budapest · **88**
@@ -633,9 +633,9 @@ Haszno Score: **70**/100
 
 ## Ebury (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/672363) – Budapest · **78**
+- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/672363) – Budapest · **73**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/667053) – Budapest · **93**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **79**
 
@@ -761,9 +761,9 @@ Haszno Score: **73**/100
 
 ## Festo (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **82**
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **77**
 
 ## Fgsz Foldgazszallito Zrt. (1)
 
@@ -1038,14 +1038,14 @@ Haszno Score: **79**/100
 
 ## INFUSE (8)
 
-Haszno Score: **40**/100
+Haszno Score: **38**/100
 
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/771855) – Budapest · **40**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/768144) – Hungary · **50**
-- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **36**
-- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **36**
-- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628158) – Hungary · **36**
-- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **36**
+- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **31**
+- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **31**
+- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628158) – Hungary · **31**
+- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **31**
 - [Middle+ Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628155) – Hungary · **46**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **43**
 

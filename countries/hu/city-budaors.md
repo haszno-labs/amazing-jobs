@@ -186,9 +186,9 @@ Haszno Score: **73**/100
 
 ## TotalEnergies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **68**
 
 ## UPS (1)
 

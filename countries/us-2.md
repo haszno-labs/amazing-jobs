@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 434 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -466,7 +466,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Adjunct Faculty - Paralegal (Online)](https://haszno.com/hu/allasok/kulso/771738) – United States · **70** · 🆕
+- [Adjunct Faculty - Paralegal (Online)](https://haszno.com/hu/allasok/kulso/771738) – United States · **70**
 
 ## Eastend Farms Inc. (1)
 
@@ -1090,10 +1090,10 @@ Haszno Score: **78**/100
 
 ## EnergyHub (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Utility Integration Program Manager](https://haszno.com/hu/allasok/kulso/657533) – United States · **68**
-- [Senior Manager, Product Design](https://haszno.com/hu/allasok/kulso/631347) – United States · **68**
+- [Senior Manager, Product Design](https://haszno.com/hu/allasok/kulso/631347) – United States · **66**
 
 ## Engage Fi (1)
 
@@ -2396,7 +2396,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Entry-Level Management Opportunity - Fast-Track Leadership Career (CB)](https://haszno.com/hu/allasok/kulso/771741) – United States · **77** · 🆕
+- [Entry-Level Management Opportunity - Fast-Track Leadership Career (CB)](https://haszno.com/hu/allasok/kulso/771741) – United States · **77**
 - [Remote Sales Representative](https://haszno.com/hu/allasok/kulso/767337) – United States · **77**
 - [Entry Level Growth Management](https://haszno.com/hu/allasok/kulso/569267) – United States · **70**
 
@@ -2490,9 +2490,9 @@ Haszno Score: **68**/100
 
 ## Flagstar Bank (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Credit Products Specialist II - SBA Lending](https://haszno.com/hu/allasok/kulso/631339) – United States · **76**
+- [Credit Products Specialist II - SBA Lending](https://haszno.com/hu/allasok/kulso/631339) – United States · **74**
 - [Credit Officer Sr - FIG](https://haszno.com/hu/allasok/kulso/609587) – United States · **74**
 
 ## Flaherty Farms (1)
@@ -4009,7 +4009,7 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Business Process Analyst Senior](https://haszno.com/hu/allasok/kulso/783022) – United States · **77** · 🆕
-- [Business Operations Administrator](https://haszno.com/hu/allasok/kulso/771742) – United States · **77** · 🆕
+- [Business Operations Administrator](https://haszno.com/hu/allasok/kulso/771742) – United States · **77**
 - [Data Managment Software Engineer](https://haszno.com/hu/allasok/kulso/742928) – United States · **77**
 - [Test Engineer Principal (Security)](https://haszno.com/hu/allasok/kulso/738456) – United States · **77**
 - [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – United States · **77**
@@ -4018,7 +4018,7 @@ Haszno Score: **68**/100
 - [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **72**
 - [ERP Analyst Principal - Oracle EHR](https://haszno.com/hu/allasok/kulso/671033) – United States · **72**
 - [Senior Business Process Change Lead](https://haszno.com/hu/allasok/kulso/657462) – United States · **72**
-- [Cyber Systems Integration Engineer Senior Principal](https://haszno.com/hu/allasok/kulso/631366) – United States · **72**
+- [Cyber Systems Integration Engineer Senior Principal](https://haszno.com/hu/allasok/kulso/631366) – United States · **70**
 - [Zero Trust Network Engineer Senior Principal](https://haszno.com/hu/allasok/kulso/626908) – United States · **70**
 - [Infrastructure Specialist SME](https://haszno.com/hu/allasok/kulso/626884) – United States · **70**
 - [Senior Salesforce Business Analyst](https://haszno.com/hu/allasok/kulso/609629) – United States · **70**
@@ -7747,9 +7747,9 @@ Haszno Score: **73**/100
 
 ## imre (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Account Executive (Pharma)](https://haszno.com/hu/allasok/kulso/630770) – United States · remote · **70**
+- [Senior Account Executive (Pharma)](https://haszno.com/hu/allasok/kulso/630770) – United States · remote · **68**
 
 ## In Tandem (1)
 
@@ -11404,12 +11404,12 @@ Haszno Score: **81**/100
 
 ## Labcorp (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Manager, Learning Experience Solutions](https://haszno.com/hu/allasok/kulso/671116) – United States · **72**
 - [Sr. Account Manager Client Success, Innovative Payor Partnerships](https://haszno.com/hu/allasok/kulso/671059) – United States · **72**
 - [Clinical Genomics Variant Scientist II - Invitae- Remote](https://haszno.com/hu/allasok/kulso/657407) – United States · **72**
-- [Labcorp Genetics Customer Service Support Representative II– Remote](https://haszno.com/hu/allasok/kulso/631329) – United States · **72**
+- [Labcorp Genetics Customer Service Support Representative II– Remote](https://haszno.com/hu/allasok/kulso/631329) – United States · **70**
 - [Sr Payor Policy Analyst-Xifin -Remote](https://haszno.com/hu/allasok/kulso/525605) – United States · **65**
 
 ## Labelbox (1)
@@ -12148,7 +12148,7 @@ Haszno Score: **73**/100
 
 ## Legion Health (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote \| Telehealth \| Full-Time or Part-Time \| Wyoming](https://haszno.com/hu/allasok/kulso/652067) – United States · remote · **73**
 - [Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote \| Telehealth \| Full-Time or Part-Time \| District of Columbia](https://haszno.com/hu/allasok/kulso/652066) – United States · remote · **73**
@@ -12157,7 +12157,7 @@ Haszno Score: **73**/100
 - [Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote \| Telehealth \| Full-Time or Part-Time \| Commonwealth of the Northern Mariana Islands](https://haszno.com/hu/allasok/kulso/652063) – United States · remote · **73**
 - [Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote \| Telehealth \| Full-Time or Part-Time \| Puerto Rico](https://haszno.com/hu/allasok/kulso/652062) – United States · remote · **73**
 - [Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote \| Telehealth \| Full-Time or Part-Time \| U.S. Virgin Islands](https://haszno.com/hu/allasok/kulso/652061) – United States · remote · **73**
-- [Remote Patient Experience Operations Medical Virtual Assistant (backed by Y Comb](https://haszno.com/hu/allasok/kulso/631328) – United States · **70**
+- [Remote Patient Experience Operations Medical Virtual Assistant (backed by Y Comb](https://haszno.com/hu/allasok/kulso/631328) – United States · **68**
 
 ## Legrand (2)
 
@@ -12267,15 +12267,15 @@ Haszno Score: **60**/100
 
 ## Lemonade (7)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Insurance Product Manager, Property](https://haszno.com/hu/allasok/kulso/630767) – United States · remote · **73**
-- [Director of Multifamily Partnerships](https://haszno.com/hu/allasok/kulso/630763) – United States · remote · **77**
-- [CLX Car Advocate, Appraiser](https://haszno.com/hu/allasok/kulso/630760) – United States · remote · **73**
-- [CLX Car Advocate, Bodily Injury High Value](https://haszno.com/hu/allasok/kulso/630756) – United States · remote · **73**
-- [CLX Car Advocate, File Owner](https://haszno.com/hu/allasok/kulso/630752) – United States · remote · **73**
-- [Agency Partner Manager-Midwest Region](https://haszno.com/hu/allasok/kulso/630751) – United States · remote · **73**
-- [Actuarial Associate, Car](https://haszno.com/hu/allasok/kulso/630747) – United States · remote · **75**
+- [Senior Insurance Product Manager, Property](https://haszno.com/hu/allasok/kulso/630767) – United States · remote · **71**
+- [Director of Multifamily Partnerships](https://haszno.com/hu/allasok/kulso/630763) – United States · remote · **75**
+- [CLX Car Advocate, Appraiser](https://haszno.com/hu/allasok/kulso/630760) – United States · remote · **71**
+- [CLX Car Advocate, Bodily Injury High Value](https://haszno.com/hu/allasok/kulso/630756) – United States · remote · **71**
+- [CLX Car Advocate, File Owner](https://haszno.com/hu/allasok/kulso/630752) – United States · remote · **71**
+- [Agency Partner Manager-Midwest Region](https://haszno.com/hu/allasok/kulso/630751) – United States · remote · **71**
+- [Actuarial Associate, Car](https://haszno.com/hu/allasok/kulso/630747) – United States · remote · **73**
 
 ## Lemonaid Health (1)
 

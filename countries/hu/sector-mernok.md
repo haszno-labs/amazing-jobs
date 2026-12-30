@@ -1007,9 +1007,9 @@ Haszno Score: **77**/100
 
 ## Strama-MPS (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **73**
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **68**
 
 ## Synlab Hungary Kft. (1)
 

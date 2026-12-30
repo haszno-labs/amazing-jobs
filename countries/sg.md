@@ -38,15 +38,15 @@ Haszno Score: **82**/100
 
 ## BJAK (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
-- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **71**
-- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **71**
+- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
+- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **69**
 
 ## ByteDance (2)
 
@@ -374,6 +374,6 @@ Haszno Score: **68**/100
 
 ## Zscaler (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **78**
+- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **76**

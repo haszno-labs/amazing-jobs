@@ -378,9 +378,9 @@ Haszno Score: **78**/100
 
 ## Festo (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **80**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **75**
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **67**
 
 ## Festo Am Kft. (1)

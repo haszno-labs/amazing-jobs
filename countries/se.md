@@ -1618,11 +1618,11 @@ Haszno Score: **81**/100
 
 ## Alma assistans AB (21)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Personlig assistent sökes till 50% tjänst i Uppsala](https://haszno.com/hu/allasok/kulso/744326) – Uppsala · **84**
 - [Timvikarier sökes till social man i 70-års åldern i Uppsala](https://haszno.com/hu/allasok/kulso/700232) – Uppsala · **82**
-- [Assistent sökes till trevlig kvinna i Bälinge](https://haszno.com/hu/allasok/kulso/633060) – Uppsala · **84**
+- [Assistent sökes till trevlig kvinna i Bälinge](https://haszno.com/hu/allasok/kulso/633060) – Uppsala · **82**
 - [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/632945) – Skövde · **84**
 - [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/608595) – Tibro · **82**
 - [Trygg och erfaren personlig assistent sökes till ungdom](https://haszno.com/hu/allasok/kulso/608370) – Uppsala · **82**

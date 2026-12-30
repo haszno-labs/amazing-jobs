@@ -222,9 +222,9 @@ Haszno Score: **72**/100
 
 ## Hopper (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **76**
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **74**
 
 ## HUMAN POWER BG LTD (13)
 

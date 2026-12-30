@@ -415,7 +415,7 @@ Haszno Score: **75**/100
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - St. Lorenzen im…](https://haszno.com/hu/allasok/kulso/764548) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **76**
 - [Mitarbeiter Personalverrechnung (m/w/d) 38,5 Std/Wo](https://haszno.com/hu/allasok/kulso/764546) – Austria · **78**
-- [Reinigungskraft (m/w/d) 38,5 Std./Wo - Wundschuh/Premstätten](https://haszno.com/hu/allasok/kulso/764545) – Austria · **78**
+- [Reinigungskraft (m/w/d) 38,5 Std./Wo - Wundschuh/Premstätten](https://haszno.com/hu/allasok/kulso/764545) – Austria · **76**
 - [Verkäufer Obst &amp; Gemüse (m/w/d) 20-30 Std./Wo - Liezen,…](https://haszno.com/hu/allasok/kulso/764544) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1110 Wien, Guglgasse](https://haszno.com/hu/allasok/kulso/764543) – Austria · **78**
 - [Weinverantwortlicher (m/w/d), 30 - 38,5 Std./Woche, IM40](https://haszno.com/hu/allasok/kulso/764542) – Austria · **76**
@@ -608,7 +608,7 @@ Haszno Score: **73**/100
 - [Prozess- und IT-Berater\:in](https://haszno.com/hu/allasok/kulso/617942) – Austria · **73**
 - [Elektrobetriebs- und Steuerungstechniker\:in](https://haszno.com/hu/allasok/kulso/555646) – Austria · **71**
 - [SAP SuccessFactors Learning (LMS) Support Specialist 2nd…](https://haszno.com/hu/allasok/kulso/555645) – Austria · **71**
-- [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **74**
+- [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **71**
 - [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **69**
 - [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **74**
 - [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
@@ -639,6 +639,6 @@ Haszno Score: **65**/100
 
 ## Zscaler (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **78**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **75**

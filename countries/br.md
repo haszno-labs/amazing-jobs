@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 61 new in 24 h
+334 open jobs · 201 companies · Haszno Score 70/100 · 🆕 60 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (60)
 
 - [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Qualifica – Brazil · **70** · 🆕
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Quality Digital – Brazil · **63** · 🆕
@@ -46,7 +46,7 @@
 - [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Addvisor – Brazil · **73** · 🆕
 - [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Zallpy Software LTDA – Brazil · **73** · 🆕
 - [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Connect For People – Brazil · **73** · 🆕
-- … 21 more, marked 🆕 in the company list (all parts)
+- … 20 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -68,9 +68,9 @@ Haszno Score: **75**/100
 
 ## 5C Company LLC (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Quality Analyst](https://haszno.com/hu/allasok/kulso/631364) – Brazil · **78**
+- [Quality Analyst](https://haszno.com/hu/allasok/kulso/631364) – Brazil · **76**
 - [Analista de Treinamento](https://haszno.com/hu/allasok/kulso/631196) – Brazil · **78**
 
 ## 7COMm (2)
@@ -152,10 +152,10 @@ Haszno Score: **65**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **83**
-- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **80**
+- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **78**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -708,9 +708,9 @@ Haszno Score: **65**/100
 
 ## Hudl (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Solutions Consultant II](https://haszno.com/hu/allasok/kulso/630831) – Brazil · remote · **66**
+- [Solutions Consultant II](https://haszno.com/hu/allasok/kulso/630831) – Brazil · remote · **64**
 
 ## Iconit Nextgen Solutions (2)
 
@@ -1093,7 +1093,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **60**/100
 
-- [ANALISTA DE REQUISITOS PL](https://haszno.com/hu/allasok/kulso/771744) – Brazil · **60** · 🆕
+- [ANALISTA DE REQUISITOS PL](https://haszno.com/hu/allasok/kulso/771744) – Brazil · **60**
 
 ## Sezzle (2)
 

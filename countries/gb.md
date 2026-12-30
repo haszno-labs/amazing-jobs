@@ -386,10 +386,10 @@ Haszno Score: **74**/100
 
 ## Airalo (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/632438) – UK Only · remote · **78**
-- [Senior Director, Brand](https://haszno.com/hu/allasok/kulso/468226) – United Kingdom · remote · **71**
+- [Senior Director, Brand](https://haszno.com/hu/allasok/kulso/468226) – United Kingdom · remote · **68**
 
 ## Airbus S.A.S. (1)
 
@@ -3547,9 +3547,9 @@ Haszno Score: **75**/100
 
 ## Greene King (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Property Procurement Manager](https://haszno.com/hu/allasok/kulso/631332) – United Kingdom · **72**
+- [Property Procurement Manager](https://haszno.com/hu/allasok/kulso/631332) – United Kingdom · **70**
 - [Team Leader](https://haszno.com/hu/allasok/kulso/546975) – Billericay · **76**
 - [Cleaner](https://haszno.com/hu/allasok/kulso/546973) – Biggleswade · **76**
 - [Simplification &amp; Efficiency Manager - 12 month FTC](https://haszno.com/hu/allasok/kulso/546970) – Birmingham · **74**
@@ -4180,7 +4180,7 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Community Field Strategist- UK](https://haszno.com/hu/allasok/kulso/737163) – United Kingdom · remote · **80**
-- [Principal Security Operations Analyst](https://haszno.com/hu/allasok/kulso/630528) – United Kingdom · remote · **80**
+- [Principal Security Operations Analyst](https://haszno.com/hu/allasok/kulso/630528) – United Kingdom · remote · **78**
 - [Timber Compliance Specialist](https://haszno.com/hu/allasok/kulso/621956) – London · **78**
 - [Staff Technical Community Engagement Writer](https://haszno.com/hu/allasok/kulso/620915) – United Kingdom · remote · **78**
 - [Supply Chain Administrator FTC](https://haszno.com/hu/allasok/kulso/620232) – Ascot · **76**
@@ -5077,9 +5077,9 @@ Haszno Score: **76**/100
 
 ## Lunar Energy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Staff Frontend Designer](https://haszno.com/hu/allasok/kulso/630530) – United Kingdom · remote · **73**
+- [Staff Frontend Designer](https://haszno.com/hu/allasok/kulso/630530) – United Kingdom · remote · **71**
 
 ## M TWO Search Ltd. (1)
 

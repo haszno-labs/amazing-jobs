@@ -219,9 +219,9 @@ Haszno Score: **78**/100
 
 ## Bunge Zrt. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **74**
+- [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **69**
 - [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **73**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **80**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **80**
@@ -1461,9 +1461,9 @@ Haszno Score: **62**/100
 
 ## TotalEnergies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **68**
 
 ## Trenkwalder (1)
 

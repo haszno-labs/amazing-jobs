@@ -2855,9 +2855,9 @@ Haszno Score: **78**/100
 
 ## Strama-MPS (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **73**
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **68**
 
 ## Stranger Soccer (4)
 
@@ -3708,9 +3708,9 @@ Haszno Score: **71**/100
 
 ## TotalEnergies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **68**
 
 ## Tovabb Elni Egyesulet (2)
 

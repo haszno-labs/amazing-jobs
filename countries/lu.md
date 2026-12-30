@@ -66,18 +66,18 @@ Haszno Score: **80**/100
 
 ## Cactus (10)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72** · 🆕
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **64**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **71**
-- [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **72**
-- [Opérateur logistique (H/F)](https://haszno.com/hu/allasok/kulso/549080) – Luxemburg · **70**
-- [Gestionnaire Applications Informatiques Caisses &amp; Magasins…](https://haszno.com/hu/allasok/kulso/549079) – Luxemburg · **74**
-- [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **72**
-- [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **67**
-- [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **67**
+- [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **69**
+- [Opérateur logistique (H/F)](https://haszno.com/hu/allasok/kulso/549080) – Luxemburg · **67**
+- [Gestionnaire Applications Informatiques Caisses &amp; Magasins…](https://haszno.com/hu/allasok/kulso/549079) – Luxemburg · **71**
+- [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **69**
+- [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **64**
+- [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **64**
 
 ## ClimateCamp (2)
 

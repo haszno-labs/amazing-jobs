@@ -1,31 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,218 open jobs · 1,214 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,215 open jobs · 1,213 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## We are Tims (1)
-
-Haszno Score: **65**/100
-
-- [Fullstack Engineer (AI Product)](https://haszno.com/hu/allasok/kulso/101287) – remote · **65**
-
-## We Love X (1)
-
-Haszno Score: **67**/100
-
-- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **67**
-
-## Webio (2)
-
-Haszno Score: **75**/100
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/243417) – remote · **75**
-- [Data Scientist - Full Time\_](https://haszno.com/hu/allasok/kulso/243370) – remote · **75**
 
 ## WebPros (1)
 
@@ -399,9 +380,9 @@ Haszno Score: **71**/100
 
 ## Zscaler (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/630409) – remote · **81**
+- [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/630409) – remote · **79**
 - [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/106107) – remote · **76**
 
 ## Аrctic7 (1)

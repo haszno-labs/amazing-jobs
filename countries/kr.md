@@ -19,12 +19,12 @@ Haszno Score: **76**/100
 
 ## BJAK (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **76**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **75**
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **75**
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **75**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **73**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **73**
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **75**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **75**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **73**

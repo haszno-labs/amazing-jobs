@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **76**
+- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **73**
 
 ## Arany Osz Nyugdijas Otthon Szolgáltató Kozhasznu Nonprofit Kft. (1)
 

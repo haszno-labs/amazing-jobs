@@ -379,19 +379,19 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – Philippines · remote · **84**
-- [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **77**
-- [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **79**
+- [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **75**
+- [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **77**
 - [Senior Salesforce (Sales Cloud) Administrator \[2651-385317\]](https://haszno.com/hu/allasok/kulso/533877) – Philippines · **70**
 - [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – Philippines · remote · **77**
 - [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – Philippines · remote · **77**
 
 ## Lightspeed Commerce (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sales Development Representative (Permanent work from home)](https://haszno.com/hu/allasok/kulso/770638) – Philippines · remote · **78** · 🆕
-- [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **75**
-- [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **75**
+- [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **73**
+- [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **73**
 
 ## LiveAboard.com BV (1)
 

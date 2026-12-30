@@ -21,9 +21,9 @@ Haszno Score: **75**/100
 
 ## Abbott (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **72**
+- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 
 ## AbbVie (3)

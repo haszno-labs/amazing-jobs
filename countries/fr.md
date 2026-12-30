@@ -277,9 +277,9 @@ Haszno Score: **75**/100
 
 ## GitLab (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **69**
+- [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **66**
 
 ## Golden Hire (1)
 

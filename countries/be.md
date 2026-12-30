@@ -186,7 +186,7 @@ Haszno Score: **66**/100
 Haszno Score: **75**/100
 
 - [Site Manager Foundations](https://haszno.com/hu/allasok/kulso/617799) – Belgia · **73**
-- [Trainer Dredging &amp; Offshore](https://haszno.com/hu/allasok/kulso/612938) – Belgia · **76**
+- [Trainer Dredging &amp; Offshore](https://haszno.com/hu/allasok/kulso/612938) – Belgia · **73**
 - [Incident Advisor](https://haszno.com/hu/allasok/kulso/611060) – Belgia · **76**
 - [Buyer Mechanical Components](https://haszno.com/hu/allasok/kulso/608914) – Belgia · **76**
 - [Senior Site Manager Injection Techniques Soetaert](https://haszno.com/hu/allasok/kulso/608913) – Belgia · **76**
@@ -239,9 +239,9 @@ Haszno Score: **74**/100
 
 ## KPMG Australia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **65**
+- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **63**
 
 ## MMbau SK, s. r. o. (1)
 
@@ -440,7 +440,7 @@ Haszno Score: **75**/100
 - [IT-helpdeskmedewerker front end team - dienst IT](https://haszno.com/hu/allasok/kulso/670607) – Belgia · **76**
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – Belgia · **76**
 - [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **74**
-- [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **74**
+- [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **71**
 
 ## Veeam Software (1)
 

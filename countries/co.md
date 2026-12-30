@@ -31,10 +31,10 @@ Haszno Score: **70**/100
 
 ## Applaudo (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **77**
-- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **72**
+- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
 
 ## Aprende Institute (1)
 

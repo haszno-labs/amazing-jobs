@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-150 open jobs · 100 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+150 open jobs · 100 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Aprende Institute – Mexico · **75** · 🆕
 - [Direct Response Creative Strategist](https://haszno.com/hu/allasok/kulso/783705) – Reach Digital – Mexico · **70** · 🆕
@@ -17,7 +17,6 @@
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **76** · 🆕
 - [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Smile Train – Mexico · **73** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Samsara – Mexico · remote · **80** · 🆕
-- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -178,10 +177,10 @@ Haszno Score: **63**/100
 
 ## Dandy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **82**
-- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **73**
+- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **71**
 
 ## DIDI Global (1)
 
@@ -453,9 +452,9 @@ Haszno Score: **68**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [In-House CRA II (Mexico)](https://haszno.com/hu/allasok/kulso/630849) – Mexico · remote · **80**
+- [In-House CRA II (Mexico)](https://haszno.com/hu/allasok/kulso/630849) – Mexico · remote · **78**
 - [In-House CRA I (Mexico)](https://haszno.com/hu/allasok/kulso/512769) – Mexico · remote · **73**
 
 ## Prointegrate (1)
@@ -515,7 +514,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **73** · 🆕
-- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73** · 🆕
+- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73**
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73**
 
 ## Softtek (4)
@@ -665,6 +664,6 @@ Haszno Score: **76**/100
 
 ## Zscaler (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Sales Account Executive - Majors](https://haszno.com/hu/allasok/kulso/630821) – Mexico · remote · **78**
+- [Sales Account Executive - Majors](https://haszno.com/hu/allasok/kulso/630821) – Mexico · remote · **76**

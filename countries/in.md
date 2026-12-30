@@ -136,10 +136,10 @@ Haszno Score: **71**/100
 
 ## Arista Networks (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [IT Business Analyst II](https://haszno.com/hu/allasok/kulso/657517) – India · **75**
-- [Salesforce Support Engineer (Techno Functional)](https://haszno.com/hu/allasok/kulso/631363) – India · **75**
+- [Salesforce Support Engineer (Techno Functional)](https://haszno.com/hu/allasok/kulso/631363) – India · **73**
 
 ## ASHWARYA INFOTECH (1)
 
@@ -1445,9 +1445,9 @@ Haszno Score: **80**/100
 
 ## Verint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – India · **68**
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – India · **66**
 
 ## Vertex Inc. (1)
 

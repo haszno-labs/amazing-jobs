@@ -3739,9 +3739,9 @@ Haszno Score: **69**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Sales Engineer, Nordics](https://haszno.com/hu/allasok/kulso/468223) – Sweden · remote · **75**
+- [Senior Sales Engineer, Nordics](https://haszno.com/hu/allasok/kulso/468223) – Sweden · remote · **72**
 
 ## Hornbach Byggmarknad AB (14)
 

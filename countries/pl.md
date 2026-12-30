@@ -100,10 +100,10 @@ Haszno Score: **70**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **81**
-- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **69**
+- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **66**
 
 ## Allegro (57)
 
@@ -423,14 +423,14 @@ Haszno Score: **70**/100
 
 ## InPost (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Specjalista / Specjalistka ds. sprzedaży SME](https://haszno.com/hu/allasok/kulso/620201) – Polonia · **71**
 - [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/617404) – Polonia · **73**
 - [Product Owner (f/m/n)](https://haszno.com/hu/allasok/kulso/617399) – Polonia · **71**
 - [Osoba ds. Technicznych](https://haszno.com/hu/allasok/kulso/617306) – Polonia · **73**
 - [Operator Magazynowy/Operatorka Magazynowa](https://haszno.com/hu/allasok/kulso/617303) – Polonia · **73**
-- [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **74**
+- [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **71**
 
 ## Intuition Machines (1)
 
@@ -452,7 +452,7 @@ Haszno Score: **75**/100
 
 ## KGHM Polska Miedz (17)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – Polonia · **76**
 - [Specjalista Konstruktor Elektryk](https://haszno.com/hu/allasok/kulso/617629) – Polonia · **71**
@@ -460,13 +460,13 @@ Haszno Score: **75**/100
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/608916) – Polonia · **76**
 - [Sztygar zmianowy górniczy pod ziemią](https://haszno.com/hu/allasok/kulso/608915) – Polonia · **76**
 - [Konserwator urządzeń i instalacji grzewczych](https://haszno.com/hu/allasok/kulso/556274) – Polonia · **73**
-- [Referent ds. handlowych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/548928) – Polonia · **76**
-- [Magazynier - pomocnik](https://haszno.com/hu/allasok/kulso/548921) – Polonia · **76**
-- [Elektromonter](https://haszno.com/hu/allasok/kulso/548914) – Polonia · **76**
-- [Maszynista (operator) urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/548913) – Polonia · **76**
-- [Robotnik gospodarczo-transportowy - umowa na 1/2 etatu](https://haszno.com/hu/allasok/kulso/548912) – Polonia · **76**
-- [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **71**
-- [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **76**
+- [Referent ds. handlowych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/548928) – Polonia · **73**
+- [Magazynier - pomocnik](https://haszno.com/hu/allasok/kulso/548921) – Polonia · **73**
+- [Elektromonter](https://haszno.com/hu/allasok/kulso/548914) – Polonia · **73**
+- [Maszynista (operator) urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/548913) – Polonia · **73**
+- [Robotnik gospodarczo-transportowy - umowa na 1/2 etatu](https://haszno.com/hu/allasok/kulso/548912) – Polonia · **73**
+- [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **68**
+- [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **73**
 - [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **76**
 - [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **76**
 - [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
@@ -897,7 +897,7 @@ Haszno Score: **75**/100
 
 ## PKO Bank Polski (82)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – Polonia · **84** · 🆕
 - [Stażystka/Stażysta - platformy bankowości elektronicznej](https://haszno.com/hu/allasok/kulso/772352) – Polonia · **88** · 🆕
@@ -962,18 +962,18 @@ Haszno Score: **82**/100
 - [Menedżerka/Menedżer ds. Koordynacji Inicjatyw Strategicznych](https://haszno.com/hu/allasok/kulso/554905) – Polonia · **79**
 - [Doradczyni/Doradca klientów indywidulanych](https://haszno.com/hu/allasok/kulso/554901) – Polonia · **81**
 - [Specjalistka/Specjalista ds. postępowań sądowych](https://haszno.com/hu/allasok/kulso/554895) – Polonia · **81**
-- [Specjalistka/Specjalista ds. Marketingu Lokalnego](https://haszno.com/hu/allasok/kulso/548930) – Polonia · **82**
-- [Ekspertka/Ekspert ds. postępowań wyjaśniających i kontroli](https://haszno.com/hu/allasok/kulso/548929) – Polonia · **84**
-- [Analityczka biznesowo-systemowa / Analityk…](https://haszno.com/hu/allasok/kulso/548927) – Polonia · **82**
-- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548926) – Polonia · **82**
-- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548924) – Polonia · **82**
-- [Specjalistka/Specjalista ds. postępowań wydzielonych](https://haszno.com/hu/allasok/kulso/548922) – Polonia · **84**
-- [Specjalistka/Specjalista ds. zarządzania projektami i…](https://haszno.com/hu/allasok/kulso/548920) – Polonia · **82**
-- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/548919) – Polonia · **84**
-- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548918) – Polonia · **82**
-- [Doradczyni/Doradca klientów indywidualnych - umowa na…](https://haszno.com/hu/allasok/kulso/548917) – Polonia · **84**
-- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548915) – Polonia · **82**
-- [Ekspertka/Ekspert ds. rozwoju produktu](https://haszno.com/hu/allasok/kulso/548708) – Polonia · **84**
+- [Specjalistka/Specjalista ds. Marketingu Lokalnego](https://haszno.com/hu/allasok/kulso/548930) – Polonia · **79**
+- [Ekspertka/Ekspert ds. postępowań wyjaśniających i kontroli](https://haszno.com/hu/allasok/kulso/548929) – Polonia · **81**
+- [Analityczka biznesowo-systemowa / Analityk…](https://haszno.com/hu/allasok/kulso/548927) – Polonia · **79**
+- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548926) – Polonia · **79**
+- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548924) – Polonia · **79**
+- [Specjalistka/Specjalista ds. postępowań wydzielonych](https://haszno.com/hu/allasok/kulso/548922) – Polonia · **81**
+- [Specjalistka/Specjalista ds. zarządzania projektami i…](https://haszno.com/hu/allasok/kulso/548920) – Polonia · **79**
+- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/548919) – Polonia · **81**
+- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548918) – Polonia · **79**
+- [Doradczyni/Doradca klientów indywidualnych - umowa na…](https://haszno.com/hu/allasok/kulso/548917) – Polonia · **81**
+- [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548915) – Polonia · **79**
+- [Ekspertka/Ekspert ds. rozwoju produktu](https://haszno.com/hu/allasok/kulso/548708) – Polonia · **81**
 - [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/545283) – Polonia · **84**
 - [Specjalistka/Specjalista ds. projektowania i wdrożeń…](https://haszno.com/hu/allasok/kulso/544993) – Polonia · **82**
 - [Programistka/ Programista Fullstack](https://haszno.com/hu/allasok/kulso/544992) – Polonia · **84**
@@ -1120,10 +1120,10 @@ Haszno Score: **68**/100
 
 ## Strada (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **75**
-- [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **75**
+- [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **73**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)
 

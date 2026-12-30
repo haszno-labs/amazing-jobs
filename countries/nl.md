@@ -201,9 +201,9 @@ Haszno Score: **58**/100
 
 ## Horizon3.ai (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
+- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **80**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **80**
 
 ## Igepa Nederland B.V. (1)

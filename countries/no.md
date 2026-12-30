@@ -67,6 +67,6 @@ Haszno Score: **56**/100
 
 ## Zscaler (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **78**
+- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **75**
