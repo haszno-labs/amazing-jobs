@@ -498,9 +498,9 @@ Haszno Score: **71**/100
 
 ## Remote Workmate (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **65**
+- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **63**
 
 ## Rundoo (1)
 
@@ -615,9 +615,9 @@ Haszno Score: **70**/100
 
 ## SupportNinja (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **65**
+- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **63**
 
 ## SWAT Mobility (1)
 

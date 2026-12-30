@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-19 open jobs · 14 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+20 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Associate Decision Scientist (Data Science) - Meta Performance](https://haszno.com/hu/allasok/kulso/715326) – Ho Chi Minh City, Vietnam · **73**
+
+## DXC Technology (1)
+
+Haszno Score: **82**/100
+
+- [COBOL Developer](https://haszno.com/hu/allasok/kulso/787075) – Ho Chi Minh City, Vietnam · remote · **82**
 
 ## Hach (1)
 

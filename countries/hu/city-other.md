@@ -1071,7 +1071,7 @@
 - [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Aero Space Power Kft. – Kisvarda · **78** · 🆕
 - [jegyző](https://haszno.com/hu/allasok/kulso/754815) – Kisvárdai Polgármesteri Hivatal – Kisvárda · **85**
 - [vágóhídi hatósági állatorvos](https://haszno.com/hu/allasok/kulso/723666) – Szabolcs-Szatmár-Bereg Megyei Kormányhivatal – Kisvárda · **85**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **73**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **71**
 - [Főigazgató](https://haszno.com/hu/allasok/kulso/650842) – Kisvardai Szakkepzesi Centrum – Kisvarda · **71**
 - [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Master Good Kft. – Kisvarda · **78**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – K H Bank Zrt. – Kisvárda · **81**
@@ -1672,7 +1672,7 @@
 
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Raba Nyrt. – Sárvár · **78**
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **73**
-- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Rába Automotive Holding Plc. – Sárvár · **83**
+- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Rába Automotive Holding Plc. – Sárvár · **78**
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – UNIONE Sárvár Kft. – Sárvár · **78**
 - [Termékfejlesztő-konstruktor mérnök](https://haszno.com/hu/allasok/kulso/248686) – Provertha Electronic Components Zrt. – Sárvár · **75**
 
@@ -1687,7 +1687,7 @@
 - [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/781679) – Privatado Kft. – Siófok · **78**
 - [Likviditás és kockázatkezelő](https://haszno.com/hu/allasok/kulso/703624) – Fgsz Foldgazszallito Zrt. – Siófok · **81**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **79**
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **79**
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **77**
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **76**
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **76**
 - [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Plazs Nyar Kft. – Siófok · **76**

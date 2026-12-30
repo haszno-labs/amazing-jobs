@@ -43,6 +43,6 @@ Haszno Score: **75**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Georgia · **83**
+- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Georgia · **81**

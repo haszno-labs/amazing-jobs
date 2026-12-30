@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,675 open jobs · 686 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+1,675 open jobs · 686 companies · Haszno Score 74/100 · 🆕 100 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (100)
 
 - [GenAI Business Development Manager-Hong Kong/Macau](https://haszno.com/hu/allasok/kulso/786534) – Alibaba Cloud – Macau New Urban Zone, Macao SAR · **71** · 🆕
 - [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/784767) – Berkadia – Ambler, PA · **76** · 🆕
@@ -46,7 +46,7 @@
 - [\#22 Forward Deployed Airflow Specialist](https://haszno.com/hu/allasok/kulso/783793) – Mutt Data – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
 - [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/783810) – Kinsta – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **77** · 🆕
-- … 62 more, marked 🆕 in the company list (all parts)
+- … 60 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -654,9 +654,9 @@ Haszno Score: **70**/100
 
 ## BIOCODEX (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Associate Director, Medical Affairs (Rare Disease Division, West Coast)](https://haszno.com/hu/allasok/kulso/694249) – Rare Metals, AZ · remote · **78**
+- [Associate Director, Medical Affairs (Rare Disease Division, West Coast)](https://haszno.com/hu/allasok/kulso/694249) – Rare Metals, AZ · remote · **73**
 
 ## Bitmovin (2)
 
@@ -1457,9 +1457,9 @@ Haszno Score: **75**/100
 
 ## Digicel Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **80**
+- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **75**
 - [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **71**
 
 ## Digital Science (1)
@@ -1943,7 +1943,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [1219 - E-commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/777960) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **75** · 🆕
+- [1219 - E-commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/777960) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **75**
 
 ## goFLUENT (1)
 
@@ -2625,9 +2625,9 @@ Haszno Score: **77**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [\#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting](https://haszno.com/hu/allasok/kulso/638096) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **75**
+- [\#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting](https://haszno.com/hu/allasok/kulso/638096) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 
 ## Lionflence (5)
 
@@ -5017,7 +5017,7 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [Cloud Migration Engineer - PE](https://haszno.com/hu/allasok/kulso/782900) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
-- [Cloud Migration Engineer - AR](https://haszno.com/hu/allasok/kulso/777969) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
+- [Cloud Migration Engineer - AR](https://haszno.com/hu/allasok/kulso/777969) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**
 - [Cloud Migration Engineer - CO](https://haszno.com/hu/allasok/kulso/777948) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
 - [Cloud Migration Engineer - MX](https://haszno.com/hu/allasok/kulso/777916) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
 - [Cloud Migration Engineer - UY](https://haszno.com/hu/allasok/kulso/771715) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**

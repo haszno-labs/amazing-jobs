@@ -1,10 +1,10 @@
 # India
 
-345 open jobs · 218 companies · Haszno Score 72/100 · 🆕 48 new in 24 h
+346 open jobs · 218 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Deloitte – Pune Division, Maharashtra, India · **78** · 🆕
 - [IT Associate - AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/785778) – Kaplan Middle East &amp; North Africa – Mumbai, Maharashtra, India · remote · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Frontend Developer Fresher](https://haszno.com/hu/allasok/kulso/777933) – Rezifi – India · **75** · 🆕
 - [AI Engineer Fresher](https://haszno.com/hu/allasok/kulso/777934) – Rezifi – India · **75** · 🆕
 - [Backend Developer Fresher](https://haszno.com/hu/allasok/kulso/777935) – Rezifi – India · **75** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -156,9 +156,9 @@ Haszno Score: **75**/100
 
 ## Axalta (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **65**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **63**
 
 ## BairesDev (2)
 
@@ -419,9 +419,9 @@ Haszno Score: **74**/100
 
 ## Duratuf Products Pvt. Ltd. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **73**
+- [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **71**
 
 ## Ecolab (4)
 
@@ -446,9 +446,9 @@ Haszno Score: **79**/100
 
 ## Ergomed (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **75**
+- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **73**
 
 ## Eurofins (2)
 
@@ -600,12 +600,13 @@ Haszno Score: **70**/100
 
 - [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **70**
 
-## Globex Digital (2)
+## Globex Digital (3)
 
 Haszno Score: **72**/100
 
+- [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/787074) – Deori, Madhya Pradesh, India · **72**
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Hyderabad, Telangana, India · **72** · 🆕
-- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **72** · 🆕
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **72**
 
 ## Gold Standard (1)
 
@@ -722,9 +723,9 @@ Haszno Score: **73**/100
 
 ## IntouchCX (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Junior Software Developer](https://haszno.com/hu/allasok/kulso/694243) – Hyderabad, Telangana, India · **71**
+- [Junior Software Developer](https://haszno.com/hu/allasok/kulso/694243) – Hyderabad, Telangana, India · **66**
 
 ## JumpCloud (1)
 

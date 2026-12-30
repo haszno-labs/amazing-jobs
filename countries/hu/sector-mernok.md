@@ -816,9 +816,9 @@ Haszno Score: **75**/100
 
 ## Rába Automotive Holding Plc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Sárvár · **83**
+- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Sárvár · **78**
 
 ## Raba Nyrt. (1)
 

@@ -1007,7 +1007,7 @@ Haszno Score: **84**/100
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **80**
 - [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **80**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **80**
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **80**
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **80**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **87**
 - [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **87**
@@ -1141,10 +1141,10 @@ Haszno Score: **78**/100
 
 ## Pappas Auto Magyarország Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **84**
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **84**
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **79**
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **79**
 
 ## Pázmándfalui Közös Önkormányzati Hivatal (1)
 

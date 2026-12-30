@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6702,7 +6702,7 @@ Haszno Score: **55**/100
 
 Haszno Score: **67**/100
 
-- [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – Praha · **74** · 🆕
+- [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – Praha · **74**
 - [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **60**
 
 ## MKM Family Holding s.r.o. (2)

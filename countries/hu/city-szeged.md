@@ -191,9 +191,9 @@ Haszno Score: **78**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **84**
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **79**
 
 ## Pc Trade Systems Kft. (1)
 

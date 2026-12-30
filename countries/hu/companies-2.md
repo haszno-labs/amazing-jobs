@@ -6,6 +6,23 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nograd Varmegyei Szent Lazar Kórház (12)
+
+Haszno Score: **79**/100
+
+- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78**
+- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78**
+- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78**
+- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78**
+- [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Salgótarján · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78**
+- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78**
+- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78**
+- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78**
+- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81**
+- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81**
+
 ## Nordic Systems Kft. (1)
 
 Haszno Score: **76**/100
@@ -108,9 +125,9 @@ Haszno Score: **78**/100
 
 ## Oberbank (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **79**
+- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **74**
 
 ## Obi Hungary Retail Kft. (1)
 
@@ -479,10 +496,10 @@ Haszno Score: **75**/100
 
 ## Pappas Auto Magyarország Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **84**
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **84**
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **79**
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **79**
 
 ## Paramount (1)
 
@@ -1176,9 +1193,9 @@ Haszno Score: **76**/100
 
 ## Rába Automotive Holding Plc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Sárvár · **83**
+- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Sárvár · **78**
 
 ## Raba Nyrt. (1)
 
@@ -1267,11 +1284,11 @@ Haszno Score: **67**/100
 
 ## Randstad Hungary (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82** · 🆕
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Budapest · **80** · 🆕
-- [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **82**
+- [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **77**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **71**
 - [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **73**
@@ -1325,9 +1342,9 @@ Haszno Score: **78**/100
 
 ## Reckitt (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **69**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **64**
 
 ## Red Bull (1)
 
@@ -2417,6 +2434,12 @@ Haszno Score: **77**/100
 - [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/571960) – Kiralyegyhaza · **76**
 - [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **73**
 
+## Stefanini EMEA (1)
+
+Haszno Score: **73**/100
+
+- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73** · 🆕
+
 ## Stettin Hungaria Kft. (1)
 
 Haszno Score: **78**/100
@@ -2586,11 +2609,12 @@ Haszno Score: **89**/100
 
 - [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89**
 
-## Syngenta (1)
+## Syngenta (2)
 
-Haszno Score: **58**/100
+Haszno Score: **70**/100
 
-- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **58**
+- [Change &amp; Engagement Specialist](https://haszno.com/hu/allasok/kulso/787062) – Budapest · **78**
+- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **61**
 
 ## Syngenta Group (1)
 
@@ -4239,6 +4263,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Group Explosives Operations Manager](https://haszno.com/hu/allasok/kulso/750321) – Hungary · **70**
+
+## WIN SOURCE (1)
+
+Haszno Score: **76**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/787060) – Hungary · remote · **76**
 
 ## Wing Zrt. (1)
 

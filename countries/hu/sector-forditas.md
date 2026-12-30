@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 23 companies · Haszno Score 76/100
+42 open jobs · 23 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,9 +75,9 @@ Haszno Score: **52**/100
 
 ## KPMG Global Services Hungary (1)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – Budapest, Hungary · **91**
+- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – Budapest, Hungary · **89**
 
 ## Lifted (an Upwork Company) (1)
 

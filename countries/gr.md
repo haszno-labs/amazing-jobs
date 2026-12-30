@@ -1,14 +1,13 @@
 # Greece – Görögország
 
-24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **80** · 🆕
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
-- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Capture One – Athens, Attiki, Greece · **74** · 🆕
 
 ## 3Y Health (1)
 
@@ -38,7 +37,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74** · 🆕
+- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74**
 - [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **74**
 
 ## Deloitte (2)

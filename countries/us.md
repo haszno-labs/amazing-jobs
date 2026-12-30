@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 433 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (443)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (433)
 
 - [Specialist, Appeals &amp; Grievances Members - Remote](https://haszno.com/hu/allasok/kulso/784066) – Molina Healthcare – United States · **73** · 🆕
 - [Sr. Coder Abstractor - Inpatient ($4,500 sign on bonus!)](https://haszno.com/hu/allasok/kulso/784069) – Munson Healthcare – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [.NET Application Development Consultant](https://haszno.com/hu/allasok/kulso/784146) – Trility Consulting – United States · **70** · 🆕
 - [Project Services and Installations](https://haszno.com/hu/allasok/kulso/784147) – Prysmian Group – United States · **75** · 🆕
 - [Marketing Specialist, Corporate Brand](https://haszno.com/hu/allasok/kulso/784148) – Henry Schein – United States · **78** · 🆕
-- … 403 more, marked 🆕 in the company list (all parts)
+- … 393 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -796,7 +796,7 @@ Haszno Score: **75**/100
 - [Enterprise Operating Model Senior Manager](https://haszno.com/hu/allasok/kulso/783760) – United States · **77** · 🆕
 - [SAP Platform Security Associate Director](https://haszno.com/hu/allasok/kulso/782978) – United States · **77** · 🆕
 - [F&amp;A Senior Analyst](https://haszno.com/hu/allasok/kulso/782894) – United States · **77** · 🆕
-- [OT Cybersecurity Solution Engineer Senior Manager](https://haszno.com/hu/allasok/kulso/777970) – United States · **77** · 🆕
+- [OT Cybersecurity Solution Engineer Senior Manager](https://haszno.com/hu/allasok/kulso/777970) – United States · **77**
 - [Health PBM Operations Manager (Specialty Pharma, PBM)](https://haszno.com/hu/allasok/kulso/767346) – United States · **77**
 - [SAP Finance Specialist/Consultant - Industrial](https://haszno.com/hu/allasok/kulso/747733) – United States · **77**
 - [Clinical Supply Chain Planning &amp; AI Transformation Consultant](https://haszno.com/hu/allasok/kulso/738438) – United States · **77**
@@ -1916,7 +1916,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Customer Service Representative-Clinical (Remote- $15/hr)](https://haszno.com/hu/allasok/kulso/777963) – United States · **78** · 🆕
+- [Customer Service Representative-Clinical (Remote- $15/hr)](https://haszno.com/hu/allasok/kulso/777963) – United States · **78**
 
 ## American Sport Fish Hatchery Management Group LLC (1)
 
@@ -3082,9 +3082,9 @@ Haszno Score: **70**/100
 
 ## Aventiv Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/638106) – United States · **65**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/638106) – United States · **63**
 
 ## Avery Dennison (1)
 
@@ -8449,9 +8449,9 @@ Haszno Score: **74**/100
 
 ## Circles (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Principal Architect (CXOS)](https://haszno.com/hu/allasok/kulso/638098) – United States · **65**
+- [Principal Architect (CXOS)](https://haszno.com/hu/allasok/kulso/638098) – United States · **63**
 
 ## Cisco (4)
 
@@ -8995,9 +8995,9 @@ Haszno Score: **65**/100
 
 ## Codal (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Conversion Rate Optimization Strategist](https://haszno.com/hu/allasok/kulso/694247) – Chicago, IL · **72**
+- [Conversion Rate Optimization Strategist](https://haszno.com/hu/allasok/kulso/694247) – Chicago, IL · **67**
 - [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **67**
 
 ## Code for America (1)
@@ -9367,8 +9367,8 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Licensed Health Insurance Rep (Evergreen)](https://haszno.com/hu/allasok/kulso/784242) – United States · **77** · 🆕
-- [Automotive Marketing Sales Associate](https://haszno.com/hu/allasok/kulso/777974) – United States · **77** · 🆕
-- [Junior Cyber Investigator](https://haszno.com/hu/allasok/kulso/777973) – United States · **77** · 🆕
+- [Automotive Marketing Sales Associate](https://haszno.com/hu/allasok/kulso/777974) – United States · **77**
+- [Junior Cyber Investigator](https://haszno.com/hu/allasok/kulso/777973) – United States · **77**
 - [Senior Frontend Technical Lead - React &amp; Integrations](https://haszno.com/hu/allasok/kulso/538063) – United States · **70**
 - [.Net Solutions Architect](https://haszno.com/hu/allasok/kulso/538062) – United States · **70**
 - [Senior Product Owner](https://haszno.com/hu/allasok/kulso/538039) – United States · **70**
@@ -9378,7 +9378,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive - Midwest](https://haszno.com/hu/allasok/kulso/777977) – United States · **73** · 🆕
+- [Account Executive - Midwest](https://haszno.com/hu/allasok/kulso/777977) – United States · **73**
 - [Account Executive - West](https://haszno.com/hu/allasok/kulso/771762) – United States · **73**
 
 ## Concord Hospitality Enterprises (1)
@@ -11592,7 +11592,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Help Desk Analyst](https://haszno.com/hu/allasok/kulso/777971) – United States · **78** · 🆕
+- [Help Desk Analyst](https://haszno.com/hu/allasok/kulso/777971) – United States · **78**
 
 ## Diamond C Ranch (1)
 

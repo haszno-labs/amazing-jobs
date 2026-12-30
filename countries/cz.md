@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/784200) – Ergomed – Czechia · **80** · 🆕
 - [ZKUŠENÝ HR GENERALIST (m/ž) \| BUDOUCÍ HR BUSINESS PARTNER](https://haszno.com/hu/allasok/kulso/784336) – HOFMANN WIZARD s.r.o. – Ostrava, Okres Ostrava · **86** · 🆕
@@ -15,7 +15,6 @@
 - [Operátor/ka strojů](https://haszno.com/hu/allasok/kulso/784333) – HOFMANN WIZARD s.r.o. – Brno · **84** · 🆕
 - [AI &amp; IT Automation Specialist](https://haszno.com/hu/allasok/kulso/781785) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Growth and Marketing Lead](https://haszno.com/hu/allasok/kulso/781786) – Elmich Group s.r.o. – Praha · **80** · 🆕
-- [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -5166,11 +5165,11 @@ Haszno Score: **72**/100
 
 ## DataSentics a.s. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Senior IT Recruiter / Tech Headhunter, Enterprise AI](https://haszno.com/hu/allasok/kulso/545239) – Praha · **73**
-- [Sales Representative (Model as a Service)](https://haszno.com/hu/allasok/kulso/544386) – Praha · **77**
-- [Sales Representative (Sovereign Markets)](https://haszno.com/hu/allasok/kulso/544385) – Praha · **77**
+- [Sales Representative (Model as a Service)](https://haszno.com/hu/allasok/kulso/544386) – Praha · **73**
+- [Sales Representative (Sovereign Markets)](https://haszno.com/hu/allasok/kulso/544385) – Praha · **73**
 
 ## DATO-FOREST s.r.o. (1)
 

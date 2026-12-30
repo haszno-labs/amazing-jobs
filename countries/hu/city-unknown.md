@@ -959,7 +959,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Hungary · **70** · 🆕
+- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Hungary · **70**
 
 ## Greehill Europe Kft. (1)
 
@@ -2308,6 +2308,12 @@ Haszno Score: **73**/100
 
 - [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **73**
 
+## Stefanini EMEA (1)
+
+Haszno Score: **73**/100
+
+- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73** · 🆕
+
 ## Strada (2)
 
 Haszno Score: **78**/100
@@ -2355,9 +2361,9 @@ Haszno Score: **89**/100
 
 ## Syngenta (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **58**
+- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **61**
 
 ## Szebb Otthon Kft. (1)
 
@@ -2710,6 +2716,12 @@ Haszno Score: **67**/100
 Haszno Score: **70**/100
 
 - [Group Explosives Operations Manager](https://haszno.com/hu/allasok/kulso/750321) – Hungary · **70**
+
+## WIN SOURCE (1)
+
+Haszno Score: **76**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/787060) – Hungary · remote · **76**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (11)
 

@@ -1,15 +1,14 @@
 # Argentina – Argentína
 
-62 open jobs · 44 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+62 open jobs · 44 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
 
 ## Allata (1)
 
@@ -63,7 +62,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75**
 
 ## Consultec-TI (1)
 

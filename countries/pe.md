@@ -1,10 +1,10 @@
 # Peru
 
-82 open jobs · 22 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+82 open jobs · 22 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – MDY – Peru · **75** · 🆕
 - [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Partner Service SAC – Peru · **83** · 🆕
@@ -17,7 +17,6 @@
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Atento – Peru · **75** · 🆕
 - [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – GEA Internacional – Peru · **65** · 🆕
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – GEA Internacional – Peru · **75** · 🆕
-- [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – GEA Internacional – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -88,7 +87,7 @@ Haszno Score: **70**/100
 
 - [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **65** · 🆕
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – Peru · **65** · 🆕
-- [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **75** · 🆕
+- [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **75**
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **75** · 🆕
 - [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – Peru · **65** · 🆕
 - [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **75** · 🆕
@@ -189,9 +188,9 @@ Haszno Score: **70**/100
 
 ## SGS (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **72**
+- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **70**
 
 ## Sodexo Canada Ltd (1)
 

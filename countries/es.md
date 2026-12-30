@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-232 open jobs · 107 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+232 open jobs · 107 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
@@ -19,7 +19,6 @@
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
 - [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
-- [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Docplanner – Spain · remote · **76** · 🆕
 
 ## 1NCE (1)
 
@@ -198,7 +197,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Spain · remote · **76** · 🆕
+- [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Spain · remote · **76**
 - [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Spain · remote · **78**
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Spain · remote · **80**
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
@@ -491,10 +490,10 @@ Haszno Score: **75**/100
 
 ## Productive Playhouse (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **70**
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **72**
+- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **70**
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **70**
 
 ## PSI CRO (1)
@@ -557,9 +556,9 @@ Haszno Score: **68**/100
 
 ## SCI Serviclients (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **65**
+- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **63**
 
 ## SDG Group (1)
 
@@ -713,9 +712,9 @@ Haszno Score: **74**/100
 
 ## Twtspain (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **75**
+- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
 
 ## Utopia Co-Living (1)
 

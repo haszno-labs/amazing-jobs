@@ -65,7 +65,7 @@ Haszno Score: **75**/100
 
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77**
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
-- [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **72**
+- [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **70**
 
 ## Averna (1)
 
@@ -146,7 +146,7 @@ Haszno Score: **68**/100
 Haszno Score: **56**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **53**
-- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
+- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **51**
 - [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **63**
 
 ## Coherent Corp. (1)
@@ -339,9 +339,9 @@ Haszno Score: **67**/100
 
 ## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **70**
+- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **65**
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **73**
 
 ## 泰康养老保险股份有限公司 (1)

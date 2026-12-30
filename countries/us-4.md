@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 433 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -337,9 +337,9 @@ Haszno Score: **75**/100
 
 ## SHY Aviation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Operations Executive – North America](https://haszno.com/hu/allasok/kulso/638097) – United States · **65**
+- [Operations Executive – North America](https://haszno.com/hu/allasok/kulso/638097) – United States · **63**
 
 ## ShyftOff (1)
 

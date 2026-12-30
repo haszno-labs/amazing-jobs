@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 433 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,7 +76,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Chief Medical Officer](https://haszno.com/hu/allasok/kulso/777964) – United States · **70** · 🆕
+- [Chief Medical Officer](https://haszno.com/hu/allasok/kulso/777964) – United States · **70**
 
 ## Lennard Ag (2)
 
@@ -240,7 +240,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Hospital Call Center Scheduler](https://haszno.com/hu/allasok/kulso/777962) – United States · **70** · 🆕
+- [Hospital Call Center Scheduler](https://haszno.com/hu/allasok/kulso/777962) – United States · **70**
 
 ## Lifestyle Landscaping, Inc. (1)
 
@@ -2300,9 +2300,9 @@ Haszno Score: **70**/100
 
 ## Medicom (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Clinical Solutions Consultant](https://haszno.com/hu/allasok/kulso/638109) – United States · **65**
+- [Clinical Solutions Consultant](https://haszno.com/hu/allasok/kulso/638109) – United States · **63**
 
 ## MediStreams LLC (1)
 
@@ -4206,11 +4206,11 @@ Haszno Score: **73**/100
 
 ## Nationwide (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Claims Specialist III, Commercial Casualty (Construction Defect)](https://haszno.com/hu/allasok/kulso/680175) – United States · **70**
 - [Director, General Liability Pricing Analytics - REMOTE](https://haszno.com/hu/allasok/kulso/647905) – United States · **70**
-- [Sr. Analyst, Portfolio Management (Commercial Lines)](https://haszno.com/hu/allasok/kulso/638094) – United States · **70**
+- [Sr. Analyst, Portfolio Management (Commercial Lines)](https://haszno.com/hu/allasok/kulso/638094) – United States · **68**
 - [Internal Retirement Specialist](https://haszno.com/hu/allasok/kulso/569220) – United States · **68**
 
 ## Nationwide Property &amp; Appraisal Services (1)
@@ -6633,7 +6633,7 @@ Haszno Score: **71**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/784239) – United States · **73** · 🆕
 - [Senior Risk Specialist](https://haszno.com/hu/allasok/kulso/784082) – United States · **73** · 🆕
-- [Director, Strategic Competitive Intelligence and Price-To-Win](https://haszno.com/hu/allasok/kulso/777972) – United States · **73** · 🆕
+- [Director, Strategic Competitive Intelligence and Price-To-Win](https://haszno.com/hu/allasok/kulso/777972) – United States · **73**
 - [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **66**
 
 ## Parsons Nursery Inc. (1)

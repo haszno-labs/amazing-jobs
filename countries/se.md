@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-15,010 open jobs · 3,070 companies · Haszno Score 75/100 · 🆕 1,402 new in 24 h
+15,010 open jobs · 3,070 companies · Haszno Score 75/100 · 🆕 1,327 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,402)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,327)
 
 - [Fibertekniker till Eltel Networks!](https://haszno.com/hu/allasok/kulso/785933) – Academic Work Sweden AB – Stockholm · **84** · 🆕
 - [Mark och anläggare till norra Stockholm](https://haszno.com/hu/allasok/kulso/785932) – Helpman Entreprenad AB – Stockholm · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Svetsare till kund i Karlskrona](https://haszno.com/hu/allasok/kulso/785896) – Montico HR Partner AB – Olofström · **84** · 🆕
 - [Biträdande Säljchef till OKQ8 Malung, deltid, Vikariat 5 mån](https://haszno.com/hu/allasok/kulso/785895) – OK-Q8 AB – Malung-Sälen · **82** · 🆕
 - [Lagermedarbetare/Kundmottagare, Jönköping](https://haszno.com/hu/allasok/kulso/785894) – BEVEGO Byggplåt &amp; Ventilation Aktiebolag – Jönköping · **69** · 🆕
-- … 1,362 more, marked 🆕 in the company list (all parts)
+- … 1,287 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -248,7 +248,7 @@ Haszno Score: **80**/100
 
 - [Säljare till Vincents Husbil &amp; Husvagn i Varberg](https://haszno.com/hu/allasok/kulso/779873) – Varberg · **84** · 🆕
 - [Chaufför till ICAs E-handel](https://haszno.com/hu/allasok/kulso/778215) – Göteborg · **84** · 🆕
-- [Verksamhetschef inom Installation &amp; Entreprenad till kund i Västerås](https://haszno.com/hu/allasok/kulso/774481) – Västerås · **84** · 🆕
+- [Verksamhetschef inom Installation &amp; Entreprenad till kund i Västerås](https://haszno.com/hu/allasok/kulso/774481) – Västerås · **84**
 - [Head of Operations till SGA Conveyor system i Kinna](https://haszno.com/hu/allasok/kulso/758372) – Borås · **84**
 - [Customer Service Coordinator till MM Eson Pac i Veddige](https://haszno.com/hu/allasok/kulso/758278) – Varberg · **84**
 - [Supporttekniker till ACG Pulse i Borås](https://haszno.com/hu/allasok/kulso/608289) – Borås · **77**
@@ -625,7 +625,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Pizzabagare](https://haszno.com/hu/allasok/kulso/774471) – Avesta · **73** · 🆕
+- [Pizzabagare](https://haszno.com/hu/allasok/kulso/774471) – Avesta · **73**
 
 ## ACT Wellness (1)
 
@@ -1527,12 +1527,12 @@ Haszno Score: **85**/100
 - [Allakando läxhjälp Stockholm, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/775717) – Stockholm · **86** · 🆕
 - [Allakando läxhjälp Stockholm, privatlärare, Svenska](https://haszno.com/hu/allasok/kulso/775716) – Stockholm · **86** · 🆕
 - [Allakando läxhjälp Uppsala, privatlärare, Allmän läxhjälp](https://haszno.com/hu/allasok/kulso/775701) – Uppsala · **86** · 🆕
-- [Allakando läxhjälp Nacka, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774312) – Nacka · **86** · 🆕
-- [Allakando läxhjälp Saltsjö-Boo, privatlärare, Franska](https://haszno.com/hu/allasok/kulso/774310) – Nacka · **86** · 🆕
-- [Allakando läxhjälp Partille, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774308) – Partille · **86** · 🆕
-- [Allakando läxhjälp Hjärup, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774307) – Staffanstorp · **86** · 🆕
-- [Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Svenska](https://haszno.com/hu/allasok/kulso/774306) – Uppsala · **86** · 🆕
-- [Allakando läxhjälp Örkelljunga, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774305) – Örkelljunga · **86** · 🆕
+- [Allakando läxhjälp Nacka, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774312) – Nacka · **86**
+- [Allakando läxhjälp Saltsjö-Boo, privatlärare, Franska](https://haszno.com/hu/allasok/kulso/774310) – Nacka · **86**
+- [Allakando läxhjälp Partille, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774308) – Partille · **86**
+- [Allakando läxhjälp Hjärup, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774307) – Staffanstorp · **86**
+- [Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Svenska](https://haszno.com/hu/allasok/kulso/774306) – Uppsala · **86**
+- [Allakando läxhjälp Örkelljunga, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774305) – Örkelljunga · **86**
 - [Allakando läxhjälp Växjö, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/774292) – Växjö · **86** · 🆕
 - [Allakando läxhjälp Vendelsö, privatlärare 1 lektion/vecka, Matematik](https://haszno.com/hu/allasok/kulso/774291) – Stockholm · **86** · 🆕
 - [Allakando läxhjälp Ljungskile privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/774290) – Uddevalla · **86** · 🆕
@@ -1985,8 +1985,8 @@ Haszno Score: **60**/100
 
 Haszno Score: **70**/100
 
-- [Måltidsmedarbetare till Aneby kommun](https://haszno.com/hu/allasok/kulso/774486) – Aneby · **72** · 🆕
-- [Medarbetare inom kost och lokalvård till Askeryd](https://haszno.com/hu/allasok/kulso/774485) – Aneby · **72** · 🆕
+- [Måltidsmedarbetare till Aneby kommun](https://haszno.com/hu/allasok/kulso/774486) – Aneby · **72**
+- [Medarbetare inom kost och lokalvård till Askeryd](https://haszno.com/hu/allasok/kulso/774485) – Aneby · **72**
 - [Socialpedagog till Parkskolan](https://haszno.com/hu/allasok/kulso/632927) – Aneby · **65**
 
 ## Anettes hemtjänst på Gotland AB (1)
@@ -2006,7 +2006,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Socialt Ansvarig Samordnare (SAS)](https://haszno.com/hu/allasok/kulso/774477) – Ängelholm · **76** · 🆕
+- [Socialt Ansvarig Samordnare (SAS)](https://haszno.com/hu/allasok/kulso/774477) – Ängelholm · **76**
 - [Sommarvikarier till hemtjänst och särskilt boende](https://haszno.com/hu/allasok/kulso/701035) – Ängelholm · **71**
 - [Sommarvikarier till Funktionsstöd](https://haszno.com/hu/allasok/kulso/700757) – Ängelholm · **74**
 - [Sommarvikarier till korttidsboende och Trygghetsjouren](https://haszno.com/hu/allasok/kulso/700755) – Ängelholm · **74**
@@ -2168,7 +2168,7 @@ Haszno Score: **79**/100
 Haszno Score: **80**/100
 
 - [HR-administratör (visstidsanställning)](https://haszno.com/hu/allasok/kulso/775882) – Solna · **84** · 🆕
-- [Produktionsassistent (vikariat)](https://haszno.com/hu/allasok/kulso/774506) – Uppsala · **84** · 🆕
+- [Produktionsassistent (vikariat)](https://haszno.com/hu/allasok/kulso/774506) – Uppsala · **84**
 - [Farmaceut](https://haszno.com/hu/allasok/kulso/755634) – Skövde · **84**
 - [Farmaceut](https://haszno.com/hu/allasok/kulso/584047) – Linköping · **77**
 - [Farmaceut](https://haszno.com/hu/allasok/kulso/583921) – Solna · **77**
@@ -2598,9 +2598,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Extrajobb hemifrån som administrativ assistent](https://haszno.com/hu/allasok/kulso/774302) – Sweden · **74** · 🆕
-- [Extrajobb på lager i Linköping](https://haszno.com/hu/allasok/kulso/774299) – Linköping · **80** · 🆕
-- [Lagerarbetare som kan jobba extra i Malmö sökes](https://haszno.com/hu/allasok/kulso/774296) – Malmö · **82** · 🆕
+- [Extrajobb hemifrån som administrativ assistent](https://haszno.com/hu/allasok/kulso/774302) – Sweden · **74**
+- [Extrajobb på lager i Linköping](https://haszno.com/hu/allasok/kulso/774299) – Linköping · **80**
+- [Lagerarbetare som kan jobba extra i Malmö sökes](https://haszno.com/hu/allasok/kulso/774296) – Malmö · **82**
 - [Vi söker städare i Stockholm](https://haszno.com/hu/allasok/kulso/753952) – Stockholm · **80**
 - [Städare i Göteborg sökes](https://haszno.com/hu/allasok/kulso/753951) – Göteborg · **80**
 - [Extrajobb som städare i Västerås](https://haszno.com/hu/allasok/kulso/753950) – Västerås · **80**
@@ -5289,7 +5289,7 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Säljare/chaufför Online till Stora Coop Örnsköldsvik](https://haszno.com/hu/allasok/kulso/779856) – Örnsköldsvik · **74** · 🆕
-- [Säljchef för Färskvaror – Stora Coop Holmsund](https://haszno.com/hu/allasok/kulso/774482) – Umeå · **74** · 🆕
+- [Säljchef för Färskvaror – Stora Coop Holmsund](https://haszno.com/hu/allasok/kulso/774482) – Umeå · **74**
 - [Vi söker en säljare 25 h på vikariat till Malå. Vad](https://haszno.com/hu/allasok/kulso/619805) – Malå · **67**
 - [Vi söker en bagare/ konditor på vikariat till Stora Coop Örnsköldsvik. Vad](https://haszno.com/hu/allasok/kulso/541648) – Örnsköldsvik · **67**
 
@@ -5795,7 +5795,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Arbeta i vår hemtjänst – vardagar och var fjärde helg](https://haszno.com/hu/allasok/kulso/774505) – Umeå · **77** · 🆕
+- [Arbeta i vår hemtjänst – vardagar och var fjärde helg](https://haszno.com/hu/allasok/kulso/774505) – Umeå · **77**
 
 ## Din Bil Sverige AB (6)
 
@@ -5858,7 +5858,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Extrajobb som Mystery Shopper i HELA SVERIGE - Hantverkare](https://haszno.com/hu/allasok/kulso/774309) – Sweden · **69** · 🆕
+- [Extrajobb som Mystery Shopper i HELA SVERIGE - Hantverkare](https://haszno.com/hu/allasok/kulso/774309) – Sweden · **69**
 
 ## Djurvårdcentralen Ulricehamn AB (1)
 
@@ -6784,9 +6784,18 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [Coffee Shop Manager till 15-huset, Karlstad](https://haszno.com/hu/allasok/kulso/774502) – Karlstad · **76** · 🆕
+- [Coffee Shop Manager till 15-huset, Karlstad](https://haszno.com/hu/allasok/kulso/774502) – Karlstad · **76**
 - [BARISTA, 20 timmar/veckan, Backaplan Göteborg](https://haszno.com/hu/allasok/kulso/607580) – Göteborg · **69**
 - [BARISTA, 7 timmar/veckan, Mariestad](https://haszno.com/hu/allasok/kulso/584044) – Mariestad · **71**
 - [COFFEE SHOP MANAGER, 40h/vecka, Bålsta (vikariat)](https://haszno.com/hu/allasok/kulso/577624) – Håbo · **69**
 - [COFFEE SHOP MANAGER, 40h/vecka, Flemingsberg (vikariat)](https://haszno.com/hu/allasok/kulso/575630) – Huddinge · **69**
 - [Shift Leader, 30 timmar/veckan, Växjö C](https://haszno.com/hu/allasok/kulso/542238) – Växjö · **71**
+
+## Esri Sverige AB (4)
+
+Haszno Score: **73**/100
+
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608429) – Stockholm · **73**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608420) – Gävle · **73**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608412) – Falun · **73**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608408) – Malmö · **73**

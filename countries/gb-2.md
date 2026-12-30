@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,635 open jobs · 1,084 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,634 open jobs · 1,083 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

@@ -57,9 +57,9 @@ Haszno Score: **70**/100
 
 ## Chainguard (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **77**
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **75**
 
 ## Changi Airport Group (1)
 

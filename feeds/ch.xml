@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ch.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T09:11:27.213Z</updated>
+  <updated>2026-12-30T09:50:12.642Z</updated>
   <entry>
     <title>Software Engineer BSI CRM/CX (all genders) – adesso Schweiz AG</title>
     <id>https://haszno.com/hu/allasok/kulso/786533</id>
@@ -117,6 +117,14 @@
     <published>2026-12-28T04:47:04.000Z</published>
     <updated>2026-12-28T04:47:04.000Z</updated>
     <summary>Switzerland · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>.NET Software Engineer – Code Compass 🧭</title>
+    <id>https://haszno.com/hu/allasok/kulso/787077</id>
+    <link href="https://haszno.com/hu/allasok/kulso/787077"/>
+    <published>2026-12-28T00:00:00.000Z</published>
+    <updated>2026-12-28T00:00:00.000Z</updated>
+    <summary>Kreuzlingen, Thurgau, Switzerland · remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Insurance Operations &amp; Clinical Trials Specialist (temp.… – Roche</title>
@@ -397,13 +405,5 @@
     <published>2026-12-22T03:07:38.000Z</published>
     <updated>2026-12-29T04:55:18.595Z</updated>
     <summary>Elvetia · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1) – Nestlé</title>
-    <id>https://haszno.com/hu/allasok/kulso/608932</id>
-    <link href="https://haszno.com/hu/allasok/kulso/608932"/>
-    <published>2026-12-22T03:06:38.000Z</published>
-    <updated>2026-12-29T04:55:18.595Z</updated>
-    <summary>Elvetia · Haszno Score 74/100</summary>
   </entry>
 </feed>

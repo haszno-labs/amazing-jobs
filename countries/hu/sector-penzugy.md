@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-378 open jobs · 230 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+379 open jobs · 230 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/787066) – ADAMA Ltd. – Budapest · **88** · 🆕
 - [Kereskedelmi és számlázási ügyintéző](https://haszno.com/hu/allasok/kulso/781682) – Dape Trade Kft. – Nyíregyháza · **78** · 🆕
 - [Finance Manager - CFO Services Team](https://haszno.com/hu/allasok/kulso/780134) – Deloitte – Budapest · remote · **84** · 🆕
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/781614) – Dometic Zrt. – Jászberény · **78** · 🆕
@@ -39,11 +40,12 @@ Haszno Score: **75**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/358253) – Budapest · **75**
 
-## ADAMA Ltd. (1)
+## ADAMA Ltd. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **85**/100
 
-- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **79**
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/787066) – Budapest · **88** · 🆕
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **81**
 
 ## Adecco Kft. (1)
 
@@ -1186,9 +1188,9 @@ Haszno Score: **83**/100
 
 ## Reckitt (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **69**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **64**
 
 ## Rossmann HU (1)
 

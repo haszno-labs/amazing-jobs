@@ -1,12 +1,13 @@
 # Japan – Japán
 
-48 open jobs · 29 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+50 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Celebal Technologies – Tokyo, Japan · **77** · 🆕
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Comet Plasma Control Technologies – Yokohama, Kanagawa, Japan · **73** · 🆕
+- [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Celebal Technologies – Tokyo, Japan · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -53,11 +54,12 @@ Haszno Score: **76**/100
 
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
 
-## Celebal Technologies (1)
+## Celebal Technologies (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **77** · 🆕
+- [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76** · 🆕
+- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **80**
 
 ## Chaos (1)
 
@@ -77,6 +79,12 @@ Haszno Score: **81**/100
 
 - [Customer Solution Team (CST) Manager](https://haszno.com/hu/allasok/kulso/781547) – Roppongi, Tokyo, Japan · remote · **82**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **80**
+
+## Comet Plasma Control Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Yokohama, Kanagawa, Japan · **73** · 🆕
 
 ## Cresta (1)
 

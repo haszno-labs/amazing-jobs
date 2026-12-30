@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-250 open jobs · 35 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+251 open jobs · 36 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,6 +90,12 @@ Haszno Score: **73**/100
 
 - [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Switzerland · **73**
 - [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Switzerland · **73**
+
+## Code Compass 🧭 (1)
+
+Haszno Score: **76**/100
+
+- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/787077) – Kreuzlingen, Thurgau, Switzerland · remote · **76**
 
 ## CXC (1)
 

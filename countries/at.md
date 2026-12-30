@@ -79,10 +79,10 @@ Haszno Score: **73**/100
 
 ## COSMO CONSULT (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **70**
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **70**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **65**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **65**
 
 ## Dedalus (1)
 

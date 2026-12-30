@@ -728,9 +728,9 @@ Haszno Score: **75**/100
 
 ## Kia Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Garanciális ügyintéző (autóipar)](https://haszno.com/hu/allasok/kulso/650878) – Budapest · **73**
+- [Garanciális ügyintéző (autóipar)](https://haszno.com/hu/allasok/kulso/650878) – Budapest · **71**
 
 ## Kifli Hu Shop Kft. (1)
 
@@ -1120,9 +1120,9 @@ Haszno Score: **75**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **84**
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **79**
 
 ## PENNY (1)
 
@@ -1302,9 +1302,9 @@ Haszno Score: **70**/100
 
 ## Syngenta (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **58**
+- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **61**
 
 ## Syngenta Group (1)
 

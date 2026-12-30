@@ -385,9 +385,9 @@ Haszno Score: **83**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **84**
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **79**
 
 ## Pharma Print Kft. (1)
 

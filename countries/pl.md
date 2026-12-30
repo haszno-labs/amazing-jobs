@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-708 open jobs · 100 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+709 open jobs · 100 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 - [Majster specjalności instalacyjnej na powierzchni](https://haszno.com/hu/allasok/kulso/784941) – KGHM Polska Miedz – Polonia · **76** · 🆕
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – KGHM Polska Miedz – Polonia · **78** · 🆕
 - [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Ledgebrook – Poland · **75** · 🆕
@@ -337,10 +338,11 @@ Haszno Score: **80**/100
 
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/783797) – Poland · **80** · 🆕
 
-## Euroclear (3)
+## Euroclear (4)
 
 Haszno Score: **76**/100
 
+- [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 - [Lead Expert Software Engineer](https://haszno.com/hu/allasok/kulso/773655) – Cracow, Małopolskie, Poland · remote · **74**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Cracow, Małopolskie, Poland · remote · **78**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Cracow, Małopolskie, Poland · remote · **76**

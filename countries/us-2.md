@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 443 new in 24 h
+10,018 open jobs · 7,194 companies · Haszno Score 72/100 · 🆕 433 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2524,7 +2524,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Project Engineer](https://haszno.com/hu/allasok/kulso/777980) – United States · **70** · 🆕
+- [Project Engineer](https://haszno.com/hu/allasok/kulso/777980) – United States · **70**
 
 ## Five S Farms and Construction, Inc. (1)
 

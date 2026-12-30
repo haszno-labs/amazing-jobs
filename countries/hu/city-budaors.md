@@ -146,9 +146,9 @@ Haszno Score: **81**/100
 
 ## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **80**
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 

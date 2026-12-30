@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-308 open jobs · 192 companies · Haszno Score 71/100 · 🆕 39 new in 24 h
+308 open jobs · 192 companies · Haszno Score 71/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/784085) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/784092) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
@@ -44,7 +44,6 @@
 - [DATA ANALYST](https://haszno.com/hu/allasok/kulso/777946) – VEC – Brazil · **60** · 🆕
 - [Engenheiro(a) de Software Full Stack Sênior \[Seleção Contínua\]](https://haszno.com/hu/allasok/kulso/777947) – Asaas – Brazil · **73** · 🆕
 - [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – FCamara – Brazil · **80** · 🆕
-- [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – FCamara – Brazil · **80** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -122,8 +121,8 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **72**
-- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **72**
-- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **72**
+- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **70**
+- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **70**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **72**
 - [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **70**
 - [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **70**
@@ -528,16 +527,16 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – Brazil · **80** · 🆕
+- [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – Brazil · **80**
 - [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – Brazil · **80** · 🆕
 - [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – Brazil · **75**
 - [Desenvolvedor Fullstack - Júnior](https://haszno.com/hu/allasok/kulso/643368) – Brazil · **75**
 
 ## Flex (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **74**
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **72**
 
 ## Fortive (3)
 

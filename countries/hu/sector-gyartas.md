@@ -50,10 +50,10 @@ Haszno Score: **77**/100
 
 ## Aero Space Power Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Kisvarda · **78** · 🆕
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **73**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **71**
 
 ## Agroradoc Kft. (1)
 

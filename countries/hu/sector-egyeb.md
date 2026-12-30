@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-201 open jobs · 118 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+202 open jobs · 119 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -602,9 +602,9 @@ Haszno Score: **73**/100
 
 ## Oberbank (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **79**
+- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **74**
 
 ## Pannonjob Kft. (2)
 
@@ -647,10 +647,10 @@ Haszno Score: **67**/100
 
 ## Randstad Hungary (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82** · 🆕
-- [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **82**
+- [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **77**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 
 ## Rheinmetall (1)
@@ -720,6 +720,12 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Hospital Specialist - Endocrinology and Metabolic Health - Hungary](https://haszno.com/hu/allasok/kulso/740927) – Budapest · remote · **75**
+
+## Syngenta (1)
+
+Haszno Score: **78**/100
+
+- [Change &amp; Engagement Specialist](https://haszno.com/hu/allasok/kulso/787062) – Budapest · **78**
 
 ## T a M trans spedition, s.r.o. (1)
 

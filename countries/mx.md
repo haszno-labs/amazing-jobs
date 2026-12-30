@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-147 open jobs · 95 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+148 open jobs · 96 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Paylocity – Guadalajara, Jalisco, Mexico · **75** · 🆕
 - [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Improvado – Mexico · **73** · 🆕
 - [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Run away the Escapes – Mexico · **75** · 🆕
 - [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Run away the Escapes – Mexico · **75** · 🆕
@@ -21,8 +22,6 @@
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Concentrix – Mexico · **77** · 🆕
 - [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – CommIT – Mexico · **77** · 🆕
 - [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mission Inbox – Mexico · **73** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – CommandLink – Mexico · remote · **76** · 🆕
-- [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Smile Train – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -130,7 +129,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **76** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **76**
 
 ## CommIT (1)
 
@@ -426,6 +425,12 @@ Haszno Score: **73**/100
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **75**
 - [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **71**
 
+## Paylocity (1)
+
+Haszno Score: **75**/100
+
+- [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Guadalajara, Jalisco, Mexico · **75** · 🆕
+
 ## Peek (1)
 
 Haszno Score: **68**/100
@@ -498,7 +503,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **73** · 🆕
+- [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **73**
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73**
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73**
 

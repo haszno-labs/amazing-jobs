@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-441 open jobs · 255 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+442 open jobs · 256 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,9 +44,9 @@ Haszno Score: **78**/100
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **82**
+- [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **84**
 
 ## Adok Kft. (1)
 
@@ -1165,9 +1165,9 @@ Haszno Score: **88**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **84**
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **79**
 
 ## Parizsi Kft. (1)
 
@@ -1694,6 +1694,12 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **73**
+
+## WIN SOURCE (1)
+
+Haszno Score: **76**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/787060) – Hungary · remote · **76**
 
 ## Wk Hu Kft. (1)
 

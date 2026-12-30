@@ -234,19 +234,19 @@ Haszno Score: **68**/100
 
 ## Filigran (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78**
-- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
+- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **76**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **75**
 
 ## Fusion Consulting (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **72**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **70**
 
 ## Galadrim (1)
 

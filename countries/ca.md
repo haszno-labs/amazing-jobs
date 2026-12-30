@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-385 open jobs · 231 companies · Haszno Score 71/100 · 🆕 19 new in 24 h
+385 open jobs · 231 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
 - [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – AI Talent Hire – Canada · **73** · 🆕
@@ -23,8 +23,6 @@
 - [Remote Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/782979) – Brafton – Canada · **77** · 🆕
 - [Director of Enterprise Data](https://haszno.com/hu/allasok/kulso/783049) – insightsoftware – Canada · **70** · 🆕
 - [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
-- [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
-- [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Fortinet – Canada · **75** · 🆕
 
 ## 3Y Health (2)
 
@@ -552,7 +550,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Canada · **75** · 🆕
+- [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Canada · **75**
 
 ## Fortive (1)
 
@@ -686,7 +684,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+- [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78**
 
 ## Hopper (1)
 
@@ -834,9 +832,9 @@ Haszno Score: **80**/100
 
 ## Language Trainers (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **68**
+- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **66**
 
 ## Leidos (1)
 
@@ -1261,11 +1259,11 @@ Haszno Score: **65**/100
 
 ## StackAdapt (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – Canada · remote · **78**
-- [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **71**
-- [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **73**
+- [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **69**
+- [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **71**
 - [Quality Engineer](https://haszno.com/hu/allasok/kulso/533459) – Canada · remote · **71**
 
 ## Stantec (2)
@@ -1528,9 +1526,9 @@ Haszno Score: **74**/100
 
 ## Yaqeen Institute (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **65**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **63**
 
 ## Yelp, Inc (1)
 
