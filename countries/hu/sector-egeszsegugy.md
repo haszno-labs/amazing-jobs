@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+176 open jobs · 107 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -302,14 +302,6 @@ Haszno Score: **72**/100
 
 - [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **72**
 
-## Integrity Maganklinika Kft. (3)
-
-Haszno Score: **71**/100
-
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **71**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **71**
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **71**
-
 ## intellect (1)
 
 Haszno Score: **78**/100
@@ -405,9 +397,9 @@ Haszno Score: **78**/100
 - [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **78**
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **78**
 
-## Medicare Zrt. (14)
+## Medicare Zrt. (12)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
 - [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Paks · **84** · 🆕
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **83**
@@ -421,8 +413,6 @@ Haszno Score: **83**/100
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
 - [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Gödöllő · **83**
 - [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Paks · **69**
-- [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Paks · **69**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -460,12 +450,6 @@ Haszno Score: **76**/100
 
 - [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatad · **76**
 - [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatad · **76**
-
-## Naturland Magyarország Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Kereskedelmi képviselő - Patikalátogató (Gyógyszer divízió)](https://haszno.com/hu/allasok/kulso/546237) – Hungary · **60**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 

@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-368 open jobs · 240 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+360 open jobs · 232 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,13 +13,13 @@
 - [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Bpw Hungaria Kft. – Szombathely · **78** · 🆕
 - [Fogyóeszköz beszerző](https://haszno.com/hu/allasok/kulso/794435) – Samsung Sdi Magyarország Zrt. – Göd · **83** · 🆕
 - [Homlokvillás Targoncavezető – Gyál – két műszak](https://haszno.com/hu/allasok/kulso/794436) – Hopi Hungaria Kft. – Gyál · **78** · 🆕
+- [Raktári munkatárs hulladékkezelés területen - Ecser (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/794487) – Lidl – Ecser · **84** · 🆕
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/792477) – Vajda Papír Kft. – Dunaföldvár · **88** · 🆕
 - [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/792473) – Worknow Kft. – Budapest · **86** · 🆕
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/792467) – Tisza Forte Bt. – Algyő · **83** · 🆕
 - [Eladó - raktáros - Karcag](https://haszno.com/hu/allasok/kulso/790528) – JYSK – Hajdúszoboszló · **82** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/787143) – Mjus World Resort &amp; Thermal Park – Körmend · **77** · 🆕
 - [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nilfisk – Nagykanizsa District · **78** · 🆕
-- [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Omterra – Budapest · **82** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -77,9 +77,9 @@ Haszno Score: **71**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **75**
 
 ## Arrow Electronics (1)
 
@@ -199,12 +199,11 @@ Haszno Score: **85**/100
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **92**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 
-## Bosch Group (2)
+## Bosch Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/603513) – Budapest, , Hungary · **64**
-- [Vám- és logisztikai specialista \| Customs and logistics specialist](https://haszno.com/hu/allasok/kulso/546197) – Hungary · **65**
 
 ## Bpw Hungaria Kft. (1)
 
@@ -389,12 +388,6 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Ételszállító sofőr](https://haszno.com/hu/allasok/kulso/771837) – Ócsa · **86**
-
-## Ecopro Bm Hungary Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Logisztikai specialista](https://haszno.com/hu/allasok/kulso/442329) – Debrecen · **68**
 
 ## Emerson Automation Fcp Kft. (1)
 
@@ -590,9 +583,9 @@ Haszno Score: **76**/100
 
 ## Harman (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Category Manager - Direct Material Procurement](https://haszno.com/hu/allasok/kulso/551270) – Hungary · **56**
+- [Category Manager - Direct Material Procurement](https://haszno.com/hu/allasok/kulso/551270) – Hungary · **51**
 
 ## Havi Logistics Kft. (2)
 
@@ -684,12 +677,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Kiskunfélegyháza · **78**
-
-## IdomSoft Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **68**
 
 ## Ifk Ampron Kft. (1)
 
@@ -814,10 +801,11 @@ Haszno Score: **78**/100
 
 - [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Nyíregyháza · **78**
 
-## Lidl (4)
+## Lidl (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Raktári munkatárs hulladékkezelés területen - Ecser (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/794487) – Ecser · **84** · 🆕
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **77**
 - [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **75**
 - [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **77**
@@ -953,11 +941,10 @@ Haszno Score: **88**/100
 - [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **88**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88**
 
-## Menton Jobs Kft. (2)
+## Menton Jobs Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **76**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **78**
 
 ## Metrans Szeged Kft. (1)
@@ -1046,12 +1033,6 @@ Haszno Score: **78**/100
 
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Visonta · **78**
 
-## Ni Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/546190) – Debrecen · **68**
-
 ## Nilfisk (1)
 
 Haszno Score: **78**/100
@@ -1104,7 +1085,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Budapest · **82** · 🆕
+- [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Budapest · **82**
 - [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **79**
 
 ## Orbico Hungary Kft. (1)
@@ -1210,12 +1191,6 @@ Haszno Score: **76**/100
 
 - [Sofőr betonszállító mixer autóra](https://haszno.com/hu/allasok/kulso/650736) – Mariapocs · **76**
 
-## Rheinmetall (1)
-
-Haszno Score: **62**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **62**
-
 ## Rohlik Group (6)
 
 Haszno Score: **87**/100
@@ -1232,12 +1207,6 @@ Haszno Score: **87**/100
 Haszno Score: **73**/100
 
 - [Raktáros / Áruösszekészítő / Komissiózó](https://haszno.com/hu/allasok/kulso/619755) – Budapest · **73**
-
-## Rosenberger Magyarország Kft. (1)
-
-Haszno Score: **74**/100
-
-- [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Jaszarokszallas · **74**
 
 ## Rossmann HU (1)
 
@@ -1347,19 +1316,13 @@ Haszno Score: **80**/100
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **78**
 - [Futár](https://haszno.com/hu/allasok/kulso/640317) – Budapest · **81**
 
-## Stx Horseboxes Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **68**
-
 ## Sulco Magyarország Kft. (1)
 
 Haszno Score: **78**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/781721) – Pápa · **78**
 
-## Szerencsejatek Zrt. (1)
+## Szerencsejáték Zrt. (1)
 
 Haszno Score: **76**/100
 
@@ -1367,9 +1330,9 @@ Haszno Score: **76**/100
 
 ## TAKKT Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **76**
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1437,11 +1400,12 @@ Haszno Score: **69**/100
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **62**
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Dunaharaszti · **70**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
-- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **69**
+- [Raktáros – Készlet és anyagnyilvántartó állás (XI. ker.)](https://haszno.com/hu/allasok/kulso/794494) – Budapest · **75**
+- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **72**
 
 ## Unix Auto Kft. (1)
 
@@ -1465,10 +1429,10 @@ Haszno Score: **86**/100
 
 ## Valeo (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **80**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80**
 
 ## Varda Garden Kereskedelmi és Szolgáltató Kft. (1)
@@ -1495,12 +1459,6 @@ Haszno Score: **92**/100
 Haszno Score: **73**/100
 
 - [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Hódmezővásárhely · **73**
-
-## Villtek Zrt. (1)
-
-Haszno Score: **57**/100
-
-- [Anyagbeszerző](https://haszno.com/hu/allasok/kulso/324309) – Hungary · **57**
 
 ## Vitra Factory Kft. (1)
 
@@ -1576,12 +1534,6 @@ Haszno Score: **86**/100
 Haszno Score: **73**/100
 
 - [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – Törökbálint · **73**
-
-## Zf Chassis Modules Hungary Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **71**
 
 ## Zold Mix Trade Kft. (1)
 

@@ -1,6 +1,6 @@
 # Romania – Románia
 
-2,025 open jobs · 554 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+2,024 open jobs · 554 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3929,13 +3929,12 @@ Haszno Score: **71**/100
 
 - [Vânzător Galați, Henri Coandă (f/m)](https://haszno.com/hu/allasok/kulso/612739) – Galați (Galați) · **71**
 
-## Sediul Regional Fundeni (4)
+## Sediul Regional Fundeni (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Vânzător București, Râmnicu Vâlcea (f/m)](https://haszno.com/hu/allasok/kulso/612837) – București · **74**
 - [Vânzător București, Ziduri Moși (f/m)](https://haszno.com/hu/allasok/kulso/612440) – București · **74**
-- [Vânzător București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544536) – București · **64**
 - [Personal de Serviciu București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544535) – București · **74**
 
 ## Sediul Regional Iernut (1)

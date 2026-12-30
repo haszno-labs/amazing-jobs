@@ -1,8 +1,12 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-80 open jobs · 49 companies · Haszno Score 74/100
+81 open jobs · 49 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Konzultant/ka predaja O2 (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/794600) – O2 Slovakia, s.r.o. – Banskobystrický kraj · **74** · 🆕
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -159,10 +163,11 @@ Haszno Score: **72**/100
 
 - [Technik TELCO zariadení (medior) - BB - (M/Ž)](https://haszno.com/hu/allasok/kulso/609217) – Banskobystrický kraj · **72**
 
-## O2 Slovakia, s.r.o. (1)
+## O2 Slovakia, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Konzultant/ka predaja O2 (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/794600) – Banskobystrický kraj · **74** · 🆕
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
 
 ## Oliver Juraj Fekiač (1)

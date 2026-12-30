@@ -21,9 +21,9 @@ Haszno Score: **77**/100
 
 ## Aghanim (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **76**
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **71**
 
 ## Agilent Technologies (1)
 
@@ -210,9 +210,9 @@ Haszno Score: **71**/100
 
 ## Welo Global (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **81**
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **73**
 
 ## Whistle (1)

@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-333 open jobs · 242 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+328 open jobs · 239 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1248,12 +1248,6 @@ Haszno Score: **88**/100
 
 - [HR Gyakornok](https://haszno.com/hu/allasok/kulso/577409) – Budapest HQ · **88**
 
-## Roland Berger (1)
-
-Haszno Score: **59**/100
-
-- [Team/Personal Assistant](https://haszno.com/hu/allasok/kulso/540865) – Hungary · **59**
-
 ## Rossmann Magyarország Kft. (1)
 
 Haszno Score: **75**/100
@@ -1304,9 +1298,9 @@ Haszno Score: **73**/100
 
 ## Sps Germany GmbH Magyarországi Fióktelepe (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Rabahidveg · **80**
+- [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Rabahidveg · **78**
 - [Német nyelvű ügyintéző](https://haszno.com/hu/allasok/kulso/392437) – Rabahidveg · **80**
 
 ## Street Kitchen Kft. (1)
@@ -1345,7 +1339,7 @@ Haszno Score: **68**/100
 
 - [Fogászati asszisztens](https://haszno.com/hu/allasok/kulso/650746) – Hungary · **68**
 
-## Szerencsejatek Zrt. (2)
+## Szerencsejáték Zrt. (2)
 
 Haszno Score: **83**/100
 
@@ -1394,12 +1388,6 @@ Haszno Score: **69**/100
 
 - [Czech or Slovak Speaking People Admin Associate](https://haszno.com/hu/allasok/kulso/576615) – Budapest · **69**
 
-## Tessero (1)
-
-Haszno Score: **58**/100
-
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/540864) – Hungary · **58**
-
 ## Tether Operations Limited (1)
 
 Haszno Score: **82**/100
@@ -1424,14 +1412,12 @@ Haszno Score: **73**/100
 
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **73**
 
-## Trenkwalder (4)
+## Trenkwalder (2)
 
 Haszno Score: **66**/100
 
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **70**
 - [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **62**
-- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **65**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **65**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
@@ -1530,12 +1516,6 @@ Haszno Score: **88**/100
 Haszno Score: **77**/100
 
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**
-
-## Work Vox B V (1)
-
-Haszno Score: **63**/100
-
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **63**
 
 ## Worknow Kft. (1)
 

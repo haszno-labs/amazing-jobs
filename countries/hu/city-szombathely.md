@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-31 open jobs · 22 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+29 open jobs · 21 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,12 +92,6 @@ Haszno Score: **88**/100
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90** · 🆕
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 
-## Rapko Door Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **71**
-
 ## Schaeffler (3)
 
 Haszno Score: **80**/100
@@ -106,11 +100,10 @@ Haszno Score: **80**/100
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **82**
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**
 
-## Schaeffler Savaria Kft. (2)
+## Schaeffler Savaria Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **71**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **76**
 
 ## Sopronkohidai Kft. (1)

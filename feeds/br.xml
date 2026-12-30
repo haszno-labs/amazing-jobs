@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T17:58:46.857Z</updated>
+  <updated>2026-12-30T19:11:36.031Z</updated>
   <entry>
     <title>Senior Data Scientist – Nagro Crédito Agro</title>
     <id>https://haszno.com/hu/allasok/kulso/793575</id>
@@ -85,6 +85,14 @@
     <published>2026-12-30T13:10:35.000Z</published>
     <updated>2026-12-30T13:10:35.000Z</updated>
     <summary>Brazil · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Data Engineer (TypeScript) - Real Estate - Brazil – Truelogic</title>
+    <id>https://haszno.com/hu/allasok/kulso/795537</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795537"/>
+    <published>2026-12-30T12:25:26.000Z</published>
+    <updated>2026-12-30T12:25:26.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>DevSecOps Pleno – MadeinWeb</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T12:32:33.000Z</published>
     <updated>2026-12-29T20:11:26.903Z</updated>
     <summary>Brazil · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Aprendiz Paulista - Desenvolvimento de Sistemas – Viceri SEIDOR</title>
-    <id>https://haszno.com/hu/allasok/kulso/777816</id>
-    <link href="https://haszno.com/hu/allasok/kulso/777816"/>
-    <published>2026-12-29T12:17:07.000Z</published>
-    <updated>2026-12-29T12:17:07.000Z</updated>
-    <summary>Brazil · Haszno Score 70/100</summary>
   </entry>
 </feed>

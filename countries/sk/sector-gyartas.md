@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-477 open jobs · 277 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+478 open jobs · 278 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [OCTA group hľadá hlavného pekára / hlavnú pekárku](https://haszno.com/hu/allasok/kulso/794598) – OCTA group s. r. o. – Hlavná 73, Košice · **74** · 🆕
 - [Operátor/ka výroby plastových obalov v Hornom Hričove s nástupom od januára 2027](https://haszno.com/hu/allasok/kulso/791205) – PROPLUSCO spol. s r. o. – Horný Hričov · **78** · 🆕
 - [Získaj odmenu od 1746 eur ako Operátor/Operátorka prebaľovania a manipulácie s dielmi – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/787267) – Formel D Slovakia s.r.o. – Bratislava · **84** · 🆕
 - [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
@@ -1163,6 +1164,12 @@ Haszno Score: **57**/100
 Haszno Score: **60**/100
 
 - [Product Owner operátora Radosť](https://haszno.com/hu/allasok/kulso/594920) – Bratislavský kraj · **60**
+
+## OCTA group s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [OCTA group hľadá hlavného pekára / hlavnú pekárku](https://haszno.com/hu/allasok/kulso/794598) – Hlavná 73, Košice · **74** · 🆕
 
 ## OKE Plastic SK, s.r.o. (1)
 

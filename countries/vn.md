@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-20 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+20 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,9 +11,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **76**
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **71**
 
 ## Arc'teryx (1)
 

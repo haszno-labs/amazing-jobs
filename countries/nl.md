@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-175 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+173 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -180,10 +180,10 @@ Haszno Score: **65**/100
 
 ## GitLab (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81**
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **81**
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **76**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **73**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **74**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
@@ -206,10 +206,10 @@ Haszno Score: **58**/100
 
 ## Horizon3.ai (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **80**
-- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **80**
+- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **75**
 
 ## Igepa Nederland B.V. (1)
 
@@ -262,7 +262,7 @@ Haszno Score: **74**/100
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Eindhoven, North Brabant, Netherlands · **74**
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Utrecht, Netherlands · **74**
 
-## Joxfy s. r. o. (14)
+## Joxfy s. r. o. (12)
 
 Haszno Score: **68**/100
 
@@ -272,8 +272,6 @@ Haszno Score: **68**/100
 - [Práca v sklade DPD! Zarob až 3 183€ mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Práca aj počas decembra.](https://haszno.com/hu/allasok/kulso/582394) – Holandsko · **73**
 - [Je čas zarobiť viac! Práca v sklade so sladkosťami, drogériou, potravinami a nápojmi. Pracuj na 3 zmeny a zarábaj bomby. Mzda až do 3550€ mesačne!](https://haszno.com/hu/allasok/kulso/582390) – Holandsko · **73**
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/574699) – Netherlands · **65**
-- [Top ponuka! Sklady s oblečením módnych značiek ZARA, BERSHKA, PULL&amp;BEAR a STRADIVARIUS – zarob až 3 183 € mesačne! Teplý sklad, vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549571) – Holandsko · **64**
-- [Práca v sklade DPD! Zarob až 3 183 € mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549570) – Holandsko · **64**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/549152) – Netherlands · **68**
 - [Jednoduchá výroba a balenie croissantov, škoricových roliek a iného pečiva. Zárobok až 2895€ + nadčasy. Pre páry a aj bez praxe! Stačí ti základná AJ.](https://haszno.com/hu/allasok/kulso/548754) – Netherlands · **61**
 - [Práca v sklade DPD! Zarob až 3 183€ mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Práca aj počas decembra.](https://haszno.com/hu/allasok/kulso/548188) – Holandsko · **73**

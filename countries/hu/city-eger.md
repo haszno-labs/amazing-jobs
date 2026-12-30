@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 77/100
+17 open jobs · 12 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,6 @@ Haszno Score: **77**/100
 
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **81**
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **73**
-
-## Pandora Ekszer Magyarország Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **64**
 
 ## Rossmann HU (1)
 

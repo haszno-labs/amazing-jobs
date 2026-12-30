@@ -1,13 +1,14 @@
 # Bulgaria – Bulgária
 
-1,165 open jobs · 420 companies · Haszno Score 60/100 · 🆕 17 new in 24 h
+1,166 open jobs · 420 companies · Haszno Score 60/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Mindrift – Bulgaria · **77** · 🆕
 - [Ads Quality Rater - Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/790064) – Welo Global – Bulgaria · remote · **63** · 🆕
+- [Supervisor - Sofia - Sports Direct](https://haszno.com/hu/allasok/kulso/794495) – SportsDirect.com Bulgaria EOOD – София · **62** · 🆕
 - [КАСИЕРИ / БОТЕВГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/792624) – ДЖАМБО ЕС.Б ЕООД – София · **56** · 🆕
 - [ПРОДАВАЧ-КОНСУЛТАНТИ / БОТЕВГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/792623) – ДЖАМБО ЕС.Б ЕООД – София · **56** · 🆕
 - [ИНСПЕКТОР ЗАДКАСОВ КОНТРОЛ / СТАРА ЗАГОРА](https://haszno.com/hu/allasok/kulso/792622) – ДЖАМБО ЕС.Б ЕООД – Стара Загора · **56** · 🆕
@@ -18,7 +19,7 @@
 - [Шофьори категория С](https://haszno.com/hu/allasok/kulso/791177) – Фриго Транс 2019 ЕООД – София · **64** · 🆕
 - [Касиер-счетоводител и административно обслужване](https://haszno.com/hu/allasok/kulso/791176) – ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" – София · **64** · 🆕
 - [Консултант обслужване на клиенти с немски език](https://haszno.com/hu/allasok/kulso/789205) – Региоком Европейско Дружество клон България – София · **64** · 🆕
-- [Продавач‑консултант - Sports Direct - Sofia](https://haszno.com/hu/allasok/kulso/789204) – SportsDirect.com Bulgaria EOOD – София · **59** · 🆕
+- [Продавач‑консултант - Sports Direct - Sofia](https://haszno.com/hu/allasok/kulso/789204) – SportsDirect.com Bulgaria EOOD – София · **62** · 🆕
 - [Персонал за ресторант](https://haszno.com/hu/allasok/kulso/789203) – ЧИЧОВЦИ ООД – София · **59** · 🆕
 - [Работник, кухня](https://haszno.com/hu/allasok/kulso/787234) – МАРЦИГАНИЦА ЕКО ТУР ЕООД – Добростан · **59** · 🆕
 - [Главен вътрешен одитор](https://haszno.com/hu/allasok/kulso/787233) – ОБЩИНА РАЗГРАД – Разград · **59** · 🆕
@@ -206,11 +207,11 @@ Haszno Score: **77**/100
 
 ## GoDaddy (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – Bulgaria · remote · **78**
 - [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – Bulgaria · remote · **82**
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78**
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **73**
 
 ## HMG LINKS Ltd (7)
 
@@ -372,11 +373,12 @@ Haszno Score: **72**/100
 
 - [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **72**
 
-## SportsDirect.com Bulgaria EOOD (1)
+## SportsDirect.com Bulgaria EOOD (2)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Продавач‑консултант - Sports Direct - Sofia](https://haszno.com/hu/allasok/kulso/789204) – София · **59** · 🆕
+- [Supervisor - Sofia - Sports Direct](https://haszno.com/hu/allasok/kulso/794495) – София · **62** · 🆕
+- [Продавач‑консултант - Sports Direct - Sofia](https://haszno.com/hu/allasok/kulso/789204) – София · **62** · 🆕
 
 ## SupportYourApp (1)
 

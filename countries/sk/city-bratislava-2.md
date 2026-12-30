@@ -1,22 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,609 open jobs · 1,002 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+2,607 open jobs · 1,000 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–Y](city-bratislava.md) · **Z**
-
-## Žabiatko detské plávanie (1)
-
-Haszno Score: **62**/100
-
-- [Recepčná/ný v detskom centre plávania](https://haszno.com/hu/allasok/kulso/588266) – Nobelova, Bratislava · **62**
-
-## Základná škola s materskou školou, Dubová 1, Bratislava (1)
-
-Haszno Score: **59**/100
-
-- [Vychovávateľ](https://haszno.com/hu/allasok/kulso/594923) – Bratislava · **59**
+[#–Z](city-bratislava.md) · **Z**
 
 ## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (2)
 

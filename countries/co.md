@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-109 open jobs · 54 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+109 open jobs · 54 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – teleperformance.com – Colombia · **75** · 🆕
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
@@ -13,7 +13,6 @@
 - [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Indra – Colombia · **73** · 🆕
 - [Freelance Graphic Designer (Email Specialist)](https://haszno.com/hu/allasok/kulso/783848) – Structured Agency – Colombia · **73** · 🆕
 - [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Okendo – Colombia · **73** · 🆕
-- [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -63,7 +62,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Colombia · **77** · 🆕
+- [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Colombia · **77**
 
 ## Dower People (1)
 
@@ -189,9 +188,9 @@ Haszno Score: **68**/100
 
 ## Mercado Libre (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **64**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **62**
 
 ## Mercy Corps (1)
 

@@ -6,6 +6,43 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## VITA - SERVIS, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/585409) – Dolný Štál · **74**
+
+## Vita-zel &amp; company s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Administratívny/a pracovník/čka- Fakturant/ka 12h 1000€ netto](https://haszno.com/hu/allasok/kulso/608811) – Senec · **78**
+- [Administratívny/a pracovník/čka oddelenia kvality 1000€ netto 12h](https://haszno.com/hu/allasok/kulso/574614) – Senec · **75**
+
+## Vitachem Natural Solutions s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/772503) – Černyševského, Petržalka · **69**
+
+## Vitalo Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Operátor/Operátorka výroby - Horný Hričov](https://haszno.com/hu/allasok/kulso/609055) – Horný Hričov · **79**
+
+## VitaPlanet, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **70**
+
+## VitaZone s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Lekár/lekárka do neurologickej ambulancie](https://haszno.com/hu/allasok/kulso/587816) – Stupava · **64**
+
 ## Vítkovické železniční opravny a.s (1)
 
 Haszno Score: **67**/100

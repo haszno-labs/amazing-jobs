@@ -1,10 +1,10 @@
 # Belgium
 
-254 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+253 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – iTutorOnline – Belgium · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – iTutorOnline – Belgium · **77** · 🆕
 - [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Syensqo – Belgia · **80** · 🆕
-- [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – ARHS – Belgium · **70** · 🆕
 
 ## AB InBev (13)
 
@@ -51,7 +50,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – Belgium · **70** · 🆕
+- [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – Belgium · **70**
 
 ## ATENA (1)
 
@@ -210,7 +209,7 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (34)
+## Janssen Pharmaceutica (33)
 
 Haszno Score: **74**/100
 
@@ -242,7 +241,6 @@ Haszno Score: **74**/100
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **68**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **68**
-- [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **66**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **76**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **76**
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **74**

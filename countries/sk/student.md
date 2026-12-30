@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-388 open jobs · 234 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+389 open jobs · 234 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – INDEX NOSLUŠ s.r.o. – Most pri Bratislave · **80** · 🆕
 - [Zmenový kuchár/ hlavný kuchár/ Kuchár/ Pomocný kuchár/Brigádnik do kuchyne](https://haszno.com/hu/allasok/kulso/787261) – DARA group, s. r. o. – Námestie mieru 1, Liptovský Mikuláš · **76** · 🆕
 - [Jednodňová brigáda v Trnave \| Skenovanie štítkov na oblečení \| 8. 1. 2027](https://haszno.com/hu/allasok/kulso/787249) – PROPLUSCO spol. s r. o. – Trnava · **74** · 🆕
 
@@ -643,10 +644,11 @@ Haszno Score: **68**/100
 
 - [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **68**
 
-## INDEX NOSLUŠ s.r.o. (16)
+## INDEX NOSLUŠ s.r.o. (17)
 
 Haszno Score: **75**/100
 
+- [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – Most pri Bratislave · **80** · 🆕
 - [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – Liptovský Mikuláš, okres Liptovský Mikuláš · **80**
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/778099) – Nitra · **80**
 - [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – Vrbové · **80**

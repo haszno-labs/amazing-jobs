@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 15 companies · Haszno Score 75/100
+15 open jobs · 14 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,13 +76,6 @@ Haszno Score: **83**/100
 
 - [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **83**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **83**
-
-## Rapko Door Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **71**
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **71**
 
 ## Samsonite Hungaria Kft. (1)
 

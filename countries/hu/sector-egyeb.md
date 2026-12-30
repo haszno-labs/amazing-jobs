@@ -1,14 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-200 open jobs · 117 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+198 open jobs · 115 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
-- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **73**/100
 
-- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Székesfehérvár · **73** · 🆕
+- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Székesfehérvár · **73**
 
 ## Autoliv (1)
 
@@ -150,12 +149,6 @@ Haszno Score: **85**/100
 Haszno Score: **73**/100
 
 - [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **73**
-
-## BYD (1)
-
-Haszno Score: **65**/100
-
-- [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **65**
 
 ## Canonical (2)
 
@@ -299,12 +292,6 @@ Haszno Score: **89**/100
 
 - [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **88**
 - [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **90**
-
-## Envirotis Holding Zrt. (1)
-
-Haszno Score: **75**/100
-
-- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **75**
 
 ## EPTA GROUP (5)
 
@@ -571,9 +558,9 @@ Haszno Score: **80**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **70**
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **65**
 
 ## NTU International A/S (2)
 

@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+68 open jobs · 48 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **73** · 🆕
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
 - [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **73** · 🆕
@@ -92,10 +93,11 @@ Haszno Score: **68**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **68**
 
-## CookUnity (1)
+## CookUnity (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80** · 🆕
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
 ## elev8.io (2)

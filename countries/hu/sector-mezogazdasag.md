@@ -130,9 +130,9 @@ Haszno Score: **89**/100
 
 ## Staphyt Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **70**
+- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **66**
 
 ## Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (1)
 

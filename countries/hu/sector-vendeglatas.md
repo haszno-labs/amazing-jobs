@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 99 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+196 open jobs · 98 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,10 +200,11 @@ Haszno Score: **73**/100
 
 - [Éjszakás recepciós](https://haszno.com/hu/allasok/kulso/499419) – Budapest · **73**
 
-## Four Seasons (3)
+## Four Seasons (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Kollázs Restaurant Server](https://haszno.com/hu/allasok/kulso/795730) – Budapest · **78**
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **73**
 - [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **71**
 - [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **71**
@@ -277,12 +278,6 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **78**
-
-## Integrity Maganklinika Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **71**
 
 ## ISS International Hungary Kft. (1)
 

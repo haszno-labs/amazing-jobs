@@ -103,6 +103,6 @@ Haszno Score: **80**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **63**
+- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **58**

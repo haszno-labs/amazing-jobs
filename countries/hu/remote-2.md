@@ -1,12 +1,49 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,463 open jobs · 1,264 companies · Haszno Score 74/100 · 🆕 79 new in 24 h
+3,471 open jobs · 1,263 companies · Haszno Score 74/100 · 🆕 88 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## ThriveCart (1)
+
+Haszno Score: **69**/100
+
+- [Sales Team Manager](https://haszno.com/hu/allasok/kulso/69170) – remote · **69**
+
+## Tiens (1)
+
+Haszno Score: **70**/100
+
+- [Market Support Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/279956) – Hungary, Türkiye · remote · **70**
+
+## Tiger Resourcing Group (1)
+
+Haszno Score: **70**/100
+
+- [Sales Director (ITS Sector)](https://haszno.com/hu/allasok/kulso/392012) – remote · **70**
+
+## Tilt Collective (1)
+
+Haszno Score: **76**/100
+
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
+
+## Timeleft (1)
+
+Haszno Score: **72**/100
+
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/99843) – remote · **72**
+
+## TMC International (2)
+
+Haszno Score: **76**/100
+
+- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/786998) – remote · **78**
+- [Ingénieur en Intégration de Composants Haute Tension (Full Remote)(H/F/X)](https://haszno.com/hu/allasok/kulso/786994) – remote · **74**
 
 ## Together Light Inc (2)
 
@@ -555,7 +592,7 @@ Haszno Score: **73**/100
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/221839) – remote · **79**
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/221833) – remote · **75**
 - [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **73**
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **73**
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **69**
 - [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **73**
 - [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **68**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **73**
@@ -812,7 +849,7 @@ Haszno Score: **78**/100
 
 - [English to Uzbek (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/792369) – remote · **81** · 🆕
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
-- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81** · 🆕
+- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77** · 🆕
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81** · 🆕
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83** · 🆕

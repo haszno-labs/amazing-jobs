@@ -3055,13 +3055,12 @@ Haszno Score: **69**/100
 
 - [Administratívno marketingový pracovník](https://haszno.com/hu/allasok/kulso/650962) – Ulica priemyselná 2292/22, Sučany · **69**
 
-## Best Hotel Properties (3)
+## Best Hotel Properties (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Čašník / čašníčka pre DoubleTree by Hilton Košice](https://haszno.com/hu/allasok/kulso/581899) – Košice · **71**
 - [Barman / Barmanka pre Grand Hotel River Park, a Luxury Collection Hotel](https://haszno.com/hu/allasok/kulso/576608) – Bratislava · **71**
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **64**
 
 ## Bestka, o.z. (1)
 
@@ -3174,10 +3173,12 @@ Haszno Score: **66**/100
 
 - [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/579222) – Haanova 28, Petržalka · **66**
 
-## BILLA s.r.o. (97)
+## BILLA s.r.o. (99)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – Kežmarok · **84** · 🆕
+- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – Zvolen · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792627) – Lučenec · **84** · 🆕
 - [Obchodný pracovník (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792626) – Lučenec · **84** · 🆕

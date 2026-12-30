@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-323 open jobs · 197 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
+324 open jobs · 197 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,7 @@
 - [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – MJV INNOVATION – Brazil · **73** · 🆕
 - [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – MJV INNOVATION – Brazil · **73** · 🆕
 - [Analista de Implantação PL](https://haszno.com/hu/allasok/kulso/793719) – NSTECH – Brazil · **75** · 🆕
+- [Senior Data Engineer (TypeScript) - Real Estate - Brazil](https://haszno.com/hu/allasok/kulso/795537) – Truelogic – Brazil · remote · **84** · 🆕
 - [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – MadeinWeb – Brazil · **73** · 🆕
 - [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – BRQ – Brazil · **75** · 🆕
 - [\[Job - 32084\] FullStack .NET Tech Lead, Brazil](https://haszno.com/hu/allasok/kulso/788414) – CI&amp;T – Brazil · **77** · 🆕
@@ -40,7 +41,6 @@
 - [Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop](https://haszno.com/hu/allasok/kulso/783806) – Principia – Brazil · **70** · 🆕
 - [Sr. Engineering Manager, Revolving Credit Services](https://haszno.com/hu/allasok/kulso/783809) – Visa – Brazil · **70** · 🆕
 - [Online English Teacher (Portuguese-Speaking)](https://haszno.com/hu/allasok/kulso/783812) – The Faculty – Brazil · **73** · 🆕
-- [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – CI&amp;T – Brazil · **77** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -146,9 +146,9 @@ Haszno Score: **65**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **83**
+- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **78**
 - [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **78**
 
 ## ALTAS NETWORKS &amp; TELECOM LTDA (1)
@@ -341,7 +341,7 @@ Haszno Score: **75**/100
 - [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – Brazil · **77** · 🆕
 - [\[Job - 32084\] FullStack .NET Tech Lead, Brazil](https://haszno.com/hu/allasok/kulso/788414) – Brazil · **77** · 🆕
 - [\[Job-33186\] Software Developer — Orchestration Sênior, Brasil](https://haszno.com/hu/allasok/kulso/784220) – Brazil · **77** · 🆕
-- [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – Brazil · **77** · 🆕
+- [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – Brazil · **77**
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – Brazil · **77**
 - [\[Job - 33172\] Senior SDET (Full Stack &amp; Salesforce), Brazil](https://haszno.com/hu/allasok/kulso/767324) – Brazil · **77**
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **70**
@@ -452,9 +452,9 @@ Haszno Score: **68**/100
 
 ## Distro (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **76**
+- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **71**
 
 ## Docusign (1)
 
@@ -1174,10 +1174,11 @@ Haszno Score: **74**/100
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **78**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **69**
 
-## Truelogic (2)
+## Truelogic (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Senior Data Engineer (TypeScript) - Real Estate - Brazil](https://haszno.com/hu/allasok/kulso/795537) – Brazil · remote · **84** · 🆕
 - [Senior Back-End Engineer (.NET/Azure) - Creative, Media &amp; Social (Brazil)](https://haszno.com/hu/allasok/kulso/790486) – Brazil · remote · **80**
 - [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **71**
 
@@ -1305,9 +1306,9 @@ Haszno Score: **75**/100
 
 ## Welo Global (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **81**
+- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **76**
 - [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **78**
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **73**
 

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+285 open jobs · 177 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -604,12 +604,11 @@ Haszno Score: **70**/100
 
 - [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/475778) – Kiskoros · **70**
 
-## Kvv Zrt. (2)
+## Kvv Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **73**
-- [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Siófok · **67**
 
 ## Landewyck Magyarország Kft. (1)
 
@@ -658,12 +657,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
-
-## Master Group Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/442415) – Siófok · **65**
 
 ## Matusz Vad Zrt. (1)
 
@@ -715,12 +708,6 @@ Haszno Score: **73**/100
 Haszno Score: **79**/100
 
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **79**
-
-## Mertcontrol Metric Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **60**
 
 ## Mind-Diák Iskolaszövetkezet (14)
 
@@ -913,12 +900,6 @@ Haszno Score: **81**/100
 
 - [Minőségbiztosítási mérnök (Quality Engineer)](https://haszno.com/hu/allasok/kulso/760818) – Kistelek · **81**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **68**/100
-
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **68**
-
 ## Rail Cargo Hungaria Zrt. (1)
 
 Haszno Score: **70**/100
@@ -965,11 +946,10 @@ Haszno Score: **81**/100
 - [Gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/781599) – Debrecen · **83**
 - [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/475774) – Debrecen · **78**
 
-## Schaeffler Savaria Kft. (2)
+## Schaeffler Savaria Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **71**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **76**
 
 ## Schott Hungary Kft. (4)

@@ -1,13 +1,12 @@
 # Greece – Görögország
 
-26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Mindrift – Greece · **77** · 🆕
-- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **77** · 🆕
 
 ## 3Y Health (1)
 
@@ -84,7 +83,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77** · 🆕
+- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77**
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
 
 ## Mindrift (3)

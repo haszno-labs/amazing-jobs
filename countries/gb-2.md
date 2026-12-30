@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,704 open jobs · 1,103 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,705 open jobs · 1,102 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1274,10 +1274,10 @@ Haszno Score: **83**/100
 
 ## Synthesia (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **78**
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **74**
+- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **69**
 
 ## Sytner Group (9)
 
@@ -1295,12 +1295,12 @@ Haszno Score: **75**/100
 
 ## Tailscale (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80**
 - [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82**
-- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **80**
-- [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **78**
+- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **75**
+- [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **73**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **70**
 
 ## Talent STEM Ltd (2)
@@ -1378,9 +1378,9 @@ Haszno Score: **71**/100
 
 ## Teleperformance Ltd (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Customer service - NHSBT - Outbound](https://haszno.com/hu/allasok/kulso/553710) – Newtownards · **77**
+- [Customer service - NHSBT - Outbound](https://haszno.com/hu/allasok/kulso/553710) – Newtownards · **74**
 
 ## Teleport (1)
 
@@ -2008,7 +2008,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **76**
+- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **71**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **70**
@@ -2036,7 +2036,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – London, England, UK · **78** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – London, England, UK · **78**
 
 ## UBT (1)
 
@@ -2450,9 +2450,9 @@ Haszno Score: **78**/100
 - [Trainer/Assessor in Carpentry &amp; Joinery](https://haszno.com/hu/allasok/kulso/616121) – Chippenham · **78**
 - [Safeguarding Officer](https://haszno.com/hu/allasok/kulso/616038) – Chippenham · **82**
 
-## WINGSTOP UK&amp;I (7)
+## WINGSTOP UK&amp;I (6)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
@@ -2460,7 +2460,6 @@ Haszno Score: **73**/100
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **70**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **73**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **73**
-- [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **66**
 
 ## Wise Monkey Recruitment ltd (1)
 
@@ -2481,8 +2480,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **73**
-- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **75**
+- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **71**
+- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **73**
 - [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
@@ -2713,7 +2712,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – United Kingdom · **70** · 🆕
+- [MacOS Developer](https://haszno.com/hu/allasok/kulso/782907) – United Kingdom · **70**
 
 ## Zero Surplus (6)
 
@@ -2746,9 +2745,9 @@ Haszno Score: **82**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **78**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **73**
 
 ## Zscaler (4)
 

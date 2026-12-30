@@ -3782,10 +3782,12 @@ Haszno Score: **81**/100
 
 - [Specialista péče o zákazníky s maďarštinou (m/ž) - práce z domova v České rep.](https://haszno.com/hu/allasok/kulso/567126) – Slovakia · remote · **81**
 
-## O2 Slovakia, s.r.o. (28)
+## O2 Slovakia, s.r.o. (30)
 
 Haszno Score: **68**/100
 
+- [Konzultant/ka predaja O2 (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/794600) – Banskobystrický kraj · **74** · 🆕
+- [Konzultant/ka predaja O2 (Košice, OC Aupark)](https://haszno.com/hu/allasok/kulso/794599) – Košický kraj · **74** · 🆕
 - [Konzultant/ka predaja O2 Prešov (NOVUM)](https://haszno.com/hu/allasok/kulso/791203) – Prešov · **74** · 🆕
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/785098) – Košice · **74**
 - [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752470) – Banská Bystrica · **74**
@@ -3933,6 +3935,13 @@ Haszno Score: **79**/100
 
 - [Hasič záchranár/hasička záchranárka v závodnom hasičskom útvare](https://haszno.com/hu/allasok/kulso/565885) – Atómová elektráreň Mochovce, Mochovce, Kalná nad Hronom · **79**
 - [Hasič záchranár/hasička záchranárka v závodnom hasičskom útvare](https://haszno.com/hu/allasok/kulso/565883) – Atómová elektráreň Jaslovské Bohunice, Jaslovské Bohunice · **79**
+
+## OCTA group s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [OCTA group hľadá hlavného pekára / hlavnú pekárku](https://haszno.com/hu/allasok/kulso/794598) – Hlavná 73, Košice · **74** · 🆕
+- [OCTA group hľadá kuchára / kuchárku na gril](https://haszno.com/hu/allasok/kulso/794597) – Hlavná 73, Košice · **74** · 🆕
 
 ## ODIMON s. r. o. (4)
 
@@ -5416,12 +5425,6 @@ Haszno Score: **74**/100
 - [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547901) – Brezno · **74**
 - [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547290) – Brezno · **74**
 
-## Poľnohospodárske družstvo Dubovce (1)
-
-Haszno Score: **50**/100
-
-- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Vlčkovany, Dubovce · **50**
-
 ## Poľnohospodárske družstvo Krásin (1)
 
 Haszno Score: **69**/100
@@ -6369,19 +6372,3 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Psychológ](https://haszno.com/hu/allasok/kulso/579081) – Hlohovec · **72**
-
-## Ptáček - veľkoobchod, a. s. (11)
-
-Haszno Score: **60**/100
-
-- [Projektový manažér/ka vrátane akvizície – Košice](https://haszno.com/hu/allasok/kulso/594960) – Košice · **52**
-- [Predajca/kyňa nášho inštalatércentra v Trnave](https://haszno.com/hu/allasok/kulso/588494) – Trnava · **57**
-- [Referent/ka nákupu - Bratislava](https://haszno.com/hu/allasok/kulso/588100) – Bratislava · **61**
-- [Poďte s nami predávať moderné kúpeľne - Bory](https://haszno.com/hu/allasok/kulso/588042) – Bratislava · **61**
-- [Obchodno-technický zástupca - Piešťany](https://haszno.com/hu/allasok/kulso/587189) – Piešťany · **61**
-- [Predajca (prac. doba max do 16\:30) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585428) – Spišská Nová Ves · **61**
-- [Vedúci pobočky - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585426) – Spišská Nová Ves · **61**
-- [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **61**
-- [Vodič C, jedna zmena, voľné víkendy - Žilina](https://haszno.com/hu/allasok/kulso/579058) – Žilina · **61**
-- [Administratívny pracovník/pracovníčka skladu - Trenčín](https://haszno.com/hu/allasok/kulso/567205) – Trenčín · **59**
-- [Skladník/logistický pracovník - práca s budúcnosťou v Bratislave](https://haszno.com/hu/allasok/kulso/557636) – Bratislava · **61**

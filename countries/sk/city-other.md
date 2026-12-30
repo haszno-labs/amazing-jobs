@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,717 open jobs
+1,718 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -617,10 +617,6 @@
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594455) – AGROCONTRACT Mikuláš a.s. – Dvor Mikuláš, Dubník-Dvor Mikuláš · **68**
 
-## Dubovce (1)
-
-- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Poľnohospodárske družstvo Dubovce – Vlčkovany, Dubovce · **50**
-
 ## Dubové-Turčianske Teplice (1)
 
 - [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – SANAGRO a.s. – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **79**
@@ -806,8 +802,9 @@
 - [Farmaceut/Farmaceutka](https://haszno.com/hu/allasok/kulso/772038) – DR Medical s. r. o. – Hanušovce nad Topľou · **67**
 - [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/557276) – TRANSFER \| Personálna agentúra – Hanušovce nad Topľou · **73**
 
-## Harmanec (3)
+## Harmanec (4)
 
+- [IT Support Specialist](https://haszno.com/hu/allasok/kulso/794604) – SHP Group – Harmanec · **74** · 🆕
 - [Operátor rozvodne](https://haszno.com/hu/allasok/kulso/574916) – SHP Group – Harmanec · **69**
 - [Elektrikár/ Elektrikárka – príležitosť pre technických nadšencov](https://haszno.com/hu/allasok/kulso/578885) – SHP Group – Harmanec · **69**
 - [Junior IT Support \| Podpora koncových používateľov](https://haszno.com/hu/allasok/kulso/594668) – SOFTIP, a.s. – Harmanec · **65**
@@ -1762,8 +1759,9 @@
 
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/582184) – SENIOR CLUB STRIEBORNICA – Senior club Striebornica, Moravany nad Váhom · **66**
 
-## Most pri Bratislave (6)
+## Most pri Bratislave (7)
 
+- [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – INDEX NOSLUŠ s.r.o. – Most pri Bratislave · **80** · 🆕
 - [Predavač Pokladník (M/Ž) Terno - Most pri Bratislave (skrátený úväzok))](https://haszno.com/hu/allasok/kulso/557369) – TERNO real estate s.r.o. – Most pri Bratislave · **81**
 - [Mzdový účtovník/personalista (m/ž)](https://haszno.com/hu/allasok/kulso/574707) – Lunys, s.r.o. – Most pri Bratislave · **79**
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – INDEX NOSLUŠ s.r.o. – Hamuliakovo, Most pri Bratislave · **70**

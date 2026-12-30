@@ -1,12 +1,13 @@
 # Australia – Ausztrália
 
-100 open jobs · 56 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+101 open jobs · 57 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
+- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Twilio – Australia · remote · **80** · 🆕
 - [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Welo Global – Australia · remote · **81** · 🆕
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Halter – Australia · remote · **76** · 🆕
 - [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **73** · 🆕
@@ -71,7 +72,7 @@ Haszno Score: **75**/100
 
 ## BJAK (13)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76**
@@ -81,11 +82,11 @@ Haszno Score: **77**/100
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **78**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **78**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **78**
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76**
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76**
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76**
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **76**
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **76**
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **71**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **71**
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **71**
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **71**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **71**
 
 ## Braze (1)
 
@@ -364,6 +365,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **65**
+
+## Twilio (1)
+
+Haszno Score: **80**/100
+
+- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Australia · remote · **80** · 🆕
 
 ## Vivanti Consulting (1)
 

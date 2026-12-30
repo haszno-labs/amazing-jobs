@@ -1,11 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-552 open jobs · 265 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+554 open jobs · 266 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [OCTA group hľadá hlavného pekára / hlavnú pekárku](https://haszno.com/hu/allasok/kulso/794598) – OCTA group s. r. o. – Hlavná 73, Košice · **74** · 🆕
+- [OCTA group hľadá kuchára / kuchárku na gril](https://haszno.com/hu/allasok/kulso/794597) – OCTA group s. r. o. – Hlavná 73, Košice · **74** · 🆕
 - [Skladník/čka - práca s VZV](https://haszno.com/hu/allasok/kulso/791220) – LABAŠ s.r.o. – Košice · **86** · 🆕
 - [Manažér predaja ( m/ž )](https://haszno.com/hu/allasok/kulso/791219) – LABAŠ s.r.o. – Košice · **86** · 🆕
 - [Senior IT solution designer](https://haszno.com/hu/allasok/kulso/791217) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **86** · 🆕
@@ -1297,6 +1299,13 @@ Haszno Score: **71**/100
 
 - [Líder/ka tímu (m/ž) – Košice Moldavská](https://haszno.com/hu/allasok/kulso/579013) – Košice · **69**
 - [Odborník na technické vybavenie záhrady (m/ž)](https://haszno.com/hu/allasok/kulso/546923) – Košice · **72**
+
+## OCTA group s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [OCTA group hľadá hlavného pekára / hlavnú pekárku](https://haszno.com/hu/allasok/kulso/794598) – Hlavná 73, Košice · **74** · 🆕
+- [OCTA group hľadá kuchára / kuchárku na gril](https://haszno.com/hu/allasok/kulso/794597) – Hlavná 73, Košice · **74** · 🆕
 
 ## Ohnisko Fire Dining &amp; Brew Bar (1)
 

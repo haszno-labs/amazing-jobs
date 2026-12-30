@@ -1,18 +1,17 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 55 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+79 open jobs · 53 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **77** · 🆕
+- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
 - [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Rack Auto Kft. – Székesfehérvár · **78** · 🆕
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Grafton Recruitment – Székesfehérvár · **77** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 - [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – OTP Bank – Székesfehérvár · **85** · 🆕
 - [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Diák-Navigátor Iskolaszövetkezet – Székesfehérvár · **75** · 🆕
-- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -36,13 +35,13 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Székesfehérvár · **73** · 🆕
+- [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Székesfehérvár · **73**
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **75**
 
 ## ASSA ABLOY Group (2)
 
@@ -88,12 +87,6 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **78**
-
-## Fabian Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **68**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -209,9 +202,9 @@ Haszno Score: **77**/100
 
 ## Magyar Posta Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **77** · 🆕
+- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **80** · 🆕
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **75**
 
 ## Mav Palyamukodtetesi Zrt. (1)
@@ -317,12 +310,6 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
-
-## Stx Horseboxes Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **68**
 
 ## Supratec Membrane Kft. (1)
 

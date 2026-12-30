@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-42 open jobs · 33 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+39 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -87,12 +87,6 @@ Haszno Score: **74**/100
 
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **74**
 
-## Jost Hungaria Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **68**
-
 ## Kfc (1)
 
 Haszno Score: **72**/100
@@ -162,12 +156,6 @@ Haszno Score: **75**/100
 
 - [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **75**
 
-## Szerencsejatek Zrt. (1)
-
-Haszno Score: **67**/100
-
-- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **67**
-
 ## Teva (1)
 
 Haszno Score: **60**/100
@@ -182,20 +170,19 @@ Haszno Score: **74**/100
 
 ## Valeo (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **80**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **82**
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 
-## Valeo Auto Electric Magyarország Kft. (2)
+## Valeo Auto Electric Magyarország Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **71**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **76**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)

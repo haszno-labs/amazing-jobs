@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-243 open jobs · 110 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+244 open jobs · 111 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
 - [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
+- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Twilio – Spain · remote · **82** · 🆕
 - [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Spain · **88** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Airalo – Spain · **80** · 🆕
 - [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Welo Global – Spain · remote · **63** · 🆕
@@ -16,7 +17,6 @@
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [LLM Engineer — Post-Training (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790089) – EverAI – Spain · remote · **85** · 🆕
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
-- [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -323,9 +323,9 @@ Haszno Score: **65**/100
 
 ## Hopper (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **76**
+- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **71**
 
 ## IBER - CARGO, spol. s r.o. (1)
 
@@ -591,9 +591,9 @@ Haszno Score: **67**/100
 
 ## Sierra (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76**
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **78**
 
 ## Sika AG (1)
 
@@ -725,13 +725,19 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77** · 🆕
+- [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77**
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77**
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **72**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **70**
+
+## Twilio (1)
+
+Haszno Score: **82**/100
+
+- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Spain · remote · **82** · 🆕
 
 ## Twtspain (1)
 

@@ -5,7 +5,63 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T17:58:46.857Z</updated>
+  <updated>2026-12-30T19:11:36.031Z</updated>
+  <entry>
+    <title>Senior Site Reliability Engineer (SRE, Compute Node Team) – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/795188</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795188"/>
+    <published>2026-12-30T15:16:17.000Z</published>
+    <updated>2026-12-30T15:16:17.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Site Reliability Engineer (SRE) – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/795189</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795189"/>
+    <published>2026-12-30T15:16:03.000Z</published>
+    <updated>2026-12-30T15:16:03.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Fullstack Data Analyst (Growth Intelligence) – Pleo</title>
+    <id>https://haszno.com/hu/allasok/kulso/795309</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795309"/>
+    <published>2026-12-30T14:38:21.000Z</published>
+    <updated>2026-12-30T14:38:21.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Data Engineer (Growth Intelligence) – Pleo</title>
+    <id>https://haszno.com/hu/allasok/kulso/795310</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795310"/>
+    <published>2026-12-30T14:38:20.000Z</published>
+    <updated>2026-12-30T14:38:20.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Fraud Analyst – Pleo</title>
+    <id>https://haszno.com/hu/allasok/kulso/795311</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795311"/>
+    <published>2026-12-30T14:37:55.000Z</published>
+    <updated>2026-12-30T14:37:55.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Manager, AI Transformation (HR &amp; Operations) – 1Password</title>
+    <id>https://haszno.com/hu/allasok/kulso/795532</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795532"/>
+    <published>2026-12-30T13:21:39.000Z</published>
+    <updated>2026-12-30T13:21:39.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Director, Channel Operations – 1Password</title>
+    <id>https://haszno.com/hu/allasok/kulso/795536</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795536"/>
+    <published>2026-12-30T13:21:30.000Z</published>
+    <updated>2026-12-30T13:21:30.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Senior Technical Designer - Medidata RAVE Certification required – Fortrea</title>
     <id>https://haszno.com/hu/allasok/kulso/790536</id>
@@ -15,12 +71,92 @@
     <summary>remote · Haszno Score 87/100</summary>
   </entry>
   <entry>
+    <title>Senior Site Reliability Engineer (DevTools) – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/795190</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795190"/>
+    <published>2026-12-30T12:36:40.000Z</published>
+    <updated>2026-12-30T12:36:40.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Senior ML Engineer (Agentic Search) – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/795191</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795191"/>
+    <published>2026-12-30T12:36:20.000Z</published>
+    <updated>2026-12-30T12:36:20.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Machine Learning Engineer, LLM Inference Optimization – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/795192</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795192"/>
+    <published>2026-12-30T12:36:03.000Z</published>
+    <updated>2026-12-30T12:36:03.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Research Staff, LLMs – Deepgram</title>
+    <id>https://haszno.com/hu/allasok/kulso/795194</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795194"/>
+    <published>2026-12-30T12:23:10.000Z</published>
+    <updated>2026-12-30T12:23:10.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Game Mathematician – Playson</title>
+    <id>https://haszno.com/hu/allasok/kulso/795195</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795195"/>
+    <published>2026-12-30T12:23:09.000Z</published>
+    <updated>2026-12-30T12:23:09.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineer – WIN Home Inspection</title>
+    <id>https://haszno.com/hu/allasok/kulso/795543</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795543"/>
+    <published>2026-12-30T11:16:23.000Z</published>
+    <updated>2026-12-30T11:16:23.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
     <title>Account Director, Client Solutions – McGaw</title>
     <id>https://haszno.com/hu/allasok/kulso/789445</id>
     <link href="https://haszno.com/hu/allasok/kulso/789445"/>
     <published>2026-12-30T10:42:36.000Z</published>
     <updated>2026-12-30T10:42:36.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Sales Development Representative 2 – Twilio</title>
+    <id>https://haszno.com/hu/allasok/kulso/795313</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795313"/>
+    <published>2026-12-30T10:26:37.000Z</published>
+    <updated>2026-12-30T10:26:37.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Staff Platform Engineer - EU – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/795197</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795197"/>
+    <published>2026-12-30T10:22:38.000Z</published>
+    <updated>2026-12-30T10:22:38.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Staff Software Engineer, Product Engineering - EU – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/795198</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795198"/>
+    <published>2026-12-30T10:22:06.000Z</published>
+    <updated>2026-12-30T10:22:06.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer, Product Engineering - EU – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/795199</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795199"/>
+    <published>2026-12-30T10:21:37.000Z</published>
+    <updated>2026-12-30T10:21:37.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Senior Vulnerability Researcher – Cellebrite</title>
@@ -269,141 +405,5 @@
     <published>2026-12-30T01:15:42.000Z</published>
     <updated>2026-12-30T01:15:42.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Head of Tax Information Reporting – OKX</title>
-    <id>https://haszno.com/hu/allasok/kulso/789957</id>
-    <link href="https://haszno.com/hu/allasok/kulso/789957"/>
-    <published>2026-12-30T01:15:38.000Z</published>
-    <updated>2026-12-30T01:15:38.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Quantum Computing Expert - AI Research Project – G2i Inc.</title>
-    <id>https://haszno.com/hu/allasok/kulso/785269</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785269"/>
-    <published>2026-12-30T01:09:09.000Z</published>
-    <updated>2026-12-30T01:09:09.000Z</updated>
-    <summary>remote · Haszno Score 93/100</summary>
-  </entry>
-  <entry>
-    <title>Physics Expert - AI Research Project – G2i Inc.</title>
-    <id>https://haszno.com/hu/allasok/kulso/785270</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785270"/>
-    <published>2026-12-30T01:05:03.000Z</published>
-    <updated>2026-12-30T01:05:03.000Z</updated>
-    <summary>remote · Haszno Score 93/100</summary>
-  </entry>
-  <entry>
-    <title>Binance Accelerator Program- Monitorship – Binance</title>
-    <id>https://haszno.com/hu/allasok/kulso/790353</id>
-    <link href="https://haszno.com/hu/allasok/kulso/790353"/>
-    <published>2026-12-30T00:26:33.000Z</published>
-    <updated>2026-12-30T00:26:33.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Senior People Business Partner – Playson</title>
-    <id>https://haszno.com/hu/allasok/kulso/789958</id>
-    <link href="https://haszno.com/hu/allasok/kulso/789958"/>
-    <published>2026-12-30T00:26:27.000Z</published>
-    <updated>2026-12-30T00:26:27.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Data Scientist / ML Engineer – Cloudbeds</title>
-    <id>https://haszno.com/hu/allasok/kulso/788059</id>
-    <link href="https://haszno.com/hu/allasok/kulso/788059"/>
-    <published>2026-12-30T00:11:17.000Z</published>
-    <updated>2026-12-30T00:11:17.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Affiliate Manager | Propr.xyz – SwissBorg</title>
-    <id>https://haszno.com/hu/allasok/kulso/786093</id>
-    <link href="https://haszno.com/hu/allasok/kulso/786093"/>
-    <published>2026-12-30T00:05:18.000Z</published>
-    <updated>2026-12-30T00:05:18.000Z</updated>
-    <summary>remote · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Software Engineer – AiFi</title>
-    <id>https://haszno.com/hu/allasok/kulso/786422</id>
-    <link href="https://haszno.com/hu/allasok/kulso/786422"/>
-    <published>2026-12-30T00:00:11.000Z</published>
-    <updated>2026-12-30T00:00:11.000Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Organisational Development Practitioner – Canonical</title>
-    <id>https://haszno.com/hu/allasok/kulso/785591</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785591"/>
-    <published>2026-12-29T23:56:47.000Z</published>
-    <updated>2026-12-29T23:56:47.000Z</updated>
-    <summary>remote · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Freelance Patent Linguists | English into Slovenian- Biology – Welo Global</title>
-    <id>https://haszno.com/hu/allasok/kulso/785592</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785592"/>
-    <published>2026-12-29T23:56:31.000Z</published>
-    <updated>2026-12-29T23:56:31.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Language Alignment &amp; Resource Partner (Amharic) - Freelance AI Trainer Project – Invisible Technologies</title>
-    <id>https://haszno.com/hu/allasok/kulso/785642</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785642"/>
-    <published>2026-12-29T23:56:12.000Z</published>
-    <updated>2026-12-29T23:56:12.000Z</updated>
-    <summary>remote · Haszno Score 51/100</summary>
-  </entry>
-  <entry>
-    <title>Copywriter – group.one</title>
-    <id>https://haszno.com/hu/allasok/kulso/785595</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785595"/>
-    <published>2026-12-29T23:55:52.000Z</published>
-    <updated>2026-12-29T23:55:52.000Z</updated>
-    <summary>remote · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Relationship Manager (m/f/d) - EMEA – IGEL Technology</title>
-    <id>https://haszno.com/hu/allasok/kulso/786708</id>
-    <link href="https://haszno.com/hu/allasok/kulso/786708"/>
-    <published>2026-12-29T23:55:41.000Z</published>
-    <updated>2026-12-29T23:55:41.000Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Regional SDR Director – Canonical</title>
-    <id>https://haszno.com/hu/allasok/kulso/785587</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785587"/>
-    <published>2026-12-29T23:54:59.000Z</published>
-    <updated>2026-12-29T23:54:59.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Fullstack Engineer - Subscriptions – Spotify</title>
-    <id>https://haszno.com/hu/allasok/kulso/785589</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785589"/>
-    <published>2026-12-29T23:53:17.000Z</published>
-    <updated>2026-12-29T23:53:17.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Head of Data Practitioner – Crosslake Technologies</title>
-    <id>https://haszno.com/hu/allasok/kulso/793103</id>
-    <link href="https://haszno.com/hu/allasok/kulso/793103"/>
-    <published>2026-12-29T23:51:45.000Z</published>
-    <updated>2026-12-29T23:51:45.000Z</updated>
-    <summary>remote · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Tech Lead – Amplemarket</title>
-    <id>https://haszno.com/hu/allasok/kulso/786224</id>
-    <link href="https://haszno.com/hu/allasok/kulso/786224"/>
-    <published>2026-12-29T23:39:50.000Z</published>
-    <updated>2026-12-29T23:39:50.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
   </entry>
 </feed>

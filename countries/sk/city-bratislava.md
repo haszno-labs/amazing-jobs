@@ -1,18 +1,19 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,609 open jobs · 1,002 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+2,607 open jobs · 1,000 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-**#–Y** · [Z](city-bratislava-2.md)
+**#–Z** · [Z](city-bratislava-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – IQVIA – Bratislava · **80** · 🆕
 - [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – EY – Bratislava · **82** · 🆕
 - [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
 - [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Devoteam – Bratislava · **84** · 🆕
 - [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Devoteam – Bratislava · **82** · 🆕
+- [IT &amp; OT Security Specialist](https://haszno.com/hu/allasok/kulso/794605) – SHP Group – Bratislava · **76** · 🆕
 - [Pracovník monitorovacieho centra m/ž](https://haszno.com/hu/allasok/kulso/792637) – SECAR spol. s r.o. – Bratislava · **71** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/792635) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
 - [Recepčný/recepčná v salóne Birada s.r.o.](https://haszno.com/hu/allasok/kulso/792633) – Birada s. r. o. – Gagarinova 10A, Bratislava · **71** · 🆕
@@ -872,12 +873,11 @@ Haszno Score: **75**/100
 - [Farmaceut / farmaceutka - OC PONTE Most pri Bratislave](https://haszno.com/hu/allasok/kulso/575138) – Bratislava · **73**
 - [Farmaceut / farmaceutka - Bratislava (8./12. - hod. zmeny)](https://haszno.com/hu/allasok/kulso/574488) – Bratislava · **76**
 
-## Best Hotel Properties (2)
+## Best Hotel Properties (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Barman / Barmanka pre Grand Hotel River Park, a Luxury Collection Hotel](https://haszno.com/hu/allasok/kulso/576608) – Bratislava · **71**
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **64**
 
 ## Bestka, o.z. (1)
 
@@ -5831,10 +5831,11 @@ Haszno Score: **76**/100
 - [Obchodník/obchodníčka pre Shoptet](https://haszno.com/hu/allasok/kulso/557063) – Bratislava · **77**
 - [Sales Team Lead pro Shoptet](https://haszno.com/hu/allasok/kulso/556484) – Bratislava · **77**
 
-## SHP Group (2)
+## SHP Group (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [IT &amp; OT Security Specialist](https://haszno.com/hu/allasok/kulso/794605) – Bratislava · **76** · 🆕
 - [AI Solutions Architect &amp; Engineer](https://haszno.com/hu/allasok/kulso/633388) – Bratislava · **67**
 - [Senior Sales Controller](https://haszno.com/hu/allasok/kulso/616065) – Bratislava · **72**
 
@@ -6301,12 +6302,6 @@ Haszno Score: **68**/100
 
 - [Všeobecný lekár v súkromnom centre](https://haszno.com/hu/allasok/kulso/585655) – Bratislava · **68**
 
-## Solver IT s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **67**
-
 ## Sora An s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -6609,12 +6604,6 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Finančný analytik junior / Finančná analytička junior](https://haszno.com/hu/allasok/kulso/554201) – Vajnorská 21, Bratislava · **74**
-
-## Symprove (1)
-
-Haszno Score: **52**/100
-
-- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **52**
 
 ## SYNERGIE (8)
 
@@ -7528,3 +7517,15 @@ Haszno Score: **77**/100
 
 - [Asistent Stavbyvedúceho (m/ž)](https://haszno.com/hu/allasok/kulso/587818) – Bratislava · **77**
 - [Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/566422) – Bratislava · **77**
+
+## Žabiatko detské plávanie (1)
+
+Haszno Score: **62**/100
+
+- [Recepčná/ný v detskom centre plávania](https://haszno.com/hu/allasok/kulso/588266) – Nobelova, Bratislava · **62**
+
+## Základná škola s materskou školou, Dubová 1, Bratislava (1)
+
+Haszno Score: **59**/100
+
+- [Vychovávateľ](https://haszno.com/hu/allasok/kulso/594923) – Bratislava · **59**

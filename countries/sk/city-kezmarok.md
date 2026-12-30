@@ -1,8 +1,12 @@
 # Kežmarok · Slovakia – Szlovákia
 
-19 open jobs · 9 companies · Haszno Score 74/100
+20 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – BILLA s.r.o. – Kežmarok · **84** · 🆕
 
 ## AGEL SK a.s. (8)
 
@@ -16,6 +20,12 @@ Haszno Score: **77**/100
 - [Sestra (m/ž) na centrálne operačné sály - Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592579) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **77**
 - [Prijímame absolventov/ky ale aj atestovaných/né lekárov/ ky na OAIM v Nemocnici Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592578) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **77**
 - [Pracovná ponuka pre zdravotníckeho laboranta/laborantku v biochémii - AGEL Lab, Kežmarok - Zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/581822) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **81**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – Kežmarok · **84** · 🆕
 
 ## BUILDING ROOFS s. r. o. (1)
 

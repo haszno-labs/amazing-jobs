@@ -146,9 +146,9 @@ Haszno Score: **80**/100
 
 ## Kong Inc. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **88**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **83**
 
 ## Lloyds Ventures (1)
 

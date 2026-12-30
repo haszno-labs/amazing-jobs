@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,697 open jobs · 704 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+1,696 open jobs · 703 companies · Haszno Score 74/100 · 🆕 88 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (88)
 
 - [Application enginer](https://haszno.com/hu/allasok/kulso/794294) – Xionex – Greater Kuala Lumpur · **73** · 🆕
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793351) – Deloitte – Salt Lake City Metropolitan Area · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/788419) – Tenstorrent – Canada, United States · **80** · 🆕
 - [Senior Devops Engineer](https://haszno.com/hu/allasok/kulso/788444) – Avive Solutions, Inc. – Canada, United States · **78** · 🆕
 - [(1651) Senior QA Engineer](https://haszno.com/hu/allasok/kulso/788466) – Nortal – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
-- … 50 more, marked 🆕 in the company list (all parts)
+- … 48 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -537,9 +537,9 @@ Haszno Score: **64**/100
 
 ## Avanade (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Agentic AI Engineer Consultant](https://haszno.com/hu/allasok/kulso/655436) – Houston, TX · **78**
+- [Agentic AI Engineer Consultant](https://haszno.com/hu/allasok/kulso/655436) – Houston, TX · **73**
 
 ## Avive Solutions, Inc. (1)
 
@@ -730,9 +730,9 @@ Haszno Score: **77**/100
 
 ## Blue Cross Blue Shield of Massachusetts (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/525339) · **60**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/525339) · **55**
 
 ## Blueprint Health (1)
 
@@ -1660,9 +1660,9 @@ Haszno Score: **83**/100
 
 ## ERCOT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/706664) – Taylor, TX · **75**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/706664) – Taylor, TX · **70**
 
 ## Esko (2)
 
@@ -2079,12 +2079,6 @@ Haszno Score: **90**/100
 Haszno Score: **65**/100
 
 - [Designer Infographiste Freelance](https://haszno.com/hu/allasok/kulso/684454) – Morocco · **65**
-
-## Hexcel Corporation (1)
-
-Haszno Score: **55**/100
-
-- [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **55**
 
 ## Higgsfield AI (1)
 
@@ -3190,7 +3184,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [SPS-Programmierer / Steuerungstechniker (w/m/d)](https://haszno.com/hu/allasok/kulso/782670) – Wangen im Allgäu · **77** · 🆕
+- [SPS-Programmierer / Steuerungstechniker (w/m/d)](https://haszno.com/hu/allasok/kulso/782670) – Wangen im Allgäu · **77**
 
 ## Novar Nederland BV (1)
 
@@ -4252,10 +4246,10 @@ Haszno Score: **65**/100
 
 ## Smartsheet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Commercial Account Executive (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679556) – remote · **80**
-- [Director, Global Customer Support (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679550) – remote · **80**
+- [Commercial Account Executive (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679556) – remote · **75**
+- [Director, Global Customer Support (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679550) – remote · **75**
 
 ## Snowflake (1)
 
@@ -4513,9 +4507,9 @@ Haszno Score: **64**/100
 
 ## Target (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **70**
+- [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **65**
 
 ## Tata Consultancy Services (4)
 
@@ -5110,7 +5104,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Cloud Migration Engineer - PE](https://haszno.com/hu/allasok/kulso/782900) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
+- [Cloud Migration Engineer - PE](https://haszno.com/hu/allasok/kulso/782900) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**
 - [Cloud Migration Engineer - AR](https://haszno.com/hu/allasok/kulso/777969) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**
 - [Cloud Migration Engineer - CO](https://haszno.com/hu/allasok/kulso/777948) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**
 - [Cloud Migration Engineer - MX](https://haszno.com/hu/allasok/kulso/777916) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**

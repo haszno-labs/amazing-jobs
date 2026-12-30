@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-892 open jobs · 519 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+890 open jobs · 517 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -331,12 +331,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Administratívno marketingový pracovník](https://haszno.com/hu/allasok/kulso/650962) – Ulica priemyselná 2292/22, Sučany · **69**
-
-## Best Hotel Properties (1)
-
-Haszno Score: **64**/100
-
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **64**
 
 ## Bestka, o.z. (1)
 
@@ -2935,12 +2929,6 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Práca so štvorkolkami](https://haszno.com/hu/allasok/kulso/582227) – Veľký Biel · **74**
-
-## Symprove (1)
-
-Haszno Score: **52**/100
-
-- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **52**
 
 ## SYNERGIE (6)
 

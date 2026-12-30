@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-40 open jobs · 26 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+35 open jobs · 23 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,13 +47,12 @@ Haszno Score: **70**/100
 
 - [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **70**
 
-## IdomSoft Zrt. (3)
+## IdomSoft Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84**
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **73**
-- [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **68**
 
 ## Lanzs Kft. (4)
 
@@ -75,12 +74,6 @@ Haszno Score: **78**/100
 Haszno Score: **74**/100
 
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **74**
-
-## Mf Credit Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **64**
 
 ## Minczer Laszlo Ferenc (1)
 
@@ -164,16 +157,3 @@ Haszno Score: **78**/100
 Haszno Score: **85**/100
 
 - [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85**
-
-## Veolia Energia Magyarország Zrt. (1)
-
-Haszno Score: **67**/100
-
-- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **67**
-
-## Work Vox B V (2)
-
-Haszno Score: **63**/100
-
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **63**
-- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **63**

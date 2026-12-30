@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-252 open jobs · 36 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,12 +96,6 @@ Haszno Score: **76**/100
 
 - [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/787077) – Kreuzlingen, Thurgau, Switzerland · remote · **76**
 
-## CXC (1)
-
-Haszno Score: **51**/100
-
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **51**
-
 ## Daheim bleiben AG (2)
 
 Haszno Score: **77**/100
@@ -129,9 +123,9 @@ Haszno Score: **70**/100
 
 ## H1 (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **78**
+- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **73**
 
 ## Horizon3.ai (1)
 
@@ -151,7 +145,7 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (36)
+## Nestlé (35)
 
 Haszno Score: **73**/100
 
@@ -190,7 +184,6 @@ Haszno Score: **73**/100
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **75**
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **64**
 
 ## Neural Concept (1)
 
@@ -292,7 +285,7 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74** · 🆕
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (53)
+## SBB CFF FFS (52)
 
 Haszno Score: **72**/100
 
@@ -342,7 +335,6 @@ Haszno Score: **72**/100
 - [Chef·fe de team Assistance clientèle](https://haszno.com/hu/allasok/kulso/556138) – Elvetia · **66**
 - [Responsable de mandats entretien voie ferrée](https://haszno.com/hu/allasok/kulso/555050) – Elvetia · **71**
 - [Fachspezialist\:in Schaden](https://haszno.com/hu/allasok/kulso/549278) – Elvetia · **69**
-- [Assistant·e clientèle en charge du contrôle des titres de…](https://haszno.com/hu/allasok/kulso/549100) – Elvetia · **66**
 - [Kundenassistent\:in](https://haszno.com/hu/allasok/kulso/545300) – Elvetia · **76**
 - [Mitarbeiter\:in 3D-Geodaten &amp; Lichtraumprofil](https://haszno.com/hu/allasok/kulso/545295) – Elvetia · **72**
 - [Planificateur·trice des ressources en temps réel au Traffic…](https://haszno.com/hu/allasok/kulso/545293) – Elvetia · **74**

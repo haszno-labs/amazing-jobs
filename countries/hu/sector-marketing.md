@@ -641,7 +641,7 @@ Haszno Score: **78**/100
 
 - [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **78**
 
-## Szerencsejatek Zrt. (1)
+## Szerencsejáték Zrt. (1)
 
 Haszno Score: **76**/100
 

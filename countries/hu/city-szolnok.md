@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-33 open jobs · 24 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+31 open jobs · 23 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,17 +110,10 @@ Haszno Score: **78**/100
 
 - [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/781620) – Szolnok · **78**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
+## Stadler Magyarország Kft. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **68**
-
-## Stadler Magyarország Kft. (3)
-
-Haszno Score: **75**/100
-
-- [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Szolnok · **71**
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **81**
 - [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **73**
 

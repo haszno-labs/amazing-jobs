@@ -85,9 +85,9 @@ Haszno Score: **79**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Hong Kong SAR China · remote · **63**
+- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Hong Kong SAR China · remote · **58**
 
 ## Write Edge (2)
 

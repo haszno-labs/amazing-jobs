@@ -1,13 +1,19 @@
 # Italy – Olaszország
 
-4,429 open jobs · 1,127 companies · Haszno Score 67/100 · 🆕 105 new in 24 h
+4,435 open jobs · 1,128 companies · Haszno Score 67/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (105)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
 
+- [Support Customer Interaction Management](https://haszno.com/hu/allasok/kulso/794612) – Adecco Talent Attraction – provincia di Milano · **76** · 🆕
+- [PROGETTISTA ELETTRICO](https://haszno.com/hu/allasok/kulso/794611) – Ali Spa - Filiale di Grosseto – Follonica (GR) · **66** · 🆕
+- [ADDETTO/A AL RIMAGLIO](https://haszno.com/hu/allasok/kulso/794610) – Gi Group SpA Filiale di Rovigo – provincia di Rovigo · **59** · 🆕
+- [OPERAIO MONTATORE](https://haszno.com/hu/allasok/kulso/794609) – Attal Group Filiale di Bari – Brusaporto (BG) · **66** · 🆕
+- [ADDETTO/A MACELLERIA e GASTRONOMIA](https://haszno.com/hu/allasok/kulso/794608) – Manpower RAVENNA Roma – provincia di Ravenna · **72** · 🆕
+- [MANUTENTORE LEGGE 68/1999](https://haszno.com/hu/allasok/kulso/794607) – Ali Spa - Filiale di Grosseto – Grosseto (GR) · **66** · 🆕
 - [Make up Artist Verona - Canale Retail](https://haszno.com/hu/allasok/kulso/792827) – Adecco Talent Attraction – provincia di Verona · **76** · 🆕
 - [ADDETTI/E ALLE PULIZIE PART TIME](https://haszno.com/hu/allasok/kulso/792826) – Etjca SpA Bergamo – Pedrengo (BG) · **64** · 🆕
 - [ADDETTO/A ALLO STAMPAGGIO PLASTICO](https://haszno.com/hu/allasok/kulso/792825) – Eurointerim Lonigo – Italia · **59** · 🆕
@@ -42,13 +48,7 @@
 - [DISEGNATORE/TRICE TECNICO/A](https://haszno.com/hu/allasok/kulso/792796) – Smart Skills Center Agenzia per il Lavoro Filiale di Prato – Prato,Firenze,Pistoia · **57** · 🆕
 - [FALEGNAME](https://haszno.com/hu/allasok/kulso/791188) – Areajob Filiale di Firenze – Campi Bisenzio (FI) · **74** · 🆕
 - [FALEGNAME JUNIOR](https://haszno.com/hu/allasok/kulso/791187) – Areajob Filiale di Firenze – Calenzano (FI) · **64** · 🆕
-- [TECNICO TRASFERTISTA](https://haszno.com/hu/allasok/kulso/791186) – Areajob Filiale di Firenze – Prato (PO) · **64** · 🆕
-- [ADDETTO/A ALLA GALVANICA](https://haszno.com/hu/allasok/kulso/791185) – Areajob Filiale di Firenze – Calenzano (FI) · **64** · 🆕
-- [TORNITORE/TORNITRICE CNC](https://haszno.com/hu/allasok/kulso/791184) – Areajob Filiale di Firenze – Campi Bisenzio (FI) · **64** · 🆕
-- [FRESATORE/FRESATRICE CNC SENIOR](https://haszno.com/hu/allasok/kulso/791183) – Areajob Filiale di Firenze – Calenzano (FI) · **64** · 🆕
-- [IMPIEGATA/O LOGISTICA E FRONT OFFICE](https://haszno.com/hu/allasok/kulso/791182) – Eurointerim Campodarsego – San Giorgio delle Pertiche (PD) · **62** · 🆕
-- [ADDETTO/A ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/791181) – Staff S.p.A. Filiale di Magenta – Magenta (MI) · **64** · 🆕
-- … 65 more, marked 🆕 in the company list (all parts)
+- … 71 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -340,10 +340,11 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (510)
+## Adecco Talent Attraction (511)
 
 Haszno Score: **73**/100
 
+- [Support Customer Interaction Management](https://haszno.com/hu/allasok/kulso/794612) – provincia di Milano · **76** · 🆕
 - [Make up Artist Verona - Canale Retail](https://haszno.com/hu/allasok/kulso/792827) – provincia di Verona · **76** · 🆕
 - [Elettricista Junior](https://haszno.com/hu/allasok/kulso/792824) – provincia di Brescia · **76** · 🆕
 - [Operaio/a di produzione](https://haszno.com/hu/allasok/kulso/792823) – provincia di Ferrara · **76** · 🆕
@@ -1342,10 +1343,12 @@ Haszno Score: **62**/100
 - [MAGAZZINIERE - OPERAIO / A LOGISTICO / A](https://haszno.com/hu/allasok/kulso/612776) – Mozzate (CO) · **62**
 - [MAGAZZINIERE CON PATENTINO MULETTO (M/F)](https://haszno.com/hu/allasok/kulso/612681) – Mozzate (CO) · **62**
 
-## Ali Spa - Filiale di Grosseto (5)
+## Ali Spa - Filiale di Grosseto (7)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [PROGETTISTA ELETTRICO](https://haszno.com/hu/allasok/kulso/794611) – Follonica (GR) · **66** · 🆕
+- [MANUTENTORE LEGGE 68/1999](https://haszno.com/hu/allasok/kulso/794607) – Grosseto (GR) · **66** · 🆕
 - [ADDETTO/ADDETTA CONTABILITà SETTORE TURISMO](https://haszno.com/hu/allasok/kulso/617814) – Grosseto (GR) · **74**
 - [SOUS CHEF](https://haszno.com/hu/allasok/kulso/614203) – Grosseto (GR) · **74**
 - [DISEGNATORE - DISEGNATRICE SETTORE MECCANICO](https://haszno.com/hu/allasok/kulso/613705) – Campagnatico (GR) · **64**
@@ -1824,14 +1827,15 @@ Haszno Score: **72**/100
 - [Elettricista Senior – Responsabile Squadra](https://haszno.com/hu/allasok/kulso/556223) – Busca (CN) · **72**
 - [Tecnico Installatore e Manutentore HVAC](https://haszno.com/hu/allasok/kulso/552866) – Marene (CN) · **72**
 
-## Attal Group Filiale di Bari (4)
+## Attal Group Filiale di Bari (5)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Cene (BG) · **64**
-- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/641925) – Bari (BA) · **62**
-- [ADDETTI VENDITA](https://haszno.com/hu/allasok/kulso/548662) – Massafra (TA) · **62**
-- [SALDATORE](https://haszno.com/hu/allasok/kulso/545426) – Bari (BA) · **72**
+- [OPERAIO MONTATORE](https://haszno.com/hu/allasok/kulso/794609) – Brusaporto (BG) · **66** · 🆕
+- [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Cene (BG) · **66**
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/641925) – Bari (BA) · **64**
+- [ADDETTI VENDITA](https://haszno.com/hu/allasok/kulso/548662) – Massafra (TA) · **64**
+- [SALDATORE](https://haszno.com/hu/allasok/kulso/545426) – Bari (BA) · **74**
 
 ## Attal Group Filiale di Bergamo (9)
 
@@ -3803,6 +3807,12 @@ Haszno Score: **59**/100
 
 - [ADDETTO COLLAUDO SCHEDE ELETTRONICHE](https://haszno.com/hu/allasok/kulso/617889) – provincia di Trento · **59**
 
+## Gi Group SpA Filiale di Rovigo (1)
+
+Haszno Score: **59**/100
+
+- [ADDETTO/A AL RIMAGLIO](https://haszno.com/hu/allasok/kulso/794610) – provincia di Rovigo · **59** · 🆕
+
 ## Gi Group SpA Filiale di Rozzano (5)
 
 Haszno Score: **65**/100
@@ -5556,10 +5566,11 @@ Haszno Score: **59**/100
 
 - [MONTATORE MECCANICO TRASFERTISTA](https://haszno.com/hu/allasok/kulso/616012) – provincia di Pordenone · **59**
 
-## Manpower RAVENNA Roma (2)
+## Manpower RAVENNA Roma (3)
 
-Haszno Score: **60**/100
+Haszno Score: **64**/100
 
+- [ADDETTO/A MACELLERIA e GASTRONOMIA](https://haszno.com/hu/allasok/kulso/794608) – provincia di Ravenna · **72** · 🆕
 - [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/564813) – provincia di Ravenna · **60**
 - [ADDETTO/A ALLA PORTINERIA](https://haszno.com/hu/allasok/kulso/564804) – provincia di Ravenna · **60**
 

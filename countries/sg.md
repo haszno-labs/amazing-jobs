@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-91 open jobs · 57 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+91 open jobs · 57 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,12 +38,12 @@ Haszno Score: **82**/100
 
 ## BJAK (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **73**
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **71**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **73**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **69**
@@ -250,9 +250,9 @@ Haszno Score: **65**/100
 
 ## Paddle (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **80**
+- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **75**
 
 ## PayPal (1)
 

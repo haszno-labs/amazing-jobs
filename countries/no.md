@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Norway · remote · **80**
+- [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Norway · remote · **75**
 
 ## Posten Bring AS (1)
 

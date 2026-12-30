@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-381 open jobs · 54 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+379 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – GitLab – Austria · remote · **81** · 🆕
 - [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
 - [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Voestalpine – Austria · **76** · 🆕
@@ -40,7 +41,7 @@ Haszno Score: **72**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **72**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **72**
 
-## Andritz Group (18)
+## Andritz Group (17)
 
 Haszno Score: **72**/100
 
@@ -59,7 +60,6 @@ Haszno Score: **72**/100
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **71**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **73**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **71**
-- [Support Engineer für SCADA- und OT-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/548298) – Austria · **69**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **76**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
 
@@ -193,6 +193,12 @@ Haszno Score: **75**/100
 - [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/548972) – Rakousko · **75**
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **75**
 - [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **75**
+
+## GitLab (1)
+
+Haszno Score: **81**/100
+
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – Austria · remote · **81** · 🆕
 
 ## Greisinger GmbH (4)
 
@@ -612,13 +618,6 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **67**
-
-## VM Recruitment s.r.o. (2)
-
-Haszno Score: **70**/100
-
-- [Elektrikári \| Rakúsko \| od 2 600 € do 3 200 € mesačne, v čistom \| rakúska pracovná zmluva I zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549582) – Rakúsko · **70**
-- [Skladník \| Výrobný pracovník \| Rakúsko, viacero lokalít \| od 2 600€ v čistom mesačne \| rakúska pracovná zmluva \| ubytovanie zadarmo](https://haszno.com/hu/allasok/kulso/549569) – Rakúsko · **70**
 
 ## Voestalpine (23)
 

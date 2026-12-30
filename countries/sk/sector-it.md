@@ -1,14 +1,16 @@
 # IT · Slovakia – Szlovákia
 
-545 open jobs · 251 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+546 open jobs · 251 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Bloomreach – Slovakia · remote · **80** · 🆕
 - [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Devoteam – Bratislava · **82** · 🆕
+- [IT &amp; OT Security Specialist](https://haszno.com/hu/allasok/kulso/794605) – SHP Group – Bratislava · **76** · 🆕
+- [IT Support Specialist](https://haszno.com/hu/allasok/kulso/794604) – SHP Group – Harmanec · **74** · 🆕
 - [Application &amp; DevOps Specialist pre Tatra Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/784801) – Tatra banka, a.s. – Bratislava · **84** · 🆕
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
 - [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
@@ -1375,6 +1377,13 @@ Haszno Score: **73**/100
 
 - [Network Engineer](https://haszno.com/hu/allasok/kulso/582454) – Remote work · **73**
 
+## SHP Group (2)
+
+Haszno Score: **75**/100
+
+- [IT &amp; OT Security Specialist](https://haszno.com/hu/allasok/kulso/794605) – Bratislava · **76** · 🆕
+- [IT Support Specialist](https://haszno.com/hu/allasok/kulso/794604) – Harmanec · **74** · 🆕
+
 ## Siemens Healthcare s. r. o. (3)
 
 Haszno Score: **60**/100
@@ -1479,12 +1488,6 @@ Haszno Score: **79**/100
 - [Senior DevOps Developer (Kubernetes)](https://haszno.com/hu/allasok/kulso/624408) – Bratislava region · **88**
 - [Lead IT/Business Analyst](https://haszno.com/hu/allasok/kulso/595238) – Bratislava · **70**
 - [Senior Java Developer](https://haszno.com/hu/allasok/kulso/588031) – Plynárenská 5, Bratislava · **79**
-
-## Solver IT s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **67**
 
 ## Spin Master International B.V. (1)
 

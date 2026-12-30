@@ -1,14 +1,13 @@
 # Ukraine – Ukrajna
 
-27 open jobs · 21 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+27 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Playson – Ukraine · remote · **82** · 🆕
 - [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Belkins – Ukraine · **75** · 🆕
-- [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Description Ciklum – Ukraine · **77** · 🆕
 
 ## Alcor (1)
 
@@ -57,7 +56,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77** · 🆕
+- [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77**
 - [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
 ## EverAI (1)

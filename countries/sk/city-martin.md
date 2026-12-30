@@ -1,11 +1,12 @@
 # Martin · Slovakia – Szlovákia
 
-78 open jobs · 63 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+79 open jobs · 63 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – BILLA s.r.o. – Martin · **84** · 🆕
 - [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Atrade24 s. r. o. – Martin · **71** · 🆕
 
 ## Atrade24 s. r. o. (1)
@@ -38,10 +39,11 @@ Haszno Score: **67**/100
 
 - [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
 
-## BILLA s.r.o. (4)
+## BILLA s.r.o. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84** · 🆕
 - [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **79**
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **79**
 - [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **79**

@@ -1,6 +1,6 @@
 # France – Franciaország
 
-728 open jobs · 89 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
+725 open jobs · 88 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,13 +142,12 @@ Haszno Score: **65**/100
 
 - [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
 
-## BIOCODEX (3)
+## BIOCODEX (2)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
 - [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **76**
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **69**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **56**
 
 ## BJAK (1)
 
@@ -174,12 +173,11 @@ Haszno Score: **64**/100
 
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
 
-## Coexya (2)
+## Coexya (1)
 
-Haszno Score: **68**/100
+Haszno Score: **78**/100
 
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **78**
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **58**
 
 ## Comextrans, s.r.o. (1)
 
@@ -287,10 +285,10 @@ Haszno Score: **65**/100
 
 ## Grafana Labs (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80** · 🆕
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **78**
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **73**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**
 
@@ -342,12 +340,6 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **68**
-
-## Kolecto (1)
-
-Haszno Score: **43**/100
-
-- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **43**
 
 ## L'atelier des Chefs (1)
 

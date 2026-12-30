@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 54 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+64 open jobs · 52 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,12 +103,6 @@ Haszno Score: **79**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760789) – Budapest · remote · **79**
 
-## Chargeblast (1)
-
-Haszno Score: **70**/100
-
-- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **70**
-
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
 Haszno Score: **69**/100
@@ -134,10 +128,11 @@ Haszno Score: **76**/100
 
 - [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
 
-## GE Vernova (1)
+## GE Vernova (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
+- [Commercial Counsel — GE Vernova Legal Center of Efficiency](https://haszno.com/hu/allasok/kulso/795731) – Budapest · **83**
 - [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **85**
 
 ## Givaudan (1)
@@ -241,9 +236,9 @@ Haszno Score: **83**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **73**
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **68**
 
 ## Opella (1)
 
@@ -312,12 +307,6 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**
-
-## Vodafone (1)
-
-Haszno Score: **61**/100
-
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **61**
 
 ## VOIS (2)
 

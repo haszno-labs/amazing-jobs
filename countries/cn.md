@@ -1,17 +1,16 @@
 # China – Kína
 
-97 open jobs · 56 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+97 open jobs · 56 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
 - [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
 - [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – Databricks – China · remote · **80** · 🆕
 - [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – Kirin – China · **70** · 🆕
-- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **80** · 🆕
 
 ## ABB (2)
 
@@ -44,9 +43,9 @@ Haszno Score: **73**/100
 
 ## Aghanim (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **76**
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **71**
 
 ## Agilent Technologies (1)
 
@@ -89,7 +88,7 @@ Haszno Score: **75**/100
 
 ## BJAK (18)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
@@ -99,10 +98,10 @@ Haszno Score: **76**/100
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
 - [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76**
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76**
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **73**
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **73**
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **75**
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **71**
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **75**
 - [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **75**
 - [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **73**
@@ -213,9 +212,9 @@ Haszno Score: **73**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **85**
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **80**
 
 ## Fortive (1)
 
@@ -233,7 +232,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80** · 🆕
+- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80**
 
 ## Gilead Sciences (1)
 
@@ -311,9 +310,9 @@ Haszno Score: **75**/100
 
 ## Traveloka (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **60**
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **55**
 
 ## Valeo (1)
 

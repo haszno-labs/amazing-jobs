@@ -18,9 +18,9 @@ Haszno Score: **66**/100
 
 ## Express Luck Europe Electric Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **78**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **75**
 
 ## Fiege (1)
 

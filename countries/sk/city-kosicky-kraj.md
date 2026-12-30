@@ -1,8 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-130 open jobs · 89 companies · Haszno Score 75/100
+131 open jobs · 89 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Konzultant/ka predaja O2 (Košice, OC Aupark)](https://haszno.com/hu/allasok/kulso/794599) – O2 Slovakia, s.r.o. – Košický kraj · **74** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (2)
 
@@ -347,10 +351,11 @@ Haszno Score: **73**/100
 
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/578995) – Košický kraj · **73**
 
-## O2 Slovakia, s.r.o. (2)
+## O2 Slovakia, s.r.o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Konzultant/ka predaja O2 (Košice, OC Aupark)](https://haszno.com/hu/allasok/kulso/794599) – Košický kraj · **74** · 🆕
 - [O2 Biznis špecialista/špecialistka pre firemných klientov – Košice a okolie](https://haszno.com/hu/allasok/kulso/609091) – Košický kraj · **72**
 - [O2 Biznis špecialista/špecialistka pre firemných klientov – Michalovce a okolie](https://haszno.com/hu/allasok/kulso/609090) – Košický kraj · **72**
 

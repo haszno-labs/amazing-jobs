@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T17:58:46.857Z</updated>
+  <updated>2026-12-30T19:11:36.031Z</updated>
   <entry>
     <title>Forward Deployed Marketing Engineer – Improvado</title>
     <id>https://haszno.com/hu/allasok/kulso/793591</id>
@@ -29,6 +29,14 @@
     <published>2026-12-30T13:33:20.000Z</published>
     <updated>2026-12-30T13:33:20.000Z</updated>
     <summary>Mexico · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Data Engineer (TypeScript) - Real Estate - Mexico – Truelogic</title>
+    <id>https://haszno.com/hu/allasok/kulso/795539</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795539"/>
+    <published>2026-12-30T12:25:23.000Z</published>
+    <updated>2026-12-30T12:25:23.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>Senior Engineer Software - International – Paylocity</title>
@@ -397,13 +405,5 @@
     <published>2026-12-27T08:24:33.000Z</published>
     <updated>2026-12-27T08:24:33.000Z</updated>
     <summary>Mexico · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Remote Release Train Engineer (Mexico, MEX, MX) – NTT DATA</title>
-    <id>https://haszno.com/hu/allasok/kulso/738397</id>
-    <link href="https://haszno.com/hu/allasok/kulso/738397"/>
-    <published>2026-12-27T07:59:32.000Z</published>
-    <updated>2026-12-27T07:59:32.000Z</updated>
-    <summary>Mexico · Haszno Score 77/100</summary>
   </entry>
 </feed>

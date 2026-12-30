@@ -258,11 +258,10 @@ Haszno Score: **84**/100
 - [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **79**
 
-## Off Highway Hungary Kft. (2)
+## Off Highway Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **71**
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **76**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
@@ -296,11 +295,12 @@ Haszno Score: **85**/100
 
 - [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **85**
 
-## SEGULA Technologies (1)
+## SEGULA Technologies (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73**
+- [Electronic Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/795733) – Győr · **72**
+- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **76**
 
 ## Teya (2)
 

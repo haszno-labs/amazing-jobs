@@ -1,10 +1,23 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,817 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
+4,822 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## MAHLE Thermal and Fluid Systems Senica s. r. o. (2)
+
+Haszno Score: **76**/100
+
+- [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
+- [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
+
+## MAHLE Thermal and Fluid Systems Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Trainee na oddelení kvality](https://haszno.com/hu/allasok/kulso/567153) – MAHLE Thermal and Fluid Systems Slovakia s.r.o., Námestovo · **71**
 
 ## Maják n.o. (1)
 
@@ -1621,10 +1634,12 @@ Haszno Score: **66**/100
 
 - [Pracovník / pracovníčka SBS - Dunajská Streda](https://haszno.com/hu/allasok/kulso/594514) – Galantská cesta, Dunajská Streda · **66**
 
-## O2 Slovakia, s.r.o. (11)
+## O2 Slovakia, s.r.o. (13)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Konzultant/ka predaja O2 (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/794600) – Banskobystrický kraj · **74** · 🆕
+- [Konzultant/ka predaja O2 (Košice, OC Aupark)](https://haszno.com/hu/allasok/kulso/794599) – Košický kraj · **74** · 🆕
 - [Konzultant/ka predaja O2 Prešov (NOVUM)](https://haszno.com/hu/allasok/kulso/791203) – Prešov · **74** · 🆕
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/785098) – Košice · **74**
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/633594) – Košice · **72**
@@ -1715,6 +1730,12 @@ Haszno Score: **79**/100
 
 - [Hasič záchranár/hasička záchranárka v závodnom hasičskom útvare](https://haszno.com/hu/allasok/kulso/565885) – Atómová elektráreň Mochovce, Mochovce, Kalná nad Hronom · **79**
 - [Hasič záchranár/hasička záchranárka v závodnom hasičskom útvare](https://haszno.com/hu/allasok/kulso/565883) – Atómová elektráreň Jaslovské Bohunice, Jaslovské Bohunice · **79**
+
+## OCTA group s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [OCTA group hľadá kuchára / kuchárku na gril](https://haszno.com/hu/allasok/kulso/794597) – Hlavná 73, Košice · **74** · 🆕
 
 ## ODIMON s. r. o. (1)
 
@@ -2583,12 +2604,6 @@ Haszno Score: **74**/100
 
 - [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547901) – Brezno · **74**
 - [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547290) – Brezno · **74**
-
-## Poľnohospodárske družstvo Dubovce (1)
-
-Haszno Score: **50**/100
-
-- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Vlčkovany, Dubovce · **50**
 
 ## Poľnohospodárske družstvo Krásin (1)
 
