@@ -1,6 +1,6 @@
 # Chile
 
-30 open jobs · 18 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
+28 open jobs · 17 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,12 +12,11 @@
 - [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Snowflake – Chile · **73** · 🆕
 - [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Tenpo – Chile · **70** · 🆕
 
-## BairesDev (2)
+## BairesDev (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/779467) – Chile · remote · **80**
-- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **73**
 
 ## BancoEstado (2)
 
@@ -40,12 +39,6 @@ Haszno Score: **69**/100
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **67**
-
-## Deloitte (1)
-
-Haszno Score: **56**/100
-
-- [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **56**
 
 ## Fundación de Beneficencia Hogar de Cristo (1)
 

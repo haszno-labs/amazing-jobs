@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T07:11:28.406Z</updated>
+  <updated>2026-12-30T08:11:35.101Z</updated>
   <entry>
     <title>Internship in Private Banking – ING Group</title>
     <id>https://haszno.com/hu/allasok/kulso/784952</id>
@@ -95,14 +95,6 @@
     <summary>Utrecht, Netherlands · Haszno Score 74/100</summary>
   </entry>
   <entry>
-    <title>Junior Engineer next-generation Customer Solutions – Deloitte</title>
-    <id>https://haszno.com/hu/allasok/kulso/740345</id>
-    <link href="https://haszno.com/hu/allasok/kulso/740345"/>
-    <published>2026-12-27T16:44:59.516Z</published>
-    <updated>2026-12-27T16:44:59.516Z</updated>
-    <summary>Amsterdam, North Holland, Netherlands · remote · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
     <title>Strategic Account Executive Netherlands – GitLab</title>
     <id>https://haszno.com/hu/allasok/kulso/737156</id>
     <link href="https://haszno.com/hu/allasok/kulso/737156"/>
@@ -171,16 +163,16 @@
     <id>https://haszno.com/hu/allasok/kulso/689767</id>
     <link href="https://haszno.com/hu/allasok/kulso/689767"/>
     <published>2026-12-26T06:22:01.000Z</published>
-    <updated>2026-12-26T06:22:01.000Z</updated>
-    <summary>Netherlands · Haszno Score 67/100</summary>
+    <updated>2026-12-30T08:11:35.101Z</updated>
+    <summary>Netherlands · Haszno Score 62/100</summary>
   </entry>
   <entry>
     <title>Test_621 – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689806</id>
     <link href="https://haszno.com/hu/allasok/kulso/689806"/>
     <published>2026-12-26T06:15:20.000Z</published>
-    <updated>2026-12-26T06:15:20.000Z</updated>
-    <summary>Netherlands · Haszno Score 77/100</summary>
+    <updated>2026-12-30T08:11:35.101Z</updated>
+    <summary>Netherlands · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>Offshore Control Systems Lead Engineer – McDermott</title>
@@ -405,5 +397,13 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-29T04:55:18.595Z</updated>
     <summary>Holandsko · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené – Fareon-Z Nederland B.V.</title>
+    <id>https://haszno.com/hu/allasok/kulso/608730</id>
+    <link href="https://haszno.com/hu/allasok/kulso/608730"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Holandsko · Haszno Score 74/100</summary>
   </entry>
 </feed>

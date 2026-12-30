@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-118 open jobs · 76 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+115 open jobs · 75 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,16 +97,15 @@ Haszno Score: **76**/100
 - [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **76**
 - [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **76**
 
-## Contemporary Amperex Technology Hungary Kft. Cath (7)
+## Contemporary Amperex Technology Hungary Kft. Cath (6)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Debrecen · **78** · 🆕
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84**
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Debrecen · **88**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Debrecen · **84**
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Debrecen · **81**
-- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/300223) – Debrecen · **78**
 - [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **83**
 
 ## Debreceni Javítóintézet (1)
@@ -316,12 +315,6 @@ Haszno Score: **84**/100
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **88**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **79**
 
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **69**
-
 ## McCone Properties (1)
 
 Haszno Score: **67**/100
@@ -502,10 +495,9 @@ Haszno Score: **75**/100
 
 - [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **75**
 
-## Zf Chassis Modules Hungary Kft. (3)
+## Zf Chassis Modules Hungary Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **76**
 - [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **78**
-- [Performance controller](https://haszno.com/hu/allasok/kulso/234255) – Debrecen · **68**

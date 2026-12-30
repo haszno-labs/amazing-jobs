@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-151 open jobs · 93 companies · Haszno Score 72/100
+150 open jobs · 93 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -487,12 +487,11 @@ Haszno Score: **69**/100
 
 - [Merchandiser / ka Pezinok a Senec](https://haszno.com/hu/allasok/kulso/588132) – Bratislavský kraj · **69**
 
-## SOFTEC (2)
+## SOFTEC (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/779609) – Bratislavský kraj · **69**
-- [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/585117) – Bratislavský kraj · **64**
 
 ## Stores inSPORTline SK, s. r. o. (2)
 

@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-62 open jobs · 37 companies · Haszno Score 78/100
+61 open jobs · 36 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -154,9 +154,9 @@ Haszno Score: **75**/100
 
 ## Meta Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **78**
+- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **76**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
 ## Mind-Diák Iskolaszövetkezet (3)
@@ -199,12 +199,6 @@ Haszno Score: **88**/100
 - [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Kecskemét · **86**
 - [GPS alapú, automata kormányzást értékesítő](https://haszno.com/hu/allasok/kulso/775560) – Kecskemét · **88**
 - [Román nyelvű értékesítő](https://haszno.com/hu/allasok/kulso/775558) – Kecskemét · **88**
-
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **73**
 
 ## Smp Hungary (1)
 

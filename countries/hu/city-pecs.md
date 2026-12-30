@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-57 open jobs · 42 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+54 open jobs · 39 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,12 +103,6 @@ Haszno Score: **73**/100
 - [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **73**
 - [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **73**
 
-## Korber Group (1)
-
-Haszno Score: **60**/100
-
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **60**
-
 ## Körber Campus Pécs (1)
 
 Haszno Score: **77**/100
@@ -203,23 +197,11 @@ Haszno Score: **74**/100
 
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **74**
 
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **73**
-
 ## Shell Pécs Zsolnay Vilmos utca 4. (1)
 
 Haszno Score: **78**/100
 
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78**
-
-## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **68**
 
 ## Strauss Metal Kft. (1)
 

@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-100 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+94 open jobs · 57 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,12 +105,6 @@ Haszno Score: **81**/100
 Haszno Score: **58**/100
 
 - [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **58**
-
-## Collibra (1)
-
-Haszno Score: **63**/100
-
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **63**
 
 ## Commvault (1)
 
@@ -305,13 +299,6 @@ Haszno Score: **83**/100
 
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83**
 
-## Scale-X Solutions (2)
-
-Haszno Score: **63**/100
-
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **63**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **63**
-
 ## Scyne Advisory (1)
 
 Haszno Score: **71**/100
@@ -323,12 +310,6 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
-
-## Socket (1)
-
-Haszno Score: **64**/100
-
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **64**
 
 ## Spawnpoint Media (1)
 
@@ -393,22 +374,15 @@ Haszno Score: **81**/100
 
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81**
 
-## WorkWave (1)
-
-Haszno Score: **71**/100
-
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **71**
-
 ## Zone &amp;\#038; Co (1)
 
 Haszno Score: **73**/100
 
 - [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **73**
 
-## Zscaler (3)
+## Zscaler (2)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **85**
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **73**

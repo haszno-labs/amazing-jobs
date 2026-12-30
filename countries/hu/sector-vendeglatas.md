@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-189 open jobs · 93 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+186 open jobs · 91 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,12 +116,6 @@ Haszno Score: **74**/100
 
 - [Cukrász](https://haszno.com/hu/allasok/kulso/629757) – Csaszar · **74**
 
-## Delirest Magyarország Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Szirmabesenyo · **71**
-
 ## Derek Bt. (1)
 
 Haszno Score: **75**/100
@@ -192,14 +186,13 @@ Haszno Score: **73**/100
 
 - [Éjszakás recepciós](https://haszno.com/hu/allasok/kulso/499419) – Budapest · **73**
 
-## Four Seasons (4)
+## Four Seasons (3)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **73**
 - [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **71**
 - [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **71**
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **56**
 
 ## Fresh Corner Restaurants Kft. (3)
 
@@ -285,9 +278,9 @@ Haszno Score: **75**/100
 
 ## JLL (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **78**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **73**
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **71**
 
 ## Kenese Marina Port Zrt. (1)
@@ -605,12 +598,6 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **69**
-
-## Sun Palace Fitness Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **63**
 
 ## Swiss Medical Services Kft. (1)
 

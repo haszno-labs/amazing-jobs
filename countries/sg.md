@@ -1,28 +1,21 @@
 # Singapore – Szingapúr
 
-88 open jobs · 57 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+84 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Newbridge – Singapore · **73** · 🆕
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – AsiaLocalize – Singapore · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – WGT EHR Pte Ltd – Singapore · **78** · 🆕
-- [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Temporal Technologies – Singapore · remote · **82** · 🆕
 
 ## ABeam Consulting (1)
 
 Haszno Score: **62**/100
 
 - [AI Engineering Consultant (Based in Singapore)](https://haszno.com/hu/allasok/kulso/673598) – Singapore · **62**
-
-## Airalo (1)
-
-Haszno Score: **71**/100
-
-- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **71**
 
 ## AsiaLocalize (2)
 
@@ -185,12 +178,6 @@ Haszno Score: **65**/100
 
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65**
 
-## Market Leaders (1)
-
-Haszno Score: **65**/100
-
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **65**
-
 ## Michael Page (1)
 
 Haszno Score: **61**/100
@@ -323,13 +310,12 @@ Haszno Score: **65**/100
 
 - [Senior Associate/Assistant Vice President, Full Stack Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/782615) – Singapore · **65**
 
-## Temporal Technologies (3)
+## Temporal Technologies (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Singapore · remote · **82** · 🆕
+- [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Singapore · remote · **82**
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82**
-- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **68**
 
 ## TikTok (4)
 
@@ -340,13 +326,12 @@ Haszno Score: **63**/100
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **61**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **61**
 
-## Twilio (3)
+## Twilio (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **73**
 - [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **71**
-- [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **66**
 
 ## User Experience Researchers Pte Ltd (2)
 

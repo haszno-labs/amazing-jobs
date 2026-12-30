@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 71/100
+10 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,12 +34,6 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **68**
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Croatia · **70**
 
 ## SALAX, D.O.O. (1)
 

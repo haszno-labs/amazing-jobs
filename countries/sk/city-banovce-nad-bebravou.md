@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-39 open jobs · 22 companies · Haszno Score 73/100
+38 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -132,12 +132,11 @@ Haszno Score: **62**/100
 
 - [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **62**
 
-## SAVYZA, s. r. o. (2)
+## SAVYZA, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
 - [9,70€ – 10,50€hod. \| Hľadáme šikovných ľudí na dlhodobú spoluprácu! Nástup v Januári !](https://haszno.com/hu/allasok/kulso/784815) – Bánovce nad Bebravou · **76**
-- [9,70€ – 10,50€hod. \| Hľadáme šikovných ľudí na dlhodobú spoluprácu! Nástup v Januári !](https://haszno.com/hu/allasok/kulso/574784) – Bánovce nad Bebravou · **62**
 
 ## STEELAG Bánovce s.r.o. (1)
 

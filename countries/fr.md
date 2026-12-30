@@ -1,10 +1,10 @@
 # France – Franciaország
 
-736 open jobs · 93 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
+724 open jobs · 85 companies · Haszno Score 75/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Assistant(e) virtuel(le) freelance (H/F)](https://haszno.com/hu/allasok/kulso/784136) – TheAssistant – France · **70** · 🆕
 - [CDI - Responsable Comptabilité Fournisseur (F/H/X)](https://haszno.com/hu/allasok/kulso/785013) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -29,8 +29,6 @@
 - [Chargé(e) de Clientèle – Logistique Import Chine - Freelance](https://haszno.com/hu/allasok/kulso/783728) – Y Strategie – France · **70** · 🆕
 - [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – France · **88** · 🆕
 - [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
-- [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – Algolia – France · remote · **80** · 🆕
-- [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – Algolia – France · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -38,25 +36,11 @@ Haszno Score: **88**/100
 
 - [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – France · **88** · 🆕
 
-## Accenture France (1)
-
-Haszno Score: **53**/100
-
-- [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **53**
-
 ## ACENSI (1)
 
 Haszno Score: **67**/100
 
 - [Développeur IA H/F](https://haszno.com/hu/allasok/kulso/697452) – Strasbourg, Grand Est, France · **67**
-
-## Ad's up Consulting (3)
-
-Haszno Score: **63**/100
-
-- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **63**
-- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **63**
-- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **63**
 
 ## Advanced Machine Intelligence (3)
 
@@ -122,8 +106,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – France · remote · **80** · 🆕
-- [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – France · remote · **80** · 🆕
+- [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – France · remote · **80**
+- [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – France · remote · **80**
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **78**
 
 ## ALTEN (1)
@@ -131,12 +115,6 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76**
-
-## ASI ® (1)
-
-Haszno Score: **53**/100
-
-- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **53**
 
 ## B.T.D., s.r.o. (1)
 
@@ -209,13 +187,12 @@ Haszno Score: **82**/100
 
 - [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **82**
 
-## Dougs (3)
+## Dougs (2)
 
 Haszno Score: **68**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **68**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
 
 ## DSM (1)
 
@@ -242,12 +219,6 @@ Haszno Score: **87**/100
 Haszno Score: **65**/100
 
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **65**
-
-## Elevenlabs (1)
-
-Haszno Score: **73**/100
-
-- [B2B Marketing - France](https://haszno.com/hu/allasok/kulso/476553) – France · remote · **73**
 
 ## Esker (1)
 
@@ -288,12 +259,6 @@ Haszno Score: **62**/100
 Haszno Score: **75**/100
 
 - [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **75**
-
-## GitLab (1)
-
-Haszno Score: **66**/100
-
-- [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **66**
 
 ## Golden Hire (1)
 
@@ -363,12 +328,6 @@ Haszno Score: **70**/100
 Haszno Score: **48**/100
 
 - [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **48**
-
-## Kong Inc. (1)
-
-Haszno Score: **74**/100
-
-- [Staff Customer Success Manager](https://haszno.com/hu/allasok/kulso/476558) – France · remote · **74**
 
 ## L'atelier des Chefs (1)
 
@@ -962,13 +921,6 @@ Haszno Score: **71**/100
 - [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74**
 - [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**
 
-## Palo Alto Networks (2)
-
-Haszno Score: **68**/100
-
-- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **68**
-- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **68**
-
 ## Pentera (1)
 
 Haszno Score: **68**/100
@@ -1127,21 +1079,21 @@ Haszno Score: **73**/100
 
 ## Sopra Steria (13)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **77**
-- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **77**
-- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **77**
-- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **77**
-- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **77**
-- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **77**
-- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **77**
-- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **77**
-- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **77**
-- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **77**
-- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **77**
-- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **77**
-- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **67**
+- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **72**
+- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **72**
+- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **72**
+- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **72**
+- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **72**
+- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **72**
+- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **72**
+- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **72**
+- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **72**
+- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **72**
+- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **72**
+- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **72**
+- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **62**
 
 ## Speechify (2)
 
@@ -1149,12 +1101,6 @@ Haszno Score: **70**/100
 
 - [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **70**
 - [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **70**
-
-## SproClub (1)
-
-Haszno Score: **65**/100
-
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **65**
 
 ## Talent Quanta (3)
 

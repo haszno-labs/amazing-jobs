@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+176 open jobs · 105 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **73**/100
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **69**
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **64**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
@@ -142,13 +142,7 @@ Haszno Score: **78**/100
 - [(szak) ápoló](https://haszno.com/hu/allasok/kulso/358221) – Budapest · **78**
 - [Ápoló - szakápoló-segédápoló](https://haszno.com/hu/allasok/kulso/358220) – Budapest · **78**
 
-## Carahr Ltd. (1)
-
-Haszno Score: **56**/100
-
-- [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **56**
-
-## Ceva Santé Animale (3)
+## CEVA SANTE ANIMALE (3)
 
 Haszno Score: **75**/100
 
@@ -227,18 +221,6 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Budapest · **73**
-
-## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **68**
-
-## Fagron Magyarország Kft. (1)
-
-Haszno Score: **56**/100
-
-- [Patikalátogató](https://haszno.com/hu/allasok/kulso/157121) – Hungary · **56**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -353,12 +335,6 @@ Haszno Score: **73**/100
 
 - [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **73**
 
-## Koncz Medikids Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **65**
-
 ## Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. (1)
 
 Haszno Score: **71**/100
@@ -411,9 +387,9 @@ Haszno Score: **83**/100
 - [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **83**
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **83**
 
-## Medicare Zrt. (14)
+## Medicare Zrt. (13)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **83**
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Budapest · **83**
@@ -428,7 +404,6 @@ Haszno Score: **82**/100
 - [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
 - [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Paks · **74**
 - [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Paks · **74**
-- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **61**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -573,15 +548,14 @@ Haszno Score: **75**/100
 - [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760880) – Budapest · **75**
 - [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Debrecen · **75**
 
-## Richter Gedeon Nyrt. (5)
+## Richter Gedeon Nyrt. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **83**
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **73**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Tolna · **70**
-- [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **69**
 
 ## Sarvari Szent Laszlo Kórház (1)
 
@@ -597,9 +571,9 @@ Haszno Score: **71**/100
 
 ## Semmelweis University (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **82**
+- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **77**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **77**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **77**
 

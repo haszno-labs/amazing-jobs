@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-15 open jobs · 9 companies · Haszno Score 76/100
+13 open jobs · 8 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,13 +22,12 @@ Haszno Score: **77**/100
 
 - [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **77**
 
-## HyperHug (3)
+## HyperHug (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **69**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
-- [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **66**
 
 ## Mayflower (1)
 
@@ -51,12 +50,6 @@ Haszno Score: **84**/100
 - [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **84**
 - [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **84**
 - [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **84**
-
-## Sumsub (1)
-
-Haszno Score: **66**/100
-
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **66**
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

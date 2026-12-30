@@ -1,6 +1,6 @@
 # China – Kína
 
-98 open jobs · 56 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+93 open jobs · 54 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -174,14 +174,13 @@ Haszno Score: **71**/100
 
 - [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **71**
 
-## Danaher (4)
+## Danaher (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **75**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
-- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **68**
 
 ## Deloitte (3)
 
@@ -238,12 +237,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – China · **70** · 🆕
-
-## Orange Connex (1)
-
-Haszno Score: **51**/100
-
-- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **51**
 
 ## PeopleScope (Asia) (1)
 
@@ -319,20 +312,12 @@ Haszno Score: **63**/100
 
 - [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **63**
 
-## Welo Global (4)
+## Welo Global (2)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **83**
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **73**
-- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **69**
-- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **69**
-
-## Z1 Tech (1)
-
-Haszno Score: **65**/100
-
-- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **65**
 
 ## 北京汽车研究总院有限公司 (1)
 

@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-57 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+56 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,12 +20,11 @@ Haszno Score: **74**/100
 
 - [Zdravotná sestra - ambulancia PZS](https://haszno.com/hu/allasok/kulso/582012) – Topoľčany · **74**
 
-## BENU / PHOENIX (2)
+## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/784807) – Topoľčany · **78** · 🆕
-- [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **73**
 
 ## Brueckner Slovakia, s.r.o. (2)
 

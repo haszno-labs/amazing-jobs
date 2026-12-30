@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-476 open jobs · 275 companies · Haszno Score 74/100
+475 open jobs · 275 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1363,12 +1363,11 @@ Haszno Score: **79**/100
 
 - [Pekár/Pomocný Pekár v kváskovej pekárni OKOLO](https://haszno.com/hu/allasok/kulso/582387) – Mlynské nivy 10, Bratislava · **79**
 
-## RAVEN a. s. (3)
+## RAVEN a. s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/784987) – Robotnícka 1, Považská Bystrica · **76**
-- [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590410) – Robotnícka 1, Považská Bystrica · **67**
 - [Operátor pre automatizované deliace centrum s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/575261) – Robotnícka 1, Považská Bystrica · **73**
 
 ## RECARO Aircraft Seating (2)

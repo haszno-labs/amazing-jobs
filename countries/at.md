@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-380 open jobs · 53 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+378 open jobs · 52 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,11 +90,10 @@ Haszno Score: **72**/100
 
 - [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **72**
 
-## ecosio (2)
+## ecosio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **68**
 - [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **78**
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
@@ -347,9 +346,9 @@ Haszno Score: **76**/100
 
 ## PKE (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **67**
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **62**
 
 ## Pytloun Hotels Management s.r.o. (3)
 
@@ -651,9 +650,3 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **65**
-
-## Zscaler (1)
-
-Haszno Score: **70**/100
-
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **70**

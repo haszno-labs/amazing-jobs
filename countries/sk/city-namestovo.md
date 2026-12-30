@@ -1,6 +1,6 @@
 # Námestovo · Slovakia – Szlovákia
 
-23 open jobs · 11 companies · Haszno Score 75/100
+22 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,13 +17,12 @@ Haszno Score: **69**/100
 
 - [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **69**
 
-## ELMAR - SK, s.r.o. (4)
+## ELMAR - SK, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/784967) – Námestovo · **82**
 - [Pracovník/čka na umývanie riadu – The American Bar](https://haszno.com/hu/allasok/kulso/772443) – Námestovo · **78**
-- [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **73**
 - [Upratovačka - Cez víkendy - Brigáda](https://haszno.com/hu/allasok/kulso/578956) – Námestovo · **79**
 
 ## ELSPOL - SK, s. r. o. (1)

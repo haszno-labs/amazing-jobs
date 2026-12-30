@@ -1,14 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-204 open jobs · 121 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+201 open jobs · 118 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
-- [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – REIZ TECH UAB – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Randstad Hungary – Budapest · **82** · 🆕
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
@@ -83,9 +82,9 @@ Haszno Score: **83**/100
 
 ## Baker McKenzie (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Part-time Internship](https://haszno.com/hu/allasok/kulso/659253) – Budapest · **75**
+- [Part-time Internship](https://haszno.com/hu/allasok/kulso/659253) – Budapest · **70**
 
 ## Banab s.r.o. (1)
 
@@ -337,9 +336,9 @@ Haszno Score: **75**/100
 
 ## Formlabs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/679759) – Budapest · **77**
+- [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/679759) – Budapest · **72**
 
 ## FrieslandCampina (1)
 
@@ -443,9 +442,9 @@ Haszno Score: **78**/100
 
 ## Kardex (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **75**
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
 
 ## Klinikum Oldenburg gGmbH (1)
 
@@ -583,12 +582,6 @@ Haszno Score: **78**/100
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80**
 - [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **75**
 
-## Nestle Enterprises SA (1)
-
-Haszno Score: **60**/100
-
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **60**
-
 ## Nestlé USA (1)
 
 Haszno Score: **70**/100
@@ -634,12 +627,6 @@ Haszno Score: **77**/100
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/585361) – Maďarsko · **77**
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/548209) – Maďarsko · **77**
 
-## Prodiák Iskolaszövetkezet (1)
-
-Haszno Score: **67**/100
-
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **67**
-
 ## Puppetworks Budapest Produkcios Kft. (2)
 
 Haszno Score: **75**/100
@@ -667,17 +654,11 @@ Haszno Score: **80**/100
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **82**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 
-## REIZ TECH UAB (1)
-
-Haszno Score: **65**/100
-
-- [GERMAN-SPEAKING SERVER &amp; INFRASTRUCTURE SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/782915) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65** · 🆕
-
 ## Rheinmetall (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **82**
+- [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **77**
 
 ## Ruby (1)
 

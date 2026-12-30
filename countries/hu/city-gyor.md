@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-72 open jobs · 53 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+69 open jobs · 52 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -143,12 +143,11 @@ Haszno Score: **70**/100
 - [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **70** · 🆕
 - [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/781583) – Győr · **70** · 🆕
 
-## Gyori Szakkepzesi Centrum (2)
+## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Győr · **83**
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **71**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -232,13 +231,12 @@ Haszno Score: **79**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **79**
 
-## Matusz Vad Zrt. (3)
+## Matusz Vad Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **83**
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **86**
-- [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **73**
 
 ## Medicare Zrt. (1)
 
@@ -291,12 +289,6 @@ Haszno Score: **81**/100
 
 - [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83**
 - [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **78**
-
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Karbantartó gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/524204) – Győr · **73**
 
 ## Pepco Hungary Kft. (1)
 

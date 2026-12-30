@@ -446,12 +446,11 @@ Haszno Score: **67**/100
 
 - [Zdravotná sestra ( m/ž) Koordinátor/ka ADOS Rimavská Sobota](https://haszno.com/hu/allasok/kulso/596044) – Banskobystrický kraj · **67**
 
-## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (2)
+## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **77**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/785085) – Nové Zámky · **77**
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
 
 ## ADOS Partizánske, s.r.o. (1)
 
@@ -2527,13 +2526,6 @@ Haszno Score: **72**/100
 - [Práca pre barmana/barmanku na zimnú sezónu aj celý rok v príjemnom prostredí](https://haszno.com/hu/allasok/kulso/772482) – Bachledova dolina, Ždiar-Bachledova dolina · **76**
 - [Kuchár/kuchárka v horskom stredisku BACHLEDKA Ski &amp; Sun - ASAP](https://haszno.com/hu/allasok/kulso/592739) – Bachledka Ski &amp; Sun, Bachledova dolina, Ždiar · **67**
 
-## BairesDev (2)
-
-Haszno Score: **65**/100
-
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **65**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **65**
-
 ## BaK TRANS s.r.o. (1)
 
 Haszno Score: **58**/100
@@ -2982,14 +2974,13 @@ Haszno Score: **72**/100
 
 - [Hľadáme zručného elektroúdržbára/ku do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/588412) – Priemyselná 5471 · **72**
 
-## BENU / PHOENIX (31)
+## BENU / PHOENIX (30)
 
 Haszno Score: **74**/100
 
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/784807) – Topoľčany · **78** · 🆕
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – Poprad · **78**
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76**
-- [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **73**
 - [Farmaceutický laborant/Farmaceutická laborantka - OD Kaufland Galanta](https://haszno.com/hu/allasok/kulso/587060) – Trnavský kraj · **76**
 - [Farmaceut / farmaceutka - OC Kvetoslavov](https://haszno.com/hu/allasok/kulso/585648) – Kvetoslavov · **73**
 - [Farmaceut / farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/585647) – Nitra · **73**
@@ -4770,12 +4761,6 @@ Haszno Score: **76**/100
 
 - [Zubný lekár/lekárka](https://haszno.com/hu/allasok/kulso/578943) – Sabinov · **76**
 
-## Cloudbeds (1)
-
-Haszno Score: **64**/100
-
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **64**
-
 ## CloudTalk (2)
 
 Haszno Score: **73**/100
@@ -5263,9 +5248,9 @@ Haszno Score: **74**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **75**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **73**
 
-## ČSOB Finančná skupina (84)
+## ČSOB Finančná skupina (83)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/784806) – Zvolen · **78** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/778104) – Bratislava · **76**
@@ -5303,7 +5288,6 @@ Haszno Score: **73**/100
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
-- [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **69**
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **71**
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588232) – Žilinský kraj · **71**
 - [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588231) – Nitriansky kraj · **71**
@@ -6228,11 +6212,12 @@ Haszno Score: **74**/100
 - [Stavbyvedúci - Pozemné stavby](https://haszno.com/hu/allasok/kulso/595306) – Senec · **68**
 - [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
 
-## Devoteam (1)
+## Devoteam (2)
 
-Haszno Score: **60**/100
+Haszno Score: **83**/100
 
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **60**
+- [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Bratislava · **84** · 🆕
+- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Bratislava · **82** · 🆕
 
 ## Dexfinity (1)
 
@@ -6253,13 +6238,12 @@ Haszno Score: **74**/100
 
 - [Software Testing / Quality Assurance](https://haszno.com/hu/allasok/kulso/588128) – Poprad · **74**
 
-## DHL Express (3)
+## DHL Express (2)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76** · 🆕
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **56**
 
 ## DHL Group (16)
 
@@ -7091,7 +7075,7 @@ Haszno Score: **76**/100
 
 - [Vedúci/vedúca prevádzky záložne](https://haszno.com/hu/allasok/kulso/585470) – Bratislava · **76**
 
-## EC Pharmacies s. r. o. (17)
+## EC Pharmacies s. r. o. (16)
 
 Haszno Score: **73**/100
 
@@ -7101,7 +7085,6 @@ Haszno Score: **73**/100
 - [Zodpovedný farmaceut/Zodpovedná farmaceutka – stabilná práca PO–PIA + nástupný bonus](https://haszno.com/hu/allasok/kulso/650946) – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **76**
 - [Zodpovedný farmaceut/Zodpovedná farmaceutka v Leviciach](https://haszno.com/hu/allasok/kulso/592058) – Levice · **67**
 - [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **69**
-- [Regionálny farmaceut/Regionálna farmaceutka (nástupný bonus 3 000 Eur)](https://haszno.com/hu/allasok/kulso/592002) – Žilinský kraj, Trenčiansky kraj · **69**
 - [Farmaceut/farmaceutka – stabilná práca PO–PIA + nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/591017) – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **69**
 - [Zodpovedný farmaceut/farmaceutka v Hnúšti - zákl. mzda od 2300 EUR, nástupný bonus\: 5000 EUR](https://haszno.com/hu/allasok/kulso/588000) – Hnúšťa · **73**
 - [Zodpovedný farmaceut/farmaceutka v Stropkove - zákl. mzda od 2300 EUR, nástupný bonus\: 5000 EUR](https://haszno.com/hu/allasok/kulso/587129) – Stropkov · **73**
@@ -7252,3 +7235,18 @@ Haszno Score: **52**/100
 
 - [TOP čašník a predavač](https://haszno.com/hu/allasok/kulso/578924) – Ľubochňa · **60**
 - [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **44**
+
+## EKOfence, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vedúci/a pobočky v plotovom centre - Prešov](https://haszno.com/hu/allasok/kulso/633302) – Prešov · **77**
+
+## EKOFLUID, s.r.o. (4)
+
+Haszno Score: **78**/100
+
+- [Elektrikár/ka junior/ka](https://haszno.com/hu/allasok/kulso/588071) – Ku Bratke, Levice · **79**
+- [Pracovník/čka povrchovej úpravy](https://haszno.com/hu/allasok/kulso/587762) – Ku Bratke, Levice · **79**
+- [Technický/á manažér/ka - náhradné diely a zákaznícky servis](https://haszno.com/hu/allasok/kulso/579011) – Ku Bratke 5189, Levice · **77**
+- [Delivery Lead Onsite Service (m/ž)](https://haszno.com/hu/allasok/kulso/576648) – Ku Bratke, Levice · **77**

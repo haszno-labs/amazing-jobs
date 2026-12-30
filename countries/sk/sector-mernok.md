@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-736 open jobs · 377 companies · Haszno Score 74/100
+735 open jobs · 377 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1488,12 +1488,11 @@ Haszno Score: **81**/100
 - [Technik/čka prototypovej montáže a testovania (R&amp;D)](https://haszno.com/hu/allasok/kulso/576405) – Košice · **83**
 - [Supplier Quality Engineer (Global position)](https://haszno.com/hu/allasok/kulso/566493) – Košice · **81**
 
-## MinebeaMitsumi Europe (2)
+## MinebeaMitsumi Europe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **75**
-- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **70**
 
 ## MINIT SLOVAKIA, spol. s r. o. (2)
 

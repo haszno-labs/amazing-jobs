@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-544 open jobs · 249 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+542 open jobs · 249 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Devoteam – Bratislava · **82** · 🆕
 - [Application &amp; DevOps Specialist pre Tatra Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/784801) – Tatra banka, a.s. – Bratislava · **84** · 🆕
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
 - [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
@@ -151,13 +152,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [QA - Tester / Testerka Aplikácií](https://haszno.com/hu/allasok/kulso/578915) – Mudroňova 20, Bratislava · **70**
-
-## BairesDev (2)
-
-Haszno Score: **65**/100
-
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **65**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **65**
 
 ## Be Lenka s.r.o. (1)
 
@@ -398,6 +392,12 @@ Haszno Score: **82**/100
 - [AI SERVICES - Senior DevOps Engineer in Košice](https://haszno.com/hu/allasok/kulso/545053) – Košice · **79**
 - [AI SERVICES - Senior DevOps Engineer in Bratislava](https://haszno.com/hu/allasok/kulso/545052) – Bratislava · **79**
 - [SAP Change &amp; Transformation Manager](https://haszno.com/hu/allasok/kulso/544836) – Bratislava · **86**
+
+## Devoteam (1)
+
+Haszno Score: **82**/100
+
+- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Bratislava · **82** · 🆕
 
 ## DHA a.s. (1)
 
@@ -1443,12 +1443,11 @@ Haszno Score: **68**/100
 
 - [Správca prevádzky IT ( Správca IT systémov a používateľskej podpory )](https://haszno.com/hu/allasok/kulso/575222) – Záhradnícka, Bratislava · **68**
 
-## SOFTEC (4)
+## SOFTEC (3)
 
 Haszno Score: **64**/100
 
 - [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/779609) – Bratislavský kraj · **69**
-- [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/585117) – Bratislavský kraj · **64**
 - [IT Solution Architect (F/M) – poď s nami tvoriť riešenia, ktoré ľudia reálne používajú](https://haszno.com/hu/allasok/kulso/578951) – Bratislava · **61**
 - [IT Analyst / Business Consultant (F/M) - buď partnerom pri tvorbe riešení, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/578949) – Bratislava · **61**
 

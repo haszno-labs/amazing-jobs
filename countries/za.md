@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-37 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+34 open jobs · 23 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,12 +114,6 @@ Haszno Score: **72**/100
 
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **72**
 
-## NTT DATA (1)
-
-Haszno Score: **65**/100
-
-- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **65**
-
 ## NVIDIA (1)
 
 Haszno Score: **70**/100
@@ -132,12 +126,11 @@ Haszno Score: **75**/100
 
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **75**
 
-## Productive Playhouse (2)
+## Productive Playhouse (1)
 
 Haszno Score: **70**/100
 
 - [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **70**
-- [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **70**
 
 ## QuickTeam (1)
 
@@ -151,12 +144,6 @@ Haszno Score: **75**/100
 
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75**
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75**
-
-## TMA Proactive Partners (1)
-
-Haszno Score: **65**/100
-
-- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**
 
 ## Veolia (1)
 

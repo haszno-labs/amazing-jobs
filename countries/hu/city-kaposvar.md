@@ -18,10 +18,10 @@ Haszno Score: **78**/100
 
 ## J Star Motion Hungary Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **76**
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **76**
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **74**
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **74**
 
 ## Jetwing Hungary Kft. (1)
 

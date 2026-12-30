@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-375 open jobs · 192 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+374 open jobs · 192 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -492,7 +492,7 @@ Haszno Score: **84**/100
 
 - [Hľadáme skúseného autoelektrikára/autoelektrikárku s §22 - Škoda, VW - IMPA Nitra](https://haszno.com/hu/allasok/kulso/772311) – Nitra · **84**
 
-## INDEX NOSLUŠ s.r.o. (11)
+## INDEX NOSLUŠ s.r.o. (10)
 
 Haszno Score: **80**/100
 
@@ -506,7 +506,6 @@ Haszno Score: **80**/100
 - [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585500) – Nitra · **81**
 - [Poď pracovať ako operátor/ka v automotive v Nitre\: Práca bez víkendov so stabilným príjmom!](https://haszno.com/hu/allasok/kulso/578306) – Nitra - Dolné Krškany, Nitra · **82**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **70**
-- [SKLADNÍK s VZV (m/ž) – práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/554929) – Nitra · **79**
 
 ## Inditex Slovakia, s. r. o. (1)
 

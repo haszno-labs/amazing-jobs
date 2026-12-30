@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,111 open jobs · 559 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+1,107 open jobs · 558 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -856,12 +856,6 @@ Haszno Score: **82**/100
 - [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/545600) – Košice · **81**
 - [PTP Process Manager Senior](https://haszno.com/hu/allasok/kulso/545046) – Bratislava · **81**
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **84**
-
-## Devoteam (1)
-
-Haszno Score: **60**/100
-
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **60**
 
 ## DHL Group (5)
 
@@ -1799,14 +1793,13 @@ Haszno Score: **74**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **74**
 
-## KONE (4)
+## KONE (3)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84**
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **79**
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **64**
 
 ## KONE Business Services (5)
 
@@ -2245,14 +2238,13 @@ Haszno Score: **82**/100
 - [Project coordinator junior](https://haszno.com/hu/allasok/kulso/579331) – Mobis Slovakia s.r.o., Gbeľany · **85**
 - [Zákaznícky/a Špecialista/ka kvality](https://haszno.com/hu/allasok/kulso/579316) – Mobis Slovakia s.r.o., Gbeľany · **81**
 
-## Modivo Slovakia, s. r. o. (7)
+## Modivo Slovakia, s. r. o. (6)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [VM špecialista (M/Ž) na 35 hod. týždenne v predajni Eobuv Bratislava Eurovea (ranné zmeny)](https://haszno.com/hu/allasok/kulso/784811) – Bratislava · **76**
 - [Hľadáme Team Leadera pre HalfPrice v OC Promenada (m/ž)](https://haszno.com/hu/allasok/kulso/772544) – Nitra · **76**
 - [Team Leader (m/ž) HalfPrice - Bory Mall, Bratislava](https://haszno.com/hu/allasok/kulso/595218) – Bratislava · **62**
-- [VM špecialista (M/Ž) na 35 hod. týždenne v predajni Eobuv Bratislava Eurovea (ranné zmeny)](https://haszno.com/hu/allasok/kulso/591658) – Bratislava · **62**
 - [VM špecialista (M/Ž) na 30 hod. týždenne v predajni CCC Bratislava NIVY (ranné zmeny)](https://haszno.com/hu/allasok/kulso/588423) – Bratislava · **62**
 - [Human Resources Business Partner – HalfPrice](https://haszno.com/hu/allasok/kulso/567207) – Bratislava · **71**
 - [Hľadáme Team Leadera pre HalfPrice v OC Mirage (m/ž)](https://haszno.com/hu/allasok/kulso/565662) – Žilina · **71**
@@ -3129,13 +3121,12 @@ Haszno Score: **62**/100
 
 - [Erasmus+ koordinátor/ka krátkodobých mobilít (BIP) - 50% úväzok](https://haszno.com/hu/allasok/kulso/594587) – Vazovova, Bratislava · **62**
 
-## Slovenské elektrárne, a.s. (14)
+## Slovenské elektrárne, a.s. (13)
 
 Haszno Score: **81**/100
 
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/784805) – Kalná nad Hronom · **86** · 🆕
 - [Špecialista komunikácie - interná komunikácia \| text, foto a video (m/ž)](https://haszno.com/hu/allasok/kulso/608724) – Bratislava · **82**
-- [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/590402) – Kalná nad Hronom · **77**
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/587814) – Bratislava · **79**
 - [Špecialista pre spory a medzinárodné sankcie (m/ž)](https://haszno.com/hu/allasok/kulso/582369) – Bratislava · **79**
 - [Špecialista pre psychickú pracovnú spôsobilosť (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/579102) – Kalná nad Hronom · **79**

@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 78/100
+17 open jobs · 15 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,17 +34,11 @@ Haszno Score: **73**/100
 
 - [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **73**
 
-## Magyar Allamkincstar (1)
-
-Haszno Score: **73**/100
-
-- [Felülvizsgálati és ellenőrzési referens (Szekszárd)](https://haszno.com/hu/allasok/kulso/507655) – Szekszárd · **73**
-
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **80**
+- [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **78**
 
 ## Mbh Bank Nyrt. (1)
 

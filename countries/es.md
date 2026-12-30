@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-238 open jobs · 110 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+232 open jobs · 107 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,9 +116,9 @@ Haszno Score: **70**/100
 
 ## Boston Scientific (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **73**
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **68**
 
 ## Canonical (1)
 
@@ -257,12 +257,11 @@ Haszno Score: **71**/100
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **70**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **70**
 
-## GitLab (2)
+## GitLab (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **76**
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **73**
 
 ## Global Omnium (1)
 
@@ -326,12 +325,11 @@ Haszno Score: **68**/100
 
 - [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **68**
 
-## Initium Software (2)
+## Initium Software (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **70**
-- [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **63**
 
 ## Intertek (1)
 
@@ -426,24 +424,17 @@ Haszno Score: **74**/100
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **77**
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **70**
 
-## Mozilla (2)
+## Mozilla (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Spain · **70**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **65**
 
 ## Nombre (1)
 
 Haszno Score: **65**/100
 
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **65**
-
-## OCX (1)
-
-Haszno Score: **55**/100
-
-- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **55**
 
 ## OGA.ai (1)
 
@@ -481,12 +472,6 @@ Haszno Score: **76**/100
 Haszno Score: **81**/100
 
 - [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **81**
-
-## Ping Identity (1)
-
-Haszno Score: **67**/100
-
-- [Strategic Account Executive (Spain)](https://haszno.com/hu/allasok/kulso/468224) – Spain · remote · **67**
 
 ## Precision Medicine Group (1)
 
@@ -649,20 +634,20 @@ Haszno Score: **73**/100
 
 ## Sopra Steria (13)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **77**
-- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **77**
-- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **67**
-- [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Spain · **77**
-- [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Spain · **77**
-- [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Spain · **67**
-- [Coordinador/a Calidad](https://haszno.com/hu/allasok/kulso/689808) – Spain · **77**
-- [Programador Junior](https://haszno.com/hu/allasok/kulso/689801) – Spain · **77**
-- [Programador/a java prueba](https://haszno.com/hu/allasok/kulso/689795) – Spain · **77**
-- [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Spain · **77**
-- [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Spain · **77**
-- [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Spain · **77**
+- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **72**
+- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **72**
+- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **62**
+- [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Spain · **72**
+- [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Spain · **72**
+- [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Spain · **62**
+- [Coordinador/a Calidad](https://haszno.com/hu/allasok/kulso/689808) – Spain · **72**
+- [Programador Junior](https://haszno.com/hu/allasok/kulso/689801) – Spain · **72**
+- [Programador/a java prueba](https://haszno.com/hu/allasok/kulso/689795) – Spain · **72**
+- [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Spain · **72**
+- [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Spain · **72**
+- [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Spain · **72**
 - [Analista Programador/a Natural](https://haszno.com/hu/allasok/kulso/602929) – Spain · **70**
 
 ## SoSafe (1)
@@ -676,12 +661,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior Digital Forensics &amp; Incident Response Engineer (Microsoft Security)](https://haszno.com/hu/allasok/kulso/783007) – Spain · **70** · 🆕
-
-## Superside (1)
-
-Haszno Score: **67**/100
-
-- [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **67**
 
 ## Sweetcarolinatravels (3)
 
@@ -758,9 +737,9 @@ Haszno Score: **66**/100
 
 ## Viseven (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **73**
+- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **68**
 
 ## Vitae Consultores (1)
 

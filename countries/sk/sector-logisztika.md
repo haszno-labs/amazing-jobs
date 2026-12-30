@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-150 open jobs · 107 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+149 open jobs · 107 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -384,12 +384,11 @@ Haszno Score: **71**/100
 - [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **67**
 - [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **73**
 
-## Lunys, s.r.o. (2)
+## Lunys, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **81**/100
 
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **81**
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **51**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 

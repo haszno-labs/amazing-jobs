@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-23 open jobs · 16 companies · Haszno Score 76/100
+20 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,20 +41,12 @@ Haszno Score: **77**/100
 
 - [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **77**
 
-## Magyar Allamkincstar (1)
+## Mbh Bank Nyrt. (2)
 
-Haszno Score: **73**/100
-
-- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **73**
-
-## Mbh Bank Nyrt. (4)
-
-Haszno Score: **77**/100
+Haszno Score: **85**/100
 
 - [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Békéscsaba · **88**
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **81**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **69**
-- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **69**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

@@ -1,13 +1,14 @@
 # Ecuador
 
-9 open jobs · 6 companies · Haszno Score 72/100
+10 open jobs · 6 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## BairesDev (1)
+## BairesDev (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/785773) – Ecuador · remote · **80**
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/625551) – Ecuador · remote · **73**
 
 ## Canonical (1)

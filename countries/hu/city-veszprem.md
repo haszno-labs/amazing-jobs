@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-41 open jobs · 33 companies · Haszno Score 76/100
+40 open jobs · 32 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,12 +149,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **75**
-
-## Rapko Door Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **73**
 
 ## Szerencsejatek Zrt. (1)
 

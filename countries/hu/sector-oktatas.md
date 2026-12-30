@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-88 open jobs · 62 companies · Haszno Score 74/100
+83 open jobs · 59 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,9 +131,9 @@ Haszno Score: **70**/100
 
 ## Egri Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **70**
+- [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
 
 ## Érdi Tankerületi Központ (3)
 
@@ -160,12 +160,6 @@ Haszno Score: **64**/100
 Haszno Score: **80**/100
 
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **80**
-
-## Gyori Szakkepzesi Centrum (1)
-
-Haszno Score: **71**/100
-
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **71**
 
 ## Győri Tankerületi Központ (1)
 
@@ -214,12 +208,11 @@ Haszno Score: **73**/100
 
 - [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **73**
 
-## Kazincbarcikai Tankerületi Központ (2)
+## Kazincbarcikai Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **75**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **59**
 
 ## Kecskeméti Tankerületi Központ (1)
 
@@ -276,12 +269,6 @@ Haszno Score: **78**/100
 
 - [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **78**
 
-## Prohuman Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **76**
-
 ## Reformatus Szeretetszolgalat (1)
 
 Haszno Score: **70**/100
@@ -293,13 +280,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **78**
-
-## Rgm Solution Kft. (2)
-
-Haszno Score: **61**/100
-
-- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **63**
-- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **59**
 
 ## Sárospataki Tankerületi Központ (2)
 

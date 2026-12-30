@@ -1,25 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,211 open jobs · 1,211 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,192 open jobs · 1,212 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Welo Global (8)
-
-Haszno Score: **78**/100
-
-- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
-- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
-- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
-- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **78**
-- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **68**
-- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
-- [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
-- [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
 
 ## WeRobot - Beyond digital (2)
 
@@ -57,11 +44,12 @@ Haszno Score: **67**/100
 
 - [Private Credit Analyst](https://haszno.com/hu/allasok/kulso/1637) – remote · **67**
 
-## Wintermeyer Ventures (2)
+## Wintermeyer Ventures (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80** · 🆕
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/785273) – remote · **80** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80**
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **67**
 
 ## WIRE IT (19)
@@ -218,12 +206,12 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
-- [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **72**
+- [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **67**
 - [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **67**
 - [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 

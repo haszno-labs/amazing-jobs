@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,351 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,344 open jobs · 1,110 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2036,24 +2036,17 @@ Haszno Score: **73**/100
 
 - [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **73**
 
-## Datadog (1)
-
-Haszno Score: **72**/100
-
-- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **72**
-
 ## Dedalus (1)
 
 Haszno Score: **72**/100
 
 - [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **72**
 
-## Deloitte (2)
+## Deloitte (1)
 
-Haszno Score: **71**/100
+Haszno Score: **82**/100
 
 - [Experienced - AI Developer - NextHub Bari](https://haszno.com/hu/allasok/kulso/780583) – Bari, Apulia, Italy · **82**
-- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **59**
 
 ## Dinamica Jobs - Agenzia per il Lavoro 7 (1)
 
@@ -2912,12 +2905,6 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [ADDETTO/A ALLA PRODUZIONE turni diurni](https://haszno.com/hu/allasok/kulso/549985) – Monticello Conte Otto (VI) · **69**
-
-## EverAI (1)
-
-Haszno Score: **73**/100
-
-- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **73**
 
 ## Evonik Industries AG (1)
 
@@ -4328,12 +4315,6 @@ Haszno Score: **69**/100
 - [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **74**
 - [GUARDIA GIURATA - LECCO](https://haszno.com/hu/allasok/kulso/544095) – provincia di Lecco · **64**
 
-## ISS International SpA (1)
-
-Haszno Score: **65**/100
-
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
-
 ## It's Prodigy (1)
 
 Haszno Score: **55**/100
@@ -4697,9 +4678,9 @@ Haszno Score: **52**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **52**
 
-## LeTueLezioni (9)
+## LeTueLezioni (7)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **72**
@@ -4708,8 +4689,6 @@ Haszno Score: **71**/100
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **72**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **72**
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **70**
-- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **65**
-- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **65**
 
 ## Lexroom (3)
 
@@ -4733,12 +4712,6 @@ Haszno Score: **69**/100
 - [Addetto/a alle pulizie](https://haszno.com/hu/allasok/kulso/620156) – Ostuni (BR) · **67**
 - [Analista di laboratorio](https://haszno.com/hu/allasok/kulso/618880) – Milano (MI) · **67**
 - [Scaffalista](https://haszno.com/hu/allasok/kulso/547058) – Serravalle Scrivia (AL) · **67**
-
-## Magna Financial (1)
-
-Haszno Score: **65**/100
-
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **65**
 
 ## Manpower - 881 Core Onsite (2)
 

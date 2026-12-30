@@ -1,14 +1,8 @@
 # Érd · Hungary – Magyarország
 
-17 open jobs · 12 companies · Haszno Score 74/100
+15 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Avl (1)
-
-Haszno Score: **60**/100
-
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **60**
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -41,12 +35,6 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
-
-## Koncz Medikids Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **65**
 
 ## Medi Radiopharma Kft. (3)
 

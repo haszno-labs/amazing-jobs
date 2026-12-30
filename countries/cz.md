@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,808 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10092,7 +10092,7 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (244)
+## HOFMANN WIZARD s.r.o. (241)
 
 Haszno Score: **79**/100
 
@@ -10122,7 +10122,6 @@ Haszno Score: **79**/100
 - [IT specialista](https://haszno.com/hu/allasok/kulso/614961) – Brandýs nad Labem, Praha - východ · **84**
 - [Hlavní konstruktér / Vedoucí konstrukce](https://haszno.com/hu/allasok/kulso/610289) – Pardubice · **82**
 - [Strojní konstruktér/ka](https://haszno.com/hu/allasok/kulso/610288) – Pardubice · **82**
-- [Operátor/ka strojů](https://haszno.com/hu/allasok/kulso/606810) – Brno · **75**
 - [Montážní pracovník - dvě směny (m/ž) - Náborový bonus 35.000 Kč](https://haszno.com/hu/allasok/kulso/606809) – Brno · **79**
 - [Skladník v logistice (M/Ž) - náborový bonus 35.000 Kč](https://haszno.com/hu/allasok/kulso/606806) – Brno · **79**
 - [Operátor/ka lakovny - náborový bonus 50.000 Kč](https://haszno.com/hu/allasok/kulso/606083) – Brno · **82**
@@ -10184,8 +10183,6 @@ Haszno Score: **79**/100
 - [Elektromechanik\| 100 000 Kč nábor. příspěvek \| 2 směny \| spěchá](https://haszno.com/hu/allasok/kulso/546702) – Přerov · **72**
 - [Soustružník/ice CNC \| 2 směny \| náborák 50 000 Kč + 13. mzda](https://haszno.com/hu/allasok/kulso/546701) – Přerov · **72**
 - [Vývojový inženýr VZT komponentů (m/ž)](https://haszno.com/hu/allasok/kulso/546700) – Hostomice, Okres Příbram · **72**
-- [️CNC operátor/ka - 2 směny, náborový příspěvek](https://haszno.com/hu/allasok/kulso/546696) – Velké Meziříčí · **77**
-- [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/546695) – Brno · **77**
 - [Elektromechanik (m/ž)](https://haszno.com/hu/allasok/kulso/546694) – Liberecký kraj · **72**
 - [Řidič VZV (Ž/M)](https://haszno.com/hu/allasok/kulso/546693) – Olomoucký kraj · **75**
 - [Strojní zámečník](https://haszno.com/hu/allasok/kulso/546692) – Vysoké Mýto · **75**

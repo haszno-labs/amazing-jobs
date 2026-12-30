@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-252 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,12 +89,6 @@ Haszno Score: **73**/100
 - [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Switzerland · **73**
 - [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Switzerland · **73**
 
-## Cloudflare (1)
-
-Haszno Score: **68**/100
-
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **68**
-
 ## CXC (1)
 
 Haszno Score: **56**/100
@@ -150,7 +144,7 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (37)
+## Nestlé (36)
 
 Haszno Score: **73**/100
 
@@ -189,7 +183,6 @@ Haszno Score: **73**/100
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **75**
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
-- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
 
 ## Neural Concept (1)
@@ -382,12 +375,6 @@ Haszno Score: **70**/100
 Haszno Score: **63**/100
 
 - [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **63**
-
-## Tenable (1)
-
-Haszno Score: **66**/100
-
-- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **66**
 
 ## TT Transport AG (1)
 

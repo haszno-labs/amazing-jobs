@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-175 open jobs · 16 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+173 open jobs · 16 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,7 +15,7 @@
 - [Sr. Program Manager, Environmental, Health &amp; Safety](https://haszno.com/hu/allasok/kulso/784960) – Amazon – Luxemburg · **76** · 🆕
 - [Sr. Compliance Assurance Mgr, Governance and External…](https://haszno.com/hu/allasok/kulso/784961) – Amazon – Luxemburg · **80** · 🆕
 
-## Amazon (28)
+## Amazon (26)
 
 Haszno Score: **75**/100
 
@@ -29,7 +29,6 @@ Haszno Score: **75**/100
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
 - [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **76**
 - [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **74**
-- [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/612853) – Luxemburg · **74**
 - [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **78**
 - [Process Improvement Specialist, Reporting &amp; Analytics, EU…](https://haszno.com/hu/allasok/kulso/611048) – Luxemburg · **74**
 - [Supply Chain Manager, Global Procurement Launch and…](https://haszno.com/hu/allasok/kulso/611046) – Luxemburg · **78**
@@ -42,7 +41,6 @@ Haszno Score: **75**/100
 - [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **73**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **73**
 - [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **75**
-- [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/545884) – Luxemburg · **76**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **76**
 - [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **69**
 - [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **76**

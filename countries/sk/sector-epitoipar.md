@@ -1,8 +1,12 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-115 open jobs · 90 companies · Haszno Score 74/100
+116 open jobs · 91 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Devoteam – Bratislava · **84** · 🆕
 
 ## A3 Soft s.r.o. (2)
 
@@ -151,6 +155,12 @@ Haszno Score: **81**/100
 - [Vodič/-ka domiešavača - betón pumpy/čerpadla](https://haszno.com/hu/allasok/kulso/581766) – Košický kraj · **81**
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/575265) – Lietavská Lúčka · **81**
 - [Elektrikár (m/ž) pre naše betonárske prevádzky, Košice](https://haszno.com/hu/allasok/kulso/547886) – Košice · **84**
+
+## Devoteam (1)
+
+Haszno Score: **84**/100
+
+- [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Bratislava · **84** · 🆕
 
 ## Diebold Nixdorf (1)
 

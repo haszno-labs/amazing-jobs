@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-66 open jobs · 48 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+62 open jobs · 44 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## Allata (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **70**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **65**
 
 ## Anyone AI (1)
 
@@ -77,12 +77,6 @@ Haszno Score: **77**/100
 
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
-## DHNN (1)
-
-Haszno Score: **65**/100
-
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **65**
-
 ## elev8.io (2)
 
 Haszno Score: **75**/100
@@ -143,12 +137,6 @@ Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
-## Kenny Habetz Injury Law (1)
-
-Haszno Score: **63**/100
-
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **63**
-
 ## Mindrift (5)
 
 Haszno Score: **73**/100
@@ -170,12 +158,6 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
-
-## On City (1)
-
-Haszno Score: **60**/100
-
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **60**
 
 ## Pomelo (1)
 
@@ -292,12 +274,6 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
-
-## Welo Global (1)
-
-Haszno Score: **73**/100
-
-- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **73**
 
 ## Welocalize (1)
 

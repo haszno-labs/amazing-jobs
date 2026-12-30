@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 71/100
+19 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,16 +10,15 @@ Haszno Score: **70**/100
 
 - [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **70**
 
-## Datacom (6)
+## Datacom (5)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **76**
 - [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **75**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **71**
-- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **58**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **60**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524054) – New Zealand · **65**
 
 ## Everlab (1)
 

@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,12 +38,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **70**
-
-## Danaher (1)
-
-Haszno Score: **68**/100
-
-- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **68**
 
 ## DECA (1)
 

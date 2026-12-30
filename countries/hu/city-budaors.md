@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 33 companies · Haszno Score 79/100
+50 open jobs · 33 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **81**/100
 
 ## Kardex (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **75**
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
 
 ## Kfc (2)
 
@@ -136,14 +136,13 @@ Haszno Score: **75**/100
 
 - [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **75**
 
-## Mind-Diák Iskolaszövetkezet (4)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
-- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **73**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

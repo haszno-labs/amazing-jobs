@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+108 open jobs · 53 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,12 +34,6 @@ Haszno Score: **74**/100
 
 - [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **77**
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
-
-## Aprende Institute (1)
-
-Haszno Score: **68**/100
-
-- [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **68**
 
 ## Auxis (1)
 
@@ -123,23 +117,11 @@ Haszno Score: **65**/100
 
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **65**
 
-## Five9 (1)
-
-Haszno Score: **65**/100
-
-- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **65**
-
 ## Fortive (1)
 
 Haszno Score: **70**/100
 
 - [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **70**
-
-## Foundever (1)
-
-Haszno Score: **65**/100
-
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **65**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -266,12 +248,6 @@ Haszno Score: **73**/100
 - [Ingeniero de Desarrollo Senior](https://haszno.com/hu/allasok/kulso/738406) – Colombia · **73**
 - [Analista de Talento Humano](https://haszno.com/hu/allasok/kulso/738347) – Colombia · **73**
 
-## Peak Support (1)
-
-Haszno Score: **65**/100
-
-- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
-
 ## Power Digital Marketing (1)
 
 Haszno Score: **73**/100
@@ -310,15 +286,14 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **75**
 
-## Siigo (5)
+## Siigo (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **77**
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **77**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **77**
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **72**
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **65**
 
 ## SnappyCX (1)
 

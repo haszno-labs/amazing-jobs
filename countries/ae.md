@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-33 open jobs · 30 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+32 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – Jobgether – United Arab Emirates · remote · **80** · 🆕
-- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – Elevenlabs – United Arab Emirates · remote · **85** · 🆕
 
 ## AE Studio (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – United Arab Emirates · remote · **85** · 🆕
+- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – United Arab Emirates · remote · **85**
 
 ## Elite HR Consultancy (1)
 
@@ -137,12 +136,6 @@ Haszno Score: **63**/100
 Haszno Score: **72**/100
 
 - [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **72**
-
-## Help AG (1)
-
-Haszno Score: **65**/100
-
-- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **65**
 
 ## Instructure (1)
 

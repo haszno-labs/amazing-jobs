@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-17 open jobs · 10 companies · Haszno Score 72/100
+15 open jobs · 8 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **78**/100
 
 - [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **78**
 
-## Genius Sports (1)
-
-Haszno Score: **66**/100
-
-- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **66**
-
 ## Horizon3.ai (1)
 
 Haszno Score: **80**/100
@@ -42,13 +36,13 @@ Haszno Score: **72**/100
 
 ## Sopra Steria (5)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **77**
-- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **77**
-- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **77**
-- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **77**
-- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **77**
+- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **72**
+- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **72**
+- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **72**
+- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **72**
+- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **72**
 
 ## Universal Consulting s.r.o. (4)
 
@@ -64,9 +58,3 @@ Haszno Score: **69**/100
 Haszno Score: **56**/100
 
 - [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **56**
-
-## Zscaler (1)
-
-Haszno Score: **70**/100
-
-- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **70**

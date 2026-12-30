@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T07:11:28.406Z</updated>
+  <updated>2026-12-30T08:11:35.101Z</updated>
   <entry>
     <title>Majster specjalności instalacyjnej na powierzchni – KGHM Polska Miedz</title>
     <id>https://haszno.com/hu/allasok/kulso/784941</id>
@@ -44,14 +44,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/784944"/>
     <published>2026-12-30T03:52:00.000Z</published>
     <updated>2026-12-30T03:52:00.000Z</updated>
-    <summary>Polonia · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Doradczyni/Doradca klientów indywidualnych – PKO Bank Polski</title>
-    <id>https://haszno.com/hu/allasok/kulso/784945</id>
-    <link href="https://haszno.com/hu/allasok/kulso/784945"/>
-    <published>2026-12-30T03:51:32.000Z</published>
-    <updated>2026-12-30T03:51:32.000Z</updated>
     <summary>Polonia · Haszno Score 86/100</summary>
   </entry>
   <entry>
@@ -247,14 +239,6 @@
     <summary>Polonia · Haszno Score 86/100</summary>
   </entry>
   <entry>
-    <title>Doradczyni / Doradca klientów indywidualnych – PKO Bank Polski</title>
-    <id>https://haszno.com/hu/allasok/kulso/772344</id>
-    <link href="https://haszno.com/hu/allasok/kulso/772344"/>
-    <published>2026-12-29T03:49:33.000Z</published>
-    <updated>2026-12-29T03:49:33.000Z</updated>
-    <summary>Polonia · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
     <title>Dyrektorka/Dyrektor ds. rozwoju kontrolingu bankowości… – PKO Bank Polski</title>
     <id>https://haszno.com/hu/allasok/kulso/772345</id>
     <link href="https://haszno.com/hu/allasok/kulso/772345"/>
@@ -277,14 +261,6 @@
     <published>2026-12-29T03:48:37.000Z</published>
     <updated>2026-12-29T03:48:37.000Z</updated>
     <summary>Polonia · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Doradczyni / Doradca klientów indywidualnych – PKO Bank Polski</title>
-    <id>https://haszno.com/hu/allasok/kulso/772348</id>
-    <link href="https://haszno.com/hu/allasok/kulso/772348"/>
-    <published>2026-12-29T03:48:22.000Z</published>
-    <updated>2026-12-29T03:48:22.000Z</updated>
-    <summary>Polonia · Haszno Score 86/100</summary>
   </entry>
   <entry>
     <title>Ekspertka/Ekspert ds. analiz systemowych – PKO Bank Polski</title>
@@ -405,5 +381,29 @@
     <published>2026-12-28T23:28:12.000Z</published>
     <updated>2026-12-28T23:28:12.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Site Reliability Engineer – Akamai Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/767443</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767443"/>
+    <published>2026-12-28T21:37:58.000Z</published>
+    <updated>2026-12-28T21:37:58.000Z</updated>
+    <summary>Poland · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Software Verification Specialist – Codekeeper</title>
+    <id>https://haszno.com/hu/allasok/kulso/767454</id>
+    <link href="https://haszno.com/hu/allasok/kulso/767454"/>
+    <published>2026-12-28T21:28:04.000Z</published>
+    <updated>2026-12-28T21:28:04.000Z</updated>
+    <summary>Poland · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Konsultant / Konsultantka Infolinii LUX MED – Lux Med</title>
+    <id>https://haszno.com/hu/allasok/kulso/763336</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763336"/>
+    <published>2026-12-28T19:50:41.000Z</published>
+    <updated>2026-12-28T19:50:41.000Z</updated>
+    <summary>Polonia · Haszno Score 76/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-26 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,12 +106,11 @@ Haszno Score: **70**/100
 
 - [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70**
 
-## Productive Playhouse (2)
+## Productive Playhouse (1)
 
 Haszno Score: **70**/100
 
 - [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **70**
-- [Malay Language Project Contributor](https://haszno.com/hu/allasok/kulso/533838) – Malaysia · **70**
 
 ## Respond.io (1)
 

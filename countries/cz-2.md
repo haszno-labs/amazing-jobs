@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,808 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1696,12 +1696,11 @@ Haszno Score: **65**/100
 
 - [Seřizovači a obsluha CNC strojů (m/ž)](https://haszno.com/hu/allasok/kulso/614976) – Velké Meziříčí · **65**
 
-## Jose Luis Castillo Batista (2)
+## Jose Luis Castillo Batista (1)
 
 Haszno Score: **63**/100
 
 - [Kadeřníci](https://haszno.com/hu/allasok/kulso/783311) – Praha · **63**
-- [Kadeřníci](https://haszno.com/hu/allasok/kulso/783310) – Praha · **63**
 
 ## Josef Janda (1)
 
@@ -3229,13 +3228,12 @@ Haszno Score: **67**/100
 
 - [Obsluha čerpací stanice](https://haszno.com/hu/allasok/kulso/558989) – Plzeň · **67**
 
-## KSS SEIDL spol. s r.o. (3)
+## KSS SEIDL spol. s r.o. (2)
 
 Haszno Score: **66**/100
 
 - [ČÍŠNÍK/ce](https://haszno.com/hu/allasok/kulso/783275) – Loučná nad Desnou · **66**
 - [ČÍŠNÍK/ce](https://haszno.com/hu/allasok/kulso/783274) – Loučná nad Desnou · **66**
-- [ČÍŠNÍK/ce](https://haszno.com/hu/allasok/kulso/783273) – Loučná nad Desnou · **66**
 
 ## KTO Haná s.r.o. (1)
 

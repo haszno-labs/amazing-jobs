@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-885 open jobs · 515 companies · Haszno Score 73/100
+882 open jobs · 514 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -766,12 +766,11 @@ Haszno Score: **82**/100
 
 - [Operátor/ka výroby v Trstenej - Stabilná práca s atraktívnou mzdou 1 250 – 1 500 € Pridajte sa k ELKOND HHK!](https://haszno.com/hu/allasok/kulso/609036) – Trstená · **82**
 
-## ELMAR - SK, s.r.o. (2)
+## ELMAR - SK, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
 - [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/784967) – Námestovo · **82**
-- [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **73**
 
 ## ELSPOL - SK, s. r. o. (2)
 
@@ -1225,7 +1224,7 @@ Haszno Score: **75**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **75**
 
-## INDEX NOSLUŠ s.r.o. (28)
+## INDEX NOSLUŠ s.r.o. (27)
 
 Haszno Score: **79**/100
 
@@ -1255,7 +1254,6 @@ Haszno Score: **79**/100
 - [Stabilná práca a skvelá mzda až 1960€, pre elektrotechnika §21 alebo §22, Zavar pri Trnave.](https://haszno.com/hu/allasok/kulso/574694) – Zavar · **75**
 - [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **79**
 - [Operátor/ka montáže \| Práca na 8-hodinové zmeny s voľnými víkendmi](https://haszno.com/hu/allasok/kulso/566236) – Prešov · **77**
-- [SKLADNÍK s VZV (m/ž) – práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/554929) – Nitra · **79**
 - [Špecialista audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/548101) – Bratislava · **82**
 
 ## Inditex Slovakia, s. r. o. (2)
@@ -2439,12 +2437,6 @@ Haszno Score: **61**/100
 Haszno Score: **79**/100
 
 - [Puella Riaditeľ/ka retencie a CRM](https://haszno.com/hu/allasok/kulso/576646) – Rozvojová, Košice · **79**
-
-## Quest Software (1)
-
-Haszno Score: **65**/100
-
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **65**
 
 ## R &amp; D MOLD MACHINING, s.r.o. (1)
 

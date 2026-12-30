@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-62 open jobs · 49 companies · Haszno Score 73/100
+61 open jobs · 49 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,11 @@ Haszno Score: **74**/100
 
 - [Konštruktér, Rozpočtár- zámočníctvo](https://haszno.com/hu/allasok/kulso/557499) – Nové Zámky · **74**
 
-## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (2)
+## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **77**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/785085) – Nové Zámky · **77**
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
 
 ## Armáda spásy na Slovensku (1)
 

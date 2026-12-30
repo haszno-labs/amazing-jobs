@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-180 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+175 open jobs · 64 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,12 +120,11 @@ Haszno Score: **74**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **77**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **77**
 
-## Deloitte (3)
+## Deloitte (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
 
 ## Duijndam Works (2)
@@ -330,14 +329,13 @@ Haszno Score: **72**/100
 
 - [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **72**
 
-## Mozilla (4)
+## Mozilla (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **72**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **70**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **73**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **65**
 
 ## NewCold (1)
 
@@ -355,12 +353,6 @@ Haszno Score: **76**/100
 - [Holandsko-Amsterdam-Vodič rozvozu dodávky pre Albert Heijn-Od 17,90€ hod+príplatky+garant. hod.Dobrá angličtina-Ubytovanie a odvoz v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548959) – Holandsko · **75**
 - [Holandsko-E-shopy Albert Heijn-Skladník-Od 17,54€ hod. + príplatky + garant. hod. - Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548734) – Holandsko · **77**
 - [Holandsko-Jumbo-Skladník-Od 17,54€ hod. + príplatky + garant. hodiny-Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548583) – Holandsko · **77**
-
-## Palo Alto Networks (1)
-
-Haszno Score: **68**/100
-
-- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **68**
 
 ## Qargo (1)
 
@@ -409,10 +401,10 @@ Haszno Score: **78**/100
 
 ## Sopra Steria (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **77**
-- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **67**
+- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **72**
+- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **62**
 
 ## Speechify (1)
 
@@ -476,11 +468,10 @@ Haszno Score: **74**/100
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/547296) – Netherlands · **73**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **76**
 
-## Veeam Software (2)
+## Veeam Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **70**
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **73**
 
 ## VluchtelingenWerk \| Vrijwilligers (1)
@@ -505,12 +496,6 @@ Haszno Score: **73**/100
 Haszno Score: **52**/100
 
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **52**
-
-## werken bij Careyn (1)
-
-Haszno Score: **60**/100
-
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **60**
 
 ## Zscaler (4)
 

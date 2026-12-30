@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,808 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4530,12 +4530,11 @@ Haszno Score: **79**/100
 - [Senior Ethical Hacker (f/m)](https://haszno.com/hu/allasok/kulso/543281) – Praha · **83**
 - [Cyber Security Engineer - EDR/MDR (f/m)](https://haszno.com/hu/allasok/kulso/543270) – Praha · **79**
 
-## T-Šperky,s.r.o. (3)
+## T-Šperky,s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Prodavač / prodavačka](https://haszno.com/hu/allasok/kulso/783343) – Praha · **73**
-- [Prodavač/Prodavačka](https://haszno.com/hu/allasok/kulso/636174) – Praha · **70**
 - [Prodavač / Prodavačka](https://haszno.com/hu/allasok/kulso/559785) – Praha · **73**
 
 ## T.R. Stavební, s.r.o. (1)

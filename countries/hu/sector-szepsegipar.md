@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-6 open jobs · 5 companies · Haszno Score 72/100
+5 open jobs · 5 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,11 @@ Haszno Score: **78**/100
 
 - [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
 
-## Four Seasons (2)
+## Four Seasons (1)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
 - [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/551264) – Budapest · **69**
-- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **56**
 
 ## Kempinski Hotels (1)
 

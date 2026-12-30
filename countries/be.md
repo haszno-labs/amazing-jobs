@@ -1,6 +1,6 @@
 # Belgium
 
-257 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -269,12 +269,11 @@ Haszno Score: **76**/100
 
 - [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **76**
 
-## Mozilla (2)
+## Mozilla (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **70**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **65**
 
 ## Parexel (1)
 
@@ -380,9 +379,9 @@ Haszno Score: **73**/100
 
 ## Sopra Steria (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **77**
+- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **72**
 
 ## Syensqo (7)
 

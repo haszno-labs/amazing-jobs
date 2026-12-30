@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-80 open jobs · 54 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+75 open jobs · 51 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -254,9 +254,9 @@ Haszno Score: **80**/100
 
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **80**
 
-## Pannonjob Kft. (11)
+## Pannonjob Kft. (10)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Székesfehérvár · **78** · 🆕
 - [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **78** · 🆕
@@ -268,19 +268,11 @@ Haszno Score: **82**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
-- [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **69**
 
-## Patika Profi Kft. (1)
+## Profession Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/524152) – Székesfehérvár · **68**
-
-## Profession Services (2)
-
-Haszno Score: **69**/100
-
-- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **65**
 - [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
 
 ## Raiffeisen Bank Zrt. (1)
@@ -288,12 +280,6 @@ Haszno Score: **69**/100
 Haszno Score: **86**/100
 
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **86**
-
-## Rapko Door Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **73**
 
 ## Smart Grid Solutions Kft. (1)
 
@@ -339,12 +325,6 @@ Haszno Score: **78**/100
 - [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/781568) – Székesfehérvár · **78** · 🆕
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **78**
 - [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **78**
-
-## Videoton Eas Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **64**
 
 ## Vm Car Mobility Kft. (1)
 

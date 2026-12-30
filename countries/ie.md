@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-49 open jobs · 37 companies · Haszno Score 73/100
+47 open jobs · 35 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,6 @@ Haszno Score: **63**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **63**
 
-## CoderPad (1)
-
-Haszno Score: **59**/100
-
-- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **59**
-
 ## Crowdstrike (1)
 
 Haszno Score: **74**/100
@@ -124,12 +118,6 @@ Haszno Score: **72**/100
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
-
-## Grifols (1)
-
-Haszno Score: **63**/100
-
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **63**
 
 ## Huntress (4)
 

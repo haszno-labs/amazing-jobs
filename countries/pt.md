@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-71 open jobs · 45 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+70 open jobs · 44 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,6 @@ Haszno Score: **84**/100
 Haszno Score: **69**/100
 
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **69**
-
-## BNP Paribas CIB (1)
-
-Haszno Score: **61**/100
-
-- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **61**
 
 ## Canonical (1)
 

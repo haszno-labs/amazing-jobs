@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-173 open jobs · 116 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+166 open jobs · 110 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,12 +50,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **78**
-
-## Avl (1)
-
-Haszno Score: **60**/100
-
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **60**
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -340,12 +334,6 @@ Haszno Score: **83**/100
 
 - [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **83**
 
-## Kdb Bank Europa Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Telefonos ügyfélszolgálati munkatárs (nem értékesítő)](https://haszno.com/hu/allasok/kulso/524096) – Budapest · **71**
-
 ## Leadec Kft. (1)
 
 Haszno Score: **73**/100
@@ -378,23 +366,11 @@ Haszno Score: **87**/100
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **86**
 - [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
 
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **69**
-
 ## Menton Jobs Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **73**
-
-## Mercarius Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **70**
 
 ## Merck Life Science Kft. (1)
 
@@ -417,12 +393,11 @@ Haszno Score: **78**/100
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **75**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 
-## MOL Group (2)
+## MOL Group (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – Budapest · **84** · 🆕
-- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **77**
 
 ## Mol Nyrt. (1)
 
@@ -551,18 +526,6 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **69**
-
-## Prodiák Iskolaszövetkezet (1)
-
-Haszno Score: **67**/100
-
-- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **67**
-
-## Profession Services (1)
-
-Haszno Score: **65**/100
-
-- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **65**
 
 ## Raiffeisen Bank Zrt. (1)
 

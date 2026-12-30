@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-55 open jobs · 41 companies · Haszno Score 77/100
+52 open jobs · 39 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,7 +43,7 @@ Haszno Score: **78**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **78**
 
-## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
+## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (1)
 
 Haszno Score: **83**/100
 
@@ -132,16 +132,16 @@ Haszno Score: **73**/100
 
 ## Hungarocontrol Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **75**
+- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **70**
 
 ## ITS Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **73**
-- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **75**
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **70**
 
 ## Langved Kft. (1)
 
@@ -149,18 +149,11 @@ Haszno Score: **78**/100
 
 - [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
-## Linartech Autoszalon Kft. (1)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **65**/100
-
-- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **65**
-
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
-
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
-- [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **78**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -220,12 +213,6 @@ Haszno Score: **89**/100
 - [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
 - [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
 - [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
-
-## Sun Palace Fitness Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **63**
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 

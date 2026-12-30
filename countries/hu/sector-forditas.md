@@ -56,9 +56,9 @@ Haszno Score: **76**/100
 
 ## Guydeez (1)
 
-Haszno Score: **33**/100
+Haszno Score: **28**/100
 
-- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **33**
+- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **28**
 
 ## INFUSE (1)
 
@@ -68,10 +68,10 @@ Haszno Score: **46**/100
 
 ## Invisible Technologies (2)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
 - [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **42**
-- [Pavement Condition Index (PCI) Survey &amp; Annotation Specialist – Freelance AI Tra](https://haszno.com/hu/allasok/kulso/214190) – Hungary · remote · **66**
+- [Pavement Condition Index (PCI) Survey &amp; Annotation Specialist – Freelance AI Tra](https://haszno.com/hu/allasok/kulso/214190) – Hungary · remote · **62**
 
 ## KPMG Global Services Hungary (1)
 

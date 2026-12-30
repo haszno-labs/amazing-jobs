@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-15 open jobs · 14 companies · Haszno Score 69/100
+12 open jobs · 11 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **70**/100
 Haszno Score: **58**/100
 
 - [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **58**
-
-## Danaher (1)
-
-Haszno Score: **68**/100
-
-- [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **68**
 
 ## Databricks (1)
 
@@ -51,18 +45,6 @@ Haszno Score: **62**/100
 Haszno Score: **68**/100
 
 - [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **68**
-
-## niederwieser (1)
-
-Haszno Score: **68**/100
-
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **68**
-
-## Palo Alto Networks (1)
-
-Haszno Score: **68**/100
-
-- [Solutions Consultant 2](https://haszno.com/hu/allasok/kulso/525608) – Denmark · **68**
 
 ## Rebuild (1)
 

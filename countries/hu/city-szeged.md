@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-51 open jobs · 43 companies · Haszno Score 77/100
+47 open jobs · 41 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,12 +120,6 @@ Haszno Score: **73**/100
 
 - [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **73**
 
-## Linartech Autoszalon Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **65**
-
 ## Lpp Hungary Kft. (2)
 
 Haszno Score: **84**/100
@@ -145,11 +139,10 @@ Haszno Score: **83**/100
 
 - [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **83**
 
-## Mercarius Kft. (2)
+## Mercarius Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **70**
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **75**
 
 ## Metrans Szeged Kft. (1)
@@ -164,14 +157,13 @@ Haszno Score: **73**/100
 
 - [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **73**
 
-## Mind-Diák Iskolaszövetkezet (4)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **80**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **79**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **77**
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **73**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
@@ -244,12 +236,6 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
-
-## Szegedi Vizmu Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Vízmérő szerelő](https://haszno.com/hu/allasok/kulso/532556) – Szeged · **68**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (2)
 

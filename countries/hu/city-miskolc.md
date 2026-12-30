@@ -1,18 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-80 open jobs · 30 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+75 open jobs · 27 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Dauch – Miskolc · **78** · 🆕
-
-## Aranyablak Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **68**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -130,18 +124,11 @@ Haszno Score: **81**/100
 
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **81**
 
-## Jasztej Kft. (1)
+## Joyson Safety Systems Hungary Kft. (2)
 
-Haszno Score: **68**/100
-
-- [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **68**
-
-## Joyson Safety Systems Hungary Kft. (3)
-
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **78**
-- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **71**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 
 ## JYSK (1)
@@ -198,13 +185,6 @@ Haszno Score: **86**/100
 Haszno Score: **83**/100
 
 - [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **83**
-
-## Prohuman Zrt. (2)
-
-Haszno Score: **73**/100
-
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **76**
-- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **69**
 
 ## Sanofi (3)
 

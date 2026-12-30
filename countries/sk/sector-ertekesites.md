@@ -1,8 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-509 open jobs · 256 companies · Haszno Score 75/100
+509 open jobs · 257 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Revalize – Slovakia · remote · **78** · 🆕
 
 ## 1.day s.r.o. (7)
 
@@ -1321,6 +1325,12 @@ Haszno Score: **63**/100
 
 - [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **63**
 
+## Revalize (1)
+
+Haszno Score: **78**/100
+
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Slovakia · remote · **78** · 🆕
+
 ## Riešenia, spol. s r.o. (1)
 
 Haszno Score: **68**/100
@@ -1389,12 +1399,11 @@ Haszno Score: **69**/100
 
 - [Brigádnik/čka pre predajne Skechers v Bratislave](https://haszno.com/hu/allasok/kulso/566165) – Bratislava · **69**
 
-## Shoptet, s.r.o. (2)
+## Shoptet, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **77**/100
 
 - [Sales Team Lead pro Shoptet](https://haszno.com/hu/allasok/kulso/556484) – Bratislava · **77**
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **56**
 
 ## SHP Group (1)
 

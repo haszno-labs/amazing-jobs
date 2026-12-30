@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-131 open jobs · 85 companies · Haszno Score 73/100
+130 open jobs · 84 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,12 +115,6 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Lektor/animátor](https://haszno.com/hu/allasok/kulso/574978) – Banskobystrický kraj, Trenčiansky kraj, Nitriansky kraj · **68**
-
-## DHL Express (1)
-
-Haszno Score: **56**/100
-
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **56**
 
 ## Eco-friendly Hotel Dália (1)
 

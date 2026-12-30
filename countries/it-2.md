@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,351 open jobs · 1,114 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+4,344 open jobs · 1,110 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

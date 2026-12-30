@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T07:11:28.406Z</updated>
+  <updated>2026-12-30T08:11:35.101Z</updated>
+  <entry>
+    <title>IT Associate - AI &amp; Automation Developer – Kaplan Middle East &amp; North Africa</title>
+    <id>https://haszno.com/hu/allasok/kulso/785778</id>
+    <link href="https://haszno.com/hu/allasok/kulso/785778"/>
+    <published>2026-12-30T07:43:21.916Z</published>
+    <updated>2026-12-30T07:43:21.916Z</updated>
+    <summary>Mumbai, Maharashtra, India · remote · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>AI Engineer (Python) - Remote Work – BairesDev</title>
     <id>https://haszno.com/hu/allasok/kulso/784768</id>
@@ -67,8 +75,8 @@
     <id>https://haszno.com/hu/allasok/kulso/783741</id>
     <link href="https://haszno.com/hu/allasok/kulso/783741"/>
     <published>2026-12-29T21:42:39.000Z</published>
-    <updated>2026-12-29T21:42:39.000Z</updated>
-    <summary>India · Haszno Score 78/100</summary>
+    <updated>2026-12-30T08:11:35.101Z</updated>
+    <summary>India · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Frontend Engineer – Rezifi</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T00:32:28.000Z</published>
     <updated>2026-12-29T00:32:28.000Z</updated>
     <summary>India · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>FBS SAP PaPM Developer – Capgemini Technology Services</title>
-    <id>https://haszno.com/hu/allasok/kulso/767340</id>
-    <link href="https://haszno.com/hu/allasok/kulso/767340"/>
-    <published>2026-12-28T23:47:20.000Z</published>
-    <updated>2026-12-28T23:47:20.000Z</updated>
-    <summary>India · Haszno Score 73/100</summary>
   </entry>
 </feed>

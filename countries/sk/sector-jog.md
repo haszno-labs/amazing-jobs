@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 70/100
+29 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,12 +128,11 @@ Haszno Score: **60**/100
 
 - [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **60**
 
-## SLOVNAFT, a.s. (2)
+## SLOVNAFT, a.s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
 - [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **60**
 
 ## TramaTM s. r. o. (1)
 

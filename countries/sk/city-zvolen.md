@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-107 open jobs · 55 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+106 open jobs · 55 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,12 +98,11 @@ Haszno Score: **79**/100
 - [Brigádnik (m/ž) - Zvolen - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/582332) – Zvolen · **79**
 - [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **79**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/784806) – Zvolen · **78** · 🆕
-- [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **69**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **73**
 
 ## Danucem Slovensko a.s. (1)

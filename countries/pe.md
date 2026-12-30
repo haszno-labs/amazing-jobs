@@ -66,9 +66,9 @@ Haszno Score: **71**/100
 
 ## Chamba Talent Sociedad Anonima Cerrada (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **70**
+- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **65**
 
 ## Ferco Medical SAC (1)
 

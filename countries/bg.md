@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,148 open jobs · 412 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+1,147 open jobs · 411 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -182,12 +182,6 @@ Haszno Score: **60**/100
 
 - [USA Truck Dispatcher/Coordinator](https://haszno.com/hu/allasok/kulso/544248) – София · **60**
 
-## EverAI (1)
-
-Haszno Score: **73**/100
-
-- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **73**
-
 ## felmo Operations GmbH &amp; Co. KG (1)
 
 Haszno Score: **60**/100
@@ -363,9 +357,9 @@ Haszno Score: **75**/100
 
 ## Sopra Steria (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **77**
+- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **72**
 
 ## SupportYourApp (1)
 

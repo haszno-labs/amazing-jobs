@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-23 open jobs · 18 companies · Haszno Score 70/100
+21 open jobs · 16 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,12 +30,6 @@ Haszno Score: **77**/100
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80**
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
-
-## Dentsply Sirona (1)
-
-Haszno Score: **63**/100
-
-- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **63**
 
 ## DigiHyre (1)
 
@@ -67,12 +61,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70**
-
-## Palo Alto Networks (1)
-
-Haszno Score: **68**/100
-
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **68**
 
 ## Qsource (1)
 

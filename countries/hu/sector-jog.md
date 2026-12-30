@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 55 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+64 open jobs · 53 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -262,18 +262,6 @@ Haszno Score: **83**/100
 Haszno Score: **70**/100
 
 - [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **70**
-
-## Randstad Hungary (1)
-
-Haszno Score: **64**/100
-
-- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **64**
-
-## Rendszerinformatika Zrt. (1)
-
-Haszno Score: **64**/100
-
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **64**
 
 ## Rheinmetall (1)
 

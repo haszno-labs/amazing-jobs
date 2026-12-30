@@ -69,9 +69,9 @@ Haszno Score: **73**/100
 
 ## Keyvoto (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **73**
+- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **68**
 - [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **68**
 - [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **68**
 

@@ -1,6 +1,6 @@
 # Horná Streda · Slovakia – Szlovákia
 
-27 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+25 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,11 @@ Haszno Score: **79**/100
 
 - [Špecialista/tka automatizovanej výrobnej linky s vyhláškou 21](https://haszno.com/hu/allasok/kulso/566124) – Horná Streda · **79**
 
-## INDEX NOSLUŠ s.r.o. (2)
+## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82** · 🆕
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
 ## Porsche Werkzeugbau s. r. o. (18)
 
@@ -44,12 +43,11 @@ Haszno Score: **73**/100
 - [Špecialista/ka plánovania automatizovaných liniek](https://haszno.com/hu/allasok/kulso/566122) – Horná Streda · **73**
 - [Skupinový vedúci/ Konštruktér automatizovaných výrobných liniek](https://haszno.com/hu/allasok/kulso/557627) – Horná Streda · **73**
 
-## SAFIRS, s.r.o. (2)
+## SAFIRS, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
 - [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/784964) – Horná Streda · **84**
-- [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/594696) – Horná Streda · **70**
 
 ## SAVYZA, s. r. o. (1)
 
