@@ -137,9 +137,9 @@ Haszno Score: **78**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **70**
+- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **68**
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
@@ -315,12 +315,12 @@ Haszno Score: **63**/100
 
 ## Welo Global (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **83**
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **73**
-- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **74**
-- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **74**
+- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **69**
+- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **69**
 
 ## Z1 Tech (1)
 

@@ -1,15 +1,13 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-189 open jobs · 93 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+189 open jobs · 93 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Kfc – Mosonmagyaróvár · **70** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Accor – Budapest · **97** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. – Dany · **78** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -49,7 +47,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Dany · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/769676) – Dany · **78**
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
@@ -114,9 +112,9 @@ Haszno Score: **83**/100
 
 ## Csaszari Pekseg Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/629757) – Csaszar · **76**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/629757) – Csaszar · **74**
 
 ## Delirest Magyarország Kft. (1)
 
@@ -474,15 +472,15 @@ Haszno Score: **85**/100
 
 ## Népjóléti Szolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **73**
+- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **68**
 
 ## Nograd Varmegyei Szent Lazar Kórház (1)
 
 Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78**
 
 ## Onobar Kft. (1)
 

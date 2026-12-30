@@ -1712,9 +1712,9 @@ Haszno Score: **75**/100
 
 ## EverAI (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **83**
+- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **78**
 
 ## Eviden (1)
 

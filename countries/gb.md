@@ -390,10 +390,10 @@ Haszno Score: **74**/100
 
 ## Airalo (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/632438) – UK Only · remote · **78**
-- [Senior Director, Brand](https://haszno.com/hu/allasok/kulso/468226) – United Kingdom · remote · **76**
+- [Senior Director, Brand](https://haszno.com/hu/allasok/kulso/468226) – United Kingdom · remote · **71**
 
 ## Airbus S.A.S. (1)
 
@@ -417,10 +417,10 @@ Haszno Score: **73**/100
 
 ## Ajax Systems (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Technical Manager (North)](https://haszno.com/hu/allasok/kulso/741797) – United Kingdom · remote · **82**
-- [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – United Kingdom · remote · **78**
+- [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – United Kingdom · remote · **73**
 - [Business Development Manager (West &amp; South Yorkshire)](https://haszno.com/hu/allasok/kulso/591150) – United Kingdom · remote · **78**
 - [Business Development Manager (Central &amp; West London, Oxon, Bucks &amp; Beds)](https://haszno.com/hu/allasok/kulso/508427) – United Kingdom · remote · **73**
 - [Business Development Manager (Devon, Cornwall, Somerset &amp; Dorset)](https://haszno.com/hu/allasok/kulso/508425) – United Kingdom · remote · **73**
@@ -1169,9 +1169,9 @@ Haszno Score: **69**/100
 
 ## BJAK (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **75**
+- [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **73**
 
 ## Blockaid (1)
 
@@ -6443,9 +6443,9 @@ Haszno Score: **69**/100
 
 ## Pavebank (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Trader](https://haszno.com/hu/allasok/kulso/626846) – United Kingdom · **76**
+- [Senior Trader](https://haszno.com/hu/allasok/kulso/626846) – United Kingdom · **74**
 
 ## Pear recruitment (1)
 

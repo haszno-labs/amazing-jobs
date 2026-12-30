@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-613 open jobs · 380 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+613 open jobs · 380 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
@@ -22,9 +22,6 @@
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Trenkwalder – Pécs · **77** · 🆕
 - [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Mf Group AG – Hungary · **70** · 🆕
 - [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Humanfield Kft. – Hungary · **76** · 🆕
-- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1191,9 +1188,9 @@ Haszno Score: **85**/100
 
 ## Kisvardai Szakkepzesi Centrum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Főigazgató](https://haszno.com/hu/allasok/kulso/650842) – Kisvarda · **73**
+- [Főigazgató](https://haszno.com/hu/allasok/kulso/650842) – Kisvarda · **71**
 
 ## Kobanyai Vagyonkezelo Zrt. (1)
 
@@ -1850,9 +1847,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75** · 🆕
-- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75** · 🆕
-- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75** · 🆕
+- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75**
+- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75**
+- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75**
 
 ## Quickborn Consulting Hungary Kft. (1)
 

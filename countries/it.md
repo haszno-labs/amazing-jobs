@@ -1812,9 +1812,9 @@ Haszno Score: **63**/100
 
 ## Bitsight (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **70**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **68**
 
 ## C2C (1)
 
@@ -3879,9 +3879,9 @@ Haszno Score: **71**/100
 
 ## Grafana Labs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive, Acquisition \| Remote \| Italy](https://haszno.com/hu/allasok/kulso/591161) – Italy · remote · **78**
+- [Enterprise Account Executive, Acquisition \| Remote \| Italy](https://haszno.com/hu/allasok/kulso/591161) – Italy · remote · **73**
 
 ## Gruppo Sopran Ciodue (15)
 

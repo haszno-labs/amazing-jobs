@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,718 open jobs · 724 companies · Haszno Score 78/100 · 🆕 27 new in 24 h
+1,718 open jobs · 724 companies · Haszno Score 78/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
@@ -32,7 +32,6 @@
 - [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Rolling Wireless – Budapest · **76** · 🆕
 - [Beszerzési és árazási specialista](https://haszno.com/hu/allasok/kulso/773091) – Petranyi Auto Kft. – Budapest · **77** · 🆕
 - [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Vakok Allami Intezete – Budapest · **75** · 🆕
 
 ## 4flow (1)
 
@@ -5090,7 +5089,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **71**/100
 
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75** · 🆕
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75**
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **70**
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **70**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **68**

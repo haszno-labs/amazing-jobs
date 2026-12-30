@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,352 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,350 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -543,9 +543,9 @@ Haszno Score: **71**/100
 - [Frontendutvecklare React/TypeScript](https://haszno.com/hu/allasok/kulso/758392) – Sundbyberg · **76**
 - [Enhetschef Analysapplikationer](https://haszno.com/hu/allasok/kulso/752598) – Sundbyberg · **76**
 - [Rekryteringsspecialist](https://haszno.com/hu/allasok/kulso/745616) – Sundbyberg · **76**
-- [Junior Säkerhetsspecialist](https://haszno.com/hu/allasok/kulso/633109) – Sundbyberg · **71**
-- [Projekt- och uppdragsledare](https://haszno.com/hu/allasok/kulso/633100) – Sundbyberg · **71**
-- [Förändringsledare](https://haszno.com/hu/allasok/kulso/633099) – Sundbyberg · **71**
+- [Junior Säkerhetsspecialist](https://haszno.com/hu/allasok/kulso/633109) – Sundbyberg · **69**
+- [Projekt- och uppdragsledare](https://haszno.com/hu/allasok/kulso/633100) – Sundbyberg · **69**
+- [Förändringsledare](https://haszno.com/hu/allasok/kulso/633099) – Sundbyberg · **69**
 - [Handläggare för anslutningsärenden och anslutningsavtal](https://haszno.com/hu/allasok/kulso/632636) – Sundbyberg · **76**
 - [Lösnings-/mjukvaruarkitekt](https://haszno.com/hu/allasok/kulso/606964) – Sundbyberg · **69**
 - [Produktägare inom Elmarknadsstöd](https://haszno.com/hu/allasok/kulso/574330) – Sundbyberg · **69**

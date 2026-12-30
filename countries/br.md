@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 67 new in 24 h
+334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (67)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
 
 - [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Qualifica – Brazil · **70** · 🆕
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Quality Digital – Brazil · **63** · 🆕
@@ -46,7 +46,7 @@
 - [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Addvisor – Brazil · **73** · 🆕
 - [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Zallpy Software LTDA – Brazil · **73** · 🆕
 - [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Connect For People – Brazil · **73** · 🆕
-- … 27 more, marked 🆕 in the company list (all parts)
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -121,13 +121,13 @@ Haszno Score: **71**/100
 
 ## AIR (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **72**
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **72**
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **72**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **72**
-- [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **72**
+- [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **70**
 - [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **70**
 
 ## Akamai Technologies (2)
@@ -205,7 +205,7 @@ Haszno Score: **73**/100
 
 - [Engenheiro(a) de Software Full Stack Sênior \[Seleção Contínua\]](https://haszno.com/hu/allasok/kulso/777947) – Brazil · **73** · 🆕
 - [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Brazil · **73** · 🆕
-- [Especialista de Governança e Qualidade de Informações Regulatórias](https://haszno.com/hu/allasok/kulso/767311) – Brazil · **73** · 🆕
+- [Especialista de Governança e Qualidade de Informações Regulatórias](https://haszno.com/hu/allasok/kulso/767311) – Brazil · **73**
 
 ## Associação Nova Escola (2)
 
@@ -325,7 +325,7 @@ Haszno Score: **74**/100
 
 - [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – Brazil · **77** · 🆕
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – Brazil · **77** · 🆕
-- [\[Job - 33172\] Senior SDET (Full Stack &amp; Salesforce), Brazil](https://haszno.com/hu/allasok/kulso/767324) – Brazil · **77** · 🆕
+- [\[Job - 33172\] Senior SDET (Full Stack &amp; Salesforce), Brazil](https://haszno.com/hu/allasok/kulso/767324) – Brazil · **77**
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **70**
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **70**
 
@@ -475,11 +475,11 @@ Haszno Score: **72**/100
 
 ## Emiteai Solucoes em Tecnologia Ltda (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Brazil · **68**
-- [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **68**
-- [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
+- [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **66**
+- [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **66**
 - [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **66**
 
 ## Entelgy Brasil (1)
@@ -690,9 +690,9 @@ Haszno Score: **70**/100
 
 ## Hopper (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **78**
+- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **73**
 
 ## Housecall Pro (1)
 
@@ -1100,7 +1100,7 @@ Haszno Score: **60**/100
 Haszno Score: **75**/100
 
 - [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **75**
-- [Senior Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/767317) – Brazil · **75** · 🆕
+- [Senior Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/767317) – Brazil · **75**
 
 ## Sicredi (2)
 
@@ -1119,7 +1119,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Técnico(a) de Suporte](https://haszno.com/hu/allasok/kulso/767312) – Brazil · **70** · 🆕
+- [Técnico(a) de Suporte](https://haszno.com/hu/allasok/kulso/767312) – Brazil · **70**
 
 ## SPUN (1)
 

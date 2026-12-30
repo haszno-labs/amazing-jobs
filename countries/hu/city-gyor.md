@@ -172,11 +172,11 @@ Haszno Score: **76**/100
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **76**
-- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **76**
-- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **76**
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **74**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **74**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **74**
 
 ## Hilti Group (1)
 

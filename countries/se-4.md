@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,352 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,350 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4851,8 +4851,8 @@ Haszno Score: **72**/100
 - [Behandlingsassistenter för sommarvikariat till SiS LVM-hem Hornö](https://haszno.com/hu/allasok/kulso/636566) – Enköping · **76**
 - [Behandlingssamordnare som vill bidra till livsviktig förändring](https://haszno.com/hu/allasok/kulso/636372) – Uddevalla · **76**
 - [SiS söker en/flera registratorer till Rättsavdelningen för ett vikariat](https://haszno.com/hu/allasok/kulso/634703) – Solna · **76**
-- [SiS LVM-Hem Hessleby söker dig behandlingspedagog vaken nattjänst](https://haszno.com/hu/allasok/kulso/633106) – Eksjö · **71**
-- [SiS LVM-Hem Hessleby söker dig behandlingsassistent vaken nattjänst](https://haszno.com/hu/allasok/kulso/633105) – Eksjö · **71**
+- [SiS LVM-Hem Hessleby söker dig behandlingspedagog vaken nattjänst](https://haszno.com/hu/allasok/kulso/633106) – Eksjö · **69**
+- [SiS LVM-Hem Hessleby söker dig behandlingsassistent vaken nattjänst](https://haszno.com/hu/allasok/kulso/633105) – Eksjö · **69**
 - [Lärare i idrott och hälsa till SiS ungdomshem Sundbo](https://haszno.com/hu/allasok/kulso/632906) – Fagersta · **71**
 - [Studie- och yrkesvägledare på vikariat till SiS ungdomshem Sundbo](https://haszno.com/hu/allasok/kulso/632807) – Fagersta · **76**
 - [Lärare i matematik till SiS ungdomshem Sundbo](https://haszno.com/hu/allasok/kulso/632687) – Fagersta · **76**

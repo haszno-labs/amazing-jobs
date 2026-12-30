@@ -40,9 +40,9 @@ Haszno Score: **75**/100
 
 ## HighlightTA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **73**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **68**
 
 ## Livestock Improvement Corporation (LIC) (1)
 

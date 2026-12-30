@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-71 open jobs · 45 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+71 open jobs · 45 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – act digital – Lisbon, Portugal · **73** · 🆕
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/782939) – Ergomed – Portugal · **80** · 🆕
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Okendo – Portugal · **73** · 🆕
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Fusion Consulting – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -160,7 +159,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77** · 🆕
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **72**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **70**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **70**

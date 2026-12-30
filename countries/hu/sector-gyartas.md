@@ -78,9 +78,9 @@ Haszno Score: **78**/100
 
 ## Ampernet Mernoki Szolgáltató és Kereskedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/467501) – Detk · **76**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/467501) – Detk · **73**
 
 ## Anton Paar (1)
 
@@ -258,9 +258,9 @@ Haszno Score: **76**/100
 
 ## Csaszari Pekseg Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Pék](https://haszno.com/hu/allasok/kulso/629753) – Csaszar · **76**
+- [Pék](https://haszno.com/hu/allasok/kulso/629753) – Csaszar · **74**
 
 ## Csongrád-Csanád Megyei Kormányhivatal (1)
 
@@ -334,9 +334,9 @@ Haszno Score: **90**/100
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **76**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **74**
 
 ## Emika Holding Zrt. (1)
 
@@ -415,9 +415,9 @@ Haszno Score: **74**/100
 
 ## Fogaskerekgyar Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629754) – Tata · **73**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629754) – Tata · **71**
 
 ## FORNETTI GROUP (2)
 
@@ -601,10 +601,10 @@ Haszno Score: **72**/100
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Cegléd · **78**
-- [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Cegléd · **76**
+- [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Cegléd · **73**
 
 ## Kuka Hungaria Kft. (1)
 
@@ -863,10 +863,10 @@ Haszno Score: **82**/100
 
 ## Pata Jozsef Gepipari Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/629839) – Fajsz · **76**
-- [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/629838) – Fajsz · **76**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/629839) – Fajsz · **74**
+- [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/629838) – Fajsz · **74**
 
 ## Payer Industries Hungary Kft. (1)
 
@@ -1080,9 +1080,9 @@ Haszno Score: **73**/100
 
 ## Tim X Group Professional Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Varrónő](https://haszno.com/hu/allasok/kulso/629755) – Nyirabrany · **73**
+- [Varrónő](https://haszno.com/hu/allasok/kulso/629755) – Nyirabrany · **71**
 
 ## Top Service Hungaria Kft. (1)
 

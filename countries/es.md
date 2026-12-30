@@ -488,9 +488,9 @@ Haszno Score: **81**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Strategic Account Executive (Spain)](https://haszno.com/hu/allasok/kulso/468224) – Spain · remote · **75**
+- [Strategic Account Executive (Spain)](https://haszno.com/hu/allasok/kulso/468224) – Spain · remote · **70**
 
 ## Precision Medicine Group (1)
 

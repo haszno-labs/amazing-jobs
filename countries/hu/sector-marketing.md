@@ -1,15 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-173 open jobs · 111 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+173 open jobs · 111 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – 4flow – Budapest · remote · **78** · 🆕
-- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 
 ## 4flow (1)
 
@@ -174,9 +171,9 @@ Haszno Score: **67**/100
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
+- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **66**
 
 ## Enloyd Kft. (1)
 
@@ -575,9 +572,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75** · 🆕
-- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75** · 🆕
-- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75** · 🆕
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75**
+- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75**
+- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75**
 
 ## Radelit Kft. (1)
 

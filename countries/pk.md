@@ -1,14 +1,13 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Mashreq – Pakistan · **75** · 🆕
 - [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – HR Ways – Pakistan · **75** · 🆕
-- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Motive – Pakistan · **77** · 🆕
 
 ## AceCPAs (2)
 
@@ -100,7 +99,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77** · 🆕
+- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **72**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**

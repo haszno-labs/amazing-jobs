@@ -1,12 +1,8 @@
 # Szeged · Hungary – Magyarország
 
-51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+51 open jobs · 43 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Szeged · **81** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -92,7 +88,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **81** · 🆕
+- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **81**
 
 ## Griffsoft Zrt. (1)
 

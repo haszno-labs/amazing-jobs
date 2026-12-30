@@ -1024,10 +1024,10 @@ Haszno Score: **73**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76**
-- [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **82**
+- [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **77**
 
 ## Staffline Recruitment Limited (2)
 
@@ -1212,9 +1212,9 @@ Haszno Score: **73**/100
 
 ## Suvoda (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **70**
+- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **68**
 
 ## Sweetcarolinatravels (7)
 

@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-203 open jobs · 121 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
+203 open jobs · 121 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
@@ -17,9 +17,6 @@
 - [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Mav Palyamukodtetesi Zrt. – Hungary · **70** · 🆕
 - [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
-- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -563,7 +560,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73** · 🆕
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -646,8 +643,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75** · 🆕
-- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75** · 🆕
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75**
 
 ## Quaker Houghton (1)
 

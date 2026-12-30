@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-5 open jobs · 5 companies · Haszno Score 69/100
+5 open jobs · 5 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,6 +30,6 @@ Haszno Score: **71**/100
 
 ## Welo Global (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Ads Quality Rater - Lithuanian (Lithuania)](https://haszno.com/hu/allasok/kulso/572731) – Lithuania · remote · **61**
+- [Ads Quality Rater - Lithuanian (Lithuania)](https://haszno.com/hu/allasok/kulso/572731) – Lithuania · remote · **56**

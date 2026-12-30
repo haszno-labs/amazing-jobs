@@ -1,34 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
+182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
-- [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
-- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
-- [Szakorvos - D Osztály](https://haszno.com/hu/allasok/kulso/769799) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **81** · 🆕
-- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/769800) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Szikszo · **83** · 🆕
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- [Szakképzett ápoló és szociális ápoló-gondozó munkatársak](https://haszno.com/hu/allasok/kulso/781674) – Arany Osz Nyugdijas Otthon Szolgáltató Kozhasznu Nonprofit Kft. – Balatonfoldvar · **78** · 🆕
-- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769802) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Vakok Allami Intezete – Budapest · **75** · 🆕
-- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **78** · 🆕
-- [Szakorvos - A Osztály](https://haszno.com/hu/allasok/kulso/769805) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
-- [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -60,7 +38,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Szakképzett ápoló és szociális ápoló-gondozó munkatársak](https://haszno.com/hu/allasok/kulso/781674) – Balatonfoldvar · **78** · 🆕
+- [Szakképzett ápoló és szociális ápoló-gondozó munkatársak](https://haszno.com/hu/allasok/kulso/781674) – Balatonfoldvar · **78**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -126,15 +104,15 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Miskolc · **83** · 🆕
-- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Mezokovesd · **83** · 🆕
-- [Szakorvos - A Osztály](https://haszno.com/hu/allasok/kulso/769805) – Mezokovesd · **83** · 🆕
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Miskolc · **83** · 🆕
-- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769802) – Mezokovesd · **83** · 🆕
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Miskolc · **83** · 🆕
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/769800) – Szikszo · **83** · 🆕
-- [Szakorvos - D Osztály](https://haszno.com/hu/allasok/kulso/769799) – Mezokovesd · **83** · 🆕
-- [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Mezokovesd · **83** · 🆕
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Miskolc · **83**
+- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Mezokovesd · **83**
+- [Szakorvos - A Osztály](https://haszno.com/hu/allasok/kulso/769805) – Mezokovesd · **83**
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Miskolc · **83**
+- [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769802) – Mezokovesd · **83**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Miskolc · **83**
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/769800) – Szikszo · **83**
+- [Szakorvos - D Osztály](https://haszno.com/hu/allasok/kulso/769799) – Mezokovesd · **83**
+- [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Mezokovesd · **83**
 
 ## Bosch (3)
 
@@ -383,9 +361,9 @@ Haszno Score: **65**/100
 
 ## Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **73**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **71**
 
 ## Koros Plazma Kft. (1)
 
@@ -401,9 +379,9 @@ Haszno Score: **76**/100
 
 ## Lsm Empatia Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **65**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **63**
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
@@ -505,16 +483,16 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78** · 🆕
-- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78** · 🆕
-- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78** · 🆕
-- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78** · 🆕
-- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78** · 🆕
-- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78** · 🆕
-- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78** · 🆕
-- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81** · 🆕
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81** · 🆕
-- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81** · 🆕
+- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78**
+- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78**
+- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78**
+- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78**
+- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78**
+- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78**
+- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81**
+- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81**
 
 ## Ofotert (1)
 
@@ -526,7 +504,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Orosháza · **78** · 🆕
+- [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Orosháza · **78**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
@@ -651,9 +629,9 @@ Haszno Score: **89**/100
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **73**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **71**
 
 ## Szent Lorinc Patika Bt. (1)
 
@@ -715,7 +693,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75** · 🆕
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75**
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **70**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **68**
 

@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-27 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+27 open jobs · 20 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,9 +62,9 @@ Haszno Score: **74**/100
 
 ## EverAI (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **83**
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **78**
 
 ## Fluent Trade Technologies (1)

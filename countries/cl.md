@@ -1,13 +1,12 @@
 # Chile
 
-26 open jobs · 15 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+26 open jobs · 15 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Tenpo – Chile · **70** · 🆕
-- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Sezzle – Chile · **75** · 🆕
 
 ## BairesDev (2)
 
@@ -102,7 +101,7 @@ Haszno Score: **56**/100
 
 Haszno Score: **75**/100
 
-- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **75** · 🆕
+- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **75**
 
 ## Tenpo (1)
 

@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## MVM (7)
-
-Haszno Score: **79**/100
-
-- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82** · 🆕
-- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **84**
-- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **84**
-- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
-- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
-- [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
-- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
-
 ## Mvm Demasz Aramhalozati Kft. (2)
 
 Haszno Score: **81**/100
@@ -242,9 +230,9 @@ Haszno Score: **76**/100
 
 ## Népjóléti Szolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **73**
+- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **68**
 
 ## Nestlé (2)
 
@@ -353,18 +341,18 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78** · 🆕
-- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78** · 🆕
-- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78** · 🆕
-- [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Salgótarján · **78** · 🆕
-- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78** · 🆕
-- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78** · 🆕
-- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78** · 🆕
-- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78** · 🆕
-- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81** · 🆕
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81** · 🆕
-- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81** · 🆕
+- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78**
+- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78**
+- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78**
+- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78**
+- [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Salgótarján · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78**
+- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78**
+- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78**
+- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78**
+- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **81**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **81**
+- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **81**
 
 ## Nordic Systems Kft. (1)
 
@@ -647,7 +635,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Orosháza · **78** · 🆕
+- [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Orosháza · **78**
 
 ## Országos Gyermekvédelmi Szakszolgálat (2)
 
@@ -862,10 +850,10 @@ Haszno Score: **73**/100
 
 ## Pata Jozsef Gepipari Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/629839) – Fajsz · **76**
-- [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/629838) – Fajsz · **76**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/629839) – Fajsz · **74**
+- [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/629838) – Fajsz · **74**
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -990,9 +978,9 @@ Haszno Score: **76**/100
 
 ## Peridot Capital Solutions Hungary Services Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Hungary · **65**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Hungary · **63**
 
 ## Perle (3)
 
@@ -1494,17 +1482,17 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75** · 🆕
-- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75** · 🆕
-- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75** · 🆕
-- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75** · 🆕
-- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75** · 🆕
-- [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Hungary · **75** · 🆕
-- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75** · 🆕
-- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75** · 🆕
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Hungary · **75** · 🆕
-- [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Hungary · **75** · 🆕
-- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75** · 🆕
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75**
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75**
+- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75**
+- [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Hungary · **75**
+- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75**
+- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Hungary · **75**
+- [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Hungary · **75**
+- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75**
 
 ## PwC Hungary (2)
 
@@ -2403,8 +2391,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **79**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Dunakeszi · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Mosonmagyaróvár · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Dunakeszi · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Mosonmagyaróvár · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Hungary · **77**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Gyöngyös · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **80**
@@ -3090,9 +3078,9 @@ Haszno Score: **62**/100
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **73**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **71**
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
@@ -3625,9 +3613,9 @@ Haszno Score: **75**/100
 
 ## Tim X Group Professional Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Varrónő](https://haszno.com/hu/allasok/kulso/629755) – Nyirabrany · **73**
+- [Varrónő](https://haszno.com/hu/allasok/kulso/629755) – Nyirabrany · **71**
 
 ## Tipographic Kft. (1)
 
@@ -4170,7 +4158,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75** · 🆕
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75**
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **70**
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **70**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **68**

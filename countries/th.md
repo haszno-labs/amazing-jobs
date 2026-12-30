@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,10 +41,10 @@ Haszno Score: **73**/100
 
 ## Datadog (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **70**
-- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **75**
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **70**
 
 ## Freightos (1)
 
@@ -114,6 +114,6 @@ Haszno Score: **68**/100
 
 ## Welo Global (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **74**
+- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **69**

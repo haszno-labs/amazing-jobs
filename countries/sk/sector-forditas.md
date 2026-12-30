@@ -1,6 +1,6 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-38 open jobs · 24 companies · Haszno Score 73/100
+38 open jobs · 24 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,7 +157,7 @@ Haszno Score: **79**/100
 
 ## Welo Global (2)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **61**
-- [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **61**
+- [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **56**

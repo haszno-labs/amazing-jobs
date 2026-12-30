@@ -96,7 +96,7 @@ Haszno Score: **75**/100
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **75**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **75**
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **75**
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
 
 ## Boogie Consulting &amp; Projects (1)
 
@@ -268,12 +268,12 @@ Haszno Score: **72**/100
 
 ## Fresh Prints (5)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Philippines · **77** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80**
-- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80**
-- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78**
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **75**
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **73**
 - [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80**
 
 ## Full Scale (1)

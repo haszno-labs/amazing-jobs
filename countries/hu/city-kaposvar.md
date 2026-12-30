@@ -57,9 +57,9 @@ Haszno Score: **74**/100
 
 ## Koto Autohaz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **73**
+- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **71**
 
 ## Lidl (1)
 

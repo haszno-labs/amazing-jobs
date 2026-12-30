@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+113 open jobs · 57 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
@@ -15,7 +15,6 @@
 - [Customer Experience Associate IV](https://haszno.com/hu/allasok/kulso/782896) – Conduent – Colombia · **77** · 🆕
 - [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Indra – Colombia · **73** · 🆕
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Siigo – Colombia · **77** · 🆕
-- [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Sezzle – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -310,7 +309,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **75** · 🆕
+- [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **75**
 
 ## Siigo (5)
 

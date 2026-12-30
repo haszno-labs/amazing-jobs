@@ -1,10 +1,10 @@
 # India
 
-354 open jobs · 230 companies · Haszno Score 72/100 · 🆕 45 new in 24 h
+354 open jobs · 230 companies · Haszno Score 72/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Foundrings LLP – Bhopal, Madhya Pradesh, India · remote · **73** · 🆕
 - [Marketing Executive (Growth)](https://haszno.com/hu/allasok/kulso/783663) – Proof of Skill – India · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Backend Node.js Developer](https://haszno.com/hu/allasok/kulso/777939) – Rezifi – India · **75** · 🆕
 - [QA Testing Intern](https://haszno.com/hu/allasok/kulso/777940) – Rezifi – India · **75** · 🆕
 - [SEO and Marketing Intern](https://haszno.com/hu/allasok/kulso/777941) – Rezifi – India · **75** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -907,9 +907,9 @@ Haszno Score: **75**/100
 
 ## MoneyGram (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Customer Care Tech Analyst](https://haszno.com/hu/allasok/kulso/626819) – India · **70**
+- [Customer Care Tech Analyst](https://haszno.com/hu/allasok/kulso/626819) – India · **68**
 
 ## Morgan Stanley (1)
 
@@ -1034,9 +1034,9 @@ Haszno Score: **65**/100
 
 ## People10 Technologies, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Quality Analyst](https://haszno.com/hu/allasok/kulso/626856) – India · **73**
+- [Quality Analyst](https://haszno.com/hu/allasok/kulso/626856) – India · **71**
 
 ## Persistent Systems (3)
 
@@ -1062,7 +1062,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – India · **70** · 🆕
+- [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – India · **70**
 
 ## Photon Interactive UK Limited (6)
 

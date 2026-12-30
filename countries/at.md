@@ -1,14 +1,13 @@
 # Austria – Ausztria
 
-375 open jobs · 52 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+375 open jobs · 52 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
-- [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -287,7 +286,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76** · 🆕
+- [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76**
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – Austria · **76** · 🆕
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – Austria · **76**
 - [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – Austria · **76**
@@ -415,7 +414,7 @@ Haszno Score: **75**/100
 - [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Semriach](https://haszno.com/hu/allasok/kulso/764550) – Austria · **76**
 - [Samstagskraft Verkauf (m/w/d) - Ramsau](https://haszno.com/hu/allasok/kulso/764549) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - St. Lorenzen im…](https://haszno.com/hu/allasok/kulso/764548) – Austria · **76**
-- [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **78**
+- [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **76**
 - [Mitarbeiter Personalverrechnung (m/w/d) 38,5 Std/Wo](https://haszno.com/hu/allasok/kulso/764546) – Austria · **80**
 - [Reinigungskraft (m/w/d) 38,5 Std./Wo - Wundschuh/Premstätten](https://haszno.com/hu/allasok/kulso/764545) – Austria · **78**
 - [Verkäufer Obst &amp; Gemüse (m/w/d) 20-30 Std./Wo - Liezen,…](https://haszno.com/hu/allasok/kulso/764544) – Austria · **78**

@@ -376,7 +376,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Hungary · **72**
+- [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Hungary · **70**
 - [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://haszno.com/hu/allasok/kulso/601397) – Hungary · **70**
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Hungary · **70**
 - [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Hungary · **70**
@@ -762,9 +762,9 @@ Haszno Score: **70**/100
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
+- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **66**
 
 ## Elevenlabs (1)
 
@@ -1060,7 +1060,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Ingatlanreferensek](https://haszno.com/hu/allasok/kulso/769750) – Hungary · **70** · 🆕
+- [Ingatlanreferensek](https://haszno.com/hu/allasok/kulso/769750) – Hungary · **70**
 
 ## Goodwill Pharma Nyrt. (1)
 
@@ -1530,10 +1530,10 @@ Haszno Score: **70**/100
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **73**
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Hungary · **68**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Hungary · **66**
 
 ## Leggett &amp; Platt (3)
 
@@ -1617,9 +1617,9 @@ Haszno Score: **66**/100
 
 ## Lsm Empatia Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **65**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **63**
 
 ## Luna Park East Kft. (1)
 
@@ -1841,12 +1841,12 @@ Haszno Score: **63**/100
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73** · 🆕
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73**
 - [Cybersecurity Architect / Assurance Expert](https://haszno.com/hu/allasok/kulso/669241) – Hungary · **68**
-- [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Hungary · **68**
-- [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Hungary · **68**
+- [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Hungary · **66**
+- [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Hungary · **66**
 
 ## MP Solutions Ltd. (2)
 
@@ -2084,9 +2084,9 @@ Haszno Score: **67**/100
 
 ## Peridot Capital Solutions Hungary Services Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Hungary · **65**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Hungary · **63**
 
 ## Perle (3)
 
@@ -2242,17 +2242,17 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75** · 🆕
-- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75** · 🆕
-- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75** · 🆕
-- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75** · 🆕
-- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75** · 🆕
-- [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Hungary · **75** · 🆕
-- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75** · 🆕
-- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75** · 🆕
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Hungary · **75** · 🆕
-- [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Hungary · **75** · 🆕
-- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75** · 🆕
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/769760) – Hungary · **75**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/769759) – Hungary · **75**
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75**
+- [Concept Art Director](https://haszno.com/hu/allasok/kulso/769755) – Hungary · **75**
+- [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Hungary · **75**
+- [Storyboard Artist](https://haszno.com/hu/allasok/kulso/769752) – Hungary · **75**
+- [Production Coordinator](https://haszno.com/hu/allasok/kulso/769751) – Hungary · **75**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/769749) – Hungary · **75**
+- [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Hungary · **75**
+- [Lead Animator](https://haszno.com/hu/allasok/kulso/769623) – Hungary · **75**
 
 ## Qualysoft (2)
 

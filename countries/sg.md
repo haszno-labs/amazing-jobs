@@ -335,11 +335,11 @@ Haszno Score: **64**/100
 
 ## Twilio (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **73**
 - [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **71**
-- [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **71**
+- [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **66**
 
 ## User Experience Researchers Pte Ltd (2)
 

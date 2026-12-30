@@ -1095,9 +1095,9 @@ Haszno Score: **75**/100
 
 ## Népjóléti Szolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **73**
+- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **68**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 

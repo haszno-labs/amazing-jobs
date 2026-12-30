@@ -1,15 +1,14 @@
 # Greece – Görögország
 
-24 open jobs · 15 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+24 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **80** · 🆕
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
 - [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Capture One – Athens, Attiki, Greece · **74** · 🆕
-- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Lifted (an Upwork Company) – Greece · **80** · 🆕
 
 ## 3Y Health (1)
 
@@ -44,16 +43,16 @@ Haszno Score: **74**/100
 
 ## Deloitte (2)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **80**
-- [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **78**
+- [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **75**
+- [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **73**
 
 ## EverAI (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **83**
+- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **78**
 
 ## iKnowHow S.A. (2)
 
@@ -81,7 +80,7 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **80** · 🆕
-- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **80** · 🆕
+- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **80**
 
 ## Mindrift (2)
 

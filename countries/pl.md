@@ -107,10 +107,10 @@ Haszno Score: **71**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **81**
-- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **74**
+- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **69**
 
 ## Allegro (57)
 
@@ -162,7 +162,7 @@ Haszno Score: **74**/100
 - [Partner Support Specialist](https://haszno.com/hu/allasok/kulso/555514) – Polonia · **77**
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/555058) – Polonia · **72**
 - [Revenue &amp; Pricing Manager](https://haszno.com/hu/allasok/kulso/552603) – Polonia · **75**
-- [Senior Program Manager (Selection Management)](https://haszno.com/hu/allasok/kulso/549662) – Polonia · **76**
+- [Senior Program Manager (Selection Management)](https://haszno.com/hu/allasok/kulso/549662) – Polonia · **73**
 - [Senior Value Proposition Specialist (Ecosystem Network)](https://haszno.com/hu/allasok/kulso/548696) – Polonia · **76**
 - [Talent Acquisition Specialist (Technology)](https://haszno.com/hu/allasok/kulso/548695) – Polonia · **74**
 - [Payments Specialist](https://haszno.com/hu/allasok/kulso/548694) – Polonia · **74**
@@ -306,14 +306,14 @@ Haszno Score: **72**/100
 
 ## Digital Forms (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **70**
 - [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **70**
 - [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **70**
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **68**
-- [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **70**
-- [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **70**
+- [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **68**
+- [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **68**
 
 ## Distro (1)
 
@@ -801,9 +801,9 @@ Haszno Score: **65**/100
 
 ## n8n (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Mid-Market Account Executive Rest of Region](https://haszno.com/hu/allasok/kulso/518848) – Poland · remote · **82**
+- [Mid-Market Account Executive Rest of Region](https://haszno.com/hu/allasok/kulso/518848) – Poland · remote · **79**
 
 ## Nagarro (1)
 

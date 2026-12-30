@@ -255,9 +255,9 @@ Haszno Score: **71**/100
 
 ## Carbon60 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Principal Architect](https://haszno.com/hu/allasok/kulso/626862) – Canada · **65**
+- [Principal Architect](https://haszno.com/hu/allasok/kulso/626862) – Canada · **63**
 
 ## CBI Home Health (1)
 
@@ -517,12 +517,12 @@ Haszno Score: **77**/100
 
 ## Felix Health (4)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
 - [Nurse Practitioner, Flexible](https://haszno.com/hu/allasok/kulso/630854) – Canada · remote · **73**
 - [Nurse Practitioner, Menopause &amp; Women's Health](https://haszno.com/hu/allasok/kulso/630840) – Canada · remote · **71**
-- [Sr. Director, Brand](https://haszno.com/hu/allasok/kulso/508675) – Canada · remote · **67**
-- [Lifecycle Marketing Manager](https://haszno.com/hu/allasok/kulso/508670) – Canada · remote · **31**
+- [Sr. Director, Brand](https://haszno.com/hu/allasok/kulso/508675) – Canada · remote · **62**
+- [Lifecycle Marketing Manager](https://haszno.com/hu/allasok/kulso/508670) – Canada · remote · **26**
 
 ## Fidelity Canada (1)
 
@@ -568,11 +568,11 @@ Haszno Score: **65**/100
 
 ## Fullscript (3)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Business Systems Analyst, NetSuite](https://haszno.com/hu/allasok/kulso/508694) – Canada · remote · **71**
-- [Senior Manager, Growth Marketing (Ecommerce)](https://haszno.com/hu/allasok/kulso/508689) – Canada · remote · **69**
-- [Senior People Operations Specialist](https://haszno.com/hu/allasok/kulso/508684) – Canada · remote · **69**
+- [Senior Business Systems Analyst, NetSuite](https://haszno.com/hu/allasok/kulso/508694) – Canada · remote · **66**
+- [Senior Manager, Growth Marketing (Ecommerce)](https://haszno.com/hu/allasok/kulso/508689) – Canada · remote · **64**
+- [Senior People Operations Specialist](https://haszno.com/hu/allasok/kulso/508684) – Canada · remote · **64**
 
 ## Fusemachines (1)
 
@@ -863,9 +863,9 @@ Haszno Score: **74**/100
 
 ## Limbic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **73**
+- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **68**
 
 ## Lincoln Electric (1)
 
@@ -1187,9 +1187,9 @@ Haszno Score: **69**/100
 
 ## Roofr (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/512775) – Canada · remote · **59**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/512775) – Canada · remote · **54**
 
 ## Rush Street Interactive (1)
 

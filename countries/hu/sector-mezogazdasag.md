@@ -1,13 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Grano Invest Kft. – Hungary · **70** · 🆕
-- [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Algyo · **81** · 🆕
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -55,7 +54,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Algyo · **81** · 🆕
+- [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Algyo · **81**
 
 ## Grano Invest Kft. (1)
 

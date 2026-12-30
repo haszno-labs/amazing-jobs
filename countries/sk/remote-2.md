@@ -1,21 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,221 open jobs · 1,214 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,220 open jobs · 1,214 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Wayflyer (4)
-
-Haszno Score: **66**/100
-
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **68**
-- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **64**
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **64**
-- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **66**
 
 ## Wazo (1)
 

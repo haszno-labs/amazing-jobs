@@ -188,6 +188,6 @@ Haszno Score: **69**/100
 
 ## Tufin (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **70**
+- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **68**

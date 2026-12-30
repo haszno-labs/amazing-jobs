@@ -1,16 +1,15 @@
 # Argentina – Argentína
 
-65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **75** · 🆕
-- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
 
 ## Allata (1)
 
@@ -213,7 +212,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75** · 🆕
+- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75**
 
 ## Softtek (5)
 
@@ -245,9 +244,9 @@ Haszno Score: **77**/100
 
 ## Superside (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **81**
+- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **76**
 
 ## Sweetcarolinatravels (3)
 
@@ -295,9 +294,9 @@ Haszno Score: **70**/100
 
 ## Welo Global (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **78**
+- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **73**
 
 ## Welocalize (1)
 
