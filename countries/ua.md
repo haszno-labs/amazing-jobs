@@ -30,9 +30,9 @@ Haszno Score: **77**/100
 
 ## Boosta (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **75**
+- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **73**
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **73**
 
 ## BrainStack (1)

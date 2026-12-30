@@ -49,9 +49,9 @@ Haszno Score: **65**/100
 
 ## Aequilibrium (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **65**
+- [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **63**
 
 ## Agiloft (2)
 
@@ -1115,9 +1115,9 @@ Haszno Score: **64**/100
 
 ## OurRitual (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Couples Therapist](https://haszno.com/hu/allasok/kulso/631322) – Canada · **65**
+- [Couples Therapist](https://haszno.com/hu/allasok/kulso/631322) – Canada · **63**
 
 ## Parallels (1)
 

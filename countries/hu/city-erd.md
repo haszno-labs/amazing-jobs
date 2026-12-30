@@ -58,9 +58,9 @@ Haszno Score: **77**/100
 
 ## Microse Kft (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **83**
+- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **78**
 
 ## Prohuman Zrt. (1)
 

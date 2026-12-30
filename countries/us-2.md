@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1037,9 +1037,9 @@ Haszno Score: **65**/100
 
 ## Employer Direct Healthcare (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [VP, Strategic Accounts – West](https://haszno.com/hu/allasok/kulso/631282) – United States · **65**
+- [VP, Strategic Accounts – West](https://haszno.com/hu/allasok/kulso/631282) – United States · **63**
 
 ## Employment Process Group (2)
 
@@ -1625,10 +1625,10 @@ Haszno Score: **65**/100
 
 ## EVERSANA (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Director, Medical](https://haszno.com/hu/allasok/kulso/675744) – United States · **75**
-- [WMS Workflow Architect](https://haszno.com/hu/allasok/kulso/631245) – United States · **75**
+- [WMS Workflow Architect](https://haszno.com/hu/allasok/kulso/631245) – United States · **73**
 
 ## EverTrue (1)
 
@@ -2705,9 +2705,9 @@ Haszno Score: **64**/100
 
 ## Flowers Foods (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Brand Management (REMOTE, GA, US)](https://haszno.com/hu/allasok/kulso/631295) – United States · **65**
+- [Director of Brand Management (REMOTE, GA, US)](https://haszno.com/hu/allasok/kulso/631295) – United States · **63**
 
 ## Flowerwood Nursery Inc (1)
 
@@ -3947,10 +3947,10 @@ Haszno Score: **72**/100
 
 ## GeBBS (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Facility Same Day Surgery Coder](https://haszno.com/hu/allasok/kulso/675690) – United States · **68**
-- [Pro Fee Coder](https://haszno.com/hu/allasok/kulso/631305) – United States · **68**
+- [Pro Fee Coder](https://haszno.com/hu/allasok/kulso/631305) – United States · **66**
 - [Multi-Specialty Pro-fee Medical Coder (OBGYN)](https://haszno.com/hu/allasok/kulso/631172) – United States · **68**
 
 ## GEICO (2)
@@ -3987,10 +3987,10 @@ Haszno Score: **64**/100
 
 ## Gen3 Marketing LLC (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Director, Affiliate Marketing - FinServ](https://haszno.com/hu/allasok/kulso/631254) – United States · **76**
-- [Influencer Marketing Manager](https://haszno.com/hu/allasok/kulso/631247) – United States · **76**
+- [Director, Affiliate Marketing - FinServ](https://haszno.com/hu/allasok/kulso/631254) – United States · **74**
+- [Influencer Marketing Manager](https://haszno.com/hu/allasok/kulso/631247) – United States · **74**
 
 ## Gene Melton &amp; Sons (1)
 
@@ -4492,9 +4492,9 @@ Haszno Score: **81**/100
 
 ## GlobalFoundries (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Quantum Device Modeling Engineer](https://haszno.com/hu/allasok/kulso/631256) – United States · **65**
+- [Quantum Device Modeling Engineer](https://haszno.com/hu/allasok/kulso/631256) – United States · **63**
 
 ## Globus Family of Brands (1)
 
@@ -4751,9 +4751,9 @@ Haszno Score: **70**/100
 
 ## Gradient Labs (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/631248) – United States · **65**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/631248) – United States · **63**
 
 ## Grafana Labs (5)
 
@@ -5502,7 +5502,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Sales Operations Specialist (Heartland)](https://haszno.com/hu/allasok/kulso/771731) – United States · **81** · 🆕
+- [Sales Operations Specialist (Heartland)](https://haszno.com/hu/allasok/kulso/771731) – United States · **81**
 - [Go-To-Market Director](https://haszno.com/hu/allasok/kulso/767425) – United States · **81**
 - [Senior Contracts Specialist - SLED](https://haszno.com/hu/allasok/kulso/684431) – United States · **76**
 
@@ -5951,10 +5951,10 @@ Haszno Score: **63**/100
 
 ## Harbor (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Director, Corporate Legal Solutions Advisory](https://haszno.com/hu/allasok/kulso/666407) – United States · **68**
-- [Contracts Lawyer](https://haszno.com/hu/allasok/kulso/631285) – United States · **68**
+- [Contracts Lawyer](https://haszno.com/hu/allasok/kulso/631285) – United States · **66**
 
 ## Hard Rock Digital (4)
 
@@ -6832,9 +6832,9 @@ Haszno Score: **76**/100
 
 ## Hire Hangar (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Outbound Sales Representative](https://haszno.com/hu/allasok/kulso/631302) – United States · **70**
+- [Senior Outbound Sales Representative](https://haszno.com/hu/allasok/kulso/631302) – United States · **68**
 
 ## Hire Ventures, Inc. (1)
 
@@ -7238,9 +7238,9 @@ Haszno Score: **72**/100
 
 ## Howmet Aerospace (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631277) – United States · **68**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/631277) – United States · **66**
 
 ## HP Livestock, LLC (1)
 
@@ -7363,12 +7363,12 @@ Haszno Score: **76**/100
 
 ## Humana (22)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [National Dental Leasing Network and Provider Account Management Professional](https://haszno.com/hu/allasok/kulso/782953) – United States · **77** · 🆕
 - [Data Quality and Integrity Lead](https://haszno.com/hu/allasok/kulso/782932) – United States · **77** · 🆕
 - [Agency Management Professional](https://haszno.com/hu/allasok/kulso/782869) – United States · **77** · 🆕
-- [Associate Director, Product Management (Medicaid)](https://haszno.com/hu/allasok/kulso/771730) – United States · **77** · 🆕
+- [Associate Director, Product Management (Medicaid)](https://haszno.com/hu/allasok/kulso/771730) – United States · **77**
 - [Senior Value-Based Programs Professional](https://haszno.com/hu/allasok/kulso/767444) – United States · **77**
 - [Senior Product Owner](https://haszno.com/hu/allasok/kulso/757693) – United States · **77**
 - [Associate Director, Network Support](https://haszno.com/hu/allasok/kulso/742927) – United States · **77**
@@ -7383,7 +7383,7 @@ Haszno Score: **74**/100
 - [Lead BI Engineer](https://haszno.com/hu/allasok/kulso/657543) – United States · **72**
 - [Bilingual Compliance UM Coordinator 3](https://haszno.com/hu/allasok/kulso/657542) – United States · **72**
 - [Senior Business Intelligence Engineer](https://haszno.com/hu/allasok/kulso/638049) – United States · **72**
-- [Senior Tax Accountant](https://haszno.com/hu/allasok/kulso/631250) – United States · **72**
+- [Senior Tax Accountant](https://haszno.com/hu/allasok/kulso/631250) – United States · **70**
 - [EHR Data Acquisition Director](https://haszno.com/hu/allasok/kulso/609635) – United States · **70**
 - [Associate Actuary - SPA Rx](https://haszno.com/hu/allasok/kulso/609541) – United States · **70**
 - [Medical Director - BH, Medicaid](https://haszno.com/hu/allasok/kulso/609540) – United States · **70**
@@ -7733,17 +7733,17 @@ Haszno Score: **73**/100
 
 ## Imprint (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Partner Marketing Manager, Launch Partners](https://haszno.com/hu/allasok/kulso/770664) – United States · remote · **76**
 - [AFC Operations Investigator](https://haszno.com/hu/allasok/kulso/770660) – United States · remote · **76**
 - [Email Developer &amp; QA Specialist](https://haszno.com/hu/allasok/kulso/770656) – United States · remote · **76**
 - [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/746651) – United States · remote · **74**
 - [Sr. Marketing Designer](https://haszno.com/hu/allasok/kulso/746646) – United States · remote · **76**
-- [Director, People Partner](https://haszno.com/hu/allasok/kulso/631309) – United States · **70**
-- [Senior Lifecycle Marketing Manager](https://haszno.com/hu/allasok/kulso/631292) – United States · **70**
-- [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/631286) – United States · **70**
-- [Knowledge Base &amp; Content Program Manager](https://haszno.com/hu/allasok/kulso/631274) – United States · **70**
+- [Director, People Partner](https://haszno.com/hu/allasok/kulso/631309) – United States · **68**
+- [Senior Lifecycle Marketing Manager](https://haszno.com/hu/allasok/kulso/631292) – United States · **68**
+- [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/631286) – United States · **68**
+- [Knowledge Base &amp; Content Program Manager](https://haszno.com/hu/allasok/kulso/631274) – United States · **68**
 
 ## imre (1)
 
@@ -8153,9 +8153,9 @@ Haszno Score: **73**/100
 
 ## IT Labs (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Data Architect – Databricks &amp; Healthcare](https://haszno.com/hu/allasok/kulso/631319) – United States · **68**
+- [Data Architect – Databricks &amp; Healthcare](https://haszno.com/hu/allasok/kulso/631319) – United States · **66**
 
 ## ITMD (1)
 
@@ -10648,9 +10648,9 @@ Haszno Score: **83**/100
 
 ## Ketch (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Partnerships Lead, Technology &amp; OEM](https://haszno.com/hu/allasok/kulso/631257) – United States · **68**
+- [Partnerships Lead, Technology &amp; OEM](https://haszno.com/hu/allasok/kulso/631257) – United States · **66**
 - [Partnerships Lead, Channel &amp; Resellers](https://haszno.com/hu/allasok/kulso/609439) – United States · **66**
 
 ## Kevin Braun (1)
@@ -11886,10 +11886,10 @@ Haszno Score: **68**/100
 
 ## Lavendo (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Developer Relations &amp; Technical Content Lead, AI Infrastructure (San Mateo, CA,](https://haszno.com/hu/allasok/kulso/631318) – United States · **68**
-- [Forward Deployed Engineer, AI Training Data (San Mateo, CA, Hybrid)](https://haszno.com/hu/allasok/kulso/631311) – United States · **68**
+- [Developer Relations &amp; Technical Content Lead, AI Infrastructure (San Mateo, CA,](https://haszno.com/hu/allasok/kulso/631318) – United States · **66**
+- [Forward Deployed Engineer, AI Training Data (San Mateo, CA, Hybrid)](https://haszno.com/hu/allasok/kulso/631311) – United States · **66**
 
 ## Lavery's Sod Farm, Inc. (1)
 

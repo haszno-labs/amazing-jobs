@@ -20,10 +20,10 @@ Haszno Score: **78**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **88**
-- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **84**
+- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **80**
 
 ## A Credit Kft. (3)
 
@@ -1447,21 +1447,21 @@ Haszno Score: **75**/100
 
 ## Bkk Zrt. (25)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/660431) – Budapest · **77**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **73**
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **71**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **73**
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **72**
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **72**
-- [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Hungary · **72**
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **72**
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **72**
-- [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Hungary · **72**
-- [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Hungary · **72**
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **70**
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **70**
+- [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Hungary · **70**
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **70**
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **70**
+- [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Hungary · **70**
+- [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Hungary · **70**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
-- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
+- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **75**
 - [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/601362) – Hungary · **70**
 - [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601348) – Hungary · **75**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **75**
@@ -5869,8 +5869,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **74**/100
 
-- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76** · 🆕
-- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Hungary · **76** · 🆕
+- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76**
+- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Hungary · **76**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/572070) – Hungary · **73**
 - [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Hungary · **73**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/571979) – Hungary · **73**
@@ -7715,11 +7715,11 @@ Haszno Score: **81**/100
 - [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **80**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **80**
 - [Beszélgess, ajánlj és keress pénzt promóter diákmunkával az Alleeban - Diákmunka](https://haszno.com/hu/allasok/kulso/650829) – Budapest · **80**
-- [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Budapest · **80**
-- [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Budapest · **80**
-- [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Gyula · **80**
-- [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Budapest · **80**
-- [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Csomor · **80**
+- [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Budapest · **78**
+- [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Budapest · **78**
+- [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Gyula · **78**
+- [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Budapest · **78**
+- [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Csomor · **78**
 - [Csatlakozz a Pizza Hut csapatához – diákmunka a belvárosban! - Arany János utca](https://haszno.com/hu/allasok/kulso/601424) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/601423) – Budapest · **78**
 - [Gyorséttermi munkatárs a KFC-ben! - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/601422) – Solymar · **78**
@@ -8521,9 +8521,9 @@ Haszno Score: **75**/100
 
 ## Microse Kft (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **83**
+- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **78**
 
 ## Midis Group (1)
 

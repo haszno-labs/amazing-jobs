@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
@@ -21,7 +21,6 @@
 - [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772338) – BT Mic – Pitești · **78** · 🆕
 - [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – BT Mic – București · **78** · 🆕
 - [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Masabi – Romania · remote · **78** · 🆕
-- [Jurnalist de Economic - Media Relations Specialist](https://haszno.com/hu/allasok/kulso/772340) – CONFIDENT GROUP COMMUNICATION &amp; COMMERCE SRL – București · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -979,7 +978,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Jurnalist de Economic - Media Relations Specialist](https://haszno.com/hu/allasok/kulso/772340) – București · **77** · 🆕
+- [Jurnalist de Economic - Media Relations Specialist](https://haszno.com/hu/allasok/kulso/772340) – București · **77**
 
 ## CONFIDENTIAL (11)
 

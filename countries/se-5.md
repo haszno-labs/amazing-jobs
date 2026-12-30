@@ -4236,9 +4236,9 @@ Haszno Score: **77**/100
 
 ## Wasis AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Barista köKbeträde](https://haszno.com/hu/allasok/kulso/633059) – Malmö · **70**
+- [Barista köKbeträde](https://haszno.com/hu/allasok/kulso/633059) – Malmö · **68**
 
 ## Watma Education AB (14)
 

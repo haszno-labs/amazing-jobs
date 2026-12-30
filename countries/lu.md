@@ -1,12 +1,8 @@
 # Luxembourg – Luxemburg
 
-167 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+167 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Cactus – Luxemburg · **72** · 🆕
 
 ## Amazon (22)
 
@@ -68,7 +64,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **69**/100
 
-- [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72** · 🆕
+- [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72**
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **64**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **71**

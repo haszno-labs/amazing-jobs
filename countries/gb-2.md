@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,634 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1230,10 +1230,10 @@ Haszno Score: **70**/100
 
 ## Swoogo (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **66**
 
 ## Syneos Health India Private Limited (1)
 
@@ -1403,9 +1403,9 @@ Haszno Score: **72**/100
 
 ## Terac (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **68**
+- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **66**
 
 ## Terry Parris Associates Ltd (1)
 
@@ -1898,14 +1898,10 @@ Haszno Score: **79**/100
 
 - [Trainee Production Engineer](https://haszno.com/hu/allasok/kulso/614166) – Gillingham · **79**
 
-## Travelodge (9)
+## Travelodge (5)
 
 Haszno Score: **75**/100
 
-- [Gatwick - Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/554253) – Gatwick · **76**
-- [Kitchen Bar Cafe Team Member](https://haszno.com/hu/allasok/kulso/554252) – Feltham · **74**
-- [Housekeeping Team Member - Part time](https://haszno.com/hu/allasok/kulso/554250) – Lytham St. Annes · **74**
-- [Housekeeping Supervisor](https://haszno.com/hu/allasok/kulso/554248) – Bangor · **74**
 - [Housekeeping Team Member - Part time](https://haszno.com/hu/allasok/kulso/553513) – Llanelli · **74**
 - [Housekeeping Team Member](https://haszno.com/hu/allasok/kulso/550058) – Maldon · **74**
 - [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548625) – Hitchin · **76**

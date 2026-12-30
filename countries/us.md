@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (411)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (404)
 
 - [Financial Services Field Internship](https://haszno.com/hu/allasok/kulso/783658) – Thrivent Financial for Lutherans – United States · **70** · 🆕
 - [Virtual MSK Physical Therapist (Eastern and Central Time Zones Preferred)](https://haszno.com/hu/allasok/kulso/783660) – RightMove Health – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/783720) – Glydways – United States · **73** · 🆕
 - [Remote Consecutive Interpreter Needed (Chinese ↔ Thai) – Nov 2, 2026](https://haszno.com/hu/allasok/kulso/783726) – TransPerfect – United States · **80** · 🆕
 - [Resident Network Operations Engineer – Enterprise Campus &amp; Mist – freelance – re](https://haszno.com/hu/allasok/kulso/783725) – Comgent – United States · **70** · 🆕
-- … 371 more, marked 🆕 in the company list (all parts)
+- … 364 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -651,7 +651,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Account Executive I/II - Nashville, TN](https://haszno.com/hu/allasok/kulso/771732) – United States · **77** · 🆕
+- [Account Executive I/II - Nashville, TN](https://haszno.com/hu/allasok/kulso/771732) – United States · **77**
 - [Business Development Manager - Neuroscience](https://haszno.com/hu/allasok/kulso/763131) – United States · **77**
 - [Senior Sales Specialist](https://haszno.com/hu/allasok/kulso/666510) – United States · **72**
 - [Senior IT Project Manager](https://haszno.com/hu/allasok/kulso/643344) – United States · **72**
@@ -2546,9 +2546,9 @@ Haszno Score: **67**/100
 
 ## Argotec (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/631235) – United States · **65**
+- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/631235) – United States · **63**
 
 ## Arid Solutions, L.L.C. (1)
 
@@ -4545,13 +4545,13 @@ Haszno Score: **76**/100
 
 ## BJAK (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/742048) – United States · remote · **76**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631303) – United States · **75**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631287) – United States · **75**
-- [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/631283) – United States · **75**
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631231) – United States · **75**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631303) – United States · **73**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631287) – United States · **73**
+- [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/631283) – United States · **73**
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631231) – United States · **73**
 - [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/631212) – United States · **75**
 
 ## Bjorge Brothers Farm Inc (1)
@@ -4830,9 +4830,9 @@ Haszno Score: **68**/100
 
 ## Blockworks (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [VP of Sales](https://haszno.com/hu/allasok/kulso/631313) – United States · **65**
+- [VP of Sales](https://haszno.com/hu/allasok/kulso/631313) – United States · **63**
 
 ## Bloom Family Farms (1)
 
@@ -6855,7 +6855,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Electrical Assessor II](https://haszno.com/hu/allasok/kulso/776805) – United States · remote · **80** · 🆕
+- [Electrical Assessor II](https://haszno.com/hu/allasok/kulso/776805) – United States · remote · **80**
 - [Director, Human Resources Business Partnerships](https://haszno.com/hu/allasok/kulso/771591) – United States · **75** · 🆕
 - [Architect II](https://haszno.com/hu/allasok/kulso/766379) – United States · remote · **80**
 - [Firm-wide Science and Tech Market Leader](https://haszno.com/hu/allasok/kulso/742033) – United States · remote · **78**
@@ -7186,9 +7186,9 @@ Haszno Score: **72**/100
 
 ## Cascale (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Event Production Manager](https://haszno.com/hu/allasok/kulso/631304) – United States · **65**
+- [Event Production Manager](https://haszno.com/hu/allasok/kulso/631304) – United States · **63**
 
 ## CaseWare (1)
 
@@ -7744,11 +7744,11 @@ Haszno Score: **77**/100
 
 ## Chainlink Labs (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Assistant General Counsel, Corporate &amp; Commercial](https://haszno.com/hu/allasok/kulso/631348) – United States · **68**
-- [Security Engineer, Product Security](https://haszno.com/hu/allasok/kulso/631272) – United States · **70**
-- [Security Assurance Engineer](https://haszno.com/hu/allasok/kulso/631258) – United States · **70**
+- [Security Engineer, Product Security](https://haszno.com/hu/allasok/kulso/631272) – United States · **68**
+- [Security Assurance Engineer](https://haszno.com/hu/allasok/kulso/631258) – United States · **68**
 
 ## Chalet Landscape Company (1)
 
@@ -8590,8 +8590,8 @@ Haszno Score: **73**/100
 - [Head of Customer Success](https://haszno.com/hu/allasok/kulso/747593) – United States · **77**
 - [Member of Technical Staff, Agents](https://haszno.com/hu/allasok/kulso/631343) – United States · **70**
 - [Founding GTM](https://haszno.com/hu/allasok/kulso/631340) – United States · **70**
-- [Senior Full-Stack Engineer, AI Applications](https://haszno.com/hu/allasok/kulso/631300) – United States · **72**
-- [Founding B2B Sales Representative, AI Infrastructure](https://haszno.com/hu/allasok/kulso/631239) – United States · **72**
+- [Senior Full-Stack Engineer, AI Applications](https://haszno.com/hu/allasok/kulso/631300) – United States · **70**
+- [Founding B2B Sales Representative, AI Infrastructure](https://haszno.com/hu/allasok/kulso/631239) – United States · **70**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/626902) – United States · **70**
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/626885) – United States · **70**
 - [Mid-Level Software Engineer](https://haszno.com/hu/allasok/kulso/626880) – United States · **70**
@@ -11404,9 +11404,9 @@ Haszno Score: **73**/100
 
 ## Digital Envoy, Inc (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Forward Deployed Engineer (Solutions Architect), StillPoint Analytics](https://haszno.com/hu/allasok/kulso/631223) – United States · **73**
+- [Forward Deployed Engineer (Solutions Architect), StillPoint Analytics](https://haszno.com/hu/allasok/kulso/631223) – United States · **71**
 
 ## Digital Media Solutions (1)
 

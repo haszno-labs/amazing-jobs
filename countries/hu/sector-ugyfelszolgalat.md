@@ -567,9 +567,9 @@ Haszno Score: **65**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **83**
+- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **81**
 
 ## Red Bull (1)
 

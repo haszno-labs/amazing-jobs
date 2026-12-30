@@ -16,9 +16,9 @@ Haszno Score: **70**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **84**
+- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **80**
 
 ## Affidea Group Kft. (3)
 

@@ -228,9 +228,9 @@ Haszno Score: **73**/100
 
 ## Wrike (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **75**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **73**
 
 ## Zeelo (1)
 

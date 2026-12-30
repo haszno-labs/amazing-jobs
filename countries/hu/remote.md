@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,428 open jobs · 1,248 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+3,426 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -1158,9 +1158,9 @@ Haszno Score: **75**/100
 
 ## Block Labs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/635816) – remote · **78**
+- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/635816) – remote · **76**
 
 ## Bloomreach (1)
 
@@ -2448,9 +2448,9 @@ Haszno Score: **73**/100
 
 ## Doppel (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/466887) – remote · **76**
+- [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/466887) – remote · **73**
 
 ## Dotmatics (1)
 
@@ -3953,12 +3953,6 @@ Haszno Score: **79**/100
 - [Medical Lead, Dermatology](https://haszno.com/hu/allasok/kulso/538194) – remote · **81**
 - [Medical Monitor, Rheumatology, Europe](https://haszno.com/hu/allasok/kulso/87187) – remote · **74**
 
-## INDG (1)
-
-Haszno Score: **67**/100
-
-- [Project Manager (Automotive)](https://haszno.com/hu/allasok/kulso/2411) – remote · **67**
-
 ## Infinite Lambda (2)
 
 Haszno Score: **78**/100
@@ -4624,10 +4618,10 @@ Haszno Score: **73**/100
 
 ## Laserhub GmbH (4)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [(Senior) Sales Development Manager (m/f/x) - B2B Growth](https://haszno.com/hu/allasok/kulso/631933) – remote · **90**
-- [Performance Marketing Manager (m/f/x) – B2B Growth](https://haszno.com/hu/allasok/kulso/631931) – remote · **88**
+- [(Senior) Sales Development Manager (m/f/x) - B2B Growth](https://haszno.com/hu/allasok/kulso/631933) – remote · **88**
+- [Performance Marketing Manager (m/f/x) – B2B Growth](https://haszno.com/hu/allasok/kulso/631931) – remote · **86**
 - [CRM &amp; Operations Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/551701) – remote · **86**
 - [Praktikant\:in Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/535066) – remote · **82**
 
@@ -4718,9 +4712,9 @@ Haszno Score: **76**/100
 - [Master Class - Business Consultant - Life Sciences Content (Spain)](https://haszno.com/hu/allasok/kulso/1303) – remote · **76**
 - [DM/STDM Programmer](https://haszno.com/hu/allasok/kulso/339) – remote · **74**
 
-## Lifted (an Upwork Company) (8)
+## Lifted (an Upwork Company) (7)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [\#147012 - Senior Software Engineer - Java and Full Stack (Platform Migrations)](https://haszno.com/hu/allasok/kulso/521442) – remote · **79**
 - [\#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)](https://haszno.com/hu/allasok/kulso/473175) – remote · **81**
@@ -4729,7 +4723,6 @@ Haszno Score: **77**/100
 - [Manager, Amazon Advertising](https://haszno.com/hu/allasok/kulso/324206) – remote · **78**
 - [\#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape](https://haszno.com/hu/allasok/kulso/305328) – remote · **78**
 - [AI Creative Intelligence Analyst - Eastern Europe](https://haszno.com/hu/allasok/kulso/266756) – remote · **76**
-- [Associate Director, Amazon Advertising](https://haszno.com/hu/allasok/kulso/2410) – remote · **72**
 
 ## LigaData (1)
 
@@ -6294,7 +6287,7 @@ Haszno Score: **75**/100
 - [Senior Product Engineer — Agentic Consumer Experience](https://haszno.com/hu/allasok/kulso/473233) – remote · **74**
 - [Senior Product Engineer — SMB Platform](https://haszno.com/hu/allasok/kulso/469112) – remote · **74**
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/469111) – remote · **76**
-- [Partnerships and Business Development Lead](https://haszno.com/hu/allasok/kulso/466942) – remote · **76**
+- [Partnerships and Business Development Lead](https://haszno.com/hu/allasok/kulso/466942) – remote · **73**
 
 ## Outpace Professional Services (1)
 
@@ -6498,9 +6491,9 @@ Haszno Score: **78**/100
 
 ## Percona (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **78**
+- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **76**
 - [Agile Facilitator](https://haszno.com/hu/allasok/kulso/399297) – remote · **71**
 
 ## PerkinElmer (1)

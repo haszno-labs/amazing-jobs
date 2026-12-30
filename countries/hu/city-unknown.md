@@ -4,10 +4,10 @@
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **88**
-- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **84**
+- [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **80**
 
 ## ABB (1)
 
@@ -334,17 +334,17 @@ Haszno Score: **75**/100
 
 ## Bkk Zrt. (16)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **72**
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **72**
-- [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Hungary · **72**
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **72**
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **72**
-- [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Hungary · **72**
-- [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Hungary · **72**
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **70**
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **70**
+- [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Hungary · **70**
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **70**
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **70**
+- [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Hungary · **70**
+- [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Hungary · **70**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
-- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
+- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **75**
 - [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/601362) – Hungary · **70**
 - [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601348) – Hungary · **75**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **75**
@@ -1202,8 +1202,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **74**/100
 
-- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76** · 🆕
-- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Hungary · **76** · 🆕
+- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76**
+- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Hungary · **76**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/572070) – Hungary · **73**
 - [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Hungary · **73**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/571979) – Hungary · **73**
@@ -1897,9 +1897,9 @@ Haszno Score: **65**/100
 
 ## Mvm Fogaz Foldgazhalozati Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Beruházási főmunkatárs](https://haszno.com/hu/allasok/kulso/467566) – Hungary · **70**
+- [Beruházási főmunkatárs](https://haszno.com/hu/allasok/kulso/467566) – Hungary · **67**
 
 ## Mvm Next Energiakereskedelmi Zrt. (1)
 

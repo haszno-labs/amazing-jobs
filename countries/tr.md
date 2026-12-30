@@ -1,14 +1,13 @@
 # Türkiye – Törökország
 
-24 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+24 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Viatris – Turkey · **80** · 🆕
 - [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Docplanner – Türkiye · remote · **78** · 🆕
-- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Viatris – Turkey · **80** · 🆕
 
 ## Bentego (1)
 
@@ -105,7 +104,7 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Turkey · **80** · 🆕
-- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **80** · 🆕
+- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **80**
 
 ## Welo Global (2)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3381,7 +3381,7 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Category Manager, Travel &amp; Events](https://haszno.com/hu/allasok/kulso/777838) – United States · **77** · 🆕
-- [GTM AI Engineer](https://haszno.com/hu/allasok/kulso/771727) – United States · **77** · 🆕
+- [GTM AI Engineer](https://haszno.com/hu/allasok/kulso/771727) – United States · **77**
 - [Business Operations Manager](https://haszno.com/hu/allasok/kulso/751216) – United States · remote · **78**
 - [Account Executive, Enterprise - East](https://haszno.com/hu/allasok/kulso/737456) – United States · remote · **80**
 - [Account Executive, Enterprise - Mountain](https://haszno.com/hu/allasok/kulso/737383) – United States · remote · **80**
@@ -5550,9 +5550,9 @@ Haszno Score: **70**/100
 
 ## Ooma (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/631307) – United States · **68**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/631307) – United States · **66**
 - [Wholesale VoIP Operations and Support Engineer](https://haszno.com/hu/allasok/kulso/631190) – United States · **68**
 
 ## Open (1)
@@ -6166,9 +6166,9 @@ Haszno Score: **72**/100
 
 ## Pan-American Life Insurance Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enrollment Data Services Analyst](https://haszno.com/hu/allasok/kulso/631325) – United States · **65**
+- [Enrollment Data Services Analyst](https://haszno.com/hu/allasok/kulso/631325) – United States · **63**
 
 ## Panasuk Farm and Ranch (1)
 
@@ -6851,9 +6851,9 @@ Haszno Score: **74**/100
 
 ## PermitFlow (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/631240) – United States · **65**
+- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/631240) – United States · **63**
 
 ## Perry Ward (1)
 
@@ -7353,7 +7353,7 @@ Haszno Score: **74**/100
 - [Senior Product Manager – Agentic Platform](https://haszno.com/hu/allasok/kulso/770653) – United States · remote · **80**
 - [Principal Product Manager, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/762023) – United States · remote · **78**
 - [(US) Learning Designer](https://haszno.com/hu/allasok/kulso/661507) – United States · remote · **73**
-- [Database Analyst, Data Operations (SQL Server)](https://haszno.com/hu/allasok/kulso/631296) – United States · **72**
+- [Database Analyst, Data Operations (SQL Server)](https://haszno.com/hu/allasok/kulso/631296) – United States · **70**
 - [Event Manager (US)](https://haszno.com/hu/allasok/kulso/622503) – United States · **70**
 - [VP, Technical Services &amp; Implementation Innovation](https://haszno.com/hu/allasok/kulso/602925) – United States · **70**
 
@@ -7540,9 +7540,9 @@ Haszno Score: **74**/100
 
 ## Praxis Precision Medicines (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Quality Operations Manager, CMC](https://haszno.com/hu/allasok/kulso/631259) – United States · **65**
+- [Quality Operations Manager, CMC](https://haszno.com/hu/allasok/kulso/631259) – United States · **63**
 
 ## PRC-Saltillo (1)
 
@@ -7970,7 +7970,7 @@ Haszno Score: **65**/100
 - [Math Programmer (Lean 4)](https://haszno.com/hu/allasok/kulso/670963) – United States · **72**
 - [Funds Attorney](https://haszno.com/hu/allasok/kulso/666365) – United States · **72**
 - [Senior Software Developer](https://haszno.com/hu/allasok/kulso/662149) – United States · **72**
-- [CAM Programmer (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/631271) – United States · **72**
+- [CAM Programmer (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/631271) – United States · **70**
 - [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/626876) – United States · **70**
 - [Mechanical Design Enginee- Aerospace CNC Parts](https://haszno.com/hu/allasok/kulso/622498) – United States · **70**
 - [Directional Surveyor / Drilling Engineer](https://haszno.com/hu/allasok/kulso/569299) – United States · **70**
@@ -8192,9 +8192,9 @@ Haszno Score: **71**/100
 
 ## Punch Cyber (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/631261) – United States · **65**
+- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/631261) – United States · **63**
 
 ## Pura Vida Landscaping, LLC (1)
 
@@ -8422,7 +8422,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/771722) – United States · **70** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/771722) – United States · **70**
 
 ## Quentin Friesen (1)
 
@@ -11270,10 +11270,10 @@ Haszno Score: **74**/100
 
 ## Scale Media (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Manager, Analytics](https://haszno.com/hu/allasok/kulso/631298) – United States · **68**
-- [Director of Analytics](https://haszno.com/hu/allasok/kulso/631226) – United States · **68**
+- [Senior Manager, Analytics](https://haszno.com/hu/allasok/kulso/631298) – United States · **66**
+- [Director of Analytics](https://haszno.com/hu/allasok/kulso/631226) – United States · **66**
 
 ## ScaleOps (2)
 
@@ -11652,7 +11652,7 @@ Haszno Score: **65**/100
 
 ## Sedgwick (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Claims Examiner, Commercial Auto \| Bodily Injury \| Remote \| Litigation Required](https://haszno.com/hu/allasok/kulso/782958) – United States · **75** · 🆕
 - [Client Services Director \| Captive](https://haszno.com/hu/allasok/kulso/782887) – United States · **75** · 🆕
@@ -11660,7 +11660,7 @@ Haszno Score: **72**/100
 - [Claims Examiner - Liability \| General and Product Liability \| Jurisdiction\: All](https://haszno.com/hu/allasok/kulso/684488) – United States · **70**
 - [General Liability Claims Examiner](https://haszno.com/hu/allasok/kulso/684422) – United States · **70**
 - [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **70**
-- [Strategic Project Manager](https://haszno.com/hu/allasok/kulso/631273) – United States · **70**
+- [Strategic Project Manager](https://haszno.com/hu/allasok/kulso/631273) – United States · **68**
 - [Claims Examiner - Remote](https://haszno.com/hu/allasok/kulso/626891) – United States · **68**
 
 ## SEE FARMS PARTNERSHIP (1)
@@ -12231,9 +12231,9 @@ Haszno Score: **69**/100
 
 ## Sigma Technologies, Ltd. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Power Make-Ready Design Supervisor](https://haszno.com/hu/allasok/kulso/631291) – United States · **73**
+- [Power Make-Ready Design Supervisor](https://haszno.com/hu/allasok/kulso/631291) – United States · **71**
 
 ## Signature Event Rentals LLC (1)
 

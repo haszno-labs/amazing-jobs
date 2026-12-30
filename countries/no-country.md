@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,700 open jobs · 711 companies · Haszno Score 73/100 · 🆕 106 new in 24 h
+1,700 open jobs · 711 companies · Haszno Score 73/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
 
 - [Data Platform &amp; BI Lead (f/m/d)](https://haszno.com/hu/allasok/kulso/783446) – isaraerospace – Parsdorf, Bavaria · **78** · 🆕
 - [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/783447) – thinkcellsoftware · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Deloitte – Boise, ID · **78** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/782977) – Lingokids – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **73** · 🆕
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/782984) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
-- … 66 more, marked 🆕 in the company list (all parts)
+- … 64 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -279,9 +279,9 @@ Haszno Score: **70**/100
 
 ## Alvotech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Customer Service Lead](https://haszno.com/hu/allasok/kulso/631225) – Iceland, India · **70**
+- [Customer Service Lead](https://haszno.com/hu/allasok/kulso/631225) – Iceland, India · **68**
 
 ## American Airlines (2)
 
@@ -298,10 +298,10 @@ Haszno Score: **66**/100
 
 ## AMICULUM (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Editorial team lead](https://haszno.com/hu/allasok/kulso/643299) – Ireland, United Kingdom · **68**
-- [Experienced medical writer](https://haszno.com/hu/allasok/kulso/631243) – Ireland, United Kingdom · **68**
+- [Experienced medical writer](https://haszno.com/hu/allasok/kulso/631243) – Ireland, United Kingdom · **66**
 - [Experienced account manager](https://haszno.com/hu/allasok/kulso/631213) – Ireland, United Kingdom · **68**
 
 ## Amilia (1)
@@ -1354,11 +1354,11 @@ Haszno Score: **72**/100
 
 ## DataAnnotation (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Device Engineer](https://haszno.com/hu/allasok/kulso/647839) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **68**
 - [Design Verification Engineer](https://haszno.com/hu/allasok/kulso/647826) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **68**
-- [Semiconductor Process Engineer](https://haszno.com/hu/allasok/kulso/631236) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **68**
+- [Semiconductor Process Engineer](https://haszno.com/hu/allasok/kulso/631236) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **66**
 
 ## Databricks (1)
 
@@ -1874,9 +1874,9 @@ Haszno Score: **70**/100
 
 ## Fortrea (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/631242) – Brazil, Mexico · **75**
+- [Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/631242) – Brazil, Mexico · **73**
 
 ## FRAMECAD (1)
 
@@ -2123,7 +2123,7 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Workflow Implementation Engineer](https://haszno.com/hu/allasok/kulso/631360) – Argentina, Bolivia, Chile, Colombia, Dominican Republic, Haiti, Honduras, Mexico, Panama, Paraguay, Peru, South Africa · **68**
-- [Senior Sales Development Representative (EU, Remote)](https://haszno.com/hu/allasok/kulso/631314) – France, Italy, Poland, South Africa, Ukraine, United Kingdom · **70**
+- [Senior Sales Development Representative (EU, Remote)](https://haszno.com/hu/allasok/kulso/631314) – France, Italy, Poland, South Africa, Ukraine, United Kingdom · **68**
 - [WordPress Developer](https://haszno.com/hu/allasok/kulso/626925) – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **68**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/626828) – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay · **68**
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/626825) – Argentina, Belize, Chile, Colombia, Ethiopia, Ghana, Jamaica, Kenya, Mexico, Nigeria, Panama, Peru, South Africa, Ukraine · **68**
@@ -3911,7 +3911,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Visual Designer (Paid Social Ads)](https://haszno.com/hu/allasok/kulso/771723) – Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam · **70** · 🆕
+- [Visual Designer (Paid Social Ads)](https://haszno.com/hu/allasok/kulso/771723) – Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam · **70**
 
 ## Rise Data Labs (1)
 
@@ -5200,7 +5200,7 @@ Haszno Score: **77**/100
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/782984) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/782919) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **77** · 🆕
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/782917) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
-- [Founding Head of Product](https://haszno.com/hu/allasok/kulso/771719) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
+- [Founding Head of Product](https://haszno.com/hu/allasok/kulso/771719) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77**
 - [Founding Head of Operations](https://haszno.com/hu/allasok/kulso/771633) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
 - [Head of Applied AI Engineering](https://haszno.com/hu/allasok/kulso/767474) – Israel, United States · **77**
 

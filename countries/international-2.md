@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,980 open jobs · 1,581 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+4,978 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -612,7 +612,7 @@ Haszno Score: **75**/100
 - [Senior Product Engineer — Agentic Consumer Experience](https://haszno.com/hu/allasok/kulso/473233) – remote · **74**
 - [Senior Product Engineer — SMB Platform](https://haszno.com/hu/allasok/kulso/469112) – remote · **74**
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/469111) – remote · **76**
-- [Partnerships and Business Development Lead](https://haszno.com/hu/allasok/kulso/466942) – remote · **76**
+- [Partnerships and Business Development Lead](https://haszno.com/hu/allasok/kulso/466942) – remote · **73**
 
 ## Outpace Professional Services (1)
 
@@ -857,9 +857,9 @@ Haszno Score: **78**/100
 
 ## Percona (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **78**
+- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **76**
 - [Agile Facilitator](https://haszno.com/hu/allasok/kulso/399297) – remote · **71**
 
 ## PERFEKTMONT, a. s. (2)
@@ -2909,7 +2909,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Support Engineer (APAC - Weekends)](https://haszno.com/hu/allasok/kulso/770639) – remote · **82** · 🆕
+- [Support Engineer (APAC - Weekends)](https://haszno.com/hu/allasok/kulso/770639) – remote · **82**
 - [Database Support Engineer (APAC)](https://haszno.com/hu/allasok/kulso/756634) – remote · **82**
 - [Database Support Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/756287) – remote · **82**
 - [Platform Engineer - Database](https://haszno.com/hu/allasok/kulso/756286) – remote · **82**
@@ -4116,9 +4116,9 @@ Haszno Score: **78**/100
 
 ## vCluster Labs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Senior Software Engineer (Backend)](https://haszno.com/hu/allasok/kulso/478846) – remote · **81**
+- [Senior Software Engineer (Backend)](https://haszno.com/hu/allasok/kulso/478846) – remote · **78**
 - [Senior Platform Engineer, Agentic Infrastructure](https://haszno.com/hu/allasok/kulso/283354) – remote · **78**
 - [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **71**
 - [Staff Network Engineer (AI Infrastructure)](https://haszno.com/hu/allasok/kulso/2279) – remote · **74**
@@ -4748,7 +4748,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/770637) – remote · **73** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/770637) – remote · **73**
 
 ## WorkMotion (1)
 
@@ -4875,10 +4875,10 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (73)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Hardware Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/536523) – remote · **81**
-- [Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/536409) – remote · **81**
+- [Hardware Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/536523) – remote · **76**
+- [Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/536409) – remote · **76**
 - [🌎 Software Engineer (Open Source Contributor), Remote- Contract](https://haszno.com/hu/allasok/kulso/498955) – remote · **78**
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
 - [Senior Software Engineer, Remote - Contract](https://haszno.com/hu/allasok/kulso/293837) – remote · **76**
@@ -4888,34 +4888,34 @@ Haszno Score: **72**/100
 - [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/274076) – remote · **78**
 - [Senior Field Service Technician \| Remote - Contract](https://haszno.com/hu/allasok/kulso/274075) – remote · **78**
 - [Senior Fire Officer and Pre-Incident Plan Reviewer, Remote- Contract](https://haszno.com/hu/allasok/kulso/266737) – remote · **76**
-- [Rust Architect / Backend Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/236682) – remote · **78**
-- [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **76**
-- [Rust Architect / Backend Developer, Remote - Contract](https://haszno.com/hu/allasok/kulso/214252) – remote · **74**
-- [Mathematics Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214192) – remote · **78**
-- [Mechanical Engineering Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214189) – remote · **78**
-- [Autodesk Fusion CAM Expert, Remote](https://haszno.com/hu/allasok/kulso/214185) – remote · **74**
-- [Lotsa Helping Hands Specialist, Remote - Contract](https://haszno.com/hu/allasok/kulso/213081) – remote · **72**
-- [AI Trainer (Life Sciences), Remote](https://haszno.com/hu/allasok/kulso/208901) – remote · **54**
-- [Life Sciences Research Scientist (PhD) - Wet Lab &amp; Computational Biology \| Remot](https://haszno.com/hu/allasok/kulso/206481) – remote · **74**
-- [Software Engineer - Backend \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/196699) – remote · **74**
-- [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **64**
-- [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **54**
-- [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **74**
-- [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **72**
-- [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware, Remote - Contract](https://haszno.com/hu/allasok/kulso/183574) – remote · **72**
-- [Math Programmer (Lean 4) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/159625) – remote · **74**
-- [Mathlib Contributor \| Remote Contract](https://haszno.com/hu/allasok/kulso/156203) – remote · **74**
-- [Applied Scientists — Machine Learning ,Remote- Contract](https://haszno.com/hu/allasok/kulso/156202) – remote · **72**
-- [Lean 4 Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152593) – remote · **74**
-- [Machine Learning Researcher, Remote- Contract](https://haszno.com/hu/allasok/kulso/152592) – remote · **74**
-- [Mathematics Expert \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152055) – remote · **74**
-- [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **70**
-- [Aerodynamics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/136155) – remote · **74**
-- [ML Engineer, Remote- Contract](https://haszno.com/hu/allasok/kulso/136154) – remote · **74**
-- [🌍 Mathematics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/136153) – remote · **74**
-- [PhysioNet Competitor (Biomedical Signal Processing &amp; ML), Remote- Contract](https://haszno.com/hu/allasok/kulso/131917) – remote · **74**
-- [Mechanical Engineering Expert, Remote -Contract](https://haszno.com/hu/allasok/kulso/131914) – remote · **74**
-- [STEM Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/125141) – remote · **74**
+- [Rust Architect / Backend Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/236682) – remote · **73**
+- [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **71**
+- [Rust Architect / Backend Developer, Remote - Contract](https://haszno.com/hu/allasok/kulso/214252) – remote · **69**
+- [Mathematics Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214192) – remote · **73**
+- [Mechanical Engineering Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/214189) – remote · **73**
+- [Autodesk Fusion CAM Expert, Remote](https://haszno.com/hu/allasok/kulso/214185) – remote · **69**
+- [Lotsa Helping Hands Specialist, Remote - Contract](https://haszno.com/hu/allasok/kulso/213081) – remote · **67**
+- [AI Trainer (Life Sciences), Remote](https://haszno.com/hu/allasok/kulso/208901) – remote · **49**
+- [Life Sciences Research Scientist (PhD) - Wet Lab &amp; Computational Biology \| Remot](https://haszno.com/hu/allasok/kulso/206481) – remote · **69**
+- [Software Engineer - Backend \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/196699) – remote · **69**
+- [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **59**
+- [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **49**
+- [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **69**
+- [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **67**
+- [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware, Remote - Contract](https://haszno.com/hu/allasok/kulso/183574) – remote · **67**
+- [Math Programmer (Lean 4) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/159625) – remote · **69**
+- [Mathlib Contributor \| Remote Contract](https://haszno.com/hu/allasok/kulso/156203) – remote · **69**
+- [Applied Scientists — Machine Learning ,Remote- Contract](https://haszno.com/hu/allasok/kulso/156202) – remote · **67**
+- [Lean 4 Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152593) – remote · **69**
+- [Machine Learning Researcher, Remote- Contract](https://haszno.com/hu/allasok/kulso/152592) – remote · **69**
+- [Mathematics Expert \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152055) – remote · **69**
+- [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
+- [Aerodynamics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/136155) – remote · **69**
+- [ML Engineer, Remote- Contract](https://haszno.com/hu/allasok/kulso/136154) – remote · **69**
+- [🌍 Mathematics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/136153) – remote · **69**
+- [PhysioNet Competitor (Biomedical Signal Processing &amp; ML), Remote- Contract](https://haszno.com/hu/allasok/kulso/131917) – remote · **69**
+- [Mechanical Engineering Expert, Remote -Contract](https://haszno.com/hu/allasok/kulso/131914) – remote · **69**
+- [STEM Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/125141) – remote · **69**
 - [🌍 Aerodynamics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/82044) – remote · **74**
 - [🌍 ML Engineer, Remote- Contract](https://haszno.com/hu/allasok/kulso/79418) – remote · **74**
 - [Competitive Data Scientist (Kaggle) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/79417) – remote · **76**
@@ -4924,7 +4924,7 @@ Haszno Score: **72**/100
 - [Competitive Data Scientist (Kaggle), Remote](https://haszno.com/hu/allasok/kulso/74301) – remote · **76**
 - [Mechanical Engineering Expert, Remote](https://haszno.com/hu/allasok/kulso/73964) – remote · **74**
 - [🌍 Hardware Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/70577) – remote · **74**
-- [ML Engineer, Remote](https://haszno.com/hu/allasok/kulso/70572) – remote · **74**
+- [ML Engineer, Remote](https://haszno.com/hu/allasok/kulso/70572) – remote · **69**
 - [🌍 Mechanical Engineering Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/68827) – remote · **74**
 - [🌍 STEM Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/60404) – remote · **74**
 - [Graphic and Editorial Design Expert, Remote](https://haszno.com/hu/allasok/kulso/23445) – remote · **72**

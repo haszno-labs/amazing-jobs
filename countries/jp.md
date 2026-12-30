@@ -1,13 +1,12 @@
 # Japan – Japán
 
-49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+49 open jobs · 29 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Celebal Technologies – Tokyo, Japan · **77** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Keywords Studios Plc – Japan · **85** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -128,7 +127,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **85**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85**
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85**
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85**
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85**

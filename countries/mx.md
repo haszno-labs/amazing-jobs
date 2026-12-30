@@ -299,9 +299,9 @@ Haszno Score: **68**/100
 
 ## Infios (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **65**
+- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **63**
 
 ## INFUSE (1)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78** · 🆕
@@ -17,7 +17,6 @@
 - [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
 - [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Luxury Experts SARL – Hungary · **73** · 🆕
 - [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Infokrafts AG – Hungary · **70** · 🆕
-- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Humanfield Kft. – Hungary · **76** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -728,7 +727,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **75**/100
 
-- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76** · 🆕
+- [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **76**
 - [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/571969) – Hungary · **73**
 
 ## Hustler Marketing (1)

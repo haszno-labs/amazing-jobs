@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,980 open jobs · 1,581 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+4,978 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Defense Analyst](https://haszno.com/hu/allasok/kulso/783767) – micro1 – Remote (worldwide) · **76** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/781553) – CommandLink – Garabito, Puntarenas, Costa Rica · remote · **76** · 🆕
@@ -32,10 +32,6 @@
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/776439) – Precision Medicine Group – remote · **85** · 🆕
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/776440) – HackerOne – remote · **76** · 🆕
 - [GERMAN-SPEAKING ACTIVE DIRECTORY &amp; IDENTITY MANAGEMENT SPECIALIST (EU ONLY)](https://haszno.com/hu/allasok/kulso/770884) – REIZ TECH UAB – remote · **70** · 🆕
-- [Computational Mathematician (Lean 4)](https://haszno.com/hu/allasok/kulso/769228) – micro1 – remote · **83** · 🆕
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/770637) – WOO X – remote · **73** · 🆕
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/770417) – Firework – Bulgaria, Romania · remote · **76** · 🆕
-- [Support Engineer (APAC - Weekends)](https://haszno.com/hu/allasok/kulso/770639) – Supabase – remote · **82** · 🆕
 
 ## 1Password (6)
 
@@ -1450,9 +1446,9 @@ Haszno Score: **75**/100
 
 ## Block Labs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/635816) – remote · **78**
+- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/635816) – remote · **76**
 
 ## BlockchainSpace (1)
 
@@ -3110,10 +3106,10 @@ Haszno Score: **73**/100
 
 ## Doppel (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/674877) – Austria, Germany, Switzerland · remote · **78**
-- [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/466887) – remote · **76**
+- [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/466887) – remote · **73**
 
 ## Dotmatics (1)
 
@@ -3957,7 +3953,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/770417) – Bulgaria, Romania · remote · **76** · 🆕
+- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/770417) – Bulgaria, Romania · remote · **76**
 
 ## First Momentum Ventures (1)
 
@@ -5126,12 +5122,6 @@ Haszno Score: **79**/100
 - [Medical Lead, Dermatology](https://haszno.com/hu/allasok/kulso/538194) – remote · **81**
 - [Medical Monitor, Rheumatology, Europe](https://haszno.com/hu/allasok/kulso/87187) – remote · **74**
 
-## INDG (1)
-
-Haszno Score: **67**/100
-
-- [Project Manager (Automotive)](https://haszno.com/hu/allasok/kulso/2411) – remote · **67**
-
 ## Infinite Lambda (2)
 
 Haszno Score: **78**/100
@@ -6151,10 +6141,10 @@ Haszno Score: **73**/100
 
 ## Laserhub GmbH (4)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [(Senior) Sales Development Manager (m/f/x) - B2B Growth](https://haszno.com/hu/allasok/kulso/631933) – remote · **90**
-- [Performance Marketing Manager (m/f/x) – B2B Growth](https://haszno.com/hu/allasok/kulso/631931) – remote · **88**
+- [(Senior) Sales Development Manager (m/f/x) - B2B Growth](https://haszno.com/hu/allasok/kulso/631933) – remote · **88**
+- [Performance Marketing Manager (m/f/x) – B2B Growth](https://haszno.com/hu/allasok/kulso/631931) – remote · **86**
 - [CRM &amp; Operations Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/551701) – remote · **86**
 - [Praktikant\:in Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/535066) – remote · **82**
 
@@ -6304,9 +6294,9 @@ Haszno Score: **76**/100
 - [Master Class - Business Consultant - Life Sciences Content (Spain)](https://haszno.com/hu/allasok/kulso/1303) – remote · **76**
 - [DM/STDM Programmer](https://haszno.com/hu/allasok/kulso/339) – remote · **74**
 
-## Lifted (an Upwork Company) (8)
+## Lifted (an Upwork Company) (7)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [\#147012 - Senior Software Engineer - Java and Full Stack (Platform Migrations)](https://haszno.com/hu/allasok/kulso/521442) – remote · **79**
 - [\#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)](https://haszno.com/hu/allasok/kulso/473175) – remote · **81**
@@ -6315,7 +6305,6 @@ Haszno Score: **77**/100
 - [Manager, Amazon Advertising](https://haszno.com/hu/allasok/kulso/324206) – remote · **78**
 - [\#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape](https://haszno.com/hu/allasok/kulso/305328) – remote · **78**
 - [AI Creative Intelligence Analyst - Eastern Europe](https://haszno.com/hu/allasok/kulso/266756) – remote · **76**
-- [Associate Director, Amazon Advertising](https://haszno.com/hu/allasok/kulso/2410) – remote · **72**
 
 ## Liftu.tech (1)
 
@@ -7257,7 +7246,7 @@ Haszno Score: **74**/100
 - [Defense Analyst](https://haszno.com/hu/allasok/kulso/783767) – Remote (worldwide) · **76** · 🆕
 - [Senior Flight Operations Expert](https://haszno.com/hu/allasok/kulso/778858) – remote · **83**
 - [Military Operations &amp; IHL Expert](https://haszno.com/hu/allasok/kulso/778856) – remote · **81**
-- [Computational Mathematician (Lean 4)](https://haszno.com/hu/allasok/kulso/769228) – remote · **83** · 🆕
+- [Computational Mathematician (Lean 4)](https://haszno.com/hu/allasok/kulso/769228) – remote · **83**
 - [Senior Mechanical Design Engineer, Humanoid, Industrial &amp; Home Robotics (Machine](https://haszno.com/hu/allasok/kulso/766732) – remote · **81**
 - [Engineering PhD](https://haszno.com/hu/allasok/kulso/764558) – remote · **81**
 - [General Counsel](https://haszno.com/hu/allasok/kulso/761171) – remote · **83**

@@ -1,10 +1,10 @@
 # France – Franciaország
 
-716 open jobs · 92 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+716 open jobs · 92 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Chargé(e) de Clientèle – Logistique Import Chine - Freelance](https://haszno.com/hu/allasok/kulso/783728) – Y Strategie – France · **70** · 🆕
 - [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – France · **88** · 🆕
@@ -16,7 +16,6 @@
 - [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – Precision Medicine Group – France · remote · **85** · 🆕
 - [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – niederwieser – France · **75** · 🆕
 - [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – Tusclasesparticulares – France · **77** · 🆕
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – Samsara – France · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -1043,7 +1042,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80** · 🆕
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77**
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **72**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**

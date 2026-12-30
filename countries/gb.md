@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,634 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Senior Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/783664) – Arctic Wolf – United Kingdom · **75** · 🆕
 - [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – WorkWave – United Kingdom · **80** · 🆕
@@ -31,7 +31,6 @@
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – Samsara – United Kingdom · remote · **80** · 🆕
 - [Data Engineer, AI &amp; Analytics (FTC)](https://haszno.com/hu/allasok/kulso/776553) – Masabi – United Kingdom · remote · **82** · 🆕
 - [AI Engineer (FTC)](https://haszno.com/hu/allasok/kulso/776555) – Masabi – United Kingdom · remote · **80** · 🆕
-- [Data Scientist, Enterprise Analytics](https://haszno.com/hu/allasok/kulso/770413) – GitLab – United Kingdom · remote · **81** · 🆕
 
 ## 1Password (1)
 
@@ -2458,9 +2457,9 @@ Haszno Score: **76**/100
 
 ## Dexcom (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [CRM &amp; Marketing Automation COE Lead - United Kingdom](https://haszno.com/hu/allasok/kulso/631306) – United Kingdom · **70**
+- [CRM &amp; Marketing Automation COE Lead - United Kingdom](https://haszno.com/hu/allasok/kulso/631306) – United Kingdom · **68**
 
 ## DHL (11)
 
@@ -3438,7 +3437,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Data Scientist, Enterprise Analytics](https://haszno.com/hu/allasok/kulso/770413) – United Kingdom · remote · **81** · 🆕
+- [Data Scientist, Enterprise Analytics](https://haszno.com/hu/allasok/kulso/770413) – United Kingdom · remote · **81**
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83**
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/693698) – UK Only · remote · **81**
@@ -4725,15 +4724,12 @@ Haszno Score: **73**/100
 - [Female Support Worker](https://haszno.com/hu/allasok/kulso/555505) – Mansfield · **73**
 - [Support Worker](https://haszno.com/hu/allasok/kulso/555342) – Sutton-in-Ashfield · **73**
 
-## Kfc (19)
+## Kfc (16)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/651125) – Truro · **76**
 - [Assistant Restaurant General Manager](https://haszno.com/hu/allasok/kulso/608659) – Andover · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/554249) – Ipswich · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/554247) – Airdrie · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/554246) – Swansea · **74**
 - [Team Member](https://haszno.com/hu/allasok/kulso/553522) – Littlehampton · **74**
 - [Team Leader](https://haszno.com/hu/allasok/kulso/553521) – Littlehampton · **76**
 - [Team Leader](https://haszno.com/hu/allasok/kulso/553520) – Coleraine · **76**
@@ -5584,14 +5580,6 @@ Haszno Score: **70**/100
 
 - [Enterprise Security Engineer](https://haszno.com/hu/allasok/kulso/657551) – United Kingdom · **70**
 - [Software Developer in Test (Contract)](https://haszno.com/hu/allasok/kulso/657523) – United Kingdom · **70**
-
-## Milton Keynes City Council (3)
-
-Haszno Score: **74**/100
-
-- [Assistant Surveyor - Garages](https://haszno.com/hu/allasok/kulso/554245) – Milton Keynes · remote · **74**
-- [Library Assistant](https://haszno.com/hu/allasok/kulso/554244) – Milton Keynes · remote · **76**
-- [Social Worker](https://haszno.com/hu/allasok/kulso/554243) – Milton Keynes · remote · **72**
 
 ## MinIO (1)
 

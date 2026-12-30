@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 411 new in 24 h
+9,968 open jobs · 6,929 companies · Haszno Score 71/100 · 🆕 404 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -280,9 +280,9 @@ Haszno Score: **75**/100
 
 ## Sky Zone (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HRIS Analyst (Workday)](https://haszno.com/hu/allasok/kulso/631227) – United States · **65**
+- [HRIS Analyst (Workday)](https://haszno.com/hu/allasok/kulso/631227) – United States · **63**
 
 ## Skydance (1)
 
@@ -676,9 +676,9 @@ Haszno Score: **72**/100
 
 ## Sonepar (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Inside Sales Representative (Virtual-5, US)](https://haszno.com/hu/allasok/kulso/631229) – United States · **65**
+- [Inside Sales Representative (Virtual-5, US)](https://haszno.com/hu/allasok/kulso/631229) – United States · **63**
 
 ## SonicWall (1)
 
@@ -1250,10 +1250,10 @@ Haszno Score: **66**/100
 
 ## St. Jude Children's Research Hospital (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Executive Advisor - Transformational Gifts (Memphis, TN or Remote in USA)](https://haszno.com/hu/allasok/kulso/680167) – United States · **68**
-- [AI Enablement Lead](https://haszno.com/hu/allasok/kulso/631315) – United States · **68**
+- [AI Enablement Lead](https://haszno.com/hu/allasok/kulso/631315) – United States · **66**
 
 ## Stabel Enterprises, Inc. (2)
 
@@ -2126,7 +2126,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Inside Account Representative](https://haszno.com/hu/allasok/kulso/771716) – United States · **70** · 🆕
+- [Inside Account Representative](https://haszno.com/hu/allasok/kulso/771716) – United States · **70**
 
 ## SureCo (1)
 
@@ -2529,7 +2529,7 @@ Haszno Score: **80**/100
 
 ## Tailscale (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Group Product Manager, On-Prem](https://haszno.com/hu/allasok/kulso/770663) – United States · remote · **82**
 - [Head of Communications](https://haszno.com/hu/allasok/kulso/770659) – United States · remote · **80**
@@ -2537,7 +2537,7 @@ Haszno Score: **78**/100
 - [Billing Engineer](https://haszno.com/hu/allasok/kulso/696312) – United States · remote · **80**
 - [Curriculum Developer](https://haszno.com/hu/allasok/kulso/696309) – United States · remote · **80**
 - [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/643361) – United States · **72**
-- [Software Engineer, Privileged Access Management and Proxies](https://haszno.com/hu/allasok/kulso/631228) – United States · **72**
+- [Software Engineer, Privileged Access Management and Proxies](https://haszno.com/hu/allasok/kulso/631228) – United States · **70**
 
 ## Tala (1)
 
@@ -2921,10 +2921,10 @@ Haszno Score: **75**/100
 
 ## Terac (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [School Librarians\: Survey on Digital Content Management](https://haszno.com/hu/allasok/kulso/631317) – United States · **68**
-- [Network Engineers\: Usability Test on Technical Documentation](https://haszno.com/hu/allasok/kulso/631276) – United States · **68**
+- [School Librarians\: Survey on Digital Content Management](https://haszno.com/hu/allasok/kulso/631317) – United States · **66**
+- [Network Engineers\: Usability Test on Technical Documentation](https://haszno.com/hu/allasok/kulso/631276) – United States · **66**
 - [Compliance Professionals\: Survey on Misconduct Reporting Tools](https://haszno.com/hu/allasok/kulso/626850) – United States · **66**
 
 ## Teradyne (1)
@@ -3286,9 +3286,9 @@ Haszno Score: **72**/100
 
 ## The Hanover Insurance Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Claims - Medical Strategy - Mgr Medical Strategy](https://haszno.com/hu/allasok/kulso/631297) – United States · **65**
+- [Claims - Medical Strategy - Mgr Medical Strategy](https://haszno.com/hu/allasok/kulso/631297) – United States · **63**
 
 ## The Hartford (1)
 
@@ -3487,7 +3487,7 @@ Haszno Score: **68**/100
 - [Sales Consultant - National Accounts – Life &amp; Disability](https://haszno.com/hu/allasok/kulso/684445) – United States · **68**
 - [Impact Manager I - AHL Producer Services](https://haszno.com/hu/allasok/kulso/680154) – United States · **68**
 - [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **68**
-- [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **68**
+- [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **66**
 
 ## The Stunned Mullet, LLC (1)
 
@@ -3868,9 +3868,9 @@ Haszno Score: **72**/100
 
 ## Tire Agent (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/631293) – United States · **65**
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/631293) – United States · **63**
 
 ## Titan Facility Services (2)
 
@@ -6116,10 +6116,10 @@ Haszno Score: **65**/100
 
 ## Voyant Photonics (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Photonics Layout Engineer (Onsite/Hybrid)](https://haszno.com/hu/allasok/kulso/631367) – United States · **66**
-- [Senior Silicon Photonics Design Engineer](https://haszno.com/hu/allasok/kulso/631269) – United States · **68**
+- [Senior Silicon Photonics Design Engineer](https://haszno.com/hu/allasok/kulso/631269) – United States · **66**
 
 ## VSA Management Corporation, LLC (1)
 
@@ -7511,10 +7511,10 @@ Haszno Score: **72**/100
 
 ## Wonderly (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Sales Operations Manager](https://haszno.com/hu/allasok/kulso/631324) – United States · **68**
-- [In-Home Sales Representative](https://haszno.com/hu/allasok/kulso/631232) – United States · **68**
+- [Sales Operations Manager](https://haszno.com/hu/allasok/kulso/631324) – United States · **66**
+- [In-Home Sales Representative](https://haszno.com/hu/allasok/kulso/631232) – United States · **66**
 - [Home Improvement Inside Sales Rep](https://haszno.com/hu/allasok/kulso/626834) – United States · **66**
 
 ## Wood 3 Farms, LLC (1)

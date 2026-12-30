@@ -146,11 +146,11 @@ Haszno Score: **68**/100
 
 ## Bkk Zrt. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **73**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Hungary · **75**
-- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **77**
+- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Hungary · **75**
 
 ## BMW Group (1)
 

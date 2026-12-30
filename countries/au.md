@@ -1,13 +1,12 @@
 # Australia – Ausztrália
 
-100 open jobs · 61 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+100 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **70** · 🆕
-- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – GitLab – Australia · remote · **83** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -173,7 +172,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **83** · 🆕
+- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **83**
 - [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **83**
 - [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **74**
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **76**

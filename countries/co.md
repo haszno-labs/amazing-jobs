@@ -56,9 +56,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **72**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
 
 ## Codekeeper (1)
 
@@ -335,9 +335,9 @@ Haszno Score: **70**/100
 
 ## Stefanini (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **70**
 
 ## Structured Agency (1)
 

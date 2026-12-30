@@ -1,16 +1,15 @@
 # China – Kína
 
-97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **77** · 🆕
 - [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
-- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – Bracco – China · **60** · 🆕
 
 ## ABB (2)
 
@@ -112,7 +111,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **60**/100
 
-- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – China · **60** · 🆕
+- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – China · **60**
 
 ## Canonical (1)
 
@@ -272,9 +271,9 @@ Haszno Score: **72**/100
 
 ## STEMCELL Technologies Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **73**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **71**
 
 ## Syneos Health India Private Limited (2)
 

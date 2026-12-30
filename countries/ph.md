@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-189 open jobs · 110 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+189 open jobs · 110 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Industry CTO - Financial Services](https://haszno.com/hu/allasok/kulso/783657) – Salesforce – Philippines · **75** · 🆕
 - [Customer Service &amp; Contracts Administrator \| Australian Plumbing Industry](https://haszno.com/hu/allasok/kulso/783666) – OutsourcedIn – Philippines · **75** · 🆕
@@ -23,7 +23,6 @@
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **73** · 🆕
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
 - [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Level 9 Virtual – Philippines · **70** · 🆕
-- [Sales Development Representative (Permanent work from home)](https://haszno.com/hu/allasok/kulso/770638) – Lightspeed Commerce – Philippines · remote · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -94,7 +93,7 @@ Haszno Score: **75**/100
 
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **75**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **75**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
 
@@ -253,9 +252,9 @@ Haszno Score: **68**/100
 
 ## Fortive (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Philippines · **72**
+- [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Philippines · **70**
 
 ## Foundry for Good (4)
 
@@ -389,7 +388,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Sales Development Representative (Permanent work from home)](https://haszno.com/hu/allasok/kulso/770638) – Philippines · remote · **78** · 🆕
+- [Sales Development Representative (Permanent work from home)](https://haszno.com/hu/allasok/kulso/770638) – Philippines · remote · **78**
 - [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **73**
 - [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **73**
 
@@ -467,9 +466,9 @@ Haszno Score: **78**/100
 
 ## PLACE (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Compliance Monitoring Specialist – Social Media and Opt-Outs (Remote/WFH)](https://haszno.com/hu/allasok/kulso/631320) – Philippines · **70**
+- [Compliance Monitoring Specialist – Social Media and Opt-Outs (Remote/WFH)](https://haszno.com/hu/allasok/kulso/631320) – Philippines · **68**
 - [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **68**
 - [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **63**
 

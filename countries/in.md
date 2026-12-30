@@ -1,10 +1,10 @@
 # India
 
-354 open jobs · 230 companies · Haszno Score 72/100 · 🆕 44 new in 24 h
+354 open jobs · 230 companies · Haszno Score 72/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Foundrings LLP – Bhopal, Madhya Pradesh, India · remote · **73** · 🆕
 - [Marketing Executive (Growth)](https://haszno.com/hu/allasok/kulso/783663) – Proof of Skill – India · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Backend Node.js Developer](https://haszno.com/hu/allasok/kulso/777939) – Rezifi – India · **75** · 🆕
 - [QA Testing Intern](https://haszno.com/hu/allasok/kulso/777940) – Rezifi – India · **75** · 🆕
 - [SEO and Marketing Intern](https://haszno.com/hu/allasok/kulso/777941) – Rezifi – India · **75** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -62,10 +62,10 @@ Haszno Score: **81**/100
 
 ## Abbott (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – India · **72**
-- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **72**
+- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **70**
 
 ## Accelon Consulting (1)
 
@@ -1153,10 +1153,10 @@ Haszno Score: **73**/100
 
 ## Refold AI (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **68**
-- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **66**
+- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **66**
 
 ## Rezifi (14)
 
@@ -1353,7 +1353,7 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Senior Statistical Programmer](https://haszno.com/hu/allasok/kulso/783819) – India · **88** · 🆕
-- [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **88** · 🆕
+- [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **88**
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **83**
 - [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **83**
 

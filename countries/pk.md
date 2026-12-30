@@ -97,12 +97,12 @@ Haszno Score: **65**/100
 
 ## Motive (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **72**
-- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**
+- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **70**
 
 ## Productive Playhouse (1)
 

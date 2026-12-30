@@ -341,9 +341,9 @@ Haszno Score: **78**/100
 
 ## IRIUM (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **70**
+- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **68**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **68**
 
 ## Job&amp;Talent (1)
@@ -667,9 +667,9 @@ Haszno Score: **75**/100
 
 ## SoSafe (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **72**
+- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **70**
 
 ## Stellenangebote (1)
 
@@ -751,9 +751,9 @@ Haszno Score: **80**/100
 
 ## Verint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **68**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **66**
 
 ## Viseven (1)
 

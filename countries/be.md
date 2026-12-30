@@ -1,20 +1,19 @@
 # Belgium
 
-251 open jobs · 40 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+251 open jobs · 40 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – ARHS – Belgium · **70** · 🆕
 - [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Altia – Belgium · **73** · 🆕
-- [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – AB InBev – Belgia · **82** · 🆕
 
 ## AB InBev (13)
 
 Haszno Score: **81**/100
 
-- [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82** · 🆕
+- [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **88**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **74**
