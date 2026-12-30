@@ -195,10 +195,10 @@ Haszno Score: **75**/100
 
 ## NAFTA Production s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
 - [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **62**
-- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **67**
+- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **62**
 
 ## NAY a.s. (1)
 

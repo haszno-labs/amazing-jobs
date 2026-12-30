@@ -251,7 +251,7 @@ Haszno Score: **73**/100
 - [Praktikum für Studierende\: Drug Substance Manufacturing im…](https://haszno.com/hu/allasok/kulso/608937) – Elvetia · **74**
 - [IT Infrastructure Engineer - RDT Workforce Enablement](https://haszno.com/hu/allasok/kulso/608936) – Elvetia · **76**
 - [Global Engagement Manager](https://haszno.com/hu/allasok/kulso/608935) – Elvetia · **74**
-- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **71**
+- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **66**
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/556144) – Elvetia · **71**
 - [Global Lead Building Technology](https://haszno.com/hu/allasok/kulso/556143) – Elvetia · **71**
 - [Restaurantfachfrau / Restaurantfachmann EFZ, Barista…](https://haszno.com/hu/allasok/kulso/556142) – Elvetia · **71**
@@ -378,9 +378,9 @@ Haszno Score: **65**/100
 
 ## TT Transport AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **70**
+- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **65**
 
 ## UBS (27)
 
@@ -403,10 +403,10 @@ Haszno Score: **72**/100
 - [Client Manager Digital Banking Support Basel, 60-100%](https://haszno.com/hu/allasok/kulso/608969) – Elvetia · **69**
 - [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/555512) – Elvetia · **71**
 - [Client Service Advisor Affluent, Bern, Basel oder Brugg 80…](https://haszno.com/hu/allasok/kulso/549279) – Elvetia · **71**
-- [Client Advisor Global Window Gstaad (WM Bern)](https://haszno.com/hu/allasok/kulso/549277) – Elvetia · **71**
+- [Client Advisor Global Window Gstaad (WM Bern)](https://haszno.com/hu/allasok/kulso/549277) – Elvetia · **66**
 - [Client Advisor Global Window St. Moritz (WM Ostschweiz)](https://haszno.com/hu/allasok/kulso/549101) – Elvetia · **71**
 - [Client Advisor Retail Reinach, 80-100%](https://haszno.com/hu/allasok/kulso/549090) – Elvetia · **71**
-- [Senior Corporate Client Advisor Life Sciences](https://haszno.com/hu/allasok/kulso/549082) – Elvetia · **71**
+- [Senior Corporate Client Advisor Life Sciences](https://haszno.com/hu/allasok/kulso/549082) – Elvetia · **66**
 - [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **76**
 - [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **78**
 - [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **76**

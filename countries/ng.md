@@ -29,9 +29,9 @@ Haszno Score: **70**/100
 
 ## Oakheed (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **65**
+- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **63**
 
 ## Raenest Business (1)
 

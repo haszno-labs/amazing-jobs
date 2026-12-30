@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,697 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 37 new in 24 h
+4,698 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -383,7 +383,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – United Kingdom · **73** · 🆕
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – United Kingdom · **73**
 
 ## RGB Recruitment (4)
 
@@ -470,7 +470,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Advertising Operations Associate](https://haszno.com/hu/allasok/kulso/790100) – United Kingdom · remote · **80** · 🆕
+- [Advertising Operations Associate](https://haszno.com/hu/allasok/kulso/790100) – United Kingdom · remote · **80**
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/790075) – United Kingdom · remote · **80** · 🆕
 - [Field Marketing and Events Manager](https://haszno.com/hu/allasok/kulso/751000) – United Kingdom · remote · **78**
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **73**
@@ -498,7 +498,7 @@ Haszno Score: **74**/100
 - [Relief Worker](https://haszno.com/hu/allasok/kulso/564498) – Bedford · **73**
 - [Concierge &amp; Security Assistant](https://haszno.com/hu/allasok/kulso/554548) – Middlesbrough · **73**
 - [Floating Support Worker](https://haszno.com/hu/allasok/kulso/554547) – Manchester · **73**
-- [Relief Worker](https://haszno.com/hu/allasok/kulso/554546) – Bromley · **73**
+- [Relief Worker](https://haszno.com/hu/allasok/kulso/554546) – Bromley · **68**
 
 ## RMK Talent Solutions (1)
 
@@ -934,9 +934,9 @@ Haszno Score: **74**/100
 
 ## Smartkarma (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **65**
+- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **63**
 
 ## Smartsearch Recruitment (1)
 
@@ -2044,12 +2044,6 @@ Haszno Score: **73**/100
 
 - [E-commerce Partnership Manager](https://haszno.com/hu/allasok/kulso/614254) – Fareham · **73**
 
-## UnderwriteMe (1)
-
-Haszno Score: **70**/100
-
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **70**
-
 ## Unisys (1)
 
 Haszno Score: **76**/100
@@ -2117,9 +2111,9 @@ Haszno Score: **73**/100
 
 ## Vanden Recycling (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **65**
+- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **63**
 
 ## Vantage Point Global (1)
 
@@ -2551,7 +2545,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – United Kingdom · **80** · 🆕
+- [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – United Kingdom · **80**
 - [Technical Consultant](https://haszno.com/hu/allasok/kulso/572751) – United Kingdom · remote · **80**
 
 ## Worth Recruiting - Property Industry Recruitment (5)
@@ -2585,9 +2579,9 @@ Haszno Score: **73**/100
 
 ## WSP Africa (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **65**
+- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **68**
 
 ## WTW (1)
 
@@ -2736,6 +2730,12 @@ Haszno Score: **70**/100
 Haszno Score: **82**/100
 
 - [Strategy &amp; Planning Lead](https://haszno.com/hu/allasok/kulso/581857) – Remote, EMEA; United Arab Emirates; United Kingdom · **82**
+
+## Zoetis (1)
+
+Haszno Score: **75**/100
+
+- [Anatomic Pathologist](https://haszno.com/hu/allasok/kulso/798347) – United Kingdom · **75** · 🆕
 
 ## Zone &amp;\#038; Co (1)
 

@@ -88,9 +88,9 @@ Haszno Score: **71**/100
 
 ## Motherson SAS Automotive Systems and Technologies Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Plant IT Administrátor/ Administrátorka](https://haszno.com/hu/allasok/kulso/576784) – Opletalova 71, Devínska Nová Ves · **70**
+- [Plant IT Administrátor/ Administrátorka](https://haszno.com/hu/allasok/kulso/576784) – Opletalova 71, Devínska Nová Ves · **65**
 
 ## Mueller Drogérie Slovensko s. r. o. (6)
 
@@ -105,9 +105,9 @@ Haszno Score: **71**/100
 
 ## Personálna agentúra WORK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hľadáme pomocného kuchára/kuchárku na výdaj stravy v stabilnej firme](https://haszno.com/hu/allasok/kulso/560023) – Devínska Nová Ves · **77**
+- [Hľadáme pomocného kuchára/kuchárku na výdaj stravy v stabilnej firme](https://haszno.com/hu/allasok/kulso/560023) – Devínska Nová Ves · **72**
 
 ## Progress Agency s. r. o. (1)
 

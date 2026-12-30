@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-198 open jobs · 115 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+197 open jobs · 115 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -555,12 +555,11 @@ Haszno Score: **80**/100
 
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80**
 
-## NTU International A/S (2)
+## NTU International A/S (1)
 
 Haszno Score: **69**/100
 
 - [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **69**
-- [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **69**
 
 ## Nyíregyházi Tankerületi Központ (1)
 

@@ -1,51 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,477 open jobs · 1,265 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+3,468 open jobs · 1,265 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Studio (4)
-
-Haszno Score: **73**/100
-
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **77**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
-- [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **78**
-- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **65**
-
-## Thomson Reuters (1)
-
-Haszno Score: **71**/100
-
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **71**
-
-## ThreatDown (1)
-
-Haszno Score: **73**/100
-
-- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/791823) – remote · **73**
-
-## ThriveCart (1)
-
-Haszno Score: **69**/100
-
-- [Sales Team Manager](https://haszno.com/hu/allasok/kulso/69170) – remote · **69**
-
-## Tiens (1)
-
-Haszno Score: **70**/100
-
-- [Market Support Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/279956) – Hungary, Türkiye · remote · **70**
-
-## Tiger Resourcing Group (1)
-
-Haszno Score: **70**/100
-
-- [Sales Director (ITS Sector)](https://haszno.com/hu/allasok/kulso/392012) – remote · **70**
 
 ## Tilt Collective (1)
 
@@ -105,9 +66,9 @@ Haszno Score: **70**/100
 
 ## TrackMan (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **77**
+- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **74**
 
 ## TrafficGuard (1)
 
@@ -337,9 +298,9 @@ Haszno Score: **74**/100
 
 ## ULTRA Recruitment (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **75**
+- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **72**
 
 ## Unisys (1)
 
@@ -435,13 +396,12 @@ Haszno Score: **73**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **74**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **70**
 
-## Valsoft Corporation (4)
+## Valsoft Corporation (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **74**
-- [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/2372) – remote · **72**
 - [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **72**
 
 ## Valutico (2)
@@ -465,9 +425,9 @@ Haszno Score: **69**/100
 
 ## Vantive Health LLC (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **82**
+- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **80**
 
 ## VB Spine, LLC (1)
 
@@ -873,7 +833,7 @@ Haszno Score: **78**/100
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77** · 🆕
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81** · 🆕
-- [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83** · 🆕
+- [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **77**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **79**
 - [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **79**
@@ -951,7 +911,7 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
-- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
+- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **81**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **79**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **79**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
@@ -1209,9 +1169,9 @@ Haszno Score: **67**/100
 
 ## Zazz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **70**
+- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **73**
 
 ## ZBD (1)
 

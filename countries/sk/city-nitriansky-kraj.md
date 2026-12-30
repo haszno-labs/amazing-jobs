@@ -349,9 +349,9 @@ Haszno Score: **82**/100
 
 ## LIVONEC SK, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Bezpečnostný technik, technik PO](https://haszno.com/hu/allasok/kulso/581940) – Nitriansky kraj · **70**
+- [Bezpečnostný technik, technik PO](https://haszno.com/hu/allasok/kulso/581940) – Nitriansky kraj · **65**
 
 ## Lugera &amp; Maklér spol.s r.o. (18)
 

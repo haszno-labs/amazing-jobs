@@ -1877,6 +1877,6 @@ Haszno Score: **61**/100
 
 ## Revpanda (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **65**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **63**

@@ -1,12 +1,8 @@
 # Vietnam – Vietnám
 
-19 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+18 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Quality Specialist, Training](https://haszno.com/hu/allasok/kulso/783710) – Arc'teryx – Vietnam · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Senior Quality Specialist, Training](https://haszno.com/hu/allasok/kulso/783710) – Vietnam · **78** · 🆕
+- [Senior Quality Specialist, Training](https://haszno.com/hu/allasok/kulso/783710) – Vietnam · **78**
 
 ## Binance (1)
 
@@ -84,12 +80,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Vietnam · **70**
-
-## Sava Meta (1)
-
-Haszno Score: **59**/100
-
-- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **59**
 
 ## YCP (1)
 

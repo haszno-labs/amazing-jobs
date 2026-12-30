@@ -190,9 +190,9 @@ Haszno Score: **78**/100
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Kuchár/kuchárka pre bankety a polpenzie pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/594254) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **77**
+- [Kuchár/kuchárka pre bankety a polpenzie pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/594254) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **72**
 
 ## Deloitte (5)
 
@@ -745,10 +745,10 @@ Haszno Score: **79**/100
 
 ## Slovenská sporiteľňa, a.s. (3)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **60**
-- [Junior Corporate Finance Analyst – Veľkí firemní klienti a štruktúrované financovanie](https://haszno.com/hu/allasok/kulso/592608) – Bratislava · **65**
+- [Junior Corporate Finance Analyst – Veľkí firemní klienti a štruktúrované financovanie](https://haszno.com/hu/allasok/kulso/592608) – Bratislava · **60**
 - [LAB Lead – Daily Banking pre podnikateľov a firmy](https://haszno.com/hu/allasok/kulso/588260) – Bratislava · **65**
 
 ## Slovenská televízia a rozhlas (1)
@@ -831,12 +831,12 @@ Haszno Score: **72**/100
 
 ## Talent Solutions, s.r.o. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/641141) – Bratislava · **84**
 - [Junior Payroll Specialist \| Vstúpte do sveta miezd aj bez praxe (60 % úväzok)](https://haszno.com/hu/allasok/kulso/640564) – Bratislava · **84**
-- [Linux Infrastructure Lead – Product Owner (Banking)](https://haszno.com/hu/allasok/kulso/592101) – District Nitra · **83**
-- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/592062) – Bratislava · **79**
+- [Linux Infrastructure Lead – Product Owner (Banking)](https://haszno.com/hu/allasok/kulso/592101) – District Nitra · **78**
+- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/592062) – Bratislava · **74**
 - [Naštartujte kariéru vo svete miezd - Junior Payroll Specialist (60 % úväzok)](https://haszno.com/hu/allasok/kulso/556698) – Bratislava · **81**
 
 ## TARGET Executive Search (1)

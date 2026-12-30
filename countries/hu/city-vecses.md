@@ -121,11 +121,11 @@ Haszno Score: **70**/100
 
 ## UPS (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – Vecsés · **84** · 🆕
 - [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/777568) – Vecsés · **84**
-- [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **84**
+- [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **79**
 
 ## wherewework Jobs (1)
 

@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-285 open jobs · 154 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+284 open jobs · 153 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -436,13 +436,13 @@ Haszno Score: **74**/100
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (7)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Expert Global AME](https://haszno.com/hu/allasok/kulso/576831) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **78**
 - [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **82**
 - [CAD Engineer](https://haszno.com/hu/allasok/kulso/576487) – Trnava · **83**
-- [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **77**
-- [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **79**
+- [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **72**
+- [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **74**
 - [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
 - [Senior account manager](https://haszno.com/hu/allasok/kulso/560009) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **87**
 
@@ -454,32 +454,26 @@ Haszno Score: **73**/100
 - [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – Trnava · **80**
 - [Prijímame logistov do modernej výroby pri Trnave. Skvelá mzda až 1520€.](https://haszno.com/hu/allasok/kulso/576688) – Trnava · **70**
 - [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **68**
-- [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **73**
+- [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **68**
 - [Forklift (VZV) Operator in Trnava – Earn Up to €1,625/Month + Signing Bonus!](https://haszno.com/hu/allasok/kulso/548258) – Trnava · **69**
 
 ## INTERSPORT SK s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **69**
+- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **64**
 
 ## ISMONT, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Autorizovaný projektant stavebných konštrukcií](https://haszno.com/hu/allasok/kulso/594449) – Trnava · **73**
+- [Autorizovaný projektant stavebných konštrukcií](https://haszno.com/hu/allasok/kulso/594449) – Trnava · **68**
 
 ## J &amp; M Investmend s. r. o. (1)
 
 Haszno Score: **59**/100
 
 - [Barber / Barberka – Trnava Barber House](https://haszno.com/hu/allasok/kulso/594922) – Rybníková 7A, Trnava · **59**
-
-## JobWave s. r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Zámočník – Zvárač MIG/MAG \| Trnava](https://haszno.com/hu/allasok/kulso/566457) – Trnava · **64**
 
 ## JYSK s.r.o. (1)
 
@@ -729,9 +723,9 @@ Haszno Score: **81**/100
 
 ## PRIMA RE GROUP s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Údržbár](https://haszno.com/hu/allasok/kulso/592643) – Trnava · **65**
+- [Údržbár](https://haszno.com/hu/allasok/kulso/592643) – Trnava · **60**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -907,12 +901,12 @@ Haszno Score: **64**/100
 
 ## TRANSFER \| Personálna agentúra (9)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Hľadáme šikovné ruky do výroby v Seredi!\| 1150€ + doprava z okolia zabezpečená](https://haszno.com/hu/allasok/kulso/779604) – Trnava · **74**
 - [Hľadáme šikovné ruky na pomocné práce na január a február! Mzda 1000+bonusy\| Cífer](https://haszno.com/hu/allasok/kulso/761105) – Trnava · **76**
 - [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **74**
-- [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **65**
+- [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **60**
 - [CNC špecialista (m/ž) – Fanuc \| Kusová výroba \| Trnava \| Ubytovanie](https://haszno.com/hu/allasok/kulso/585101) – Trnava · **73**
 - [Hľadáme šikovných pracovníkov do výroby v Cíferi – mzda 1 000 € + bonusy!](https://haszno.com/hu/allasok/kulso/576645) – Trnava · **69**
 - [Nastúp na sezónne obdobie na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/567196) – Trnava · **69**
@@ -1044,20 +1038,20 @@ Haszno Score: **73**/100
 
 ## ZF (2)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **69**
+- [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **64**
 - [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **62**
 
 ## ŽOS Trnava, a.s. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Technológ zvárania - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/595006) – Trnava · **72**
-- [Revízny technik plynových zariadení - práca v stabilnej slovenskej spoločnosti - M/Ž](https://haszno.com/hu/allasok/kulso/592798) – Koniarekova 19, Trnava · **77**
-- [Zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592794) – Trnava · **77**
-- [Kontrolór - zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592793) – Žos Trnava, A.s., Koniarekova, Trnava · **77**
-- [Lakovník - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/592792) – Trnava · **77**
+- [Revízny technik plynových zariadení - práca v stabilnej slovenskej spoločnosti - M/Ž](https://haszno.com/hu/allasok/kulso/592798) – Koniarekova 19, Trnava · **72**
+- [Zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592794) – Trnava · **72**
+- [Kontrolór - zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592793) – Žos Trnava, A.s., Koniarekova, Trnava · **72**
+- [Lakovník - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/592792) – Trnava · **72**
 - [CNC sústružník – sústruženie železničných náprav - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588419) – Trnava · **77**
 - [Elektromechanik / elektromechanička - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588217) – Koniarekova 19, Trnava · **81**
 - [Posunovač - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/588216) – ŽOS Trnava, Koniarekova, Trnava · **81**

@@ -1,6 +1,6 @@
 # Bernolákovo · Slovakia – Szlovákia
 
-16 open jobs · 13 companies · Haszno Score 73/100
+16 open jobs · 13 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **76**/100
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **74**
+- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **69**
 
 ## Geis SK s.r.o. (1)
 
@@ -48,10 +48,10 @@ Haszno Score: **66**/100
 
 ## OBEC Bernolákovo (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
 - [Učiteľ/učiteľka materskej školy](https://haszno.com/hu/allasok/kulso/595328) – Bernolákovo · **58**
-- [Školník / školníčka – Materská škola Komenského](https://haszno.com/hu/allasok/kulso/592779) – Komenského 1, Bernolákovo · **61**
+- [Školník / školníčka – Materská škola Komenského](https://haszno.com/hu/allasok/kulso/592779) – Komenského 1, Bernolákovo · **56**
 
 ## Polnovakia Agrar, s.r.o. (2)
 

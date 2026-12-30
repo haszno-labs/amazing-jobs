@@ -134,9 +134,9 @@ Haszno Score: **82**/100
 
 ## OMEGA Lekáreň (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **69**
+- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **64**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **84**/100
 
 ## REALTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **72**
+- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **67**
 
 ## Stredná zdravotnícka škola Lučenec (1)
 

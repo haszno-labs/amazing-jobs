@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-605 open jobs · 163 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
+603 open jobs · 162 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -806,7 +806,7 @@ Haszno Score: **75**/100
 
 - [nappali ellátás szakmai vezető](https://haszno.com/hu/allasok/kulso/754809) – Mezőcsát · **75**
 
-## Mind-Diák Iskolaszövetkezet (160)
+## Mind-Diák Iskolaszövetkezet (159)
 
 Haszno Score: **80**/100
 
@@ -880,7 +880,6 @@ Haszno Score: **80**/100
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/565148) – Soroksár · **80**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/565147) – Budapest XI. · **72**
 - [Értékesítés-kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/565146) – Budapest XIII. · **77**
-- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **72**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **79**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Budapest XIII. · **81**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/565141) – Budapest X. · **75**
@@ -1151,12 +1150,6 @@ Haszno Score: **81**/100
 
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **81**
 - [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **81**
-
-## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
-
-Haszno Score: **65**/100
-
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **65**
 
 ## Pest Megyei Kormányhivatal (2)
 

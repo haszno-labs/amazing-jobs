@@ -6,9 +6,9 @@
 
 ## A R A V E R a. s. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **69**
+- [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **64**
 - [Vedúci predaja náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587193) – Žilinská cesta, Piešťany · **73**
 - [Autoklampiar - karosár (Škoda/Seat/VW)](https://haszno.com/hu/allasok/kulso/582368) – Žilinská cesta, Piešťany · **71**
 - [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **69**
@@ -60,12 +60,12 @@ Haszno Score: **79**/100
 
 ## DIPLOMAT DENTAL s.r.o. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Elektrotechnický inžinier/ inžinierka pre oblasť kvality](https://haszno.com/hu/allasok/kulso/596030) – Piešťany · **72**
 - [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **72**
 - [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **70**
-- [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **75**
+- [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **70**
 - [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **73**
 - [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **79**
 
@@ -83,9 +83,9 @@ Haszno Score: **76**/100
 
 ## ELSYS,s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Obchodno-technický zástupca](https://haszno.com/hu/allasok/kulso/594263) – Dopravná 19, Piešťany · **72**
+- [Obchodno-technický zástupca](https://haszno.com/hu/allasok/kulso/594263) – Dopravná 19, Piešťany · **67**
 
 ## EMPIRIA Maráček s. r. o. (1)
 
@@ -289,9 +289,9 @@ Haszno Score: **76**/100
 
 ## Technický skúšobný ústav Piešťany, a. s. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Kalibračný technik / Kalibračná technička – nalaď svoju kariéru na správnu frekvenciu](https://haszno.com/hu/allasok/kulso/592829) – Krajinská, Piešťany · **65**
+- [Kalibračný technik / Kalibračná technička – nalaď svoju kariéru na správnu frekvenciu](https://haszno.com/hu/allasok/kulso/592829) – Krajinská, Piešťany · **60**
 - [Finančný/á riaditeľ/ka (CFO) – stratégia, čísla a rozhodnutia](https://haszno.com/hu/allasok/kulso/565004) – Krajinská, Piešťany · **69**
 - [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **72**
 

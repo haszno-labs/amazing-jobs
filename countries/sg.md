@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-90 open jobs · 56 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+89 open jobs · 55 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/791927) – Zurich Insurance – Singapore · **70** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Hire Digital – Singapore · **65** · 🆕
@@ -12,7 +12,6 @@
 - [Programmatic Sales Manager, SEA](https://haszno.com/hu/allasok/kulso/790319) – StackAdapt – Singapore · remote · **78** · 🆕
 - [Dedicated Linux Desktop &amp; Devices Support Engineer, Singapore](https://haszno.com/hu/allasok/kulso/790331) – Canonical – Singapore · remote · **81** · 🆕
 - [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Newbridge – Singapore · **73** · 🆕
-- [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **62**/100
 Haszno Score: **77**/100
 
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – Singapore · **77**
-- [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – Singapore · **77** · 🆕
+- [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – Singapore · **77**
 
 ## Binance (2)
 
@@ -91,11 +90,11 @@ Haszno Score: **65**/100
 
 ## Crowdstrike (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **72**
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **72**
-- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **72**
+- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **70**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **70**
 
 ## Deepgram (1)
@@ -152,12 +151,6 @@ Haszno Score: **65**/100
 
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **61**
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68**
-
-## H2O.ai (1)
-
-Haszno Score: **69**/100
-
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **69**
 
 ## Hire Digital (1)
 
@@ -286,10 +279,10 @@ Haszno Score: **66**/100
 
 ## Sea (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **68**
-- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **63**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
 
 ## Seatrium (1)
@@ -348,16 +341,16 @@ Haszno Score: **72**/100
 
 ## User Experience Researchers Pte Ltd (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **78**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **76**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **76**
 
 ## Vertis Digital (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **68**
+- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **66**
 
 ## Vitol (1)
 

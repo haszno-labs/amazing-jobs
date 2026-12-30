@@ -14,10 +14,10 @@ Haszno Score: **68**/100
 
 ## CROWN Bevcan Slovakia s. r. o. (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Pracovník/pracovníčka triedenia baliaceho materiálu- Pridaj sa k nám do tímu v Kechneci!](https://haszno.com/hu/allasok/kulso/594695) – Kechnec 293, Kechnec · **64**
-- [Hľadáme mechanika/mechaničku do prestavbového tímu do výrobného závodu s priemernou hrubou mesačnou mzdou 1 780 €](https://haszno.com/hu/allasok/kulso/592813) – Kechnec · **69**
+- [Hľadáme mechanika/mechaničku do prestavbového tímu do výrobného závodu s priemernou hrubou mesačnou mzdou 1 780 €](https://haszno.com/hu/allasok/kulso/592813) – Kechnec · **64**
 - [Vodič/vodička vysokozdvižného vozíka s priemernou hrubou mesačnou mzdou 1470 €](https://haszno.com/hu/allasok/kulso/574884) – Kechnec · **73**
 - [Hľadáme novú posilu na pozíciu Junior mechanik/mechanička do výrobného závodu v Kechneci!](https://haszno.com/hu/allasok/kulso/574858) – Kechnec 293, Kechnec · **73**
 - [Pridaj sa do nášho tímu ako HR asistent/ka - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/556473) – Kechnec, Kechnec · **76**
@@ -30,9 +30,9 @@ Haszno Score: **77**/100
 
 ## Grafton Slovakia s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Operátor/operátorka výroby v elektrovýrobe - 13.plat, mesačné bonusy](https://haszno.com/hu/allasok/kulso/592625) – Kechnec, okres Košice - okolie · **75**
+- [Operátor/operátorka výroby v elektrovýrobe - 13.plat, mesačné bonusy](https://haszno.com/hu/allasok/kulso/592625) – Kechnec, okres Košice - okolie · **70**
 - [Inžinier/ka kvality pre zákazníkov](https://haszno.com/hu/allasok/kulso/579080) – Kechnec, okres Košice - okolie · **79**
 - [Líder/ka do výroby](https://haszno.com/hu/allasok/kulso/579000) – Kechnec, okres Košice - okolie · **77**
 
@@ -67,9 +67,9 @@ Haszno Score: **74**/100
 
 ## LUTO Group SK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Technik laboratória (muž/ žena) s elektrotechnickým vzdelaním - aj absolventi!](https://haszno.com/hu/allasok/kulso/592692) – Kechnec · **77**
+- [Technik laboratória (muž/ žena) s elektrotechnickým vzdelaním - aj absolventi!](https://haszno.com/hu/allasok/kulso/592692) – Kechnec · **72**
 
 ## Magna (14)
 

@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-112 open jobs · 76 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+111 open jobs · 76 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,21 +78,20 @@ Haszno Score: **78**/100
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78**
 
-## CATL Debrecen (4)
+## CATL Debrecen (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **78**
 - [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **73**
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
 
 ## CEE Chamber (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **71**
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **71**
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **69**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **69**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 

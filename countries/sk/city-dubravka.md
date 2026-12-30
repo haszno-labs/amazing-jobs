@@ -1,6 +1,6 @@
 # Dúbravka · Slovakia – Szlovákia
 
-33 open jobs · 17 companies · Haszno Score 74/100
+33 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,11 +70,11 @@ Haszno Score: **76**/100
 
 ## MEDICAL GLASS, a.s. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Pracovník/čka chemického laboratória](https://haszno.com/hu/allasok/kulso/591897) – Agátová 22, Dúbravka · **75**
-- [Nastavovač/ka výrobných liniek so zaujímavou zmennosťou](https://haszno.com/hu/allasok/kulso/591868) – Agátová 22, Dúbravka · **75**
-- [Stabilná práca pre farmaceutickú výrobnú spoločnosť (balenie a kontrolovanie kvality výrobkov)](https://haszno.com/hu/allasok/kulso/591796) – Agátová 22, Dúbravka · **75**
+- [Pracovník/čka chemického laboratória](https://haszno.com/hu/allasok/kulso/591897) – Agátová 22, Dúbravka · **70**
+- [Nastavovač/ka výrobných liniek so zaujímavou zmennosťou](https://haszno.com/hu/allasok/kulso/591868) – Agátová 22, Dúbravka · **70**
+- [Stabilná práca pre farmaceutickú výrobnú spoločnosť (balenie a kontrolovanie kvality výrobkov)](https://haszno.com/hu/allasok/kulso/591796) – Agátová 22, Dúbravka · **70**
 - [Údržbár/ka - výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/566121) – Agátová, Dúbravka · **79**
 
 ## Micro-Epsilon Inspection s.r.o. (4)

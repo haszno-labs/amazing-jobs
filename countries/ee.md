@@ -1,11 +1,13 @@
 # Estonia – Észtország
 
-1,123 open jobs · 358 companies · Haszno Score 58/100 · 🆕 40 new in 24 h
+1,125 open jobs · 360 companies · Haszno Score 58/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
+- [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – RWS Group – Estonia · **75** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – PSI CRO – Estonia · **80** · 🆕
 - [Müügijuht](https://haszno.com/hu/allasok/kulso/796365) – Wilverra Limited – Estonia · remote · **67** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/792616) – Delamode Estonia OÜ – Estonia · **51** · 🆕
 - [Peaprojektijuht](https://haszno.com/hu/allasok/kulso/792615) – Tripod Grupp OÜ – Estonia · **58** · 🆕
@@ -44,8 +46,7 @@
 - [Psühholoog](https://haszno.com/hu/allasok/kulso/785833) – TALLINNA MUUSIKA- JA BALLETIKOOL – Estonia · **51** · 🆕
 - [E-poe komplekteerija - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785832) – Rimi Eesti Food AS – Estonia · remote · **74** · 🆕
 - [Kaubapaigutaja - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785831) – Rimi Eesti Food AS – Estonia · **74** · 🆕
-- [Nõrkvoolusüsteemide projektijuht](https://haszno.com/hu/allasok/kulso/785830) – Forus – Estonia · **58** · 🆕
-- [Toote koordinaator](https://haszno.com/hu/allasok/kulso/785829) – AS Palmako – Estonia · **59** · 🆕
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -308,9 +309,9 @@ Haszno Score: **48**/100
 
 ## CapsLock (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **75**
+- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **73**
 
 ## Centalion Estonia AS (1)
 
@@ -1693,6 +1694,12 @@ Haszno Score: **69**/100
 - [Töökeskkonna tehnik](https://haszno.com/hu/allasok/kulso/611946) – Rõngu · **67**
 - [Mõõteinsener / mõõtetehnik](https://haszno.com/hu/allasok/kulso/591635) – Elva vald · **70**
 
+## PSI CRO (1)
+
+Haszno Score: **80**/100
+
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – Estonia · **80** · 🆕
+
 ## PTT Recycling OÜ (1)
 
 Haszno Score: **51**/100
@@ -1922,6 +1929,12 @@ Haszno Score: **67**/100
 Haszno Score: **64**/100
 
 - [Senior Software Engineer, Quality](https://haszno.com/hu/allasok/kulso/592030) – Estonia · remote · **64**
+
+## RWS Group (1)
+
+Haszno Score: **75**/100
+
+- [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – Estonia · **75** · 🆕
 
 ## SA Viljandi Haigla (10)
 

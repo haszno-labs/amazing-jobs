@@ -132,9 +132,9 @@ Haszno Score: **71**/100
 
 ## ARDEN LEGAL &amp; TAX s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administratívny asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592764) – Jelačičova, Bratislava · **64**
+- [Administratívny asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592764) – Jelačičova, Bratislava · **59**
 
 ## Arthur Hunt s.r.o. (1)
 
@@ -434,9 +434,9 @@ Haszno Score: **68**/100
 
 ## DACHSER Slovakia a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Referent zákazníckeho servisu - pobočka Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/594258) – DACHSER Slovakia a.s., K letisku, Barca · **67**
+- [Referent zákazníckeho servisu - pobočka Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/594258) – DACHSER Slovakia a.s., K letisku, Barca · **62**
 
 ## Daffer spol. s r.o. (1)
 
@@ -657,9 +657,9 @@ Haszno Score: **72**/100
 
 ## EUROPALT, spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Administratívny pracovník vo výrobnej prevádzke - referent](https://haszno.com/hu/allasok/kulso/592727) – Levice · **62**
+- [Administratívny pracovník vo výrobnej prevádzke - referent](https://haszno.com/hu/allasok/kulso/592727) – Levice · **57**
 
 ## EUROPROJEKTDS-PLUS s.r.o. (1)
 
@@ -1119,18 +1119,18 @@ Haszno Score: **65**/100
 
 ## Kallis, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **77**
+- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **72**
 
 ## Kanadevia Inova Slovensko s.r.o. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
-- [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **79**
-- [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **79**
+- [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
+- [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **74**
 - [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **78**
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/565796) – Bratislava · **83**
 
@@ -1367,9 +1367,9 @@ Haszno Score: **72**/100
 
 ## MASADA s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **68**
+- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **63**
 
 ## MATERASSO Slovakia s.r.o (1)
 
@@ -1515,15 +1515,15 @@ Haszno Score: **76**/100
 
 ## Mia Dresses, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Brigáda - asistentka/asistent predaja v Mia Dresses](https://haszno.com/hu/allasok/kulso/592750) – Hlavná 18, Košice · **62**
+- [Brigáda - asistentka/asistent predaja v Mia Dresses](https://haszno.com/hu/allasok/kulso/592750) – Hlavná 18, Košice · **57**
 
 ## Michal Kurbel - KOVOMK (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **65**
+- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **60**
 
 ## Michal Varga - VILA LEXUS (1)
 
@@ -1758,9 +1758,9 @@ Haszno Score: **75**/100
 
 ## OPmobility (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **69**
+- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **64**
 
 ## Opsus (1)
 
@@ -1852,9 +1852,9 @@ Haszno Score: **79**/100
 
 ## PHOBOS spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/592730) – Južná trieda, Košice · **64**
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/592730) – Južná trieda, Košice · **59**
 
 ## PIKITO SK s. r. o. (1)
 
@@ -1990,9 +1990,9 @@ Haszno Score: **76**/100
 
 ## REALTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **72**
+- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **67**
 
 ## REHAU Industries s.r.o. (1)
 
@@ -2338,9 +2338,9 @@ Haszno Score: **71**/100
 
 ## Swiss Re (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **71**
+- [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **66**
 - [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **68**
 - [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **76**
 
@@ -2533,11 +2533,11 @@ Haszno Score: **74**/100
 
 ## Unilabs Slovensko, s. r. o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **74**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
-- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **69**
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **64**
 
 ## UNIQA Group Services (6)
 

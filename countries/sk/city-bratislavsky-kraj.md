@@ -10,9 +10,9 @@
 
 ## AGEL SK a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Pracovná ponuka pre medicínskeho reprezentanta (m/ž) v Bratislavskom kraji – AGEL Lab, Bratislava](https://haszno.com/hu/allasok/kulso/592648) – Bratislavský kraj · **75**
+- [Pracovná ponuka pre medicínskeho reprezentanta (m/ž) v Bratislavskom kraji – AGEL Lab, Bratislava](https://haszno.com/hu/allasok/kulso/592648) – Bratislavský kraj · **70**
 
 ## AKCENTA CZ a.s. (1)
 
@@ -467,9 +467,9 @@ Haszno Score: **83**/100
 
 ## Skupina Metrostav (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Stavbyvedúci/Stavbyvedúca](https://haszno.com/hu/allasok/kulso/592617) – Bratislavský kraj · **67**
+- [Stavbyvedúci/Stavbyvedúca](https://haszno.com/hu/allasok/kulso/592617) – Bratislavský kraj · **62**
 
 ## Slovanet, a. s. (1)
 
@@ -550,9 +550,9 @@ Haszno Score: **81**/100
 
 ## Trenkwalder, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Projektový manažér](https://haszno.com/hu/allasok/kulso/588278) – Bratislavský kraj · **67**
+- [Projektový manažér](https://haszno.com/hu/allasok/kulso/588278) – Bratislavský kraj · **62**
 
 ## TRIGON Consulting s.r.o. (1)
 

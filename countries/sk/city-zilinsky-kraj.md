@@ -162,10 +162,10 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Žilinský kraj · **72**
-- [Obchodný manažér/Obchodná manažérka (B2B)](https://haszno.com/hu/allasok/kulso/544173) – Žilinský kraj · **67**
+- [Obchodný manažér/Obchodná manažérka (B2B)](https://haszno.com/hu/allasok/kulso/544173) – Žilinský kraj · **62**
 - [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **69**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543535) – Žilinský kraj · **71**
 - [Obchodný zástupca/Obchodná zástupkyňa pre Žilinský kraj](https://haszno.com/hu/allasok/kulso/543306) – Žilinský kraj · **71**
@@ -197,9 +197,9 @@ Haszno Score: **78**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **73**
+- [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **68**
 
 ## Persona Grata HR s.r.o. (2)
 
@@ -230,9 +230,9 @@ Haszno Score: **55**/100
 
 ## SK Dental - Bratislava Ambulancia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **72**
+- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **67**
 
 ## Slovenská autobusová doprava Žilina , akciová spoločnosť (1)
 
@@ -273,9 +273,9 @@ Haszno Score: **78**/100
 
 ## Trenkwalder, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Inžinier / Inžinierka pre návrh batériových úložísk](https://haszno.com/hu/allasok/kulso/592722) – Žilinský kraj · **67**
+- [Inžinier / Inžinierka pre návrh batériových úložísk](https://haszno.com/hu/allasok/kulso/592722) – Žilinský kraj · **62**
 
 ## TRIGON Consulting s.r.o. (1)
 

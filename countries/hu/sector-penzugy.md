@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-381 open jobs · 232 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+379 open jobs · 231 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -227,9 +227,9 @@ Haszno Score: **70**/100
 
 ## CapsLock (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **85**
+- [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **83**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 
 ## Castrol (2)
@@ -238,12 +238,6 @@ Haszno Score: **81**/100
 
 - [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **76**
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **86**
-
-## CATL Debrecen (1)
-
-Haszno Score: **71**/100
-
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
 
 ## Chart Industries, Inc. (1)
 
@@ -323,12 +317,11 @@ Haszno Score: **78**/100
 
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **78**
 
-## Delivery Hero (2)
+## Delivery Hero (1)
 
-Haszno Score: **93**/100
+Haszno Score: **95**/100
 
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/610258) – Budapest · **95**
-- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **90**
 
 ## Deloitte (2)
 
@@ -1439,9 +1432,9 @@ Haszno Score: **86**/100
 
 ## UNIQA Biztosító (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – Budapest · **82**
+- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – Budapest · **77**
 
 ## Vaci Varosfejleszto Kft. (1)
 

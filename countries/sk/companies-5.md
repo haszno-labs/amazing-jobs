@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
-## VITA - SERVIS, s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/585409) – Dolný Štál · **74**
-
 ## Vita-zel &amp; company s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -388,9 +382,9 @@ Haszno Score: **69**/100
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **64**
+- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **59**
 
 ## VÝVOJ Martin a.s. (2)
 
@@ -566,9 +560,9 @@ Haszno Score: **80**/100
 
 ## WELLCORE, s.r.o (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **70**
+- [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **65**
 
 ## Welo Global (4)
 
@@ -602,9 +596,9 @@ Haszno Score: **73**/100
 
 ## WEST BUSSINES, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Hľadáme skúseného automechanika do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592602) – Levice · **72**
+- [Hľadáme skúseného automechanika do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592602) – Levice · **67**
 
 ## WESTAUTOPPG s.r.o. (1)
 
@@ -632,7 +626,7 @@ Haszno Score: **78**/100
 
 - [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **72**
 - [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592485) – Dunajská Streda · **72**
-- [Manažér / manažérka analytického laboratória](https://haszno.com/hu/allasok/kulso/592379) – Žarnovica · **75**
+- [Manažér / manažérka analytického laboratória](https://haszno.com/hu/allasok/kulso/592379) – Žarnovica · **70**
 - [Stabilná práca vo výrobe 1 735 € /900 € nástupný bonus Nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/588279) – Trnava · **72**
 - [Skladník / Skladníčka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/587190) – Bratislava · **81**
 - [Elektromechanik/čka - Údržbár/ka denné zmeny mzda od 1880€ brutto a 13. plat](https://haszno.com/hu/allasok/kulso/585292) – Trnava · **81**
@@ -966,7 +960,7 @@ Haszno Score: **72**/100
 - [Yeme - cukrár/ka](https://haszno.com/hu/allasok/kulso/772394) – Bratislava · **76**
 - [Someliér/ka](https://haszno.com/hu/allasok/kulso/772386) – Bratislava · **76**
 - [Yeme pekár/ka pre bezlepkovú pekáreň](https://haszno.com/hu/allasok/kulso/596033) – Bratislava · **64**
-- [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **67**
+- [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **62**
 - [Údržbár /ka, - Technik/ka](https://haszno.com/hu/allasok/kulso/576631) – Bratislava · **71**
 - [Centrálny/a špecialista/ka - kontrola kvality potravín](https://haszno.com/hu/allasok/kulso/566349) – Bratislava · **69**
 - [Predavač/ka YEME](https://haszno.com/hu/allasok/kulso/548236) – Bratislava · **74**
@@ -1032,9 +1026,9 @@ Haszno Score: **71**/100
 
 ## Z &amp; H Group, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sústružník/sústružníčka](https://haszno.com/hu/allasok/kulso/592644) – Šurianska, Nové Zámky-Pri Bani · **71**
+- [Sústružník/sústružníčka](https://haszno.com/hu/allasok/kulso/592644) – Šurianska, Nové Zámky-Pri Bani · **66**
 - [technik, obchodný zástupca](https://haszno.com/hu/allasok/kulso/584542) – Nové Zámky · **73**
 
 ## Žabiatko detské plávanie (1)
@@ -1074,9 +1068,9 @@ Haszno Score: **68**/100
 
 ## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **60**
+- [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **55**
 
 ## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (2)
 
@@ -1124,9 +1118,9 @@ Haszno Score: **62**/100
 
 ## Základná škola, Šarfická 301, Blatné (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **60**
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **55**
 
 ## Základná škola, Ščasného 22, Nitra (2)
 
@@ -1370,9 +1364,9 @@ Haszno Score: **75**/100
 
 ## Zepelin, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Servisný a aplikačný technik/čka (výjazdy/špeciálne technológie)](https://haszno.com/hu/allasok/kulso/592687) – Trenčín · **72**
+- [Servisný a aplikačný technik/čka (výjazdy/špeciálne technológie)](https://haszno.com/hu/allasok/kulso/592687) – Trenčín · **67**
 
 ## Zeppelin SK s.r.o. (3)
 
@@ -1389,20 +1383,19 @@ Haszno Score: **80**/100
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **77**
 - [Údržbár hotela /technik hotela](https://haszno.com/hu/allasok/kulso/548418) – Látky · **82**
 
-## ZF (13)
+## ZF (12)
 
 Haszno Score: **69**/100
 
 - [Vedúci tímu logistiky (m/f/d)](https://haszno.com/hu/allasok/kulso/595343) – Levice · **66**
 - [Core Process Expert Assembly (m/f/d)](https://haszno.com/hu/allasok/kulso/595296) – Levice · **64**
-- [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **69**
+- [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **64**
 - [Supervisor of Production (m/f/d)](https://haszno.com/hu/allasok/kulso/585748) – Levice · **73**
 - [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **75**
 - [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **62**
 - [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **77**
 - [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – Levice-Géňa · **64**
 - [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – Levice-Géňa · **73**
-- [Obrábač kovov so skúsenosťami - s nástupným bonusom 1000 € (m.ž.](https://haszno.com/hu/allasok/kulso/566462) – Levice-Géňa · **62**
 - [Operátor logistiky - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566427) – Levice · **71**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **71**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566420) – Levice · **71**
@@ -1513,13 +1506,13 @@ Haszno Score: **69**/100
 
 ## ŽOS Trnava, a.s. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Technológ zvárania - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/595006) – Trnava · **72**
-- [Revízny technik plynových zariadení - práca v stabilnej slovenskej spoločnosti - M/Ž](https://haszno.com/hu/allasok/kulso/592798) – Koniarekova 19, Trnava · **77**
-- [Zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592794) – Trnava · **77**
-- [Kontrolór - zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592793) – Žos Trnava, A.s., Koniarekova, Trnava · **77**
-- [Lakovník - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/592792) – Trnava · **77**
+- [Revízny technik plynových zariadení - práca v stabilnej slovenskej spoločnosti - M/Ž](https://haszno.com/hu/allasok/kulso/592798) – Koniarekova 19, Trnava · **72**
+- [Zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592794) – Trnava · **72**
+- [Kontrolór - zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592793) – Žos Trnava, A.s., Koniarekova, Trnava · **72**
+- [Lakovník - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/592792) – Trnava · **72**
 - [CNC sústružník – sústruženie železničných náprav - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588419) – Trnava · **77**
 - [Elektromechanik / elektromechanička - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588217) – Koniarekova 19, Trnava · **81**
 - [Posunovač - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/588216) – ŽOS Trnava, Koniarekova, Trnava · **81**
@@ -1529,9 +1522,9 @@ Haszno Score: **78**/100
 
 ## ŽOS Vrútky a.s. (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Hľadáme posilu na odbor kontrolingu. Staň sa súčasťou tímu, ktorý dáva číslam vo výrobe zmysel!](https://haszno.com/hu/allasok/kulso/592491) – Vrútky · **77**
+- [Hľadáme posilu na odbor kontrolingu. Staň sa súčasťou tímu, ktorý dáva číslam vo výrobe zmysel!](https://haszno.com/hu/allasok/kulso/592491) – Vrútky · **72**
 - [Pracovník bezpečnostnej služby](https://haszno.com/hu/allasok/kulso/588223) – Vrútky · **81**
 - [Zváranie kovov](https://haszno.com/hu/allasok/kulso/576830) – Vrútky · **79**
 - [Technológ / technologička zvárania](https://haszno.com/hu/allasok/kulso/555597) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **72**

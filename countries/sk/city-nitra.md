@@ -31,9 +31,9 @@ Haszno Score: **69**/100
 
 ## AESA Group, SE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Špeditér/špeditérka – medzinárodná cestná doprava](https://haszno.com/hu/allasok/kulso/592615) – Nitra · **62**
+- [Špeditér/špeditérka – medzinárodná cestná doprava](https://haszno.com/hu/allasok/kulso/592615) – Nitra · **57**
 
 ## Air International Thermal ( Slovakia) s.r.o. (1)
 
@@ -260,9 +260,9 @@ Haszno Score: **70**/100
 
 ## Dr. Oros s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Zubný asistent, Zdravotná sestra](https://haszno.com/hu/allasok/kulso/592811) – Palárikova 1, Nitra · **68**
+- [Zubný asistent, Zdravotná sestra](https://haszno.com/hu/allasok/kulso/592811) – Palárikova 1, Nitra · **63**
 
 ## DYNAMIK HOLDING, a.s. (2)
 
@@ -279,9 +279,9 @@ Haszno Score: **68**/100
 
 ## EKVIA s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **73**
+- [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **68**
 - [E-shop administrátor/ka](https://haszno.com/hu/allasok/kulso/575151) – Priemyselná 11, Nitra · **77**
 
 ## ELDY s.r.o. (2)
@@ -477,9 +477,9 @@ Haszno Score: **77**/100
 
 ## HOTEL MIKADO\*\*\*\*, REŠTAURÁCIA ROUGE, LL real invest, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hotelový recepčný/recepčná, nočný recepčný/recepčná](https://haszno.com/hu/allasok/kulso/592628) – Hotel Mikado, Hollého, Nitra · **70**
+- [Hotelový recepčný/recepčná, nočný recepčný/recepčná](https://haszno.com/hu/allasok/kulso/592628) – Hotel Mikado, Hollého, Nitra · **65**
 
 ## Hypericum s.r.o. (1)
 
@@ -630,9 +630,9 @@ Haszno Score: **73**/100
 
 ## L &amp; Š, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Pomocná sila do firemnej reštaurácie L&amp;Š s.r.o.](https://haszno.com/hu/allasok/kulso/593887) – Novozámocká 199, Nitra · **70**
+- [Pomocná sila do firemnej reštaurácie L&amp;Š s.r.o.](https://haszno.com/hu/allasok/kulso/593887) – Novozámocká 199, Nitra · **65**
 
 ## LAMA SK a. s. (3)
 
@@ -733,9 +733,9 @@ Haszno Score: **81**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Operátor/operátorka výroby – Nitra + bonusy (p552)](https://haszno.com/hu/allasok/kulso/576783) – Nitra · **75**
+- [Operátor/operátorka výroby – Nitra + bonusy (p552)](https://haszno.com/hu/allasok/kulso/576783) – Nitra · **70**
 - [Operátor/operátorka výroby – Nitra + atraktívne bonusy (p552)](https://haszno.com/hu/allasok/kulso/557384) – Nitra · **79**
 
 ## mcburger &amp; Lena s. r. o. (1)
@@ -1132,9 +1132,9 @@ Haszno Score: **76**/100
 
 ## SMARTSHOP 4ka (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Špecialista/ka predaja pre predajňu Nitra (OC Galéria - Shopland)](https://haszno.com/hu/allasok/kulso/592621) – Nitra · **67**
+- [Špecialista/ka predaja pre predajňu Nitra (OC Galéria - Shopland)](https://haszno.com/hu/allasok/kulso/592621) – Nitra · **62**
 
 ## SOLID SECURITY SLOVENSKO, s.r.o. (1)
 
@@ -1150,10 +1150,10 @@ Haszno Score: **81**/100
 
 ## Správa zariadení sociálnych služieb (3)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Praktická sestra](https://haszno.com/hu/allasok/kulso/593890) – Jánskeho 680/7, Zobor, Nitra · **60**
-- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/592708) – Jánskeho 680/7, Zobor, Nitra · **63**
+- [Praktická sestra](https://haszno.com/hu/allasok/kulso/593890) – Jánskeho 680/7, Zobor, Nitra · **55**
+- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/592708) – Jánskeho 680/7, Zobor, Nitra · **58**
 - [Opatrovateľka](https://haszno.com/hu/allasok/kulso/581879) – Nitra · **64**
 
 ## Stavebniny DEK s.r.o. (1)
@@ -1228,9 +1228,9 @@ Haszno Score: **71**/100
 
 ## Travego Tour s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Koordinátor zájazdov](https://haszno.com/hu/allasok/kulso/594241) – Nitra · **72**
+- [Koordinátor zájazdov](https://haszno.com/hu/allasok/kulso/594241) – Nitra · **67**
 
 ## TRIGO Slovakia, s.r.o. (1)
 
@@ -1313,9 +1313,9 @@ Haszno Score: **80**/100
 
 ## Yeme (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **67**
+- [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **62**
 
 ## Základná škola - Škultétyho 1, Nitra (1)
 
@@ -1325,9 +1325,9 @@ Haszno Score: **64**/100
 
 ## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **60**
+- [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **55**
 
 ## Základná škola, Ščasného 22, Nitra (1)
 

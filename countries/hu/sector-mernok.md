@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-253 open jobs · 176 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+252 open jobs · 176 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,7 +123,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **88**/100
 
-- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **85**
+- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **80**
 - [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **85**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **86**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
@@ -258,9 +258,9 @@ Haszno Score: **82**/100
 
 ## E80 Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Resident Automation Engineer - Budapest / Dunaföldvár](https://haszno.com/hu/allasok/kulso/709386) – Dunaföldvár · **73**
+- [Resident Automation Engineer - Budapest / Dunaföldvár](https://haszno.com/hu/allasok/kulso/709386) – Dunaföldvár · **68**
 
 ## Eco Energy Group Kft. (1)
 
@@ -817,12 +817,11 @@ Haszno Score: **70**/100
 
 - [Termékfejlesztő-konstruktor mérnök](https://haszno.com/hu/allasok/kulso/248686) – Sárvár · **70**
 
-## Quantum Machines (2)
+## Quantum Machines (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **72**
-- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 
 ## Rába Automotive Holding Plc. (1)
 

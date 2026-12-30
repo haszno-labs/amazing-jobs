@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-72 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Crossjoin Solutions – Almada, Setúbal, Portugal · **74** · 🆕
 - [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – EverAI – Portugal · remote · **85** · 🆕
 - [Business Travel Consultant (English Speaking) - Out of Hours](https://haszno.com/hu/allasok/kulso/790098) – TripActions – Portugal · remote · **82** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – act digital – Lisbon, Portugal · **73** · 🆕
 
 ## Accenture (1)
 
@@ -21,7 +20,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – Lisbon, Portugal · **73** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783430) – Lisbon, Portugal · **73**
 
 ## Adentis Portugal (4)
 
@@ -119,15 +118,13 @@ Haszno Score: **66**/100
 
 - [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **66**
 
-## EDP S.A. (9)
+## EDP S.A. (7)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
-- [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **66**
-- [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **66**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**

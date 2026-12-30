@@ -1,6 +1,6 @@
 # Belgium
 
-253 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+252 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,14 +15,14 @@
 
 ## AB InBev (13)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **88**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **74**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **74**
-- [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **81**
+- [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **76**
 - [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **81**
 - [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **81**
 - [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **82**
@@ -211,7 +211,7 @@ Haszno Score: **75**/100
 
 ## Janssen Pharmaceutica (33)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **78**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **78**
@@ -227,8 +227,8 @@ Haszno Score: **74**/100
 - [Manager, QC Operations (eLIMS CoE)](https://haszno.com/hu/allasok/kulso/670650) – Belgia · **78**
 - [Self-Driving Labs Engineer - Automation &amp; Systems…](https://haszno.com/hu/allasok/kulso/670649) – Belgia · **76**
 - [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/670648) – Belgia · remote · **76**
-- [Senior ML Engineer, Biologics Discovery - BE](https://haszno.com/hu/allasok/kulso/670646) – Belgia · **76**
-- [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/670643) – Belgia · **76**
+- [Senior ML Engineer, Biologics Discovery - BE](https://haszno.com/hu/allasok/kulso/670646) – Belgia · **71**
+- [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/670643) – Belgia · **71**
 - [Technical Fellow](https://haszno.com/hu/allasok/kulso/621332) – Belgia · **71**
 - [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **68**
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
@@ -325,11 +325,10 @@ Haszno Score: **71**/100
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
 
-## Skillbourg (43)
+## Skillbourg (42)
 
 Haszno Score: **73**/100
 
-- [IT-projectmanager (m/v/x)](https://haszno.com/hu/allasok/kulso/622123) – Belgia · remote · **69**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/621482) – Belgia · remote · **75**
 - [Accountant](https://haszno.com/hu/allasok/kulso/621477) – Belgia · remote · **75**
 - [Développeur Java confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544015) – Belgia · remote · **72**

@@ -14,14 +14,14 @@
 
 ## AGEL SK a.s. (19)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/710070) – Zvolen · **84**
 - [Rádiológ/rádiologička (m/ž) Nemocnica AGEL Zvolen, a. s. (absolvent-v špec. príprave-špecialista)](https://haszno.com/hu/allasok/kulso/707629) – Kuzmányho nábrežie, Zvolen · **86**
 - [Pomocný pracovník údržby (m/ž) - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/633385) – Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Rádiologický technik (m/ž) Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/596009) – Zvolen · **77**
-- [Sestra/zdr. záchranár Urgentný príjem - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/592781) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **75**
+- [Sestra/zdr. záchranár Urgentný príjem - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/592781) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **70**
 - [Praktická sestra \_Zdravotnícky asistent (m/ž) – odd. OAIM Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/587078) – Nemocnica AGEL Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár v odbore chirurgia (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/584480) – Kuzmányho nábrežie, Zvolen · **79**
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár v odbore OAIM (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/584476) – Zvolen · **79**
@@ -64,9 +64,9 @@ Haszno Score: **69**/100
 
 ## AUMOVIO Slovakia s. r. o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [IT Trainee](https://haszno.com/hu/allasok/kulso/585324) – Zvolen · **69**
+- [IT Trainee](https://haszno.com/hu/allasok/kulso/585324) – Zvolen · **64**
 - [Nastavovač CNC Strojov – Pracujte s modernou technikou a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/578940) – Zvolen · **73**
 - [Elektrikár (výrobné stroje a zariadenia/budovy a infraštruktúra)](https://haszno.com/hu/allasok/kulso/576436) – Zvolen · **73**
 
@@ -193,9 +193,9 @@ Haszno Score: **73**/100
 
 ## Mäsokombinát NORD SVIT s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Predavač/ka](https://haszno.com/hu/allasok/kulso/592795) – Zvolen · **68**
+- [Predavač/ka](https://haszno.com/hu/allasok/kulso/592795) – Zvolen · **63**
 
 ## MERKURY SHOP s.r.o. (3)
 
@@ -363,9 +363,9 @@ Haszno Score: **84**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Klientsky/a poradca/poradkyňa - Zvolen](https://haszno.com/hu/allasok/kulso/592765) – Zvolen · **75**
+- [Klientsky/a poradca/poradkyňa - Zvolen](https://haszno.com/hu/allasok/kulso/592765) – Zvolen · **70**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

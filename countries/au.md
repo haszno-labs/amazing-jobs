@@ -1,16 +1,16 @@
 # Australia – Ausztrália
 
-100 open jobs · 57 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+101 open jobs · 58 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Twilio – Australia · remote · **80** · 🆕
 - [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Welo Global – Australia · remote · **81** · 🆕
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Halter – Australia · remote · **76** · 🆕
-- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **73** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **74**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **72**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
 
 ## Axon (1)
 
@@ -138,6 +138,12 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76**
+
+## Dragos (1)
+
+Haszno Score: **70**/100
+
+- [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Australia · **70** · 🆕
 
 ## Dropbox (1)
 
@@ -255,9 +261,9 @@ Haszno Score: **68**/100
 
 ## MedHealth (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **65**
+- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **63**
 
 ## Merit Medical Systems, Inc. (1)
 
@@ -269,7 +275,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **73** · 🆕
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **73**
 
 ## One World Global Services (1)
 

@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## ABBYY (2)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **83**
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **78**
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
 
 ## ACCA Careers (1)

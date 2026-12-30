@@ -1,6 +1,6 @@
 # Nová Dubnica · Slovakia – Szlovákia
 
-20 open jobs · 13 companies · Haszno Score 76/100
+20 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,9 +58,9 @@ Haszno Score: **76**/100
 
 ## NEWAYS SLOVAKIA, a.s. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Výrobný inžinier](https://haszno.com/hu/allasok/kulso/592447) – Trenčianska 864/68, Nová Dubnica · **73**
+- [Výrobný inžinier](https://haszno.com/hu/allasok/kulso/592447) – Trenčianska 864/68, Nová Dubnica · **68**
 - [Operátor v elektrovýrobe](https://haszno.com/hu/allasok/kulso/590395) – Ulica na Hlinách 998/7, Nová Dubnica · **75**
 - [Servisný technik I / II](https://haszno.com/hu/allasok/kulso/567229) – Ulica na Hlinách 998/7, Nová Dubnica · **79**
 - [Operatívny nákupca](https://haszno.com/hu/allasok/kulso/553906) – Ulica na Hlinách 998/7, Nová Dubnica · **82**
@@ -79,9 +79,9 @@ Haszno Score: **71**/100
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Dubnica nad Váhom - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 900€ bonus až 320 €](https://haszno.com/hu/allasok/kulso/575028) – Nová Dubnica, Nová Dubnica · **81**
+- [Dubnica nad Váhom - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 900€ bonus až 320 €](https://haszno.com/hu/allasok/kulso/575028) – Nová Dubnica, Nová Dubnica · **76**
 
 ## Zariadenie sociálnych služieb TRI DUBY, zariadenie pre seniorov (1)
 

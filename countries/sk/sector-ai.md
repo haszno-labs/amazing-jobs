@@ -128,9 +128,9 @@ Haszno Score: **75**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **71**
+- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **66**
 
 ## Lenovo (2)
 
@@ -167,11 +167,11 @@ Haszno Score: **61**/100
 
 ## Pro HR (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **68**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **69**
-- [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **69**
+- [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **64**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **73**
 
 ## PwC (1)

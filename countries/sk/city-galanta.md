@@ -84,9 +84,9 @@ Haszno Score: **64**/100
 
 ## GALANDIA, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **64**
+- [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **59**
 
 ## GEWE-TEC SK s.r.o. (3)
 
@@ -146,9 +146,9 @@ Haszno Score: **81**/100
 
 ## PARADISE, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/594256) – Galanta · **66**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/594256) – Galanta · **61**
 
 ## Penta Hospitals SK, a. s. (1)
 

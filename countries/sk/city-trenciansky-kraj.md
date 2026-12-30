@@ -338,9 +338,9 @@ Haszno Score: **73**/100
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **64**
+- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **59**
 
 ## WHC Slovakia s.r.o. (1)
 

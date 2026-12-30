@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-91 open jobs · 63 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+90 open jobs · 62 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,12 +52,6 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Farmaceut/ka, farmaceutický laborant, Senec, vhodné aj pre absolventa, Lekáreň Centrum, Senec/pobočka verejnej lekárne Veľký Biel.](https://haszno.com/hu/allasok/kulso/578896) – Senec · **77**
-
-## DEICHMANN-OBUV SK s.r.o. (1)
-
-Haszno Score: **59**/100
-
-- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **59**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -177,9 +171,9 @@ Haszno Score: **73**/100
 
 ## JOHNNY SERVIS s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **75**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **70**
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 

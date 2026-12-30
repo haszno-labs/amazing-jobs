@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-58 open jobs · 28 companies · Haszno Score 74/100
+58 open jobs · 28 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -177,10 +177,10 @@ Haszno Score: **79**/100
 
 ## TRANSFER \| Personálna agentúra (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – Sereď · **66**
-- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **67**
+- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **62**
 - [Poď si na pár týždňov privyrobiť do skladu so sladkosťami v Seredi, doprava TT GA SA zabezpečená ! !](https://haszno.com/hu/allasok/kulso/547325) – Sereď · **74**
 
 ## Veolia Energia Slovensko, a. s. (1)

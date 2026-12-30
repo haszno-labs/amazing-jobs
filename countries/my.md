@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-27 open jobs · 24 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+27 open jobs · 24 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,16 +127,16 @@ Haszno Score: **73**/100
 
 ## SEAhub Asia (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **68**
-- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **68**
+- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **66**
+- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **66**
 
 ## Streamline Studios (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **65**
+- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **63**
 
 ## TP-Link USA Corporation (1)
 

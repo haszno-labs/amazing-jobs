@@ -1,10 +1,10 @@
 # Chile
 
-29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Cencosud – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Mindrift – Chile · **77** · 🆕
@@ -12,7 +12,6 @@
 - [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – BancoEstado – Chile · **73** · 🆕
 - [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – BancoEstado – Chile · **73** · 🆕
 - [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Snowflake – Chile · **73** · 🆕
-- [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Tenpo – Chile · **70** · 🆕
 
 ## BairesDev (1)
 
@@ -126,4 +125,4 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Chile · **70** · 🆕
+- [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Chile · **70**

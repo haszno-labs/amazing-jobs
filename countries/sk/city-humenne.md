@@ -40,9 +40,9 @@ Haszno Score: **79**/100
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Klientský poradca/poradkyňa - klientské centrum Humenné a Snina](https://haszno.com/hu/allasok/kulso/592650) – Humenné · **57**
+- [Klientský poradca/poradkyňa - klientské centrum Humenné a Snina](https://haszno.com/hu/allasok/kulso/592650) – Humenné · **52**
 
 ## GoodWill Recruitment, s.r.o. (1)
 
@@ -114,9 +114,9 @@ Haszno Score: **74**/100
 
 ## Veolia Energetické služby Slovensko, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Energetik/dispečer (m/ž) - miesto výkonu práce Humenné](https://haszno.com/hu/allasok/kulso/574779) – Humenné · **67**
+- [Energetik/dispečer (m/ž) - miesto výkonu práce Humenné](https://haszno.com/hu/allasok/kulso/574779) – Humenné · **62**
 
 ## WAGON SLOVAKIA Košice, a.s. (1)
 

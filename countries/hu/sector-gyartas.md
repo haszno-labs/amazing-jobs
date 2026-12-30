@@ -413,9 +413,9 @@ Haszno Score: **73**/100
 
 ## FORNETTI GROUP (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – Kiskunfélegyháza · **78**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – Kiskunfélegyháza · **73**
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **78**
 
 ## Fornetti Kft. (1)
@@ -624,9 +624,9 @@ Haszno Score: **81**/100
 
 ## Leier Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Janossomorja · **76**
+- [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Janossomorja · **74**
 
 ## Levox Kft. (1)
 
@@ -1126,9 +1126,9 @@ Haszno Score: **76**/100
 
 ## Vision Smt Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Műszaki ajánlatkészítő / Cost Engineer – elektronikai gyártás (EMS)](https://haszno.com/hu/allasok/kulso/226491) – Budapest · **70**
+- [Műszaki ajánlatkészítő / Cost Engineer – elektronikai gyártás (EMS)](https://haszno.com/hu/allasok/kulso/226491) – Budapest · **66**
 
 ## VT METAL KFT. (1)
 

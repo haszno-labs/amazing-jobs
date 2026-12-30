@@ -125,9 +125,9 @@ Haszno Score: **69**/100
 
 ## ŠVEC a SPOL s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592773) – Staničná 502, Vráble · **70**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592773) – Staničná 502, Vráble · **65**
 
 ## VM PROJEKT, s.r.o. (1)
 

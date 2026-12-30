@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-288 open jobs · 202 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+287 open jobs · 201 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -885,10 +885,10 @@ Haszno Score: **83**/100
 
 ## Otp Ingatlanpont Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Ingatlan tanácsadó (Budapest, II. Ganz u)](https://haszno.com/hu/allasok/kulso/769643) – Budapest · **81**
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **76**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **74**
 
 ## Ozon Kft. (1)
 
@@ -1190,12 +1190,6 @@ Haszno Score: **78**/100
 Haszno Score: **67**/100
 
 - [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Hungary · **67** · 🆕
-
-## TK Elevator (1)
-
-Haszno Score: **68**/100
-
-- [Junior Felvonószerelő (Munkaviszony melletti képzési program)](https://haszno.com/hu/allasok/kulso/567059) – Budapest · **68**
 
 ## Top Estate Kft. (1)
 

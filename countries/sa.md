@@ -1,8 +1,13 @@
 # Saudi Arabia – Szaúd-Arábia
 
-9 open jobs · 7 companies · Haszno Score 73/100
+11 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – dell – Saudi Arabia · **75** · 🆕
+- [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – ITCAN Digital Marketing &amp; Technology – Saudi Arabia · **78** · 🆕
 
 ## Cohere (1)
 
@@ -28,11 +33,23 @@ Haszno Score: **70**/100
 
 - [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **70**
 
+## dell (1)
+
+Haszno Score: **75**/100
+
+- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – Saudi Arabia · **75** · 🆕
+
 ## HCLTech (1)
 
 Haszno Score: **70**/100
 
 - [Remote Account Manager - IC (SA, 13521)](https://haszno.com/hu/allasok/kulso/763044) – Saudi Arabia · **70**
+
+## ITCAN Digital Marketing &amp; Technology (1)
+
+Haszno Score: **78**/100
+
+- [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – Saudi Arabia · **78** · 🆕
 
 ## Jobgether (1)
 

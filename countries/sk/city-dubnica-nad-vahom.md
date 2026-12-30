@@ -104,10 +104,10 @@ Haszno Score: **70**/100
 
 ## GRAFID, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Servisný technik / Servisná technička – príležitosť pre tých, čo chcú rásť v odbore](https://haszno.com/hu/allasok/kulso/592718) – Dubnica nad Váhom · **75**
-- [Staň sa súčasťou nášho tímu v zákazníckej podpore](https://haszno.com/hu/allasok/kulso/592714) – Dubnica nad Váhom · **75**
+- [Servisný technik / Servisná technička – príležitosť pre tých, čo chcú rásť v odbore](https://haszno.com/hu/allasok/kulso/592718) – Dubnica nad Váhom · **70**
+- [Staň sa súčasťou nášho tímu v zákazníckej podpore](https://haszno.com/hu/allasok/kulso/592714) – Dubnica nad Váhom · **70**
 
 ## HAINBUCH Slovakia s. r. o. (1)
 

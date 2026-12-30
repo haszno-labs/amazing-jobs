@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-177 open jobs · 107 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+176 open jobs · 107 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -517,12 +517,11 @@ Haszno Score: **73**/100
 - [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/794450) – Pilisvörösvár · **73** · 🆕
 - [Reumatológus szakorvos](https://haszno.com/hu/allasok/kulso/794447) – Pilisvörösvár · **73** · 🆕
 
-## Precision for Medicine (4)
+## Precision for Medicine (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375820) – Hungary · remote · **78**
-- [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243405) – Hungary · remote · **78**
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **74**
 - [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **69**
 

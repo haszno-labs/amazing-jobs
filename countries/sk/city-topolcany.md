@@ -65,9 +65,9 @@ Haszno Score: **72**/100
 
 ## europlac s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior IT administrátor/ka](https://haszno.com/hu/allasok/kulso/592675) – Pod Kalváriou, Topoľčany · **72**
+- [Senior IT administrátor/ka](https://haszno.com/hu/allasok/kulso/592675) – Pod Kalváriou, Topoľčany · **67**
 
 ## FOKUS očná optika, a.s. (1)
 

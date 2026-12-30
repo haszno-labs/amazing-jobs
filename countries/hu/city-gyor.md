@@ -272,9 +272,9 @@ Haszno Score: **73**/100
 
 ## Otp Ingatlanpont Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **76**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **74**
 
 ## Pannon Viz Zrt. (2)
 

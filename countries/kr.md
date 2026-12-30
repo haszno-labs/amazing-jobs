@@ -1,13 +1,8 @@
 # South Korea – Dél-Korea
 
-32 open jobs · 19 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+32 open jobs · 19 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – Mitalent Consulting – South Korea · **70** · 🆕
-- [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – Blendbee Executive Search &amp; Talent Development – South Korea · **70** · 🆕
 
 ## Aghanim (1)
 
@@ -31,7 +26,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – South Korea · **70** · 🆕
+- [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – South Korea · **70**
 
 ## Cohere (1)
 
@@ -41,9 +36,9 @@ Haszno Score: **73**/100
 
 ## Danaher (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **75**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **73**
 
 ## Duolingo (1)
 
@@ -107,7 +102,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – South Korea · **70** · 🆕
+- [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – South Korea · **70**
 
 ## New Energy Nexus (1)
 

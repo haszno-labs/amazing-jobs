@@ -1,17 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,605 open jobs · 999 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+2,604 open jobs · 999 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–Z](city-bratislava.md) · **Z**
-
-## Základná škola, Železničná 14, Bratislava (2)
-
-Haszno Score: **61**/100
-
-- [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/594974) – Železničná 14, Bratislava · **60**
-- [Učiteľ/Učiteľka 2. stupňa](https://haszno.com/hu/allasok/kulso/594970) – Železničná 14, Bratislava · **62**
 
 ## Zanex s.r.o. (1)
 

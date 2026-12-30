@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-32 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+32 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,9 +80,9 @@ Haszno Score: **74**/100
 
 ## MQM stavebno obchodná spoločnosť s.r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **62**
+- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **57**
 
 ## Mušla eu s.r.o. (1)
 
@@ -153,9 +153,9 @@ Haszno Score: **71**/100
 
 ## Základná škola, Šarfická 301, Blatné (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **60**
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **55**
 
 ## Západoslovenská energetika, a.s. (2)
 

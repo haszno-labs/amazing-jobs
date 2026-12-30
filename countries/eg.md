@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+24 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **70** · 🆕
 - [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – HYPR Service – Egypt · **77** · 🆕
 - [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – COGNNA – Egypt · **70** · 🆕
 
@@ -79,6 +80,12 @@ Haszno Score: **70**/100
 
 - [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70**
 
+## Müller\`s Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Egypt · **70** · 🆕
+
 ## Qsource (1)
 
 Haszno Score: **68**/100
@@ -87,9 +94,9 @@ Haszno Score: **68**/100
 
 ## RayaCX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **65**
+- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **63**
 
 ## RE Partners (1)
 

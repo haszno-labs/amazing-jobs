@@ -1,11 +1,12 @@
 # China – Kína
 
-96 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
 - [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
@@ -27,10 +28,11 @@ Haszno Score: **72**/100
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 
-## AbbVie (3)
+## AbbVie (4)
 
 Haszno Score: **75**/100
 
+- [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77** · 🆕
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
@@ -254,9 +256,9 @@ Haszno Score: **70**/100
 
 ## PeopleScope (Asia) (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **65**
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **63**
 
 ## Precision Medicine Group (1)
 

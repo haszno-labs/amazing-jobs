@@ -1,17 +1,20 @@
 # Romania – Románia
 
-2,023 open jobs · 554 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+2,017 open jobs · 551 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Customer Support Representative with French (Romania, full remote) (Bucharest-WS](https://haszno.com/hu/allasok/kulso/798313) – Wipro – Romania · **81** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Mindrift – Romania · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Mindrift – Romania · **77** · 🆕
 - [Global Sales Transformation Professional](https://haszno.com/hu/allasok/kulso/793571) – Freudenberg Group – Romania · **75** · 🆕
 - [Reprezentant Vânzări Soluții AI pentru Imagistică Medicală](https://haszno.com/hu/allasok/kulso/789222) – MEDICAL CORP SRL – București · **77** · 🆕
 - [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Concentrix Romania – Iași (Iași) · **76** · 🆕
 - [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL – București · **81** · 🆕
 - [C++ Developer](https://haszno.com/hu/allasok/kulso/788489) – Teramind – Romania · **73** · 🆕
-- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Wipro – Romania · **78** · 🆕
+- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Wipro – Romania · **81** · 🆕
 - [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
@@ -37,12 +40,6 @@ Haszno Score: **76**/100
 Haszno Score: **63**/100
 
 - [Talent Performance &amp; Development Manager](https://haszno.com/hu/allasok/kulso/613901) – Cluj-Napoca · **63**
-
-## ACE RECRUIT S.R.L. (1)
-
-Haszno Score: **66**/100
-
-- [Programator CNC \| Bacau](https://haszno.com/hu/allasok/kulso/622140) – Bacău · **66**
 
 ## ACI CLUJ SA (1)
 
@@ -923,12 +920,6 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – Romania · **72**
-
-## COMPUTER SERVICE NET SRL (1)
-
-Haszno Score: **74**/100
-
-- [Specialist Helpdesk - IT Administrator Entry Level - Level 1](https://haszno.com/hu/allasok/kulso/622106) – București · **74**
 
 ## COMUNA CRISTIAN (1)
 
@@ -2952,24 +2943,25 @@ Haszno Score: **77**/100
 
 - [Șef Fermă – Plantație de Alun](https://haszno.com/hu/allasok/kulso/610958) – Necopoi · **77**
 
-## Microsoft (9)
+## Microsoft (8)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Technical Support Advisor](https://haszno.com/hu/allasok/kulso/612207) – București · **76**
 - [Business Program Management IC3](https://haszno.com/hu/allasok/kulso/565681) – București · **73**
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/565680) – București · **73**
 - [Technical Support Advisory IC4](https://haszno.com/hu/allasok/kulso/565677) – București · **71**
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/554447) – București · **61**
 - [Group Manager\: Services – Customer Operation Manager](https://haszno.com/hu/allasok/kulso/554444) – București · **73**
 - [Senior Labour Relations Consultant](https://haszno.com/hu/allasok/kulso/553622) – București · **73**
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/553620) – București · **73**
 - [Support Engineering Manager](https://haszno.com/hu/allasok/kulso/550151) – București · **71**
 
-## Mindrift (2)
+## Mindrift (4)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Romania · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **70**
 
@@ -3287,12 +3279,6 @@ Haszno Score: **69**/100
 
 - [Responsabil CF (Transport Feroviar)](https://haszno.com/hu/allasok/kulso/612746) – București · **69**
 
-## OTTO JOBS.EU B.V. (1)
-
-Haszno Score: **66**/100
-
-- [Frezator CNC / Operator strung CNC – Loc de muncă în străinătate, în Olanda](https://haszno.com/hu/allasok/kulso/622139) – Romania · **66**
-
 ## OZALTIN INSAAT TICARET VE SANAYI ANONIM SIRKETI ANKARA SUCURSALA BUCURESTI (1)
 
 Haszno Score: **66**/100
@@ -3588,14 +3574,10 @@ Haszno Score: **70**/100
 
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **70**
 
-## Remote Labs SRL (24)
+## Remote Labs SRL (20)
 
 Haszno Score: **81**/100
 
-- [Fractional Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622136) – București · remote · **83**
-- [Delivery Centre Manager](https://haszno.com/hu/allasok/kulso/622127) – București · **83**
-- [Business Development Manager (Western Europe)](https://haszno.com/hu/allasok/kulso/622108) – București · remote · **83**
-- [Fractional CISO](https://haszno.com/hu/allasok/kulso/622107) – București · remote · **83**
 - [LLM Application Developer](https://haszno.com/hu/allasok/kulso/622093) – București · remote · **83**
 - [Fractional Head of Sales (DACH)](https://haszno.com/hu/allasok/kulso/622038) – București · remote · **83**
 - [Python Developer](https://haszno.com/hu/allasok/kulso/557592) – București · remote · **81**
@@ -4669,10 +4651,10 @@ Haszno Score: **60**/100
 
 ## Wipro (60)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Romania · **78** · 🆕
-- [Clerical Support Assistant (Part-Time, 10 hrs/week,…](https://haszno.com/hu/allasok/kulso/555949) – Timișoara · **63**
+- [Customer Support Representative with French (Romania, full remote) (Bucharest-WS](https://haszno.com/hu/allasok/kulso/798313) – Romania · **81** · 🆕
+- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Romania · **81** · 🆕
 - [PR2PO Buyer with English/ French](https://haszno.com/hu/allasok/kulso/555948) – București · **73**
 - [PR to PO Buyer with English/Spanish/German, Hybrid](https://haszno.com/hu/allasok/kulso/555947) – București · **75**
 - [T&amp;E Helpdesk Officer with Italian, Timisoara](https://haszno.com/hu/allasok/kulso/555811) – Timișoara · **73**

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-588 open jobs · 368 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+582 open jobs · 365 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Randstad Hungary – Budapest · **82** · 🆕
 - [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Randstad Hungary – Alsónémedi · **80** · 🆕
@@ -30,7 +30,6 @@
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/794484) – Trenkwalder – Hungary · **69** · 🆕
 - [Ügyfél koordinátor](https://haszno.com/hu/allasok/kulso/792475) – Worknow Kft. – Budapest · **86** · 🆕
 - [(Dutch Speaking) Order Management Executive in Budapest(3 days/week onsite+ onsite)](https://haszno.com/hu/allasok/kulso/792468) – SRM Digital Limited – Budapest · remote · **83** · 🆕
-- [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -520,7 +519,7 @@ Haszno Score: **83**/100
 
 - [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
-- [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
+- [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **79**
 - [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **77**
 - [Senior Resource Manager / Traffic Manager](https://haszno.com/hu/allasok/kulso/602997) – Budapest, Skopje, Zagreb · **84**
 - [Senior Influencer Strategist](https://haszno.com/hu/allasok/kulso/602994) – Budapest, Skopje · **83**
@@ -693,12 +692,6 @@ Haszno Score: **90**/100
 Haszno Score: **76**/100
 
 - [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **76**
-
-## EY (1)
-
-Haszno Score: **71**/100
-
-- [Manager - Forensics &amp; Integrity Services](https://haszno.com/hu/allasok/kulso/527309) – Budapest · **71**
 
 ## Ey Ernst Young AG (1)
 
@@ -1040,19 +1033,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **84**/100
 
-- [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Budapest · **84** · 🆕
+- [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Budapest · **84**
 
 ## Jobcapital Kft. (1)
 
 Haszno Score: **71**/100
 
 - [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **71**
-
-## Johnson Controls (1)
-
-Haszno Score: **71**/100
-
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **71**
 
 ## Johnson Johnson AG (1)
 
@@ -1575,12 +1562,6 @@ Haszno Score: **78**/100
 
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/660459) – Budapest · **78**
 
-## NTU International A/S (1)
-
-Haszno Score: **71**/100
-
-- [Project Identification and Development Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558374) – Budapest · **71**
-
 ## Nyir Lift Kft. (1)
 
 Haszno Score: **70**/100
@@ -1844,13 +1825,12 @@ Haszno Score: **76**/100
 
 - [Nike - Visual Merchandiser Lead](https://haszno.com/hu/allasok/kulso/739191) – Budapest · **76**
 
-## Rheinmetall (3)
+## Rheinmetall (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **77**
 - [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/575340) – Várpalota · **75**
-- [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **73**
 
 ## Rheinmetall 4iG Digital Services (R4) (1)
 
@@ -2133,13 +2113,12 @@ Haszno Score: **73**/100
 
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **73**
 
-## Tessero (3)
+## Tessero (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Customer Data Consultant – CDP](https://haszno.com/hu/allasok/kulso/676894) – Budapest · **71**
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Budapest · **73**
-- [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **69**
 
 ## The Magnum Ice Cream Company (1)
 
@@ -2147,13 +2126,12 @@ Haszno Score: **64**/100
 
 - [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
 
-## Thermo Fisher Scientific (3)
+## Thermo Fisher Scientific (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [FSP Central Monitoring Operations Manager](https://haszno.com/hu/allasok/kulso/698102) – Budapest · **75**
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **69**
-- [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (3)
 

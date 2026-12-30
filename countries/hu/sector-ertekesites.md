@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-446 open jobs · 255 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+445 open jobs · 254 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,9 +112,9 @@ Haszno Score: **69**/100
 
 ## AstraZeneca (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Key Account Manager – Oncology – Middle and South part of Hungary](https://haszno.com/hu/allasok/kulso/379597) – Hungary · remote · **71**
+- [Key Account Manager – Oncology – Middle and South part of Hungary](https://haszno.com/hu/allasok/kulso/379597) – Hungary · remote · **68**
 
 ## Atlas Copco Group (1)
 
@@ -265,9 +265,9 @@ Haszno Score: **68**/100
 
 ## BYD EUROPE (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **78**
+- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **73**
 
 ## Canonical (2)
 
@@ -290,10 +290,10 @@ Haszno Score: **84**/100
 
 ## CEE Chamber (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **71**
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **71**
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **69**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **69**
 
 ## Cfb Consulting Zrt. (1)
 
@@ -734,9 +734,9 @@ Haszno Score: **75**/100
 
 ## Hustler Marketing (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Account Executive - E-commerce Marketing Agency](https://haszno.com/hu/allasok/kulso/283346) – Hungary · remote · **70**
+- [Account Executive - E-commerce Marketing Agency](https://haszno.com/hu/allasok/kulso/283346) – Hungary · remote · **73**
 
 ## Huzzle (2)
 
@@ -744,12 +744,6 @@ Haszno Score: **79**/100
 
 - [Remote Appointment Setter](https://haszno.com/hu/allasok/kulso/368748) – Hungary · remote · **80**
 - [Sales Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/228333) – Hungary · remote · **78**
-
-## IDBC Group (1)
-
-Haszno Score: **75**/100
-
-- [Termékmenedzser és Értékesítési Specialista](https://haszno.com/hu/allasok/kulso/558378) – Budapest · **75**
 
 ## Ihi Magyarország Zrt. (1)
 
@@ -808,13 +802,12 @@ Haszno Score: **75**/100
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **74**
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **74**
 
-## Johnson Controls (3)
+## Johnson Controls (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **77**
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **77**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **73**
 
 ## JYSK (1)
 
@@ -888,9 +881,9 @@ Haszno Score: **78**/100
 
 ## Kramp (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **70**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **68**
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
@@ -1283,10 +1276,11 @@ Haszno Score: **70**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/234149) – Budapest · **70**
 
-## Primark (4)
+## Primark (5)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
+- [Eladó](https://haszno.com/hu/allasok/kulso/797560) – Budapest · **93**
 - [Eladó](https://haszno.com/hu/allasok/kulso/779479) – Budapest · **82**
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **91**
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **85**
@@ -1719,9 +1713,9 @@ Haszno Score: **73**/100
 
 ## Wolt (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
+- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **82**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 
 ## World Express Freight Kft. (1)

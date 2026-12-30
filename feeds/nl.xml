@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T21:11:44.868Z</updated>
+  <updated>2026-12-30T23:58:54.472Z</updated>
+  <entry>
+    <title>Strategic Account Executive - Netherlands – Nerdio</title>
+    <id>https://haszno.com/hu/allasok/kulso/798472</id>
+    <link href="https://haszno.com/hu/allasok/kulso/798472"/>
+    <published>2026-12-30T19:33:00.000Z</published>
+    <updated>2026-12-30T19:33:00.000Z</updated>
+    <summary>Netherlands · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Enterprise Account Executive, Benelux – Kong Inc.</title>
     <id>https://haszno.com/hu/allasok/kulso/790072</id>
@@ -331,16 +339,16 @@
     <id>https://haszno.com/hu/allasok/kulso/647923</id>
     <link href="https://haszno.com/hu/allasok/kulso/647923"/>
     <published>2026-12-23T21:28:03.000Z</published>
-    <updated>2026-12-28T02:11:32.474Z</updated>
-    <summary>Netherlands · Haszno Score 70/100</summary>
+    <updated>2026-12-30T23:58:54.472Z</updated>
+    <summary>Netherlands · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Senior Software Engineer, Privacy – Mozilla</title>
     <id>https://haszno.com/hu/allasok/kulso/647922</id>
     <link href="https://haszno.com/hu/allasok/kulso/647922"/>
     <published>2026-12-23T21:28:03.000Z</published>
-    <updated>2026-12-28T02:11:32.474Z</updated>
-    <summary>Netherlands · Haszno Score 72/100</summary>
+    <updated>2026-12-30T23:58:54.472Z</updated>
+    <summary>Netherlands · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Partnership Manager - Payments – Alea</title>
@@ -397,13 +405,5 @@
     <published>2026-12-22T15:08:47.000Z</published>
     <updated>2026-12-30T17:58:46.857Z</updated>
     <summary>Netherlands · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Commercial Account Executive, Benelux – GitLab</title>
-    <id>https://haszno.com/hu/allasok/kulso/620930</id>
-    <link href="https://haszno.com/hu/allasok/kulso/620930"/>
-    <published>2026-12-22T08:04:27.000Z</published>
-    <updated>2026-12-30T19:11:36.031Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
   </entry>
 </feed>

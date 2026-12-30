@@ -1884,9 +1884,9 @@ Haszno Score: **70**/100
 
 ## SAP (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Associate AI Development Engineer](https://haszno.com/hu/allasok/kulso/708720) – Brno, South Moravia, Czech Republic · **76**
+- [Associate AI Development Engineer](https://haszno.com/hu/allasok/kulso/708720) – Brno, South Moravia, Czech Republic · **71**
 - [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **69**
 
 ## SAP Services s.r.o. (1)
@@ -7913,9 +7913,9 @@ Haszno Score: **63**/100
 
 ## Wellness Hotel Bozeňov (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Usměvavá-vý Servírka/číšník](https://haszno.com/hu/allasok/kulso/548982) – Dolní Bušínov, Zábřeh · **62**
+- [Usměvavá-vý Servírka/číšník](https://haszno.com/hu/allasok/kulso/548982) – Dolní Bušínov, Zábřeh · **57**
 
 ## Wenming Hou (1)
 

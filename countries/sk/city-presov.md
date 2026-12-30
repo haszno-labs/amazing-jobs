@@ -568,10 +568,10 @@ Haszno Score: **78**/100
 
 ## Prvá stavebná sporiteľňa a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prešov · **86**
-- [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **77**
+- [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **72**
 
 ## QuadraPharm s.r.o., organizačná zložka (1)
 

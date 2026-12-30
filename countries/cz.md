@@ -257,9 +257,9 @@ Haszno Score: **64**/100
 
 ## AB Majstri s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Hľadáme partnerskú firmu na odporúčanie zákaziek /zarábajte popri Vašom biznise](https://haszno.com/hu/allasok/kulso/549158) – Czechia · remote · **65**
+- [Hľadáme partnerskú firmu na odporúčanie zákaziek /zarábajte popri Vašom biznise](https://haszno.com/hu/allasok/kulso/549158) – Czechia · remote · **60**
 
 ## ABA STAKO s.r.o. (1)
 
@@ -498,10 +498,10 @@ Haszno Score: **69**/100
 - [Konstruktér, Ostrava](https://haszno.com/hu/allasok/kulso/549563) – Moravskoslezský kraj · **62**
 - [Hledáme usměvavé posily do našeho stánku v OC Kolín](https://haszno.com/hu/allasok/kulso/549367) – Okres Kolín · **60**
 - [Picker do moderního skladu \| Bonus až 18 000 Kč](https://haszno.com/hu/allasok/kulso/549366) – Okres Pardubice · **64**
-- [Obchodní zástupce \| B2B obchod ve strojírenství](https://haszno.com/hu/allasok/kulso/548979) – Moravskoslezský kraj · **67**
+- [Obchodní zástupce \| B2B obchod ve strojírenství](https://haszno.com/hu/allasok/kulso/548979) – Moravskoslezský kraj · **62**
 - [Production Supervisor/Výrobní Supervizor/ka](https://haszno.com/hu/allasok/kulso/548966) – Rudná u Prahy · **67**
 - [Pracovník kovovýroby – moderní technologie, klimatizovaná hala](https://haszno.com/hu/allasok/kulso/548964) – Tuřanka 1460, Slatina · **69**
-- [Specialista zákaznického servisu s němčinou a angličtinou](https://haszno.com/hu/allasok/kulso/548757) – Praha · **69**
+- [Specialista zákaznického servisu s němčinou a angličtinou](https://haszno.com/hu/allasok/kulso/548757) – Praha · **64**
 - [Obchodní projektový manažer](https://haszno.com/hu/allasok/kulso/548748) – Brno - město · **65**
 - [Mistr výroby/Vedoucí provozu](https://haszno.com/hu/allasok/kulso/548745) – Okres Šumperk · **65**
 - [HR Assistant english + german](https://haszno.com/hu/allasok/kulso/548739) – Hlavní město Praha · **71**
@@ -4425,9 +4425,9 @@ Haszno Score: **60**/100
 
 ## Chytrá organizace s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Obchodný konzultant a školiteľ/Obchodná konzultantka a školiteľka systému Cardis](https://haszno.com/hu/allasok/kulso/548981) – Banskobystrický kraj · **73**
+- [Obchodný konzultant a školiteľ/Obchodná konzultantka a školiteľka systému Cardis](https://haszno.com/hu/allasok/kulso/548981) – Banskobystrický kraj · **68**
 
 ## CIE PLASTY CZ. s.r.o. (2)
 
@@ -7351,9 +7351,9 @@ Haszno Score: **63**/100
 
 ## Elonga (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Kdo s námi dobude Ameriku? 🚀](https://haszno.com/hu/allasok/kulso/544376) – Praha · **66**
+- [Kdo s námi dobude Ameriku? 🚀](https://haszno.com/hu/allasok/kulso/544376) – Praha · **62**
 
 ## ELPROINVEST s.r.o. (1)
 

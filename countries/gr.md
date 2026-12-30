@@ -1,11 +1,13 @@
 # Greece – Görögország
 
-26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+28 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Mindrift – Greece · **77** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798389) – PSI CRO – Greece · **80** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Mindrift – Greece · **77** · 🆕
 
 ## 3Y Health (1)
@@ -86,10 +88,11 @@ Haszno Score: **77**/100
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77**
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
 
-## Mindrift (3)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Greece · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **70**
@@ -101,6 +104,12 @@ Haszno Score: **72**/100
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **69**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
+
+## PSI CRO (1)
+
+Haszno Score: **80**/100
+
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798389) – Greece · **80** · 🆕
 
 ## SGS (1)
 

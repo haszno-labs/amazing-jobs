@@ -148,9 +148,9 @@ Haszno Score: **71**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **74**
+- [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **69**
 
 ## Emerson s. r. o. (1)
 

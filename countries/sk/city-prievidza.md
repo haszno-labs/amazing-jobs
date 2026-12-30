@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-60 open jobs · 50 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+60 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,9 +114,9 @@ Haszno Score: **72**/100
 
 ## HRman s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **73**
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **68**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -176,9 +176,9 @@ Haszno Score: **72**/100
 
 ## Michal Kurbel - KOVOMK (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **65**
+- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **60**
 - [Hľadáme šikovného odborného predavača/predavačku - technický sortiment – Práca s priateľským tímom.](https://haszno.com/hu/allasok/kulso/582568) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **71**
 
 ## MICHELL, s.r.o. (1)
@@ -245,9 +245,9 @@ Haszno Score: **59**/100
 
 ## SASI group, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **64**
+- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **59**
 
 ## Scheuch s.r.o. (3)
 

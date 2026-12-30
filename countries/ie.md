@@ -1,8 +1,12 @@
 # Ireland – Írország
 
-47 open jobs · 34 companies · Haszno Score 73/100
+48 open jobs · 35 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Mindrift – Ireland · **77** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -121,6 +125,12 @@ Haszno Score: **73**/100
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **77**
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **71**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **71**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Ireland · **77** · 🆕
 
 ## OpenText (3)
 

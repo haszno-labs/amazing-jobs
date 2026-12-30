@@ -1,14 +1,15 @@
 # Colombia – Kolumbia
 
-107 open jobs · 53 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+110 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Improvado – Colombia · **75** · 🆕
+- [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Hustler Marketing – Colombia · **75** · 🆕
+- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Sweat Pants Agency – Colombia · **73** · 🆕
 - [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – teleperformance.com – Colombia · **75** · 🆕
-- [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
-- [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -142,7 +143,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – Colombia · **73** · 🆕
+- [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – Colombia · **73**
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **73**
 
 ## HOTELES DECAMERON COLOMBIA S. A. S. (1)
@@ -150,6 +151,18 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – Colombia · **70**
+
+## Hustler Marketing (1)
+
+Haszno Score: **75**/100
+
+- [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Colombia · **75** · 🆕
+
+## Improvado (1)
+
+Haszno Score: **75**/100
+
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Colombia · **75** · 🆕
 
 ## Indra (2)
 
@@ -162,7 +175,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Colombia · **73** · 🆕
+- [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Colombia · **73**
 
 ## Localpayment (1)
 
@@ -307,6 +320,12 @@ Haszno Score: **73**/100
 
 - [Freelance Graphic Designer (Email Specialist)](https://haszno.com/hu/allasok/kulso/783848) – Colombia · **73**
 
+## Sweat Pants Agency (1)
+
+Haszno Score: **73**/100
+
+- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Colombia · **73** · 🆕
+
 ## Sweetcarolinatravels (3)
 
 Haszno Score: **70**/100
@@ -360,9 +379,9 @@ Haszno Score: **70**/100
 
 ## TripleTen (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **68**
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **66**
 
 ## Twilio (1)
 
@@ -378,6 +397,6 @@ Haszno Score: **65**/100
 
 ## Vozy (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **65**
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **63**

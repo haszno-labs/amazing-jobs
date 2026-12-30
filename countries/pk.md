@@ -1,12 +1,13 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+29 open jobs · 19 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Remington Pharma – Lahore, Punjab, Pakistan · **73** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Huzzle – Pakistan · **80** · 🆕
 - [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – HR Ways – Pakistan · **75** · 🆕
 
 ## AceCPAs (1)
@@ -17,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Any Where Talent (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **65**
+- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **63**
 
 ## AutoLeap (1)
 
@@ -62,6 +63,12 @@ Haszno Score: **73**/100
 - [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – Pakistan · **75** · 🆕
 - [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75**
 - [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **68**
+
+## Huzzle (1)
+
+Haszno Score: **80**/100
+
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Pakistan · **80** · 🆕
 
 ## JWC Distribution Inc. (1)
 

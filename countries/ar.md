@@ -1,11 +1,15 @@
 # Argentina – Argentína
 
-64 open jobs · 46 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+68 open jobs · 49 companies · Haszno Score 71/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Improvado – Argentina · **75** · 🆕
+- [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
+- [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **73** · 🆕
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
@@ -38,6 +42,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
+
+## Bolder Apps (1)
+
+Haszno Score: **70**/100
+
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Argentina · **70** · 🆕
 
 ## Cashea (1)
 
@@ -109,9 +119,9 @@ Haszno Score: **66**/100
 
 ## Enterprise Management Solutions, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **73**
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **71**
 
 ## Grow UP HR (1)
 
@@ -148,10 +158,11 @@ Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
-## Improvado (1)
+## Improvado (2)
 
 Haszno Score: **75**/100
 
+- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75** · 🆕
 
 ## Mindrift (3)
@@ -260,6 +271,12 @@ Haszno Score: **88**/100
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88**
 
+## TalentCross (1)
+
+Haszno Score: **70**/100
+
+- [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – Argentina · **70** · 🆕
+
 ## Teleperformance (1)
 
 Haszno Score: **65**/100
@@ -277,6 +294,12 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **65**
+
+## VEO Branding Company (1)
+
+Haszno Score: **70**/100
+
+- [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – Argentina · **70** · 🆕
 
 ## Veolia (1)
 

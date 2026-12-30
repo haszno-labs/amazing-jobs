@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,165 open jobs · 419 companies · Haszno Score 60/100 · 🆕 18 new in 24 h
+1,166 open jobs · 419 companies · Haszno Score 60/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Mindrift – Bulgaria · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Mindrift – Bulgaria · **77** · 🆕
 - [Ads Quality Rater - Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/790064) – Welo Global – Bulgaria · remote · **63** · 🆕
 - [Supervisor - Sofia - Sports Direct](https://haszno.com/hu/allasok/kulso/794495) – SportsDirect.com Bulgaria EOOD – София · **62** · 🆕
@@ -287,10 +288,11 @@ Haszno Score: **68**/100
 
 - [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **68**
 
-## Mindrift (4)
+## Mindrift (5)
 
 Haszno Score: **75**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Bulgaria · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**

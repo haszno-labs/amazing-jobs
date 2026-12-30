@@ -252,9 +252,9 @@ Haszno Score: **76**/100
 
 ## IVAR SK, spol. s r.o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **56**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **51**
 
 ## JobWave s. r. o. (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **73**/100
 
 ## JOHNNY SERVIS s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **75**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **70**
 - [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **79**
 
 ## KLIMAK SERVICE, s.r.o. (2)

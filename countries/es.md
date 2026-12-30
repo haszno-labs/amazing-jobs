@@ -1,11 +1,15 @@
 # Spain – Spanyolország
 
-240 open jobs · 110 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+244 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Grupo Planeta – Spain · **70** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Plain Concepts – Spain · **70** · 🆕
+- [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – SCI Serviclients – Spain · **75** · 🆕
+- [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Marmon Holdings – Spain · **75** · 🆕
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
 - [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Twilio – Spain · remote · **82** · 🆕
@@ -320,6 +324,12 @@ Haszno Score: **65**/100
 
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **65**
 
+## Grupo Planeta (1)
+
+Haszno Score: **70**/100
+
+- [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Spain · **70** · 🆕
+
 ## Hopper (1)
 
 Haszno Score: **71**/100
@@ -346,9 +356,9 @@ Haszno Score: **68**/100
 
 ## Initium Software (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **68**
+- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **66**
 
 ## Intertek (1)
 
@@ -416,9 +426,15 @@ Haszno Score: **65**/100
 
 ## Manbau (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **65**
+- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **63**
+
+## Marmon Holdings (1)
+
+Haszno Score: **75**/100
+
+- [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Spain · **75** · 🆕
 
 ## Mindrift (5)
 
@@ -485,6 +501,12 @@ Haszno Score: **76**/100
 Haszno Score: **81**/100
 
 - [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **81**
+
+## Plain Concepts (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Spain · **70** · 🆕
 
 ## Precision Medicine Group (2)
 
@@ -568,11 +590,12 @@ Haszno Score: **68**/100
 
 - [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **68**
 
-## SCI Serviclients (1)
+## SCI Serviclients (2)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **63**
+- [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – Spain · **75** · 🆕
+- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **68**
 
 ## SDG Group (1)
 
@@ -713,13 +736,13 @@ Haszno Score: **75**/100
 
 ## Tusclasesparticulares (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77**
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77**
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
-- [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**
-- [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **72**
+- [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **70**
+- [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **70**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **70**
 

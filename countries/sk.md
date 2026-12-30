@@ -1,20 +1,20 @@
 # Slovakia – Szlovákia
 
-10,875 open jobs · 3,715 companies · Haszno Score 73/100 · 🆕 117 new in 24 h
+10,869 open jobs · 3,716 companies · Haszno Score 73/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,260)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,253)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,605 | 31 |
+| [Bratislava](sk/city-bratislava.md) | 2,604 | 31 |
 | [Košice](sk/city-kosice.md) | 553 | 9 |
 | [Nitra](sk/city-nitra.md) | 375 | 2 |
-| [Trnava](sk/city-trnava.md) | 285 | 3 |
+| [Trnava](sk/city-trnava.md) | 284 | 3 |
 | [Žilina](sk/city-zilina.md) | 274 | 4 |
 | [Prešov](sk/city-presov.md) | 199 | 4 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 193 |  |
@@ -32,7 +32,7 @@
 | [Levice](sk/city-levice.md) | 97 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 95 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 92 | 1 |
-| [Senec](sk/city-senec.md) | 91 | 1 |
+| [Senec](sk/city-senec.md) | 90 | 1 |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 81 | 1 |
 | [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 80 |  |
 | [Martin](sk/city-martin.md) | 79 | 2 |
@@ -52,8 +52,8 @@
 | [Ružomberok](sk/city-ruzomberok.md) | 47 | 1 |
 | [Hlohovec](sk/city-hlohovec.md) | 44 |  |
 | [Komárno](sk/city-komarno.md) | 43 |  |
-| [Senica](sk/city-senica.md) | 43 |  |
 | [Valaliky](sk/city-valaliky.md) | 43 |  |
+| [Senica](sk/city-senica.md) | 42 |  |
 | [Michalovce](sk/city-michalovce.md) | 41 |  |
 | [Vráble](sk/city-vrable.md) | 41 |  |
 | [Dolný Kubín](sk/city-dolny-kubin.md) | 40 |  |
@@ -88,10 +88,10 @@
 | [Voderady](sk/city-voderady.md) | 23 |  |
 | [Vrbové](sk/city-vrbove.md) | 23 | 1 |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 | 1 |
-| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 22 | 1 |
 | [Námestovo](sk/city-namestovo.md) | 22 |  |
 | [Púchov](sk/city-puchov.md) | 21 |  |
 | [Gbeľany](sk/city-gbelany.md) | 20 | 1 |
+| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 20 | 1 |
 | [Kežmarok](sk/city-kezmarok.md) | 20 | 1 |
 | [Nová Dubnica](sk/city-nova-dubnica.md) | 20 |  |
 | [Stará Ľubovňa](sk/city-stara-lubovna.md) | 20 |  |
@@ -105,18 +105,18 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 16 |  |
 | [Zavar](sk/city-zavar.md) | 16 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,719 | 14 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 368 | 8 |
+| [Other places – Többi település](sk/city-other.md) | 1,717 | 14 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 370 | 10 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 390 | 4 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,823 | 51 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,112 | 11 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,820 | 51 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,109 | 11 |
 | [Marketing](sk/sector-marketing.md) | 891 | 11 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 738 | 2 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 736 | 2 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 575 | 9 |
 | [IT](sk/sector-it.md) | 544 | 6 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 512 | 8 |
@@ -128,15 +128,17 @@
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 116 | 1 |
 | [AI – MI](sk/sector-ai.md) | 61 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 38 | 2 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 40 | 4 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 32 | 1 |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (119)
 
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – RWS Group – Slovakia · **70** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798392) – Mindrift – Slovakia · **72** · 🆕
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **80** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Mindrift – Slovakia · remote · **78** · 🆕
@@ -175,6 +177,4 @@
 - [Robotics Engineer \| Robotický inžinier \| Full remote (home office)](https://haszno.com/hu/allasok/kulso/792639) – High Tech Engineering Center SK s. r. o. – Slovakia · remote · **71** · 🆕
 - [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – NEW YORKER Slovakia, s.r.o. – Prievidza · **84** · 🆕
 - [Pracovník monitorovacieho centra m/ž](https://haszno.com/hu/allasok/kulso/792637) – SECAR spol. s r.o. – Bratislava · **71** · 🆕
-- [Čašník/čka - Barman/ka – Hotel SKI JASNÁ](https://haszno.com/hu/allasok/kulso/792636) – Tatry mountain resorts, a.s. – Demänovská Dolina · **84** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/792635) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
-- … 77 more, marked 🆕 in [the company list](sk/companies.md)
+- … 79 more, marked 🆕 in [the company list](sk/companies.md)

@@ -1,11 +1,13 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-38 open jobs · 24 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+40 open jobs · 25 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – RWS Group – Slovakia · **70** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798392) – Mindrift – Slovakia · **72** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Mindrift – Slovakia · remote · **78** · 🆕
 
@@ -80,10 +82,11 @@ Haszno Score: **69**/100
 
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Vajanského 57, Senec · **69**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798392) – Slovakia · **72** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Slovakia · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **78**
@@ -113,6 +116,12 @@ Haszno Score: **74**/100
 Haszno Score: **79**/100
 
 - [Legacy Code Migration Expert – AI Training (COBOL / Java / .NET, 100 % Remote)](https://haszno.com/hu/allasok/kulso/587764) – Slovakia · remote · **79**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **70** · 🆕
 
 ## Slovenská poľnohospodárska univerzita (1)
 
