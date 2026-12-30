@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-543 open jobs · 261 companies · Haszno Score 74/100
+547 open jobs · 264 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -643,9 +643,9 @@ Haszno Score: **71**/100
 
 ## GIUPA group s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **60**/100
 
-- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **55**
+- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **60**
 
 ## GlobalLogic (1)
 
@@ -1018,9 +1018,9 @@ Haszno Score: **70**/100
 
 ## LONGLEGS s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **72**
+- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **74**
 
 ## LPP Slovakia, s.r.o. (4)
 
@@ -1098,6 +1098,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Hľadáme skúseného zvárača - zámočníka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/567201) – Košice · **77**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **84**/100
+
+- [Vodiči nákladných áut (skupina C), pridajte sa k nám a zarábajte výhodnejšie! (p263)](https://haszno.com/hu/allasok/kulso/785105) – Košice · **84**
 
 ## McDonald's (1)
 
@@ -1252,10 +1258,17 @@ Haszno Score: **73**/100
 - [Technical writer &amp; Pre-sales Engineer (networking)](https://haszno.com/hu/allasok/kulso/567090) – CASSOVAR, Košice · **71**
 - [Network Analyst](https://haszno.com/hu/allasok/kulso/552241) – CASSOVAR, Košice · **74**
 
-## O2 Slovakia, s.r.o. (2)
+## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **82**/100
 
+- [Asistent/ka predaja - NEW Yorker - Košice OC Galéria - Čiastočný úväzok (30h)](https://haszno.com/hu/allasok/kulso/784977) – Košice · **82**
+
+## O2 Slovakia, s.r.o. (3)
+
+Haszno Score: **70**/100
+
+- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/785098) – Košice · **74**
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/633594) – Košice · **72**
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574581) – Košice · **64**
 
@@ -1539,6 +1552,12 @@ Haszno Score: **70**/100
 - [Praktická sestra - asistent /muž, žena/ zariadenie pre seniorov, možnosť práce i v Hospici](https://haszno.com/hu/allasok/kulso/579251) – Garbiarska, Košice · **69**
 - [Sestra v zariadení pre seniorov, možnosť práce i v Hospici /Muž-žena](https://haszno.com/hu/allasok/kulso/579250) – Košice · **71**
 - [Opatrovateľ/Opatrovateľka](https://haszno.com/hu/allasok/kulso/579249) – Košice · **71**
+
+## Stredná zdravotnícka škola, Moyzesova 17, Košice (1)
+
+Haszno Score: **69**/100
+
+- [Personalista / personalistka](https://haszno.com/hu/allasok/kulso/784824) – Stredná zdravotnícka škola, Moyzesova, Košice · **69**
 
 ## STUDENT AGENCY k.s. (1)
 

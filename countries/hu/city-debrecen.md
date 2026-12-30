@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-117 open jobs · 75 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+118 open jobs · 76 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,10 +76,10 @@ Haszno Score: **78**/100
 
 ## CATL Debrecen (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **78**
-- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **78**
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **73**
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
 
@@ -154,9 +154,9 @@ Haszno Score: **78**/100
 
 ## DP World (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **80**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **75**
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
 - [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
 
@@ -324,9 +324,9 @@ Haszno Score: **69**/100
 
 ## McCone Properties (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **72**
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
 
 ## Medicare Zrt. (3)
 
@@ -414,6 +414,12 @@ Haszno Score: **73**/100
 
 - [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **73**
 - [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **73**
+
+## Raiffeisen Bank Polska S.A. (1)
+
+Haszno Score: **90**/100
+
+- [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **90**
 
 ## Reformatus Szeretetszolgalat (1)
 

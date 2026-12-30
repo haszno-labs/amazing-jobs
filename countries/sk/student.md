@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-382 open jobs · 231 companies · Haszno Score 72/100
+386 open jobs · 233 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,6 +375,12 @@ Haszno Score: **79**/100
 
 - [Recepčný/á a sprievodca v galérii šliapacích autíčok PEDAL PLANET (vhodné aj pre študentov ako brigáda)](https://haszno.com/hu/allasok/kulso/585169) – Vysoké Tatry-Nová Polianka · **79**
 
+## Depaul Slovensko, n.o. (1)
+
+Haszno Score: **76**/100
+
+- [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **76**
+
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (3)
 
 Haszno Score: **75**/100
@@ -445,10 +451,12 @@ Haszno Score: **79**/100
 
 - [Pomocný Pekár/Pekárka Pan Pan](https://haszno.com/hu/allasok/kulso/554923) – Bory Mall, Lamač · **79**
 
-## EKOPLAST RA s.r.o. (2)
+## EKOPLAST RA s.r.o. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
+- [Brigádnik anketár 18+](https://haszno.com/hu/allasok/kulso/785102) – Prešov · **80**
+- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/785101) – Bratislava · **82**
 - [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **68**
 - [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595316) – Nitra · **68**
 
@@ -927,6 +935,12 @@ Haszno Score: **65**/100
 
 - [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **65**
 
+## MOZOLANI TRAININGS , s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Brigádnik / Brigádnička - recepcia fitness centra s predajňou a kaviarňou](https://haszno.com/hu/allasok/kulso/784819) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **76**
+
 ## Muehlbauer Technologies s.r.o. (3)
 
 Haszno Score: **81**/100
@@ -1256,9 +1270,9 @@ Haszno Score: **62**/100
 
 ## SLOVNORMAL, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brigáda pre študentov (muž, žena) VŠ - predaj/obsluha v obchode, Žilina](https://haszno.com/hu/allasok/kulso/592117) – Europalace, Vlčince, Žilina · **73**
+- [Brigáda pre študentov (muž, žena) VŠ - predaj/obsluha v obchode, Žilina](https://haszno.com/hu/allasok/kulso/592117) – Europalace, Vlčince, Žilina · **75**
 
 ## Smartility s.r.o. (1)
 

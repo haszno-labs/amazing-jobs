@@ -1,10 +1,43 @@
 # Czechia – Csehország
 
-7,804 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
+7,808 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Propagační podnik Hradec Králové s.r.o. (9)
+
+Haszno Score: **73**/100
+
+- [FAKTURANT / FAKTURANTKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563496) – Hradec Králové · **68**
+- [Vedoucí seřizovač/ technik- pracovní pozice vhodná i pro OZP](https://haszno.com/hu/allasok/kulso/563465) – Hradec Králové · **71**
+- [PRACOVNÍK / PRACOVNICE MANIPULACE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563457) – Hradec Králové · **68**
+- [MISTR/ MISTROVÁ DÍLNY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562622) – Hradec Králové · **77**
+- [SEŘIZOVAČ / SEŘIZOVAČKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562609) – Hradec Králové · **72**
+- [OBSLUHA BLISTROVACÍHO STROJE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562602) – Hradec Králové · **75**
+- [ASISTENT/ ASISTENTKA VEDENÍ FIRMY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562595) – Hradec Králové · **75**
+- [VÝSTUPNÍ KONTROLA / KOMPLETACE - vyhrazeno pro OZP](https://haszno.com/hu/allasok/kulso/562588) – Hradec Králové · **75**
+- [PRACOVNÍK/CE ZÁSOBOVÁNÍ - ŘIDIČ/KA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562578) – Hradec Králové · **72**
+
+## PRORESTA, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Automechanik - karosář M/Ž](https://haszno.com/hu/allasok/kulso/562338) – Příbram · **64**
+
+## PROROK SPORT, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/558601) – Dolní Bečva · **73**
+
+## ProSmile Clinic, s. r. o. (2)
+
+Haszno Score: **75**/100
+
+- [Dentální hygienistka](https://haszno.com/hu/allasok/kulso/615241) – Praha · **78**
+- [zubní instrumentář](https://haszno.com/hu/allasok/kulso/561143) – Praha · **72**
 
 ## PROSTOR-design, s.r.o. (1)
 

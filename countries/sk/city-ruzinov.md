@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-99 open jobs · 81 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+101 open jobs · 82 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,6 +196,12 @@ Haszno Score: **64**/100
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – Ružinov · **64** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – Ružinov · **64**
 
+## INTERSPORT SK s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Pridajte sa k nášmu dynamickému tímu predajcov v INTERSPORT Foltan Nivy Centrum Bratislava - Vaša kariéra začína tu!](https://haszno.com/hu/allasok/kulso/785104) – Nivy, Mlynské nivy, Ružinov · **76**
+
 ## JGW s.r.o. - kozmetický salón (1)
 
 Haszno Score: **77**/100
@@ -245,10 +251,11 @@ Haszno Score: **81**/100
 
 - [Vodič/Vodička špeciálnych mechanizmov (Údržba letiska)](https://haszno.com/hu/allasok/kulso/588360) – Letisko / Airport, Letisko Bratislava M. R. Štefánika, Ružinov · **81**
 
-## Letové prevádzkové služby Slovenskej republiky, štátny podnik (1)
+## Letové prevádzkové služby Slovenskej republiky, štátny podnik (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Analytik/Analytička](https://haszno.com/hu/allasok/kulso/785044) – Ivanská cesta, Ružinov · **76**
 - [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **71**
 
 ## LMT Group s.r.o. (1)

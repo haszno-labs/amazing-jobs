@@ -1,8 +1,14 @@
 # Humenné · Slovakia – Szlovákia
 
-24 open jobs · 18 companies · Haszno Score 75/100
+25 open jobs · 19 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 1.day s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Staň sa manažérkou/manažérom predajne 1.day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/784972) – Humenné · **86**
 
 ## ANDRITZ Slovakia s.r.o. (5)
 

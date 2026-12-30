@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-110 open jobs · 39 companies · Haszno Score 75/100
+111 open jobs · 40 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **74**/100
 Haszno Score: **62**/100
 
 - [Technik/čka - kávových automatov pre región Nové mesto nad Váhom a okolie](https://haszno.com/hu/allasok/kulso/587846) – Nové Mesto nad Váhom · **62**
+
+## DEMIFOOD spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Skladník/skladníčka - práca s potravinami](https://haszno.com/hu/allasok/kulso/784825) – Nové Mesto nad Váhom · **69**
 
 ## ELIMER, a.s. (1)
 

@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+455 open jobs · 261 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Korona Zrt. – Székesfehérvár · **78** · 🆕
@@ -1336,10 +1337,11 @@ Haszno Score: **77**/100
 
 - [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **77**
 
-## Prodiák Iskolaszövetkezet (1)
+## Prodiák Iskolaszövetkezet (2)
 
 Haszno Score: **90**/100
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Pécs · **90**
 
 ## Profession Hu Kft. (1)

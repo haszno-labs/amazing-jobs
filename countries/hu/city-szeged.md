@@ -135,9 +135,9 @@ Haszno Score: **84**/100
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **83**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **78**
 
 ## Melon Hr Technology Kft. (1)
 

@@ -1,11 +1,12 @@
 # India
 
-357 open jobs · 231 companies · Haszno Score 72/100 · 🆕 45 new in 24 h
+358 open jobs · 231 companies · Haszno Score 72/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
 
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/784768) – BairesDev – Bhopal, Madhya Pradesh, India · remote · **80** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – Sun King – India · **73** · 🆕
 - [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – Sun King – India · **73** · 🆕
 - [(IND) Software Engineer II](https://haszno.com/hu/allasok/kulso/784232) – Walmart - Internal – India · **77** · 🆕
@@ -45,8 +46,7 @@
 - [Backend Developer Fresher](https://haszno.com/hu/allasok/kulso/777935) – Rezifi – India · **75** · 🆕
 - [Full Stack Node.js Developer](https://haszno.com/hu/allasok/kulso/777936) – Rezifi – India · **75** · 🆕
 - [React.js Developer](https://haszno.com/hu/allasok/kulso/777937) – Rezifi – India · **75** · 🆕
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/777938) – Rezifi – India · **75** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -160,10 +160,11 @@ Haszno Score: **65**/100
 
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **65**
 
-## BairesDev (1)
+## BairesDev (2)
 
 Haszno Score: **80**/100
 
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/784768) – Bhopal, Madhya Pradesh, India · remote · **80** · 🆕
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80**
 
 ## Bayard Vacations (1)

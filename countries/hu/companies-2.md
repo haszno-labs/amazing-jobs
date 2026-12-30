@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## MVM (7)
+
+Haszno Score: **79**/100
+
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82** · 🆕
+- [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – Budapest · **84**
+- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **84**
+- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
+- [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
+- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
+
 ## Mvm Demasz Aramhalozati Kft. (2)
 
 Haszno Score: **76**/100
@@ -1339,10 +1351,11 @@ Haszno Score: **75**/100
 
 - [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Csomor · **75**
 
-## Prodiák Iskolaszövetkezet (13)
+## Prodiák Iskolaszövetkezet (14)
 
 Haszno Score: **80**/100
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90** · 🆕
 - [Hosszú távú hostess diákmunka](https://haszno.com/hu/allasok/kulso/771795) – Pécs · **90**
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Hungary · **70**
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
@@ -1580,14 +1593,16 @@ Haszno Score: **78**/100
 
 - [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **78**
 
-## Raiffeisen Bank Polska S.A. (4)
+## Raiffeisen Bank Polska S.A. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
-- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **81**
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **77**
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **70**
+- [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **90**
+- [NAGYVÁLLALATI ÜGYFÉLREFERENS](https://haszno.com/hu/allasok/kulso/785180) – Budapest · **90**
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **90**
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **83**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **79**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **72**
 
 ## Raiffeisen Bank Zrt. (21)
 
@@ -3386,9 +3401,9 @@ Haszno Score: **65**/100
 
 ## Telekom HU (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **69**
+- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **64**
 
 ## Telemedi (1)
 
@@ -4850,11 +4865,11 @@ Haszno Score: **75**/100
 
 ## x1F (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **80**
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **80**
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **76**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **71**
 - [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **75**
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)

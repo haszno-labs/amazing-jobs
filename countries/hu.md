@@ -1,18 +1,18 @@
 # Hungary – Magyarország
 
-4,700 open jobs · 1,887 companies · Haszno Score 76/100 · 🆕 113 new in 24 h
+4,705 open jobs · 1,888 companies · Haszno Score 76/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,424)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,422)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,718 | 25 |
-| [Debrecen](hu/city-debrecen.md) | 117 | 5 |
+| [Budapest](hu/city-budapest.md) | 1,720 | 25 |
+| [Debrecen](hu/city-debrecen.md) | 118 | 5 |
 | [Miskolc](hu/city-miskolc.md) | 80 | 1 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 8 |
 | [Győr](hu/city-gyor.md) | 72 | 3 |
@@ -25,15 +25,15 @@
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 38 | 2 |
 | [Szolnok](hu/city-szolnok.md) | 32 | 2 |
 | [Hatvan](hu/city-hatvan.md) | 31 |  |
-| [Szombathely](hu/city-szombathely.md) | 29 | 3 |
+| [Szombathely](hu/city-szombathely.md) | 30 | 4 |
 | [Vecsés](hu/city-vecses.md) | 28 |  |
 | [Salgótarján](hu/city-salgotarjan.md) | 24 | 1 |
 | [Törökbálint](hu/city-torokbalint.md) | 24 | 1 |
 | [Békéscsaba](hu/city-bekescsaba.md) | 23 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 23 | 2 |
 | [Üllő](hu/city-ullo.md) | 23 |  |
+| [Vác](hu/city-vac.md) | 21 | 1 |
 | [Maklár](hu/city-maklar.md) | 20 |  |
-| [Vác](hu/city-vac.md) | 20 | 1 |
 | [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
 | [Eger](hu/city-eger.md) | 18 | 2 |
 | [Kaposvár](hu/city-kaposvar.md) | 18 |  |
@@ -53,17 +53,17 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 614 | 2 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 617 | 3 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 613 | 12 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 454 | 7 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 401 | 6 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 455 | 8 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 402 | 6 |
 | [IT](hu/sector-it.md) | 396 | 9 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 18 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 340 | 2 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 375 | 18 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 341 | 2 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 18 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 13 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 7 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 203 | 11 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 204 | 11 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 189 | 2 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 182 | 1 |
 | [Marketing](hu/sector-marketing.md) | 173 | 1 |
@@ -76,8 +76,9 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
 - [Adatrögzítő asszisztens (Távmunka)](https://haszno.com/hu/allasok/kulso/783421) – AMCS Group – Hungary · **65** · 🆕
@@ -117,5 +118,4 @@
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/781562) – Korona Zrt. – Székesfehérvár · **78** · 🆕
 - [Értékesítő - Rész/Teljes munkaidő (Dunakeszi)](https://haszno.com/hu/allasok/kulso/781660) – Media Markt Magyarország Kft. – Dunakeszi · **78** · 🆕
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/781588) – Fixdistribution S R – O · **70** · 🆕
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/781614) – Dometic Zrt. – Jászberény · **78** · 🆕
-- … 73 more, marked 🆕 in [the company list](hu/companies.md)
+- … 74 more, marked 🆕 in [the company list](hu/companies.md)

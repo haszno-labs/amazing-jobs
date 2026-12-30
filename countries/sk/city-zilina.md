@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-269 open jobs · 160 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+271 open jobs · 161 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -237,6 +237,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Do tímu Elektrovod Slovakia hľadáme referenta/-tku TES (Technická správa a údržba budov a strojov)](https://haszno.com/hu/allasok/kulso/565795) – Elektrovod Slovakia, s.r.o., Bytčická 4, Žilina · **76**
+
+## ellma s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Kuchár / Kuchárka vo Ville Nečas. Nevaríme len jedlo. Tvoríme zážitky.](https://haszno.com/hu/allasok/kulso/785046) – Villa Nečas, Pri celulózke, Žilina · **79**
 
 ## EMPIRIA Maráček s. r. o. (1)
 
@@ -589,10 +595,11 @@ Haszno Score: **65**/100
 - [Marketingový špecialista/Marketingová špecialistka – koordinácia tímu](https://haszno.com/hu/allasok/kulso/587850) – Motorr Žilina Mercedes-Benz, Rosinská cesta, Žilina · **65**
 - [Pradajca/Predajkyňa náhradných dielov – skladová operatíva](https://haszno.com/hu/allasok/kulso/585819) – Motorr Žilina, s. r. o., Rosinská cesta, Žilina · **69**
 
-## MOZOLANI TRAININGS , s. r. o. (2)
+## MOZOLANI TRAININGS , s. r. o. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
+- [Brigádnik / Brigádnička - recepcia fitness centra s predajňou a kaviarňou](https://haszno.com/hu/allasok/kulso/784819) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **76**
 - [Grafik/čka / content creator - social media](https://haszno.com/hu/allasok/kulso/595001) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **64**
 - [Upratovanie vo fitness centre Mozolani ZOC MAX](https://haszno.com/hu/allasok/kulso/565546) – Žilina · **67**
 
@@ -858,9 +865,9 @@ Haszno Score: **78**/100
 
 ## SLOVNORMAL, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brigáda pre študentov (muž, žena) VŠ - predaj/obsluha v obchode, Žilina](https://haszno.com/hu/allasok/kulso/592117) – Europalace, Vlčince, Žilina · **73**
+- [Brigáda pre študentov (muž, žena) VŠ - predaj/obsluha v obchode, Žilina](https://haszno.com/hu/allasok/kulso/592117) – Europalace, Vlčince, Žilina · **75**
 
 ## SOAR sk, a.s. (1)
 

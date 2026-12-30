@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-149 open jobs · 91 companies · Haszno Score 72/100
+151 open jobs · 93 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **75**/100
 
 - [Pracovná ponuka pre medicínskeho reprezentanta (m/ž) v Bratislavskom kraji – AGEL Lab, Bratislava](https://haszno.com/hu/allasok/kulso/592648) – Bratislavský kraj · **75**
+
+## AKCENTA CZ a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný partner pre firemných klientov – Bratislava (B2B)](https://haszno.com/hu/allasok/kulso/785057) – Bratislavský kraj · **77**
 
 ## aKomfort Solutions s. r. o. (1)
 
@@ -77,6 +83,12 @@ Haszno Score: **76**/100
 
 - [Obchodný zástupca - senior m/ž](https://haszno.com/hu/allasok/kulso/590351) – Bratislavský kraj · **75**
 - [Vodič nákladnej dopravy](https://haszno.com/hu/allasok/kulso/579104) – Bratislavský kraj · **77**
+
+## beeline Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Merchandiser bižuterie (ž/m) Bratislava 20h](https://haszno.com/hu/allasok/kulso/785089) – Bratislavský kraj · **71**
 
 ## BizMachine s.r.o. (1)
 
@@ -180,9 +192,9 @@ Haszno Score: **68**/100
 
 ## Förch Slovensko s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/588481) – Bratislavský kraj · **75**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/588481) – Bratislavský kraj · **77**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (2)
 

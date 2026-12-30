@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-293 open jobs · 131 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+295 open jobs · 132 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – INDEX NOSLUŠ s.r.o. – Horná Streda · **82** · 🆕
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – PwC Slovakia – Bratislava · **84** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
@@ -365,10 +366,11 @@ Haszno Score: **73**/100
 
 - [Stážista/ka - podpora pre účtovníctvo a controlling](https://haszno.com/hu/allasok/kulso/576303) – Nám. Dr. A. Schweitzera, Stará Turá · **73**
 
-## INDEX NOSLUŠ s.r.o. (1)
+## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82** · 🆕
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
 ## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
@@ -431,6 +433,12 @@ Haszno Score: **74**/100
 - [Accountant (m/f)](https://haszno.com/hu/allasok/kulso/582247) – Bratislava · **75**
 - [Junior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/557285) – Bratislava · **75**
 - [Senior Accountant (m/f)](https://haszno.com/hu/allasok/kulso/557282) – Bratislava · **73**
+
+## Lenovo (Slovakia) s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Technology Internal Auditor](https://haszno.com/hu/allasok/kulso/784963) – Bratislava · **86**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 

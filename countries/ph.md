@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-191 open jobs · 111 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+191 open jobs · 111 companies · Haszno Score 71/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Legal Administrative Assistant](https://haszno.com/hu/allasok/kulso/784218) – Peoplegig – Philippines · **70** · 🆕
 - [Property Services Coordinator](https://haszno.com/hu/allasok/kulso/784234) – Evernest – Philippines · **75** · 🆕
@@ -22,7 +22,6 @@
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/783032) – WRS Health – Philippines · **75** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Fresh Prints – Philippines · **77** · 🆕
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
-- [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **73** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -133,7 +132,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/782909) – Philippines · **73** · 🆕
-- [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Philippines · **73** · 🆕
+- [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Philippines · **73**
 
 ## ClickUp (1)
 
@@ -268,13 +267,13 @@ Haszno Score: **72**/100
 
 ## Fresh Prints (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Philippines · **77** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80**
 - [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **75**
 - [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **73**
-- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80**
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **75**
 
 ## Full Scale (1)
 
@@ -531,12 +530,12 @@ Haszno Score: **65**/100
 
 ## RFA (4)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **75**
-- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **75**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **75**
-- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **75**
+- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **70**
+- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **70**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **70**
+- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **70**
 
 ## Rundoo (1)
 
@@ -730,11 +729,11 @@ Haszno Score: **70**/100
 
 ## Who Gives A Crap (3)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **76**
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **71**
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **63**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **71**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **66**
 
 ## WilsonHCG EMEA Ltd (2)
 

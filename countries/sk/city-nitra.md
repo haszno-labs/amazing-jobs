@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-373 open jobs · 191 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+375 open jobs · 192 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1335,3 +1335,10 @@ Haszno Score: **84**/100
 
 - [Supervízor tímu akvizičného predaja (telesales linka) (m/ž)](https://haszno.com/hu/allasok/kulso/587076) – Nitra · **82**
 - [Predajca energetických služieb (m/ž)](https://haszno.com/hu/allasok/kulso/587073) – Nitra · **86**
+
+## ZUB NR s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [Zdravotná sestra - zubný/á asistent/ka – Zúbkové víly Nitra](https://haszno.com/hu/allasok/kulso/784980) – Nitra · **74**
+- [Zubný lekár / Zubná lekárka pre špičkovú kliniku v Nitre](https://haszno.com/hu/allasok/kulso/784974) – Nitra · **74**

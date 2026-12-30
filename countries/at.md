@@ -1,18 +1,23 @@
 # Austria – Ausztria
 
-376 open jobs · 53 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+380 open jobs · 53 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
+- [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Voestalpine – Austria · **76** · 🆕
+- [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – A1 Telekom Austria – Austria · **76** · 🆕
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – TQG – Austria · **73** · 🆕
+- [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – SPAR Österreich – Austria · **78** · 🆕
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
 
-## A1 Telekom Austria (11)
+## A1 Telekom Austria (12)
 
 Haszno Score: **75**/100
 
+- [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – Austria · **76** · 🆕
 - [Presales Solution Designer für ICT-Lösungen (w/m/d)](https://haszno.com/hu/allasok/kulso/717448) – Austria · **76**
 - [Lehre im A1 Shop Wels max.center –…](https://haszno.com/hu/allasok/kulso/617550) – Austria · **69**
 - [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – Austria · **76**
@@ -401,10 +406,11 @@ Haszno Score: **67**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **67**
 
-## SPAR Österreich (136)
+## SPAR Österreich (137)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – Austria · **78** · 🆕
 - [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – Austria · **78**
 - [Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/764554) – Austria · **78**
@@ -599,10 +605,12 @@ Haszno Score: **70**/100
 - [Elektrikári \| Rakúsko \| od 2 600 € do 3 200 € mesačne, v čistom \| rakúska pracovná zmluva I zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549582) – Rakúsko · **70**
 - [Skladník \| Výrobný pracovník \| Rakúsko, viacero lokalít \| od 2 600€ v čistom mesačne \| rakúska pracovná zmluva \| ubytovanie zadarmo](https://haszno.com/hu/allasok/kulso/549569) – Rakúsko · **70**
 
-## Voestalpine (21)
+## Voestalpine (23)
 
 Haszno Score: **73**/100
 
+- [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Austria · **76** · 🆕
+- [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Austria · **78** · 🆕
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Austria · **78**
 - [Jira und Confluence Cloud Expert\:in](https://haszno.com/hu/allasok/kulso/622058) – Austria · **73**
 - [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/622056) – Austria · **71**
@@ -646,6 +654,6 @@ Haszno Score: **65**/100
 
 ## Zscaler (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **75**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **70**

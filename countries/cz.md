@@ -1,14 +1,18 @@
 # Czechia – Csehország
 
-7,804 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
+7,808 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/784200) – Ergomed – Czechia · **80** · 🆕
+- [ZKUŠENÝ HR GENERALIST (m/ž) \| BUDOUCÍ HR BUSINESS PARTNER](https://haszno.com/hu/allasok/kulso/784336) – HOFMANN WIZARD s.r.o. – Ostrava, Okres Ostrava · **86** · 🆕
+- [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/784335) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
+- [️CNC operátor/ka - 2 směny, náborový příspěvek](https://haszno.com/hu/allasok/kulso/784334) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **86** · 🆕
+- [Operátor/ka strojů](https://haszno.com/hu/allasok/kulso/784333) – HOFMANN WIZARD s.r.o. – Brno · **84** · 🆕
 - [AI &amp; IT Automation Specialist](https://haszno.com/hu/allasok/kulso/781785) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Growth and Marketing Lead](https://haszno.com/hu/allasok/kulso/781786) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
@@ -7782,9 +7786,9 @@ Haszno Score: **55**/100
 
 ## EverAI (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **83**
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **78**
 
 ## EVEREST GULMI s.r.o. (1)
 
@@ -10088,10 +10092,14 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (240)
+## HOFMANN WIZARD s.r.o. (244)
 
 Haszno Score: **79**/100
 
+- [ZKUŠENÝ HR GENERALIST (m/ž) \| BUDOUCÍ HR BUSINESS PARTNER](https://haszno.com/hu/allasok/kulso/784336) – Ostrava, Okres Ostrava · **86** · 🆕
+- [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/784335) – Brno · **86** · 🆕
+- [️CNC operátor/ka - 2 směny, náborový příspěvek](https://haszno.com/hu/allasok/kulso/784334) – Velké Meziříčí · **86** · 🆕
+- [Operátor/ka strojů](https://haszno.com/hu/allasok/kulso/784333) – Brno · **84** · 🆕
 - [Operátor/ka výroby Kopřivnice](https://haszno.com/hu/allasok/kulso/771886) – Kopřivnice · **84**
 - [️Obsluha CNC - frézař/ka️- až 55 000 Kč](https://haszno.com/hu/allasok/kulso/771885) – Znojmo, Okres Znojmo · **86**
 - [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – Velké Meziříčí · **86**
@@ -10632,33 +10640,3 @@ Haszno Score: **64**/100
 Haszno Score: **64**/100
 
 - [ČÍŠNÍK/SERVÍRKA](https://haszno.com/hu/allasok/kulso/559750) – Mikulov · **64**
-
-## HOTELIS s.r.o. (6)
-
-Haszno Score: **77**/100
-
-- [Kuchař/ka v hotelu](https://haszno.com/hu/allasok/kulso/564683) – Karlovy Vary · **68**
-- [Lázeňská/sanitář v hotelu (m/ž)](https://haszno.com/hu/allasok/kulso/561993) – Mariánské Lázně · **77**
-- [Skladník/ce - referent/ka skladového hospodářství](https://haszno.com/hu/allasok/kulso/561992) – Mariánské Lázně · **79**
-- [Obsluha bazénu/plavčík v hotelu (m/ž)](https://haszno.com/hu/allasok/kulso/561845) – Mariánské Lázně · **79**
-- [F&amp;B Supervizor](https://haszno.com/hu/allasok/kulso/561073) – Mariánské Lázně · **79**
-- [Pokojská](https://haszno.com/hu/allasok/kulso/560195) – Mariánské Lázně · **79**
-
-## Hotello s.r.o. (2)
-
-Haszno Score: **70**/100
-
-- [Pokojská / pokojský](https://haszno.com/hu/allasok/kulso/559213) – Praha · **70**
-- [Vedoucí hotelového úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/559212) – Praha · **70**
-
-## Howden ČKD Compressors s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Konstruktér/ka](https://haszno.com/hu/allasok/kulso/563915) – Nehvizdy · **60**
-
-## HÖDLMAYR Logistics Czech Republic a.s. (1)
-
-Haszno Score: **64**/100
-
-- [Řidič (m/ž)](https://haszno.com/hu/allasok/kulso/561401) – Jeneč · **64**

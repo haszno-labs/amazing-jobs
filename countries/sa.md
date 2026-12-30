@@ -36,9 +36,9 @@ Haszno Score: **70**/100
 
 ## Jobgether (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/688934) – Saudi Arabia · remote · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/688934) – Saudi Arabia · remote · **71**
 
 ## WebEngage (3)
 

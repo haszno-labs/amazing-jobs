@@ -1111,9 +1111,9 @@ Haszno Score: **65**/100
 
 ## OpenAI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Support Engineer - Toronto](https://haszno.com/hu/allasok/kulso/520872) – Canada · remote · **69**
+- [AI Support Engineer - Toronto](https://haszno.com/hu/allasok/kulso/520872) – Canada · remote · **64**
 
 ## OpenLoop (1)
 
@@ -1488,13 +1488,13 @@ Haszno Score: **70**/100
 
 ## Vantage (5)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **84**
 - [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **82**
-- [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **77**
-- [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **73**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **77**
+- [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **72**
+- [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **68**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **72**
 
 ## Varicent (1)
 

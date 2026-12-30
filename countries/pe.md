@@ -1,10 +1,10 @@
 # Peru
 
-82 open jobs · 22 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+82 open jobs · 22 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – MDY – Peru · **75** · 🆕
 - [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Partner Service SAC – Peru · **83** · 🆕
@@ -18,7 +18,6 @@
 - [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – GEA Internacional – Peru · **65** · 🆕
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – GEA Internacional – Peru · **75** · 🆕
 - [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – GEA Internacional – Peru · **75** · 🆕
-- [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Partner Service SAC – Peru · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -159,7 +158,7 @@ Haszno Score: **80**/100
 
 - [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Peru · **83** · 🆕
 - [100 º/º Remoto Trabaja desde casa Home office Con o Sin Experiencia /Asesor de C](https://haszno.com/hu/allasok/kulso/771663) – Peru · **83**
-- [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Peru · **83** · 🆕
+- [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Peru · **83**
 - [¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones](https://haszno.com/hu/allasok/kulso/757786) – Peru · **83**
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Peru · **83**
 - [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Peru · **73**

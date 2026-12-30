@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-58 open jobs · 48 companies · Haszno Score 73/100
+59 open jobs · 49 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -246,6 +246,12 @@ Haszno Score: **79**/100
 - [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **74**
 - [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **80**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
+
+## Slovenské Tradičné s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Predavač/predavačka v mäsiarni s domácimi výrobkami](https://haszno.com/hu/allasok/kulso/785140) – Ľuda Ondrejova 17, Prievidza · **73**
 
 ## Strojárne Prievidza s.r.o. (1)
 

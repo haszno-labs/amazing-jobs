@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-128 open jobs · 88 companies · Haszno Score 75/100
+130 open jobs · 89 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,6 +106,12 @@ Haszno Score: **69**/100
 
 - [Hľadáme manažéra/manažérku pre riadenie siete firemných reštaurácií v Košiciach a okolí – Skvelá príležitosť pre skúsených lídrov!](https://haszno.com/hu/allasok/kulso/592009) – Košický kraj · **69**
 
+## DigitalFox s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca - booqme.app](https://haszno.com/hu/allasok/kulso/785091) – Prešovský kraj, Košický kraj · **69**
+
 ## DOXXbet, s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -172,11 +178,12 @@ Haszno Score: **66**/100
 
 - [Vodič Taxislužby](https://haszno.com/hu/allasok/kulso/575382) – Bratislavský kraj, Trnavský kraj, Košický kraj · **66**
 
-## Förch Slovensko s.r.o. (1)
+## Förch Slovensko s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **75**
+- [Obchodný manažér/manažérka pre silnú nemeckú značku FÖRCH - Košice a okolie](https://haszno.com/hu/allasok/kulso/784970) – Košický kraj · **86**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **77**
 
 ## Fresenius Kabi s.r.o., organizačná zložka (1)
 

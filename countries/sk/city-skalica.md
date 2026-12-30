@@ -1,6 +1,6 @@
 # Skalica · Slovakia – Szlovákia
 
-31 open jobs · 14 companies · Haszno Score 77/100
+32 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,11 @@ Haszno Score: **69**/100
 
 - [Čašníčka - kaviareň ZMYSLY - Námestie Skalica](https://haszno.com/hu/allasok/kulso/747992) – Námestie slobody 14, Skalica · **69**
 
-## AGEL SK a.s. (15)
+## AGEL SK a.s. (16)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Praktická sestra - asistent na Oddelenie centrálnej sterilizácie m/ž](https://haszno.com/hu/allasok/kulso/785040) – Skalica · **86**
 - [Otorinolaryngológ M/Ž](https://haszno.com/hu/allasok/kulso/595127) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **77**
 - [Lekár / Lekárka so špec. Fyziatria, balneológia a liečebná rehabilitácia M/Ž](https://haszno.com/hu/allasok/kulso/595126) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **77**
 - [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **77**

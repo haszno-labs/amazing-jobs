@@ -25,9 +25,9 @@ Haszno Score: **76**/100
 
 ## DOMATOS s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – Kysucké Nové Mesto · **79**
+- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – Kysucké Nové Mesto · **82**
 
 ## Ellye s.r.o. (1)
 

@@ -1867,9 +1867,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **70**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **72**
 
 ## Randstad Hungary (2)
 

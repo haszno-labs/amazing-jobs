@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-877 open jobs · 511 companies · Haszno Score 73/100
+885 open jobs · 515 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,10 +53,11 @@ Haszno Score: **78**/100
 
 - [Právnik / Právnička – Sporová agenda (pohľadávky)](https://haszno.com/hu/allasok/kulso/566118) – SKY PARK Offices I Alto Real Estate, Bottova, Bratislava · **78**
 
-## AGEL SK a.s. (47)
+## AGEL SK a.s. (48)
 
 Haszno Score: **80**/100
 
+- [Špecialista pre prípravu a realizáciu stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/784985) – Slovakia · **78**
 - [Rádiológ/rádiologička (m/ž) Nemocnica AGEL Zvolen, a. s. (absolvent-v špec. príprave-špecialista)](https://haszno.com/hu/allasok/kulso/707629) – Kuzmányho nábrežie, Zvolen · **86**
 - [Sestra (m/ž) na Internú kliniku - ranné zmeny náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/609246) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **72**
 - [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **72**
@@ -233,6 +234,12 @@ Haszno Score: **58**/100
 
 - [Hľadáme skúseného vodiča LKV pre stabilnú prácu v overenej firme](https://haszno.com/hu/allasok/kulso/595271) – Zvolen · **58**
 
+## BANCO CASINO SLOVAKIA a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Obsluha výherných prístrojov a baru](https://haszno.com/hu/allasok/kulso/784817) – Šamorín · **82**
+
 ## Banskobystrický samosprávny kraj (1)
 
 Haszno Score: **67**/100
@@ -274,6 +281,12 @@ Haszno Score: **58**/100
 Haszno Score: **70**/100
 
 - [E-mail Marketing Specialist](https://haszno.com/hu/allasok/kulso/594820) – Žilina · **70**
+
+## beeline Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Merchandiser bižuterie (ž/m) Bratislava 20h](https://haszno.com/hu/allasok/kulso/785089) – Bratislavský kraj · **71**
 
 ## BEGARD - Real Estate HR (2)
 
@@ -606,6 +619,12 @@ Haszno Score: **76**/100
 
 - [Pracujte z domu a buďte súčasťou komunity, kde je rodina na prvom mieste! Vhodné aj pre maminky na rodičáku. Možná práca v LM alebo v BA aj online](https://haszno.com/hu/allasok/kulso/574750) – Slovakia · remote · **76**
 
+## DEMIFOOD spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Skladník/skladníčka - práca s potravinami](https://haszno.com/hu/allasok/kulso/784825) – Nové Mesto nad Váhom · **69**
+
 ## DENTONET s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -747,10 +766,11 @@ Haszno Score: **82**/100
 
 - [Operátor/ka výroby v Trstenej - Stabilná práca s atraktívnou mzdou 1 250 – 1 500 € Pridajte sa k ELKOND HHK!](https://haszno.com/hu/allasok/kulso/609036) – Trstená · **82**
 
-## ELMAR - SK, s.r.o. (1)
+## ELMAR - SK, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/784967) – Námestovo · **82**
 - [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **73**
 
 ## ELSPOL - SK, s. r. o. (2)
@@ -903,9 +923,9 @@ Haszno Score: **71**/100
 
 ## Finančné riaditeľstvo SR (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Právnik/právnička - oddelenie právnej podpory a súdnej agendy II, odbor právnej agendy, sekcia právna a analytických činností](https://haszno.com/hu/allasok/kulso/772037) – Bratislava · **74**
+- [Právnik/právnička - oddelenie právnej podpory a súdnej agendy II, odbor právnej agendy, sekcia právna a analytických činností](https://haszno.com/hu/allasok/kulso/772037) – Bratislava · **76**
 
 ## Fischer TireTech Slovakia, s. r. o. (1)
 
@@ -1622,9 +1642,9 @@ Haszno Score: **65**/100
 
 ## LONGLEGS s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Nová pracovná príležitosť od januára 2027 – Operátor potravinárskej výroby](https://haszno.com/hu/allasok/kulso/633659) – Prešov · **72**
+- [Nová pracovná príležitosť od januára 2027 – Operátor potravinárskej výroby](https://haszno.com/hu/allasok/kulso/633659) – Prešov · **74**
 
 ## Loomis SK, a.s. (1)
 
@@ -2805,10 +2825,11 @@ Haszno Score: **68**/100
 
 - [Účtovník/Účtovníčka v príspevkovej organizácii](https://haszno.com/hu/allasok/kulso/585639) – Brnianska 3, Zlatovce, Trenčín · **68**
 
-## ŠPRINT plus, s.r.o. (1)
+## ŠPRINT plus, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Pridajte sa k nášmu tímu v ŠPRINT plus, s.r.o. – stabilná práca v herni](https://haszno.com/hu/allasok/kulso/785137) – Veľké Kapušany · **82**
 - [Hľadáme ťa !Obsluha baru a výherných prístrojov – krupier/ka – čašník/čka v Košiciach](https://haszno.com/hu/allasok/kulso/564282) – Košice · **79**
 
 ## STAJAN Slovakia, s.r.o. (6)
@@ -2967,6 +2988,12 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [Pracovník /čka príjmu tovaru pre Tesco Pezinok](https://haszno.com/hu/allasok/kulso/585670) – Pezinok · **69**
+
+## TFM Slovakia, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme skúseného CNC frézara na stabilnú prácu v modernom tíme](https://haszno.com/hu/allasok/kulso/785087) – Sučany · **79**
 
 ## The Holsters Company, s.r.o. (1)
 
@@ -3283,10 +3310,11 @@ Haszno Score: **79**/100
 - [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **79**
 - [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **79**
 
-## WELL IN s.r.o. (1)
+## WELL IN s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [Hľadáme kozmetika/kozmetičku na prístrojové ošetrenia v Považskej Bystrici – klientky zabezpečíme.](https://haszno.com/hu/allasok/kulso/784820) – Pionierska 982/10, Považská Bystrica · **84**
 - [Hľadáme kozmetičku/ka na prístrojové ošetrenia – klientky zabezpečíme!](https://haszno.com/hu/allasok/kulso/576462) – NUTRIADAPT - Banská Bystrica, K2 CENTRUM, Námestie Slobody, Banská Bystrica · **81**
 
 ## Welo Global (2)

@@ -1,16 +1,17 @@
 # Belgium
 
-256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+257 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – iTutorOnline – Belgium · **77** · 🆕
 - [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – iTutorOnline – Belgium · **77** · 🆕
+- [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Syensqo – Belgia · **80** · 🆕
 - [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – ARHS – Belgium · **70** · 🆕
 
 ## AB InBev (13)
@@ -383,10 +384,11 @@ Haszno Score: **77**/100
 
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **77**
 
-## Syensqo (6)
+## Syensqo (7)
 
 Haszno Score: **76**/100
 
+- [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Belgia · **80** · 🆕
 - [Change Management Commercial Excellence - Business Analyst…](https://haszno.com/hu/allasok/kulso/618090) – Belgia · **73**
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Belgia · **76**
 - [Maintenance](https://haszno.com/hu/allasok/kulso/610971) – Belgia · **78**

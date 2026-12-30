@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-52 open jobs · 32 companies · Haszno Score 73/100
+53 open jobs · 32 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,10 +79,11 @@ Haszno Score: **82**/100
 
 - [Hľadáme skúseného zvárača do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/633557) – Spišská Nová Ves · **82**
 
-## MERKURY SHOP s.r.o. (2)
+## MERKURY SHOP s.r.o. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Pokladník/Pokladníčka - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/785095) – Spišská Nová Ves · **86**
 - [Predajca/Predajkyňa - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772501) – Spišská Nová Ves · **84**
 - [Upratovanie predajne na 20 hod. týždenne - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772500) – Spišská Nová Ves · **82**
 
@@ -163,9 +164,9 @@ Haszno Score: **73**/100
 
 ## SLOVNORMAL, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **77**
+- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **79**
 
 ## Spišská katolícka charita (2)
 

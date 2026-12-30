@@ -1,6 +1,6 @@
 # Vác · Hungary – Magyarország
 
-20 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+21 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,10 +8,11 @@
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
 
-## Action Gérontologique (2)
+## Action Gérontologique (3)
 
-Haszno Score: **58**/100
+Haszno Score: **62**/100
 
+- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
 

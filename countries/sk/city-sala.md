@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-32 open jobs · 21 companies · Haszno Score 72/100
+33 open jobs · 21 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,10 +117,11 @@ Haszno Score: **77**/100
 
 - [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **77**
 
-## Textile House for EURO TRADE, s.r.o. (1)
+## Textile House for EURO TRADE, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Predavač/ka v predajni second hand textilu - Šaľa](https://haszno.com/hu/allasok/kulso/785099) – Vlčanská 6A, Šaľa · **86**
 - [Brigádnik/čka (Predavač/ka) Textile House/second hand textil - Šaľa](https://haszno.com/hu/allasok/kulso/633598) – Vlčanská 6, Šaľa · **80**
 
 ## Varexpres s.r.o. (1)

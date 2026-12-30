@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T05:11:34.813Z</updated>
+  <updated>2026-12-30T07:11:28.406Z</updated>
   <entry>
     <title>Online bijlesleerkracht chemie – iTutorOnline</title>
     <id>https://haszno.com/hu/allasok/kulso/784100</id>
@@ -45,6 +45,14 @@
     <published>2026-12-30T03:02:44.000Z</published>
     <updated>2026-12-30T03:02:44.000Z</updated>
     <summary>Belgium · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>AUA - Maintenance technician – Syensqo</title>
+    <id>https://haszno.com/hu/allasok/kulso/784954</id>
+    <link href="https://haszno.com/hu/allasok/kulso/784954"/>
+    <published>2026-12-30T02:55:30.000Z</published>
+    <updated>2026-12-30T02:55:30.000Z</updated>
+    <summary>Belgia · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Senior SAP IT Security Governance &amp; Architecture Expert – ARHS</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T02:15:33.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Belgia · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Product Manager Grid Connection Methodology – Elia Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/683082</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683082"/>
-    <published>2026-12-25T01:06:54.000Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>Belgia · Haszno Score 78/100</summary>
   </entry>
 </feed>

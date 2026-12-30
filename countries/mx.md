@@ -38,11 +38,11 @@ Haszno Score: **74**/100
 
 ## AlertMedia (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **73**
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **73**
-- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **69**
+- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **64**
 
 ## ALTEN (3)
 
@@ -105,9 +105,9 @@ Haszno Score: **76**/100
 
 ## Brafton (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **71**
+- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **66**
 
 ## Brazino777 (1)
 
@@ -184,9 +184,9 @@ Haszno Score: **63**/100
 
 ## Dandy (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **82**
+- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **77**
 - [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **71**
 
 ## DIDI Global (1)
@@ -648,10 +648,10 @@ Haszno Score: **68**/100
 
 ## Welo Global (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80**
-- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
+- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **78**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **74**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **73**
 

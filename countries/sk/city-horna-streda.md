@@ -1,8 +1,12 @@
 # Horná Streda · Slovakia – Szlovákia
 
-24 open jobs · 6 companies · Haszno Score 74/100
+27 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – INDEX NOSLUŠ s.r.o. – Horná Streda · **82** · 🆕
 
 ## EDYMAX Job Management a.s. (1)
 
@@ -10,10 +14,11 @@ Haszno Score: **79**/100
 
 - [Špecialista/tka automatizovanej výrobnej linky s vyhláškou 21](https://haszno.com/hu/allasok/kulso/566124) – Horná Streda · **79**
 
-## INDEX NOSLUŠ s.r.o. (1)
+## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82** · 🆕
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
 ## Porsche Werkzeugbau s. r. o. (18)
@@ -39,11 +44,18 @@ Haszno Score: **73**/100
 - [Špecialista/ka plánovania automatizovaných liniek](https://haszno.com/hu/allasok/kulso/566122) – Horná Streda · **73**
 - [Skupinový vedúci/ Konštruktér automatizovaných výrobných liniek](https://haszno.com/hu/allasok/kulso/557627) – Horná Streda · **73**
 
-## SAFIRS, s.r.o. (1)
+## SAFIRS, s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **77**/100
 
+- [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/784964) – Horná Streda · **84**
 - [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/594696) – Horná Streda · **70**
+
+## SAVYZA, s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Projekt pre SZČO technik údržby 19€ - 19,50€ na hodinu](https://haszno.com/hu/allasok/kulso/784814) – Horná Streda · **76**
 
 ## Segula Slovensko s.r.o. (1)
 

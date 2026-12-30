@@ -55,9 +55,9 @@ Haszno Score: **76**/100
 
 ## Förch Slovensko s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Lučenec, Rimavská Sobota, Poltár, Detva](https://haszno.com/hu/allasok/kulso/588418) – Banskobystrický kraj · **75**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Lučenec, Rimavská Sobota, Poltár, Detva](https://haszno.com/hu/allasok/kulso/588418) – Banskobystrický kraj · **77**
 
 ## GOLEM TECH,s.r.o. (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **79**/100
 
 ## ITALMARKET SLOVAKIA, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Vodič skupiny C pre Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/772485) – Banskobystrický kraj · **79**
+- [Vodič skupiny C pre Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/772485) – Banskobystrický kraj · **82**
 
 ## JEDEN RODIČ, n.o. (1)
 

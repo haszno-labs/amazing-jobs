@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-115 open jobs · 43 companies · Haszno Score 74/100
+124 open jobs · 44 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,10 +55,14 @@ Haszno Score: **76**/100
 
 - [CNC operátor / operátorka](https://haszno.com/hu/allasok/kulso/582358) – Šebešťanová, Považská Bystrica · **76**
 
-## DRB Dongil Rubber Belt Slovakia, s.r.o. (6)
+## DRB Dongil Rubber Belt Slovakia, s.r.o. (10)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Špecialista údržby / Špecialistka údržby - office](https://haszno.com/hu/allasok/kulso/785136) – Robotnícka, Považská Bystrica · **86**
+- [Špecialista vývoja / Špecialistka vývoja](https://haszno.com/hu/allasok/kulso/785135) – Robotnícka, Považská Bystrica · **86**
+- [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/785134) – Robotnícka, Považská Bystrica · **86**
+- [Výrobný inžinier / Výrobná inžinierka](https://haszno.com/hu/allasok/kulso/785133) – Robotnícka, Považská Bystrica · **86**
 - [Inžinier údržby / Inžinierka údržby](https://haszno.com/hu/allasok/kulso/590344) – Robotnícka, Považská Bystrica · **77**
 - [Operátor / ka vytlačovacej linky - Extrúder](https://haszno.com/hu/allasok/kulso/582275) – Považská Bystrica · **79**
 - [IT špecialista / IT špecialistka](https://haszno.com/hu/allasok/kulso/579035) – Robotnícka, Považská Bystrica · **81**
@@ -235,10 +239,14 @@ Haszno Score: **74**/100
 
 - [Zvárač/ka v strojárskej výrobe v Považskej Bystrici.](https://haszno.com/hu/allasok/kulso/553751) – Považská Bystrica · **74**
 
-## RAVEN a. s. (28)
+## RAVEN a. s. (32)
 
 Haszno Score: **72**/100
 
+- [Referent administratívnych činností (m/ž)](https://haszno.com/hu/allasok/kulso/785035) – Šoltésovej 420/2, Považská Bystrica · **78**
+- [Elektromechanik strojov s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/785034) – Robotnícka 1, Považská Bystrica · **78**
+- [Strojný zámočník - údržbár s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/785033) – Robotnícka 1, Považská Bystrica · **78**
+- [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/784987) – Robotnícka 1, Považská Bystrica · **76**
 - [Manažér pre opravy strojných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/651044) – Šoltésovej 420/2, Považská Bystrica · **74**
 - [Vodič s hydraulickou rukou (skupina C+E) s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/639175) – Považská Bystrica · **76**
 - [Koordinátor administratívnych činností (m/ž)](https://haszno.com/hu/allasok/kulso/590414) – Šoltésovej 420/2, Považská Bystrica · **69**
@@ -333,3 +341,9 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Osobný poradca/poradkyňa klienta Považská Bystrica](https://haszno.com/hu/allasok/kulso/579412) – Považská Bystrica · **75**
+
+## WELL IN s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme kozmetika/kozmetičku na prístrojové ošetrenia v Považskej Bystrici – klientky zabezpečíme.](https://haszno.com/hu/allasok/kulso/784820) – Pionierska 982/10, Považská Bystrica · **84**

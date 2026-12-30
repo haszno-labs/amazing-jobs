@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-203 open jobs · 121 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+204 open jobs · 121 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,10 +36,11 @@ Haszno Score: **72**/100
 
 - [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **72** · 🆕
 
-## Action Gérontologique (2)
+## Action Gérontologique (3)
 
-Haszno Score: **58**/100
+Haszno Score: **62**/100
 
+- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
 
@@ -268,9 +269,9 @@ Haszno Score: **68**/100
 
 ## DITEP Marx Dormoy (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – Dömös · **67**
+- [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – Dömös · **62**
 
 ## Dl Kft. (1)
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-401 open jobs · 246 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+402 open jobs · 246 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -457,9 +457,9 @@ Haszno Score: **69**/100
 
 ## Eurofins (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Financial Business Analyst with Power BI / Data Analysis experience](https://haszno.com/hu/allasok/kulso/214200) – Hungary · remote · **77**
+- [Financial Business Analyst with Power BI / Data Analysis experience](https://haszno.com/hu/allasok/kulso/214200) – Hungary · remote · **73**
 
 ## Eurogreen Tiszafa Kft. (1)
 
@@ -904,9 +904,9 @@ Haszno Score: **78**/100
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **83**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **78**
 
 ## Marshmallow (1)
 
@@ -1223,11 +1223,12 @@ Haszno Score: **80**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/735379) – Budapest · **80**
 
-## Raiffeisen Bank Polska S.A. (1)
+## Raiffeisen Bank Polska S.A. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
+- [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **90**
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **90**
 
 ## Raiffeisen Bank Zrt. (9)
 

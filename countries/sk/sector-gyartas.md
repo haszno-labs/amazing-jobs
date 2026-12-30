@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-474 open jobs · 275 companies · Haszno Score 74/100
+476 open jobs · 275 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -840,11 +840,12 @@ Haszno Score: **80**/100
 - [Operátor/ka - čalúnenie sedacích súprav (Krupina)](https://haszno.com/hu/allasok/kulso/578917) – Priemyselná 2002/6, Krupina · **81**
 - [Operátor/ka - montáž drevených konštrukcií (Krupina)](https://haszno.com/hu/allasok/kulso/578906) – Priemyselná 2002/6, Krupina · **79**
 
-## LONGLEGS s. r. o. (1)
+## LONGLEGS s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **72**
+- [Operátor výroby – výroba kartónových obalov (nástup január 2027)](https://haszno.com/hu/allasok/kulso/785045) – Prešov · **76**
+- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **74**
 
 ## Ľubomír Kočiš - výroba nábytku (1)
 
@@ -1362,10 +1363,11 @@ Haszno Score: **79**/100
 
 - [Pekár/Pomocný Pekár v kváskovej pekárni OKOLO](https://haszno.com/hu/allasok/kulso/582387) – Mlynské nivy 10, Bratislava · **79**
 
-## RAVEN a. s. (2)
+## RAVEN a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/784987) – Robotnícka 1, Považská Bystrica · **76**
 - [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590410) – Robotnícka 1, Považská Bystrica · **67**
 - [Operátor pre automatizované deliace centrum s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/575261) – Robotnícka 1, Považská Bystrica · **73**
 
@@ -1494,11 +1496,11 @@ Haszno Score: **69**/100
 
 ## SLOVNORMAL, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Pomocný pekár/pekárka Široké](https://haszno.com/hu/allasok/kulso/591602) – Široké · **73**
-- [Šéfpekár/šéfpekárka Pekárovej ženy – kvalita, receptúry, novinky](https://haszno.com/hu/allasok/kulso/585288) – Družstevná 170, Granč - Petrovce · **79**
-- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **77**
+- [Pomocný pekár/pekárka Široké](https://haszno.com/hu/allasok/kulso/591602) – Široké · **75**
+- [Šéfpekár/šéfpekárka Pekárovej ženy – kvalita, receptúry, novinky](https://haszno.com/hu/allasok/kulso/585288) – Družstevná 170, Granč - Petrovce · **81**
+- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **79**
 
 ## SlovTan Contract Tannery spol. s r.o. (1)
 

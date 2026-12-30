@@ -1,12 +1,14 @@
 # Country not given – Ország nincs megadva
 
-1,719 open jobs · 716 companies · Haszno Score 73/100 · 🆕 117 new in 24 h
+1,721 open jobs · 716 companies · Haszno Score 73/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
 
+- [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/784767) – Berkadia – Ambler, PA · **76** · 🆕
 - [CRM Platform Lead](https://haszno.com/hu/allasok/kulso/784076) – Hire Hangar – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **77** · 🆕
+- [Senior Business Technology Consultant Supply Chain](https://haszno.com/hu/allasok/kulso/784953) – Ahold Delhaize · **68** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/784087) – Hire Hangar – Egypt, Ethiopia, Mexico, South Africa · **77** · 🆕
 - [Marketing Strategist](https://haszno.com/hu/allasok/kulso/784088) – Hire Hangar – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Egypt, Guatemala, Honduras, Mexico, Paraguay, Peru, Philippines, South Africa, Uruguay · **77** · 🆕
 - [AI and Automation Specialist (12 Month Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/784120) – Digital Science – Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United Kingdom, United States, United States Minor Outlying Islands · **70** · 🆕
@@ -44,9 +46,7 @@
 - [SDR Middle East (Remote)](https://haszno.com/hu/allasok/kulso/783755) – Salescode.ai – Egypt, Saudi Arabia · **73** · 🆕
 - [Senior Project Manager – Field Operations](https://haszno.com/hu/allasok/kulso/783771) – AZURREO – Lebanon · **75** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Orion – Omaha, NE · **76** · 🆕
-- [\#22 Forward Deployed Airflow Specialist](https://haszno.com/hu/allasok/kulso/783793) – Mutt Data – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
-- [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
-- … 77 more, marked 🆕 in the company list (all parts)
+- … 74 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -149,10 +149,11 @@ Haszno Score: **63**/100
 
 - [Senior Product Marketing Manager - Treasury M/F](https://haszno.com/hu/allasok/kulso/529676) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **63**
 
-## Ahold Delhaize (20)
+## Ahold Delhaize (21)
 
-Haszno Score: **64**/100
+Haszno Score: **65**/100
 
+- [Senior Business Technology Consultant Supply Chain](https://haszno.com/hu/allasok/kulso/784953) · **68** · 🆕
 - [Stage Retail Marketing](https://haszno.com/hu/allasok/kulso/683090) · **68**
 - [Director Corporate Strategy](https://haszno.com/hu/allasok/kulso/670647) · **68**
 - [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66**
@@ -238,7 +239,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Customer Service Representative (LATAM, Remote)](https://haszno.com/hu/allasok/kulso/771610) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
+- [Customer Service Representative (LATAM, Remote)](https://haszno.com/hu/allasok/kulso/771610) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70**
 
 ## Alpaca (20)
 
@@ -633,11 +634,12 @@ Haszno Score: **72**/100
 
 - [Technischer Kundenberater / Technischer Support (m/w/d)](https://haszno.com/hu/allasok/kulso/592911) – Zusmarshausen · **72**
 
-## Berkadia (1)
+## Berkadia (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/778941) – Midvale, UT · **73** · 🆕
+- [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/784767) – Ambler, PA · **76** · 🆕
+- [Senior Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/778941) – Midvale, UT · **76** · 🆕
 
 ## Berry Virtual \| MedVirtual \| AI Virtual (1)
 
@@ -3615,8 +3617,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [🇩🇪 IT-Systemadministrator (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771383) – Worms · **78** · 🆕
-- [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771382) – Worms · **78** · 🆕
+- [🇩🇪 IT-Systemadministrator (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771383) – Worms · **78**
+- [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771382) – Worms · **78**
 
 ## PraxisEins (3)
 
@@ -3941,7 +3943,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/771598) – Austria, Germany, Switzerland · **73** · 🆕
+- [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/771598) – Austria, Germany, Switzerland · **73**
 
 ## Right Hook Digital (1)
 
@@ -5234,7 +5236,7 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Bilingual Medical Receptionist - Multispecialty Practice](https://haszno.com/hu/allasok/kulso/771625) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
-- [Bilingual Medical Biller](https://haszno.com/hu/allasok/kulso/771597) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
+- [Bilingual Medical Biller](https://haszno.com/hu/allasok/kulso/771597) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 
 ## Wintermeyer Ventures (7)
 

@@ -1,13 +1,30 @@
 # Luxembourg – Luxemburg
 
-167 open jobs · 16 companies · Haszno Score 74/100
+175 open jobs · 16 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Amazon (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [HRBP and HR Projects LPL](https://haszno.com/hu/allasok/kulso/784946) – ArcelorMittal – Luxemburg · **78** · 🆕
+- [Employé call center (M/F/D)](https://haszno.com/hu/allasok/kulso/784955) – Hôpitaux Robert Schuman – Luxemburg · **72** · 🆕
+- [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/784956) – Amazon – Luxemburg · **76** · 🆕
+- [Sr. Product Manager, Last Mile Rescue Experience, Delivery…](https://haszno.com/hu/allasok/kulso/784957) – Amazon – Luxemburg · **76** · 🆕
+- [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/784958) – Amazon – Luxemburg · **78** · 🆕
+- [Supply Planning Manager, Amazon Robotics, Tech Supply Chain…](https://haszno.com/hu/allasok/kulso/784959) – Amazon – Luxemburg · **78** · 🆕
+- [Sr. Program Manager, Environmental, Health &amp; Safety](https://haszno.com/hu/allasok/kulso/784960) – Amazon – Luxemburg · **76** · 🆕
+- [Sr. Compliance Assurance Mgr, Governance and External…](https://haszno.com/hu/allasok/kulso/784961) – Amazon – Luxemburg · **80** · 🆕
+
+## Amazon (28)
 
 Haszno Score: **75**/100
 
+- [Sr. Compliance Assurance Mgr, Governance and External…](https://haszno.com/hu/allasok/kulso/784961) – Luxemburg · **80** · 🆕
+- [Sr. Program Manager, Environmental, Health &amp; Safety](https://haszno.com/hu/allasok/kulso/784960) – Luxemburg · **76** · 🆕
+- [Supply Planning Manager, Amazon Robotics, Tech Supply Chain…](https://haszno.com/hu/allasok/kulso/784959) – Luxemburg · **78** · 🆕
+- [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/784958) – Luxemburg · **78** · 🆕
+- [Sr. Product Manager, Last Mile Rescue Experience, Delivery…](https://haszno.com/hu/allasok/kulso/784957) – Luxemburg · **76** · 🆕
+- [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/784956) – Luxemburg · **76** · 🆕
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **75**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
 - [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **76**
@@ -31,14 +48,15 @@ Haszno Score: **75**/100
 - [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **76**
 - [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **76**
 
-## ArcelorMittal (4)
+## ArcelorMittal (5)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
-- [Process Safety Management Lead (413014)](https://haszno.com/hu/allasok/kulso/723828) – Luxemburg · **74**
-- [Finance intern](https://haszno.com/hu/allasok/kulso/620197) – Luxemburg · **71**
-- [Business Analyst (391728)](https://haszno.com/hu/allasok/kulso/617958) – Luxemburg · **71**
-- [Electricien Industriel Maintenance (H/F)](https://haszno.com/hu/allasok/kulso/617957) – Luxemburg · **67**
+- [HRBP and HR Projects LPL](https://haszno.com/hu/allasok/kulso/784946) – Luxemburg · **78** · 🆕
+- [Process Safety Management Lead (413014)](https://haszno.com/hu/allasok/kulso/723828) – Luxemburg · **78**
+- [Finance intern](https://haszno.com/hu/allasok/kulso/620197) – Luxemburg · **75**
+- [Business Analyst (391728)](https://haszno.com/hu/allasok/kulso/617958) – Luxemburg · **75**
+- [Electricien Industriel Maintenance (H/F)](https://haszno.com/hu/allasok/kulso/617957) – Luxemburg · **71**
 
 ## Artec Europe SARL (2)
 
@@ -140,10 +158,11 @@ Haszno Score: **74**/100
 - [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**
 - [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **73**
 
-## Hôpitaux Robert Schuman (2)
+## Hôpitaux Robert Schuman (3)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Employé call center (M/F/D)](https://haszno.com/hu/allasok/kulso/784955) – Luxemburg · **72** · 🆕
 - [Infirmier en pédiatrie (M/F/D)](https://haszno.com/hu/allasok/kulso/549459) – Luxemburg · **69**
 - [Médecins spécialistes en gériatrie](https://haszno.com/hu/allasok/kulso/549458) – Luxemburg · **69**
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-130 open jobs · 84 companies · Haszno Score 73/100
+131 open jobs · 85 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **81**/100
 
 - [Receptionist (part-time for students)](https://haszno.com/hu/allasok/kulso/574630) – Bratislava · **81**
+
+## Ádám Magyarics - MATHIAS (1)
+
+Haszno Score: **69**/100
+
+- [Pizza kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/784813) – Veľký Meder · **69**
 
 ## ALEXIK, s. r. o. (1)
 

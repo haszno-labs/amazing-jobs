@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-734 open jobs · 377 companies · Haszno Score 74/100
+736 open jobs · 377 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -535,10 +535,12 @@ Haszno Score: **67**/100
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **67**
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **67**
 
-## DRB Dongil Rubber Belt Slovakia, s.r.o. (2)
+## DRB Dongil Rubber Belt Slovakia, s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/785134) – Robotnícka, Považská Bystrica · **86**
+- [Výrobný inžinier / Výrobná inžinierka](https://haszno.com/hu/allasok/kulso/785133) – Robotnícka, Považská Bystrica · **86**
 - [Inžinier údržby / Inžinierka údržby](https://haszno.com/hu/allasok/kulso/590344) – Robotnícka, Považská Bystrica · **77**
 - [Elektrotechnik / Elektrotechnička na oddelení údržby (m/ž)](https://haszno.com/hu/allasok/kulso/574642) – Robotnícka, Považská Bystrica · **79**
 
@@ -1426,9 +1428,9 @@ Haszno Score: **75**/100
 
 ## MediaTech Central Europe, a.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Inštalačný technik audio-vizuálnej techniky](https://haszno.com/hu/allasok/kulso/594510) – Bratislava · **67**
+- [Inštalačný technik audio-vizuálnej techniky](https://haszno.com/hu/allasok/kulso/594510) – Bratislava · **70**
 
 ## MEGGLE Slovakia s. r. o. (2)
 
@@ -1704,9 +1706,9 @@ Haszno Score: **79**/100
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Rádiologický technik/technička](https://haszno.com/hu/allasok/kulso/575404) – Heydukova, Bratislava · **76**
+- [Rádiologický technik/technička](https://haszno.com/hu/allasok/kulso/575404) – Heydukova, Bratislava · **79**
 
 ## OPmobility (10)
 

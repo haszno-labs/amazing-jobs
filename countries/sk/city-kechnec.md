@@ -1,6 +1,6 @@
 # Kechnec · Slovakia – Szlovákia
 
-48 open jobs · 15 companies · Haszno Score 73/100
+49 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,6 +41,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **69**
+
+## IBEQ Consulting s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kontrolór / Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/784965) – Kechnec · **71**
 
 ## INDEX NOSLUŠ s.r.o. (6)
 

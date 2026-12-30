@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-281 open jobs · 151 companies · Haszno Score 74/100
+282 open jobs · 152 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -155,6 +155,12 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Špecialista/ka pre AVV opravy a náhradné diely s nemčinou](https://haszno.com/hu/allasok/kulso/581924) – Zelený kríčok, Trnava · **76**
+
+## Cars-Trade s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme kuriéra / kuriérku do nášho tímu!](https://haszno.com/hu/allasok/kulso/785090) – Trnava · **71**
 
 ## CBRE Global Workplace Solutions s. r. o. (1)
 
@@ -441,9 +447,9 @@ Haszno Score: **74**/100
 
 ## INTERSPORT SK s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **67**
+- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **69**
 
 ## ISMONT, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-49 open jobs · 37 companies · Haszno Score 74/100
+49 open jobs · 37 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,9 +107,9 @@ Haszno Score: **88**/100
 
 ## EverAI (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **83**
+- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **78**
 
 ## Fivetran (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **91**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **76**
+- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 

@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,718 open jobs · 724 companies · Haszno Score 78/100 · 🆕 25 new in 24 h
+1,720 open jobs · 725 companies · Haszno Score 78/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -709,9 +709,9 @@ Haszno Score: **78**/100
 
 ## Budapest Fovaros Xviii Kerulet Pestszentlorinc Pestszentimrei Polgarmes (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Szerver-üzemeltető](https://haszno.com/hu/allasok/kulso/475814) – Budapest · **70**
+- [Szerver-üzemeltető](https://haszno.com/hu/allasok/kulso/475814) – Budapest · **67**
 
 ## Budapest Fovaros Xxi Kerulet Csepeli Polgarmesteri Hivatal (2)
 
@@ -2315,6 +2315,12 @@ Haszno Score: **77**/100
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **78**
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **76**
 
+## HQ Magyarorszag (1)
+
+Haszno Score: **75**/100
+
+- [Senior Demand Planner](https://haszno.com/hu/allasok/kulso/785225) – Budapest · **75**
+
 ## Huawei (1)
 
 Haszno Score: **83**/100
@@ -3210,9 +3216,9 @@ Haszno Score: **83**/100
 
 ## McCone Properties (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/688918) – Budapest · **72**
+- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/688918) – Budapest · **67**
 
 ## McKinsey &amp; Company (1)
 
@@ -4075,11 +4081,12 @@ Haszno Score: **78**/100
 
 - [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **78**
 
-## Raiffeisen Bank Polska S.A. (1)
+## Raiffeisen Bank Polska S.A. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **85**/100
 
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **77**
+- [NAGYVÁLLALATI ÜGYFÉLREFERENS](https://haszno.com/hu/allasok/kulso/785180) – Budapest · **90**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **79**
 
 ## Raiffeisen Bank Zrt. (6)
 
@@ -4787,9 +4794,9 @@ Haszno Score: **65**/100
 
 ## Telekom HU (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **69**
+- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **64**
 
 ## Tesco Bst Zrt. (1)
 
@@ -5332,11 +5339,11 @@ Haszno Score: **67**/100
 
 ## x1F (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **80**
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **80**
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **76**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **71**
 - [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **75**
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)

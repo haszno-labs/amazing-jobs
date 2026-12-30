@@ -1,13 +1,14 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-504 open jobs · 255 companies · Haszno Score 75/100
+509 open jobs · 256 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 1.day s.r.o. (6)
+## 1.day s.r.o. (7)
 
 Haszno Score: **84**/100
 
+- [Staň sa manažérkou/manažérom predajne 1.day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/784972) – Humenné · **86**
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – Bratislava · **86**
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – Hlohovec · **86**
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – Palárikovo · **86**
@@ -741,9 +742,9 @@ Haszno Score: **80**/100
 
 ## INTERSPORT SK s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **67**
+- [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **69**
 
 ## iRefurb s. r. o. (1)
 
@@ -1045,10 +1046,11 @@ Haszno Score: **69**/100
 
 - [Hľadáš brigádu pred Vianocami ? Mzda od 1100 Eur Balenie na e-shop v Piešťanoch ! Možné výplaty každý týždeň. S nástupom ihned'](https://haszno.com/hu/allasok/kulso/585657) – Piešťany · **69**
 
-## Modivo Slovakia, s. r. o. (19)
+## Modivo Slovakia, s. r. o. (20)
 
 Haszno Score: **69**/100
 
+- [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Bratislava DANUBIA](https://haszno.com/hu/allasok/kulso/784808) – Bratislava · **76**
 - [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Asistent/ka predaja v predajni Worldbox Bory Bratislava 20 hodín týždenne (m/ž)](https://haszno.com/hu/allasok/kulso/633384) – Bratislava · **74**
 - [Asistent/ka predaja v predajni BOARDRIDERS 20/30.hod. - Bratislava Eurovea (m/ž)](https://haszno.com/hu/allasok/kulso/608453) – Bratislava · **74**
@@ -1068,6 +1070,12 @@ Haszno Score: **69**/100
 - [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **74**
 - [Predavač (M/Ž) na skrátený úväzok 30h týždenne v predajni obuvi CCC Košice Aupark](https://haszno.com/hu/allasok/kulso/548242) – Košice · **74**
 - [Asistent/ka predaja v predajni Worldbox Central Bratislava 20 hodín týždenne (m/ž)](https://haszno.com/hu/allasok/kulso/546747) – Bratislava · **74**
+
+## MOZOLANI TRAININGS , s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Brigádnik / Brigádnička - recepcia fitness centra s predajňou a kaviarňou](https://haszno.com/hu/allasok/kulso/784819) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **76**
 
 ## Mplus Slovakia s. r. o. (1)
 
@@ -1268,9 +1276,9 @@ Haszno Score: **60**/100
 
 ## Pro-Tech Shop, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [E-commerce manažér/manažérka (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/592103) – 11. marca, Môťová, Zvolen · **62**
+- [E-commerce manažér/manažérka (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/592103) – 11. marca, Môťová, Zvolen · **65**
 
 ## PROPLUSCO spol. s r. o. (5)
 
@@ -1529,10 +1537,11 @@ Haszno Score: **76**/100
 
 - [Sales technical representative (Packaging &amp; Hygiene solutions, Ružomberok) 36.000-50.400 EUR/gross/annually](https://haszno.com/hu/allasok/kulso/574768) – Banská Bystrica region, Žilina region, Prešov region · **76**
 
-## TEDi Betriebs s.r.o. (13)
+## TEDi Betriebs s.r.o. (14)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Predavač / Pokladník (m/ž) maloobchodnej predajne TEDi - Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/785096) – Chorvátsky Grob · **84**
 - [Vedúca / Vedúci maloobchodnej predajne TEDi - Bratislava (OC Galéria Petržalka)](https://haszno.com/hu/allasok/kulso/609035) – Bratislava · **84**
 - [Brigádnik/študent +18 (m/ž) - maloobchodnej predajne TEDi (OC MAX Nitra)](https://haszno.com/hu/allasok/kulso/596017) – Nitra · **68**
 - [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Nitra (OC Galéria)](https://haszno.com/hu/allasok/kulso/596016) – Nitra · **70**
@@ -1619,10 +1628,11 @@ Haszno Score: **74**/100
 
 - [Asistentka/asistent predaja v predajni Tescoma v Bratislave OC Bory](https://haszno.com/hu/allasok/kulso/579178) – Bratislava · **74**
 
-## Textile House for EURO TRADE, s.r.o. (5)
+## Textile House for EURO TRADE, s.r.o. (6)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Predavač/ka v predajni second hand textilu - Šaľa](https://haszno.com/hu/allasok/kulso/785099) – Vlčanská 6A, Šaľa · **86**
 - [Predavač/ka v predajni second hand textilu - Košice](https://haszno.com/hu/allasok/kulso/633638) – Parkovisko, Štúrova 50, Košice · **84**
 - [Predavačka v predajni second hand textilu - Poprad](https://haszno.com/hu/allasok/kulso/633637) – Námestie svätého Egídia, Námestie svätého Egídia, Poprad · **84**
 - [Predavačka v predajni second hand textilu na skrátený úväzok (20 hodín) - Senec](https://haszno.com/hu/allasok/kulso/609021) – Námestie 1. mája, Senec · **84**

@@ -139,10 +139,10 @@ Haszno Score: **65**/100
 
 ## Arista Networks (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Hungary · remote · **81**
-- [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **81**
+- [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **78**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
 
 ## Arm Hungary Kft. (5)
@@ -830,11 +830,11 @@ Haszno Score: **78**/100
 
 ## Eurofins (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/527313) – Hungary · **69**
 - [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **62**
-- [Financial Business Analyst with Power BI / Data Analysis experience](https://haszno.com/hu/allasok/kulso/214200) – Hungary · remote · **77**
+- [Financial Business Analyst with Power BI / Data Analysis experience](https://haszno.com/hu/allasok/kulso/214200) – Hungary · remote · **73**
 
 ## Europe Tanacsado Kft. (3)
 
@@ -2275,9 +2275,9 @@ Haszno Score: **65**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **70**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **72**
 
 ## Randstad Hungary (3)
 

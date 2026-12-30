@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-17 open jobs · 10 companies · Haszno Score 73/100
+17 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Genius Sports (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **71**
+- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **66**
 
 ## Horizon3.ai (1)
 
@@ -67,6 +67,6 @@ Haszno Score: **56**/100
 
 ## Zscaler (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **75**
+- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **70**

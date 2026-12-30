@@ -1,11 +1,14 @@
 # Switzerland – Svájc
 
-249 open jobs · 37 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+252 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Nestlé – Elvetia · **78** · 🆕
+- [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Bini's Travel – Switzerland · **75** · 🆕
 - [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Bini's Travel – Switzerland · **75** · 🆕
 - [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Bini's Travel – Switzerland · **75** · 🆕
@@ -147,10 +150,11 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (36)
+## Nestlé (37)
 
 Haszno Score: **73**/100
 
+- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78** · 🆕
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
@@ -287,10 +291,12 @@ Haszno Score: **73**/100
 
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **73** · 🆕
 
-## SBB CFF FFS (51)
+## SBB CFF FFS (53)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76** · 🆕
+- [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76** · 🆕
 - [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
 - [Teamleiter\:in Instandhaltung Anlagen](https://haszno.com/hu/allasok/kulso/633524) – Elvetia · **74**
 - [IAM Plattform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/633523) – Elvetia · **74**
@@ -379,9 +385,9 @@ Haszno Score: **63**/100
 
 ## Tenable (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **71**
+- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **66**
 
 ## TT Transport AG (1)
 

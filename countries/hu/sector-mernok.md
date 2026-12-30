@@ -158,9 +158,9 @@ Haszno Score: **70**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **78**
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **73**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 

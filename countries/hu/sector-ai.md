@@ -163,9 +163,9 @@ Haszno Score: **75**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **77**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **79**
 
 ## Rogue Credit Union (1)
 
@@ -206,9 +206,9 @@ Haszno Score: **66**/100
 
 ## Telekom HU (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **69**
+- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **64**
 
 ## Veeva Systems (1)
 
@@ -230,6 +230,6 @@ Haszno Score: **82**/100
 
 ## x1F (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **76**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **71**

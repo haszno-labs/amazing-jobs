@@ -20,9 +20,9 @@ Haszno Score: **62**/100
 
 ## Airalo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
+- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **71**
 
 ## AsiaLocalize (2)
 
@@ -70,9 +70,9 @@ Haszno Score: **77**/100
 
 ## Changi Airport Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **63**
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **58**
 
 ## Cloudera (1)
 
@@ -274,9 +274,9 @@ Haszno Score: **71**/100
 
 ## Reddit (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **84**
+- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **79**
 
 ## Relativity (1)
 
@@ -325,19 +325,19 @@ Haszno Score: **65**/100
 
 ## Temporal Technologies (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Singapore · remote · **82** · 🆕
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82**
-- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
+- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **68**
 
 ## TikTok (4)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **68**
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **61**
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **66**
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **61**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **61**
 
 ## Twilio (3)

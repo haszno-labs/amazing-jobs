@@ -278,9 +278,9 @@ Haszno Score: **69**/100
 
 ## Grafana Labs (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **76**
+- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **71**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
 
 ## Growing Up (1)
@@ -380,9 +380,9 @@ Haszno Score: **90**/100
 
 ## Lifebit (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **69**
+- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **64**
 
 ## Lightspeed Commerce (1)
 
@@ -679,9 +679,9 @@ Haszno Score: **70**/100
 
 ## Superside (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **72**
+- [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **67**
 
 ## Sweetcarolinatravels (3)
 

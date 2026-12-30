@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-72 open jobs · 59 companies · Haszno Score 74/100
+73 open jobs · 60 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -289,9 +289,9 @@ Haszno Score: **84**/100
 
 ## REAL - K, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [REAL-K - Manipulant/ka na čerpacej stanici - Záskokár/ka na Veľké Leváre, Gbely, Sološnica, Bratislava](https://haszno.com/hu/allasok/kulso/578336) – Bratislavský kraj, Trnavský kraj · **75**
+- [REAL-K - Manipulant/ka na čerpacej stanici - Záskokár/ka na Veľké Leváre, Gbely, Sološnica, Bratislava](https://haszno.com/hu/allasok/kulso/578336) – Bratislavský kraj, Trnavský kraj · **77**
 
 ## Realitná kancelária RIEŠIME BÝVANIE (1)
 
@@ -352,6 +352,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Obchodný zástupca pre západné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/588059) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **77**
+
+## Stengl a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Odpočtár/ka plynu (okres Dunajská Streda)](https://haszno.com/hu/allasok/kulso/785086) – Trnavský kraj · **82**
 
 ## Talent Solutions, s.r.o. (1)
 

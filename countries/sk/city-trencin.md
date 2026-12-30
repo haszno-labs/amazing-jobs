@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-151 open jobs · 99 companies · Haszno Score 73/100
+152 open jobs · 99 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,11 +79,12 @@ Haszno Score: **76**/100
 
 - [Samostatný účtovník](https://haszno.com/hu/allasok/kulso/585818) – Trenčín · **76**
 
-## CSSK s. r. o. (1)
+## CSSK s. r. o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **67**/100
 
-- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **57**
+- [Upratovanie kancelárskych priestorov](https://haszno.com/hu/allasok/kulso/784983) – Trenčín · **74**
+- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **60**
 
 ## DL Lauko, s.r.o. (1)
 

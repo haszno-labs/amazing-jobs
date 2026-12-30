@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T05:11:34.813Z</updated>
+  <updated>2026-12-30T07:11:28.406Z</updated>
+  <entry>
+    <title>Senior Engineer - Machine Learning – Berkadia</title>
+    <id>https://haszno.com/hu/allasok/kulso/784767</id>
+    <link href="https://haszno.com/hu/allasok/kulso/784767"/>
+    <published>2026-12-30T06:43:25.102Z</published>
+    <updated>2026-12-30T06:43:25.102Z</updated>
+    <summary>Ambler, PA · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>CRM Platform Lead – Hire Hangar</title>
     <id>https://haszno.com/hu/allasok/kulso/784076</id>
@@ -13,6 +21,14 @@
     <published>2026-12-30T03:37:22.000Z</published>
     <updated>2026-12-30T03:37:22.000Z</updated>
     <summary>Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Business Technology Consultant Supply Chain – Ahold Delhaize</title>
+    <id>https://haszno.com/hu/allasok/kulso/784953</id>
+    <link href="https://haszno.com/hu/allasok/kulso/784953"/>
+    <published>2026-12-30T03:25:14.000Z</published>
+    <updated>2026-12-30T03:25:14.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Account Executive – Hire Hangar</title>
@@ -389,21 +405,5 @@
     <published>2026-12-29T19:36:05.000Z</published>
     <updated>2026-12-29T19:36:05.000Z</updated>
     <summary>China, United States · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Southeast Asia high-volume data projects – AsiaLocalize</title>
-    <id>https://haszno.com/hu/allasok/kulso/783840</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783840"/>
-    <published>2026-12-29T19:36:03.000Z</published>
-    <updated>2026-12-29T19:36:03.000Z</updated>
-    <summary>Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Russian Legal Linguist – Welo Global</title>
-    <id>https://haszno.com/hu/allasok/kulso/783852</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783852"/>
-    <published>2026-12-29T19:36:02.000Z</published>
-    <updated>2026-12-29T19:36:02.000Z</updated>
-    <summary>France, Greece, Italy, Romania, Spain · Haszno Score 80/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-30 open jobs · 28 companies · Haszno Score 71/100
+32 open jobs · 30 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,6 +52,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/772021) – Lučenec · **76**
+
+## Flamengo kvety s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Kvetinárka/kvetinár - Lučenec](https://haszno.com/hu/allasok/kulso/784812) – Lučenec · **84**
 
 ## H &amp; M Hennes &amp; Mauritz SK s.r.o. (1)
 
@@ -173,3 +179,9 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Sestra v Zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/576573) – Rúbanisko III, Lučenec · **66**
+
+## ŽP EKO QELET a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Administrátor/ka - vykupovač/ka (muž/žena)](https://haszno.com/hu/allasok/kulso/785054) – Lučenec · **77**

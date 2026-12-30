@@ -40,6 +40,12 @@ Haszno Score: **70**/100
 
 - [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **70**
 
+## AGEL SK a.s. (1)
+
+Haszno Score: **78**/100
+
+- [Špecialista pre prípravu a realizáciu stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/784985) – Slovakia · **78**
+
 ## Albamedica Sp. z o.o. (1)
 
 Haszno Score: **80**/100
@@ -826,6 +832,12 @@ Haszno Score: **83**/100
 - [Scrum Master Wanted – Guide Teams to Greater Success](https://haszno.com/hu/allasok/kulso/582572) – Remote work · **83**
 - [Experienced Data Platform Engineer (SQL, AWS, Python)](https://haszno.com/hu/allasok/kulso/574827) – Remote work · **81**
 
+## LORIKA Slovakia s.r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/784969) – Slovakia · **69**
+
 ## Lörincz, spol. s r.o. (1)
 
 Haszno Score: **54**/100
@@ -1054,6 +1066,12 @@ Haszno Score: **63**/100
 Haszno Score: **58**/100
 
 - [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/592332) – Slovakia · **58**
+
+## PANASIA Handels GmbH (1)
+
+Haszno Score: **67**/100
+
+- [Obchodný zástupca HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/784973) – Slovakia · **67**
 
 ## PARAPETROL a.s. (1)
 

@@ -1,11 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,097 open jobs · 553 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+1,111 open jobs · 559 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/784805) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **86** · 🆕
+- [Custody produktový špecialista (M/Ž)](https://haszno.com/hu/allasok/kulso/784802) – Tatra banka, a.s. – Bratislava · **84** · 🆕
 - [Landside Operations Specialist](https://haszno.com/hu/allasok/kulso/778956) – A.P. Moller - Maersk – Bratislava · **76** · 🆕
 - [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Gaddiel s.r.o – Žilina · **77** · 🆕
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
@@ -130,9 +132,9 @@ Haszno Score: **81**/100
 
 ## Aliter Technologies, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Elektrotechnik/Elektrotechnička - Špecialista/tka na výrobu a inštalácie kabeláží](https://haszno.com/hu/allasok/kulso/585088) – Bratislava · **70**
+- [Elektrotechnik/Elektrotechnička - Špecialista/tka na výrobu a inštalácie kabeláží](https://haszno.com/hu/allasok/kulso/585088) – Bratislava · **72**
 
 ## Allianz - Slovenská poisťovňa, a.s., Bratislava (1)
 
@@ -721,10 +723,11 @@ Haszno Score: **79**/100
 
 - [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – Strojnícka, Bratislava · **79**
 
-## Covestro (Slovakia) Services s. r. o. (2)
+## Covestro (Slovakia) Services s. r. o. (3)
 
 Haszno Score: **66**/100
 
+- [Coordinator Cross Border Employment](https://haszno.com/hu/allasok/kulso/784968) – Bratislava · **66**
 - [Jr. Product Management Expert](https://haszno.com/hu/allasok/kulso/772380) – Bratislava · **66**
 - [Global Sourcing Manager - Events &amp; Fairs and Training &amp; Coaching](https://haszno.com/hu/allasok/kulso/772323) – Bratislava · **66**
 
@@ -765,9 +768,9 @@ Haszno Score: **77**/100
 
 ## CSSK s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **60**/100
 
-- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **57**
+- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **60**
 
 ## DAC Consulting 2.0, s.r.o. (1)
 
@@ -925,11 +928,24 @@ Haszno Score: **72**/100
 
 - [Teamleader/ka pre sekciu sorting](https://haszno.com/hu/allasok/kulso/594964) – Košice · **72**
 
+## DRB Dongil Rubber Belt Slovakia, s.r.o. (2)
+
+Haszno Score: **86**/100
+
+- [Špecialista údržby / Špecialistka údržby - office](https://haszno.com/hu/allasok/kulso/785136) – Robotnícka, Považská Bystrica · **86**
+- [Špecialista vývoja / Špecialistka vývoja](https://haszno.com/hu/allasok/kulso/785135) – Robotnícka, Považská Bystrica · **86**
+
 ## DS-CAR s.r.o. (1)
 
 Haszno Score: **67**/100
 
 - [Špecialista na predaj úžitkových vozidiel Volkswagen](https://haszno.com/hu/allasok/kulso/594606) – Istvána Gyurcsóa, Dunajská Streda · **67**
+
+## DSV Road s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Team Leader/vedúci-vedúca zmeny do skladu - Strečno, Dolný Hričov](https://haszno.com/hu/allasok/kulso/785094) – Strečno · **76**
 
 ## DXC Technology (2)
 
@@ -1195,9 +1211,9 @@ Haszno Score: **71**/100
 
 ## Finančné riaditeľstvo SR (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Špecialista pre pracovnú psychológiu, Centrum akademickej a odbornej spolupráce, oddelenie manažmentu poradenstva a rozvoja vonkajších vzťahov](https://haszno.com/hu/allasok/kulso/608732) – Bratislava · **72**
+- [Špecialista pre pracovnú psychológiu, Centrum akademickej a odbornej spolupráce, oddelenie manažmentu poradenstva a rozvoja vonkajších vzťahov](https://haszno.com/hu/allasok/kulso/608732) – Bratislava · **74**
 
 ## FIRE PREVENTION s.r.o. (1)
 
@@ -1493,6 +1509,12 @@ Haszno Score: **77**/100
 - [Junior elektoprojektant pre stanice VVN (dôkladné školenie pod dohľadom skúseného kolegu)](https://haszno.com/hu/allasok/kulso/574961) – Košice · **77**
 - [Senior projektový inžinier - elektrické stanice](https://haszno.com/hu/allasok/kulso/574955) – Košice · **77**
 
+## HomePro Správcovská, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Ekonomický špecialista / špecialistka pre správu bytových domov](https://haszno.com/hu/allasok/kulso/784821) – Račianska 153, Bratislava · **77**
+
 ## Honeywell Technologies (1)
 
 Haszno Score: **66**/100
@@ -1624,10 +1646,10 @@ Haszno Score: **67**/100
 
 ## INTERSPORT SK s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Leader/-ka oddelenia SKI-SNOW-BIKE v INTERSPORT Avion Bratislava](https://haszno.com/hu/allasok/kulso/579312) – Bratislava · **66**
-- [Leader predaja v oddelení Outdoor + Running - INTERSPORT Avion – Pridaj sa k nám](https://haszno.com/hu/allasok/kulso/575057) – Bratislava · **71**
+- [Leader/-ka oddelenia SKI-SNOW-BIKE v INTERSPORT Avion Bratislava](https://haszno.com/hu/allasok/kulso/579312) – Bratislava · **68**
+- [Leader predaja v oddelení Outdoor + Running - INTERSPORT Avion – Pridaj sa k nám](https://haszno.com/hu/allasok/kulso/575057) – Bratislava · **73**
 
 ## IRON MOUNTAIN SLOVAKIA, s.r.o. (1)
 
@@ -2086,6 +2108,12 @@ Haszno Score: **69**/100
 
 - [Sieťový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/588305) – Dubnica nad Váhom · **69**
 
+## MAXIM PHARM s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [PPC Špecialista / Performance Marketer](https://haszno.com/hu/allasok/kulso/785106) – Stará Vajnorská, Bratislava · **81**
+
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (3)
 
 Haszno Score: **75**/100
@@ -2201,6 +2229,12 @@ Haszno Score: **76**/100
 - [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – Dunajská Streda · **76**
 - [Koordinátor/ka baliarne](https://haszno.com/hu/allasok/kulso/549339) – Kostolné Kračany · **76**
 
+## MO Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Team leader skladu](https://haszno.com/hu/allasok/kulso/784981) – Svit · **69**
+
 ## Mobis Slovakia s.r.o. (5)
 
 Haszno Score: **82**/100
@@ -2211,10 +2245,11 @@ Haszno Score: **82**/100
 - [Project coordinator junior](https://haszno.com/hu/allasok/kulso/579331) – Mobis Slovakia s.r.o., Gbeľany · **85**
 - [Zákaznícky/a Špecialista/ka kvality](https://haszno.com/hu/allasok/kulso/579316) – Mobis Slovakia s.r.o., Gbeľany · **81**
 
-## Modivo Slovakia, s. r. o. (6)
+## Modivo Slovakia, s. r. o. (7)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
+- [VM špecialista (M/Ž) na 35 hod. týždenne v predajni Eobuv Bratislava Eurovea (ranné zmeny)](https://haszno.com/hu/allasok/kulso/784811) – Bratislava · **76**
 - [Hľadáme Team Leadera pre HalfPrice v OC Promenada (m/ž)](https://haszno.com/hu/allasok/kulso/772544) – Nitra · **76**
 - [Team Leader (m/ž) HalfPrice - Bory Mall, Bratislava](https://haszno.com/hu/allasok/kulso/595218) – Bratislava · **62**
 - [VM špecialista (M/Ž) na 35 hod. týždenne v predajni Eobuv Bratislava Eurovea (ranné zmeny)](https://haszno.com/hu/allasok/kulso/591658) – Bratislava · **62**
@@ -2902,10 +2937,11 @@ Haszno Score: **74**/100
 - [Koordinátor/ka na oddelení správy budovy a údržby](https://haszno.com/hu/allasok/kulso/595195) – Letisko Bratislava M. R. Štefánika, Ivanská cesta, Bratislava · **70**
 - [Špecialista/tka v oblasti NDT v letectve (Level 2 alebo Level 3)](https://haszno.com/hu/allasok/kulso/579287) – Bratislava · **77**
 
-## SAVYZA, s. r. o. (2)
+## SAVYZA, s. r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Projekt pre SZČO technik údržby 19€ - 19,50€ na hodinu](https://haszno.com/hu/allasok/kulso/784814) – Horná Streda · **76**
 - [Projekt pre SZČO striekač želkotu 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557052) – Dubnica nad Váhom · **73**
 - [Projekt pre SZČO Odformovač / Dokončovač 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557047) – Dubnica nad Váhom · **73**
 
@@ -3093,10 +3129,11 @@ Haszno Score: **62**/100
 
 - [Erasmus+ koordinátor/ka krátkodobých mobilít (BIP) - 50% úväzok](https://haszno.com/hu/allasok/kulso/594587) – Vazovova, Bratislava · **62**
 
-## Slovenské elektrárne, a.s. (13)
+## Slovenské elektrárne, a.s. (14)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/784805) – Kalná nad Hronom · **86** · 🆕
 - [Špecialista komunikácie - interná komunikácia \| text, foto a video (m/ž)](https://haszno.com/hu/allasok/kulso/608724) – Bratislava · **82**
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/590402) – Kalná nad Hronom · **77**
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/587814) – Bratislava · **79**
@@ -3118,10 +3155,12 @@ Haszno Score: **81**/100
 - [Projektant / projektantka špecialista MaR a elektro](https://haszno.com/hu/allasok/kulso/554508) – Tlmače · **79**
 - [Projektant / projektantka - potrubných systémov](https://haszno.com/hu/allasok/kulso/548761) – Tlmače · **82**
 
-## SLOVNAFT, a.s. (5)
+## SLOVNAFT, a.s. (7)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Špecialista/Špecialistka na pracovné a životné prostredie](https://haszno.com/hu/allasok/kulso/784982) – Bratislava · **74**
+- [Špecialista/Špecialistka procesnej bezpečnosti](https://haszno.com/hu/allasok/kulso/784975) – Bratislava · **74**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **72**
 - [Gastro Category Management Team Lead](https://haszno.com/hu/allasok/kulso/562255) – Bratislava · **69**
 - [Group Chemical Operations Specialist](https://haszno.com/hu/allasok/kulso/554492) – Bratislava · **72**
@@ -3343,10 +3382,11 @@ Haszno Score: **81**/100
 - [Špecialista / Špecialistka kvality a systémového manažmentu](https://haszno.com/hu/allasok/kulso/585535) – Nové Zámky · **81**
 - [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/566123) – Košice · **81**
 
-## Tatra banka, a.s. (2)
+## Tatra banka, a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Custody produktový špecialista (M/Ž)](https://haszno.com/hu/allasok/kulso/784802) – Bratislava · **84** · 🆕
 - [Delivery Lead (M/Ž) na oddelenie podporných aplikácií](https://haszno.com/hu/allasok/kulso/579237) – Bratislava · **79**
 - [Relationship manager - senior pre veľkých firemných klientov (M/Ž)](https://haszno.com/hu/allasok/kulso/576340) – Bratislava · **74**
 
@@ -3736,6 +3776,12 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/579240) – Nitriansky kraj · **79**
+
+## WESTech, spol. s r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Junior Credit Specialist / Špecialista, špecialistka správy pohľadávok](https://haszno.com/hu/allasok/kulso/784976) – Galvaniho 7, Bratislava · **76**
 
 ## WHC Slovakia s.r.o. (2)
 

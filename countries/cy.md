@@ -24,11 +24,11 @@ Haszno Score: **77**/100
 
 ## HyperHug (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **69**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
-- [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **71**
+- [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **66**
 
 ## Mayflower (1)
 

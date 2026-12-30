@@ -1,8 +1,14 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-27 open jobs · 14 companies · Haszno Score 74/100
+28 open jobs · 15 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Ádám Magyarics - MATHIAS (1)
+
+Haszno Score: **69**/100
+
+- [Pizza kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/784813) – Veľký Meder · **69**
 
 ## Amcor Containers &amp; Closures (1)
 

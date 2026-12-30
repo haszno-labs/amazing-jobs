@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-89 open jobs · 62 companies · Haszno Score 74/100
+90 open jobs · 62 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,12 +93,13 @@ Haszno Score: **69**/100
 
 - [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – Slnečné jazerá - juh 2769, Senec · **69**
 
-## DSV Road s. r. o. (2)
+## DSV Road s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **67**
-- [Administratívny pracovník/pracovníčka v logistike](https://haszno.com/hu/allasok/kulso/585822) – Senec · **71**
+- [Freight Forwarder/Disponent/ka, Senec](https://haszno.com/hu/allasok/kulso/785092) – Senec · **78**
+- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **69**
+- [Administratívny pracovník/pracovníčka v logistike](https://haszno.com/hu/allasok/kulso/585822) – Senec · **73**
 
 ## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
 

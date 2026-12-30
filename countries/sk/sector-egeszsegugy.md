@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-252 open jobs · 170 companies · Haszno Score 72/100
+255 open jobs · 171 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,11 +29,12 @@ Haszno Score: **74**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/579207) – Štefánikova, Bratislava · **74**
 
-## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
+## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **70**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **60**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/785085) – Nové Zámky · **77**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
 
 ## ADOS Partizánske, s.r.o. (1)
 
@@ -41,10 +42,11 @@ Haszno Score: **75**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – Partizánske · **75**
 
-## AGEL SK a.s. (27)
+## AGEL SK a.s. (28)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Praktická sestra - asistent na Oddelenie centrálnej sterilizácie m/ž](https://haszno.com/hu/allasok/kulso/785040) – Skalica · **86**
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/710070) – Zvolen · **84**
 - [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **72**
@@ -147,9 +149,9 @@ Haszno Score: **66**/100
 
 ## Casa Slovensko n.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Praktická sestra/Sestra v zariadení sociálnych služieb - 8,5 hod. pracovný čas, víkendy voľné](https://haszno.com/hu/allasok/kulso/580623) – Kučišdorfská Dolina 6, Pezinok · **71**
+- [Praktická sestra/Sestra v zariadení sociálnych služieb - 8,5 hod. pracovný čas, víkendy voľné](https://haszno.com/hu/allasok/kulso/580623) – Kučišdorfská Dolina 6, Pezinok · **73**
 
 ## Centrum Chuť žiť (EDI Slovensko o.z.) (1)
 
@@ -524,9 +526,9 @@ Haszno Score: **76**/100
 
 ## Lienka DD, n.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **62**/100
 
-- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **57**
+- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **62**
 
 ## LIKAVA - centrum sociálnych služieb (1)
 
@@ -1105,3 +1107,9 @@ Haszno Score: **67**/100
 
 - [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **67**
 - [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **67**
+
+## ZUB NR s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Zdravotná sestra - zubný/á asistent/ka – Zúbkové víly Nitra](https://haszno.com/hu/allasok/kulso/784980) – Nitra · **74**

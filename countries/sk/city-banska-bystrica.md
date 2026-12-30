@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-192 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+193 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -139,10 +139,11 @@ Haszno Score: **80**/100
 
 - [Krupiér / Krupiérka / Barman/Barmanka v kasíne Banská Bystrica](https://haszno.com/hu/allasok/kulso/633542) – Námestie Vajanského, Banská Bystrica · **80**
 
-## Centrum pre liečbu drogových závislostí Banská Bystrica (2)
+## Centrum pre liečbu drogových závislostí Banská Bystrica (3)
 
 Haszno Score: **72**/100
 
+- [Lekár bez špecializácie - so záujmom o liečbu závislostí](https://haszno.com/hu/allasok/kulso/785042) – Banská Bystrica · **72**
 - [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/772325) – Banská Bystrica · **72**
 - [Lekár - psychiater](https://haszno.com/hu/allasok/kulso/771887) – Banská Bystrica · **72**
 
@@ -281,9 +282,9 @@ Haszno Score: **59**/100
 
 ## Finančné riaditeľstvo SR (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **72**
+- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **74**
 
 ## Fio banka, a. s., pobočka zahraničnej banky (1)
 

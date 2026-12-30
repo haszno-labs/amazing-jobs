@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-193 open jobs · 113 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+195 open jobs · 114 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -169,6 +169,12 @@ Haszno Score: **62**/100
 Haszno Score: **77**/100
 
 - [Vedúci/a pobočky v plotovom centre - Prešov](https://haszno.com/hu/allasok/kulso/633302) – Prešov · **77**
+
+## EKOPLAST RA s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Brigádnik anketár 18+](https://haszno.com/hu/allasok/kulso/785102) – Prešov · **80**
 
 ## ELCOM, spoločnosť s ručením obmedzeným, Prešov (1)
 
@@ -343,11 +349,12 @@ Haszno Score: **69**/100
 - [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **73**
 - [Pracovník oddelenia služieb zákazníkom (operátor callcentra) (UNIZDRAV Prešov, s.r.o.)](https://haszno.com/hu/allasok/kulso/554641) – Lastovičia 7, Šalgovík, Prešov · **71**
 
-## LONGLEGS s. r. o. (1)
+## LONGLEGS s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Nová pracovná príležitosť od januára 2027 – Operátor potravinárskej výroby](https://haszno.com/hu/allasok/kulso/633659) – Prešov · **72**
+- [Operátor výroby – výroba kartónových obalov (nástup január 2027)](https://haszno.com/hu/allasok/kulso/785045) – Prešov · **76**
+- [Nová pracovná príležitosť od januára 2027 – Operátor potravinárskej výroby](https://haszno.com/hu/allasok/kulso/633659) – Prešov · **74**
 
 ## LPP Slovakia, s.r.o. (1)
 

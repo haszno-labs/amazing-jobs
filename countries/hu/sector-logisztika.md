@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 242 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+375 open jobs · 243 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -367,9 +367,9 @@ Haszno Score: **65**/100
 
 ## DP World (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **80**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **75**
 
 ## Dp World Logistics Hungary Kft. (1)
 
@@ -660,6 +660,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **78**
+
+## HQ Magyarorszag (1)
+
+Haszno Score: **75**/100
+
+- [Senior Demand Planner](https://haszno.com/hu/allasok/kulso/785225) – Budapest · **75**
 
 ## Human Bioplazma Kft. (1)
 

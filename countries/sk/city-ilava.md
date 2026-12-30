@@ -1,6 +1,6 @@
 # Ilava · Slovakia – Szlovákia
 
-23 open jobs · 12 companies · Haszno Score 75/100
+24 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,12 @@ Haszno Score: **82**/100
 
 - [Autoelektrikár/ka](https://haszno.com/hu/allasok/kulso/555893) – Ilava · **82**
 - [Prijímací technik/čka](https://haszno.com/hu/allasok/kulso/555892) – Ilava · **82**
+
+## DOMATOS s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Dispečer/ka dopravy - pridaj sa do nášho tímu DOMATOS](https://haszno.com/hu/allasok/kulso/785050) – Ilava · **80**
 
 ## Felss Rotaform s.r.o. (1)
 

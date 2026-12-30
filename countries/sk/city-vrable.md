@@ -1,6 +1,6 @@
 # Vráble · Slovakia – Szlovákia
 
-39 open jobs · 18 companies · Haszno Score 75/100
+41 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,11 +37,12 @@ Haszno Score: **76**/100
 
 - [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **76**
 
-## DEXIS SLOVAKIA s.r.o. (1)
+## DEXIS SLOVAKIA s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Hľadáme účtovníka /účtovníčku, ktorý/ktorá má rad(a) poriadok v číslach. A vie, čo sa za nimi skrýva.](https://haszno.com/hu/allasok/kulso/592340) – Hlavná 1893, Vráble · **70**
+- [Účtovníctvo na profesionálnej úrovni – pridajte sa k nám](https://haszno.com/hu/allasok/kulso/784823) – Hlavná 1893, Vráble · **82**
+- [Hľadáme účtovníka /účtovníčku, ktorý/ktorá má rad(a) poriadok v číslach. A vie, čo sa za nimi skrýva.](https://haszno.com/hu/allasok/kulso/592340) – Hlavná 1893, Vráble · **73**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -64,11 +65,12 @@ Haszno Score: **80**/100
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – Vráble · **84**
 - [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **74**
 
-## Lienka DD, n.o. (1)
+## Lienka DD, n.o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **69**/100
 
-- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **57**
+- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **76**
+- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **62**
 
 ## MAGNUM Co.,s.r.o. (1)
 

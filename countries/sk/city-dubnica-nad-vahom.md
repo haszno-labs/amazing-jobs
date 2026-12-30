@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-79 open jobs · 40 companies · Haszno Score 73/100
+80 open jobs · 41 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -139,6 +139,12 @@ Haszno Score: **66**/100
 Haszno Score: **78**/100
 
 - [KUKA Slovakia hľadá kolegu/kolegyňu na pozíciu - Technický/á asistent/ka na oddelení dokumentácie](https://haszno.com/hu/allasok/kulso/554642) – Dubnica nad Váhom · **78**
+
+## LABEL SK s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Hľadáme elektromechanika - údržbára pre stabilnú firmu (m/ž)](https://haszno.com/hu/allasok/kulso/784971) – Nerudova 4039, Dubnica nad Váhom · **69**
 
 ## Lekárne Dr.Max (1)
 

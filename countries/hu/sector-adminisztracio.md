@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-340 open jobs · 247 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+341 open jobs · 247 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1244,11 +1244,12 @@ Haszno Score: **75**/100
 
 - [Production Assistant](https://haszno.com/hu/allasok/kulso/769753) – Hungary · **75**
 
-## Raiffeisen Bank Polska S.A. (1)
+## Raiffeisen Bank Polska S.A. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **87**/100
 
-- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **81**
+- [NAGYVÁLLALATI ÜGYFÉLREFERENS](https://haszno.com/hu/allasok/kulso/785180) – Budapest · **90**
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **83**
 
 ## Reformatus Szeretetszolgalat (1)
 

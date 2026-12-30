@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-179 open jobs · 66 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+180 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – ING Group – Netherlands · **72** · 🆕
 - [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Beyond – Netherlands · **70** · 🆕
 - [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – IMI – Netherlands · **78** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
@@ -193,10 +194,10 @@ Haszno Score: **77**/100
 
 ## Grafana Labs (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **76**
+- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **70**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **73**
 
@@ -231,10 +232,11 @@ Haszno Score: **68**/100
 
 - [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **68**
 
-## ING Group (1)
+## ING Group (2)
 
-Haszno Score: **61**/100
+Haszno Score: **67**/100
 
+- [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72** · 🆕
 - [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **61**
 
 ## International Comprehensive Care Association (1)

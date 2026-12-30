@@ -1,11 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-29 open jobs · 21 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+30 open jobs · 21 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 - [Minőségellenőr (teszt labor)](https://haszno.com/hu/allasok/kulso/781705) – Isi Automotive Hungary Kft. – Szombathely · **78** · 🆕
 - [Autóvillamossági szerelő/ Tehergépjármű szerelő](https://haszno.com/hu/allasok/kulso/781707) – Truck Repair Kft. – Szombathely · **78** · 🆕
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/781711) – Sopronkohidai Kft. – Szombathely · **78** · 🆕
@@ -80,10 +81,11 @@ Haszno Score: **84**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **84**
 
-## Prodiák Iskolaszövetkezet (1)
+## Prodiák Iskolaszövetkezet (2)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
+- [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90** · 🆕
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 
 ## Rapko Door Kft. (1)

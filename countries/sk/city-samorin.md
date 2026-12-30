@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 72/100
+26 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **69**/100
 
 - [Brigáda pre študentov aj DPČ (popri inej práci) - Action Šamorín](https://haszno.com/hu/allasok/kulso/578944) – Šamorín · **69**
+
+## BANCO CASINO SLOVAKIA a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Obsluha výherných prístrojov a baru](https://haszno.com/hu/allasok/kulso/784817) – Šamorín · **82**
 
 ## BVK-PRO, s.r.o. (2)
 

@@ -2038,9 +2038,9 @@ Haszno Score: **73**/100
 
 ## Datadog (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **77**
+- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **72**
 
 ## Dedalus (1)
 
@@ -2915,9 +2915,9 @@ Haszno Score: **69**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **78**
+- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **73**
 
 ## Evonik Industries AG (1)
 

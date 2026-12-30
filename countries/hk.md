@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-31 open jobs · 11 companies · Haszno Score 76/100
+31 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,6 +86,6 @@ Haszno Score: **63**/100
 
 ## Zscaler (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Account Executive - Majors](https://haszno.com/hu/allasok/kulso/520843) – Hong Kong SAR China · remote · **76**
+- [Account Executive - Majors](https://haszno.com/hu/allasok/kulso/520843) – Hong Kong SAR China · remote · **71**

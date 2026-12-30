@@ -6,6 +6,38 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## VODRÁŽKA, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **68**
+
+## Volga Partners (1)
+
+Haszno Score: **79**/100
+
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
+
+## VOLKSWAGEN GROUP SERVICES, s.r.o. (9)
+
+Haszno Score: **82**/100
+
+- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/555478) – Slovakia · remote · **79**
+- [Právna podpora pre IT s nemeckým jazykom - m/ž](https://haszno.com/hu/allasok/kulso/555204) – Bratislava · **81**
+- [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **81**
+- [Microsoft 365 Administrátor/Administrátorka Medior](https://haszno.com/hu/allasok/kulso/555072) – Slovakia · remote · **79**
+- [Technik/Technička požiarnej ochrany](https://haszno.com/hu/allasok/kulso/555065) – Bratislava · **81**
+- [Cloud Monitoring DevOps - m/ž](https://haszno.com/hu/allasok/kulso/553562) – Slovakia · remote · **82**
+- [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **84**
+- [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **84**
+- [Expert OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/552750) – Slovakia · remote · **86**
+
+## VOLKSWAGEN SLOVAKIA, a.s. (1)
+
+Haszno Score: **70**/100
+
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – Bratislava · **70**
+
 ## Volvo Car Slovakia s. r. o. (35)
 
 Haszno Score: **74**/100
@@ -432,10 +464,11 @@ Haszno Score: **79**/100
 - [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **79**
 - [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **79**
 
-## WELL IN s.r.o. (5)
+## WELL IN s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Hľadáme kozmetika/kozmetičku na prístrojové ošetrenia v Považskej Bystrici – klientky zabezpečíme.](https://haszno.com/hu/allasok/kulso/784820) – Pionierska 982/10, Považská Bystrica · **84**
 - [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **72**
 - [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **81**
 - [Hľadáme kozmetičku/ka na prístrojové ošetrenia – klientky zabezpečíme!](https://haszno.com/hu/allasok/kulso/576462) – NUTRIADAPT - Banská Bystrica, K2 CENTRUM, Námestie Slobody, Banská Bystrica · **81**
@@ -490,10 +523,11 @@ Haszno Score: **72**/100
 
 - [Vodič nákladného vozidla](https://haszno.com/hu/allasok/kulso/588373) – Trnava · **72**
 
-## WESTech, spol. s r.o. (2)
+## WESTech, spol. s r.o. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **68**/100
 
+- [Junior Credit Specialist / Špecialista, špecialistka správy pohľadávok](https://haszno.com/hu/allasok/kulso/784976) – Galvaniho 7, Bratislava · **76**
 - [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **62**
 - [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **66**
 
@@ -1424,11 +1458,24 @@ Haszno Score: **79**/100
 - [Koordinátor výrobnej prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/566277) – Krušovce-Topoľčany · **79**
 - [Majster/Majsterka strojárskej výroby (2-zmenná prevádzka)](https://haszno.com/hu/allasok/kulso/565025) – Čab · **79**
 
+## ŽP EKO QELET a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Administrátor/ka - vykupovač/ka (muž/žena)](https://haszno.com/hu/allasok/kulso/785054) – Lučenec · **77**
+
 ## ZUB A ZÚBOK s.r.o. (1)
 
 Haszno Score: **70**/100
 
 - [Hľadáme zubnú asistentku / asistenta](https://haszno.com/hu/allasok/kulso/585721) – Báhoň · **70**
+
+## ZUB NR s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [Zdravotná sestra - zubný/á asistent/ka – Zúbkové víly Nitra](https://haszno.com/hu/allasok/kulso/784980) – Nitra · **74**
+- [Zubný lekár / Zubná lekárka pre špičkovú kliniku v Nitre](https://haszno.com/hu/allasok/kulso/784974) – Nitra · **74**
 
 ## ZUBGA s.r.o. (1)
 

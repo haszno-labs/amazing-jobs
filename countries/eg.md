@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-23 open jobs · 18 companies · Haszno Score 71/100
+23 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,9 +76,9 @@ Haszno Score: **68**/100
 
 ## Qsource (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **73**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **68**
 
 ## RayaCX (1)
 

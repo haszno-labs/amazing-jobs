@@ -1,6 +1,6 @@
 # Kežmarok · Slovakia – Szlovákia
 
-18 open jobs · 8 companies · Haszno Score 75/100
+19 open jobs · 9 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Sestra ADOS Charitas Kežmarok](https://haszno.com/hu/allasok/kulso/778097) – Kežmarok · **72**
+
+## TAMI GROUP (1)
+
+Haszno Score: **69**/100
+
+- [Asistent/Asistentka oddelenia riadenia kvality](https://haszno.com/hu/allasok/kulso/785039) – Nad traťou 26, Kežmarok · **69**
 
 ## TRANSFER \| Personálna agentúra (1)
 

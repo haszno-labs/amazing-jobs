@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-76 open jobs · 61 companies · Haszno Score 72/100
+77 open jobs · 62 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -266,6 +266,12 @@ Haszno Score: **75**/100
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
+
+## Slovak Woodcraft v.o.s. (1)
+
+Haszno Score: **76**/100
+
+- [Hľadáme skúseného vedúceho výroby pre dynamický tím](https://haszno.com/hu/allasok/kulso/784818) – Martin · **76**
 
 ## SLOVCLEAN a.s. (1)
 

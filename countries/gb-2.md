@@ -1,15 +1,16 @@
 # United Kingdom – Egyesült Királyság
 
-4,636 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+4,643 open jobs · 1,097 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
 
-## Reed (271)
+## Reed (272)
 
 Haszno Score: **76**/100
 
+- [Temporary Credit Controller needed ASAP!](https://haszno.com/hu/allasok/kulso/784775) – Wokingham · **73**
 - [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **80**
 - [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **80**
 - [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **76**
@@ -1270,14 +1271,14 @@ Haszno Score: **75**/100
 
 ## Tailscale (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80**
 - [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **80**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **78**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **70**
-- [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **73**
+- [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **68**
 
 ## Talent STEM Ltd (2)
 
@@ -1383,14 +1384,14 @@ Haszno Score: **78**/100
 
 ## Temporal Technologies (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Platform Architect, EMEA](https://haszno.com/hu/allasok/kulso/524900) – United Kingdom · remote · **73**
 - [Account Executive, Commercial New Logo](https://haszno.com/hu/allasok/kulso/484784) – United Kingdom · remote · **73**
 - [Sales Director, Commercial](https://haszno.com/hu/allasok/kulso/484778) – United Kingdom · remote · **71**
 - [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **73**
 - [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **73**
-- [Business Development Representative, EMEA](https://haszno.com/hu/allasok/kulso/468220) – United Kingdom · remote · **72**
+- [Business Development Representative, EMEA](https://haszno.com/hu/allasok/kulso/468220) – United Kingdom · remote · **67**
 
 ## Tenth Revolution Group (4)
 
@@ -2054,9 +2055,9 @@ Haszno Score: **73**/100
 
 ## UpGuard (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **71**
+- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **66**
 
 ## Uxbridge Employment Agency (2)
 
@@ -2312,9 +2313,9 @@ Haszno Score: **65**/100
 
 ## Waterworks (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Commercial Sales Consultant](https://haszno.com/hu/allasok/kulso/476568) – United Kingdom · remote · **68**
+- [Commercial Sales Consultant](https://haszno.com/hu/allasok/kulso/476568) – United Kingdom · remote · **63**
 
 ## Wax Lyrical (1)
 

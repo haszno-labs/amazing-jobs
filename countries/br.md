@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-340 open jobs · 204 companies · Haszno Score 70/100 · 🆕 42 new in 24 h
+340 open jobs · 204 companies · Haszno Score 70/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/784085) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/784092) – Grupo H&amp;W Publishing – Brazil · **73** · 🆕
@@ -45,8 +45,6 @@
 - [Engenheiro(a) de Software Full Stack Sênior \[Seleção Contínua\]](https://haszno.com/hu/allasok/kulso/777947) – Asaas – Brazil · **73** · 🆕
 - [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – FCamara – Brazil · **80** · 🆕
 - [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – FCamara – Brazil · **80** · 🆕
-- [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Stefanini – Brazil · **77** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -261,10 +259,10 @@ Haszno Score: **76**/100
 
 ## Brafton (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **73**
-- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **71**
+- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **66**
 
 ## Brivia (1)
 
@@ -483,7 +481,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Consultor Senior SAP ABAP/BTP](https://haszno.com/hu/allasok/kulso/771604) – Brazil · **75** · 🆕
+- [Consultor Senior SAP ABAP/BTP](https://haszno.com/hu/allasok/kulso/771604) – Brazil · **75**
 - [Consultor SAP Ariba SLP](https://haszno.com/hu/allasok/kulso/569145) – Brazil · **68**
 
 ## Emiteai Solucoes em Tecnologia Ltda (4)
@@ -564,10 +562,10 @@ Haszno Score: **78**/100
 
 ## Flex (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **74**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **74**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **69**
 
 ## Fortive (3)
 
@@ -606,13 +604,13 @@ Haszno Score: **63**/100
 
 ## GitLab (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Solutions Architect, LATAM Public Sector](https://haszno.com/hu/allasok/kulso/737444) – Brazil · remote · **83**
 - [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **74**
 - [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **74**
-- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **74**
-- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **74**
+- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **69**
+- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **69**
 
 ## GOOPER RH DIGITAL (2)
 
@@ -706,7 +704,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [DevOps e TI - Sênior](https://haszno.com/hu/allasok/kulso/771609) – Brazil · **70** · 🆕
+- [DevOps e TI - Sênior](https://haszno.com/hu/allasok/kulso/771609) – Brazil · **70**
 
 ## Hopper (1)
 
@@ -1164,7 +1162,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Brazil · **77** · 🆕
+- [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Brazil · **77**
 - [ANALISTA REQUISITOS PL](https://haszno.com/hu/allasok/kulso/533837) – Brazil · **60**
 
 ## Stellar Cyber (1)
@@ -1219,12 +1217,12 @@ Haszno Score: **65**/100
 
 ## TRM Labs (4)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **78**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **69**
-- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **77**
-- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **71**
+- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **72**
+- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **66**
 
 ## Truelogic (1)
 
@@ -1363,10 +1361,10 @@ Haszno Score: **75**/100
 
 ## Welo Global (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **81**
-- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **83**
+- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **78**
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **73**
 
 ## Wise (1)

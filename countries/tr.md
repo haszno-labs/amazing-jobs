@@ -10,9 +10,9 @@
 
 ## Bentego (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **71**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **66**
 
 ## Bosch Türkiye (1)
 

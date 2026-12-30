@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-149 open jobs · 107 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+150 open jobs · 107 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,12 +193,13 @@ Haszno Score: **66**/100
 
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **66**
 
-## DSV Road s. r. o. (2)
+## DSV Road s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **67**
-- [Freight Forwarder/ Disponent, disponentka - Strečno, Dolný Hričov](https://haszno.com/hu/allasok/kulso/567147) – Strečno · **71**
+- [Freight Forwarder/Disponent/ka, Senec](https://haszno.com/hu/allasok/kulso/785092) – Senec · **78**
+- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **69**
+- [Freight Forwarder/ Disponent, disponentka - Strečno, Dolný Hričov](https://haszno.com/hu/allasok/kulso/567147) – Strečno · **73**
 
 ## Duna Electronics, s.r.o. (2)
 

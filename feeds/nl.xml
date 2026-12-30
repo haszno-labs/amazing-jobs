@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T05:11:34.813Z</updated>
+  <updated>2026-12-30T07:11:28.406Z</updated>
+  <entry>
+    <title>Internship in Private Banking – ING Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/784952</id>
+    <link href="https://haszno.com/hu/allasok/kulso/784952"/>
+    <published>2026-12-30T03:25:45.000Z</published>
+    <updated>2026-12-30T03:25:45.000Z</updated>
+    <summary>Haszno Score 72/100</summary>
+  </entry>
   <entry>
     <title>Solutions Architect, Google Cloud – Beyond</title>
     <id>https://haszno.com/hu/allasok/kulso/784118</id>
@@ -397,13 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-29T04:55:18.595Z</updated>
     <summary>Holandsko · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené – Fareon-Z Nederland B.V.</title>
-    <id>https://haszno.com/hu/allasok/kulso/608730</id>
-    <link href="https://haszno.com/hu/allasok/kulso/608730"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-29T04:55:18.595Z</updated>
-    <summary>Holandsko · Haszno Score 74/100</summary>
   </entry>
 </feed>

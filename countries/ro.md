@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,018 open jobs · 552 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+2,019 open jobs · 552 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
 - [Beauty Sales Consultant - Showroom Băneasa](https://haszno.com/hu/allasok/kulso/774131) – eMAG – București · **72** · 🆕
@@ -18,8 +19,6 @@
 - [Customer Support - Italian - REMOTE](https://haszno.com/hu/allasok/kulso/772335) – TP Romania – Romania · remote · **80** · 🆕
 - [Farmacist Timisoara, Hunedoara, Hateg](https://haszno.com/hu/allasok/kulso/772336) – Help Net Farma – Timișoara · **74** · 🆕
 - [Customer Support - French - Hybrid Brasov](https://haszno.com/hu/allasok/kulso/772337) – TP Romania – Romania · remote · **82** · 🆕
-- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772338) – BT Mic – Pitești · **78** · 🆕
-- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – BT Mic – București · **78** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -155,9 +154,9 @@ Haszno Score: **57**/100
 
 ## AGRIMOL TRADE SRL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [REFERENT EXPORT](https://haszno.com/hu/allasok/kulso/633424) – București · **75**
+- [REFERENT EXPORT](https://haszno.com/hu/allasok/kulso/633424) – București · **73**
 
 ## AGROPARTNERS S.R.L. (1)
 
@@ -231,11 +230,12 @@ Haszno Score: **65**/100
 
 - [Farmacist- Sector 5](https://haszno.com/hu/allasok/kulso/612555) – București · **65**
 
-## AIS CLINICS &amp; HOSPITAL (1)
+## AIS CLINICS &amp; HOSPITAL (2)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
-- [Medic specialist/ Medic primar- Sector 5](https://haszno.com/hu/allasok/kulso/612834) – București · **67**
+- [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – București · **74** · 🆕
+- [Medic specialist/ Medic primar- Sector 5](https://haszno.com/hu/allasok/kulso/612834) – București · **72**
 
 ## Ajax Systems (1)
 
@@ -719,8 +719,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – București · **78** · 🆕
-- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772338) – Pitești · **78** · 🆕
+- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772339) – București · **78**
+- [Manager Relatii Clienti Microfinantare](https://haszno.com/hu/allasok/kulso/772338) – Pitești · **78**
 
 ## BT Pensii (1)
 
@@ -1606,9 +1606,9 @@ Haszno Score: **65**/100
 
 ## ENEA LUCIAN ÎNTREPRINDERE INDIVIDUALĂ (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Consultant asigurari si servicii financiare – PART-TIME / FULL-TIME](https://haszno.com/hu/allasok/kulso/633423) – București · remote · **59**
+- [Consultant asigurari si servicii financiare – PART-TIME / FULL-TIME](https://haszno.com/hu/allasok/kulso/633423) – București · remote · **57**
 
 ## ENGIE Servicii S.R.L. (4)
 
@@ -4302,8 +4302,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Stivuitorist - Reach Truck - Sector 2](https://haszno.com/hu/allasok/kulso/633421) – București · **82**
-- [Operator Productie/Stivuitorist - Sector 2](https://haszno.com/hu/allasok/kulso/633342) – București · **82**
+- [Stivuitorist - Reach Truck - Sector 2](https://haszno.com/hu/allasok/kulso/633421) – București · **80**
+- [Operator Productie/Stivuitorist - Sector 2](https://haszno.com/hu/allasok/kulso/633342) – București · **80**
 - [Operator productie - Fabrica lactate Sector 2](https://haszno.com/hu/allasok/kulso/633341) – București · **82**
 - [Stivuitorist - Sector 6](https://haszno.com/hu/allasok/kulso/633340) – București · **78**
 - [Mecanic intretinere utilaje - Sector 2](https://haszno.com/hu/allasok/kulso/633339) – București · **80**
@@ -4516,10 +4516,10 @@ Haszno Score: **66**/100
 
 ## UniCredit Bank (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [🎯 Relationship Manager Prime](https://haszno.com/hu/allasok/kulso/683140) – București · **80**
-- [Key Accounts Sales Manager](https://haszno.com/hu/allasok/kulso/633422) – București · **80**
+- [Key Accounts Sales Manager](https://haszno.com/hu/allasok/kulso/633422) – București · **78**
 
 ## UNIX Auto (1)
 
