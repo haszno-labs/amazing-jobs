@@ -1,6 +1,6 @@
 # Veresegyház · Hungary – Magyarország
 
-16 open jobs · 6 companies · Haszno Score 79/100
+16 open jobs · 6 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,11 +27,11 @@ Haszno Score: **76**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88**
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88**
-- [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **77**
+- [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **73**
 - [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **77**
 - [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **75**
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **78**

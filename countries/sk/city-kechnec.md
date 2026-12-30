@@ -78,9 +78,9 @@ Haszno Score: **70**/100
 - [Technik/technička preventívnej údržby (denné zmeny) pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574773) – Kechnec · **69**
 - [Inžinier/ka údržby pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574772) – Kechnec · **67**
 - [Tímlíder/ka údržby výrobných zariadení pre spoločnosť Magna Electronics Slovakia s.r.o. (12-hodinové zmeny)](https://haszno.com/hu/allasok/kulso/574771) – Kechnec · **67**
-- [Inžinier/ka systému kvality](https://haszno.com/hu/allasok/kulso/564295) – Kechnec · **76**
+- [Inžinier/ka systému kvality](https://haszno.com/hu/allasok/kulso/564295) – Kechnec · **73**
 - [Technik/technička laboratória - tester, analyzér pre PCBA dosky - Analyzér elektronických produktov](https://haszno.com/hu/allasok/kulso/564280) – Kechnec · **73**
-- [Inžinier/ka procesnej kvality](https://haszno.com/hu/allasok/kulso/556478) – Kechnec · **74**
+- [Inžinier/ka procesnej kvality](https://haszno.com/hu/allasok/kulso/556478) – Kechnec · **71**
 - [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **76**
 - [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Kechnec · **76**
 
@@ -92,12 +92,12 @@ Haszno Score: **77**/100
 
 ## Manuvia, a. s. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Skladník - picker (m,ž) - 12 hod-](https://haszno.com/hu/allasok/kulso/636609) – Kechnec, okres Košice - okolie · **78**
+- [Skladník - picker (m,ž) - 12 hod-](https://haszno.com/hu/allasok/kulso/636609) – Kechnec, okres Košice - okolie · **76**
 - [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **73**
 - [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **68**
-- [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **71**
+- [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **68**
 
 ## Marelli Kechnec Slovakia s.r.o. (2)
 

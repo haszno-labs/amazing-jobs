@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,656 open jobs · 1,094 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
+4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -403,15 +403,13 @@ Haszno Score: **82**/100
 - [Deputy Manager](https://haszno.com/hu/allasok/kulso/617421) – Canterbury · **80**
 - [Deputy Manager](https://haszno.com/hu/allasok/kulso/617353) – Ilford · **80**
 
-## Right Now Group (5)
+## Right Now Group (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Airfreight Operator](https://haszno.com/hu/allasok/kulso/612984) – West Drayton · **76**
 - [Air Import Operator](https://haszno.com/hu/allasok/kulso/610993) – Feltham · **78**
 - [Time Critical Export Operator](https://haszno.com/hu/allasok/kulso/610979) – West Drayton · **78**
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/554825) – Hounslow · **77**
-- [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **72**
 
 ## Rise Technical Recruitment Limited (36)
 
@@ -933,12 +931,6 @@ Haszno Score: **69**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/613962) – March · **69**
 
-## SNG (Sovereign Network Group) (1)
-
-Haszno Score: **68**/100
-
-- [Electrician](https://haszno.com/hu/allasok/kulso/557191) – Southampton · **68**
-
 ## Source4 Personnel Solutions (2)
 
 Haszno Score: **75**/100
@@ -972,15 +964,11 @@ Haszno Score: **71**/100
 
 - [Operations Supervisor](https://haszno.com/hu/allasok/kulso/548818) – Kingston Upon Thames · **71**
 
-## Spectrum IT Recruitment (5)
+## Spectrum IT Recruitment (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/618243) – Southampton · **76**
-- [IT Infrastructure &amp; Migration Engineer](https://haszno.com/hu/allasok/kulso/556659) – Redhill · **75**
-- [3rd Line Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/556658) – Redhill · **75**
-- [Software Developer - TypeScript / Node.js](https://haszno.com/hu/allasok/kulso/556657) – Southampton · **75**
-- [Senior Software Developer - Distributed Systems &amp; Integrations](https://haszno.com/hu/allasok/kulso/556656) – Southampton · **73**
 
 ## Specsavers (14)
 

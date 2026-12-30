@@ -22,7 +22,7 @@ Haszno Score: **79**/100
 - [Hľadáme Sestru (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592586) – Nemocnica AGEL Levice, SNP, Levice · **77**
 - [Hľadáme Sestru (m/ž) na oddelenie dlhodobo chorých v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592585) – Nemocnica AGEL Levice, SNP, Levice · **77**
 - [Staňte sa súčasťou nášho tímu – hľadáme Sestru (m/ž) na neonatologické oddelenie v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592584) – Nemocnica AGEL Levice, SNP, Levice · **77**
-- [Kuchár/Kuchárka (m/ž)](https://haszno.com/hu/allasok/kulso/591661) – Nemocnica AGEL Levice, SNP, Levice · **81**
+- [Kuchár/Kuchárka (m/ž)](https://haszno.com/hu/allasok/kulso/591661) – Nemocnica AGEL Levice, SNP, Levice · **77**
 - [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie fyziatrie, balneológie a liečebnej rehabilitácie (FRO) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588344) – Nemocnica AGEL Levice, SNP, Levice · **81**
 - [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie dlhodobo chorých (ODCH) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588343) – Nemocnica AGEL Levice, SNP, Levice · **81**
 - [Hľadáme praktickú sestru – asistenta (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588342) – Nemocnica AGEL Levice, SNP, Levice · **81**
@@ -39,13 +39,13 @@ Haszno Score: **76**/100
 
 ## ANDRITZ Slovakia s.r.o. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Hľadáme skúsenú šičku/šiča do stabilnej spoločnosti s dlhoročnou tradíciou](https://haszno.com/hu/allasok/kulso/588205) – Géňa, Levice · **81**
 - [Poďte si k nám privyrobiť pred Vianocami ako šič/šička.](https://haszno.com/hu/allasok/kulso/585060) – Švédska 1, Géňa, Levice · **79**
-- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **82**
-- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **84**
-- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **84**
+- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **79**
+- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **81**
+- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **81**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -164,8 +164,8 @@ Haszno Score: **81**/100
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **74**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **79**
-- [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **81**
-- [UX/UI Designer &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/590445) – Levice · **83**
+- [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **77**
+- [UX/UI Designer &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/590445) – Levice · **79**
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **83**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **83**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **83**

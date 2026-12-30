@@ -6,9 +6,9 @@
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – Stará Ľubovňa · **78**
+- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – Stará Ľubovňa · **76**
 
 ## GAS Familia, s.r.o. (2)
 
@@ -31,10 +31,10 @@ Haszno Score: **72**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544843) – Stará Ľubovňa · **72**
-- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544840) – Stará Ľubovňa · **76**
+- [Brigádnik - študent (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544843) – Stará Ľubovňa · **69**
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544840) – Stará Ľubovňa · **73**
 
 ## KOLLARDENT, s.r.o. (1)
 
@@ -95,6 +95,6 @@ Haszno Score: **79**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Poradca/Poradkyňa klienta Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/562244) – Stará Ľubovňa · **78**
+- [Poradca/Poradkyňa klienta Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/562244) – Stará Ľubovňa · **75**

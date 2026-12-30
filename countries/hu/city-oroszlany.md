@@ -1,13 +1,8 @@
 # Oroszlány · Hungary – Magyarország
 
-18 open jobs · 6 companies · Haszno Score 86/100 · 🆕 2 new in 24 h
+18 open jobs · 6 companies · Haszno Score 86/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Humán Navigátor Kft. – Oroszlány · **84** · 🆕
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Humán Navigátor Kft. – Oroszlány · **86** · 🆕
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -25,8 +20,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Oroszlány · **84** · 🆕
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Oroszlány · **86** · 🆕
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Oroszlány · **84**
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/771798) – Oroszlány · **86**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

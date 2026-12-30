@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-58 open jobs · 48 companies · Haszno Score 74/100
+58 open jobs · 48 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,9 +66,9 @@ Haszno Score: **75**/100
 
 ## Dustream production s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Odborný predajca I Prievidza I OC Korzo](https://haszno.com/hu/allasok/kulso/557157) – Prievidza · **82**
+- [Odborný predajca I Prievidza I OC Korzo](https://haszno.com/hu/allasok/kulso/557157) – Prievidza · **79**
 
 ## ECO PRODUKT s. r. o. (1)
 
@@ -85,9 +85,9 @@ Haszno Score: **79**/100
 
 ## FOKUS očná optika, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **82**
+- [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **79**
 
 ## Gymnázium V. B. Nedožerského (1)
 
@@ -103,9 +103,9 @@ Haszno Score: **80**/100
 
 ## HILKA Point, a. s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **71**
+- [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **67**
 - [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76**
 
 ## HRman s.r.o. (1)
@@ -116,9 +116,9 @@ Haszno Score: **73**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **78**
+- [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **75**
 
 ## Ing. Dušan Baranec N.B.D. (1)
 
@@ -134,11 +134,11 @@ Haszno Score: **66**/100
 
 ## Kaufland Slovenská republika v.o.s. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Prievidza · **78**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
-- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **73**
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **69**
 
 ## KOVOK PRIEVIDZA, s.r.o. (1)
 
@@ -285,9 +285,9 @@ Haszno Score: **76**/100
 
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **71**
+- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **68**
 
 ## Záložňa Breva (1)
 
@@ -297,7 +297,7 @@ Haszno Score: **74**/100
 
 ## ZDRAVÝ ŽIVOT, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **79**
+- [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **75**
 - [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **77**

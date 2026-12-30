@@ -6,9 +6,9 @@
 
 ## ABACUS MEDICINE (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **64**
+- [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **62**
 
 ## ASC Global (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **76**/100
 
 ## Guydeez (1)
 
-Haszno Score: **35**/100
+Haszno Score: **33**/100
 
-- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **35**
+- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **33**
 
 ## INFUSE (1)
 

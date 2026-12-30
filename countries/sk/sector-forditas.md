@@ -24,9 +24,9 @@ Haszno Score: **71**/100
 
 ## EMPIRE SK s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **68**
+- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **64**
 
 ## FREEDU - centrum vzdelávania (1)
 
@@ -65,9 +65,9 @@ Haszno Score: **68**/100
 
 ## Krúžky v škole o.z. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **71**
+- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **68**
 
 ## Logiscool Senec (1)
 
@@ -135,11 +135,11 @@ Haszno Score: **72**/100
 
 ## Veselá veda Slovensko o.z. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
 - [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
-- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **73**
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **73**
 - [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
 

@@ -30,9 +30,9 @@ Haszno Score: **81**/100
 
 ## Alan (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **63**
+- [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **61**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 
@@ -177,9 +177,9 @@ Haszno Score: **72**/100
 
 ## imec (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **68**
+- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **66**
 
 ## Jan De Nul Group (12)
 
@@ -245,9 +245,9 @@ Haszno Score: **65**/100
 
 ## MMbau SK, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Pripojte sa k nášmu tímu ako mechanik a zámočník v Belgicku](https://haszno.com/hu/allasok/kulso/565151) – Rijkevorsel, Belgicko · **69**
+- [Pripojte sa k nášmu tímu ako mechanik a zámočník v Belgicku](https://haszno.com/hu/allasok/kulso/565151) – Rijkevorsel, Belgicko · **66**
 
 ## MOOSE PROJECTS BV (1)
 
@@ -392,9 +392,9 @@ Haszno Score: **73**/100
 
 ## TEZA DROŻDŻ SPÓŁKA KOMANDYTOWA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **70**
+- [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **66**
 
 ## Umicore (27)
 

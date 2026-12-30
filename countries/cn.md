@@ -143,9 +143,9 @@ Haszno Score: **70**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **57**/100
+Haszno Score: **56**/100
 
-- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
+- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **53**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
 - [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **63**
 
@@ -176,11 +176,11 @@ Haszno Score: **71**/100
 
 ## Danaher (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **75**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **75**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **68**
 
 ## Deloitte (3)
@@ -266,9 +266,9 @@ Haszno Score: **75**/100
 
 ## Siemens (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **74**
+- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **72**
 
 ## STEMCELL Technologies Inc. (1)
 
@@ -309,9 +309,9 @@ Haszno Score: **74**/100
 
 ## Watts Water Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **65**
+- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **63**
 
 ## Welo Global (4)
 

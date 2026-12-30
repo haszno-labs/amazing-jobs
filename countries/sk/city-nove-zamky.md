@@ -6,9 +6,9 @@
 
 ## A&amp;V design, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Konštruktér, Rozpočtár- zámočníctvo](https://haszno.com/hu/allasok/kulso/557499) – Nové Zámky · **77**
+- [Konštruktér, Rozpočtár- zámočníctvo](https://haszno.com/hu/allasok/kulso/557499) – Nové Zámky · **74**
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
@@ -24,15 +24,15 @@ Haszno Score: **69**/100
 
 ## Autocentrum AAA Auto a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555482) – Nové Zámky · **73**
+- [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555482) – Nové Zámky · **69**
 
 ## Brantner Nové Zámky s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Strojník VZV](https://haszno.com/hu/allasok/kulso/591760) – Nové Zámky · **74**
+- [Strojník VZV](https://haszno.com/hu/allasok/kulso/591760) – Nové Zámky · **70**
 
 ## Bytkomfort - Servis, s.r.o. (2)
 
@@ -43,9 +43,9 @@ Haszno Score: **75**/100
 
 ## CASTRUM INVEST s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **79**
+- [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **76**
 
 ## Centrum oka, V-VISION, s.r.o. (1)
 
@@ -92,15 +92,15 @@ Haszno Score: **61**/100
 
 ## Fakultná nemocnica s poliklinikou Nové Zámky (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Lekár/ka na Ortopedickú kliniku s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/591713) – Nové Zámky · **68**
+- [Lekár/ka na Ortopedickú kliniku s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/591713) – Nové Zámky · **64**
 
 ## GASTRO - HAAL, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **79**
+- [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **75**
 - [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **74**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **77**
 
@@ -142,9 +142,9 @@ Haszno Score: **81**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **79**
+- [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **75**
 
 ## Manuvia, a. s. (2)
 
@@ -306,6 +306,6 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **84**
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **81**

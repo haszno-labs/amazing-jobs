@@ -1,6 +1,6 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-30 open jobs · 20 companies · Haszno Score 71/100
+30 open jobs · 20 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,9 +25,9 @@ Haszno Score: **67**/100
 
 ## Dom sociálnych služieb Senecio,n.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **64**
+- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **60**
 
 ## EAA &amp; recycling s.r.o. (1)
 

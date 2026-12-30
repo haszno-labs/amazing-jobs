@@ -395,9 +395,9 @@ Haszno Score: **76**/100
 
 ## LiveAboard.com BV (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **73**
+- [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **71**
 
 ## Motorola Solutions (1)
 

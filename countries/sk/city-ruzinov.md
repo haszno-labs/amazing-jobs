@@ -1,13 +1,12 @@
 # Ružinov · Slovakia – Szlovákia
 
-99 open jobs · 81 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+99 open jobs · 81 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
-- [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Special Service International SK s.r.o. – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
 
 ## 42 s. r. o. (1)
 
@@ -55,15 +54,15 @@ Haszno Score: **68**/100
 
 ## Bittner print s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Hľadáme pracovníka na dokončovacie práce do tlačiarne - finalizácia zákaziek](https://haszno.com/hu/allasok/kulso/575769) – Ivanská cesta 2C, Ružinov · **79**
+- [Hľadáme pracovníka na dokončovacie práce do tlačiarne - finalizácia zákaziek](https://haszno.com/hu/allasok/kulso/575769) – Ivanská cesta 2C, Ružinov · **75**
 
 ## BO - DENT s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **76**
+- [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **72**
 
 ## Bombay Express Bratislava, s. r. o. (1)
 
@@ -79,9 +78,9 @@ Haszno Score: **66**/100
 
 ## Brightpick s. r. o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **76**
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74**
 - [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **73**
@@ -130,9 +129,9 @@ Haszno Score: **68**/100
 
 ## CORIS-BRATISLAVA, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **79**
+- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **77**
 
 ## D66 s.r.o (1)
 
@@ -223,9 +222,9 @@ Haszno Score: **66**/100
 
 ## Kanal1 Group s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Kameraman/Strihač/Technik](https://haszno.com/hu/allasok/kulso/650956) – Gagarinova 10A, Ružinov · **76**
+- [Kameraman/Strihač/Technik](https://haszno.com/hu/allasok/kulso/650956) – Gagarinova 10A, Ružinov · **74**
 
 ## KTM CENTRAL EAST EUROPE s.r.o. (2)
 
@@ -272,10 +271,10 @@ Haszno Score: **74**/100
 
 ## Mestský súd Bratislava IV (2)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **69**
-- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **69**
+- [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **65**
+- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **65**
 
 ## MOVYS, a.s. (1)
 
@@ -297,9 +296,9 @@ Haszno Score: **68**/100
 
 ## News and Media Holding a.s. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Redaktor domáceho spravodajstva pre Nový Čas](https://haszno.com/hu/allasok/kulso/591768) – ROSUM, Bajkalská, Ružinov · **81**
+- [Redaktor domáceho spravodajstva pre Nový Čas](https://haszno.com/hu/allasok/kulso/591768) – ROSUM, Bajkalská, Ružinov · **77**
 - [Video Sales Manager pre novú TV platformu FLOMI](https://haszno.com/hu/allasok/kulso/587199) – ROSUM, Bajkalská, Ružinov · **79**
 - [Redaktor šoubizu pre denník Nový Čas](https://haszno.com/hu/allasok/kulso/574892) – ROSUM, Bajkalská, Ružinov · **81**
 
@@ -336,10 +335,10 @@ Haszno Score: **63**/100
 
 ## ProSmile Clinic, s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Hľadáme zubného lekára/lekárku s ambíciou neustále rásť a pôsobiť na špičkovej klinike - rozširujeme tím](https://haszno.com/hu/allasok/kulso/592545) – Mlynské nivy 49, Ružinov · **67**
-- [Správca / Správkyňa prevádzok a technickej údržby](https://haszno.com/hu/allasok/kulso/585752) – ProSmile Clinic, Mlynské nivy, Ružinov · **69**
+- [Správca / Správkyňa prevádzok a technickej údržby](https://haszno.com/hu/allasok/kulso/585752) – ProSmile Clinic, Mlynské nivy, Ružinov · **65**
 - [Hľadáme milú a usmievavú posilu na recepciu. Rozširujeme tím a na našu stomatologickú kliniku hľadáme práve Teba!](https://haszno.com/hu/allasok/kulso/574587) – Mlynské nivy 49, Ružinov · **71**
 
 ## PUELLAvone s.r.o. (1)
@@ -368,9 +367,9 @@ Haszno Score: **79**/100
 
 ## Shvets clinic s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Zubný lekár/zubná lekárka v Shvets Dental Clinic](https://haszno.com/hu/allasok/kulso/582075) – Drieňová 1G, Ružinov · **61**
+- [Zubný lekár/zubná lekárka v Shvets Dental Clinic](https://haszno.com/hu/allasok/kulso/582075) – Drieňová 1G, Ružinov · **57**
 
 ## Simon's Burger BA s. r. o. (1)
 
@@ -395,7 +394,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **84**/100
 
-- [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Pradiareň 1900, Svätoplukova, Ružinov · **84** · 🆕
+- [Bezpečnostný/á pracovník/čka - Biznis centrum BA](https://haszno.com/hu/allasok/kulso/778115) – Pradiareň 1900, Svätoplukova, Ružinov · **84**
 
 ## SPIRIT s.r.o. (1)
 

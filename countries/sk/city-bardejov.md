@@ -24,9 +24,9 @@ Haszno Score: **82**/100
 
 ## cafe de france s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/588413) – Partizánska 2850, Bardejov · **62**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/588413) – Partizánska 2850, Bardejov · **58**
 
 ## CIMBAĽÁK s.r.o. (4)
 
@@ -39,9 +39,9 @@ Haszno Score: **81**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **76**
+- [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **73**
 
 ## EKOMAX s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **76**/100
 
 ## Fond Židovského Dedičstva v Bardejove n.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **68**
+- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **64**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
@@ -81,9 +81,9 @@ Haszno Score: **82**/100
 
 ## Management Solutions, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **80**
+- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **77**
 
 ## Newport Group, a.s. (1)
 
@@ -154,9 +154,9 @@ Haszno Score: **68**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Osobný poradca/poradkyňa klienta Bardejov](https://haszno.com/hu/allasok/kulso/562246) – Bardejov · **80**
+- [Osobný poradca/poradkyňa klienta Bardejov](https://haszno.com/hu/allasok/kulso/562246) – Bardejov · **77**
 
 ## woodbard s. r. o. (1)
 

@@ -1,15 +1,14 @@
 # Győr · Hungary – Magyarország
 
-72 open jobs · 53 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+72 open jobs · 53 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/781583) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/781585) – Flexwork Hungary Kft. – Győr · **78** · 🆕
-- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Győr · **86** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -159,16 +158,16 @@ Haszno Score: **75**/100
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
+- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **83**
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
@@ -307,9 +306,9 @@ Haszno Score: **86**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **90**
+- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **85**
 
 ## SEGULA Technologies (1)
 
@@ -340,7 +339,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **86**/100
 
-- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – Győr · **86** · 🆕
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/783088) – Győr · **86**
 
 ## Unix Auto Kft. (1)
 

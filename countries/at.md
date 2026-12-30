@@ -1,15 +1,14 @@
 # Austria – Ausztria
 
-375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+375 open jobs · 52 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – ÖBB – Austria · **76** · 🆕
-- [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Sport &amp; Mode-Treff GmbH – Coburgstraße 53, 8970 Schladming, Österreich · **78** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -76,10 +75,10 @@ Haszno Score: **73**/100
 
 ## COSMO CONSULT (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **72**
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **72**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **70**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **70**
 
 ## Dedalus (1)
 
@@ -165,9 +164,9 @@ Haszno Score: **69**/100
 
 ## Fusion Consulting (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/626991) – Austria · **72**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/626991) – Austria · **70**
 
 ## GastroAgency s.r.o. (8)
 
@@ -331,28 +330,28 @@ Haszno Score: **73**/100
 
 ## pi-jobs GmbH (8)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **70**
 - [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **68**
-- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **80**
-- [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **82**
-- [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **80**
-- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **80**
-- [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **82**
-- [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **82**
+- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **77**
+- [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **79**
+- [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **77**
+- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **77**
+- [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **79**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **79**
 
 ## PKE (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **69**
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **67**
 
 ## Pytloun Hotels Management s.r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Operations Manager – nově otevřený Wellness hotel v Rakousku (m/ž)](https://haszno.com/hu/allasok/kulso/591667) – Baden, Österreich · **79**
+- [Operations Manager – nově otevřený Wellness hotel v Rakousku (m/ž)](https://haszno.com/hu/allasok/kulso/591667) – Baden, Österreich · **75**
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **79**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **68**
 
@@ -415,7 +414,7 @@ Haszno Score: **75**/100
 - [Mitarbeiter Lager (m/w/d), 20 Std./Woche, IM80](https://haszno.com/hu/allasok/kulso/764551) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Semriach](https://haszno.com/hu/allasok/kulso/764550) – Austria · **76**
 - [Samstagskraft Verkauf (m/w/d) - Ramsau](https://haszno.com/hu/allasok/kulso/764549) – Austria · **76**
-- [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - St. Lorenzen im…](https://haszno.com/hu/allasok/kulso/764548) – Austria · **78**
+- [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - St. Lorenzen im…](https://haszno.com/hu/allasok/kulso/764548) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **78**
 - [Mitarbeiter Personalverrechnung (m/w/d) 38,5 Std/Wo](https://haszno.com/hu/allasok/kulso/764546) – Austria · **80**
 - [Reinigungskraft (m/w/d) 38,5 Std./Wo - Wundschuh/Premstätten](https://haszno.com/hu/allasok/kulso/764545) – Austria · **78**
@@ -548,7 +547,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Coburgstraße 53, 8970 Schladming, Österreich · **78** · 🆕
+- [Sport 2000 Rankl - Schladming sucht Mitarbeiter für Skiverleih](https://haszno.com/hu/allasok/kulso/774110) – Coburgstraße 53, 8970 Schladming, Österreich · **78**
 - [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
 
 ## SSP Österreich GmbH (2)

@@ -18,9 +18,9 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **84**
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82**
 - [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **70**
 
 ## Bytový podnik Myjava spol. s r.o. (1)

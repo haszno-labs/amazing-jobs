@@ -18,11 +18,11 @@ Haszno Score: **73**/100
 
 ## Érdi Tankerületi Központ (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **70**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **70**
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **70**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **68**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **68**
 
 ## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (1)
 
@@ -58,9 +58,9 @@ Haszno Score: **77**/100
 
 ## Microse Kft (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **85**
+- [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **83**
 
 ## Prohuman Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 71/100
+30 open jobs · 25 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,10 +49,10 @@ Haszno Score: **79**/100
 
 ## Deloitte (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **73**
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **71**
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64**
 
 ## Evolveum s. r. o. (1)
 
@@ -68,15 +68,15 @@ Haszno Score: **73**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **75**
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **69**
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 
@@ -111,10 +111,10 @@ Haszno Score: **71**/100
 
 ## NMG Pharma GmbH (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82**
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **80**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **80**
 
 ## Siemens Healthcare s. r. o. (1)
 

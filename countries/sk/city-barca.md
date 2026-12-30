@@ -30,9 +30,9 @@ Haszno Score: **70**/100
 
 ## KOSIT a.s. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – Barca · **86**
+- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – Barca · **84**
 
 ## Load Control International SK s. r. o. (1)
 

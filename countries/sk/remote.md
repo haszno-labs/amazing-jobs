@@ -4902,7 +4902,7 @@ Haszno Score: **64**/100
 - [AI Safety Practitioner - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/648028) – remote · **61**
 - [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **74**
 - [Corporate Designer - Aesthetics Specialist](https://haszno.com/hu/allasok/kulso/648026) – remote · **71**
-- [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **71**
+- [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **69**
 - [AI Research Scientist - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/601688) – remote · **63**
 - [Health Communications Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599097) – remote · **61**
 - [Finance Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599096) – remote · **63**
@@ -5338,9 +5338,9 @@ Haszno Score: **73**/100
 
 ## MetalBear (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/628685) – remote · **80**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/628685) – remote · **78**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/609640) – remote · **73**
 - [Backend Software Engineer (Rust, Fully Remote)](https://haszno.com/hu/allasok/kulso/442764) – remote · **71**
 - [Backend Software Engineer (Rust, Fully Remote)](https://haszno.com/hu/allasok/kulso/442763) – remote · **71**

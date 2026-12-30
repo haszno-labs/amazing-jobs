@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-32 open jobs · 21 companies · Haszno Score 73/100
+32 open jobs · 21 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,9 +101,9 @@ Haszno Score: **58**/100
 
 ## POLLÁK ŠAĽA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **79**
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **76**
 
 ## Stredná odborná škola chovu koní a služieb - Lótenyésztési és Szolgáltatóipari Szakközépiskola, Štúrova 74, Šaľa (1)
 
@@ -113,9 +113,9 @@ Haszno Score: **66**/100
 
 ## Tatra banka, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **80**
+- [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **77**
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 

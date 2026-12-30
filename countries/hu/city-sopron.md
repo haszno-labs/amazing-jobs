@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 79/100
+15 open jobs · 12 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 

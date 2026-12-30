@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 73/100
+25 open jobs · 16 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,10 @@ Haszno Score: **69**/100
 
 ## BVK-PRO, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **82**
-- [Pridajte sa k nášmu tímu ako expert na Tekla Structures a navrhujte s nami budúcnosť](https://haszno.com/hu/allasok/kulso/565153) – Šamorín · **80**
+- [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **79**
+- [Pridajte sa k nášmu tímu ako expert na Tekla Structures a navrhujte s nami budúcnosť](https://haszno.com/hu/allasok/kulso/565153) – Šamorín · **77**
 
 ## CARD CASINO s.r.o. (1)
 

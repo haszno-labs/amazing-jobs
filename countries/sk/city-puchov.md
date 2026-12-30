@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-21 open jobs · 13 companies · Haszno Score 75/100
+21 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,13 +12,13 @@ Haszno Score: **71**/100
 
 ## Continental Tires Slovakia, s.r.o. (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Elektronik/čka - Údržba. Nástupný bonus 1000 eur.](https://haszno.com/hu/allasok/kulso/591003) – Púchov · **77**
+- [Elektronik/čka - Údržba. Nástupný bonus 1000 eur.](https://haszno.com/hu/allasok/kulso/591003) – Púchov · **73**
 - [Práca vo výrobe - transport materiálov manipulačnou technikou - školenie Ti zabezpečíme!](https://haszno.com/hu/allasok/kulso/567047) – Púchov · **75**
 - [Študuješ technický odbor? Získaj reálne skúsenosti s CAD, simuláciami a vývojom.](https://haszno.com/hu/allasok/kulso/566429) – Púchov · **77**
 - [IT Specialist for simulation software (m/f/d)](https://haszno.com/hu/allasok/kulso/557520) – Púchov · **75**
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/557377) – Púchov · **80**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/557377) – Púchov · **77**
 - [Pracujte u nás ako výrobný pracovník/čka - konfekcionár/konfekcionárka a získajte nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/550094) – Púchov · **80**
 - [Výrobný pracovník/čka - gumárenský priemysel. Atraktívne benefity a zabezpečené ubytovanie.](https://haszno.com/hu/allasok/kulso/549143) – Púchov · **80**
 
@@ -68,9 +68,9 @@ Haszno Score: **76**/100
 
 ## PIMA, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **76**
+- [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **72**
 
 ## PMB Slovakia, s.r.o. (1)
 

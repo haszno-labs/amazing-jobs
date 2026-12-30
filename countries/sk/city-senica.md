@@ -18,9 +18,9 @@ Haszno Score: **74**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **84**
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82**
 
 ## BYTSERVIS 2M s.r.o. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **76**/100
 
 ## CLUB Q PLAY s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Čašník/Čašníčka- Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/590299) – Senica · **76**
+- [Čašník/Čašníčka- Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/590299) – Senica · **72**
 
 ## ČSOB Finančná skupina (1)
 
@@ -146,14 +146,14 @@ Haszno Score: **74**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (7)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **86**
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **81**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **76**
-- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **81**
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **77**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)

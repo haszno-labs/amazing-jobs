@@ -90,9 +90,9 @@ Haszno Score: **80**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Farmaceut/ka - Pezinok](https://haszno.com/hu/allasok/kulso/565299) – Pezinok · **76**
+- [Farmaceut/ka - Pezinok](https://haszno.com/hu/allasok/kulso/565299) – Pezinok · **73**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -157,9 +157,9 @@ Haszno Score: **72**/100
 
 ## Personálna agentúra WORK s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **79**
+- [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **75**
 
 ## PLANEO (2)
 
@@ -183,9 +183,9 @@ Haszno Score: **67**/100
 
 ## Róbert Gašparík s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Predavač/ka mäsa a mäsových výrobkov - Pezinok](https://haszno.com/hu/allasok/kulso/590464) – Pezinok · **77**
+- [Predavač/ka mäsa a mäsových výrobkov - Pezinok](https://haszno.com/hu/allasok/kulso/590464) – Pezinok · **73**
 
 ## ŠIMÁK ZÁMOK PEZINOK (1)
 
@@ -215,10 +215,10 @@ Haszno Score: **70**/100
 
 ## Tatra banka, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **81**
-- [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **80**
+- [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **77**
 
 ## TERNO real estate s.r.o. (3)
 
@@ -236,6 +236,6 @@ Haszno Score: **69**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Poradca/Poradkyňa klienta Pezinok](https://haszno.com/hu/allasok/kulso/565163) – Pezinok · **78**
+- [Poradca/Poradkyňa klienta Pezinok](https://haszno.com/hu/allasok/kulso/565163) – Pezinok · **75**

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Head of IT Security](https://haszno.com/hu/allasok/kulso/783418) – IdomSoft Zrt. – 13th district of Budapest · **88** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
@@ -18,11 +18,6 @@
 - [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hapa AG – Hungary · **70** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Fusion Consulting – Hungary · remote · **80** · 🆕
 - [Render Wrangler](https://haszno.com/hu/allasok/kulso/769683) – Puppetworks Budapest Produkcios Kft. – Hungary · **75** · 🆕
-- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
-- [IT Infrastructure Manager](https://haszno.com/hu/allasok/kulso/777039) – Processhunt Kft. – Budapest · **88** · 🆕
-- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Processhunt Kft. – Budapest · **90** · 🆕
-- [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Powerprozesse – Budapest · remote · **78** · 🆕
-- [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Powerprozesse – Budapest · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -102,16 +97,16 @@ Haszno Score: **65**/100
 
 ## BairesDev (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – Budapest · remote · **80** · 🆕
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **68**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **65**
 
 ## Balatonfüredi Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Informatikai referens](https://haszno.com/hu/allasok/kulso/686434) – Balatonfüred · **77**
+- [Informatikai referens](https://haszno.com/hu/allasok/kulso/686434) – Balatonfüred · **75**
 
 ## Baromfi Coop Kft. (1)
 
@@ -237,11 +232,11 @@ Haszno Score: **69**/100
 
 ## Canonical (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/693667) – Budapest · remote · **79**
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/693666) – Budapest · remote · **81**
-- [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **76**
+- [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **74**
 
 ## Capgemini Magyarország Kft. (2)
 
@@ -380,7 +375,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **68**/100
 
-- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Budapest · **72** · 🆕
+- [Informatikaoktató diákmunka Csepelen!](https://haszno.com/hu/allasok/kulso/778059) – Budapest · **72**
 - [SZEREZZ GYAKORLATOT IT GYAKORNOKKÉNT!](https://haszno.com/hu/allasok/kulso/639216) – Budapest · **63**
 
 ## Diatron Medicinai Instrumentumok Zrt. (2)
@@ -491,10 +486,10 @@ Haszno Score: **78**/100
 
 ## EUROAPI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **73**
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **78**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **76**
 
 ## Eurofins (1)
 
@@ -906,10 +901,10 @@ Haszno Score: **76**/100
 
 ## MAVIR ZRt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Microsoft technológiai munkatárs](https://haszno.com/hu/allasok/kulso/678623) – Budapest · **73**
-- [IT Működéstámogatási gyakornok](https://haszno.com/hu/allasok/kulso/471664) – Budapest · **84**
+- [IT Működéstámogatási gyakornok](https://haszno.com/hu/allasok/kulso/471664) – Budapest · **81**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -1096,15 +1091,15 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Budapest · remote · **78** · 🆕
-- [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Budapest · remote · **80** · 🆕
+- [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Budapest · remote · **78**
+- [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Budapest · remote · **80**
 
 ## Processhunt Kft. (2)
 
 Haszno Score: **89**/100
 
-- [IT Infrastructure Manager](https://haszno.com/hu/allasok/kulso/777039) – Budapest · **88** · 🆕
-- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Budapest · **90** · 🆕
+- [IT Infrastructure Manager](https://haszno.com/hu/allasok/kulso/777039) – Budapest · **88**
+- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Budapest · **90**
 
 ## Profession Services (1)
 
@@ -1193,9 +1188,9 @@ Haszno Score: **86**/100
 
 ## SAP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **73**
+- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **71**
 
 ## SCADA GROUP (1)
 
@@ -1298,9 +1293,9 @@ Haszno Score: **84**/100
 
 ## SwiconGroup (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **70**
+- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **68**
 
 ## Swiss Medical Services Kft. (3)
 
@@ -1520,9 +1515,9 @@ Haszno Score: **72**/100
 
 ## World of Books (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **64**
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **62**
 
 ## WorldQuant (3)
 

@@ -32,9 +32,9 @@ Haszno Score: **71**/100
 
 ## JAKOS a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Agronóm](https://haszno.com/hu/allasok/kulso/557049) – Kostolište · **77**
+- [Agronóm](https://haszno.com/hu/allasok/kulso/557049) – Kostolište · **74**
 
 ## KKRE prvá správcovská, s.r.o. (1)
 
@@ -44,9 +44,9 @@ Haszno Score: **79**/100
 
 ## PD Uhrovec (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **72**
+- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **69**
 
 ## Roľnícke podielnícke družstvo Zuberec (1)
 

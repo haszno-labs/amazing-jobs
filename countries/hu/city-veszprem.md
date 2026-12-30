@@ -200,9 +200,9 @@ Haszno Score: **67**/100
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **81**
+- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **76**
 
 ## VÖRÖSKŐ Kft. (1)
 

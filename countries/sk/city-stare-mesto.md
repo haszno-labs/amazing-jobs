@@ -1,14 +1,14 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-34 open jobs · 29 companies · Haszno Score 73/100
+34 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **80**
+- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **78**
 
 ## AGEL SK a.s. (1)
 
@@ -103,9 +103,9 @@ Haszno Score: **74**/100
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Administratívno-ekonomická podpora](https://haszno.com/hu/allasok/kulso/557165) – Magistrát hlavného mesta Slovenskej republiky Bratislavy, Primaciálne námestie, Staré Mesto · **76**
+- [Administratívno-ekonomická podpora](https://haszno.com/hu/allasok/kulso/557165) – Magistrát hlavného mesta Slovenskej republiky Bratislavy, Primaciálne námestie, Staré Mesto · **73**
 
 ## Mediale s. r. o. (1)
 
@@ -115,9 +115,9 @@ Haszno Score: **66**/100
 
 ## Mr. Mo 420 s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Staré Mesto · **69**
+- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Staré Mesto · **67**
 
 ## Múzeum mesta Bratislavy (1)
 
@@ -127,10 +127,10 @@ Haszno Score: **69**/100
 
 ## NELIRENT, s. r. o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Sales manager](https://haszno.com/hu/allasok/kulso/591817) – Staré Mesto · **71**
-- [Údržbár(technik)](https://haszno.com/hu/allasok/kulso/591802) – Staré Mesto · **71**
+- [Sales manager](https://haszno.com/hu/allasok/kulso/591817) – Staré Mesto · **67**
+- [Údržbár(technik)](https://haszno.com/hu/allasok/kulso/591802) – Staré Mesto · **67**
 - [Účtovník/ka](https://haszno.com/hu/allasok/kulso/576317) – Staré Mesto · **73**
 
 ## Panta Rhei, s.r.o. (2)

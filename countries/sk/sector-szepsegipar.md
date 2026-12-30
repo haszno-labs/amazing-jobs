@@ -19,9 +19,9 @@ Haszno Score: **52**/100
 
 ## GOLDEN ROYAL Group, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **82**
+- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **80**
 
 ## L´ORÉAL Slovensko s. r. o. (1)
 

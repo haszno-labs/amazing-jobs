@@ -1,6 +1,6 @@
 # Detva · Slovakia – Szlovákia
 
-24 open jobs · 12 companies · Haszno Score 73/100
+24 open jobs · 12 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,10 @@ Haszno Score: **65**/100
 
 ## CELPO a.s. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Technický riaditeľ/Technická riaditeľka](https://haszno.com/hu/allasok/kulso/591759) – Celpo a.s., Areál PPS, Detva · **79**
-- [Mechatronik/mechatronička baliacich liniek](https://haszno.com/hu/allasok/kulso/565015) – Celpo a.s., Areál PPS, Detva · **82**
+- [Technický riaditeľ/Technická riaditeľka](https://haszno.com/hu/allasok/kulso/591759) – Celpo a.s., Areál PPS, Detva · **75**
+- [Mechatronik/mechatronička baliacich liniek](https://haszno.com/hu/allasok/kulso/565015) – Celpo a.s., Areál PPS, Detva · **79**
 - [Pracovník baliacej linky/Pracovníčka baliacej linky](https://haszno.com/hu/allasok/kulso/564300) – Celpo a.s., Areál PPS, Detva · **68**
 
 ## Chropynska Slovakia a. s. (5)

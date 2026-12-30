@@ -32,9 +32,9 @@ Haszno Score: **53**/100
 
 ## ACENSI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Développeur IA H/F](https://haszno.com/hu/allasok/kulso/697452) – Strasbourg, Grand Est, France · **69**
+- [Développeur IA H/F](https://haszno.com/hu/allasok/kulso/697452) – Strasbourg, Grand Est, France · **67**
 
 ## Ad's up Consulting (3)
 
@@ -126,9 +126,9 @@ Haszno Score: **53**/100
 
 ## B.T.D., s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – Francúzsko · **73**
+- [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – Francúzsko · **71**
 
 ## Bain &amp; Company (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **65**/100
 
 ## Dust (9)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
-- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **92**
+- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **90**
 - [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **91**
 - [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
 - [Senior Technical Solutions Engineer](https://haszno.com/hu/allasok/kulso/381720) – Paris · **91**
@@ -556,10 +556,10 @@ Haszno Score: **81**/100
 - [CDI Security Manager HQ &amp; Events International (F/M)](https://haszno.com/hu/allasok/kulso/549671) – Franta · **81**
 - [CDI – Digital &amp; Marketing Project Manager-Bulgari Hôtel…](https://haszno.com/hu/allasok/kulso/549670) – Franta · **79**
 - [Directeur.ice de Magasin – Saint-Germain-des-Prés (F/H)](https://haszno.com/hu/allasok/kulso/549669) – Franta · **79**
-- [Visual Merchandising Intern - Paris](https://haszno.com/hu/allasok/kulso/549668) – Franta · **84**
-- [TRAINING PROJECT MANAGER – TRAVEL RETAIL EUROPE](https://haszno.com/hu/allasok/kulso/549667) – Franta · **84**
-- [Stage - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/549666) – Franta · **82**
-- [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/549665) – Franta · **79**
+- [Visual Merchandising Intern - Paris](https://haszno.com/hu/allasok/kulso/549668) – Franta · **81**
+- [TRAINING PROJECT MANAGER – TRAVEL RETAIL EUROPE](https://haszno.com/hu/allasok/kulso/549667) – Franta · **81**
+- [Stage - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/549666) – Franta · **79**
+- [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/549665) – Franta · **76**
 - [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/546461) – Franta · **84**
 - [STAGE- Assistant Chef de Produit NONA SOURCE - Septembre…](https://haszno.com/hu/allasok/kulso/546459) – Franta · **84**
 - [Stage – Assistant chef(fe) de projet – Circularité &amp; Climat…](https://haszno.com/hu/allasok/kulso/546098) – Franta · **84**
@@ -956,9 +956,9 @@ Haszno Score: **85**/100
 
 ## Q-Tech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **70**
+- [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **68**
 
 ## Remote Labs SRL (1)
 

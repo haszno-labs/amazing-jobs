@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 41 new in 24 h
+710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Oversee – Poland · **70** · 🆕
 - [Senior SAP Functional Consultant (FI/CO &amp; S/4HANA)](https://haszno.com/hu/allasok/kulso/783742) – Spyrosoft Ltd – Poland · **83** · 🆕
@@ -45,8 +45,6 @@
 - [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Affirm – Poland · remote · **82** · 🆕
 - [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Affirm – Poland · remote · **80** · 🆕
 - [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Affirm – Poland · remote · **82** · 🆕
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Affirm – Poland · remote · **82** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 360dialog (3)
 
@@ -72,8 +70,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **82** · 🆕
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **82** · 🆕
+- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **82**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **82**
 - [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **82** · 🆕
 - [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **80** · 🆕
 - [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **82** · 🆕
@@ -784,9 +782,9 @@ Haszno Score: **75**/100
 
 ## Mirek s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Vodíč dodávky do 3.5 t - Nábytok Mirek](https://haszno.com/hu/allasok/kulso/565024) – Poľsko · **77**
+- [Vodíč dodávky do 3.5 t - Nábytok Mirek](https://haszno.com/hu/allasok/kulso/565024) – Poľsko · **74**
 
 ## Moniepoint (2)
 
@@ -1100,11 +1098,11 @@ Haszno Score: **88**/100
 
 ## Sphera (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **70**
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **70**
-- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **70**
+- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **68**
 
 ## Spyrosoft Ltd (4)
 

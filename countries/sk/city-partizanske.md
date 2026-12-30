@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
-- [Klientsky poradca/poradkyňa, Partizánske](https://haszno.com/hu/allasok/kulso/557378) – Partizánske · **64**
+- [Klientsky poradca/poradkyňa, Partizánske](https://haszno.com/hu/allasok/kulso/557378) – Partizánske · **61**
 
 ## HAPPE s.r.o. (1)
 

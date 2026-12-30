@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-35 open jobs · 25 companies · Haszno Score 71/100
+35 open jobs · 25 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,9 +73,9 @@ Haszno Score: **74**/100
 
 ## Medicínske zariadenie Mlynská dolina s r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Sestra v neštátnom ambulantnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/588449) – Poliklinika Mlynská dolina, Staré Grunty, Karlova Ves · **68**
+- [Sestra v neštátnom ambulantnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/588449) – Poliklinika Mlynská dolina, Staré Grunty, Karlova Ves · **64**
 
 ## N I K É , spol. s r.o. (1)
 
@@ -147,16 +147,16 @@ Haszno Score: **75**/100
 
 ## TURINI s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Predavač/predavačka](https://haszno.com/hu/allasok/kulso/594860) – Riviéra, Karlova Ves · **60**
-- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **69**
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **65**
 
 ## Univerzita Komenského v Bratislave, Rektorát (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Stolár / stolárka - montážnik / montážnička](https://haszno.com/hu/allasok/kulso/590362) – Mlyny UK, Staré Grunty, Karlova Ves · **73**
+- [Stolár / stolárka - montážnik / montážnička](https://haszno.com/hu/allasok/kulso/590362) – Mlyny UK, Staré Grunty, Karlova Ves · **69**
 
 ## WHC Slovakia s.r.o. (1)
 

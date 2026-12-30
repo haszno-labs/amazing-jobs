@@ -1,14 +1,13 @@
 # Malaysia – Malajzia
 
-26 open jobs · 22 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+26 open jobs · 22 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Creative Strategist (Brand Manager)](https://haszno.com/hu/allasok/kulso/782926) – Dr. Paws – Malaysia · **70** · 🆕
 - [Senior Manager, Security Engineering and Operations](https://haszno.com/hu/allasok/kulso/771733) – Jonas Software – Malaysia · **80** · 🆕
-- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – New Energy Nexus – Malaysia · **73** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -76,7 +75,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – Malaysia · **73** · 🆕
+- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – Malaysia · **73**
 
 ## NOUS AI, Inc. (1)
 
@@ -142,6 +141,6 @@ Haszno Score: **68**/100
 
 ## U Mobile (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **75**
+- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **70**

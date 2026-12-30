@@ -1,12 +1,8 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-52 open jobs · 32 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+52 open jobs · 32 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská katolícka charita – Spišská Nová Ves · **72** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
@@ -55,9 +51,9 @@ Haszno Score: **73**/100
 
 ## FENERA s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Koordinátor/ka prevádzky a zákaziek / Office Manager – FENERA](https://haszno.com/hu/allasok/kulso/557390) – Spišská Nová Ves · **69**
+- [Koordinátor/ka prevádzky a zákaziek / Office Manager – FENERA](https://haszno.com/hu/allasok/kulso/557390) – Spišská Nová Ves · **66**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -130,9 +126,9 @@ Haszno Score: **81**/100
 
 ## Performia s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Osobný /á asistent/ka riaditeľky pre podporu predaja](https://haszno.com/hu/allasok/kulso/548772) – Spišská Nová Ves · **76**
+- [Osobný /á asistent/ka riaditeľky pre podporu predaja](https://haszno.com/hu/allasok/kulso/548772) – Spišská Nová Ves · **73**
 
 ## Portador Global Spedition s.r.o. (1)
 
@@ -161,9 +157,9 @@ Haszno Score: **79**/100
 
 ## SERIO s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **77**
+- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **73**
 
 ## SLOVNORMAL, s.r.o. (1)
 
@@ -175,7 +171,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská Nová Ves · **72** · 🆕
+- [Sestra ADOS Charitas Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/778096) – Spišská Nová Ves · **72**
 - [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **71**
 
 ## TAURIS, a.s. (1)
@@ -216,6 +212,6 @@ Haszno Score: **76**/100
 
 ## Záložňa Breva (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **76**
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74**

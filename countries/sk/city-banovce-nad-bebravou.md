@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-38 open jobs · 22 companies · Haszno Score 73/100
+38 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,7 +12,7 @@ Haszno Score: **69**/100
 
 ## ALPHA Slovakia s. r. o. (10)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Technik údržby - elektrikár](https://haszno.com/hu/allasok/kulso/609180) – Bánovce nad Bebravou · **76**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/609179) – Bánovce nad Bebravou · **76**
@@ -23,13 +23,13 @@ Haszno Score: **74**/100
 - [Nákupca/Nákupkyňa granulátu a plastových dielov](https://haszno.com/hu/allasok/kulso/576421) – Bánovce nad Bebravou · **73**
 - [Tím líder/ka - R2 oprava lakovaných dielov](https://haszno.com/hu/allasok/kulso/575758) – Bánovce nad Bebravou · **73**
 - [Operátor/Operátorka výroby - práca na 3 zmeny](https://haszno.com/hu/allasok/kulso/567028) – Bánovce nad Bebravou · **73**
-- [IT špecialista/špecialistka, ERP a Business Intelligence](https://haszno.com/hu/allasok/kulso/565012) – Bánovce nad Bebravou · **76**
+- [IT špecialista/špecialistka, ERP a Business Intelligence](https://haszno.com/hu/allasok/kulso/565012) – Bánovce nad Bebravou · **73**
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Farmaceut/Farmaceutka (M/Ž) - nová lekáreň Bánovce nad Bebravou](https://haszno.com/hu/allasok/kulso/557373) – Bánovce nad Bebravou · **76**
+- [Farmaceut/Farmaceutka (M/Ž) - nová lekáreň Bánovce nad Bebravou](https://haszno.com/hu/allasok/kulso/557373) – Bánovce nad Bebravou · **73**
 
 ## BILLA s.r.o. (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **57**/100
 
 ## Formel D Slovakia s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Hľadáme skúseného vodiča VZV s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556694) – Bánovce nad Bebravou · **80**
+- [Hľadáme skúseného vodiča VZV s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556694) – Bánovce nad Bebravou · **77**
 
 ## Gi Group HR Services Slovakia s.r.o. (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **74**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **71**
+- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **67**
 
 ## Lekárne Dr.Max (1)
 
@@ -90,10 +90,10 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **60**
-- [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **71**
+- [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **67**
 
 ## MAN Components s.r.o. (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **82**/100
 
 ## PD Uhrovec (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **72**
+- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **69**
 
 ## QLF Slovakia s. r. o. (1)
 

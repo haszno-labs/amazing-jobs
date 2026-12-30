@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
+308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
@@ -31,8 +31,6 @@
 - [Lakatos, Hegesztő](https://haszno.com/hu/allasok/kulso/769778) – Als Technika Gyártó Kereskedelmi és Szolgáltató Kft. – Feked · **78** · 🆕
 - [Ingatlanreferensek](https://haszno.com/hu/allasok/kulso/769750) – Gold House Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Humán Navigátor Kft. – Oroszlány · **84** · 🆕
-- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Royal Traktor Zrt. – Kecskemét · **86** · 🆕
 
 ## AFRY (1)
 
@@ -534,9 +532,9 @@ Haszno Score: **83**/100
 
 ## Győri Tankerületi Központ (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **77**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
@@ -599,7 +597,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **84**/100
 
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Oroszlány · **84** · 🆕
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/777056) – Oroszlány · **84**
 
 ## Humanfield Kft. (1)
 
@@ -987,9 +985,9 @@ Haszno Score: **89**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **90**
+- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **85**
 
 ## Profession Services (5)
 
@@ -1053,9 +1051,9 @@ Haszno Score: **65**/100
 
 ## Rheinmetall (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **84**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **82**
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **72**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **77**
 
@@ -1081,7 +1079,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **86**/100
 
-- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Kecskemét · **86** · 🆕
+- [Festő , gipszkartonos](https://haszno.com/hu/allasok/kulso/775561) – Kecskemét · **86**
 
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 
@@ -1195,9 +1193,9 @@ Haszno Score: **78**/100
 
 ## STRABAG (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **77**
+- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **75**
 
 ## Szebb Otthon Kft. (1)
 
@@ -1337,9 +1335,9 @@ Haszno Score: **78**/100
 
 ## Veolia (3)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
-- [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
+- [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **80**
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **92**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **92**
 
@@ -1363,9 +1361,9 @@ Haszno Score: **80**/100
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **81**
+- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **76**
 
 ## Village Service Center Kft. (2)
 

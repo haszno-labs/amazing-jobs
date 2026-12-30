@@ -18,9 +18,9 @@ Haszno Score: **82**/100
 
 ## BAM - EKO a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Recepčný - recepčná- Concierge](https://haszno.com/hu/allasok/kulso/590350) – Sedlárska 8, Bratislava · **73**
+- [Recepčný - recepčná- Concierge](https://haszno.com/hu/allasok/kulso/590350) – Sedlárska 8, Bratislava · **69**
 
 ## BANCO CASINO SLOVAKIA a.s. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **77**/100
 
 ## CASINO RESPECT s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Dealer (ka) /Inšpektor (ka) živej hry v kasíne](https://haszno.com/hu/allasok/kulso/588396) – Topoľčany · **77**
+- [Dealer (ka) /Inšpektor (ka) živej hry v kasíne](https://haszno.com/hu/allasok/kulso/588396) – Topoľčany · **73**
 
 ## DONGWON SK, s.r.o. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **62**/100
 
 ## JOB FARM s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/581937) – Bratislavský kraj · **81**
+- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/581937) – Bratislavský kraj · **77**
 
 ## KFTS s.r.o. (1)
 
@@ -91,9 +91,9 @@ Haszno Score: **81**/100
 
 ## SLOVCLEAN a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/588486) – Bratislavský kraj · **81**
+- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/588486) – Bratislavský kraj · **77**
 
 ## Slovenská inšpekcia životného prostredia (6)
 

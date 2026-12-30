@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-150 open jobs · 100 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+150 open jobs · 100 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Aprende Institute – Mexico · **75** · 🆕
 - [Direct Response Creative Strategist](https://haszno.com/hu/allasok/kulso/783705) – Reach Digital – Mexico · **70** · 🆕
@@ -19,7 +19,6 @@
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Samsara – Mexico · remote · **80** · 🆕
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Smile Train – Mexico · **73** · 🆕
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Sezzle – Mexico · **75** · 🆕
-- [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Samsara – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -495,7 +494,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Mexico · remote · **80** · 🆕
-- [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **77** · 🆕
+- [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **77**
 - [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **80**
 - [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76**

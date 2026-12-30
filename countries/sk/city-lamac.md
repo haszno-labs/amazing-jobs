@@ -12,7 +12,7 @@ Haszno Score: **73**/100
 - [Sestra na Centrálnych operačných sálach (so špecializáciou aj bez špecializácie) (m/ž)](https://haszno.com/hu/allasok/kulso/588199) – Cinre, Ivana Kadlečíka, Lamač · **73**
 - [Sanitár na centrálnych operačných sálach (m/ž)](https://haszno.com/hu/allasok/kulso/588198) – Cinre, Ivana Kadlečíka, Lamač · **73**
 - [Sestra na oddelení arytmológie (so špecializáciou aj bez špecializácie) (m/ž)](https://haszno.com/hu/allasok/kulso/588197) – Cinre, Ivana Kadlečíka, Lamač · **73**
-- [Sestra na arytmologickej ambulancii (m/ž)](https://haszno.com/hu/allasok/kulso/557144) – Cinre, Ivana Kadlečíka, Lamač · **74**
+- [Sestra na arytmologickej ambulancii (m/ž)](https://haszno.com/hu/allasok/kulso/557144) – Cinre, Ivana Kadlečíka, Lamač · **71**
 
 ## EDO KIN group,s.r.o. (4)
 
@@ -43,15 +43,15 @@ Haszno Score: **79**/100
 
 ## SG Auto s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **69**
+- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **67**
 
 ## SIESTA REAL ESTATE s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65**
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **63**
 
 ## SPIRIT s.r.o. (1)
 

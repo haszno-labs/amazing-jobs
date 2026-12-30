@@ -114,9 +114,9 @@ Haszno Score: **64**/100
 
 ## Devoteam (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **78**
+- [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **76**
 
 ## EDP (1)
 
@@ -167,10 +167,10 @@ Haszno Score: **72**/100
 
 ## Gopuff (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74**
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **68**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **66**
 
 ## Guesty (1)
 
@@ -284,9 +284,9 @@ Haszno Score: **70**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **83**
+- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **81**
 
 ## TLG Global (1)
 

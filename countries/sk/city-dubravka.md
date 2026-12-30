@@ -57,10 +57,10 @@ Haszno Score: **71**/100
 
 ## HardWood VetCare j. s. a. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **71**
-- [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **72**
+- [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **69**
 
 ## Leadec s. r. o. (1)
 

@@ -1,12 +1,8 @@
 # Vrbové · Slovakia – Szlovákia
 
-22 open jobs · 5 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+22 open jobs · 5 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – INDEX NOSLUŠ s.r.o. – Vrbové · **80** · 🆕
 
 ## Danfoss (2)
 
@@ -19,7 +15,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – Vrbové · **80** · 🆕
+- [Celoročná brigáda vo Vrbovom (pri Piešťanoch) - pokladňa/ dokladanie - týždenné vyplácanie](https://haszno.com/hu/allasok/kulso/775644) – Vrbové · **80**
 
 ## MAML trade s.r.o. (1)
 
@@ -35,7 +31,7 @@ Haszno Score: **76**/100
 
 ## Semikron Danfoss, s.r.o. (17)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/595065) – Šteruská 3, Vrbové · **70**
 - [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **81**
@@ -53,4 +49,4 @@ Haszno Score: **81**/100
 - [Administrátor/ Administrátorka spracovania objednávok](https://haszno.com/hu/allasok/kulso/576592) – Vrbové · **81**
 - [Servisný technik/ Servisná technička - Meracie zariadenia](https://haszno.com/hu/allasok/kulso/574860) – Šteruská cesta, Vrbové · **81**
 - [Servisný technik/ Servisná technička - IT](https://haszno.com/hu/allasok/kulso/574859) – Šteruská cesta, Vrbové · **81**
-- [Servisný/á špecialista/tka - Programovanie](https://haszno.com/hu/allasok/kulso/549549) – Vrbové · **84**
+- [Servisný/á špecialista/tka - Programovanie](https://haszno.com/hu/allasok/kulso/549549) – Vrbové · **81**

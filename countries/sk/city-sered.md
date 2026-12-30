@@ -18,10 +18,10 @@ Haszno Score: **57**/100
 
 ## BIC Slovakia, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **79**
-- [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **82**
+- [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **79**
 
 ## Centrum pre deti a rodiny Sereď (2)
 
@@ -39,9 +39,9 @@ Haszno Score: **65**/100
 
 ## DUBLEZ, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Operátor/ka výroby na laserových zariadeniach](https://haszno.com/hu/allasok/kulso/557050) – Niklová 2190, Sereď · **77**
+- [Operátor/ka výroby na laserových zariadeniach](https://haszno.com/hu/allasok/kulso/557050) – Niklová 2190, Sereď · **74**
 
 ## FM SLOVENSKÁ, s.r.o. (5)
 
@@ -88,9 +88,9 @@ Haszno Score: **81**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Bezpečnostný pracovník - objekt DHL Sereď](https://haszno.com/hu/allasok/kulso/557273) – Sereď · **74**
+- [Bezpečnostný pracovník - objekt DHL Sereď](https://haszno.com/hu/allasok/kulso/557273) – Sereď · **71**
 
 ## Lekárne Dr.Max (1)
 

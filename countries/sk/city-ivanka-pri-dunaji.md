@@ -41,9 +41,9 @@ Haszno Score: **66**/100
 
 ## Orange Slovensko, a.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **67**
+- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **64**
 
 ## PRO Business Solutions s.r.o. (1)
 
@@ -53,9 +53,9 @@ Haszno Score: **81**/100
 
 ## Slovak Parcel Service s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vedúci/vedúca colnej deklarácie](https://haszno.com/hu/allasok/kulso/588463) – Ivanka pri Dunaji · **81**
+- [Vedúci/vedúca colnej deklarácie](https://haszno.com/hu/allasok/kulso/588463) – Ivanka pri Dunaji · **77**
 
 ## Študentský servis, s.r.o. (1)
 

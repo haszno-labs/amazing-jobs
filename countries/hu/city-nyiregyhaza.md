@@ -121,9 +121,9 @@ Haszno Score: **75**/100
 
 ## Nyíregyházi Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **75**
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **73**
 
 ## Nyirsegviz Zrt. (2)
 

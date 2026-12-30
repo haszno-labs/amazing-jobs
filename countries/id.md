@@ -1,15 +1,14 @@
 # Indonesia – Indonézia
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **75** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – WRS Health – Indonesia · **75** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – WRS Health – Indonesia · **75** · 🆕
 
 ## AccorHotel (1)
 
@@ -98,9 +97,9 @@ Haszno Score: **65**/100
 
 ## Shippit (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **66**
 - [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **66**
 
 ## Tether Operations Limited (1)
@@ -126,5 +125,5 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **75** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **75**
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **75** · 🆕

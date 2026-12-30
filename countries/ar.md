@@ -1,17 +1,16 @@
 # Argentina – Argentína
 
-65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – WRS Health – Argentina · **75** · 🆕
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Sezzle – Argentina · **75** · 🆕
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Stefanini – Argentina · **77** · 🆕
 
 ## Allata (1)
 
@@ -242,7 +241,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77** · 🆕
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77**
 
 ## Superside (1)
 

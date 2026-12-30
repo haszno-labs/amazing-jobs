@@ -24,9 +24,9 @@ Haszno Score: **70**/100
 
 ## Den Braven SK s.r.o. - stavebná chémia profesionálov (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Fakturant/fakturantka](https://haszno.com/hu/allasok/kulso/557371) – Bernolákovo · **79**
+- [Fakturant/fakturantka](https://haszno.com/hu/allasok/kulso/557371) – Bernolákovo · **76**
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
@@ -81,6 +81,6 @@ Haszno Score: **77**/100
 
 ## VitaPlanet, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **74**
+- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **70**

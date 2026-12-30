@@ -1,16 +1,15 @@
 # South Korea – Dél-Korea
 
-36 open jobs · 20 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+36 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Manager of Talent &amp; Learning](https://haszno.com/hu/allasok/kulso/783674) – Mitalent Consulting – South Korea · **70** · 🆕
 - [Chief Operating &amp; Strategy Officer](https://haszno.com/hu/allasok/kulso/783719) – Blendbee Executive Search &amp; Talent Development – South Korea · **70** · 🆕
 - [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – Inco Network – South Korea · **73** · 🆕
 - [Software Engineer, AI Agents, Seoul at a $30B AI Agent Company\: Top of the Korean Market + Equity, Founding Korea Team](https://haszno.com/hu/allasok/kulso/773106) – Harper – Seoul, South Korea · **78** · 🆕
-- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – New Energy Nexus – South Korea · **73** · 🆕
 
 ## Aghanim (1)
 
@@ -79,9 +78,9 @@ Haszno Score: **68**/100
 
 ## Hyundai AutoEver (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **69**
+- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **67**
 
 ## Hyundai Motor Company (1)
 
@@ -117,7 +116,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **73** · 🆕
+- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **73**
 
 ## Precision Medicine Group (2)
 

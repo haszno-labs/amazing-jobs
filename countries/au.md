@@ -206,9 +206,9 @@ Haszno Score: **72**/100
 
 ## Humanforce (1)
 
-Haszno Score: **69**/100
+Haszno Score: **62**/100
 
-- [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **69**
+- [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **62**
 
 ## I-MED Radiology (1)
 
@@ -218,9 +218,9 @@ Haszno Score: **70**/100
 
 ## IAG (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **78**
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **76**
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **73**
 
 ## infisical (1)
@@ -252,10 +252,10 @@ Haszno Score: **73**/100
 
 ## LINC Education (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **66**
 
 ## MedHealth (1)
 
@@ -384,9 +384,9 @@ Haszno Score: **70**/100
 
 ## Vivanti Consulting (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/698121) – Canberra, Australian Capital Territory, Australia · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/698121) – Canberra, Australian Capital Territory, Australia · **69**
 
 ## Welo Global (1)
 

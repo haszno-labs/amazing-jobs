@@ -44,9 +44,9 @@ Haszno Score: **67**/100
 
 ## PETRAMED s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/591797) – PETRAMED, Slovenských dobrovoľníkov, Čadca · **76**
+- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/591797) – PETRAMED, Slovenských dobrovoľníkov, Čadca · **72**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
@@ -62,9 +62,9 @@ Haszno Score: **81**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **74**
+- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **71**
 
 ## Slovexperta, s.r.o. (1)
 

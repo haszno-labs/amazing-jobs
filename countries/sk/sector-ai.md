@@ -1,19 +1,18 @@
 # AI – MI · Slovakia – Szlovákia
 
-62 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+62 open jobs · 41 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Lenovo – Bratislava · **80** · 🆕
-- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – HP24 s. r. o. – Slovakia · **63** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Senior AI Architect (M/F)](https://haszno.com/hu/allasok/kulso/590255) – Mýtna 48, Bratislava · **76**
+- [Senior AI Architect (M/F)](https://haszno.com/hu/allasok/kulso/590255) – Mýtna 48, Bratislava · **72**
 
 ## ATEM Services s. r. o. (1)
 
@@ -41,9 +40,9 @@ Haszno Score: **78**/100
 
 ## Caterpillar Slovakia, s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/591749) – Košice · **73**
+- [Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/591749) – Košice · **69**
 - [Senior Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/554925) – Košice · **73**
 
 ## CGI Slovakia s. r. o. (1)
@@ -54,9 +53,9 @@ Haszno Score: **69**/100
 
 ## Cisco (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **75**
+- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **73**
 
 ## Cloudbeds (1)
 
@@ -104,9 +103,9 @@ Haszno Score: **73**/100
 
 ## ESET, spol. s r.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [AI Researcher for AI Stack Security (m/f/n)](https://haszno.com/hu/allasok/kulso/591803) – Bratislava · **61**
+- [AI Researcher for AI Stack Security (m/f/n)](https://haszno.com/hu/allasok/kulso/591803) – Bratislava · **57**
 - [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **61**
 - [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **64**
 
@@ -126,13 +125,13 @@ Haszno Score: **83**/100
 
 Haszno Score: **63**/100
 
-- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – Slovakia · **63** · 🆕
+- [Obchodný zástupca – Automotive &amp; AI Software (m/ž)](https://haszno.com/hu/allasok/kulso/772032) – Slovakia · **63**
 
 ## ING Hubs Slovakia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **78**
+- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **75**
 
 ## KONE Business Services (1)
 
@@ -175,10 +174,10 @@ Haszno Score: **61**/100
 
 ## Pro HR (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **68**
-- [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **73**
+- [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **69**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **69**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **73**
 
@@ -272,6 +271,6 @@ Haszno Score: **79**/100
 
 ## Zurich Insurance Company Ltd, organizačná zložka (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **81**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **77**

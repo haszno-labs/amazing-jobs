@@ -1,16 +1,13 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+28 open jobs · 24 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Grano Invest Kft. – Hungary · **70** · 🆕
 - [Mezőgazdasági gépszerelő/autószerelő](https://haszno.com/hu/allasok/kulso/769810) – Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. – Algyo · **81** · 🆕
-- [Erdészeti gép értékesítő](https://haszno.com/hu/allasok/kulso/781747) – Royal Traktor Zrt. – Kecskemét · **90** · 🆕
-- [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Royal Traktor Zrt. – Mátészalka · **88** · 🆕
-- [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Tettye Forrásház Zrt. – Pécs · **86** · 🆕
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -121,8 +118,8 @@ Haszno Score: **86**/100
 
 Haszno Score: **89**/100
 
-- [Erdészeti gép értékesítő](https://haszno.com/hu/allasok/kulso/781747) – Kecskemét · **90** · 🆕
-- [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Mátészalka · **88** · 🆕
+- [Erdészeti gép értékesítő](https://haszno.com/hu/allasok/kulso/781747) – Kecskemét · **90**
+- [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Mátészalka · **88**
 
 ## Staphyt Hungary Kft. (1)
 
@@ -146,7 +143,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **86**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Pécs · **86** · 🆕
+- [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Pécs · **86**
 
 ## Top Estate Kft. (1)
 

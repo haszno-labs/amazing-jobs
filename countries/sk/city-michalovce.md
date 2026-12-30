@@ -67,9 +67,9 @@ Haszno Score: **66**/100
 
 ## Lepal Technik Michalovce, spol. s r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Predajca / Predajkyňa vodoinštalačného sortimentu v Lepal Technik](https://haszno.com/hu/allasok/kulso/588415) – Okružná 2, Michalovce · **68**
+- [Predajca / Predajkyňa vodoinštalačného sortimentu v Lepal Technik](https://haszno.com/hu/allasok/kulso/588415) – Okružná 2, Michalovce · **64**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -155,7 +155,7 @@ Haszno Score: **82**/100
 - [Production Operator](https://haszno.com/hu/allasok/kulso/585790) – Priemyselný park 3, Michalovce · **81**
 - [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **81**
 - [Advanced Operations Project Engineer Ostomy Care](https://haszno.com/hu/allasok/kulso/576727) – Priemyselný park 3, Michalovce · **83**
-- [Technical Production Operator](https://haszno.com/hu/allasok/kulso/565160) – Priemyselný park 3, Michalovce · **84**
+- [Technical Production Operator](https://haszno.com/hu/allasok/kulso/565160) – Priemyselný park 3, Michalovce · **81**
 
 ## VAVD s.r.o. (1)
 

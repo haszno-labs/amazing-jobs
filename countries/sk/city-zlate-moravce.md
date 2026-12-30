@@ -56,9 +56,9 @@ Haszno Score: **74**/100
 
 ## Estamp Slovakia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Procesný inžinier/Procesná inžinierka](https://haszno.com/hu/allasok/kulso/590359) – Zlaté Moravce · **79**
+- [Procesný inžinier/Procesná inžinierka](https://haszno.com/hu/allasok/kulso/590359) – Zlaté Moravce · **75**
 - [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **82**
 
 ## Exact Forestall s.r.o. (1)
@@ -69,9 +69,9 @@ Haszno Score: **75**/100
 
 ## FENESTRA Sk, spol. s r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Informátor /vrátnik](https://haszno.com/hu/allasok/kulso/591861) – Priemyselná 17, Zlaté Moravce · **71**
+- [Informátor /vrátnik](https://haszno.com/hu/allasok/kulso/591861) – Priemyselná 17, Zlaté Moravce · **67**
 - [Obchodník/kalkulant, obchodníčka/kalkulantka ZM](https://haszno.com/hu/allasok/kulso/582365) – Priemyselná 17, Zlaté Moravce · **73**
 
 ## JZPVK - Company s.r.o. (1)
@@ -119,9 +119,9 @@ Haszno Score: **76**/100
 
 ## VODRÁŽKA, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **72**
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **68**
 
 ## WACE Solutions s.r.o. (3)
 

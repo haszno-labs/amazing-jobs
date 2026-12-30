@@ -182,9 +182,9 @@ Haszno Score: **70**/100
 
 ## techcarrot (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **69**
 
 ## Tufin (1)
 

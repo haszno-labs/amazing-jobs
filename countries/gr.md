@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-24 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+24 open jobs · 15 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **73**/100
 
 ## Accenture Greece (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **73**
+- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **71**
 
 ## Ajax Systems (1)
 
@@ -44,10 +44,10 @@ Haszno Score: **74**/100
 
 ## Deloitte (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **82**
-- [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **80**
+- [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **80**
+- [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **78**
 
 ## EverAI (1)
 
@@ -92,10 +92,10 @@ Haszno Score: **70**/100
 
 ## Netcompany (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76** · 🆕
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **69**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 
 ## SGS (1)

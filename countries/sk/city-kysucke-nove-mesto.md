@@ -1,12 +1,8 @@
 # Kysucké Nové Mesto · Slovakia – Szlovákia
 
-23 open jobs · 13 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – DOMATOS s.r.o. – Kysucké Nové Mesto · **79** · 🆕
 
 ## ALFINANCE s.r.o. (1)
 
@@ -16,10 +12,10 @@ Haszno Score: **76**/100
 
 ## Centrum sociálnych služieb Kamence (2)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/591800) – Centrum sociálnych služieb, Štúrova, Kysucké Nové Mesto · **69**
-- [Všeobecný/á účtovník/účtovníčka / registratúra](https://haszno.com/hu/allasok/kulso/588251) – Štúrova, Kysucké Nové Mesto · **69**
+- [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/591800) – Centrum sociálnych služieb, Štúrova, Kysucké Nové Mesto · **65**
+- [Všeobecný/á účtovník/účtovníčka / registratúra](https://haszno.com/hu/allasok/kulso/588251) – Štúrova, Kysucké Nové Mesto · **65**
 
 ## Coronis s.r.o. (1)
 
@@ -31,7 +27,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – Kysucké Nové Mesto · **79** · 🆕
+- [Obsluha traktora – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/774119) – Kysucké Nové Mesto · **79**
 
 ## Ellye s.r.o. (1)
 
@@ -54,9 +50,9 @@ Haszno Score: **80**/100
 
 ## MTJ Interier, sro (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Konštruktér](https://haszno.com/hu/allasok/kulso/560013) – Štefánikova štvrť, Kysucké Nové Mesto · **72**
+- [Konštruktér](https://haszno.com/hu/allasok/kulso/560013) – Štefánikova štvrť, Kysucké Nové Mesto · **68**
 
 ## OMNIA KLF, a.s. (2)
 

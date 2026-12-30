@@ -1,12 +1,8 @@
 # Komárno · Slovakia – Szlovákia
 
-43 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+43 open jobs · 31 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – INLEA-SK s.r.o. – Komárno · **77** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -40,23 +36,23 @@ Haszno Score: **81**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **84**
+- [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82**
 
 ## CONFED SLOVAKIA s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **77**
+- [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **73**
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80**
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **66**
-- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **76**
+- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **73**
 
 ## Duna Electronics, s.r.o. (2)
 
@@ -75,9 +71,9 @@ Haszno Score: **73**/100
 
 ## FEAG Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Pomocný pracovník/pomocná pracovníčka v elektrovýrobe](https://haszno.com/hu/allasok/kulso/588249) – Elektrárenská cesta 10, Komárno · **72**
+- [Pomocný pracovník/pomocná pracovníčka v elektrovýrobe](https://haszno.com/hu/allasok/kulso/588249) – Elektrárenská cesta 10, Komárno · **68**
 
 ## Herbal Life s.r.o. (1)
 
@@ -89,7 +85,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – Komárno · **77** · 🆕
+- [Marketingový (PPC) špecialista, Google Ads a Meta Ads (m/ž)](https://haszno.com/hu/allasok/kulso/774121) – Komárno · **77**
 
 ## Lekárne Dr.Max (2)
 

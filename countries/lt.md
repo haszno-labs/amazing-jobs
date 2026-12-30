@@ -24,9 +24,9 @@ Haszno Score: **70**/100
 
 ## Saige Consulting - Europe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Vilnius, Vilniaus, Lithuania · **73**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Vilnius, Vilniaus, Lithuania · **71**
 
 ## Welo Global (1)
 

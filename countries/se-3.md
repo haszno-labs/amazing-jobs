@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,866 open jobs · 3,048 companies · Haszno Score 75/100 · 🆕 1,395 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,352 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,7 +12,7 @@ Haszno Score: **72**/100
 
 - [Arkivarie till Kriminalvården](https://haszno.com/hu/allasok/kulso/779801) – Norrköping · **76** · 🆕
 - [Arkivarie till Kriminalvården](https://haszno.com/hu/allasok/kulso/779788) – Stockholm · **76** · 🆕
-- [Kriminalvårdare till Anstalten Kumla, semestervikariat](https://haszno.com/hu/allasok/kulso/772135) – Kumla · **76** · 🆕
+- [Kriminalvårdare till Anstalten Kumla, semestervikariat](https://haszno.com/hu/allasok/kulso/772135) – Kumla · **76**
 - [Handläggare till häkte och anstalt i Halmstad](https://haszno.com/hu/allasok/kulso/755750) – Halmstad · **76**
 - [Lärare till Lärcentrum Anstalten Fosie (tillsvidareanställning)](https://haszno.com/hu/allasok/kulso/755726) – Malmö · **76**
 - [Kriminalvårdare till anstalten Haparanda](https://haszno.com/hu/allasok/kulso/752536) – Kalix · **76**
@@ -47,11 +47,11 @@ Haszno Score: **72**/100
 - [Kock till Anstalten Fosie (timanställning)](https://haszno.com/hu/allasok/kulso/636327) – Malmö · **76**
 - [Kriminalvårdare till Anstalten Hällby, semestervikariat](https://haszno.com/hu/allasok/kulso/634669) – Eskilstuna · **76**
 - [Gruppchef till IT-servicecenter Stockholm, Kriminalvården](https://haszno.com/hu/allasok/kulso/634573) – Stockholm · **76**
-- [Kriminalvårdare till Anstalt/Häkte Salberga](https://haszno.com/hu/allasok/kulso/633153) – Sala · **71**
-- [Servicetekniker inriktning teknik till Anstalt/Häkte Salberga](https://haszno.com/hu/allasok/kulso/633145) – Sala · **71**
-- [Ekonomiadministratör till anstalten Tidaholm, semestervikariat](https://haszno.com/hu/allasok/kulso/633129) – Tidaholm · **76**
-- [Servicetekniker omlastningen till anstalten Tidaholm, semestervikariat](https://haszno.com/hu/allasok/kulso/633126) – Tidaholm · **76**
-- [Chef till sektionen för internationell straffverkställighet, visstidsanstäl](https://haszno.com/hu/allasok/kulso/633125) – Norrköping · **71**
+- [Kriminalvårdare till Anstalt/Häkte Salberga](https://haszno.com/hu/allasok/kulso/633153) – Sala · **69**
+- [Servicetekniker inriktning teknik till Anstalt/Häkte Salberga](https://haszno.com/hu/allasok/kulso/633145) – Sala · **69**
+- [Ekonomiadministratör till anstalten Tidaholm, semestervikariat](https://haszno.com/hu/allasok/kulso/633129) – Tidaholm · **74**
+- [Servicetekniker omlastningen till anstalten Tidaholm, semestervikariat](https://haszno.com/hu/allasok/kulso/633126) – Tidaholm · **74**
+- [Chef till sektionen för internationell straffverkställighet, visstidsanstäl](https://haszno.com/hu/allasok/kulso/633125) – Norrköping · **69**
 - [Kock till anstalt och häkte i Halmstad](https://haszno.com/hu/allasok/kulso/632891) – Halmstad · **71**
 - [Kriminalvårdare till Anstalten Hällby](https://haszno.com/hu/allasok/kulso/632545) – Eskilstuna · **76**
 - [Programledare till anstalten Skenäs](https://haszno.com/hu/allasok/kulso/615822) – Norrköping · **69**
@@ -224,7 +224,7 @@ Haszno Score: **73**/100
 - [Verksamhetsutvecklare](https://haszno.com/hu/allasok/kulso/636254) – Skövde · **76**
 - [Handläggare verkställighetsprövning](https://haszno.com/hu/allasok/kulso/634632) – Kalmar · **76**
 - [Kronoinspektörsaspirant](https://haszno.com/hu/allasok/kulso/634590) – Sundbyberg · **76**
-- [Jurist till skuldsaneringen](https://haszno.com/hu/allasok/kulso/633159) – Sundbyberg · **71**
+- [Jurist till skuldsaneringen](https://haszno.com/hu/allasok/kulso/633159) – Sundbyberg · **69**
 - [Kronofogdeaspirant till verkställighet](https://haszno.com/hu/allasok/kulso/577968) – Uddevalla · **69**
 - [Kronofogdeaspirant till verkställighet](https://haszno.com/hu/allasok/kulso/577964) – Skövde · **69**
 - [Sektionschef](https://haszno.com/hu/allasok/kulso/577960) – Jönköping · **69**
@@ -759,9 +759,9 @@ Haszno Score: **64**/100
 
 ## Länsstyrelsen i Jämtlands län (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Projektledare 20% inom hantverksmejeri](https://haszno.com/hu/allasok/kulso/633124) – Östersund · **64**
+- [Projektledare 20% inom hantverksmejeri](https://haszno.com/hu/allasok/kulso/633124) – Östersund · **62**
 
 ## Länsstyrelsen i Jönköpings län (5)
 
@@ -1799,8 +1799,8 @@ Haszno Score: **71**/100
 - [Beredskapschef](https://haszno.com/hu/allasok/kulso/638801) – Lund · **76**
 - [Undersköterska till dagverksamhet för personer med kognitiv svikt](https://haszno.com/hu/allasok/kulso/636552) – Lund · **76**
 - [Undersköterskor dag/kväll med kompetens inom demens till S\:t Lars väg 87](https://haszno.com/hu/allasok/kulso/636472) – Lund · **76**
-- [Stödassistenter sökes till service- och gruppbostäder i Lunds kommun](https://haszno.com/hu/allasok/kulso/633151) – Lund · **71**
-- [Kock till Hagalundskolan i Dalby](https://haszno.com/hu/allasok/kulso/633137) – Lund · **71**
+- [Stödassistenter sökes till service- och gruppbostäder i Lunds kommun](https://haszno.com/hu/allasok/kulso/633151) – Lund · **69**
+- [Kock till Hagalundskolan i Dalby](https://haszno.com/hu/allasok/kulso/633137) – Lund · **69**
 - [Controller](https://haszno.com/hu/allasok/kulso/632900) – Lund · **71**
 - [Enhetschef till nya Funktionsstöd i Lunds kommun – gör skillnad varje dag](https://haszno.com/hu/allasok/kulso/619846) – Lund · **69**
 - [Bli mer än en rådgivare - fastighetsjurist till Lunds kommun](https://haszno.com/hu/allasok/kulso/610583) – Lund · **69**
@@ -2094,7 +2094,7 @@ Haszno Score: **79**/100
 - [Idrottslärare åk 1-6](https://haszno.com/hu/allasok/kulso/755675) – Malmö · **80**
 - [Lärare i fritidshem](https://haszno.com/hu/allasok/kulso/755673) – Malmö · **78**
 
-## Malmö kommun (80)
+## Malmö kommun (79)
 
 Haszno Score: **71**/100
 
@@ -2126,7 +2126,6 @@ Haszno Score: **71**/100
 - [Kurator till Videdalsskolan](https://haszno.com/hu/allasok/kulso/615884) – Malmö · **69**
 - [Specialpedagog till Universitetsholmens gymnasium](https://haszno.com/hu/allasok/kulso/615878) – Malmö · **69**
 - [Omsorgspedagog till utvecklingsinriktad LSS-verksamhet](https://haszno.com/hu/allasok/kulso/615770) – Malmö · **69**
-- [Grundlärare i fritidshem till Tingdammsskolan](https://haszno.com/hu/allasok/kulso/615759) – Malmö · **69**
 - [IPS-arbetsspecialist till integrerad verksamhet inom socialpsykiatrin](https://haszno.com/hu/allasok/kulso/615757) – Malmö · **69**
 - [Grundskollärare åk 6-9 i svenska och bild till Bäckagårdsskolan](https://haszno.com/hu/allasok/kulso/615741) – Malmö · **69**
 - [Förvaltningsjurist till Arbetsmarknads- och socialförvaltningen](https://haszno.com/hu/allasok/kulso/615735) – Malmö · **69**
@@ -2493,7 +2492,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **65**/100
 
-- [Kock](https://haszno.com/hu/allasok/kulso/772297) – Sweden · **65** · 🆕
+- [Kock](https://haszno.com/hu/allasok/kulso/772297) – Sweden · **65**
 
 ## MD i Västervik AB (1)
 
@@ -2841,7 +2840,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Drifttekniker vatten](https://haszno.com/hu/allasok/kulso/772288) – Sundsvall · **80** · 🆕
+- [Drifttekniker vatten](https://haszno.com/hu/allasok/kulso/772288) – Sundsvall · **80**
 - [Dokumentationsingenjör](https://haszno.com/hu/allasok/kulso/745682) – Sundsvall · **80**
 
 ## Mittuniversitetet (4)
@@ -3078,7 +3077,7 @@ Haszno Score: **75**/100
 - [Receptionist](https://haszno.com/hu/allasok/kulso/608553) – Helsingborg · **75**
 - [MC - AM Trafiklärare](https://haszno.com/hu/allasok/kulso/541069) – Helsingborg · **75**
 
-## Mölndals kommun (19)
+## Mölndals kommun (18)
 
 Haszno Score: **72**/100
 
@@ -3094,7 +3093,6 @@ Haszno Score: **72**/100
 - [Säkerhetssamordnare till Mölndals stad](https://haszno.com/hu/allasok/kulso/615833) – Mölndal · **69**
 - [Sommarvikarier, leg. Sjuksköterskor (vi erbjuder 55 000 kronor i månaden)](https://haszno.com/hu/allasok/kulso/615463) – Mölndal · **74**
 - [Verksamhetsutvecklare med inriktning digitalisering och systemstöd](https://haszno.com/hu/allasok/kulso/610741) – Mölndal · **69**
-- [Mölndals stad söker sjuksköterskor som vill arbeta som timvikarier!](https://haszno.com/hu/allasok/kulso/605843) – Mölndal · **69**
 - [Enhetschef för administration och elevhälsa till Krokslättsgymnasiet](https://haszno.com/hu/allasok/kulso/580451) – Mölndal · **69**
 - [Skolvärd till Krokslättsgymnasiet](https://haszno.com/hu/allasok/kulso/577861) – Mölndal · **69**
 - [Mölndals stad söker enhetschef till hälso- och sjukvården-ordinärt boende](https://haszno.com/hu/allasok/kulso/577565) – Mölndal · **69**
@@ -3325,10 +3323,10 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Elevassistent till Myrsjö anpassade grund- och gymnasieskola, Nacka kommun](https://haszno.com/hu/allasok/kulso/779825) – Nacka · **76** · 🆕
-- [Undersköterskor sökes till Nacka seniorcenter Talliden](https://haszno.com/hu/allasok/kulso/772292) – Nacka · **76** · 🆕
+- [Undersköterskor sökes till Nacka seniorcenter Talliden](https://haszno.com/hu/allasok/kulso/772292) – Nacka · **76**
 - [Kockar och måltidsbiträden sökes för timvikariat på Nacka äldreboenden](https://haszno.com/hu/allasok/kulso/752592) – Nacka · **76**
 - [Ansvarig rastpedagog till Ektorps skola, Nacka kommun](https://haszno.com/hu/allasok/kulso/638805) – Nacka · **76**
-- [Granskningshandläggare till överförmyndarenheten i Nacka kommun!](https://haszno.com/hu/allasok/kulso/633149) – Nacka · **71**
+- [Granskningshandläggare till överförmyndarenheten i Nacka kommun!](https://haszno.com/hu/allasok/kulso/633149) – Nacka · **69**
 - [Modersmålslärare i finska på 25% till Modersmålsenheten, Nacka kommun](https://haszno.com/hu/allasok/kulso/615352) – Nacka · **69**
 - [Lärare i NO åk 7-9 Stavsborgsskolan (vikariat), Nacka kommun](https://haszno.com/hu/allasok/kulso/610680) – Nacka · **69**
 - [Kock till Järla skola, Nacka kommun](https://haszno.com/hu/allasok/kulso/610356) – Nacka · **69**
@@ -3383,9 +3381,9 @@ Haszno Score: **80**/100
 
 ## Nano Clean World AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hemstädare](https://haszno.com/hu/allasok/kulso/633202) – Stockholm · **77**
+- [Hemstädare](https://haszno.com/hu/allasok/kulso/633202) – Stockholm · **75**
 
 ## Näringen Bilverkstad AB (1)
 
@@ -5215,10 +5213,10 @@ Haszno Score: **81**/100
 
 ## Orsa kommun (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Utskottssekreterare](https://haszno.com/hu/allasok/kulso/774498) – Orsa · **74** · 🆕
-- [Verksamhetscontroller](https://haszno.com/hu/allasok/kulso/633122) – Orsa · **69**
+- [Verksamhetscontroller](https://haszno.com/hu/allasok/kulso/633122) – Orsa · **67**
 - [Socialsekreterare, Barn- och unga](https://haszno.com/hu/allasok/kulso/586428) – Orsa · **67**
 
 ## Orust kommun (7)
@@ -5691,12 +5689,6 @@ Haszno Score: **62**/100
 - [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575198) – Švédsko · **62**
 - [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/547682) – Švédsko · **62**
 
-## Palmyra klinik AB (1)
-
-Haszno Score: **67**/100
-
-- [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Helsingborg · **67**
-
 ## PaMeLaro AB (1)
 
 Haszno Score: **77**/100
@@ -5756,7 +5748,7 @@ Haszno Score: **70**/100
 - [Stödassistent till LSS-boende i Furulund](https://haszno.com/hu/allasok/kulso/775783) – Partille · **76** · 🆕
 - [Vi utökar elevhälsan i Partille kommun och söker en ny skolsköterska!](https://haszno.com/hu/allasok/kulso/774419) – Partille · **76** · 🆕
 - [Specialpedagog eller socionom till skolsociala teamet i Partille kommun!](https://haszno.com/hu/allasok/kulso/774412) – Partille · **76** · 🆕
-- [Kvalificerad administratör till Miljö- och tillståndsenheten](https://haszno.com/hu/allasok/kulso/633148) – Partille · **71**
+- [Kvalificerad administratör till Miljö- och tillståndsenheten](https://haszno.com/hu/allasok/kulso/633148) – Partille · **69**
 - [Erfaren elevassistent till Vallhamra skola åk 7-9](https://haszno.com/hu/allasok/kulso/615479) – Partille · **69**
 - [Sommarvikarier inom funktionsstöd, Partille kommun](https://haszno.com/hu/allasok/kulso/610754) – Partille · **69**
 - [Sommarvikarier till äldreboende i Partille kommun!](https://haszno.com/hu/allasok/kulso/610692) – Partille · **69**

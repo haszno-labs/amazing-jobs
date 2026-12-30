@@ -120,9 +120,9 @@ Haszno Score: **70**/100
 
 ## Boston Scientific (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **75**
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **73**
 
 ## Canonical (1)
 
@@ -270,9 +270,9 @@ Haszno Score: **75**/100
 
 ## Global Omnium (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **64**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **62**
 
 ## Gobik (1)
 
@@ -384,9 +384,9 @@ Haszno Score: **90**/100
 
 ## Lifebit (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **71**
+- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **69**
 
 ## Lightspeed Commerce (1)
 

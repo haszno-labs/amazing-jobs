@@ -139,9 +139,9 @@ Haszno Score: **84**/100
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **85**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **83**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -203,9 +203,9 @@ Haszno Score: **78**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86**
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **84**
 
 ## Pc Trade Systems Kft. (1)
 

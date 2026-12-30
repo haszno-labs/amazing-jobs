@@ -13,9 +13,9 @@ Haszno Score: **77**/100
 
 ## Aduco, s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Analyzér kvality - PCB, elektrokomponentov (m/ž)](https://haszno.com/hu/allasok/kulso/582430) – Košický kraj · **73**
+- [Analyzér kvality - PCB, elektrokomponentov (m/ž)](https://haszno.com/hu/allasok/kulso/582430) – Košický kraj · **69**
 - [Projektový manažér\_Obalové hospodárstvo \_ nie automotive (m/ž)](https://haszno.com/hu/allasok/kulso/578962) – Košický kraj · **73**
 
 ## ALEX PETERSON s.r.o. (1)
@@ -38,9 +38,9 @@ Haszno Score: **79**/100
 
 ## Autorro Operations s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Humenné](https://haszno.com/hu/allasok/kulso/579321) – Košický kraj · **61**
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Humenné](https://haszno.com/hu/allasok/kulso/579321) – Košický kraj · **57**
 
 ## Baumit, spol. s r.o. (1)
 
@@ -81,9 +81,9 @@ Haszno Score: **68**/100
 
 ## ČSOB Finančná skupina (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – Prešovský kraj, Košický kraj · **78**
+- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – Prešovský kraj, Košický kraj · **76**
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **71**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **71**
 - [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **71**
@@ -144,9 +144,9 @@ Haszno Score: **79**/100
 
 ## EUROtruck, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **82**
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **79**
 
 ## EZ-ELEKTROSYSTÉMY Košice s.r.o. (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **66**/100
 
 ## Förch Slovensko s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **79**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Spišská Nová Ves, Kežmarok, Stará Ľubovňa, Levoča, Rožňava, Revúca](https://haszno.com/hu/allasok/kulso/591717) – Prešovský kraj, Košický kraj · **75**
 
 ## Fresenius Kabi s.r.o., organizačná zložka (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **71**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Obchodný zástupca/ zástupkyňa pre predaj zdvíhacích zariadení - výťahov (Košický kraj)](https://haszno.com/hu/allasok/kulso/591764) – Košický kraj · **71**
+- [Obchodný zástupca/ zástupkyňa pre predaj zdvíhacích zariadení - výťahov (Košický kraj)](https://haszno.com/hu/allasok/kulso/591764) – Košický kraj · **67**
 
 ## Kofola a.s. (1)
 
@@ -296,9 +296,9 @@ Haszno Score: **78**/100
 
 ## Manuvia, a. s. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **80**
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **78**
 - [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **73**
 - [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **73**
 - [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **73**
@@ -311,9 +311,9 @@ Haszno Score: **68**/100
 
 ## MG Zákaznícky servis, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Verejný zdravotník - auditor PZS (Zdravotný dohľad pre firmy)](https://haszno.com/hu/allasok/kulso/591761) – Bratislavský kraj, Prešovský kraj, Košický kraj · **71**
+- [Verejný zdravotník - auditor PZS (Zdravotný dohľad pre firmy)](https://haszno.com/hu/allasok/kulso/591761) – Bratislavský kraj, Prešovský kraj, Košický kraj · **67**
 
 ## MIVA Market, spol. s r.o. (1)
 
@@ -323,10 +323,10 @@ Haszno Score: **68**/100
 
 ## MULLDEX s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Stavbyvedúci pozemných, a/alebo líniových, a/alebo dopravných stavieb](https://haszno.com/hu/allasok/kulso/556819) – Košický kraj · **80**
-- [Projektový manažér pre oblasť pozemných stavieb](https://haszno.com/hu/allasok/kulso/556718) – Košický kraj · **82**
+- [Stavbyvedúci pozemných, a/alebo líniových, a/alebo dopravných stavieb](https://haszno.com/hu/allasok/kulso/556819) – Košický kraj · **77**
+- [Projektový manažér pre oblasť pozemných stavieb](https://haszno.com/hu/allasok/kulso/556718) – Košický kraj · **79**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **55**/100
 
 ## OTIS Výťahy s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca/zástupkyňa pre predaj výťahov- Košický kraj](https://haszno.com/hu/allasok/kulso/588459) – Košický kraj · **79**
+- [Obchodný zástupca/zástupkyňa pre predaj výťahov- Košický kraj](https://haszno.com/hu/allasok/kulso/588459) – Košický kraj · **75**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
@@ -397,9 +397,9 @@ Haszno Score: **79**/100
 
 ## Pierre Baguette s.r.o (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca / zástupkyňa s rozvozom Rožňava](https://haszno.com/hu/allasok/kulso/590408) – Banskobystrický kraj, Košický kraj · **81**
+- [Obchodný zástupca / zástupkyňa s rozvozom Rožňava](https://haszno.com/hu/allasok/kulso/590408) – Banskobystrický kraj, Košický kraj · **77**
 
 ## PMP Montex s. r. o. (1)
 
@@ -445,9 +445,9 @@ Haszno Score: **65**/100
 
 ## SADEX Green Solutions, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Projektový manažér / projektová manažérka](https://haszno.com/hu/allasok/kulso/565154) – Prešovský kraj, Košický kraj · **79**
+- [Projektový manažér / projektová manažérka](https://haszno.com/hu/allasok/kulso/565154) – Prešovský kraj, Košický kraj · **76**
 
 ## Salvena, s.r.o. (1)
 
@@ -469,9 +469,9 @@ Haszno Score: **79**/100
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565410) – Košický kraj · **76**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565410) – Košický kraj · **73**
 
 ## SOLIDWAY, s.r.o. (1)
 
@@ -494,11 +494,11 @@ Haszno Score: **76**/100
 
 ## SYNERGIE (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78**
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **66**
-- [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **73**
+- [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **69**
 
 ## Talent Solutions, s.r.o. (1)
 
@@ -531,9 +531,9 @@ Haszno Score: **68**/100
 
 ## Trenkwalder, a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Obchodný zástupca pre východné Slovensko](https://haszno.com/hu/allasok/kulso/588506) – Prešovský kraj, Košický kraj · **73**
+- [Obchodný zástupca pre východné Slovensko](https://haszno.com/hu/allasok/kulso/588506) – Prešovský kraj, Košický kraj · **69**
 
 ## TRIGON Consulting s.r.o. (2)
 

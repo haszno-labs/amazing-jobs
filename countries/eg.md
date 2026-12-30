@@ -52,9 +52,9 @@ Haszno Score: **68**/100
 
 ## FullStack (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **71**
+- [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **69**
 
 ## Lamdax (1)
 

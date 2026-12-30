@@ -58,9 +58,9 @@ Haszno Score: **68**/100
 
 ## Fagor Ederlan Slovensko, a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Elektrikár (muž/žena)](https://haszno.com/hu/allasok/kulso/590254) – Priemyselná 12, Žiar nad Hronom · **77**
+- [Elektrikár (muž/žena)](https://haszno.com/hu/allasok/kulso/590254) – Priemyselná 12, Žiar nad Hronom · **73**
 - [Robotník v zlievarni - odlievač (muž/žena)](https://haszno.com/hu/allasok/kulso/579405) – Priemyselná 12, Žiar nad Hronom · **77**
 - [Operátor strojárskej výroby (muž/žena)](https://haszno.com/hu/allasok/kulso/575195) – Priemyselná 12, Žiar nad Hronom · **77**
 
@@ -84,9 +84,9 @@ Haszno Score: **77**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Bezpečnostný pracovník v obchodnej prevádzke v Žiari nad Hronom.](https://haszno.com/hu/allasok/kulso/557292) – Žiar nad Hronom · **76**
+- [Bezpečnostný pracovník v obchodnej prevádzke v Žiari nad Hronom.](https://haszno.com/hu/allasok/kulso/557292) – Žiar nad Hronom · **73**
 
 ## Lekárne Dr.Max (2)
 
@@ -109,9 +109,9 @@ Haszno Score: **74**/100
 
 ## Remeslo strojal, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Tavič/tavička indukčnej pece](https://haszno.com/hu/allasok/kulso/590401) – Žiar nad Hronom · **74**
+- [Tavič/tavička indukčnej pece](https://haszno.com/hu/allasok/kulso/590401) – Žiar nad Hronom · **70**
 
 ## Slavia Medical, s. r. o. (1)
 

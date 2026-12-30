@@ -37,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Pracovník skladu - upratovanie (m/ž)](https://haszno.com/hu/allasok/kulso/544839) – Ilava · **76**
+- [Pracovník skladu - upratovanie (m/ž)](https://haszno.com/hu/allasok/kulso/544839) – Ilava · **73**
 
 ## KlotinkFit s.r.o. (1)
 
@@ -70,9 +70,9 @@ Haszno Score: **58**/100
 
 ## STES spol.s r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Technický pracovník v odvetví voda, kúrenie a plyn](https://haszno.com/hu/allasok/kulso/641920) – Ilava, Trenčiansky kraj · **68**
+- [Technický pracovník v odvetví voda, kúrenie a plyn](https://haszno.com/hu/allasok/kulso/641920) – Ilava, Trenčiansky kraj · **66**
 
 ## Torsus Slovakia, s. r. o. (8)
 

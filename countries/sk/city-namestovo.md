@@ -50,10 +50,10 @@ Haszno Score: **84**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Vedúci oddelenia (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545608) – Námestovo · **73**
-- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545607) – Námestovo · **73**
+- [Vedúci oddelenia (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545608) – Námestovo · **69**
+- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545607) – Námestovo · **69**
 
 ## MAHLE Thermal and Fluid Systems Slovakia s. r. o. (2)
 

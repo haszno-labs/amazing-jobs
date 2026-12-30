@@ -1,14 +1,8 @@
 # Senec · Slovakia – Szlovákia
 
-89 open jobs · 62 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+89 open jobs · 62 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – SPANDEX, s.r.o. – Senec · **80** · 🆕
-- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – SPANDEX, s.r.o. – Diaľničná cesta, Senec · **80** · 🆕
-- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Lepšia Práca – Trnavská 11, Senec · **78** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -43,10 +37,10 @@ Haszno Score: **76**/100
 
 ## Carcoustics Slovakia Senec, s.r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Personalista](https://haszno.com/hu/allasok/kulso/591901) – Diaľničná cesta, Senec · **70**
-- [Údržbár - elektromechanik](https://haszno.com/hu/allasok/kulso/591816) – Senec · **77**
+- [Údržbár - elektromechanik](https://haszno.com/hu/allasok/kulso/591816) – Senec · **73**
 - [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **79**
 
 ## CENTRUM PHARMACIA I. s.r.o. (1)
@@ -132,9 +126,9 @@ Haszno Score: **71**/100
 
 ## HAGLEITNER HYGIENE SLOVENSKO s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **76**
+- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **72**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -191,10 +185,10 @@ Haszno Score: **66**/100
 
 ## LAMA SK a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Upratovač/upratovačka v priemyselnom parku v Senci](https://haszno.com/hu/allasok/kulso/581850) – Senec · **71**
-- [Bezpečnostný pracovník - objekt DHL Senec](https://haszno.com/hu/allasok/kulso/557168) – Senec · **74**
+- [Bezpečnostný pracovník - objekt DHL Senec](https://haszno.com/hu/allasok/kulso/557168) – Senec · **71**
 
 ## Lekárne Dr.Max (1)
 
@@ -206,7 +200,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **74**/100
 
-- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Trnavská 11, Senec · **78** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Trnavská 11, Senec · **78**
 - [Opatrovateľka (Dom Seniorov n.o.)](https://haszno.com/hu/allasok/kulso/585574) – Bratislavská 67, Senec · **69**
 
 ## Logiscool Senec (1)
@@ -306,8 +300,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **80**/100
 
-- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – Senec · **80** · 🆕
-- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – Diaľničná cesta, Senec · **80** · 🆕
+- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – Senec · **80**
+- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – Diaľničná cesta, Senec · **80**
 
 ## Stavebniny DEK s.r.o. (3)
 
@@ -361,9 +355,9 @@ Haszno Score: **62**/100
 
 ## TRINITY HOTELS, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **84**
+- [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **82**
 
 ## TVM Transport &amp; Logistics s. r. o. (2)
 

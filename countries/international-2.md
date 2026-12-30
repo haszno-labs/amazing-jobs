@@ -1,23 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,987 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+4,987 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## Nachhilfeunterricht (2)
-
-Haszno Score: **78**/100
-
-- [Spanish Conversation Tutor - Full remote](https://haszno.com/hu/allasok/kulso/678125) – remote · **80**
-- [Private English tutor](https://haszno.com/hu/allasok/kulso/293836) – remote · **75**
-
-## Namecheap, Inc. (1)
-
-Haszno Score: **79**/100
-
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/779279) – remote · **79**
 
 ## Nash (1)
 
@@ -891,10 +878,10 @@ Haszno Score: **75**/100
 
 ## PERFEKTMONT, a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Projektový manažér/projektová manažérka](https://haszno.com/hu/allasok/kulso/588252) – Nemecko, Rakúsko, Belgicko · **71**
-- [Projektový manažér/projektová manažérka](https://haszno.com/hu/allasok/kulso/548582) – Nemecko, Rakúsko, Belgicko · **71**
+- [Projektový manažér/projektová manažérka](https://haszno.com/hu/allasok/kulso/588252) – Nemecko, Rakúsko, Belgicko · **67**
+- [Projektový manažér/projektová manažérka](https://haszno.com/hu/allasok/kulso/548582) – Nemecko, Rakúsko, Belgicko · **67**
 
 ## PerkinElmer (1)
 
@@ -1873,7 +1860,7 @@ Haszno Score: **75**/100
 - [JavaScript AI Training Specialist](https://haszno.com/hu/allasok/kulso/215192) – remote · **79**
 - [C\# AI Trainer and Data Specialist](https://haszno.com/hu/allasok/kulso/215191) – remote · **57**
 - [C++ AI Training Specialist](https://haszno.com/hu/allasok/kulso/215189) – remote · **79**
-- [Swedish Language Evaluator](https://haszno.com/hu/allasok/kulso/214240) – remote · **75**
+- [Swedish Language Evaluator](https://haszno.com/hu/allasok/kulso/214240) – remote · **71**
 - [Nuclear Engineering AI Training Specialist](https://haszno.com/hu/allasok/kulso/214237) – remote · **77**
 - [Legal &amp; Paralegal Expert — AI Training &amp; Evaluation](https://haszno.com/hu/allasok/kulso/214234) – remote · **65**
 - [Japanese Language Evaluator](https://haszno.com/hu/allasok/kulso/214233) – remote · **75**
@@ -5162,9 +5149,9 @@ Haszno Score: **79**/100
 
 ## ZTS TEES VOS,a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/565017) – Nemecko, Rakúsko, Francúzsko · **77**
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/565017) – Nemecko, Rakúsko, Francúzsko · **74**
 
 ## Zscaler (3)
 

@@ -26,9 +26,9 @@ Haszno Score: **77**/100
 
 ## Autorro Operations s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Obchodný partner (SZČO) – predaj vozidiel \| AUTORRO Poprad](https://haszno.com/hu/allasok/kulso/565155) – Prešovský kraj · **76**
+- [Obchodný partner (SZČO) – predaj vozidiel \| AUTORRO Poprad](https://haszno.com/hu/allasok/kulso/565155) – Prešovský kraj · **73**
 
 ## AVANTRA s. r. o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **79**/100
 
 ## Energetická Agentúra Smart Regiónu PSK (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **68**
+- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **64**
 
 ## ESPIK Group s.r.o. (1)
 
@@ -63,9 +63,9 @@ Haszno Score: **79**/100
 
 ## EUROtruck, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **82**
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
 
 ## Geis SK s.r.o. (3)
 
@@ -100,9 +100,9 @@ Haszno Score: **72**/100
 
 ## MG Zákaznícky servis, s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **59**/100
 
-- [B2B obchodný konzultant – predávaj služby, ktoré firmy zo zákona potrebujú](https://haszno.com/hu/allasok/kulso/591757) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **63**
+- [B2B obchodný konzultant – predávaj služby, ktoré firmy zo zákona potrebujú](https://haszno.com/hu/allasok/kulso/591757) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **59**
 
 ## Mušla eu s.r.o. (1)
 
@@ -138,15 +138,15 @@ Haszno Score: **77**/100
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565409) – Prešovský kraj · **76**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565409) – Prešovský kraj · **73**
 
 ## SYNERGIE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590312) – Trnavský kraj, Žilinský kraj, Prešovský kraj · **73**
+- [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590312) – Trnavský kraj, Žilinský kraj, Prešovský kraj · **69**
 
 ## TOBI TEAN s.r.o. (1)
 

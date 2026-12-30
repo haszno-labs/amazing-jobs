@@ -15,9 +15,9 @@ Haszno Score: **73**/100
 
 ## ATALIAN SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **72**
+- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **69**
 
 ## CHIRAMAX, s.r.o. (1)
 
@@ -27,9 +27,9 @@ Haszno Score: **68**/100
 
 ## ChocoSuc Partner, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Elektrotechnik/ elektrotechnička](https://haszno.com/hu/allasok/kulso/590260) – Cukrovarská 502, Trebišov · **72**
+- [Elektrotechnik/ elektrotechnička](https://haszno.com/hu/allasok/kulso/590260) – Cukrovarská 502, Trebišov · **68**
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Sládkovičovo · Slovakia – Szlovákia
 
-15 open jobs · 7 companies · Haszno Score 77/100
+15 open jobs · 7 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,10 +33,10 @@ Haszno Score: **82**/100
 
 ## Pierre Baguette s.r.o (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Obsluha elektrického ťahača / Vodič - ka VZV – Práca len v sobotu](https://haszno.com/hu/allasok/kulso/592771) – Sládkovičovo · **77**
-- [Vedúci / vedúca prevádzky baliacich strojov](https://haszno.com/hu/allasok/kulso/556827) – Sládkovičovo · **84**
+- [Vedúci / vedúca prevádzky baliacich strojov](https://haszno.com/hu/allasok/kulso/556827) – Sládkovičovo · **81**
 - [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Sládkovičovo · **82**
 
 ## POLYTEC Composites Slovakia s.r.o. (4)

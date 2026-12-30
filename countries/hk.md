@@ -76,7 +76,7 @@ Haszno Score: **80**/100
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**
 - [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **79**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **79**
-- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **79**
+- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **77**
 
 ## Welo Global (1)
 

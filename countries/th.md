@@ -78,9 +78,9 @@ Haszno Score: **83**/100
 
 ## Osotspa (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **65**
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **63**
 
 ## Recruitment CoSourcing (1)
 

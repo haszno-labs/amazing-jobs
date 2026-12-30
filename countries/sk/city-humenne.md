@@ -46,9 +46,9 @@ Haszno Score: **77**/100
 
 ## KOGAL STEEL s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Zámočník](https://haszno.com/hu/allasok/kulso/650954) – Humenné · **73**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/650954) – Humenné · **71**
 
 ## Lepšia Práca (1)
 
@@ -58,9 +58,9 @@ Haszno Score: **62**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **78**
+- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **76**
 
 ## MECOM GROUP s.r.o. (1)
 

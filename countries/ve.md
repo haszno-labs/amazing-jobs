@@ -10,10 +10,10 @@
 
 ## Adobe (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/702968) – Municipio San Francisco, Zulia State, Venezuela · **82**
-- [Venture Lead, Creator Services - Adobe Incubator](https://haszno.com/hu/allasok/kulso/693691) – Municipio San Francisco, Zulia State, Venezuela · **78**
+- [Venture Lead, Creator Services - Adobe Incubator](https://haszno.com/hu/allasok/kulso/693691) – Municipio San Francisco, Zulia State, Venezuela · **76**
 - [Lead Machine Learning Engineer - Incubation](https://haszno.com/hu/allasok/kulso/684181) – Municipio San Francisco, Zulia State, Venezuela · **80**
 - [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/684180) – Municipio San Francisco, Zulia State, Venezuela · **78**
 

@@ -185,9 +185,9 @@ Haszno Score: **66**/100
 
 ## OTTO'S AG (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **81**
+- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **76**
 
 ## PSI CRO (1)
 

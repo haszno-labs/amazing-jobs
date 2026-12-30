@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,723 open jobs · 3,683 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
+10,723 open jobs · 3,683 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -11,51 +11,51 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,561 | 30 |
-| [Košice](sk/city-kosice.md) | 543 | 10 |
-| [Nitra](sk/city-nitra.md) | 373 | 3 |
-| [Trnava](sk/city-trnava.md) | 281 | 3 |
-| [Žilina](sk/city-zilina.md) | 269 | 6 |
-| [Prešov](sk/city-presov.md) | 193 | 2 |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 192 | 6 |
-| [Trenčín](sk/city-trencin.md) | 151 | 3 |
-| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 149 | 3 |
-| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 146 | 2 |
-| [Petržalka](sk/city-petrzalka.md) | 131 | 1 |
+| [Bratislava](sk/city-bratislava.md) | 2,561 | 8 |
+| [Košice](sk/city-kosice.md) | 543 |  |
+| [Nitra](sk/city-nitra.md) | 373 | 1 |
+| [Trnava](sk/city-trnava.md) | 281 |  |
+| [Žilina](sk/city-zilina.md) | 269 | 1 |
+| [Prešov](sk/city-presov.md) | 193 | 1 |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 192 | 1 |
+| [Trenčín](sk/city-trencin.md) | 151 |  |
+| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 149 |  |
+| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 146 |  |
+| [Petržalka](sk/city-petrzalka.md) | 131 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 128 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 115 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 110 | 3 |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 110 |  |
 | [Zvolen](sk/city-zvolen.md) | 105 |  |
-| [Poprad](sk/city-poprad.md) | 103 | 1 |
+| [Poprad](sk/city-poprad.md) | 103 |  |
 | [Piešťany](sk/city-piestany.md) | 100 |  |
-| [Ružinov](sk/city-ruzinov.md) | 99 | 2 |
+| [Ružinov](sk/city-ruzinov.md) | 99 | 1 |
 | [Levice](sk/city-levice.md) | 97 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 95 |  |
-| [Dunajská Streda](sk/city-dunajska-streda.md) | 91 | 2 |
-| [Senec](sk/city-senec.md) | 89 | 3 |
+| [Dunajská Streda](sk/city-dunajska-streda.md) | 91 |  |
+| [Senec](sk/city-senec.md) | 89 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 80 |  |
 | [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 79 |  |
-| [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 77 | 3 |
-| [Martin](sk/city-martin.md) | 76 | 1 |
+| [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 77 |  |
+| [Martin](sk/city-martin.md) | 76 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
-| [Malacky](sk/city-malacky.md) | 69 | 2 |
+| [Malacky](sk/city-malacky.md) | 69 |  |
 | [Žilinský kraj](sk/city-zilinsky-kraj.md) | 66 |  |
 | [Nové Zámky](sk/city-nove-zamky.md) | 61 |  |
 | [Prievidza](sk/city-prievidza.md) | 58 |  |
 | [Sereď](sk/city-sered.md) | 58 |  |
-| [Topoľčany](sk/city-topolcany.md) | 56 | 1 |
+| [Topoľčany](sk/city-topolcany.md) | 56 |  |
 | [Šaca](sk/city-saca.md) | 54 |  |
-| [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 52 | 1 |
+| [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 52 |  |
 | [Pezinok](sk/city-pezinok.md) | 51 |  |
 | [Galanta](sk/city-galanta.md) | 48 |  |
 | [Kechnec](sk/city-kechnec.md) | 48 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 46 |  |
 | [Hlohovec](sk/city-hlohovec.md) | 44 |  |
-| [Komárno](sk/city-komarno.md) | 43 | 1 |
+| [Komárno](sk/city-komarno.md) | 43 |  |
 | [Senica](sk/city-senica.md) | 43 |  |
-| [Valaliky](sk/city-valaliky.md) | 43 | 1 |
+| [Valaliky](sk/city-valaliky.md) | 43 |  |
 | [Michalovce](sk/city-michalovce.md) | 41 |  |
-| [Dolný Kubín](sk/city-dolny-kubin.md) | 40 | 2 |
+| [Dolný Kubín](sk/city-dolny-kubin.md) | 40 |  |
 | [Vráble](sk/city-vrable.md) | 39 |  |
 | [Žiar nad Hronom](sk/city-ziar-nad-hronom.md) | 39 |  |
 | [Bánovce nad Bebravou](sk/city-banovce-nad-bebravou.md) | 38 |  |
@@ -68,14 +68,14 @@
 | [Skalica](sk/city-skalica.md) | 31 |  |
 | [Bardejov](sk/city-bardejov.md) | 30 |  |
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 30 |  |
-| [Lozorno](sk/city-lozorno.md) | 30 | 1 |
-| [Lučenec](sk/city-lucenec.md) | 30 | 1 |
+| [Lozorno](sk/city-lozorno.md) | 30 |  |
+| [Lučenec](sk/city-lucenec.md) | 30 |  |
 | [Vysoké Tatry](sk/city-vysoke-tatry.md) | 29 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 27 |  |
 | [Veľký Meder](sk/city-velky-meder.md) | 27 |  |
 | [Zlaté Moravce](sk/city-zlate-moravce.md) | 27 |  |
 | [Myjava](sk/city-myjava.md) | 26 |  |
-| [Rožňava](sk/city-roznava.md) | 26 | 2 |
+| [Rožňava](sk/city-roznava.md) | 26 |  |
 | [Trebišov](sk/city-trebisov.md) | 26 |  |
 | [Šamorín](sk/city-samorin.md) | 25 |  |
 | [Šurany](sk/city-surany.md) | 25 |  |
@@ -83,13 +83,13 @@
 | [Horná Streda](sk/city-horna-streda.md) | 24 |  |
 | [Humenné](sk/city-humenne.md) | 24 |  |
 | [Ilava](sk/city-ilava.md) | 23 |  |
-| [Kysucké Nové Mesto](sk/city-kysucke-nove-mesto.md) | 23 | 1 |
+| [Kysucké Nové Mesto](sk/city-kysucke-nove-mesto.md) | 23 |  |
 | [Stará Turá](sk/city-stara-tura.md) | 23 |  |
 | [Voderady](sk/city-voderady.md) | 23 |  |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 |  |
 | [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 22 |  |
 | [Námestovo](sk/city-namestovo.md) | 22 |  |
-| [Vrbové](sk/city-vrbove.md) | 22 | 1 |
+| [Vrbové](sk/city-vrbove.md) | 22 |  |
 | [Púchov](sk/city-puchov.md) | 21 |  |
 | [Nová Dubnica](sk/city-nova-dubnica.md) | 20 |  |
 | [Stará Ľubovňa](sk/city-stara-lubovna.md) | 20 |  |
@@ -97,7 +97,7 @@
 | [Gbeľany](sk/city-gbelany.md) | 19 |  |
 | [Lamač](sk/city-lamac.md) | 19 |  |
 | [Ivanka pri Dunaji](sk/city-ivanka-pri-dunaji.md) | 18 |  |
-| [Kežmarok](sk/city-kezmarok.md) | 18 | 1 |
+| [Kežmarok](sk/city-kezmarok.md) | 18 |  |
 | [Bernolákovo](sk/city-bernolakovo.md) | 16 |  |
 | [Čadca](sk/city-cadca.md) | 16 |  |
 | [Partizánske](sk/city-partizanske.md) | 16 |  |
@@ -105,28 +105,28 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,688 | 22 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 386 | 9 |
+| [Other places – Többi település](sk/city-other.md) | 1,688 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 386 |  |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 | 7 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,732 | 58 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,097 | 14 |
-| [Marketing](sk/sector-marketing.md) | 877 | 11 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 734 | 3 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 566 | 10 |
-| [IT](sk/sector-it.md) | 541 | 5 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 504 | 12 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 474 | 4 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 293 | 3 |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 252 | 6 |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 149 | 2 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 382 |  |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,732 | 1 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,097 | 4 |
+| [Marketing](sk/sector-marketing.md) | 877 |  |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 734 |  |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 566 | 3 |
+| [IT](sk/sector-it.md) | 541 | 3 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 504 |  |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 474 |  |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 293 | 1 |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 252 |  |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 149 | 1 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 130 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 115 |  |
-| [AI – MI](sk/sector-ai.md) | 62 | 2 |
+| [AI – MI](sk/sector-ai.md) | 62 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 49 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 38 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 31 |  |
@@ -135,7 +135,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
 - [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
@@ -151,30 +151,3 @@
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
 - [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
-- [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – SE Finance Company s. r. o. – Slovakia · remote · **69** · 🆕
-- [Odborný konzultant/Odborná konzultantka pre Prešov](https://haszno.com/hu/allasok/kulso/783444) – Prvá stavebná sporiteľňa a.s. – Prešov · **86** · 🆕
-- [Odborný konzultant/Odborná konzultantka pre Košice](https://haszno.com/hu/allasok/kulso/783443) – Prvá stavebná sporiteľňa a.s. – Košice · **86** · 🆕
-- [Head of Marketing &amp; Product Marketing (m/ž)](https://haszno.com/hu/allasok/kulso/783169) – fpoho, s.r.o. – Kálov 356, Žilina · **82** · 🆕
-- [McDonalds SNP v centre Bratislavy hľadá BRIGÁDNIKOV](https://haszno.com/hu/allasok/kulso/783168) – McDonald's – Bratislava · **66** · 🆕
-- [Hľadáme zástupcu/zástupkyňu Vedúceho predajňe Woolworth SK\_The MALL Trnava – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781801) – Woolworth Slovensko s.r.o. – Trnava · **82** · 🆕
-- [Barman/ka Čašník/čka](https://haszno.com/hu/allasok/kulso/781798) – Leberfinger s. r. o. – Viedenská cesta 257, Petržalka · **71** · 🆕
-- [Hľadáme Zástupcu/kyňu vedúceho pre predajňu BORY MALL - Woolworth SK – Vaša šanca na úspech! (m/ž)](https://haszno.com/hu/allasok/kulso/781797) – Woolworth Slovensko s.r.o. – Bratislava · **80** · 🆕
-- [Hľadáme Sales asistenta - Predajňa Woolworth The Mall v Trnave - Pridaj sa k nám a buď súčasťou novej značky!](https://haszno.com/hu/allasok/kulso/781796) – Woolworth Slovensko s.r.o. – Trnava · **80** · 🆕
-- [Social Media Content &amp; Analytics Expert](https://haszno.com/hu/allasok/kulso/781795) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
-- [Fakturantka](https://haszno.com/hu/allasok/kulso/781794) – ETENIA, s.r.o. – Riečna 1, Nitra-Staré Mesto · **82** · 🆕
-- [Development of Risk Decisioning Systems Senior Specialist](https://haszno.com/hu/allasok/kulso/781793) – mBank S.A., pobočka zahraničnej banky – Bratislava · **75** · 🆕
-- [Obsluha skladu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/779620) – SPANDEX, s.r.o. – Senec · **80** · 🆕
-- [Obsluha vertikálnej píly](https://haszno.com/hu/allasok/kulso/779619) – SPANDEX, s.r.o. – Diaľničná cesta, Senec · **80** · 🆕
-- [Senior účtovník / samostatný účtovník](https://haszno.com/hu/allasok/kulso/779618) – BPS MONAREX audit, s.r.o. – Banská Bystrica · **79** · 🆕
-- [Key Account Manager (m/ž) – Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/779617) – Packeta Slovakia s.r.o. – Slovakia · **64** · 🆕
-- [Zmenový kuchár](https://haszno.com/hu/allasok/kulso/779616) – ARIETES RESORT s. r. o. – ARIETES MARMONT Resort, Lúčna, Tatranská Štrba · **71** · 🆕
-- [Production Planner / Koordinátor výroby (m/ž) pre montážne linky a čalúnenie](https://haszno.com/hu/allasok/kulso/779615) – TECHNOGYM E.E., s. r.o. – Malý Krtíš · **76** · 🆕
-- [Špecialista/špecialistka marketingu pre e-commerce](https://haszno.com/hu/allasok/kulso/779613) – Lekáreň RPT, s. r. o. – Bojnice · **69** · 🆕
-- [Montážny pracovník (operátor) / Montážna pracovníčka (operátorka) elektronických zariadení](https://haszno.com/hu/allasok/kulso/779612) – Eurotron component, a.s. – Nižná · **79** · 🆕
-- [Senior Executive Assistant pre CCO s anglickým jazykom (m/ž)](https://haszno.com/hu/allasok/kulso/779611) – INDEX NOSLUŠ s.r.o. – Dunajská Streda · **84** · 🆕
-- [Mechanik/čka – krátky/dlhý týždeň](https://haszno.com/hu/allasok/kulso/779610) – VEDOS, s.r.o. – Petrovany - vysielač · **84** · 🆕
-- [Developer / Analytik / Tester s nemčinou (F/M)](https://haszno.com/hu/allasok/kulso/779609) – SOFTEC – Bratislavský kraj · **69** · 🆕
-- [Business &amp; Technology Innovation Consultant (f/m) - automatizuj procesy a tvor riešenia, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/779608) – SOFTEC – Bratislava · **66** · 🆕
-- [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
-- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **88** · 🆕
-- … 90 more, marked 🆕 in [the company list](sk/companies.md)

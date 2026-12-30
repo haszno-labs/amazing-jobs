@@ -1,13 +1,8 @@
 # Malacky · Slovakia – Szlovákia
 
-69 open jobs · 43 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+69 open jobs · 43 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – PROPLUSCO spol. s r. o. – Malacky · **74** · 🆕
-- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Kaufland Slovenská republika v.o.s. – Malacky · **78** · 🆕
 
 ## A-Centrum (1)
 
@@ -44,9 +39,9 @@ Haszno Score: **68**/100
 
 ## BAU PROJEKT, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Špeditér/disponent](https://haszno.com/hu/allasok/kulso/557053) – Malacky · **78**
+- [Špeditér/disponent](https://haszno.com/hu/allasok/kulso/557053) – Malacky · **75**
 
 ## CASINO RESPECT s.r.o. (1)
 
@@ -130,15 +125,15 @@ Haszno Score: **72**/100
 
 ## IKEA Industry Slovakia s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Technical Manager](https://haszno.com/hu/allasok/kulso/556701) – Malacky · **74**
+- [Technical Manager](https://haszno.com/hu/allasok/kulso/556701) – Malacky · **71**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
 Haszno Score: **78**/100
 
-- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Malacky · **78** · 🆕
+- [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Malacky · **78**
 
 ## Lepšia Práca (1)
 
@@ -194,9 +189,9 @@ Haszno Score: **73**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Skladník s platným VZV preukazom v Malackách. Doprava zabezpečená. (p557)](https://haszno.com/hu/allasok/kulso/590316) – Malacky · **79**
+- [Skladník s platným VZV preukazom v Malackách. Doprava zabezpečená. (p557)](https://haszno.com/hu/allasok/kulso/590316) – Malacky · **75**
 
 ## NAFTA Production s. r. o. (2)
 
@@ -228,7 +223,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74** · 🆕
+- [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74**
 - [Vodič/ka VZV/retraku v Malackách s platom aj 1600 EUR s nástupom ihneď a možnosťou dopravy.](https://haszno.com/hu/allasok/kulso/582284) – Malacky · **73**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
@@ -257,10 +252,10 @@ Haszno Score: **72**/100
 
 ## SYNERGIE (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – Malacky · **78**
-- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – Malacky · **78**
+- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – Malacky · **76**
+- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – Malacky · **76**
 
 ## Takko Fashion Slovakia s. r. o. (1)
 

@@ -105,9 +105,9 @@ Haszno Score: **78**/100
 
 ## NordiQ Slovakia s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Operátor logistiky](https://haszno.com/hu/allasok/kulso/565276) – Vráble · **73**
+- [Operátor logistiky](https://haszno.com/hu/allasok/kulso/565276) – Vráble · **70**
 
 ## PRO Business Solutions s.r.o. (1)
 

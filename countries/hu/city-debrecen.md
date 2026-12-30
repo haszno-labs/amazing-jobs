@@ -1,17 +1,16 @@
 # Debrecen · Hungary – Magyarország
 
-117 open jobs · 75 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+117 open jobs · 75 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/781593) – Landewyck Magyarország Kft. – Debrecen · **78** · 🆕
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Trenkwalder – Debrecen · **70** · 🆕
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **78** · 🆕
 - [Gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/781599) – Schaeffler Debrecen Kft. – Debrecen · **78** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Malom Hotel és Étterem Kft. – Debrecen · **77** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -155,9 +154,9 @@ Haszno Score: **78**/100
 
 ## DP World (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **82**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **80**
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
 - [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
 
@@ -302,7 +301,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Debrecen · **77** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/775553) – Debrecen · **77**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
@@ -393,9 +392,9 @@ Haszno Score: **83**/100
 
 ## Pappas Auto Magyarország Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86**
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **84**
 
 ## Pharma Print Kft. (1)
 
@@ -459,9 +458,9 @@ Haszno Score: **75**/100
 
 ## Strama-MPS (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **75**
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **73**
 
 ## Szmore Burger Kft. (2)
 

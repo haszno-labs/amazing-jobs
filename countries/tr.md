@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-24 open jobs · 16 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+24 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@
 
 ## Bentego (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **73**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **71**
 
 ## Bosch Türkiye (1)
 

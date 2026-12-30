@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-49 open jobs · 36 companies · Haszno Score 75/100
+49 open jobs · 36 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **79**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **76**
+- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **73**
 
 ## Customer Service World k. s. (1)
 
@@ -30,15 +30,15 @@ Haszno Score: **56**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Metodik podpory digitálnych služieb (Customer Enablement &amp; Training Specialist)](https://haszno.com/hu/allasok/kulso/556575) – Bratislava · **84**
+- [Metodik podpory digitálnych služieb (Customer Enablement &amp; Training Specialist)](https://haszno.com/hu/allasok/kulso/556575) – Bratislava · **81**
 
 ## DHL Express (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
 
 ## Doklado s.r.o. (1)
 
@@ -48,10 +48,10 @@ Haszno Score: **79**/100
 
 ## ESET, spol. s r.o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Junior/Medior Customer Care Specialist with Danish language (m/f/n)](https://haszno.com/hu/allasok/kulso/587958) – Bratislava · **61**
-- [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **64**
+- [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **61**
 
 ## FixIS s.r.o. (1)
 
@@ -107,10 +107,10 @@ Haszno Score: **78**/100
 
 ## KLARSTEIN (Berlin Brands Group) (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **78**
-- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **73**
+- [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **76**
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **71**
 - [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **73**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 
@@ -128,9 +128,9 @@ Haszno Score: **83**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **75**
+- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **71**
 
 ## NATEK SLOVAKIA, s.r.o. (2)
 
@@ -163,9 +163,9 @@ Haszno Score: **88**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **80**
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78**
 
 ## Roche (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **56**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
-- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **64**
+- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **61**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (1)
 

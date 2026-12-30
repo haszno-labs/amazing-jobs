@@ -1,12 +1,8 @@
 # Martin · Slovakia – Szlovákia
 
-76 open jobs · 61 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+76 open jobs · 61 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – U Jakuba group s. r. o. – Martin · **69** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -73,21 +69,21 @@ Haszno Score: **67**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – Martin · **78**
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – Martin · **76**
 
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **76**
+- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **73**
 
 ## Danucem Slovensko a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **81**
+- [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **77**
 
 ## EUROGOLD, s.r.o. (1)
 
@@ -117,17 +113,17 @@ Haszno Score: **52**/100
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Rezač/Obsluha rezacieho stroja Polar 115](https://haszno.com/hu/allasok/kulso/556836) – Martin · **77**
+- [Rezač/Obsluha rezacieho stroja Polar 115](https://haszno.com/hu/allasok/kulso/556836) – Martin · **74**
 
 ## FreshBox s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kuchár/kuchárka a zástupca/zástupkyňa šéfkuchára](https://haszno.com/hu/allasok/kulso/554638) – Martin · **80**
-- [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **82**
-- [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **82**
+- [Kuchár/kuchárka a zástupca/zástupkyňa šéfkuchára](https://haszno.com/hu/allasok/kulso/554638) – Martin · **77**
+- [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **79**
+- [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **79**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -173,9 +169,9 @@ Haszno Score: **69**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Martin · **58**
+- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Martin · **56**
 
 ## LEXUM Slovakia s.r.o. (1)
 
@@ -209,16 +205,16 @@ Haszno Score: **79**/100
 
 ## Mesto Martin (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Referent(ka) prípravy a realizácie stavieb](https://haszno.com/hu/allasok/kulso/650963) – Námestie Svetozára Hurbana Vajanského, Martin · **76**
+- [Referent(ka) prípravy a realizácie stavieb](https://haszno.com/hu/allasok/kulso/650963) – Námestie Svetozára Hurbana Vajanského, Martin · **74**
 - [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **71**
 
 ## MIKONA TRADE, j.s.a. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Servisný mechanik/čka - automechanik/čka BestDrive Martin](https://haszno.com/hu/allasok/kulso/590367) – BestDrive - pneuservis a autoservis, Kollárova, Martin · **71**
+- [Servisný mechanik/čka - automechanik/čka BestDrive Martin](https://haszno.com/hu/allasok/kulso/590367) – BestDrive - pneuservis a autoservis, Kollárova, Martin · **67**
 
 ## Motorr Žilina, s. r. o. (1)
 
@@ -265,10 +261,10 @@ Haszno Score: **77**/100
 
 ## PROPLUSCO spol. s r. o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
-- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **78**
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
 
 ## SLOVCLEAN a.s. (1)
@@ -305,7 +301,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – Martin · **69** · 🆕
+- [Runner / Bar Back](https://haszno.com/hu/allasok/kulso/778101) – Martin · **69**
 
 ## UNIKOB Martin s.r.o. (1)
 
@@ -333,9 +329,9 @@ Haszno Score: **67**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **73**
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
 
 ## Via sano, s. r. o. (1)
 

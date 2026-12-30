@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 27 new in 24 h
+182 open jobs · 109 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Ápoló-gondozó](https://haszno.com/hu/allasok/kulso/783368) – Katolikus Szeretetszolgálat – Csákvár · **75** · 🆕
 - [Rehabilitációs medicina rezidens orvos - D Osztály](https://haszno.com/hu/allasok/kulso/769798) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
@@ -29,10 +29,6 @@
 - [Rehabilitációs medicina rezidens orvos](https://haszno.com/hu/allasok/kulso/769806) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Mezokovesd · **83** · 🆕
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78** · 🆕
 - [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz – Miskolc · **83** · 🆕
-- [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Szent Vince Otthon – Csákvár · **80** · 🆕
-- [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Szent Vince Otthon – Csákvár · **78** · 🆕
-- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Ofotert – Siófok · **75** · 🆕
-- [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Márta Mária Otthon – Budakeszi · **77** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -74,9 +70,9 @@ Haszno Score: **73**/100
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **71**
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **69**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
@@ -104,9 +100,9 @@ Haszno Score: **72**/100
 
 ## Beled Város Önkormányzata (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [felnőtt háziorvos](https://haszno.com/hu/allasok/kulso/710045) – Beled · **83**
+- [felnőtt háziorvos](https://haszno.com/hu/allasok/kulso/710045) – Beled · **81**
 
 ## Bg Distribution Hungary Kft. (1)
 
@@ -350,10 +346,10 @@ Haszno Score: **78**/100
 
 ## IQVIA (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **78**
-- [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **80**
+- [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **76**
+- [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **78**
 
 ## Johnson &amp; Johnson MedTech (1)
 
@@ -425,7 +421,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77** · 🆕
+- [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77**
 
 ## Medical Egeszsegcentrum Kft. (5)
 
@@ -524,7 +520,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Siófok · **75** · 🆕
+- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Siófok · **75**
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (1)
 
@@ -625,7 +621,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **79**/100
 
-- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **84**
+- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **82**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **77**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **77**
 
@@ -669,8 +665,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Csákvár · **80** · 🆕
-- [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Csákvár · **78** · 🆕
+- [ápoló/gondozó](https://haszno.com/hu/allasok/kulso/783105) – Csákvár · **80**
+- [Terápiás munkatárs/Foglalkoztatás szervező](https://haszno.com/hu/allasok/kulso/783103) – Csákvár · **78**
 
 ## Szep és Ep Fog Fogaszati Kft. (1)
 

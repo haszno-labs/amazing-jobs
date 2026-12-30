@@ -96,9 +96,9 @@ Haszno Score: **79**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **73**
+- [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **69**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **73**
 
 ## Danucem Slovensko a.s. (1)
@@ -115,11 +115,11 @@ Haszno Score: **70**/100
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **81**
 - [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
-- [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **77**
+- [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **74**
 
 ## INTEC PHARMA s.r.o. (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **76**/100
 
 ## KOLIBA HORECA s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Administratívny pracovník / pracovníčka - obchodná a zákaznícka podpora](https://haszno.com/hu/allasok/kulso/650958) – Zvolen · **84**
+- [Administratívny pracovník / pracovníčka - obchodná a zákaznícka podpora](https://haszno.com/hu/allasok/kulso/650958) – Zvolen · **82**
 - [E-commerce špecialista/špecialistka - správca/správkyňa e-shopov](https://haszno.com/hu/allasok/kulso/585313) – Zvolen · **77**
 
 ## KRONOSPAN, s.r.o. (3)
@@ -157,15 +157,15 @@ Haszno Score: **73**/100
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **72**
+- [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **69**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **71**
+- [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **67**
 - [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **73**
 
 ## Manuvia, a. s. (2)
@@ -208,9 +208,9 @@ Haszno Score: **59**/100
 
 ## Mister Croissant s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **76**
+- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **74**
 - [Ekonóm](https://haszno.com/hu/allasok/kulso/584470) – Námestie SNP, Zvolen · **62**
 
 ## NANTE, s.r.o. (1)
@@ -308,10 +308,10 @@ Haszno Score: **76**/100
 
 ## SpedDKa s.r.o. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Hľadáme spoľahlivých pracovníkov na balenie a picking tovaru](https://haszno.com/hu/allasok/kulso/772402) – Spedka.eu - fulfillment pre eshopy, špedícia, VGP Park, Hala C, Severná, Zvolen · **84**
-- [HR koordinátor pre fulfillment/skladovanie](https://haszno.com/hu/allasok/kulso/548763) – Zvolen · **82**
+- [HR koordinátor pre fulfillment/skladovanie](https://haszno.com/hu/allasok/kulso/548763) – Zvolen · **79**
 
 ## Študentský servis, s.r.o. (1)
 
@@ -327,9 +327,9 @@ Haszno Score: **50**/100
 
 ## Technická univerzita vo Zvolene (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **61**
+- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **57**
 
 ## TERNO real estate s.r.o. (2)
 

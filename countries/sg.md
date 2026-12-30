@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-87 open jobs · 56 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+87 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,9 +69,9 @@ Haszno Score: **77**/100
 
 ## Changi Airport Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **65**
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **63**
 
 ## Cloudera (1)
 
@@ -108,9 +108,9 @@ Haszno Score: **71**/100
 
 ## Elliott Moss Consulting (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **60**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **58**
 
 ## EY (1)
 
@@ -326,12 +326,12 @@ Haszno Score: **79**/100
 
 ## TikTok (4)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **68**
-- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **63**
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68**
-- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **63**
+- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **61**
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **66**
+- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **61**
 
 ## Twilio (3)
 

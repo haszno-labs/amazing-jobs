@@ -1,6 +1,6 @@
 # Malta – Málta
 
-17 open jobs · 3 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
+14 open jobs · 3 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,11 +31,8 @@ Haszno Score: **70**/100
 - [MarTech Developer - Part-time](https://haszno.com/hu/allasok/kulso/602822) – Malta · **70**
 - [Head of SEO Operations](https://haszno.com/hu/allasok/kulso/602821) – Malta · **70**
 
-## Reģ. Nr. 40900041769 (4)
+## Reģ. Nr. 40900041769 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **59**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **59**
-- [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **59**
 - [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **62**

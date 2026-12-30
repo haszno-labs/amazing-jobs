@@ -31,9 +31,9 @@ Haszno Score: **79**/100
 
 ## Aptiv (1)
 
-Haszno Score: **76**/100
+Haszno Score: **69**/100
 
-- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/683014) – Dublin 2, County Dublin, Ireland · **76**
+- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/683014) – Dublin 2, County Dublin, Ireland · **69**
 
 ## Astronomer (1)
 

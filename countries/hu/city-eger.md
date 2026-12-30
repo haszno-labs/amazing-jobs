@@ -1,15 +1,13 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Marshall Ablakgyar Kft. – Eger · **78** · 🆕
 - [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Mubea Aerostructures Zrt. – Eger · **78** · 🆕
-- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Decathlon – Eger · **80** · 🆕
-- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Decathlon – Eger · **82** · 🆕
 
 ## Bardi Auto (1)
 
@@ -21,8 +19,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80** · 🆕
-- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **82** · 🆕
+- [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80**
+- [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **82**
 
 ## Egri Tankerületi Központ (2)
 
@@ -84,9 +82,9 @@ Haszno Score: **69**/100
 
 ## Rossmann HU (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **82**
+- [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **80**
 
 ## Rossmann Magyarország Kft. (1)
 

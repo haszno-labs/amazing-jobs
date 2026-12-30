@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-46 open jobs · 40 companies · Haszno Score 72/100
+46 open jobs · 40 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,9 +55,9 @@ Haszno Score: **75**/100
 
 ## Dental group, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/581936) – Ružomberok · **77**
+- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/581936) – Ružomberok · **73**
 
 ## EC Pharmacies s. r. o. (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **59**/100
 
 ## ENERGA s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **82**
+- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **79**
 
 ## J.Ch. real invest s.r.o. (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **73**/100
 
 ## L-3, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Purchasing &amp; Business Development Manager (nákup, FMCG, e-commerce)](https://haszno.com/hu/allasok/kulso/584469) – Textilná 23, Rybárpole, Ružomberok · **68**
+- [Purchasing &amp; Business Development Manager (nákup, FMCG, e-commerce)](https://haszno.com/hu/allasok/kulso/584469) – Textilná 23, Rybárpole, Ružomberok · **64**
 
 ## Lekárne Dr.Max (2)
 
@@ -179,9 +179,9 @@ Haszno Score: **73**/100
 
 ## One more time s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **62**
+- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **60**
 
 ## Performia s. r. o. (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **64**/100
 
 ## PK Metrostav a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Strojník - obsluha nakladača / bágra](https://haszno.com/hu/allasok/kulso/556829) – Ružomberok · **67**
+- [Strojník - obsluha nakladača / bágra](https://haszno.com/hu/allasok/kulso/556829) – Ružomberok · **64**
 
 ## RK Ademma s.r.o. (1)
 

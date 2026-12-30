@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-402 open jobs · 240 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+402 open jobs · 240 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Agiloft – Canada · **73** · 🆕
 - [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
@@ -19,7 +19,6 @@
 - [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
 - [Manager, Customer Operations - Systems - US REMOTE (Columbus, OH, US)](https://haszno.com/hu/allasok/kulso/777961) – Hexion Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 - [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Fortinet – Canada · **75** · 🆕
-- [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Samsara – Canada · **77** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -274,10 +273,10 @@ Haszno Score: **73**/100
 
 ## Charter (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Business Architect – Digital Health](https://haszno.com/hu/allasok/kulso/631349) – Canada · **68**
-- [Senior Change Manager – Digital Health](https://haszno.com/hu/allasok/kulso/626983) – Canada · **68**
+- [Senior Change Manager – Digital Health](https://haszno.com/hu/allasok/kulso/626983) – Canada · **66**
 
 ## Check Point Software (2)
 
@@ -363,9 +362,9 @@ Haszno Score: **75**/100
 
 ## Cyera (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **70**
+- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **68**
 
 ## D2L (2)
 
@@ -409,9 +408,9 @@ Haszno Score: **71**/100
 
 ## Dot Compliance (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **68**
+- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **66**
 
 ## Draganfly Innovations, Inc. (1)
 
@@ -466,9 +465,9 @@ Haszno Score: **75**/100
 
 ## Enterprise Solutions Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **81**
+- [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **79**
 
 ## Estoras Group of Companies (3)
 
@@ -607,9 +606,9 @@ Haszno Score: **73**/100
 
 ## Global Payments (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Product Manager, Interac &amp; Canadian Payments](https://haszno.com/hu/allasok/kulso/626992) – Canada · **65**
+- [Senior Product Manager, Interac &amp; Canadian Payments](https://haszno.com/hu/allasok/kulso/626992) – Canada · **63**
 
 ## GLS (1)
 
@@ -710,9 +709,9 @@ Haszno Score: **66**/100
 
 ## IMAX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Manager, Customer Success and Live Operations, Streaming and Consumer Tec](https://haszno.com/hu/allasok/kulso/626916) – Canada · **65**
+- [Senior Manager, Customer Success and Live Operations, Streaming and Consumer Tec](https://haszno.com/hu/allasok/kulso/626916) – Canada · **63**
 
 ## Indegene Private limited (1)
 
@@ -972,9 +971,9 @@ Haszno Score: **70**/100
 
 ## Miratech (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **77**
+- [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **75**
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Canada · **72**
 - [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **70**
 
@@ -1208,7 +1207,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **74**/100
 
-- [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77** · 🆕
+- [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77**
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **75**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **70**
 
@@ -1283,9 +1282,9 @@ Haszno Score: **73**/100
 
 ## Sony Music Publishing (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/506574) – Canada · **57**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/506574) – Canada · **54**
 
 ## Spoonity (1)
 
@@ -1402,7 +1401,7 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **75**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **73**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **80**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **73**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **77**

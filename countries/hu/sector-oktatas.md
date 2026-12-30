@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-88 open jobs · 62 companies · Haszno Score 75/100
+88 open jobs · 62 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,11 +24,11 @@ Haszno Score: **70**/100
 
 ## Berettyóújfalui Tankerületi Központ (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [2 fő utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710047) – Berettyóújfalu · **70**
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **70**
-- [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **70**
+- [2 fő utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710047) – Berettyóújfalu · **68**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **68**
+- [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **68**
 
 ## Bernath Kalman Reformatus Gimnazium (5)
 
@@ -137,11 +137,11 @@ Haszno Score: **70**/100
 
 ## Érdi Tankerületi Központ (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **70**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **70**
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **70**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **68**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **68**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -169,9 +169,9 @@ Haszno Score: **71**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 
 ## Győrladaméri Kismanó Bölcsőde (1)
 
@@ -216,10 +216,10 @@ Haszno Score: **73**/100
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **62**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **59**
 
 ## Kecskeméti Tankerületi Központ (1)
 
@@ -229,9 +229,9 @@ Haszno Score: **77**/100
 
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **73**
+- [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **71**
 
 ## KŐBÁNYAI EGYESÍTETT ÓVODA (1)
 
@@ -303,9 +303,9 @@ Haszno Score: **61**/100
 
 ## Sárospataki Tankerületi Központ (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [5 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/710036) – Sátoraljaújhely · **70**
+- [5 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/710036) – Sátoraljaújhely · **68**
 - [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **73**
 
 ## Schott Hungary Kft. (1)

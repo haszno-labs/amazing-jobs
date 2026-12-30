@@ -1,21 +1,20 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Mashreq – Pakistan · **75** · 🆕
 - [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – HR Ways – Pakistan · **75** · 🆕
 - [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Motive – Pakistan · **77** · 🆕
-- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – AceCPAs – Pakistan · **75** · 🆕
 
 ## AceCPAs (2)
 
 Haszno Score: **72**/100
 
-- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – Pakistan · **75** · 🆕
+- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – Pakistan · **75**
 - [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **68**
 
 ## Any Where Talent (1)
