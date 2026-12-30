@@ -251,9 +251,9 @@ Haszno Score: **73**/100
 
 ## LINC Education (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
+- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **66**
 - [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **66**
 
 ## MedHealth (1)
@@ -276,9 +276,9 @@ Haszno Score: **70**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **68**
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **70**
 
 ## Parexel (1)
 

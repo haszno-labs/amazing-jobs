@@ -1,11 +1,14 @@
 # India
 
-354 open jobs · 230 companies · Haszno Score 72/100 · 🆕 43 new in 24 h
+357 open jobs · 231 companies · Haszno Score 72/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – Sun King – India · **73** · 🆕
+- [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – Sun King – India · **73** · 🆕
+- [(IND) Software Engineer II](https://haszno.com/hu/allasok/kulso/784232) – Walmart - Internal – India · **77** · 🆕
 - [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Foundrings LLP – Bhopal, Madhya Pradesh, India · remote · **73** · 🆕
 - [Marketing Executive (Growth)](https://haszno.com/hu/allasok/kulso/783663) – Proof of Skill – India · **73** · 🆕
 - [NOC Support Engineer](https://haszno.com/hu/allasok/kulso/783734) – Transaction Network Services – India · **70** · 🆕
@@ -43,10 +46,7 @@
 - [Full Stack Node.js Developer](https://haszno.com/hu/allasok/kulso/777936) – Rezifi – India · **75** · 🆕
 - [React.js Developer](https://haszno.com/hu/allasok/kulso/777937) – Rezifi – India · **75** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/777938) – Rezifi – India · **75** · 🆕
-- [Backend Node.js Developer](https://haszno.com/hu/allasok/kulso/777939) – Rezifi – India · **75** · 🆕
-- [QA Testing Intern](https://haszno.com/hu/allasok/kulso/777940) – Rezifi – India · **75** · 🆕
-- [SEO and Marketing Intern](https://haszno.com/hu/allasok/kulso/777941) – Rezifi – India · **75** · 🆕
-- … 3 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## 30 Sundays (1)
 
@@ -373,7 +373,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – India · **80** · 🆕
+- [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – India · **80**
 
 ## Cytel (1)
 
@@ -560,9 +560,9 @@ Haszno Score: **65**/100
 
 ## Fortive (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **72**
+- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **70**
 - [Financial Reporting](https://haszno.com/hu/allasok/kulso/573534) – India · **70**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573423) – India · **70**
 
@@ -787,9 +787,9 @@ Haszno Score: **71**/100
 
 ## KPMG India (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Generative AI Engineer (6-10 Years)](https://haszno.com/hu/allasok/kulso/686986) – New Delhi, Delhi, India · **70**
+- [Generative AI Engineer (6-10 Years)](https://haszno.com/hu/allasok/kulso/686986) – New Delhi, Delhi, India · **65**
 - [Generative AI Engineer (3-6 Years)](https://haszno.com/hu/allasok/kulso/657151) – New Delhi, Delhi, India · **63**
 
 ## Learntastic (1)
@@ -1348,6 +1348,13 @@ Haszno Score: **73**/100
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – India · **73**
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – India · **73**
 
+## Sun King (2)
+
+Haszno Score: **73**/100
+
+- [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – India · **73** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – India · **73** · 🆕
+
 ## Syneos Health India Private Limited (4)
 
 Haszno Score: **86**/100
@@ -1480,10 +1487,11 @@ Haszno Score: **72**/100
 - [Machine Learning Scientist (ASR)](https://haszno.com/hu/allasok/kulso/657499) – India · **75**
 - [Associate Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/534021) – India · **68**
 
-## Walmart - Internal (1)
+## Walmart - Internal (2)
 
-Haszno Score: **60**/100
+Haszno Score: **69**/100
 
+- [(IND) Software Engineer II](https://haszno.com/hu/allasok/kulso/784232) – India · **77** · 🆕
 - [DISTINGUISHED, SOFTWARE ENGINEER](https://haszno.com/hu/allasok/kulso/537993) – India · **60**
 
 ## WebEngage (7)

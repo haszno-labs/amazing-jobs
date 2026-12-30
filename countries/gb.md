@@ -1,13 +1,18 @@
 # United Kingdom – Egyesült Királyság
 
-4,634 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
+4,637 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [Prospect Research and Resource Officer](https://haszno.com/hu/allasok/kulso/784106) – Blue Cross – United Kingdom · **70** · 🆕
+- [Property Consultant](https://haszno.com/hu/allasok/kulso/784184) – Host &amp; Stay – United Kingdom · **70** · 🆕
+- [Counter Fraud Specialist](https://haszno.com/hu/allasok/kulso/784229) – AMS PSR – United Kingdom · **75** · 🆕
+- [Director, Medical Affairs - Remote (London, GB)](https://haszno.com/hu/allasok/kulso/784243) – Emergent BioSolutions – United Kingdom · **70** · 🆕
+- [Workday Functional Architect (HCM / Financials)](https://haszno.com/hu/allasok/kulso/784246) – Collaborative Solutions – United Kingdom · **70** · 🆕
 - [Senior Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/783664) – Arctic Wolf – United Kingdom · **75** · 🆕
 - [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – WorkWave – United Kingdom · **80** · 🆕
 - [Regional Sales Manager - Europe Central &amp; East](https://haszno.com/hu/allasok/kulso/783718) – IDEAL INDUSTRIES, INC. – United Kingdom · **78** · 🆕
@@ -632,10 +637,11 @@ Haszno Score: **72**/100
 - [estate agency sales negotiator](https://haszno.com/hu/allasok/kulso/618387) – Middlesbrough · **76**
 - [Property Manager](https://haszno.com/hu/allasok/kulso/554539) – Woking · **67**
 
-## AMS PSR (2)
+## AMS PSR (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Counter Fraud Specialist](https://haszno.com/hu/allasok/kulso/784229) – United Kingdom · **75** · 🆕
 - [Content Designer](https://haszno.com/hu/allasok/kulso/643358) – United Kingdom · **70**
 - [Planning and Scheduling Lead](https://haszno.com/hu/allasok/kulso/533855) – United Kingdom · **68**
 
@@ -1173,6 +1179,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Business Development Representative- UK](https://haszno.com/hu/allasok/kulso/537990) – United Kingdom · **65**
+
+## Blue Cross (1)
+
+Haszno Score: **70**/100
+
+- [Prospect Research and Resource Officer](https://haszno.com/hu/allasok/kulso/784106) – United Kingdom · **70** · 🆕
 
 ## Blue Light Card (1)
 
@@ -2028,6 +2040,12 @@ Haszno Score: **65**/100
 
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **65**
 
+## Collaborative Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Workday Functional Architect (HCM / Financials)](https://haszno.com/hu/allasok/kulso/784246) – United Kingdom · **70** · 🆕
+
 ## Collective.work (1)
 
 Haszno Score: **62**/100
@@ -2554,11 +2572,10 @@ Haszno Score: **67**/100
 
 - [Experienced Home Cleaner, Ealing\: a steady local round (self-employed, £14.50/hr)](https://haszno.com/hu/allasok/kulso/613686) – Ealing · **67**
 
-## East Lancashire Hospitals NHS Trust (8)
+## East Lancashire Hospitals NHS Trust (7)
 
 Haszno Score: **75**/100
 
-- [nurse](https://haszno.com/hu/allasok/kulso/553733) – Rossendale · **76**
 - [Materials Management Assistant](https://haszno.com/hu/allasok/kulso/552683) – Barrow-in-Furness · **74**
 - [Rotational Band 5 Occupational Therapist](https://haszno.com/hu/allasok/kulso/552682) – Darwen · **76**
 - [Retinal Admin Clerk](https://haszno.com/hu/allasok/kulso/552681) – Blackburn · **76**
@@ -2825,6 +2842,12 @@ Haszno Score: **73**/100
 - [Engineering Leader](https://haszno.com/hu/allasok/kulso/752398) – United Kingdom · **73**
 - [Product Manager, UK](https://haszno.com/hu/allasok/kulso/752395) – United Kingdom · **73**
 
+## Emergent BioSolutions (1)
+
+Haszno Score: **70**/100
+
+- [Director, Medical Affairs - Remote (London, GB)](https://haszno.com/hu/allasok/kulso/784243) – United Kingdom · **70** · 🆕
+
 ## Empowering People (1)
 
 Haszno Score: **67**/100
@@ -2848,9 +2871,9 @@ Haszno Score: **73**/100
 
 ## Enigma (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Applied AI Engineer \| LLMs \| RAG \| Claude Code \| Hybrid \| London, UK](https://haszno.com/hu/allasok/kulso/657156) – London Area, United Kingdom · **71**
+- [Senior Applied AI Engineer \| LLMs \| RAG \| Claude Code \| Hybrid \| London, UK](https://haszno.com/hu/allasok/kulso/657156) – London Area, United Kingdom · **66**
 
 ## eNL Legal Recruitment (7)
 
@@ -4096,6 +4119,12 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Senior Technical Support Engineer, EMEA](https://haszno.com/hu/allasok/kulso/688509) – United Kingdom · remote · **82**
+
+## Host &amp; Stay (1)
+
+Haszno Score: **70**/100
+
+- [Property Consultant](https://haszno.com/hu/allasok/kulso/784184) – United Kingdom · **70** · 🆕
 
 ## Howdens Joinery (29)
 

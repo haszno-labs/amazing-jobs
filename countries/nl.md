@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-178 open jobs · 65 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+179 open jobs · 66 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Beyond – Netherlands · **70** · 🆕
 - [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – IMI – Netherlands · **78** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 
@@ -74,6 +75,12 @@ Haszno Score: **73**/100
 
 - [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **73**
 - [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **73**
+
+## Beyond (1)
+
+Haszno Score: **70**/100
+
+- [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Netherlands · **70** · 🆕
 
 ## BJAK (2)
 

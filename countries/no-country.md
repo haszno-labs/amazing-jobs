@@ -1,11 +1,30 @@
 # Country not given – Ország nincs megadva
 
-1,700 open jobs · 711 companies · Haszno Score 73/100 · 🆕 104 new in 24 h
+1,719 open jobs · 716 companies · Haszno Score 73/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
 
+- [CRM Platform Lead](https://haszno.com/hu/allasok/kulso/784076) – Hire Hangar – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **77** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/784087) – Hire Hangar – Egypt, Ethiopia, Mexico, South Africa · **77** · 🆕
+- [Marketing Strategist](https://haszno.com/hu/allasok/kulso/784088) – Hire Hangar – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Egypt, Guatemala, Honduras, Mexico, Paraguay, Peru, Philippines, South Africa, Uruguay · **77** · 🆕
+- [AI and Automation Specialist (12 Month Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/784120) – Digital Science – Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United Kingdom, United States, United States Minor Outlying Islands · **70** · 🆕
+- [Founder Associate Intern (AI-First Startup)](https://haszno.com/hu/allasok/kulso/784121) – HeyEla AI AG – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **78** · 🆕
+- [Gameplay Coder](https://haszno.com/hu/allasok/kulso/784142) – Enver Studio – Albania, Andorra, Anguilla, Antigua and Barbuda, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bulgaria, Canada, Cayma · **73** · 🆕
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/784199) – Hire Hangar – Argentina, Chile, Colombia, Egypt, Mexico, Morocco, Panama, Peru, Philippines, South Africa · **77** · 🆕
+- [Full Stack Engineer - Fully Remote \| Upto $130/hr](https://haszno.com/hu/allasok/kulso/784202) – Mercor – Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · **58** · 🆕
+- [Go-To-Market (GTM) Specialist](https://haszno.com/hu/allasok/kulso/784206) – Hire Hangar – India, Philippines · **77** · 🆕
+- [Lead Data Analyst](https://haszno.com/hu/allasok/kulso/784208) – Hire Hangar – Argentina, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, South Africa, Uruguay, Yemen · **77** · 🆕
+- [Rust Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/784210) – Welocalize – Australia, Canada, South Korea, United States · **80** · 🆕
+- [Burmese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/784211) – AsiaLocalize – Myanmar · **77** · 🆕
+- [Go Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/784213) – Welocalize – Australia, Canada, South Korea, United States · **80** · 🆕
+- [Implementation Consultant - Eastern or Central Time Zone (USA Remote)](https://haszno.com/hu/allasok/kulso/784217) – Turnitin, LLC – Canada, United States · **83** · 🆕
+- [Patient Coordinator](https://haszno.com/hu/allasok/kulso/784230) – Hire Hangar – Argentina, Bolivia, Chile, Colombia, Ecuador, Haiti, Honduras, Mexico, Nicaragua, Panama, Paraguay, South Africa · **77** · 🆕
+- [Client Implementation &amp; Operations Analyst](https://haszno.com/hu/allasok/kulso/784238) – Hire Hangar – Argentina, Chile, Colombia, Egypt, Guatemala, Mexico, Morocco, Peru, South Africa · **77** · 🆕
+- [Delivery Principal](https://haszno.com/hu/allasok/kulso/784245) – Liatrio – Canada, United States · **70** · 🆕
+- [Lao Interpreter](https://haszno.com/hu/allasok/kulso/784252) – One World Global Services – Lao People's Democratic Republic · **77** · 🆕
+- [Revenue &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/784261) – Hire Hangar – Argentina, Bolivia, Chile, Dominican Republic, Haiti, Mexico, Nicaragua, Panama, Peru, South Africa · **77** · 🆕
 - [Data Platform &amp; BI Lead (f/m/d)](https://haszno.com/hu/allasok/kulso/783446) – isaraerospace – Parsdorf, Bavaria · **78** · 🆕
 - [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/783447) – thinkcellsoftware · **70** · 🆕
 - [Account Manager - Email Marketing &amp; Klaviyo](https://haszno.com/hu/allasok/kulso/783671) – RZ HR Studio – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **78** · 🆕
@@ -27,26 +46,7 @@
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Orion – Omaha, NE · **76** · 🆕
 - [\#22 Forward Deployed Airflow Specialist](https://haszno.com/hu/allasok/kulso/783793) – Mutt Data – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
 - [AI Engineer Lead](https://haszno.com/hu/allasok/kulso/783075) – Capital Group – Irvine, CA · **72** · 🆕
-- [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/783810) – Kinsta – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **77** · 🆕
-- [Sponsor Dedicated - Sr. Principal Medical Writer - Regulatory Submission Docs (I](https://haszno.com/hu/allasok/kulso/783818) – Syneos Health India Private Limited – Canada, United States · **88** · 🆕
-- [Director Analyst, Audit Planning, Risk Coverage &amp; IT Audit (Remote EU)](https://haszno.com/hu/allasok/kulso/783815) – Gartner – Ireland, United Kingdom · **80** · 🆕
-- [Senior VFX Artist (Stylized Games \| Unity3D) Europe](https://haszno.com/hu/allasok/kulso/783828) – Beffio – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **76** · 🆕
-- [Character Art Director (Stylized Games \| Mobile) Europe/Remote](https://haszno.com/hu/allasok/kulso/783827) – Beffio – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **80** · 🆕
-- [Senior Voxel Artist (Stylized Games \| Creative Development) Europe](https://haszno.com/hu/allasok/kulso/783826) – Beffio – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **76** · 🆕
-- [Senior Environment Artist (Stylized Games \| Real-Time) Europe](https://haszno.com/hu/allasok/kulso/783824) – Beffio – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **76** · 🆕
-- [Senior/Principal Scientist, Medicinal Chemistry – Peptide Drug Design](https://haszno.com/hu/allasok/kulso/783822) – Newbridge – China, United States · **73** · 🆕
-- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783840) – AsiaLocalize – Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam · **77** · 🆕
-- [Senior Russian Legal Linguist](https://haszno.com/hu/allasok/kulso/783852) – Welo Global – France, Greece, Italy, Romania, Spain · **80** · 🆕
-- [Cloud Migration Engineer - PE](https://haszno.com/hu/allasok/kulso/782900) – Whitestack – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
-- [SPS-Programmierer / Steuerungstechniker (w/m/d)](https://haszno.com/hu/allasok/kulso/782670) – NOVAPAC Verpackungsmaschinen GmbH – Wangen im Allgäu · **77** · 🆕
-- [Lead Process Engineer - Demin &amp; Advanced RO](https://haszno.com/hu/allasok/kulso/782910) – Veolia – Canada, United States · **77** · 🆕
-- [Director of Marketing, Customer Experience Solutions](https://haszno.com/hu/allasok/kulso/782913) – EverCommerce – Canada, United States · **77** · 🆕
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/782917) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **77** · 🆕
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/782919) – Wintermeyer Ventures – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **77** · 🆕
-- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/780587) – Deloitte – Boise, ID · **78** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/782977) – Lingokids – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **73** · 🆕
-- [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/782984) – Wintermeyer Ventures – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belarus, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domi · **77** · 🆕
-- … 64 more, marked 🆕 in the company list (all parts)
+- … 81 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -145,9 +145,9 @@ Haszno Score: **72**/100
 
 ## Agicap (1)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
-- [Senior Product Marketing Manager - Treasury M/F](https://haszno.com/hu/allasok/kulso/529676) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **60**
+- [Senior Product Marketing Manager - Treasury M/F](https://haszno.com/hu/allasok/kulso/529676) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **63**
 
 ## Ahold Delhaize (20)
 
@@ -302,7 +302,7 @@ Haszno Score: **67**/100
 
 - [Editorial team lead](https://haszno.com/hu/allasok/kulso/643299) – Ireland, United Kingdom · **68**
 - [Experienced medical writer](https://haszno.com/hu/allasok/kulso/631243) – Ireland, United Kingdom · **66**
-- [Experienced account manager](https://haszno.com/hu/allasok/kulso/631213) – Ireland, United Kingdom · **68**
+- [Experienced account manager](https://haszno.com/hu/allasok/kulso/631213) – Ireland, United Kingdom · **66**
 
 ## Amilia (1)
 
@@ -416,10 +416,11 @@ Haszno Score: **87**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/597155) – Remote (UK or EU). Applicants must be based in, and eligible to work in, the UK or EU. · **87**
 
-## AsiaLocalize (1)
+## AsiaLocalize (2)
 
 Haszno Score: **77**/100
 
+- [Burmese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/784211) – Myanmar · **77** · 🆕
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783840) – Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam · **77** · 🆕
 
 ## AspenTech (1)
@@ -1002,9 +1003,9 @@ Haszno Score: **82**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Tax Analyst](https://haszno.com/hu/allasok/kulso/631218) – Canada, United States · **70**
+- [Senior Tax Analyst](https://haszno.com/hu/allasok/kulso/631218) – Canada, United States · **68**
 
 ## Chess.com (1)
 
@@ -1265,10 +1266,10 @@ Haszno Score: **70**/100
 
 ## Crowdstrike (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Corporate Account Executive - (Remote, CHL)](https://haszno.com/hu/allasok/kulso/670952) – Bolivia, Chile, Colombia, Paraguay, Uruguay · **72**
-- [Platform Professional Services Senior Consultant - German-Speaking (Remote, EUR)](https://haszno.com/hu/allasok/kulso/631178) – Germany, Spain, United Kingdom · **72**
+- [Platform Professional Services Senior Consultant - German-Speaking (Remote, EUR)](https://haszno.com/hu/allasok/kulso/631178) – Germany, Spain, United Kingdom · **70**
 
 ## Crowe (1)
 
@@ -1493,7 +1494,7 @@ Haszno Score: **75**/100
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/641203) – Mechouar, Casablanca-Settat, Morocco · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641202) – Inglewood, CA · **75**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641200) – Atlanta, GA · **73**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/639775) – Honolulu, HI · **78**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/639775) – Honolulu, HI · **73**
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618218) – Greater Ceske Budejovice Area · **73**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618215) – Nashville, TN · **73**
 - [Senior OpenAI Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618214) – Atlanta, GA · **71**
@@ -1518,6 +1519,12 @@ Haszno Score: **76**/100
 
 - [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **80**
 - [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **71**
+
+## Digital Science (1)
+
+Haszno Score: **70**/100
+
+- [AI and Automation Specialist (12 Month Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/784120) – Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United Kingdom, United States, United States Minor Outlying Islands · **70** · 🆕
 
 ## Dijital Team Pty Ltd (1)
 
@@ -1686,6 +1693,12 @@ Haszno Score: **81**/100
 Haszno Score: **65**/100
 
 - [Imaging Frontend Engineer (OHIF / Cornerstone3D)](https://haszno.com/hu/allasok/kulso/533918) – Greece, Poland, Romania · **65**
+
+## Enver Studio (1)
+
+Haszno Score: **73**/100
+
+- [Gameplay Coder](https://haszno.com/hu/allasok/kulso/784142) – Albania, Andorra, Anguilla, Antigua and Barbuda, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bulgaria, Canada, Cayma · **73** · 🆕
 
 ## Enveritas (2)
 
@@ -2051,7 +2064,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Head of Product Development](https://haszno.com/hu/allasok/kulso/771687) – Canada, Hong Kong, Mexico, Philippines, United Kingdom, United States · **70** · 🆕
+- [Head of Product Development](https://haszno.com/hu/allasok/kulso/771687) – Canada, Hong Kong, Mexico, Philippines, United Kingdom, United States · **70**
 
 ## Halcyon (1)
 
@@ -2112,21 +2125,36 @@ Haszno Score: **60**/100
 
 - [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **60**
 
+## HeyEla AI AG (1)
+
+Haszno Score: **78**/100
+
+- [Founder Associate Intern (AI-First Startup)](https://haszno.com/hu/allasok/kulso/784121) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **78** · 🆕
+
 ## Higgsfield AI (1)
 
 Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681798) – Almaty, Kazakhstan · **69**
 
-## Hire Hangar (5)
+## Hire Hangar (14)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
-- [Workflow Implementation Engineer](https://haszno.com/hu/allasok/kulso/631360) – Argentina, Bolivia, Chile, Colombia, Dominican Republic, Haiti, Honduras, Mexico, Panama, Paraguay, Peru, South Africa · **68**
-- [Senior Sales Development Representative (EU, Remote)](https://haszno.com/hu/allasok/kulso/631314) – France, Italy, Poland, South Africa, Ukraine, United Kingdom · **68**
-- [WordPress Developer](https://haszno.com/hu/allasok/kulso/626925) – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **68**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/626828) – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay · **68**
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/626825) – Argentina, Belize, Chile, Colombia, Ethiopia, Ghana, Jamaica, Kenya, Mexico, Nigeria, Panama, Peru, South Africa, Ukraine · **68**
+- [Revenue &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/784261) – Argentina, Bolivia, Chile, Dominican Republic, Haiti, Mexico, Nicaragua, Panama, Peru, South Africa · **77** · 🆕
+- [Client Implementation &amp; Operations Analyst](https://haszno.com/hu/allasok/kulso/784238) – Argentina, Chile, Colombia, Egypt, Guatemala, Mexico, Morocco, Peru, South Africa · **77** · 🆕
+- [Patient Coordinator](https://haszno.com/hu/allasok/kulso/784230) – Argentina, Bolivia, Chile, Colombia, Ecuador, Haiti, Honduras, Mexico, Nicaragua, Panama, Paraguay, South Africa · **77** · 🆕
+- [Lead Data Analyst](https://haszno.com/hu/allasok/kulso/784208) – Argentina, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, South Africa, Uruguay, Yemen · **77** · 🆕
+- [Go-To-Market (GTM) Specialist](https://haszno.com/hu/allasok/kulso/784206) – India, Philippines · **77** · 🆕
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/784199) – Argentina, Chile, Colombia, Egypt, Mexico, Morocco, Panama, Peru, Philippines, South Africa · **77** · 🆕
+- [Marketing Strategist](https://haszno.com/hu/allasok/kulso/784088) – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Egypt, Guatemala, Honduras, Mexico, Paraguay, Peru, Philippines, South Africa, Uruguay · **77** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/784087) – Egypt, Ethiopia, Mexico, South Africa · **77** · 🆕
+- [CRM Platform Lead](https://haszno.com/hu/allasok/kulso/784076) – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **77** · 🆕
+- [Workflow Implementation Engineer](https://haszno.com/hu/allasok/kulso/631360) – Argentina, Bolivia, Chile, Colombia, Dominican Republic, Haiti, Honduras, Mexico, Panama, Paraguay, Peru, South Africa · **70**
+- [Senior Sales Development Representative (EU, Remote)](https://haszno.com/hu/allasok/kulso/631314) – France, Italy, Poland, South Africa, Ukraine, United Kingdom · **70**
+- [WordPress Developer](https://haszno.com/hu/allasok/kulso/626925) – Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Paraguay, Peru, South Africa · **70**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/626828) – Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay · **70**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/626825) – Argentina, Belize, Chile, Colombia, Ethiopia, Ghana, Jamaica, Kenya, Mexico, Nigeria, Panama, Peru, South Africa, Ukraine · **70**
 
 ## HireBoost (1)
 
@@ -2173,9 +2201,9 @@ Haszno Score: **82**/100
 
 ## Hostaway (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Customer Onboarding Specialist - 100% Remote - LATAM](https://haszno.com/hu/allasok/kulso/631177) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
+- [Customer Onboarding Specialist - 100% Remote - LATAM](https://haszno.com/hu/allasok/kulso/631177) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **71**
 
 ## Hsogroupbv (1)
 
@@ -2693,6 +2721,12 @@ Haszno Score: **75**/100
 - [SEO Manager](https://haszno.com/hu/allasok/kulso/777873) – Canada, United States · **75** · 🆕
 - [Paid Media Manager](https://haszno.com/hu/allasok/kulso/777872) – Canada, United States · **75** · 🆕
 
+## Liatrio (1)
+
+Haszno Score: **70**/100
+
+- [Delivery Principal](https://haszno.com/hu/allasok/kulso/784245) – Canada, United States · **70** · 🆕
+
 ## LichtBlick eMobility GmbH (1)
 
 Haszno Score: **77**/100
@@ -2844,10 +2878,11 @@ Haszno Score: **66**/100
 
 - [Account Manager – Norden \| Fokus på Danmark &amp; Norge](https://haszno.com/hu/allasok/kulso/626889) – Denmark, Norway · **66**
 
-## Mercor (3)
+## Mercor (4)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
+- [Full Stack Engineer - Fully Remote \| Upto $130/hr](https://haszno.com/hu/allasok/kulso/784202) – Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · **58** · 🆕
 - [Bilingual Evaluator - Fully Remote \| Upto $50/hr](https://haszno.com/hu/allasok/kulso/738465) – Singapore, United Kingdom, United States · **62**
 - [Associate Patent Attorney \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/671001) – Canada, United Kingdom, United States · **57**
 - [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/666470) – Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Mexico, Panama, Paraguay, Peru, Uruguay · **72**
@@ -3315,11 +3350,12 @@ Haszno Score: **72**/100
 
 - [Account Manager (Asia)](https://haszno.com/hu/allasok/kulso/680100) – Hong Kong, India, Singapore · **72**
 
-## One World Global Services (1)
+## One World Global Services (2)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – Guatemala · **70**
+- [Lao Interpreter](https://haszno.com/hu/allasok/kulso/784252) – Lao People's Democratic Republic · **77** · 🆕
+- [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – Guatemala · **72**
 
 ## OneIMS Group (1)
 
@@ -4897,6 +4933,12 @@ Haszno Score: **75**/100
 - [Hong Kong Chinese Prompt Quality Evaluator](https://haszno.com/hu/allasok/kulso/783055) – Afghanistan, Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, China, Croatia, Cyprus, Czech · **77** · 🆕
 - [Android Personal Account Rater](https://haszno.com/hu/allasok/kulso/647848) – Afghanistan, Algeria, Angola, Armenia, Azerbaijan, Bahrain, Bangladesh, Benin, Bhutan, Botswana, British Indian Ocean Territory, Brunei Darussalam, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroo · **72**
 
+## Turnitin, LLC (1)
+
+Haszno Score: **83**/100
+
+- [Implementation Consultant - Eastern or Central Time Zone (USA Remote)](https://haszno.com/hu/allasok/kulso/784217) – Canada, United States · **83** · 🆕
+
 ## Twilio (1)
 
 Haszno Score: **70**/100
@@ -5142,10 +5184,12 @@ Haszno Score: **77**/100
 - [English into Korean - Patent Translator](https://haszno.com/hu/allasok/kulso/647851) – Canada, China, Japan, South Korea · **75**
 - [Bulgarian Localization QA Tester / Proofreader](https://haszno.com/hu/allasok/kulso/622517) – France, Greece, Italy, Romania, Spain · **73**
 
-## Welocalize (2)
+## Welocalize (4)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Go Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/784213) – Australia, Canada, South Korea, United States · **80** · 🆕
+- [Rust Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/784210) – Australia, Canada, South Korea, United States · **80** · 🆕
 - [Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/652694) – China, South Korea · **75**
 - [Instructional Designer](https://haszno.com/hu/allasok/kulso/609567) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **73**
 
@@ -5163,7 +5207,7 @@ Haszno Score: **75**/100
 - [Cloud Migration Engineer - AR](https://haszno.com/hu/allasok/kulso/777969) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
 - [Cloud Migration Engineer - CO](https://haszno.com/hu/allasok/kulso/777948) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
 - [Cloud Migration Engineer - MX](https://haszno.com/hu/allasok/kulso/777916) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
-- [Cloud Migration Engineer - UY](https://haszno.com/hu/allasok/kulso/771715) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75** · 🆕
+- [Cloud Migration Engineer - UY](https://haszno.com/hu/allasok/kulso/771715) – Argentina, Chile, Colombia, Mexico, Peru, Uruguay · **75**
 
 ## WIANCO (1)
 

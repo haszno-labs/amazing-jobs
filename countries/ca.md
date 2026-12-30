@@ -1,11 +1,16 @@
 # Canada – Kanada
 
-402 open jobs · 240 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
+407 open jobs · 242 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – AI Talent Hire – Canada · **73** · 🆕
+- [User Interface Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784138) – AI Talent Hire – Canada · **73** · 🆕
+- [Product Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784141) – AI Talent Hire – Canada · **73** · 🆕
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Improvado – Canada · **73** · 🆕
+- [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Harris – Canada · **77** · 🆕
 - [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Agiloft – Canada · **73** · 🆕
 - [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 - [Account Executive – SaaS &amp; eCommerce Solutions (North America)](https://haszno.com/hu/allasok/kulso/783756) – ITMD – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **73** · 🆕
@@ -65,6 +70,14 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – Canada · **75**
+
+## AI Talent Hire (3)
+
+Haszno Score: **73**/100
+
+- [Product Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784141) – Canada · **73** · 🆕
+- [User Interface Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784138) – Canada · **73** · 🆕
+- [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – Canada · **73** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -362,9 +375,9 @@ Haszno Score: **73**/100
 
 ## Cyera (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **68**
+- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **70**
 
 ## D2L (2)
 
@@ -652,10 +665,11 @@ Haszno Score: **73**/100
 - [Senior Security Engineer (Application Security)](https://haszno.com/hu/allasok/kulso/752269) – Canada · **73**
 - [Customer Support Representative (Eastern Time)](https://haszno.com/hu/allasok/kulso/752264) – Canada · **73**
 
-## Harris (2)
+## Harris (3)
 
 Haszno Score: **75**/100
 
+- [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Canada · **77** · 🆕
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **77**
 - [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **72**
 
@@ -713,11 +727,17 @@ Haszno Score: **63**/100
 
 - [Senior Manager, Customer Success and Live Operations, Streaming and Consumer Tec](https://haszno.com/hu/allasok/kulso/626916) – Canada · **63**
 
+## Improvado (1)
+
+Haszno Score: **73**/100
+
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Canada · **73** · 🆕
+
 ## Indegene Private limited (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Canada · **78**
+- [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Canada · **76**
 
 ## Ingredion (1)
 

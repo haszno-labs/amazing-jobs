@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-375 open jobs · 52 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+376 open jobs · 53 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – TQG – Austria · **73** · 🆕
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
 
 ## A1 Telekom Austria (11)
@@ -416,7 +417,7 @@ Haszno Score: **75**/100
 - [Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Bruck an der…](https://haszno.com/hu/allasok/kulso/764547) – Austria · **76**
 - [Mitarbeiter Personalverrechnung (m/w/d) 38,5 Std/Wo](https://haszno.com/hu/allasok/kulso/764546) – Austria · **78**
 - [Reinigungskraft (m/w/d) 38,5 Std./Wo - Wundschuh/Premstätten](https://haszno.com/hu/allasok/kulso/764545) – Austria · **76**
-- [Verkäufer Obst &amp; Gemüse (m/w/d) 20-30 Std./Wo - Liezen,…](https://haszno.com/hu/allasok/kulso/764544) – Austria · **78**
+- [Verkäufer Obst &amp; Gemüse (m/w/d) 20-30 Std./Wo - Liezen,…](https://haszno.com/hu/allasok/kulso/764544) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1110 Wien, Guglgasse](https://haszno.com/hu/allasok/kulso/764543) – Austria · **78**
 - [Weinverantwortlicher (m/w/d), 30 - 38,5 Std./Woche, IM40](https://haszno.com/hu/allasok/kulso/764542) – Austria · **76**
 - [Samstagskraft Verkauf (m/w/d) Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/683123) – Austria · **78**
@@ -572,6 +573,12 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – Austria · **81** · 🆕
+
+## TQG (1)
+
+Haszno Score: **73**/100
+
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – Austria · **73** · 🆕
 
 ## Trummer kadrovska agencija d.o.o. (1)
 

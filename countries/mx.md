@@ -1,11 +1,18 @@
 # Mexico – Mexikó
 
-150 open jobs · 100 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+157 open jobs · 102 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Improvado – Mexico · **73** · 🆕
+- [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Run away the Escapes – Mexico · **75** · 🆕
+- [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Run away the Escapes – Mexico · **75** · 🆕
+- [Intermediario de viajes hechos a la medida](https://haszno.com/hu/allasok/kulso/784117) – Run away the Escapes – Mexico · **75** · 🆕
+- [Desarrolla viajes y experiencias](https://haszno.com/hu/allasok/kulso/784126) – Run away the Escapes – Mexico · **75** · 🆕
+- [Especialista en Experiencias Vacacionales](https://haszno.com/hu/allasok/kulso/784135) – Run away the Escapes – Mexico · **75** · 🆕
+- [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Aprende Institute – Mexico · **75** · 🆕
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Aprende Institute – Mexico · **75** · 🆕
 - [Direct Response Creative Strategist](https://haszno.com/hu/allasok/kulso/783705) – Reach Digital – Mexico · **70** · 🆕
 - [\#8 Data Engineer Senior - Databricks - Mexico](https://haszno.com/hu/allasok/kulso/783714) – Mutt Data – Mexico · **73** · 🆕
@@ -58,10 +65,11 @@ Haszno Score: **77**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **77**
 
-## Aprende Institute (1)
+## Aprende Institute (2)
 
 Haszno Score: **75**/100
 
+- [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Mexico · **75** · 🆕
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Mexico · **75** · 🆕
 
 ## Axion (2)
@@ -297,6 +305,12 @@ Haszno Score: **68**/100
 
 - [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **68**
 
+## Improvado (1)
+
+Haszno Score: **73**/100
+
+- [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **73** · 🆕
+
 ## Infios (1)
 
 Haszno Score: **63**/100
@@ -486,6 +500,16 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **75**
+
+## Run away the Escapes (5)
+
+Haszno Score: **75**/100
+
+- [Especialista en Experiencias Vacacionales](https://haszno.com/hu/allasok/kulso/784135) – Mexico · **75** · 🆕
+- [Desarrolla viajes y experiencias](https://haszno.com/hu/allasok/kulso/784126) – Mexico · **75** · 🆕
+- [Intermediario de viajes hechos a la medida](https://haszno.com/hu/allasok/kulso/784117) – Mexico · **75** · 🆕
+- [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Mexico · **75** · 🆕
+- [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Mexico · **75** · 🆕
 
 ## Samsara (10)
 

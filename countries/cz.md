@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,803 open jobs · 4,559 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,804 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/784200) – Ergomed – Czechia · **80** · 🆕
 - [AI &amp; IT Automation Specialist](https://haszno.com/hu/allasok/kulso/781785) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Growth and Marketing Lead](https://haszno.com/hu/allasok/kulso/781786) – Elmich Group s.r.o. – Praha · **80** · 🆕
 - [Head of Atelier 📸](https://haszno.com/hu/allasok/kulso/773797) – MKLuzkoviny.cz – Praha · **74** · 🆕
@@ -7523,6 +7524,12 @@ Haszno Score: **73**/100
 - [Manipulant s VZV](https://haszno.com/hu/allasok/kulso/562833) – Krnov · **73**
 - [Obsluha lisu](https://haszno.com/hu/allasok/kulso/562829) – Krnov · **73**
 
+## Ergomed (1)
+
+Haszno Score: **80**/100
+
+- [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/784200) – Czechia · **80** · 🆕
+
 ## Ergon - sociální podnik, z.s. (1)
 
 Haszno Score: **55**/100
@@ -10655,10 +10662,3 @@ Haszno Score: **60**/100
 Haszno Score: **64**/100
 
 - [Řidič (m/ž)](https://haszno.com/hu/allasok/kulso/561401) – Jeneč · **64**
-
-## HP Autoservis s.r.o. (2)
-
-Haszno Score: **62**/100
-
-- [DĚLNÍK (m/ž) v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560121) – Czechia · **62**
-- [KVALIFIKOVANÝ STAVEBNÍ DĚLNÍK (m/ž) hlavní stavební výroby](https://haszno.com/hu/allasok/kulso/560119) – Czechia · **62**

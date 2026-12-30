@@ -1,19 +1,18 @@
 # Indonesia – Indonézia
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **75** · 🆕
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – AccorHotel – Indonesia · **70** · 🆕
 
 ## AccorHotel (1)
 
 Haszno Score: **70**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – Indonesia · **70** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – Indonesia · **70**
 
 ## AXA Mandiri Financial Services (1)
 
@@ -23,9 +22,9 @@ Haszno Score: **75**/100
 
 ## BJAK (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **75**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **73**
 
 ## ClinicOS - Powered by NoscAi (1)

@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-189 open jobs · 110 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+191 open jobs · 111 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Legal Administrative Assistant](https://haszno.com/hu/allasok/kulso/784218) – Peoplegig – Philippines · **70** · 🆕
+- [Property Services Coordinator](https://haszno.com/hu/allasok/kulso/784234) – Evernest – Philippines · **75** · 🆕
 - [Industry CTO - Financial Services](https://haszno.com/hu/allasok/kulso/783657) – Salesforce – Philippines · **75** · 🆕
 - [Customer Service &amp; Contracts Administrator \| Australian Plumbing Industry](https://haszno.com/hu/allasok/kulso/783666) – OutsourcedIn – Philippines · **75** · 🆕
 - [Capacity Planner](https://haszno.com/hu/allasok/kulso/783672) – InteLogix – Philippines · **70** · 🆕
@@ -22,7 +24,6 @@
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Clark Outsourcing – Philippines · **73** · 🆕
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Winning Assistants – Philippines · **73** · 🆕
-- [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Level 9 Virtual – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -89,12 +90,12 @@ Haszno Score: **75**/100
 
 ## BJAK (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **75**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
 
 ## Boogie Consulting &amp; Projects (1)
@@ -216,10 +217,11 @@ Haszno Score: **68**/100
 - [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **68**
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **68**
 
-## Evernest (3)
+## Evernest (4)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Property Services Coordinator](https://haszno.com/hu/allasok/kulso/784234) – Philippines · **75** · 🆕
 - [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Philippines · **70**
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Philippines · **70**
 - [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Philippines · **70**
@@ -371,7 +373,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Philippines · **70** · 🆕
+- [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Philippines · **70**
 
 ## LevelUp (6)
 
@@ -457,6 +459,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Philippines · remote · **71**
+
+## Peoplegig (1)
+
+Haszno Score: **70**/100
+
+- [Legal Administrative Assistant](https://haszno.com/hu/allasok/kulso/784218) – Philippines · **70** · 🆕
 
 ## Phil-Am Insurance LLC (1)
 

@@ -554,9 +554,9 @@ Haszno Score: **70**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **75**
+- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
 
 ## Onobar Kft. (1)
 
@@ -3793,15 +3793,15 @@ Haszno Score: **70**/100
 
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/781624) – Torokszentmiklos · **70** · 🆕
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Debrecen · **70** · 🆕
-- [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **77** · 🆕
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Pécs · **77** · 🆕
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Kecskemét · **77** · 🆕
-- [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Hungary · **69** · 🆕
-- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69** · 🆕
-- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69** · 🆕
-- [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **77** · 🆕
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77** · 🆕
-- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69** · 🆕
+- [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **77**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Pécs · **77**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Kecskemét · **77**
+- [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Hungary · **69**
+- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69**
+- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
+- [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **77**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77**
+- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **77**
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **77**
@@ -3824,7 +3824,7 @@ Haszno Score: **70**/100
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **70**
 - [Kovács gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/641834) – Kallo · **70**
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **72**
-- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
+- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **70**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
 - [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **70**
 - [Daraboló - Kálló](https://haszno.com/hu/allasok/kulso/619757) – Kallo · **70**
@@ -4489,7 +4489,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **86**/100
 
-- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Budapest · remote · **86** · 🆕
+- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Budapest · remote · **86**
 
 ## Vitanika Karbantarto és Szolgáltató Zrt. (2)
 

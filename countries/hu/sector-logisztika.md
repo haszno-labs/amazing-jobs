@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 242 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+374 open jobs · 242 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nilfisk – Nagykanizsa District · **78** · 🆕
 - [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Omterra – Budapest · **82** · 🆕
@@ -24,7 +24,6 @@
 - [Kereskedelmi Raktáros](https://haszno.com/hu/allasok/kulso/781737) – Comfort Line Kft. – Nagykanizsa · **78** · 🆕
 - [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781716) – Schott Hungary Kft. – Lukacshaza · **78** · 🆕
 - [Beszerzési és árazási specialista](https://haszno.com/hu/allasok/kulso/773091) – Petranyi Auto Kft. – Budapest · **77** · 🆕
-- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Trenkwalder – Hungary · **69** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -615,9 +614,9 @@ Haszno Score: **70**/100
 
 ## Grundfos Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **78**
+- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **75**
 
 ## Grundfos Pumps (1)
 
@@ -1470,7 +1469,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69** · 🆕
+- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **77**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **62**

@@ -1,11 +1,16 @@
 # Belgium
 
-251 open jobs · 40 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – iTutorOnline – Belgium · **77** · 🆕
+- [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – iTutorOnline – Belgium · **77** · 🆕
+- [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – iTutorOnline – Belgium · **77** · 🆕
+- [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – iTutorOnline – Belgium · **77** · 🆕
+- [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – iTutorOnline – Belgium · **77** · 🆕
 - [Senior SAP IT Security Governance &amp; Architecture Expert](https://haszno.com/hu/allasok/kulso/782871) – ARHS – Belgium · **70** · 🆕
 - [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Altia – Belgium · **73** · 🆕
 
@@ -170,15 +175,25 @@ Haszno Score: **72**/100
 
 ## Fusion Consulting (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **72**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **70**
 
 ## imec (1)
 
 Haszno Score: **66**/100
 
 - [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **66**
+
+## iTutorOnline (5)
+
+Haszno Score: **77**/100
+
+- [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – Belgium · **77** · 🆕
+- [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – Belgium · **77** · 🆕
+- [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – Belgium · **77** · 🆕
+- [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – Belgium · **77** · 🆕
+- [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – Belgium · **77** · 🆕
 
 ## Jan De Nul Group (12)
 

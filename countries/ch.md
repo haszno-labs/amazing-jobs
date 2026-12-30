@@ -1,11 +1,14 @@
 # Switzerland – Svájc
 
-246 open jobs · 36 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+249 open jobs · 37 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Bini's Travel – Switzerland · **75** · 🆕
+- [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Bini's Travel – Switzerland · **75** · 🆕
+- [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Bini's Travel – Switzerland · **75** · 🆕
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
 - [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 
@@ -67,6 +70,14 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70**
+
+## Bini's Travel (3)
+
+Haszno Score: **75**/100
+
+- [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Switzerland · **75** · 🆕
+- [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Switzerland · **75** · 🆕
+- [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Switzerland · **75** · 🆕
 
 ## Bundesamt für Bauten und Logistik BBL (2)
 

@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,720 open jobs · 1,035 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+1,721 open jobs · 1,036 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior UI/UX Designer](https://haszno.com/hu/allasok/kulso/784182) – Parser – Serbia · **70** · 🆕
 - [Senior Quality Associate/Quality Associate, Deviations and CAPA](https://haszno.com/hu/allasok/kulso/782922) – Ergomed – Serbia · **80** · 🆕
 
 ## 3M STR (1)
@@ -4525,6 +4526,12 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Konsultant prodaje - komercijalista](https://haszno.com/hu/allasok/kulso/772468) – Beograd · **59**
+
+## Parser (1)
+
+Haszno Score: **70**/100
+
+- [Senior UI/UX Designer](https://haszno.com/hu/allasok/kulso/784182) – Serbia · **70** · 🆕
 
 ## ParterNo1 d.o.o. (1)
 

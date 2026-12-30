@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+712 open jobs · 102 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Ledgebrook – Poland · **75** · 🆕
+- [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Orbus Software – Poland · **70** · 🆕
 - [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Oversee – Poland · **70** · 🆕
 - [Senior SAP Functional Consultant (FI/CO &amp; S/4HANA)](https://haszno.com/hu/allasok/kulso/783742) – Spyrosoft Ltd – Poland · **83** · 🆕
 - [Lekarz / Lekarka Neurolog](https://haszno.com/hu/allasok/kulso/783395) – Lux Med – Polonia · **78** · 🆕
@@ -24,7 +26,6 @@
 - [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – JLL – Poland · **75** · 🆕
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Lingaro – Poland · **77** · 🆕
 - [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Masabi – Poland · remote · **80** · 🆕
-- [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – RubyPlay – Poland · **73** · 🆕
 
 ## 360dialog (3)
 
@@ -474,10 +475,11 @@ Haszno Score: **68**/100
 
 - [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **68**
 
-## Ledgebrook (1)
+## Ledgebrook (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
+- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75** · 🆕
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **68**
 
 ## Lingaro (6)
@@ -846,6 +848,12 @@ Haszno Score: **72**/100
 - [Specjalista / Specjalistka ds. Cyberbezpieczeństwa](https://haszno.com/hu/allasok/kulso/548506) – Polonia · **74**
 - [Kierownik / Kierowniczka Salonu Firmowego Orange w…](https://haszno.com/hu/allasok/kulso/548505) – Polonia · **74**
 
+## Orbus Software (1)
+
+Haszno Score: **70**/100
+
+- [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Poland · **70** · 🆕
+
 ## ORLEN S.A. (1)
 
 Haszno Score: **64**/100
@@ -1015,7 +1023,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – Poland · **73** · 🆕
+- [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – Poland · **73**
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **68**
 
 ## Samsara (2)

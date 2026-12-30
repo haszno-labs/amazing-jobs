@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+454 open jobs · 261 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78** · 🆕
@@ -13,10 +13,6 @@
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/781588) – Fixdistribution S R – O · **70** · 🆕
 - [Műszaki területi képviselő (Dél-Magyarország)](https://haszno.com/hu/allasok/kulso/781666) – Beck And Partners Kft. – Tolna · **78** · 🆕
 - [Sales Excellence munkatárs](https://haszno.com/hu/allasok/kulso/781722) – Profession Services – Hungary · **70** · 🆕
-- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Vistra Corporate Services (Sea) Pte. Ltd – Budapest · remote · **86** · 🆕
-- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Luxury Experts SARL – Hungary · **73** · 🆕
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Luxury Experts SARL – Hungary · **73** · 🆕
-- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Infokrafts AG – Hungary · **70** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -765,7 +761,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70** · 🆕
+- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70**
 
 ## INNIO Group (1)
 
@@ -966,8 +962,8 @@ Haszno Score: **84**/100
 
 Haszno Score: **73**/100
 
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73** · 🆕
-- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73** · 🆕
+- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73**
+- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -1705,7 +1701,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **86**/100
 
-- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Budapest · remote · **86** · 🆕
+- [Lead Development Representative / Sales Development Representative (Budapest, HU](https://haszno.com/hu/allasok/kulso/770885) – Budapest · remote · **86**
 
 ## Vorosvar Kft. (1)
 

@@ -3061,9 +3061,9 @@ Haszno Score: **69**/100
 
 ## BALK AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Distributionsförare](https://haszno.com/hu/allasok/kulso/633058) – Haninge · **70**
+- [Distributionsförare](https://haszno.com/hu/allasok/kulso/633058) – Haninge · **68**
 
 ## Balkefors &amp; Ponsiluoma Aktiebolag (1)
 
@@ -3210,9 +3210,9 @@ Haszno Score: **75**/100
 
 ## BeiGene (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Executive Assistant, Nordics](https://haszno.com/hu/allasok/kulso/631204) – Sweden · **72**
+- [Executive Assistant, Nordics](https://haszno.com/hu/allasok/kulso/631204) – Sweden · **70**
 
 ## Bemannia AB (publ.) (15)
 

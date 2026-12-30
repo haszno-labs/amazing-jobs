@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-258 open jobs · 181 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+258 open jobs · 181 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/781680) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **78** · 🆕
@@ -13,8 +13,6 @@
 - [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/781583) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Raba Nyrt. – Sárvár · **78** · 🆕
 - [Senior PCB Engineer](https://haszno.com/hu/allasok/kulso/773092) – Rolling Wireless – Budapest · **76** · 🆕
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
-- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Affidea SA – Hungary · **70** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -27,7 +25,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70** · 🆕
+- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70**
 
 ## Alphavet Zrt. (1)
 
@@ -662,7 +660,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **82**/100
 
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85** · 🆕
+- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85**
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **90**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **79**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **79**

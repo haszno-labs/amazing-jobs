@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
+396 open jobs · 228 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Head of IT Security](https://haszno.com/hu/allasok/kulso/783418) – IdomSoft Zrt. – 13th district of Budapest · **88** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
@@ -15,7 +15,6 @@
 - [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/781693) – Baromfi Coop Kft. – Nyirkercs · **78** · 🆕
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 - [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/775034) – Coface – Hungary · remote · **82** · 🆕
-- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hapa AG – Hungary · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -629,7 +628,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70** · 🆕
+- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70**
 
 ## Harman Becker Kft. (1)
 

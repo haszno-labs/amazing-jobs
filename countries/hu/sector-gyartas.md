@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-296 open jobs · 183 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+296 open jobs · 183 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Autófényező](https://haszno.com/hu/allasok/kulso/781683) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
@@ -20,8 +20,6 @@
 - [Gyártástámogató mérnök/technikus](https://haszno.com/hu/allasok/kulso/781727) – Cellcomp Kft. – Tapolca · **78** · 🆕
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/781624) – Trenkwalder – Torokszentmiklos · **70** · 🆕
 - [Technikus gépbeállító](https://haszno.com/hu/allasok/kulso/769667) – Pro Form Kft. – Ecser · **78** · 🆕
-- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Trenkwalder – Hungary · **69** · 🆕
-- [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Trenkwalder – Morahalom · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1101,8 +1099,8 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/781624) – Torokszentmiklos · **70** · 🆕
-- [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **77** · 🆕
-- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69** · 🆕
+- [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **77**
+- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **77**
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **77**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **64**
@@ -1113,7 +1111,7 @@ Haszno Score: **70**/100
 - [Termelési Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641839) – Balassagyarmat · **70**
 - [Vevői Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/641838) – Balassagyarmat · **70**
 - [Kovács gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/641834) – Kallo · **70**
-- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
+- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **70**
 - [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **70**
 - [Daraboló - Kálló](https://haszno.com/hu/allasok/kulso/619757) – Kallo · **70**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **62**

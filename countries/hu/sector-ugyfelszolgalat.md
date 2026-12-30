@@ -1,16 +1,15 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-173 open jobs · 116 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+173 open jobs · 116 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
 - [Senior Ügyfélkapcsolati Specialista](https://haszno.com/hu/allasok/kulso/781637) – Adecco Kft. – Salgótarján · **78** · 🆕
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Trenkwalder – Kecskemét · **77** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -677,7 +676,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Kecskemét · **77** · 🆕
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Kecskemét · **77**
 
 ## Unisys (3)
 

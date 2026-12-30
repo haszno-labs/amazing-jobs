@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,803 open jobs · 4,559 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,804 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## HP Autoservis s.r.o. (2)
+
+Haszno Score: **62**/100
+
+- [DĚLNÍK (m/ž) v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560121) – Czechia · **62**
+- [KVALIFIKOVANÝ STAVEBNÍ DĚLNÍK (m/ž) hlavní stavební výroby](https://haszno.com/hu/allasok/kulso/560119) – Czechia · **62**
 
 ## HP TRONIC, s.r.o. (1)
 
@@ -8897,9 +8904,9 @@ Haszno Score: **59**/100
 
 ## Parexel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Czechia · **75**
+- [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Czechia · **73**
 
 ## PARK Milín a.s. (1)
 
@@ -10430,9 +10437,3 @@ Haszno Score: **75**/100
 
 - [Dentální hygienistka](https://haszno.com/hu/allasok/kulso/615241) – Praha · **78**
 - [zubní instrumentář](https://haszno.com/hu/allasok/kulso/561143) – Praha · **72**
-
-## PROSTOR-design, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [konstruktér plechových dílů](https://haszno.com/hu/allasok/kulso/558461) – Prachatice · **70**

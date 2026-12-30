@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+308 open jobs · 212 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
@@ -24,8 +24,6 @@
 - [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Mubea Aerostructures Zrt. – Eger · **78** · 🆕
 - [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Rolling Wireless – Budapest · **72** · 🆕
 - [Festő üzemi csoportvezető](https://haszno.com/hu/allasok/kulso/781700) – Dkc Ungheria Kft. – Tolna · **78** · 🆕
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Trenkwalder – Kecskemét · **77** · 🆕
 
 ## AFRY (1)
 
@@ -1281,8 +1279,8 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Debrecen · **70** · 🆕
-- [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **77** · 🆕
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77** · 🆕
+- [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **77**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77**
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **72**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **72**
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **64**

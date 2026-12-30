@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-401 open jobs · 246 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+401 open jobs · 246 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Kereskedelmi és számlázási ügyintéző](https://haszno.com/hu/allasok/kulso/781682) – Dape Trade Kft. – Nyíregyháza · **78** · 🆕
 - [Finance Manager - CFO Services Team](https://haszno.com/hu/allasok/kulso/780134) – Deloitte – Budapest · remote · **84** · 🆕
@@ -12,7 +12,6 @@
 - [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/781576) – Erste Bank Hungary Zrt. – Mosonmagyaróvár · **78** · 🆕
 - [Senior Financial Analyst / Finance Manager](https://haszno.com/hu/allasok/kulso/778928) – teraleads – Hungary · remote · **73** · 🆕
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – WHC Ltd – Budapest · **86** · 🆕
-- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Trenkwalder – Hungary · **69** · 🆕
 
 ## ABBYY (15)
 
@@ -42,9 +41,9 @@ Haszno Score: **75**/100
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **84**
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **79**
 
 ## Adecco Kft. (1)
 
@@ -1469,7 +1468,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **69**/100
 
-- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69** · 🆕
+- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69**
 
 ## Tulip Interfaces (3)
 

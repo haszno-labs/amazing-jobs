@@ -190,10 +190,10 @@ Haszno Score: **78**/100
 
 ## ADAMA Ltd. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **82**
-- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **84**
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **79**
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **83**
 
 ## Adecco Kft. (15)
@@ -295,7 +295,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70** · 🆕
+- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70**
 
 ## AFRY (1)
 
@@ -2184,7 +2184,7 @@ Haszno Score: **83**/100
 Haszno Score: **81**/100
 
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Hungary - Budapest · **91**
-- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **76**
+- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **71**
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **69**
 - [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Hungary - Budapest · **82**
 - [Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603526) – Hungary - Budapest · **84**
@@ -5163,10 +5163,10 @@ Haszno Score: **71**/100
 
 ## Grafton Recruitment (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **67**
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **74**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
 - [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **71**
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **71**
 
@@ -5278,9 +5278,9 @@ Haszno Score: **70**/100
 
 ## Grundfos Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **78**
+- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **75**
 
 ## Grundfos Pumps (2)
 
@@ -5468,7 +5468,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70** · 🆕
+- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70**
 
 ## Harman (1)
 
@@ -6132,7 +6132,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70** · 🆕
+- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70**
 
 ## INFUSE (12)
 
@@ -7675,8 +7675,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73** · 🆕
-- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73** · 🆕
+- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73**
+- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73**
 
 ## Lvc Diamond Kft. (1)
 
@@ -8511,7 +8511,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Hungary · **70** · 🆕
+- [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Hungary · **70**
 
 ## Michael Kors (1)
 
@@ -8557,7 +8557,7 @@ Haszno Score: **80**/100
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/775641) – Budapest · **84**
 - [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85**
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85** · 🆕
+- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/758074) – Budapest · **82**
 - [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/755395) – Budapest · **71**
 - [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Budapest VI. · **79**

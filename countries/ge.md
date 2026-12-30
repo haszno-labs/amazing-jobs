@@ -30,10 +30,10 @@ Haszno Score: **74**/100
 
 ## Pavebank (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **74**
-- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **76**
+- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **74**
 
 ## Scalify (1)
 

@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-237 open jobs · 110 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+238 open jobs · 110 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – TECDATA ENGINEERING – Spain · **80** · 🆕
@@ -691,10 +692,11 @@ Haszno Score: **70**/100
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **70**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **70**
 
-## TECDATA ENGINEERING (5)
+## TECDATA ENGINEERING (6)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – Spain · **80** · 🆕
 - [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – Spain · **80** · 🆕
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – Spain · **80** · 🆕
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **73**
@@ -728,7 +730,7 @@ Haszno Score: **74**/100
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **72**
-- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **72**
+- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **70**
 
 ## Twtspain (1)

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,634 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
+4,637 open jobs · 1,095 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1551,9 +1551,9 @@ Haszno Score: **73**/100
 
 ## The Growth Foundation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – United Kingdom · **65**
+- [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – United Kingdom · **63**
 
 ## The Hex Group (2)
 
@@ -1601,11 +1601,10 @@ Haszno Score: **67**/100
 
 - [Head of Security (Interim)](https://haszno.com/hu/allasok/kulso/616135) – London · **67**
 
-## The National Farmers Union Mutual Insurance Society Limited (3)
+## The National Farmers Union Mutual Insurance Society Limited (2)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
-- [Training Improvement Consultant](https://haszno.com/hu/allasok/kulso/553718) – Stratford-upon-Avon · remote · **84**
 - [Technology Product Manager](https://haszno.com/hu/allasok/kulso/549507) – Stratford-upon-Avon · remote · **86**
 - [Digital Product Owner](https://haszno.com/hu/allasok/kulso/545105) – Stratford-upon-Avon · remote · **86**
 

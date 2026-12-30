@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-7,803 open jobs · 4,559 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,804 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## PROSTOR-design, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [konstruktér plechových dílů](https://haszno.com/hu/allasok/kulso/558461) – Prachatice · **70**
 
 ## protechnik consulting s. r. o. (2)
 

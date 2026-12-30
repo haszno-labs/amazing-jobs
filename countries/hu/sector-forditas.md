@@ -96,9 +96,9 @@ Haszno Score: **78**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **75**
+- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
 
 ## Perle (3)
 

@@ -29,9 +29,9 @@ Haszno Score: **84**/100
 
 ## BJAK (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **75**
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **73**
 
 ## CONFIDENTIAL (1)

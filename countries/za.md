@@ -23,9 +23,9 @@ Haszno Score: **73**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **83**
+- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **81**
 
 ## Affinity International (1)
 

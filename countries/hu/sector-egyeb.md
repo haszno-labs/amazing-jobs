@@ -360,9 +360,9 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **74**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **71**
 
 ## Groupama (1)

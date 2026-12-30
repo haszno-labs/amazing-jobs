@@ -128,9 +128,9 @@ Haszno Score: **73**/100
 
 ## ExtraHop Networks (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **65**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **63**
 
 ## GE Vernova (1)
 

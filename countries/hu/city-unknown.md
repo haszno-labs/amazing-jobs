@@ -86,7 +86,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70** · 🆕
+- [Server Engineer](https://haszno.com/hu/allasok/kulso/769681) – Hungary · **70**
 
 ## Agrovario Kft. (1)
 
@@ -1114,7 +1114,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70** · 🆕
+- [Software Integration Engineer](https://haszno.com/hu/allasok/kulso/769682) – Hungary · **70**
 
 ## Harman (1)
 
@@ -1263,7 +1263,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70** · 🆕
+- [Sales and Business Development Head - DACH Region](https://haszno.com/hu/allasok/kulso/769711) – Hungary · **70**
 
 ## INFUSE (11)
 
@@ -1646,8 +1646,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73** · 🆕
-- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73** · 🆕
+- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/769710) – Hungary · **73**
+- [Country/Retail Director Switzerland - Premium Accessories](https://haszno.com/hu/allasok/kulso/769709) – Hungary · **73**
 
 ## Mads Marton Aron Iskolaszövetkezet (5)
 
@@ -1777,7 +1777,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Hungary · **70** · 🆕
+- [Product Operations Expert](https://haszno.com/hu/allasok/kulso/769727) – Hungary · **70**
 
 ## Midis Group (1)
 
@@ -2014,9 +2014,9 @@ Haszno Score: **73**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **75**
+- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
 
 ## Opella (1)
 
@@ -2758,10 +2758,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **65**/100
 
-- [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Hungary · **69** · 🆕
-- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69** · 🆕
-- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69** · 🆕
-- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69** · 🆕
+- [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Hungary · **69**
+- [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69**
+- [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
+- [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **69**
 - [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **64**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **64**

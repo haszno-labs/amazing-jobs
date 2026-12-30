@@ -1,23 +1,23 @@
 # Hungary – Magyarország
 
-4,700 open jobs · 1,887 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
+4,700 open jobs · 1,887 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,426)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,424)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,718 | 26 |
+| [Budapest](hu/city-budapest.md) | 1,718 | 25 |
 | [Debrecen](hu/city-debrecen.md) | 117 | 5 |
 | [Miskolc](hu/city-miskolc.md) | 80 | 1 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 8 |
 | [Győr](hu/city-gyor.md) | 72 | 3 |
-| [Kecskemét](hu/city-kecskemet.md) | 62 | 3 |
-| [Pécs](hu/city-pecs.md) | 57 | 3 |
+| [Kecskemét](hu/city-kecskemet.md) | 62 |  |
+| [Pécs](hu/city-pecs.md) | 57 | 2 |
 | [Budaörs](hu/city-budaors.md) | 51 |  |
 | [Szeged](hu/city-szeged.md) | 51 |  |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 41 | 6 |
@@ -46,28 +46,28 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 16 | 2 |
 | [Veresegyház](hu/city-veresegyhaz.md) | 16 |  |
 | [Sopron](hu/city-sopron.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 999 | 37 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 813 | 22 |
+| [Other places – Többi település](hu/city-other.md) | 999 | 35 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 813 | 12 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 614 | 3 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 613 | 15 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 454 | 11 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 401 | 7 |
-| [IT](hu/sector-it.md) | 396 | 10 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 19 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 614 | 2 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 613 | 12 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 454 | 7 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 401 | 6 |
+| [IT](hu/sector-it.md) | 396 | 9 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 18 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 340 | 2 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 20 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 16 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 9 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 308 | 18 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 14 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 258 | 7 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 203 | 11 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 189 | 2 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 182 | 1 |
 | [Marketing](hu/sector-marketing.md) | 173 | 1 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 173 | 5 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 173 | 4 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 88 |  |
 | [Legal – Jog](hu/sector-jog.md) | 66 | 1 |
 | [AI – MI](hu/sector-ai.md) | 55 |  |
@@ -76,7 +76,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
@@ -118,4 +118,4 @@
 - [Értékesítő - Rész/Teljes munkaidő (Dunakeszi)](https://haszno.com/hu/allasok/kulso/781660) – Media Markt Magyarország Kft. – Dunakeszi · **78** · 🆕
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/781588) – Fixdistribution S R – O · **70** · 🆕
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/781614) – Dometic Zrt. – Jászberény · **78** · 🆕
-- … 91 more, marked 🆕 in [the company list](hu/companies.md)
+- … 74 more, marked 🆕 in [the company list](hu/companies.md)

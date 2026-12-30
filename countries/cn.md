@@ -1,11 +1,12 @@
 # China – Kína
 
-97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+98 open jobs · 56 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – Kirin – China · **70** · 🆕
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **77** · 🆕
 - [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
@@ -231,6 +232,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70**
+
+## Kirin (1)
+
+Haszno Score: **70**/100
+
+- [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – China · **70** · 🆕
 
 ## Orange Connex (1)
 

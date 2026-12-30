@@ -37,6 +37,6 @@ Haszno Score: **67**/100
 
 ## Salesforce (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **70**
+- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **68**

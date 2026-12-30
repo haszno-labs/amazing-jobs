@@ -1,11 +1,15 @@
 # Chile
 
-26 open jobs · 15 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+30 open jobs · 18 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Fundación de Beneficencia Hogar de Cristo – Chile · **70** · 🆕
+- [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – BancoEstado – Chile · **73** · 🆕
+- [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – BancoEstado – Chile · **73** · 🆕
+- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Snowflake – Chile · **73** · 🆕
 - [Especialista en Inteligencia Artificial](https://haszno.com/hu/allasok/kulso/783730) – Tenpo – Chile · **70** · 🆕
 
 ## BairesDev (2)
@@ -14,6 +18,13 @@ Haszno Score: **77**/100
 
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/779467) – Chile · remote · **80**
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **73**
+
+## BancoEstado (2)
+
+Haszno Score: **73**/100
+
+- [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73** · 🆕
+- [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73** · 🆕
 
 ## BCI (1)
 
@@ -35,6 +46,12 @@ Haszno Score: **69**/100
 Haszno Score: **56**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **56**
+
+## Fundación de Beneficencia Hogar de Cristo (1)
+
+Haszno Score: **70**/100
+
+- [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Chile · **70** · 🆕
 
 ## GEA Internacional (1)
 
@@ -102,6 +119,12 @@ Haszno Score: **56**/100
 Haszno Score: **75**/100
 
 - [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **75**
+
+## Snowflake (1)
+
+Haszno Score: **73**/100
+
+- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Chile · **73** · 🆕
 
 ## Tenpo (1)
 

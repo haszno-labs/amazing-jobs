@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-65 open jobs · 48 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+66 open jobs · 48 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – CommandLink – Argentina · **75** · 🆕
@@ -256,10 +257,11 @@ Haszno Score: **70**/100
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
-## Syneos Health India Private Limited (1)
+## Syneos Health India Private Limited (2)
 
 Haszno Score: **88**/100
 
+- [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88** · 🆕
 
 ## Teleperformance (1)

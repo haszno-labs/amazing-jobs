@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-87 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+88 open jobs · 57 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Newbridge – Singapore · **73** · 🆕
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – AsiaLocalize – Singapore · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – WGT EHR Pte Ltd – Singapore · **78** · 🆕
@@ -221,6 +222,12 @@ Haszno Score: **68**/100
 
 - [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **68**
 
+## Newbridge (1)
+
+Haszno Score: **73**/100
+
+- [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Singapore · **73** · 🆕
+
 ## NVIDIA (1)
 
 Haszno Score: **70**/100
@@ -273,9 +280,9 @@ Haszno Score: **84**/100
 
 ## Relativity (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **65**
+- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **68**
 
 ## SAP (2)
 
