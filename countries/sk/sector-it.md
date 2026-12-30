@@ -1,10 +1,10 @@
 # IT · Slovakia – Szlovákia
 
-546 open jobs · 251 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+546 open jobs · 251 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Bloomreach – Slovakia · remote · **80** · 🆕
@@ -12,9 +12,6 @@
 - [IT &amp; OT Security Specialist](https://haszno.com/hu/allasok/kulso/794605) – SHP Group – Bratislava · **76** · 🆕
 - [IT Support Specialist](https://haszno.com/hu/allasok/kulso/794604) – SHP Group – Harmanec · **74** · 🆕
 - [Application &amp; DevOps Specialist pre Tatra Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/784801) – Tatra banka, a.s. – Bratislava · **84** · 🆕
-- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – ESET, spol. s r.o. – Bratislava · **78** · 🆕
-- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – CoolPeople Technology – Bratislava · **70** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – EUROWAG – Bratislava · remote · **75** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -332,7 +329,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – Bratislava · **70** · 🆕
+- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – Bratislava · **70**
 
 ## Covestro (1)
 
@@ -534,7 +531,7 @@ Haszno Score: **67**/100
 Haszno Score: **61**/100
 
 - [Senior Platform Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/785053) – Bratislava · **66**
-- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78** · 🆕
+- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78**
 - [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **52**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594755) – Košice · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594744) – Bratislava · **57**
@@ -553,7 +550,7 @@ Haszno Score: **61**/100
 - [Senior C++ Software Developer with Python (m/f/n)](https://haszno.com/hu/allasok/kulso/566116) – Bratislava · **61**
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **61**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **61**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **73**
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **68**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Java Streaming Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/546543) – Bratislava · **64**
 
@@ -580,7 +577,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – Bratislava · remote · **75** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – Bratislava · remote · **75**
 
 ## Evolveum s. r. o. (1)
 
@@ -1668,9 +1665,9 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **62**
 
 ## UNIQA Group Services (3)
 

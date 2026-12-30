@@ -1,13 +1,12 @@
 # Vietnam – Vietnám
 
-20 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Quality Specialist, Training](https://haszno.com/hu/allasok/kulso/783710) – Arc'teryx – Vietnam · **78** · 🆕
-- [Project Manager - Embedded Software](https://haszno.com/hu/allasok/kulso/783823) – Newbridge – Vietnam · **73** · 🆕
 
 ## Aghanim (1)
 
@@ -78,7 +77,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Project Manager - Embedded Software](https://haszno.com/hu/allasok/kulso/783823) – Vietnam · **73** · 🆕
+- [Project Manager - Embedded Software](https://haszno.com/hu/allasok/kulso/783823) – Vietnam · **73**
 
 ## Rebootmonkey (1)
 
@@ -91,12 +90,6 @@ Haszno Score: **70**/100
 Haszno Score: **64**/100
 
 - [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **64**
-
-## Wego Pte Ltd (1)
-
-Haszno Score: **76**/100
-
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Vietnam · **76**
 
 ## YCP (1)
 

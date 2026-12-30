@@ -167,9 +167,9 @@ Haszno Score: **76**/100
 
 ## NPAworldwide (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **73**
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **68**
 
 ## OMEGA Lekáreň (1)
 

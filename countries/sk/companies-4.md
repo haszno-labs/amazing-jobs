@@ -4860,7 +4860,7 @@ Haszno Score: **70**/100
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **76**
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – Bratislava · **74**
 - [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **78**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **71**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **69**
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **69**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **60**
@@ -5872,9 +5872,9 @@ Haszno Score: **71**/100
 
 ## UltaHost (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **70**
+- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **65**
 
 ## UMAKOV Group, a. s. (1)
 
@@ -5929,11 +5929,12 @@ Haszno Score: **65**/100
 
 - [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **65**
 
-## Unilabs Slovensko, s. r. o. (14)
+## Unilabs Slovensko, s. r. o. (15)
 
 Haszno Score: **72**/100
 
-- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **71**
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/795748) – Dúbravka · **72**
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **74**
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Bratislava · **76**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Partizánske · **78**
@@ -5992,11 +5993,11 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
 - [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **62**
 
 ## UNIQA Group Services (22)
 
@@ -6727,10 +6728,3 @@ Haszno Score: **76**/100
 - [Electronics Development Engineer m/ž](https://haszno.com/hu/allasok/kulso/592543) – Rybárska 1, Trenčín · **75**
 - [Desktop Application Developer/ka (C\#NET, WPF)](https://haszno.com/hu/allasok/kulso/592532) – Rybárska, Trenčín · **75**
 - [Asistent/ asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/579400) – Rybárska 1, Trenčín · **77**
-
-## VisionX by FASHIONOPTIC (2)
-
-Haszno Score: **71**/100
-
-- [Predajca v exkluzívnej očnej optike Trnava](https://haszno.com/hu/allasok/kulso/582121) – OC MAX, Ferka Urbánka, Trnava · **71**
-- [Práca v exkluzívnej očnej optike Poprad](https://haszno.com/hu/allasok/kulso/579410) – Forum Poprad, Námestie svätého Egídia, Poprad · **71**

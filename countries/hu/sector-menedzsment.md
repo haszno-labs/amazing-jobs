@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-591 open jobs · 370 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+586 open jobs · 368 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,12 +242,11 @@ Haszno Score: **73**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **73**
 
-## BlackRock (2)
+## BlackRock (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Transactions Operations and Client Relationship Specialist, Analyst](https://haszno.com/hu/allasok/kulso/576387) – Budapest · remote · **73**
-- [Know Your Client &amp; Client Onboarding - Analyst](https://haszno.com/hu/allasok/kulso/551265) – Hungary · remote · **66**
 
 ## Bluprintx (1)
 
@@ -617,12 +616,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/755447) – Budapest · remote · **73**
-
-## EPAM Systems (1)
-
-Haszno Score: **57**/100
-
-- [Manager, Client Partner](https://haszno.com/hu/allasok/kulso/551272) – Hungary · **57**
 
 ## Epredia (1)
 
@@ -1897,12 +1890,6 @@ Haszno Score: **81**/100
 
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Budapest · **81**
 
-## RTL (1)
-
-Haszno Score: **53**/100
-
-- [Integrated Campaign Team Leader](https://haszno.com/hu/allasok/kulso/551263) – Hungary · **53**
-
 ## Saga Foods Zrt. (1)
 
 Haszno Score: **70**/100
@@ -1921,13 +1908,11 @@ Haszno Score: **70**/100
 
 - [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **70**
 
-## Sanofi (4)
+## Sanofi (2)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
 - [Customer Contact Management Senior Analyst (German Speaking)](https://haszno.com/hu/allasok/kulso/585814) – Budapest · **75**
-- [Senior CMC Material &amp; Documentation Flow Manager](https://haszno.com/hu/allasok/kulso/551285) – Hungary · **59**
-- [Trial Disclosure Manager](https://haszno.com/hu/allasok/kulso/551284) – Hungary · **61**
 - [Customer Contact Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551279) – Budapest · **73**
 
 ## SAP (1)

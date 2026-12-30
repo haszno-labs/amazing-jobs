@@ -1,6 +1,6 @@
 # Dúbravka · Slovakia – Szlovákia
 
-32 open jobs · 16 companies · Haszno Score 74/100
+33 open jobs · 17 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,3 +115,9 @@ Haszno Score: **64**/100
 Haszno Score: **79**/100
 
 - [Plánovač/ka servisných služieb (Ž/M)](https://haszno.com/hu/allasok/kulso/545991) – M. Schneidera-Trnavského, Dúbravka · **79**
+
+## Unilabs Slovensko, s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/795748) – Dúbravka · **72**

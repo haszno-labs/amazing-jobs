@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,166 open jobs · 420 companies · Haszno Score 60/100 · 🆕 18 new in 24 h
+1,165 open jobs · 419 companies · Haszno Score 60/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -289,11 +289,11 @@ Haszno Score: **68**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **72**
 
 ## MV Reinigungsservice GmbH (1)
@@ -379,12 +379,6 @@ Haszno Score: **62**/100
 
 - [Supervisor - Sofia - Sports Direct](https://haszno.com/hu/allasok/kulso/794495) – София · **62** · 🆕
 - [Продавач‑консултант - Sports Direct - Sofia](https://haszno.com/hu/allasok/kulso/789204) – София · **62** · 🆕
-
-## SupportYourApp (1)
-
-Haszno Score: **68**/100
-
-- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **68**
 
 ## T AND S TRADING BULGARIA EOOD (1)
 

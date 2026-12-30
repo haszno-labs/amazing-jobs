@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-285 open jobs · 177 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+286 open jobs · 177 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,10 +21,11 @@ Haszno Score: **76**/100
 
 - [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **76**
 
-## ABACUS MEDICINE (1)
+## ABACUS MEDICINE (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
+- [Quality Assurance Officer](https://haszno.com/hu/allasok/kulso/796357) – Budapest · **53**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/758067) – Budapest · **60**
 
 ## Abacus Medicine Group (2)
@@ -796,9 +797,9 @@ Haszno Score: **82**/100
 
 ## Opus Cégcsoport (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **70**
 
 ## Opus Titasz Zrt. (4)
 

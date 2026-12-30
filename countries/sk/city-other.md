@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,718 open jobs
+1,719 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -358,8 +358,9 @@
 
 - [Zmenový/á majster/ka oddelenia vstrekolisov](https://haszno.com/hu/allasok/kulso/585642) – BIA Plastic and Plating Technology Slovakia s.r.o. – BIA Plastic and Plating Technology Slovakia, s.r.o., , Čab-Nové Sady · **76**
 
-## Čachtice (8)
+## Čachtice (9)
 
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/609061) – KK Group Cooling Slovakia s. r. o. – Čachtice · **78**
 - [Zvárací inžinier/Technolog](https://haszno.com/hu/allasok/kulso/546362) – KK Group Cooling Slovakia s. r. o. – Čachtice · **76**
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/574664) – KK Group Cooling Slovakia s. r. o. – Čachtice · **71**
@@ -1806,7 +1807,7 @@
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – UNIQA Group Services – Nitra Region · **84**
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **77**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **70**
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – UNIQA CZ – Nitra Region · **67**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – UNIQA CZ – Nitra Region · **62**
 - [Laborant - výskumno-vývojový pracovník](https://haszno.com/hu/allasok/kulso/582152) – ADIVIT Slovakia s.r.o. – Nitra Region · **76**
 - [Aplikačný technik (m,f) autonómnych čistiacich riešení](https://haszno.com/hu/allasok/kulso/594478) – KÄRCHER Slovakia, s.r.o. – Nitra Region · **70**
 

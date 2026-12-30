@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-244 open jobs · 111 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+240 open jobs · 110 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,9 @@ Haszno Score: **88**/100
 
 ## Ad4screen (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **70**
+- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **65**
 
 ## Affirm (3)
 
@@ -373,9 +373,9 @@ Haszno Score: **68**/100
 
 ## JUNGLE 21, S.A. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **70**
+- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **65**
 
 ## Kerakoll (1)
 
@@ -415,28 +415,21 @@ Haszno Score: **65**/100
 
 - [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **65**
 
-## Magnific (1)
-
-Haszno Score: **70**/100
-
-- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **70**
-
 ## Manbau (1)
 
 Haszno Score: **65**/100
 
 - [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **65**
 
-## Mindrift (6)
+## Mindrift (5)
 
 Haszno Score: **72**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **70**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **70**
 
 ## Moniepoint (2)
 
@@ -511,13 +504,12 @@ Haszno Score: **75**/100
 - [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **75**
 - [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **75**
 
-## Productive Playhouse (3)
+## Productive Playhouse (2)
 
 Haszno Score: **70**/100
 
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **70**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **70**
-- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **70**
 
 ## PSI CRO (1)
 
@@ -692,7 +684,7 @@ Haszno Score: **70**/100
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **70**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **70**
 
-## TECDATA ENGINEERING (6)
+## TECDATA ENGINEERING (5)
 
 Haszno Score: **77**/100
 
@@ -701,7 +693,6 @@ Haszno Score: **77**/100
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – Spain · **80**
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **73**
 - [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
 
 ## TIRESUR S.L. (1)
 

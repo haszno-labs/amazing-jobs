@@ -1,8 +1,12 @@
 # Érd · Hungary – Magyarország
 
-15 open jobs · 10 companies · Haszno Score 75/100
+16 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Bolti dolgozó-Érd, Diósdi u. (5,6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/796273) – Lidl – Érd · **84** · 🆕
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -35,6 +39,12 @@ Haszno Score: **75**/100
 Haszno Score: **72**/100
 
 - [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Bolti dolgozó-Érd, Diósdi u. (5,6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/796273) – Érd · **84** · 🆕
 
 ## Medi Radiopharma Kft. (3)
 

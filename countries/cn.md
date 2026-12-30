@@ -1,6 +1,6 @@
 # China – Kína
 
-97 open jobs · 56 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+96 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -307,12 +307,6 @@ Haszno Score: **67**/100
 Haszno Score: **75**/100
 
 - [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **75**
-
-## Traveloka (1)
-
-Haszno Score: **55**/100
-
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **55**
 
 ## Valeo (1)
 

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-15,454 open jobs · 3,129 companies · Haszno Score 75/100 · 🆕 1,059 new in 24 h
+15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,059)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,051)
 
 - [Mekaniker, trädgårdsmaskiner](https://haszno.com/hu/allasok/kulso/794625) – Bil &amp; Maskinhuset Rättvik AB – Rättvik · **75** · 🆕
 - [Infrastructure &amp; Utility Manager - Chef för fastighet och teknisk drift](https://haszno.com/hu/allasok/kulso/794624) – Fresenius Kabi AB – Uppsala · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Tränare på Lilla Gympastjärnan 2-6 år i Johanneshov](https://haszno.com/hu/allasok/kulso/794654) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
 - [Tränare på Lilla Gympastjärnan 2-6 år i Hägersten](https://haszno.com/hu/allasok/kulso/794655) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
 - [Tränare på Lilla Gympastjärnan 2-6 år i Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/794656) – Perfect Group in Sweden AB – Nacka · **82** · 🆕
-- … 1,019 more, marked 🆕 in the company list (all parts)
+- … 1,011 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -615,9 +615,9 @@ Haszno Score: **77**/100
 
 ## ACRS AB (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Erfaren målare sökes med ansvarskänsla](https://haszno.com/hu/allasok/kulso/645394) – Sundbyberg · **73**
+- [Erfaren målare sökes med ansvarskänsla](https://haszno.com/hu/allasok/kulso/645394) – Sundbyberg · **71**
 
 ## ACT EMIN AB (1)
 
@@ -2091,8 +2091,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [AnnSam söker sjuksköterskor omg-vecka 22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783371) – Uppsala · **84** · 🆕
-- [AnnSam söker opssk v.10-22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783370) – Uppsala · **84** · 🆕
+- [AnnSam söker sjuksköterskor omg-vecka 22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783371) – Uppsala · **84**
+- [AnnSam söker opssk v.10-22 till Uppsala!](https://haszno.com/hu/allasok/kulso/783370) – Uppsala · **84**
 - [AnnSam söker veterinär till Kiruna under 2027](https://haszno.com/hu/allasok/kulso/764527) – Kiruna · **84**
 - [AnnSam söker veterinär inom kirurgi till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764526) – Skellefteå · **84**
 - [AnnSam söker veterinär med odontologisk kompetens till Skellefteå 2027](https://haszno.com/hu/allasok/kulso/764525) – Skellefteå · **84**
@@ -2753,7 +2753,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Leg. audionom till Stockholms bästa hörselklinik](https://haszno.com/hu/allasok/kulso/783391) – Stockholm · **75** · 🆕
+- [Leg. audionom till Stockholms bästa hörselklinik](https://haszno.com/hu/allasok/kulso/783391) – Stockholm · **75**
 
 ## Aug. Jacobssons Bokhandel Aktiebolag (1)
 
@@ -4400,7 +4400,7 @@ Haszno Score: **77**/100
 
 ## Brukarkooperativet JAG Personlig Assistans AB (12)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Personlig assistent och arbetsledare till 4-årig pojke i Älta/Tyresö](https://haszno.com/hu/allasok/kulso/789418) – Nacka · **84** · 🆕
 - [Är du en pigg nattuggla? Personlig assistent till 4-årig pojke i](https://haszno.com/hu/allasok/kulso/789410) – Nacka · **84** · 🆕
@@ -4409,7 +4409,7 @@ Haszno Score: **82**/100
 - [Timvikarie / Personlig assistent till energirika Morris, snart 7 år!](https://haszno.com/hu/allasok/kulso/758113) – Stockholm · **84**
 - [Personlig Assistent till kvinna i Västerljung, Trosa](https://haszno.com/hu/allasok/kulso/755529) – Trosa · **84**
 - [Personlig assistent sökes i Skövde](https://haszno.com/hu/allasok/kulso/700337) – Skövde · **77**
-- [Extraassistent sökes till aktiv man söder om Stockholm](https://haszno.com/hu/allasok/kulso/645396) – Stockholm · **84**
+- [Extraassistent sökes till aktiv man söder om Stockholm](https://haszno.com/hu/allasok/kulso/645396) – Stockholm · **82**
 - [Personlig assistent sökes till aktiv kvinna (dagtid, vardagar), Älvsjö](https://haszno.com/hu/allasok/kulso/615857) – Stockholm · **77**
 - [Vill du bli min personliga assistent under skoldagarna i Karlskrona?](https://haszno.com/hu/allasok/kulso/586819) – Karlskrona · **77**
 - [Vill du bli min personliga assistent och dela mina äventyr?](https://haszno.com/hu/allasok/kulso/586700) – Nybro · **77**
@@ -5000,7 +5000,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **79**/100
 
-- [Circio is currently seeking a Translational Scientist, Gene Therapy](https://haszno.com/hu/allasok/kulso/783388) – Huddinge · **79** · 🆕
+- [Circio is currently seeking a Translational Scientist, Gene Therapy](https://haszno.com/hu/allasok/kulso/783388) – Huddinge · **79**
 
 ## Circle K Detaljist AB (2)
 
@@ -5122,7 +5122,7 @@ Haszno Score: **80**/100
 
 - [Distriktsansvarig säljare till Hårologi of Sweden – Göteborg](https://haszno.com/hu/allasok/kulso/792755) – Göteborg · **84** · 🆕
 - [Studenter och pensionärer se hit! Tentamensvakter extra vid behov](https://haszno.com/hu/allasok/kulso/787306) – Stockholm · **84** · 🆕
-- [Maskinkonstruktör till Brokk](https://haszno.com/hu/allasok/kulso/783389) – Skellefteå · **84** · 🆕
+- [Maskinkonstruktör till Brokk](https://haszno.com/hu/allasok/kulso/783389) – Skellefteå · **84**
 - [Nattpersonal sökes till lager i södra Stockholm!](https://haszno.com/hu/allasok/kulso/779854) – Stockholm · **84**
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701603) – Gävle · **79**
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701602) – Ludvika · **79**

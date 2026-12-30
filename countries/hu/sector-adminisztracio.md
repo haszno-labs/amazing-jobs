@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-328 open jobs · 239 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+329 open jobs · 240 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1430,6 +1430,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [HR Partner](https://haszno.com/hu/allasok/kulso/307959) – Budapest · **70**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **72**/100
+
+- [Adminisztrátor – megváltozott munkaképességű (XI. ker.)](https://haszno.com/hu/allasok/kulso/796359) – Budapest · **72**
 
 ## Uni Smart Iskolaszövetkezet (1)
 

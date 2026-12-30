@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,255 open jobs · 1,228 companies · Haszno Score 74/100 · 🆕 82 new in 24 h
+3,263 open jobs · 1,231 companies · Haszno Score 74/100 · 🆕 55 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -10,7 +10,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 ## Veta Virtual (19)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **75**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **68**
@@ -27,9 +27,9 @@ Haszno Score: **73**/100
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/221833) – remote · **75**
 - [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **73**
 - [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **69**
-- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **73**
-- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **68**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **73**
+- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **69**
+- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **64**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **69**
 - [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **69**
 
 ## Vetric (2)
@@ -110,7 +110,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/791803) – remote · **77** · 🆕
+- [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/791803) – remote · **77**
 - [3D Artist](https://haszno.com/hu/allasok/kulso/86636) – remote · **68**
 
 ## Virtasant (3)
@@ -276,7 +276,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/791832) – remote · **71** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/791832) – remote · **71**
 
 ## Welo Global (8)
 
@@ -307,9 +307,9 @@ Haszno Score: **65**/100
 
 ## Whitecollars (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/650385) – remote · **71**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/650385) – remote · **69**
 
 ## WhiteTech (5)
 
@@ -476,9 +476,9 @@ Haszno Score: **74**/100
 
 ## Xentral ERP Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **70**
+- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **67**
 
 ## XION (2)
 
@@ -515,10 +515,10 @@ Haszno Score: **75**/100
 
 ## Yadimen Consulting Limited (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89**
-- [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **89**
+- [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **87**
 - [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **80**
 - [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **82**
 - [Finance Close Automation Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/50951) – remote · **78**

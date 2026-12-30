@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,123 open jobs · 358 companies · Haszno Score 58/100 · 🆕 39 new in 24 h
+1,122 open jobs · 357 companies · Haszno Score 58/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1676,12 +1676,6 @@ Haszno Score: **59**/100
 Haszno Score: **51**/100
 
 - [Infrastruktuuri süsteemiadministraator](https://haszno.com/hu/allasok/kulso/787242) – Estonia · **51** · 🆕
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **70**
 
 ## Projektibüroo OÜ (3)
 

@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-166 open jobs · 102 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+165 open jobs · 101 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,9 +64,9 @@ Haszno Score: **69**/100
 
 ## Applaudo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **77**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **72**
 
 ## Aprende Institute (5)
 
@@ -191,9 +191,9 @@ Haszno Score: **78**/100
 
 ## CCS - Consulta, Capacita y Selecciona (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **70**
+- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **65**
 
 ## DaCodes (1)
 
@@ -278,15 +278,15 @@ Haszno Score: **70**/100
 
 ## Grupak (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **70**
+- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **65**
 
 ## Grupo Caliente (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **70**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **65**
 
 ## GSB Solutions (1)
 
@@ -365,10 +365,10 @@ Haszno Score: **70**/100
 
 ## IT SCOUT (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73**
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **73**
+- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **68**
 
 ## Ituran (1)
 
@@ -390,9 +390,9 @@ Haszno Score: **73**/100
 
 ## Lideres en Ventas (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **70**
+- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **65**
 
 ## Lingaro (3)
 
@@ -404,11 +404,11 @@ Haszno Score: **75**/100
 
 ## MaxiSend (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **73**
-- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **73**
-- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **73**
+- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **68**
+- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **68**
 
 ## micro1 (1)
 
@@ -421,7 +421,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mexico · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **70**
@@ -438,12 +438,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mexico · **75**
-
-## Motive (1)
-
-Haszno Score: **70**/100
-
-- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **70**
 
 ## Mutt Data (1)
 

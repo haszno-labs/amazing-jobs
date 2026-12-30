@@ -1,6 +1,6 @@
 # France – Franciaország
 
-725 open jobs · 88 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
+723 open jobs · 87 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -273,9 +273,9 @@ Haszno Score: **62**/100
 
 ## Genesys (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **73**
+- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **68**
 
 ## Golden Hire (1)
 
@@ -1053,11 +1053,11 @@ Haszno Score: **75**/100
 
 ## SEIDOR (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – France · **77** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77**
-- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77**
+- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **72**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **72**
 
 ## Semperis (2)
@@ -1075,10 +1075,10 @@ Haszno Score: **65**/100
 
 ## Skiill (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **73**
-- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **73**
+- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **68**
+- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **68**
 
 ## Skillbourg (11)
 
@@ -1141,13 +1141,6 @@ Haszno Score: **76**/100
 
 - [Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech](https://haszno.com/hu/allasok/kulso/786529) – Paris, Île-de-France, France · **76**
 - [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **76**
-
-## TransPerfect (2)
-
-Haszno Score: **73**/100
-
-- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **73**
-- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **73**
 
 ## Tusclasesparticulares (1)
 

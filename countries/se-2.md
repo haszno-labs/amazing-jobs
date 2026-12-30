@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,454 open jobs · 3,129 companies · Haszno Score 75/100 · 🆕 1,059 new in 24 h
+15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2663,7 +2663,7 @@ Haszno Score: **71**/100
 - [Djurvårdare till Barnens Zoo, ponnyridningen och djurparken Säsong 2027](https://haszno.com/hu/allasok/kulso/701218) – Göteborg · **71**
 - [Gatu/ parkarbetare säsong 2027](https://haszno.com/hu/allasok/kulso/701042) – Göteborg · **71**
 - [Platssamordnare till Maskin och evenemang (kvällstid) - Säsong 2027](https://haszno.com/hu/allasok/kulso/700420) – Göteborg · **74**
-- [Enhetschef verksamhetsstöd och service, Socialförvaltning Nordost](https://haszno.com/hu/allasok/kulso/645397) – Göteborg · **76**
+- [Enhetschef verksamhetsstöd och service, Socialförvaltning Nordost](https://haszno.com/hu/allasok/kulso/645397) – Göteborg · **74**
 - [Förvaltningsdirektör till Intraservice, Göteborgs Stad](https://haszno.com/hu/allasok/kulso/645390) – Göteborg · **76**
 - [Timanställda sjuksköterskor till Hisingen](https://haszno.com/hu/allasok/kulso/639038) – Göteborg · **74**
 - [Lärare till Torslandaskolan anpassad grundskola](https://haszno.com/hu/allasok/kulso/638992) – Göteborg · **74**

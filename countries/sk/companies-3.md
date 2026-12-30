@@ -2194,15 +2194,14 @@ Haszno Score: **67**/100
 
 - [Vodič a závozník](https://haszno.com/hu/allasok/kulso/585474) – Ivanka pri Dunaji · **67**
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793690) – Slovakia · **72** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Slovakia · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Slovakia · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **78**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Slovakia · remote · **78**
 
 ## Minebea AccessSolutions Slovakia s. r. o. (14)
 
@@ -3734,9 +3733,9 @@ Haszno Score: **75**/100
 
 ## NPAworldwide (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **73**
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **68**
 
 ## NPL-LH s. r. o. (1)
 

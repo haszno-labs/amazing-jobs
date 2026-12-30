@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-31 open jobs · 26 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+32 open jobs · 27 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -163,6 +163,12 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **81**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Kertész (XXII. ker.)](https://haszno.com/hu/allasok/kulso/796356) – Budapest · **81**
 
 ## Ungvar Pince Kft. (2)
 

@@ -125,7 +125,7 @@ Haszno Score: **72**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **71**
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **66**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **66**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**

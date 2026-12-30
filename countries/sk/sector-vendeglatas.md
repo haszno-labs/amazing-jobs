@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-135 open jobs · 85 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+135 open jobs · 85 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -337,9 +337,9 @@ Haszno Score: **81**/100
 
 ## localhost.company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **65**
 
 ## MADOM TRADE s. r. o. (1)
 

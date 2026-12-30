@@ -10,9 +10,9 @@
 
 ## Confidential Company (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
 
 ## DACHSER Slovakia a. s. (2)
 

@@ -1034,9 +1034,9 @@ Haszno Score: **77**/100
 
 ## localhost.company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **65**
 
 ## LONGLEGS s. r. o. (1)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 98 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+197 open jobs · 99 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -677,6 +677,12 @@ Haszno Score: **70**/100
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Hungary · **75**
 - [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **68**
 - [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **68**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **72**/100
+
+- [Konyhai kisegítő – részmunkaidős (XI. ker.)](https://haszno.com/hu/allasok/kulso/796362) – Budapest · **72**
 
 ## UNIONE Sárvár Kft. (1)
 

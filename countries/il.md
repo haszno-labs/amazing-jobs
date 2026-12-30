@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 72/100
+15 open jobs · 11 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **77**/100
 
 ## Papaya Global (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **70**
+- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **65**
 
 ## Quantum Machines (1)
 

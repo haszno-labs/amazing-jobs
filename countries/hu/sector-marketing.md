@@ -525,9 +525,9 @@ Haszno Score: **70**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **86**
+- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **81**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

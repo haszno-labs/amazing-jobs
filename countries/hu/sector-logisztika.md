@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-360 open jobs · 232 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+360 open jobs · 231 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -580,12 +580,6 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Társasjáték-összekészítő diákmunka](https://haszno.com/hu/allasok/kulso/660582) – Budapest · **76**
-
-## Harman (1)
-
-Haszno Score: **51**/100
-
-- [Category Manager - Direct Material Procurement](https://haszno.com/hu/allasok/kulso/551270) – Hungary · **51**
 
 ## Havi Logistics Kft. (2)
 
@@ -1400,12 +1394,13 @@ Haszno Score: **69**/100
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **62**
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Dunaharaszti · **70**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Raktáros – Készlet és anyagnyilvántartó állás (XI. ker.)](https://haszno.com/hu/allasok/kulso/794494) – Budapest · **75**
-- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **72**
+- [Raktáros (XI. ker.)](https://haszno.com/hu/allasok/kulso/796361) – Budapest · **76**
+- [Raktáros – Készlet és anyagnyilvántartó állás (XI. ker.)](https://haszno.com/hu/allasok/kulso/794494) – Budapest · **77**
+- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **74**
 
 ## Unix Auto Kft. (1)
 

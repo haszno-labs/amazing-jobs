@@ -955,9 +955,9 @@ Haszno Score: **76**/100
 
 ## DXC Technology (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **82**
+- [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **77**
 - [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **75**
 
 ## ECO PRODUKT s. r. o. (1)
@@ -3585,9 +3585,9 @@ Haszno Score: **60**/100
 
 ## UltaHost (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **70**
+- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **65**
 
 ## Uniconn Technology Slovakia s. r. o. (1)
 

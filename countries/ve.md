@@ -1,6 +1,6 @@
 # Venezuela
 
-8 open jobs · 4 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+7 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,9 +29,8 @@ Haszno Score: **70**/100
 
 - [Key Account Manager - RAC ( Room Air Conditioner)](https://haszno.com/hu/allasok/kulso/788553) – Venezuela · **70** · 🆕
 
-## Mindrift (2)
+## Mindrift (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738485) – Venezuela · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551667) – Venezuela · **70**

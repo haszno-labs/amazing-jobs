@@ -1,13 +1,12 @@
 # AI – MI · Slovakia – Szlovákia
 
-61 open jobs · 40 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+61 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/792635) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
-- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Lenovo – Bratislava · **80** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -137,7 +136,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80** · 🆕
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80**
 - [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782650) – Bratislava · **80**
 
 ## Lenovo (Slovakia) s.r.o. (1)

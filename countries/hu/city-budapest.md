@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,750 open jobs · 741 companies · Haszno Score 78/100 · 🆕 59 new in 24 h
+1,756 open jobs · 740 companies · Haszno Score 78/100 · 🆕 59 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,10 +60,11 @@ Haszno Score: **71**/100
 
 - [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **71**
 
-## ABACUS MEDICINE (3)
+## ABACUS MEDICINE (4)
 
-Haszno Score: **57**/100
+Haszno Score: **56**/100
 
+- [Quality Assurance Officer](https://haszno.com/hu/allasok/kulso/796357) – Budapest · **53**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/758067) – Budapest · **60**
 - [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **57**
 - [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **55**
@@ -2091,9 +2092,9 @@ Haszno Score: **81**/100
 
 ## Gepdepo Hu Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **76**
+- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **74**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/650857) – Budapest · **74**
 
 ## Getronics Global Service Centre Zartkoruen Mukodo Reszvenytarsasag (1)
@@ -3883,12 +3884,6 @@ Haszno Score: **86**/100
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **89**
 - [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **82**
 
-## Orbico Hungary Kft. (1)
-
-Haszno Score: **53**/100
-
-- [Területi képviselő - Local Trade (Budapest, Pest megye)](https://haszno.com/hu/allasok/kulso/551273) – Budapest · **53**
-
 ## Origin Gold Kft. (1)
 
 Haszno Score: **70**/100
@@ -3922,9 +3917,9 @@ Haszno Score: **62**/100
 
 ## OTP Bank (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **86**
+- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **81**
 - [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **83**
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **81**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **83**
@@ -5124,12 +5119,18 @@ Haszno Score: **70**/100
 
 - [HR Partner](https://haszno.com/hu/allasok/kulso/307959) – Budapest · **70**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (8)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
-- [Raktáros – Készlet és anyagnyilvántartó állás (XI. ker.)](https://haszno.com/hu/allasok/kulso/794494) – Budapest · **75**
-- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **72**
+- [Konyhai kisegítő – részmunkaidős (XI. ker.)](https://haszno.com/hu/allasok/kulso/796362) – Budapest · **72**
+- [Raktáros (XI. ker.)](https://haszno.com/hu/allasok/kulso/796361) – Budapest · **76**
+- [Adminisztrátor – megváltozott munkaképességű (XI. ker.)](https://haszno.com/hu/allasok/kulso/796359) – Budapest · **72**
+- [Lakossági kérdezőbiztos munkatárs (X., XIV. &amp; XIX. ker.)](https://haszno.com/hu/allasok/kulso/796358) – Budapest · **76**
+- [Kertész (XXII. ker.)](https://haszno.com/hu/allasok/kulso/796356) – Budapest · **81**
+- [Esti részmunkaidős takarító – 4 órás 18-22h (XI. kerület)](https://haszno.com/hu/allasok/kulso/796355) – Budapest · **75**
+- [Raktáros – Készlet és anyagnyilvántartó állás (XI. ker.)](https://haszno.com/hu/allasok/kulso/794494) – Budapest · **77**
+- [Gépkocsivezető – Térgondnok (XI. ker.)](https://haszno.com/hu/allasok/kulso/793767) – Budapest · **74**
 
 ## Uni Smart Iskolaszövetkezet (1)
 

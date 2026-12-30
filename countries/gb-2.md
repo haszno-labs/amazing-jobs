@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,705 open jobs · 1,102 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,697 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,7 +35,7 @@ Haszno Score: **76**/100
 - [Sales Administrator - Temporary](https://haszno.com/hu/allasok/kulso/753930) – Horsham · **78**
 - [Sales Representative (Temporary)](https://haszno.com/hu/allasok/kulso/753928) – Birmingham · **76**
 - [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/734016) – Bath · **80**
-- [Demand Planner](https://haszno.com/hu/allasok/kulso/650999) – Cambridge · **80**
+- [Demand Planner](https://haszno.com/hu/allasok/kulso/650999) – Cambridge · **78**
 - [Complaint Lead](https://haszno.com/hu/allasok/kulso/633517) – Basildon · **78**
 - [Complaint Lead](https://haszno.com/hu/allasok/kulso/633513) – Dunstable · **78**
 - [Complaint Lead](https://haszno.com/hu/allasok/kulso/633511) – London · **78**
@@ -429,7 +429,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Solar Electrician](https://haszno.com/hu/allasok/kulso/651002) – Luton · **84**
+- [Solar Electrician](https://haszno.com/hu/allasok/kulso/651002) – Luton · **82**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/620098) – Bedfordshire · **86**
 - [Assembly Fitter ( Full Industry Training )](https://haszno.com/hu/allasok/kulso/618989) – Leeds · **86**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/618545) – Nottingham · **84**
@@ -1480,9 +1480,9 @@ Haszno Score: **76**/100
 
 ## The Big Table (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Chef](https://haszno.com/hu/allasok/kulso/651003) – London · **78**
+- [Chef](https://haszno.com/hu/allasok/kulso/651003) – London · **76**
 - [Junior Sous Chef](https://haszno.com/hu/allasok/kulso/633270) – Inverness · **80**
 - [Kitchen Assistant](https://haszno.com/hu/allasok/kulso/618993) – Rochester · **75**
 - [Server](https://haszno.com/hu/allasok/kulso/618992) – Nottingham · **75**
@@ -1770,10 +1770,10 @@ Haszno Score: **68**/100
 
 ## Titan Wealth Holdings Limited (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **82**
-- [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **82**
+- [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **80**
+- [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **80**
 
 ## TJX (4)
 
@@ -2319,12 +2319,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Senior Finance Executive](https://haszno.com/hu/allasok/kulso/554984) – Reading · **78**
-
-## Vitalograph (1)
-
-Haszno Score: **65**/100
-
-- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **65**
 
 ## VRS Recruitment (4)
 

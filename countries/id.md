@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,12 +106,6 @@ Haszno Score: **81**/100
 Haszno Score: **68**/100
 
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **68**
-
-## Wego Pte Ltd (1)
-
-Haszno Score: **76**/100
-
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
 
 ## Write Edge (2)
 

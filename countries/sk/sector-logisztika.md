@@ -179,9 +179,9 @@ Haszno Score: **59**/100
 
 ## DSV - Global Transport and Logistics (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **66**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **61**
 
 ## DSV Road s. r. o. (3)
 

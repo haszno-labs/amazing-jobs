@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,454 open jobs · 3,129 companies · Haszno Score 75/100 · 🆕 1,059 new in 24 h
+15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -452,12 +452,6 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [HR Manager / Personalansvarig till Flyttella Sweden AB](https://haszno.com/hu/allasok/kulso/619877) – Huddinge · **72**
-
-## Kry (1)
-
-Haszno Score: **65**/100
-
-- [Endokrinolog till Krys digitala tjänst](https://haszno.com/hu/allasok/kulso/551635) – Sweden · **65**
 
 ## Kry Primärvård AB (8)
 
@@ -2734,7 +2728,7 @@ Haszno Score: **73**/100
 - [Få en bra start på karriären hos MAX](https://haszno.com/hu/allasok/kulso/745717) – Mjölby · **76**
 - [MAX \*RESTAURANGNAMN\* söker nya arbetskollegor](https://haszno.com/hu/allasok/kulso/700734) – Trollhättan · **71**
 - [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **76**
-- [Max Kungsbcaka 2 - Onsalamotet söker duktiga medarbatare](https://haszno.com/hu/allasok/kulso/645399) – Kungsbacka · **76**
+- [Max Kungsbcaka 2 - Onsalamotet söker duktiga medarbatare](https://haszno.com/hu/allasok/kulso/645399) – Kungsbacka · **74**
 - [MAX söker Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/634484) – Stockholm · **74**
 - [MAX Skellefteå 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/623112) – Skellefteå · **69**
 - [Max Värmdö söker ej studerande människor som vill växa inom företaget](https://haszno.com/hu/allasok/kulso/610398) – Värmdö · **69**
@@ -3795,9 +3789,9 @@ Haszno Score: **69**/100
 
 ## Naturhistoriska Riksmuseet (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Två förste assistenter till Enheten för zoologi](https://haszno.com/hu/allasok/kulso/645400) – Stockholm · **74**
+- [Två förste assistenter till Enheten för zoologi](https://haszno.com/hu/allasok/kulso/645400) – Stockholm · **72**
 - [Intendent (veterinär) inom marina däggdjurshälsa och miljöövervakning](https://haszno.com/hu/allasok/kulso/577798) – Stockholm · **67**
 
 ## Naturvårdarna i Väst AB (1)
@@ -4434,9 +4428,9 @@ Haszno Score: **75**/100
 
 ## Nordic Power Skåne AB (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Junior elektriker sökes till Nordic Power Skåne AB](https://haszno.com/hu/allasok/kulso/645398) – Lund · **82**
+- [Junior elektriker sökes till Nordic Power Skåne AB](https://haszno.com/hu/allasok/kulso/645398) – Lund · **80**
 - [Erfaren elektriker sökes till Nordic Power Skåne AB](https://haszno.com/hu/allasok/kulso/580409) – Lund · **75**
 
 ## Nordic Revenue Partners AB (2)
@@ -5361,7 +5355,7 @@ Haszno Score: **82**/100
 - [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – Värnamo · **84** · 🆕
 - [Vi söker maskinoperatör till vår kund!](https://haszno.com/hu/allasok/kulso/783376) – Vaggeryd · **84** · 🆕
 - [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – Värnamo · **84** · 🆕
-- [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – Vaggeryd · **84** · 🆕
+- [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – Vaggeryd · **84**
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **77**
 - [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **77**
 

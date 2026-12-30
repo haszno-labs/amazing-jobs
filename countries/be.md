@@ -120,9 +120,9 @@ Haszno Score: **62**/100
 
 ## eCarsTrade (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **78**
+- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **73**
 
 ## ELAN Languages (1)
 

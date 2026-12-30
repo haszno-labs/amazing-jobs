@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-47 open jobs · 34 companies · Haszno Score 74/100
+47 open jobs · 34 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,9 +89,9 @@ Haszno Score: **70**/100
 
 ## Ecolab Inc. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/707426) – Ireland · **88**
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/707426) – Ireland · **83**
 
 ## EverAI (1)
 

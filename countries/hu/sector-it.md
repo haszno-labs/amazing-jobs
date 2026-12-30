@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-391 open jobs · 230 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+390 open jobs · 230 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **80**/100
 
 ## Adverteyes (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **76**
+- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **74**
 
 ## ALDI International IT Services (Hungary) (1)
 
@@ -1375,11 +1375,10 @@ Haszno Score: **67**/100
 
 - [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
 
-## Tether Operations Limited (2)
+## Tether Operations Limited (1)
 
-Haszno Score: **84**/100
+Haszno Score: **89**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **79**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **89**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (2)

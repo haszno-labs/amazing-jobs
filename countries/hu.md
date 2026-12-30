@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,552 open jobs · 1,849 companies · Haszno Score 77/100 · 🆕 163 new in 24 h
+4,553 open jobs · 1,846 companies · Haszno Score 77/100 · 🆕 168 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,471)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,480)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,750 | 59 |
+| [Budapest](hu/city-budapest.md) | 1,756 | 59 |
 | [Debrecen](hu/city-debrecen.md) | 112 | 4 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 79 | 6 |
 | [Miskolc](hu/city-miskolc.md) | 76 | 1 |
@@ -34,48 +34,48 @@
 | [Üllő](hu/city-ullo.md) | 23 |  |
 | [Békéscsaba](hu/city-bekescsaba.md) | 20 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
+| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 20 | 1 |
 | [Kaposvár](hu/city-kaposvar.md) | 19 | 2 |
 | [Komárom](hu/city-komarom.md) | 19 | 3 |
 | [Oroszlány](hu/city-oroszlany.md) | 19 | 1 |
-| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
+| [Veresegyház](hu/city-veresegyhaz.md) | 18 | 2 |
 | [Eger](hu/city-eger.md) | 17 |  |
 | [Sopron](hu/city-sopron.md) | 17 | 2 |
-| [Veresegyház](hu/city-veresegyhaz.md) | 17 | 1 |
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
-| [Érd](hu/city-erd.md) | 15 |  |
+| [Érd](hu/city-erd.md) | 16 | 1 |
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Szekszárd](hu/city-szekszard.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,017 | 49 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 660 | 15 |
+| [Other places – Többi település](hu/city-other.md) | 1,019 | 51 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 650 | 15 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 601 | 12 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 591 | 25 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 442 | 15 |
-| [IT](hu/sector-it.md) | 391 | 14 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 605 | 16 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 586 | 25 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 445 | 19 |
+| [IT](hu/sector-it.md) | 390 | 14 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 381 | 12 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 360 | 14 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 328 | 12 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 329 | 12 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 288 | 13 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 285 | 8 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 254 | 12 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 286 | 8 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 253 | 12 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 198 | 2 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 9 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 176 | 7 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 197 | 9 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 177 | 8 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 8 |
 | [Marketing](hu/sector-marketing.md) | 165 | 3 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 81 |  |
-| [Legal – Jog](hu/sector-jog.md) | 64 | 2 |
+| [Legal – Jog](hu/sector-jog.md) | 63 | 2 |
 | [AI – MI](hu/sector-ai.md) | 54 | 1 |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 50 | 1 |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 1 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 42 | 2 |
-| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 31 | 3 |
+| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 32 | 3 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 5 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (163)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (168)
 
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Magyar Posta Zrt. – Dunakeszi · **80** · 🆕
 - [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
@@ -90,6 +90,7 @@
 - [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/794278) – Scania Magyarország – Biatorbágy · remote · **76** · 🆕
 - [Épületkarbantartó technikus](https://haszno.com/hu/allasok/kulso/794325) – Facility Concept Kft. – Budapest · **78** · 🆕
 - [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Hartai Edvard – Balatonkenese · **70** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – PSI CRO – Hungary · remote · **83** · 🆕
 - [Cukrász](https://haszno.com/hu/allasok/kulso/794328) – Premium Desszert Kft. – Budapest · **78** · 🆕
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
 - [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – EPTA GROUP – Budapest · **82** · 🆕
@@ -116,5 +117,4 @@
 - [Pék](https://haszno.com/hu/allasok/kulso/794335) – Med Praxis Kft. – Sopron · **78** · 🆕
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Real Fem Bt. – Nyíregyháza · **78** · 🆕
 - [Bérszámfejtési csoportvezető](https://haszno.com/hu/allasok/kulso/794475) – Ict Europa Finance Zrt. – Budapest · **81** · 🆕
-- [Junior bérszámfejtő](https://haszno.com/hu/allasok/kulso/794476) – Ict Europa Finance Zrt. – Budapest · **81** · 🆕
-- … 123 more, marked 🆕 in [the company list](hu/companies.md)
+- … 128 more, marked 🆕 in [the company list](hu/companies.md)

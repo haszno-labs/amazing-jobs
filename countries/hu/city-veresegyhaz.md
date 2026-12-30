@@ -1,12 +1,13 @@
 # Veresegyház · Hungary – Magyarország
 
-17 open jobs · 7 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+18 open jobs · 8 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [ügyfélszerzési specialista - Veresegyház](https://haszno.com/hu/allasok/kulso/794416) – K H Bank Zrt. – Veresegyhaz · **85** · 🆕
+- [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Lidl – Veresegyház · **84** · 🆕
 
 ## GE Vernova (1)
 
@@ -34,6 +35,12 @@ Haszno Score: **76**/100
 Haszno Score: **85**/100
 
 - [ügyfélszerzési specialista - Veresegyház](https://haszno.com/hu/allasok/kulso/794416) – Veresegyhaz · **85** · 🆕
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Veresegyház · **84** · 🆕
 
 ## Mind-Diák Iskolaszövetkezet (7)
 

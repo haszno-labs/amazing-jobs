@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T19:11:36.031Z</updated>
+  <updated>2026-12-30T20:11:31.812Z</updated>
   <entry>
     <title>Post Office Manager – Magyar Posta Zrt.</title>
     <id>https://haszno.com/hu/allasok/kulso/795738</id>
@@ -109,6 +109,14 @@
     <published>2026-12-30T17:10:18.000Z</published>
     <updated>2026-12-30T17:10:18.000Z</updated>
     <summary>Balatonkenese · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Medical Monitor (Internal Medicine/Pulmonology) – PSI CRO</title>
+    <id>https://haszno.com/hu/allasok/kulso/795756</id>
+    <link href="https://haszno.com/hu/allasok/kulso/795756"/>
+    <published>2026-12-30T16:40:25.000Z</published>
+    <updated>2026-12-30T16:40:25.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
   </entry>
   <entry>
     <title>Cukrász – Premium Desszert Kft.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T13:40:07.000Z</published>
     <updated>2026-12-30T13:40:07.000Z</updated>
     <summary>Zalaegerszeg · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Vevői minőségirányítási mérnök – Zollner Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/794394</id>
-    <link href="https://haszno.com/hu/allasok/kulso/794394"/>
-    <published>2026-12-30T13:30:11.000Z</published>
-    <updated>2026-12-30T13:30:11.000Z</updated>
-    <summary>Vác · Haszno Score 81/100</summary>
   </entry>
 </feed>

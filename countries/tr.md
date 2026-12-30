@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-23 open jobs · 16 companies · Haszno Score 74/100
+22 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,10 +66,10 @@ Haszno Score: **78**/100
 
 ## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **70**
@@ -80,13 +80,12 @@ Haszno Score: **75**/100
 
 - [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Turkey · **75**
 
-## Simplyright GmbH (3)
+## Simplyright GmbH (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **80**
-- [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
 
 ## SOTI (1)
 

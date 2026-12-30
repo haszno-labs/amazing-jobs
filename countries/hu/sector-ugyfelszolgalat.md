@@ -272,9 +272,9 @@ Haszno Score: **78**/100
 
 ## Gepdepo Hu Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **76**
+- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **74**
 
 ## Getronics Global Service Centre Zartkoruen Mukodo Reszvenytarsasag (1)
 

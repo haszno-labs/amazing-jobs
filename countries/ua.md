@@ -1,13 +1,12 @@
 # Ukraine – Ukrajna
 
-27 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+24 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Playson – Ukraine · remote · **82** · 🆕
-- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Belkins – Ukraine · **75** · 🆕
 
 ## Alcor (1)
 
@@ -19,7 +18,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **75** · 🆕
+- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **75**
 
 ## Binance (1)
 
@@ -27,12 +26,11 @@ Haszno Score: **77**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **77**
 
-## Boosta (2)
+## Boosta (1)
 
 Haszno Score: **73**/100
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **73**
-- [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **73**
 
 ## BrainStack (1)
 
@@ -52,12 +50,11 @@ Haszno Score: **70**/100
 
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **70**
 
-## Description Ciklum (2)
+## Description Ciklum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77**
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
 ## EverAI (1)
 
@@ -83,12 +80,11 @@ Haszno Score: **65**/100
 
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
 
-## Mindrift (2)
+## Mindrift (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **70**
 
 ## Nextiva (2)
 
@@ -105,9 +101,9 @@ Haszno Score: **68**/100
 
 ## Pearl (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **66**
+- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **61**
 
 ## Playson (1)
 

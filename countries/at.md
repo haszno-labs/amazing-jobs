@@ -388,8 +388,8 @@ Haszno Score: **83**/100
 - [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **86**
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **86**
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **86**
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **86**
-- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **88**
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
+- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
 - [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **76**
 - [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **81**
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **79**

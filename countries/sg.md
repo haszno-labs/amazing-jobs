@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-91 open jobs · 57 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
+90 open jobs · 56 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/791927) – Zurich Insurance – Singapore · **70** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Hire Digital – Singapore · **65** · 🆕
@@ -13,8 +13,6 @@
 - [Dedicated Linux Desktop &amp; Devices Support Engineer, Singapore](https://haszno.com/hu/allasok/kulso/790331) – Canonical – Singapore · remote · **81** · 🆕
 - [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Newbridge – Singapore · **73** · 🆕
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
-- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – AsiaLocalize – Singapore · **77** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – WGT EHR Pte Ltd – Singapore · **78** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -26,7 +24,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – Singapore · **77** · 🆕
+- [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – Singapore · **77**
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – Singapore · **77** · 🆕
 
 ## Binance (2)
@@ -178,12 +176,6 @@ Haszno Score: **75**/100
 Haszno Score: **63**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/655971) – Singapore · **63**
-
-## IO Tech Solutions Limited (1)
-
-Haszno Score: **73**/100
-
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **73**
 
 ## KPMG Singapore (1)
 
@@ -377,7 +369,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – Singapore · **78** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – Singapore · **78**
 
 ## Zurich Insurance (2)
 

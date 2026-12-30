@@ -1615,9 +1615,9 @@ Haszno Score: **67**/100
 
 ## Arch Telecom (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **66**
+- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **61**
 
 ## ARCH&amp;CRAFTS s.r.o. (1)
 
@@ -4003,11 +4003,11 @@ Haszno Score: **67**/100
 
 ## Canonical (11)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79**
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
-- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **74**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **74**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **76**
 - [Community Engineer (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/682988) – Bratislava · remote · **76**
@@ -4956,9 +4956,9 @@ Haszno Score: **77**/100
 
 ## Confidential Company (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
 
 ## Constellium Automotive Žilina, s.r.o. (2)
 
@@ -5028,7 +5028,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – Bratislava · **70** · 🆕
+- [Penetration Tester (44549)](https://haszno.com/hu/allasok/kulso/782655) – Bratislava · **70**
 
 ## COOP Jednota (22)
 
@@ -6909,9 +6909,9 @@ Haszno Score: **68**/100
 
 ## DSV - Global Transport and Logistics (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **66**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **61**
 
 ## DSV Road s. r. o. (5)
 
@@ -7059,7 +7059,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **82**
+- [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **77**
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **82**
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **82**
 - [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **75**

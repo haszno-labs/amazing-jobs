@@ -1,11 +1,13 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-295 open jobs · 133 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+297 open jobs · 135 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **80** · 🆕
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 - [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – INDEX NOSLUŠ s.r.o. – Horná Streda · **82** · 🆕
 
@@ -123,9 +125,9 @@ Haszno Score: **60**/100
 
 ## Confidential Company (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
 
 ## Constellium Automotive Žilina, s.r.o. (1)
 
@@ -391,6 +393,12 @@ Haszno Score: **81**/100
 
 - [Staňte sa súčasťou nášho tímu ako Payroll &amp; Personalista/ka](https://haszno.com/hu/allasok/kulso/567210) – Bratislava · **81**
 
+## Johnson Controls (1)
+
+Haszno Score: **80**/100
+
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **80** · 🆕
+
 ## Kanadevia Inova (2)
 
 Haszno Score: **73**/100
@@ -410,6 +418,12 @@ Haszno Score: **83**/100
 Haszno Score: **76**/100
 
 - [Junior Finance Controller](https://haszno.com/hu/allasok/kulso/608944) – Pribinova 34, Bratislava · **76**
+
+## KK Group (1)
+
+Haszno Score: **77**/100
+
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77** · 🆕
 
 ## KK Group Cooling Slovakia s. r. o. (1)
 

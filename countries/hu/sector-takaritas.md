@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-50 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+51 open jobs · 38 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -230,6 +230,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Esti részmunkaidős takarító – 4 órás 18-22h (XI. kerület)](https://haszno.com/hu/allasok/kulso/796355) – Budapest · **75**
 
 ## Újmajori Szabadidőpark Kft. (1)
 

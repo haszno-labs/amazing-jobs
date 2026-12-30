@@ -620,7 +620,7 @@ Haszno Score: **79**/100
 Haszno Score: **62**/100
 
 - [Senior Platform Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/785053) – Bratislava · **66**
-- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78** · 🆕
+- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **73**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **75**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **75**
@@ -659,7 +659,7 @@ Haszno Score: **62**/100
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **61**
 - [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **61**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **61**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **73**
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **68**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **64**
 - [UI/UX Product Designer – Design System (m/f/n)](https://haszno.com/hu/allasok/kulso/546555) – Bratislava · **64**
@@ -957,7 +957,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – Bratislava · remote · **75** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/782653) – Bratislava · remote · **75**
 
 ## eustream, a.s. (1)
 
@@ -3548,9 +3548,9 @@ Haszno Score: **73**/100
 
 ## Hirelight EB Consulting (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **64**
+- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **59**
 
 ## Hitachi Energy (1)
 
@@ -5269,6 +5269,12 @@ Haszno Score: **71**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
+## Johnson Controls (1)
+
+Haszno Score: **80**/100
+
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **80** · 🆕
+
 ## JOHNNY SERVIS s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -5832,6 +5838,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Expedovanie objednávok z e-shopu - príjemný tím](https://haszno.com/hu/allasok/kulso/588296) – Stará Vajnorská, Bratislava · **78**
+
+## KK Group (1)
+
+Haszno Score: **77**/100
+
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77** · 🆕
 
 ## KK Group Cooling Slovakia s. r. o. (5)
 
@@ -6955,7 +6967,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80** · 🆕
+- [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80**
 - [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782650) – Bratislava · **80**
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **73**
@@ -7346,9 +7358,9 @@ Haszno Score: **80**/100
 
 ## localhost.company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **65**
 
 ## LOFT HOTEL, s.r.o. (3)
 

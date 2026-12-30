@@ -2241,9 +2241,9 @@ Haszno Score: **67**/100
 
 ## Canonical (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **74**
 
 ## Car Route, s. r. o. (2)
 
@@ -5778,9 +5778,9 @@ Haszno Score: **68**/100
 
 ## Hirelight EB Consulting (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **64**
+- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **59**
 
 ## HKS Forge, s.r.o. (6)
 

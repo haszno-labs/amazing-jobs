@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-68 open jobs · 48 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+64 open jobs · 46 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,23 +21,11 @@ Haszno Score: **65**/100
 
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **65**
 
-## Anyone AI (1)
-
-Haszno Score: **73**/100
-
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **73**
-
 ## Areti Bank (1)
 
 Haszno Score: **73**/100
 
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **73**
-
-## Avenga (1)
-
-Haszno Score: **68**/100
-
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **68**
 
 ## Banco Comafi (1)
 
@@ -166,15 +154,13 @@ Haszno Score: **75**/100
 
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75** · 🆕
 
-## Mindrift (5)
+## Mindrift (3)
 
 Haszno Score: **71**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **70**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **70**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **70**
 
 ## Mitto (1)
 
@@ -276,9 +262,9 @@ Haszno Score: **88**/100
 
 ## Teleperformance (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **70**
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **65**
 
 ## The Ward Law Group (1)
 

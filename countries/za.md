@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-37 open jobs · 23 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+36 open jobs · 22 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,12 +28,6 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **81**
-
-## Affinity International (1)
-
-Haszno Score: **65**/100
-
-- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
 
 ## Bateman Collective (1)
 
@@ -158,7 +152,7 @@ Haszno Score: **77**/100
 
 ## World Fuel Services (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **73**
-- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **73**
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **68**

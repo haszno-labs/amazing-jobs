@@ -556,12 +556,6 @@ Haszno Score: **80**/100
 
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80**
 
-## Nestlé USA (1)
-
-Haszno Score: **65**/100
-
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **65**
-
 ## NTU International A/S (2)
 
 Haszno Score: **69**/100
@@ -750,6 +744,12 @@ Haszno Score: **67**/100
 Haszno Score: **71**/100
 
 - [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **71**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **76**/100
+
+- [Lakossági kérdezőbiztos munkatárs (X., XIV. &amp; XIX. ker.)](https://haszno.com/hu/allasok/kulso/796358) – Budapest · **76**
 
 ## Újpetre Község Önkormányzata (1)
 

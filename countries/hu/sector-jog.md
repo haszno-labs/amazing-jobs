@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 52 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+63 open jobs · 51 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -233,12 +233,6 @@ Haszno Score: **83**/100
 
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **78**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
-
-## Nestlé USA (1)
-
-Haszno Score: **68**/100
-
-- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **68**
 
 ## Opella (1)
 

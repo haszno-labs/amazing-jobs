@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-101 open jobs · 57 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+100 open jobs · 57 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -234,12 +234,11 @@ Haszno Score: **78**/100
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **80**
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
-## Kinsta (2)
+## Kinsta (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **77**
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **70**
 
 ## Language Trainers (1)
 

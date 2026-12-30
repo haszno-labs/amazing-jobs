@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,878 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 115 new in 24 h
+10,880 open jobs · 3,720 companies · Haszno Score 73/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,255)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,263)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,607 | 34 |
+| [Bratislava](sk/city-bratislava.md) | 2,608 | 31 |
 | [Košice](sk/city-kosice.md) | 554 | 9 |
 | [Nitra](sk/city-nitra.md) | 376 | 2 |
 | [Trnava](sk/city-trnava.md) | 285 | 3 |
@@ -64,8 +64,8 @@
 | [Staré Mesto](sk/city-stare-mesto.md) | 35 | 1 |
 | [Lučenec](sk/city-lucenec.md) | 34 | 2 |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 34 |  |
+| [Dúbravka](sk/city-dubravka.md) | 33 |  |
 | [Šaľa](sk/city-sala.md) | 33 |  |
-| [Dúbravka](sk/city-dubravka.md) | 32 |  |
 | [Skalica](sk/city-skalica.md) | 32 |  |
 | [Lozorno](sk/city-lozorno.md) | 31 | 1 |
 | [Bardejov](sk/city-bardejov.md) | 30 |  |
@@ -105,8 +105,8 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 16 |  |
 | [Zavar](sk/city-zavar.md) | 16 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,718 | 12 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 369 | 7 |
+| [Other places – Többi település](sk/city-other.md) | 1,719 | 13 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 368 | 8 |
 
 ## By sector – Szakterület szerint
 
@@ -116,33 +116,36 @@
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,822 | 49 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,113 | 11 |
 | [Marketing](sk/sector-marketing.md) | 890 | 10 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 737 | 2 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 738 | 2 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 575 | 9 |
-| [IT](sk/sector-it.md) | 546 | 9 |
+| [IT](sk/sector-it.md) | 546 | 6 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 513 | 8 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 478 | 4 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 295 | 2 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 297 | 4 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 255 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 147 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 135 | 5 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 116 | 1 |
-| [AI – MI](sk/sector-ai.md) | 61 | 2 |
+| [AI – MI](sk/sector-ai.md) | 61 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 39 | 1 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 38 | 2 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 32 | 1 |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (115)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
 
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **80** · 🆕
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Mindrift – Slovakia · remote · **78** · 🆕
 - [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – IQVIA – Bratislava · **80** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
 - [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 - [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Danfoss – Vrbové · **82** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793690) – Mindrift – Slovakia · **72** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – EY – Bratislava · **82** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
@@ -174,7 +177,4 @@
 - [Key account manager pro Maďarsko](https://haszno.com/hu/allasok/kulso/792634) – Votamax s.r.o. – Slovakia · remote · **77** · 🆕
 - [Recepčný/recepčná v salóne Birada s.r.o.](https://haszno.com/hu/allasok/kulso/792633) – Birada s. r. o. – Gagarinova 10A, Bratislava · **71** · 🆕
 - [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/792632) – INDEX NOSLUŠ s.r.o. – Bratislava · **86** · 🆕
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/792631) – METRO Cash &amp; Carry SR s. r. o. – Žilina · **66** · 🆕
-- [Obchodný zástupca / zástupkyňa](https://haszno.com/hu/allasok/kulso/792630) – KANDIDÁTI s.r.o. – Bratislavský kraj · **77** · 🆕
-- [Junior špecialista/ka interných kontrol a procesov](https://haszno.com/hu/allasok/kulso/792629) – BENU / PHOENIX – Bratislava · **78** · 🆕
-- … 75 more, marked 🆕 in [the company list](sk/companies.md)
+- … 74 more, marked 🆕 in [the company list](sk/companies.md)

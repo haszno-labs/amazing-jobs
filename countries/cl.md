@@ -82,11 +82,11 @@ Haszno Score: **70**/100
 
 ## Mindrift (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Chile · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **70**

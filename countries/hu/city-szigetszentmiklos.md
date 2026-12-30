@@ -1,14 +1,24 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 76/100
+20 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. – Szigetszentmiklós · **83** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **73**
+
+## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
+
+Haszno Score: **83**/100
+
+- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – Szigetszentmiklós · **83** · 🆕
 
 ## Eco Tech Vision Kft. (1)
 

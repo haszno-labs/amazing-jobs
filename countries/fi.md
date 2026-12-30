@@ -1,6 +1,6 @@
 # Finland – Finnország
 
-3 open jobs · 3 companies · Haszno Score 68/100
+2 open jobs · 2 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,9 +15,3 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **68**
-
-## Telenor Group (1)
-
-Haszno Score: **65**/100
-
-- [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **65**

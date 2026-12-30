@@ -3348,9 +3348,9 @@ Haszno Score: **83**/100
 
 ## Westfield FC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Club Ambassador – Bratislava, Slovakia](https://haszno.com/hu/allasok/kulso/707182) – Bratislava · **73**
+- [Club Ambassador – Bratislava, Slovakia](https://haszno.com/hu/allasok/kulso/707182) – Bratislava · **68**
 
 ## WHC Slovakia s.r.o. (4)
 
