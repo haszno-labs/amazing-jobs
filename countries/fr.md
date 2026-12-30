@@ -1,10 +1,10 @@
 # France – Franciaország
 
-723 open jobs · 87 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
+723 open jobs · 87 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – Arrow Electronics, Inc. – France · **83** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/793686) – PSI CRO – France · **80** · 🆕
@@ -31,14 +31,12 @@
 - [Stage – Assistant Juriste Propriété Intellectuelle](https://haszno.com/hu/allasok/kulso/785031) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage – Assistant Trade Marketing France- Juillet 2027](https://haszno.com/hu/allasok/kulso/785032) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Chargé(e) de Clientèle – Logistique Import Chine - Freelance](https://haszno.com/hu/allasok/kulso/783728) – Y Strategie – France · **70** · 🆕
-- [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – France · **88** · 🆕
-- [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – Grafana Labs – France · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
 Haszno Score: **88**/100
 
-- [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – France · **88** · 🆕
+- [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – France · **88**
 
 ## ACENSI (1)
 
@@ -287,7 +285,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80** · 🆕
+- [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **73**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**

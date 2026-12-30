@@ -1,17 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,822 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+4,823 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## MAHLE Thermal and Fluid Systems Senica s. r. o. (2)
-
-Haszno Score: **76**/100
-
-- [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
-- [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
 
 ## MAHLE Thermal and Fluid Systems Slovakia s. r. o. (1)
 
@@ -107,7 +100,7 @@ Haszno Score: **79**/100
 
 - [Finančný kontrolór/ kontrolórka](https://haszno.com/hu/allasok/kulso/615946) – Trenčín · **86**
 - [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – Žilina · **84**
-- [Pracovník/pracovníčka call centra](https://haszno.com/hu/allasok/kulso/608715) – Bratislava · **79**
+- [Pracovník/pracovníčka call centra](https://haszno.com/hu/allasok/kulso/608715) – Bratislava · **84**
 - [Brigáda - Balenie objednávok z eshopu](https://haszno.com/hu/allasok/kulso/595320) – Senec · **66**
 - [Majster/Majsterka stavebnej výroby](https://haszno.com/hu/allasok/kulso/595242) – Slovakia · **64**
 - [Zástupca/zástupkyňa vedúceho technickej správy](https://haszno.com/hu/allasok/kulso/594917) – Nitra · **72**
@@ -1755,6 +1748,12 @@ Haszno Score: **82**/100
 
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **82**
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **82**
+
+## Ofelka &amp; Pepko cleaning (1)
+
+Haszno Score: **69**/100
+
+- [Upratovač/ka panelákových vchodov v Žiline](https://haszno.com/hu/allasok/kulso/796367) – Žilina · **69** · 🆕
 
 ## OfficeLand, s.r.o. (1)
 
@@ -5889,10 +5888,11 @@ Haszno Score: **80**/100
 - [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **82**
 - [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **77**
 
-## TOMARK, s.r.o. (8)
+## TOMARK, s.r.o. (9)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Obchodný manažér (m/ž)](https://haszno.com/hu/allasok/kulso/796368) – Strojnícka 5, Šarišské Lúky, Ľubotice · **86** · 🆕
 - [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **70**

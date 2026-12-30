@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,657 open jobs · 688 companies · Haszno Score 74/100 · 🆕 77 new in 24 h
+1,659 open jobs · 688 companies · Haszno Score 74/100 · 🆕 76 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (76)
 
+- [Agentic AI Engineer (AVP)](https://haszno.com/hu/allasok/kulso/796941) – Citi – Irving, TX · **78** · 🆕
 - [Application enginer](https://haszno.com/hu/allasok/kulso/794294) – Xionex – Greater Kuala Lumpur · **73** · 🆕
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793351) – Deloitte – Salt Lake City Metropolitan Area · **78** · 🆕
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793350) – Deloitte – Tempe, AZ · **78** · 🆕
@@ -31,7 +32,7 @@
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793728) – Mindrift – Guatemala · **77** · 🆕
 - [L2 SOC Analyst](https://haszno.com/hu/allasok/kulso/793755) – Wrike – Costa Rica · **80** · 🆕
 - [CX Agent - Deutsch- und Englischsprachig](https://haszno.com/hu/allasok/kulso/793753) – Bikmo – Austria, Germany, United Kingdom · **70** · 🆕
-- [Intermediate Agentic AI Engineer (C11)](https://haszno.com/hu/allasok/kulso/790522) – Citi – Irving, TX · **76** · 🆕
+- [Intermediate Agentic AI Engineer (C11)](https://haszno.com/hu/allasok/kulso/790522) – Citi – Irving, TX · **78** · 🆕
 - [Teamleitung Qualitätssicherung (w/m/d)](https://haszno.com/hu/allasok/kulso/793383) – Frugalis GmbH &amp; Co. KG – Oberkirch · **80** · 🆕
 - [Praktikum Model Booker (m/w/d) Hindi sprachig](https://haszno.com/hu/allasok/kulso/793386) – MASRANY MEDIA – Leverkusen · **71** · 🆕
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/788158) – World Wildlife Fund – Washington, DC · **73** · 🆕
@@ -45,8 +46,7 @@
 - [(1651) Senior QA Engineer](https://haszno.com/hu/allasok/kulso/788466) – Nortal – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
 - [Qualitätssicherung (w/m/d)](https://haszno.com/hu/allasok/kulso/788193) – Frugalis GmbH &amp; Co. KG – Oberkirch · **80** · 🆕
 - [Principal Software Engineer, Platform Engineering](https://haszno.com/hu/allasok/kulso/788485) – Tango – Canada, United States · **73** · 🆕
-- [Solutions Architect, New Logo](https://haszno.com/hu/allasok/kulso/788194) – Jfrog · **70** · 🆕
-- … 37 more, marked 🆕 in the company list (all parts)
+- … 36 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -549,7 +549,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Senior Project Manager – Field Operations](https://haszno.com/hu/allasok/kulso/783771) – Lebanon · **75** · 🆕
+- [Senior Project Manager – Field Operations](https://haszno.com/hu/allasok/kulso/783771) – Lebanon · **75**
 - [Test Resources Associate](https://haszno.com/hu/allasok/kulso/777942) – Lebanon · **75**
 - [Senior Project Manager – Field Operations](https://haszno.com/hu/allasok/kulso/662043) – Syrian Arab Republic · **70**
 - [Operational Delivery Manager](https://haszno.com/hu/allasok/kulso/622378) – Lebanon · **68**
@@ -1018,12 +1018,13 @@ Haszno Score: **89**/100
 
 - [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/593222) – Remote - Bulgaria; Remote - Hungary · **89**
 
-## Citi (2)
+## Citi (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Intermediate Agentic AI Engineer (C11)](https://haszno.com/hu/allasok/kulso/790522) – Irving, TX · **76** · 🆕
-- [AI Developer/ AI Engineer](https://haszno.com/hu/allasok/kulso/675335) – Irving, TX · remote · **77**
+- [Agentic AI Engineer (AVP)](https://haszno.com/hu/allasok/kulso/796941) – Irving, TX · **78** · 🆕
+- [Intermediate Agentic AI Engineer (C11)](https://haszno.com/hu/allasok/kulso/790522) – Irving, TX · **78** · 🆕
+- [AI Developer/ AI Engineer](https://haszno.com/hu/allasok/kulso/675335) – Irving, TX · remote · **79**
 
 ## City National Bank of Florida (1)
 
@@ -1672,11 +1673,11 @@ Haszno Score: **65**/100
 
 ## Evlo AI (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/686990) – San Diego, CA · **80**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/605759) – Minneapolis, MN · **75**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **77**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **72**
 
 ## EWOR (2)
 
@@ -1721,13 +1722,13 @@ Haszno Score: **68**/100
 
 ## EY (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/749076) · **68**
 - [Attorney - Independent Contractor - U.S Business Immigration - Remote from U.S o](https://haszno.com/hu/allasok/kulso/747659) – Canada, United States · **77**
 - [Software Engineer (AI Agentic Solutions) - Finance transformation - EY Mauritius](https://haszno.com/hu/allasok/kulso/676291) – Ébène, Moka, Mauritius · **80**
 - [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/673606) – Dallas, TX · **80**
-- [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/663275) – Tampa, FL · **80**
+- [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/663275) – Tampa, FL · **75**
 
 ## Falcon Funded (1)
 
@@ -2007,12 +2008,13 @@ Haszno Score: **70**/100
 
 - [Account Manager](https://haszno.com/hu/allasok/kulso/638015) – Canada, United States · **70**
 
-## Hays (2)
+## Hays (3)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/555819) – Lisbon Metropolitan Area · **69**
-- [AI Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/522975) – Lisbon Metropolitan Area · **69**
+- [AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/796937) – Lisbon Metropolitan Area · **78**
+- [AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/555819) – Lisbon Metropolitan Area · **71**
+- [AI Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/522975) – Lisbon Metropolitan Area · **71**
 
 ## Heineken (4)
 
@@ -3300,7 +3302,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Omaha, NE · **76** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/783407) – Omaha, NE · **76**
 
 ## OSOME (1)
 

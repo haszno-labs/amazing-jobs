@@ -1167,9 +1167,9 @@ Haszno Score: **85**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **70**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **65**
 
 ## Petite Geneve Petrovic Kft. (1)
 

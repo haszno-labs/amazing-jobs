@@ -1339,10 +1339,10 @@ Haszno Score: **70**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Administratívna podpora na recepcií - Recepčná/Recepčný (nástup vo februári 2027)](https://haszno.com/hu/allasok/kulso/772307) – Bratislava · **84**
-- [Pracovník/pracovníčka back office](https://haszno.com/hu/allasok/kulso/608713) – Bratislava · **79**
+- [Pracovník/pracovníčka back office](https://haszno.com/hu/allasok/kulso/608713) – Bratislava · **84**
 - [Referent/ka zákazníckej podpory do Rožňavy](https://haszno.com/hu/allasok/kulso/581784) – Rožňava · **81**
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/557048) – Bratislava · **81**
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,435 open jobs · 1,128 companies · Haszno Score 67/100 · 🆕 111 new in 24 h
+4,435 open jobs · 1,128 companies · Haszno Score 67/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1873,10 +1873,10 @@ Haszno Score: **69**/100
 
 ## Randstad Unit Finance Bologna (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/617326) – provincia di Bologna · **67**
-- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/554522) – provincia di Frosinone · **67**
+- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/554522) – provincia di Frosinone · **62**
 
 ## Randstad Unit Finance Milano (4)
 
@@ -2233,12 +2233,11 @@ Haszno Score: **59**/100
 
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/548873) – Bari (BA) · **59**
 
-## Staff S.p.A. Filiale di Bergamo (2)
+## Staff S.p.A. Filiale di Bergamo (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Picking / magazzino](https://haszno.com/hu/allasok/kulso/577771) – Albano Sant'Alessandro (BG) · **72**
-- [Operai/e ciclo continuo](https://haszno.com/hu/allasok/kulso/552523) – Verdellino (BG) · **65**
 
 ## Staff S.p.A. Filiale di Brescia (8)
 

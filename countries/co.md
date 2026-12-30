@@ -1,16 +1,14 @@
 # Colombia – Kolumbia
 
-107 open jobs · 53 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+107 open jobs · 53 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – teleperformance.com – Colombia · **75** · 🆕
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
-- [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – HOTELES DECAMERON COLOMBIA S. A. S. – Colombia · **70** · 🆕
-- [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Indra – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -151,13 +149,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – Colombia · **70** · 🆕
+- [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – Colombia · **70**
 
 ## Indra (2)
 
 Haszno Score: **73**/100
 
-- [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Colombia · **73** · 🆕
+- [Desarrollador Frontend](https://haszno.com/hu/allasok/kulso/783785) – Colombia · **73**
 - [Desarrollador/a Backend](https://haszno.com/hu/allasok/kulso/782999) – Colombia · **73**
 
 ## Keyrus (1)

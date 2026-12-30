@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-586 open jobs · 368 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+588 open jobs · 368 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Randstad Hungary – Budapest · **82** · 🆕
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Randstad Hungary – Alsónémedi · **80** · 🆕
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Magyar Posta Zrt. – Dunakeszi · **80** · 🆕
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795735) – Magyar Posta Zrt. – Gárdony · **80** · 🆕
 - [Vice President, Capital &amp; Stress Testing Lead](https://haszno.com/hu/allasok/kulso/795734) – Morgan Stanley – Budapest · **78** · 🆕
@@ -29,8 +31,6 @@
 - [Ügyfél koordinátor](https://haszno.com/hu/allasok/kulso/792475) – Worknow Kft. – Budapest · **86** · 🆕
 - [(Dutch Speaking) Order Management Executive in Budapest(3 days/week onsite+ onsite)](https://haszno.com/hu/allasok/kulso/792468) – SRM Digital Limited – Budapest · remote · **83** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
-- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – MVM – Budapest · **82** · 🆕
-- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – foodora – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -48,7 +48,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Manager, Billings](https://haszno.com/hu/allasok/kulso/708146) – Budapest · remote · **79**
+- [Manager, Billings](https://haszno.com/hu/allasok/kulso/708146) – Budapest · remote · **74**
 - [Director, Planning &amp; Forecasting](https://haszno.com/hu/allasok/kulso/682439) – Budapest · remote · **83**
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **76**
 - [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – Budapest · remote · **81**
@@ -402,10 +402,10 @@ Haszno Score: **77**/100
 
 ## Citi (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Operational Center Analyst - Citi Security &amp; Investigative Services](https://haszno.com/hu/allasok/kulso/659357) – Budapest · **73**
-- [Operations Support Analyst](https://haszno.com/hu/allasok/kulso/659288) – Budapest · **75**
+- [Operational Center Analyst - Citi Security &amp; Investigative Services](https://haszno.com/hu/allasok/kulso/659357) – Budapest · **75**
+- [Operations Support Analyst](https://haszno.com/hu/allasok/kulso/659288) – Budapest · **77**
 
 ## Civil Zrt. (1)
 
@@ -752,7 +752,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **78** · 🆕
+- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **78**
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **73**
 
 ## Ford Magyarország (1)
@@ -1487,7 +1487,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **79**/100
 
-- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82** · 🆕
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82**
 - [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
 - [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
 
@@ -1812,10 +1812,12 @@ Haszno Score: **69**/100
 
 - [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **69**
 
-## Randstad Hungary (1)
+## Randstad Hungary (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Budapest · **82** · 🆕
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Alsónémedi · **80** · 🆕
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Budapest · **80**
 
 ## Rebootmonkey (1)

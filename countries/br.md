@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-314 open jobs · 192 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
+314 open jobs · 192 companies · Haszno Score 71/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/793575) – Nagro Crédito Agro – Brazil · **70** · 🆕
 - [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – CI&amp;T – Brazil · **77** · 🆕
@@ -36,7 +36,6 @@
 - [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Qualifica – Brazil · **70** · 🆕
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Quality Digital – Brazil · **63** · 🆕
 - [Senior Cybersecurity Engineer (São Paulo JK, SP, BR, 04543-011)](https://haszno.com/hu/allasok/kulso/783769) – EY – Brazil · **77** · 🆕
-- [Assistente de Monitoração - Noturno](https://haszno.com/hu/allasok/kulso/783784) – Deal Group – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -410,7 +409,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Assistente de Monitoração - Noturno](https://haszno.com/hu/allasok/kulso/783784) – Brazil · **70** · 🆕
+- [Assistente de Monitoração - Noturno](https://haszno.com/hu/allasok/kulso/783784) – Brazil · **70**
 
 ## DealerSpace (3)
 

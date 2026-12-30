@@ -6,15 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## EHOSS s. r. o. (4)
-
-Haszno Score: **69**/100
-
-- [Менеджер із закупівель / Nákupca pre výrobu (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/593885) – Gogoľova 18, Petržalka · **65**
-- [Програміст 1С\:Підприємство (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587909) – Gogoľova 18, Petržalka · **71**
-- [Комірник виробничого складу / Skladník vo výrobe (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587890) – Gogoľova 18, Petržalka · **69**
-- [Інженер-конструктор промислового обладнання SolidWorks / Konštruktér strojov a zariadení / Mechanical Design Engineer (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587884) – Gogoľova 18, Petržalka · **69**
-
 ## Eissmann Automotive Slovensko s. r. o. (6)
 
 Haszno Score: **71**/100
@@ -615,7 +606,7 @@ Haszno Score: **79**/100
 - [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **79**
 - [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **79**
 
-## ESET, spol. s r.o. (46)
+## ESET, spol. s r.o. (45)
 
 Haszno Score: **62**/100
 
@@ -659,7 +650,6 @@ Haszno Score: **62**/100
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **61**
 - [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **61**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **61**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **68**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **64**
 - [UI/UX Product Designer – Design System (m/f/n)](https://haszno.com/hu/allasok/kulso/546555) – Bratislava · **64**
@@ -3545,12 +3535,6 @@ Haszno Score: **73**/100
 - [Field Engineer – Projektový inžinier/Projektová inžinierka pre technické riešenia](https://haszno.com/hu/allasok/kulso/585143) – Bratislavský kraj · **73**
 - [Outperformer - Global Management Program for Graduates - Business Track](https://haszno.com/hu/allasok/kulso/585141) – Bratislava region · **73**
 - [Technical Engineer](https://haszno.com/hu/allasok/kulso/585140) – Bratislava · **75**
-
-## Hirelight EB Consulting (1)
-
-Haszno Score: **59**/100
-
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **59**
 
 ## Hitachi Energy (1)
 
@@ -7355,12 +7339,6 @@ Haszno Score: **80**/100
 - [Experienced Data Platform Engineer (SQL, AWS, Python)](https://haszno.com/hu/allasok/kulso/574827) – Remote work · **81**
 - [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **74**
 - [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **72**
-
-## localhost.company (1)
-
-Haszno Score: **65**/100
-
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **65**
 
 ## LOFT HOTEL, s.r.o. (3)
 

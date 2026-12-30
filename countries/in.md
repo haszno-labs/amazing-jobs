@@ -1,11 +1,13 @@
 # India
 
-344 open jobs · 227 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+345 open jobs · 229 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [FBS AI Engineer, Assoc](https://haszno.com/hu/allasok/kulso/796945) – Capgemini – Hyderabad, Telangana, India · remote · **80** · 🆕
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/796942) – Meril – Vapi, Gujarat, India · **73** · 🆕
 - [Agentic AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/796268) – Foundrings LLP – Kanpur, Uttar Pradesh, India · remote · **76** · 🆕
 - [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Codknox – Mohali district, India · **71** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792457) – IOT Solutions World – Gurgaon, Haryana, India · **71** · 🆕
@@ -61,10 +63,10 @@ Haszno Score: **71**/100
 
 ## Accenture in India (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/777050) – Pune Division, Maharashtra, India · **78**
-- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **78**
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **73**
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **71**
 
 ## Acclaro (1)
@@ -121,10 +123,10 @@ Haszno Score: **70**/100
 
 ## Archer (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **71**
-- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **71**
+- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **66**
 
 ## Arista Networks (2)
 
@@ -210,6 +212,12 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752260) – India · **81**
+
+## Capgemini (1)
+
+Haszno Score: **80**/100
+
+- [FBS AI Engineer, Assoc](https://haszno.com/hu/allasok/kulso/796945) – Hyderabad, Telangana, India · remote · **80** · 🆕
 
 ## Capgemini Technology Services (1)
 
@@ -304,9 +312,9 @@ Haszno Score: **66**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **61**
+- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **56**
 
 ## Connect Career (1)
 
@@ -406,9 +414,9 @@ Haszno Score: **71**/100
 
 ## Ecolab (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **78**
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **73**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **71**
@@ -465,11 +473,10 @@ Haszno Score: **74**/100
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **76**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **69**
 
-## EY (2)
+## EY (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **68**
 - [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **73**
 
 ## Firework (1)
@@ -493,9 +500,9 @@ Haszno Score: **70**/100
 
 ## Flexiple (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **70**
+- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **65**
 
 ## Flix (1)
 
@@ -844,6 +851,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/783059) – India · **70**
+
+## Meril (1)
+
+Haszno Score: **73**/100
+
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/796942) – Vapi, Gujarat, India · **73** · 🆕
 
 ## MetLife (1)
 

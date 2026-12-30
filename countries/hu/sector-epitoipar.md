@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-288 open jobs · 202 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+288 open jobs · 202 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Épületkarbantartó technikus](https://haszno.com/hu/allasok/kulso/794325) – Facility Concept Kft. – Budapest · **78** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/794388) – Ipartechnologia Kft. – Tiszaújváros · **78** · 🆕
@@ -18,7 +18,6 @@
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Aqua General Kft. – Hungary · **70** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Tam Bau Kft. – Hungary · **70** · 🆕
-- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 
 ## AFRY (1)
 
@@ -137,7 +136,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78** · 🆕
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 

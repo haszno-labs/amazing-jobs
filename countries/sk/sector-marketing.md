@@ -1,11 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-890 open jobs · 517 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+891 open jobs · 517 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei, s.r.o. – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
 - [Leštička/leštič a čistička/čistič šperkov v Prešove, nástupný plat v čistom 830+150 € prémie](https://haszno.com/hu/allasok/kulso/791228) – Záložňa Breva – Prešov · **76** · 🆕
 - [Data Analyst \| Objavujte príbehy ukryté v dátach JOJ GROUP](https://haszno.com/hu/allasok/kulso/791225) – Slovenská produkčná, a.s. – Brečtanová, Bratislava · **84** · 🆕
 - [Skladník/čka - práca s VZV](https://haszno.com/hu/allasok/kulso/791220) – LABAŠ s.r.o. – Košice · **86** · 🆕
@@ -2239,10 +2240,11 @@ Haszno Score: **68**/100
 
 - [Marketing Analyst](https://haszno.com/hu/allasok/kulso/565674) – Bratislava · **68**
 
-## Panta Rhei, s.r.o. (2)
+## Panta Rhei, s.r.o. (3)
 
 Haszno Score: **83**/100
 
+- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
 - [Kníhkupec - predavač (m/ž) pre OC Max Trenčín - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/585247) – OC MAX \| Trenčín, Gen. M. R. Štefánika, Trenčín · **81**
 - [Kníhkupec - predavač (m/ž) pre OC Aupark Bratislava - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/546932) – Aupark, Einsteinova, Petržalka · **84**
 

@@ -1,10 +1,28 @@
 # Sweden – Svédország
 
-15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
+15,465 open jobs · 3,135 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md) · [5](se-5.md)
+
+## Konsensus Personlig Assistans AB (1)
+
+Haszno Score: **77**/100
+
+- [Professionell personlig assistent sökes](https://haszno.com/hu/allasok/kulso/791284) – Göteborg · **77** · 🆕
+
+## Konstfack (1)
+
+Haszno Score: **64**/100
+
+- [Samordnare för rektor](https://haszno.com/hu/allasok/kulso/583900) – Stockholm · **64**
+
+## Konstruktionssvets L.K. Aktiebolag (1)
+
+Haszno Score: **64**/100
+
+- [Svetsare/Montör](https://haszno.com/hu/allasok/kulso/608140) – Stenungsund · **64**
 
 ## Konsultia AB (24)
 
@@ -417,7 +435,7 @@ Haszno Score: **80**/100
 
 - [Logistikmedarbetare sökes till Kronans Apoteks E-handel](https://haszno.com/hu/allasok/kulso/792772) – Enköping · **84** · 🆕
 - [Farmaceut till Kronans Apotek i Alingsås](https://haszno.com/hu/allasok/kulso/785928) – Alingsås · **84** · 🆕
-- [Farmaceut till Kronans Apotek i Västra Frölunda nr1 AB (Vipan, Franchise)](https://haszno.com/hu/allasok/kulso/783378) – Göteborg · **84** · 🆕
+- [Farmaceut till Kronans Apotek i Västra Frölunda nr1 AB (Vipan, Franchise)](https://haszno.com/hu/allasok/kulso/783378) – Göteborg · **84**
 - [Farmaceut till Kronans Apotek i Falkenberg - Vi hjälper dig med ditt CSN!](https://haszno.com/hu/allasok/kulso/772211) – Falkenberg · **84**
 - [Farmaceut till Kronans Apotek i Åtvidaberg - Vi hjälper dig med ditt](https://haszno.com/hu/allasok/kulso/755690) – Åtvidaberg · **84**
 - [Farmaceut till Kronans Apotek nyetablering Söderhallarna](https://haszno.com/hu/allasok/kulso/639012) – Stockholm · **82**
@@ -452,6 +470,12 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [HR Manager / Personalansvarig till Flyttella Sweden AB](https://haszno.com/hu/allasok/kulso/619877) – Huddinge · **72**
+
+## Kruse, Fatiha Vinding (1)
+
+Haszno Score: **62**/100
+
+- [Medicin fotvård, nagler og frisør](https://haszno.com/hu/allasok/kulso/796377) – Höganäs · **62** · 🆕
 
 ## Kry Primärvård AB (8)
 
@@ -2756,7 +2780,7 @@ Haszno Score: **80**/100
 
 - [5 st Sommarjobbare till Cafe och Restaurang](https://haszno.com/hu/allasok/kulso/701354) – Linköping · **79**
 - [Sommarjobb i köket - vi söker en sommarkock!](https://haszno.com/hu/allasok/kulso/701353) – Linköping · **79**
-- [Senior AI Admin inom Linux och AI-infrastruktur](https://haszno.com/hu/allasok/kulso/645391) – Stockholm · **84**
+- [Senior AI Admin inom Linux och AI-infrastruktur](https://haszno.com/hu/allasok/kulso/645391) – Stockholm · **82**
 - [Senior MLOps Architect inom AI och plattformsutveckling](https://haszno.com/hu/allasok/kulso/645389) – Stockholm · **84**
 - [Senior AI Business Analyst inom AI och verksamhetsutveckling](https://haszno.com/hu/allasok/kulso/645384) – Stockholm · **84**
 - [Senior Enterprise / Application Architect inom AI och IT-arkitektur](https://haszno.com/hu/allasok/kulso/645383) – Stockholm · **84**
@@ -2924,7 +2948,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **65**/100
 
-- [Lastbilschaufförer sökes för extraarbete inom vinterväghållning](https://haszno.com/hu/allasok/kulso/783369) – Åmål · **65** · 🆕
+- [Lastbilschaufförer sökes för extraarbete inom vinterväghållning](https://haszno.com/hu/allasok/kulso/783369) – Åmål · **65**
 
 ## Melleruds kommun (4)
 
@@ -3645,9 +3669,9 @@ Haszno Score: **67**/100
 
 ## MyNewsdesk AB (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **81**
+- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **79**
 
 ## MYRA Restaurang AB (1)
 
@@ -5351,10 +5375,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – Vaggeryd · **84** · 🆕
-- [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – Värnamo · **84** · 🆕
-- [Vi söker maskinoperatör till vår kund!](https://haszno.com/hu/allasok/kulso/783376) – Vaggeryd · **84** · 🆕
-- [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – Värnamo · **84** · 🆕
+- [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – Vaggeryd · **84**
+- [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – Värnamo · **84**
+- [Vi söker maskinoperatör till vår kund!](https://haszno.com/hu/allasok/kulso/783376) – Vaggeryd · **84**
+- [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – Värnamo · **84**
 - [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – Vaggeryd · **84**
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **77**
 - [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **77**

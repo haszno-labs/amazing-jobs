@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## Nhsz Tatabanya Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **70**
-
 ## NielsenIQ (3)
 
 Haszno Score: **87**/100
@@ -335,11 +329,10 @@ Haszno Score: **76**/100
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **68**
 - [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/515966) – Hajdúszoboszló · **81**
 
-## Opus Cégcsoport (2)
+## Opus Cégcsoport (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **70**
 - [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Szerencs · **75**
 
 ## Opus Titasz Zrt. (6)
@@ -706,9 +699,9 @@ Haszno Score: **73**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **70**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **65**
 
 ## Pest Megyei Kormányhivatal (2)
 
@@ -884,10 +877,10 @@ Haszno Score: **82**/100
 
 ## Postaflotta Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **73**
-- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **73**
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **69**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **69**
 
 ## Power Cool Kft. (1)
 
@@ -1218,7 +1211,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Budapest · **77** · 🆕
+- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Budapest · **77**
 
 ## Quantum Machines (3)
 
@@ -1339,10 +1332,12 @@ Haszno Score: **67**/100
 
 - [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **67**
 
-## Randstad Hungary (8)
+## Randstad Hungary (10)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Budapest · **82** · 🆕
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Alsónémedi · **80** · 🆕
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82**
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Budapest · **80**
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **77**
@@ -1389,11 +1384,12 @@ Haszno Score: **78**/100
 
 - [Delivery Manager (Datacenter Field Services) - Hungary](https://haszno.com/hu/allasok/kulso/678829) – Hungary · remote · **78**
 
-## Reckitt (1)
+## Reckitt (2)
 
-Haszno Score: **64**/100
+Haszno Score: **72**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **64**
+- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76** · 🆕
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **67**
 
 ## Recruit Kft. (1)
 
@@ -2858,10 +2854,11 @@ Haszno Score: **77**/100
 
 - [Vodič ADR](https://haszno.com/hu/allasok/kulso/574583) – Maďarsko · **77**
 
-## TAKKT Group (3)
+## TAKKT Group (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82** · 🆕
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **80** · 🆕
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **64** · 🆕
 - [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
@@ -4019,10 +4016,10 @@ Haszno Score: **68**/100
 
 ## Viatris (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **76**
-- [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **85**
+- [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **80**
 - [Statutory Accounting and Controlling Manager](https://haszno.com/hu/allasok/kulso/706650) – Budapest · **74**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **76**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **76**

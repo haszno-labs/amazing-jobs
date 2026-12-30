@@ -1,18 +1,12 @@
 # Lozorno · Slovakia – Szlovákia
 
-31 open jobs · 18 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+30 open jobs · 17 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Procesný inžinier](https://haszno.com/hu/allasok/kulso/791227) – OPmobility C-Power Slovakia s.r.o. – Lozorno · **79** · 🆕
-
-## Confidential Company (1)
-
-Haszno Score: **51**/100
-
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
 
 ## DACHSER Slovakia a. s. (2)
 

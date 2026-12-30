@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-147 open jobs · 106 companies · Haszno Score 75/100
+146 open jobs · 105 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,12 +176,6 @@ Haszno Score: **61**/100
 Haszno Score: **59**/100
 
 - [Vodič/vodička kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/576855) – Slovakia · **59**
-
-## DSV - Global Transport and Logistics (1)
-
-Haszno Score: **61**/100
-
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **61**
 
 ## DSV Road s. r. o. (3)
 

@@ -1,11 +1,15 @@
 # Poland – Lengyelország
 
-719 open jobs · 104 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+722 open jobs · 104 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Lux Med – Polonia · **74** · 🆕
+- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Lux Med – Polonia · **78** · 🆕
+- [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Lux Med – Polonia · **78** · 🆕
+- [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Lux Med – Polonia · **76** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Lingaro – Poland · **77** · 🆕
 - [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Creatio – Poland · **70** · 🆕
 - [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – IQVIA – Poland · **77** · 🆕
@@ -478,12 +482,11 @@ Haszno Score: **72**/100
 - [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75** · 🆕
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **68**
 
-## Lenovo (2)
+## Lenovo (1)
 
 Haszno Score: **80**/100
 
 - [Senior AI Platform Engineer (Generative &amp; Agentic AI)](https://haszno.com/hu/allasok/kulso/796264) – Warsaw, Mazowieckie, Poland · remote · **80**
-- [Senior AI Platform Engineer (Generative &amp; Agentic AI)](https://haszno.com/hu/allasok/kulso/789097) – Warsaw, Mazowieckie, Poland · remote · **80**
 
 ## Lingaro (8)
 
@@ -510,19 +513,19 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **76**
-- [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – Polonia · **76**
-- [PO Lidera – Liderki Zmiany / Sinsay / Gemini Park /…](https://haszno.com/hu/allasok/kulso/645422) – Polonia · **76**
-- [Lider – Liderka Zmiany / Sinsay / Karuzela Świebodzin /…](https://haszno.com/hu/allasok/kulso/645421) – Polonia · **76**
-- [Lider – Liderka Zmiany 1 etat / 0,75 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645420) – Polonia · **76**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Reserved / Brama…](https://haszno.com/hu/allasok/kulso/645419) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Comfy Park…](https://haszno.com/hu/allasok/kulso/645418) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645417) – Polonia · **76**
-- [PO Lidera – Liderki Zmiany / Cropp / Focus Mall / Piotrków…](https://haszno.com/hu/allasok/kulso/645416) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – Polonia · **76**
-- [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – Polonia · **76**
-- [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – Polonia · **76**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74**
+- [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – Polonia · **74**
+- [PO Lidera – Liderki Zmiany / Sinsay / Gemini Park /…](https://haszno.com/hu/allasok/kulso/645422) – Polonia · **74**
+- [Lider – Liderka Zmiany / Sinsay / Karuzela Świebodzin /…](https://haszno.com/hu/allasok/kulso/645421) – Polonia · **74**
+- [Lider – Liderka Zmiany 1 etat / 0,75 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645420) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / Reserved / Brama…](https://haszno.com/hu/allasok/kulso/645419) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Comfy Park…](https://haszno.com/hu/allasok/kulso/645418) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645417) – Polonia · **74**
+- [PO Lidera – Liderki Zmiany / Cropp / Focus Mall / Piotrków…](https://haszno.com/hu/allasok/kulso/645416) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – Polonia · **74**
+- [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – Polonia · **74**
+- [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – Polonia · **74**
 - [Affiliate Specialist](https://haszno.com/hu/allasok/kulso/621981) – Polonia · **71**
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/621980) – Polonia · **71**
 - [Database Administrator / Database Automation and IaC/Kraków](https://haszno.com/hu/allasok/kulso/621979) – Polonia · **71**
@@ -620,10 +623,14 @@ Haszno Score: **71**/100
 - [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **74**
 
-## Lux Med (121)
+## Lux Med (125)
 
 Haszno Score: **72**/100
 
+- [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Polonia · **76** · 🆕
+- [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Polonia · **78** · 🆕
+- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Polonia · **78** · 🆕
+- [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Polonia · **74** · 🆕
 - [Dyrektor / Dyrektorka Niepublicznej Poradni…](https://haszno.com/hu/allasok/kulso/784962) – Polonia · **74** · 🆕
 - [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Polonia · **78**
 - [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Polonia · **76**

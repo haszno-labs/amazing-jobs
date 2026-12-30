@@ -1,14 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,822 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+4,823 open jobs · 2,216 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (51)
 
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
+- [Obchodný manažér (m/ž)](https://haszno.com/hu/allasok/kulso/796368) – TOMARK, s.r.o. – Strojnícka 5, Šarišské Lúky, Ľubotice · **86** · 🆕
+- [Upratovač/ka panelákových vchodov v Žiline](https://haszno.com/hu/allasok/kulso/796367) – Ofelka &amp; Pepko cleaning – Žilina · **69** · 🆕
 - [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – BILLA s.r.o. – Kežmarok · **84** · 🆕
 - [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – BILLA s.r.o. – Martin · **84** · 🆕
 - [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – INDEX NOSLUŠ s.r.o. – Most pri Bratislave · **80** · 🆕
@@ -46,9 +48,7 @@
 - [Pracovníčka/pracovník na farme – zber a balenie vajec (dlhý/krátky týždeň)](https://haszno.com/hu/allasok/kulso/787262) – Hydinárska farma Topoľnica – Topoľnica · **69** · 🆕
 - [Zmenový kuchár/ hlavný kuchár/ Kuchár/ Pomocný kuchár/Brigádnik do kuchyne](https://haszno.com/hu/allasok/kulso/787261) – DARA group, s. r. o. – Námestie mieru 1, Liptovský Mikuláš · **76** · 🆕
 - [Manikérka](https://haszno.com/hu/allasok/kulso/787257) – DoMiSTAR s. r. o. – Trnava · **71** · 🆕
-- [Pracovník údržby - elektrikár / pracovníčka údržby - elektrikárka](https://haszno.com/hu/allasok/kulso/787256) – Zbor väzenskej a justičnej stráže – Hrnčiarovce nad Parnou · **66** · 🆕
-- [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/787254) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 11 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -183,10 +183,10 @@ Haszno Score: **76**/100
 
 ## ABAR SK s. r. o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
 - [Predavačka ABAR Tešedíkovo len z obce alebo blízkeho okolia](https://haszno.com/hu/allasok/kulso/560027) – Tešedíkovo · **60**
-- [Predavačka ABAR Velké Zálužie](https://haszno.com/hu/allasok/kulso/560026) – Veľké Zálužie · **60**
+- [Predavačka ABAR Velké Zálužie](https://haszno.com/hu/allasok/kulso/560026) – Veľké Zálužie · **65**
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -3295,12 +3295,12 @@ Haszno Score: **72**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (5)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Predavač/ka Bratislava Nivy](https://haszno.com/hu/allasok/kulso/576753) – Bratislava · **69**
 - [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **60**
 - [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **64**
-- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **64**
+- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **59**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **69**
 
 ## Dejt s. r. o. (2)
@@ -5775,12 +5775,6 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Obchodný poradca/Obchodná poradkyňa](https://haszno.com/hu/allasok/kulso/609007) – Slovakia · **68**
-
-## Hirelight EB Consulting (1)
-
-Haszno Score: **59**/100
-
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **59**
 
 ## HKS Forge, s.r.o. (6)
 
@@ -8356,3 +8350,10 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **68**
+
+## MAHLE Thermal and Fluid Systems Senica s. r. o. (2)
+
+Haszno Score: **76**/100
+
+- [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
+- [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**

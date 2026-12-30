@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-376 open jobs · 194 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+375 open jobs · 193 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,12 +52,6 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [Skladník/čka - vodič/ka](https://haszno.com/hu/allasok/kulso/584256) – Nitra · **75**
-
-## Arch Telecom (1)
-
-Haszno Score: **61**/100
-
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **61**
 
 ## Architektonická kancelária Csanda-Piterka, s.r.o. (1)
 

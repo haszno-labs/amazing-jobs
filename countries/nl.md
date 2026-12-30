@@ -1,14 +1,16 @@
 # Netherlands – Hollandia
 
-173 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+175 open jobs · 67 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Kong Inc. – Netherlands · remote · **86** · 🆕
 - [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – ING Group – Netherlands · **72** · 🆕
 - [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Beyond – Netherlands · **70** · 🆕
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796369) – Medikus UBT Německo – Holandsko · **74** · 🆕
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796364) – Medikus UBT Německo – Holandsko · **74** · 🆕
 - [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – IMI – Netherlands · **78** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
@@ -312,6 +314,13 @@ Haszno Score: **68**/100
 
 - [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **68**
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **68**
+
+## Medikus UBT Německo (2)
+
+Haszno Score: **74**/100
+
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796369) – Holandsko · **74** · 🆕
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796364) – Holandsko · **74** · 🆕
 
 ## Mindler AB (1)
 

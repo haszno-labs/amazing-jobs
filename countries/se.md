@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
+15,465 open jobs · 3,135 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,21 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,051)
 
+- [Production Manager](https://haszno.com/hu/allasok/kulso/796381) – Visual Art Sweden AB – Stockholm · **79** · 🆕
+- [Vi söker nya kollegor inom ställningsmontage i Uddevalla](https://haszno.com/hu/allasok/kulso/796380) – Enter Ställningar AB – Uddevalla · **77** · 🆕
+- [Plattsättare till Hedlunds Golv i Västerås](https://haszno.com/hu/allasok/kulso/796379) – Hedlunds Golv i Västerås Aktiebolag – Västerås · **69** · 🆕
+- [Receptionist/alltiallo](https://haszno.com/hu/allasok/kulso/796378) – Stora Hotellet Markaryd AB – Markaryd · **78** · 🆕
+- [Medicin fotvård, nagler og frisør](https://haszno.com/hu/allasok/kulso/796377) – Kruse, Fatiha Vinding – Höganäs · **62** · 🆕
+- [Mandarin -speaking babysitter in Göteborg](https://haszno.com/hu/allasok/kulso/796373) – Solidum Sverige AB – Göteborg · **82** · 🆕
+- [Tysktalande barnvakt i Nacka 2 dagar/vecka](https://haszno.com/hu/allasok/kulso/796372) – Solidum Sverige AB – Nacka · **82** · 🆕
+- [Spanish-speaking babysitters / Spansktalande barnvakt in Märsta / Part-time](https://haszno.com/hu/allasok/kulso/796371) – Solidum Sverige AB – Sigtuna · **82** · 🆕
+- [Circle k Söderväg sommaren 2027](https://haszno.com/hu/allasok/kulso/796382) – Villunde Söder AB – Gotland · **77** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796374) – ProActive Q Res. Nordic AB – Örebro · **82** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796375) – ProActive Q Res. Nordic AB – Stockholm · **82** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796376) – ProActive Q Res. Nordic AB – Gävle · **82** · 🆕
+- [Elektronikmontör med lödcertifikat och IPC klass 3](https://haszno.com/hu/allasok/kulso/796383) – Ecolytic AB – Göteborg · **80** · 🆕
+- [Optikerassistent/säljare Specsavers Västerås - 80%](https://haszno.com/hu/allasok/kulso/796384) – Erikslunds Optik AB – Västerås · **77** · 🆕
+- [Lunchservis sökes till restaurang Dolores](https://haszno.com/hu/allasok/kulso/796385) – Stora Nära Vänner AB – Stockholm · **76** · 🆕
 - [Mekaniker, trädgårdsmaskiner](https://haszno.com/hu/allasok/kulso/794625) – Bil &amp; Maskinhuset Rättvik AB – Rättvik · **75** · 🆕
 - [Infrastructure &amp; Utility Manager - Chef för fastighet och teknisk drift](https://haszno.com/hu/allasok/kulso/794624) – Fresenius Kabi AB – Uppsala · **84** · 🆕
 - [Bygglovshandläggare med samordningsansvar](https://haszno.com/hu/allasok/kulso/794623) – Herrljunga kommun – Herrljunga · **69** · 🆕
@@ -15,7 +30,7 @@
 - [Legitimerad sjuksköterska till nystartad estetisk klinik i Göteborg](https://haszno.com/hu/allasok/kulso/794621) – Energy Staffing &amp; Advisement Sweden AB – Göteborg · **84** · 🆕
 - [Köksansvarig till Khói Restaurant i Borås](https://haszno.com/hu/allasok/kulso/794620) – Restaurang Torggatan 31 AB – Borås · **77** · 🆕
 - [Butikssäljare - timvikariat - Strömstad](https://haszno.com/hu/allasok/kulso/794615) – Lidl Sverige Kommanditbolag – Strömstad · **76** · 🆕
-- [Ekonom med erfarenhet från myndighetsorganisation](https://haszno.com/hu/allasok/kulso/794614) – Ecolytic AB – Göteborg · **77** · 🆕
+- [Ekonom med erfarenhet från myndighetsorganisation](https://haszno.com/hu/allasok/kulso/794614) – Ecolytic AB – Göteborg · **80** · 🆕
 - [Prognos- och efterfrågeplanerare inom industri (Jonsered)](https://haszno.com/hu/allasok/kulso/794626) – Soros Consulting AB – Partille · **84** · 🆕
 - [Socialsekreterare till Enheten för relationssvåld](https://haszno.com/hu/allasok/kulso/794627) – Jönköpings kommun – Jönköping · **76** · 🆕
 - [Projektcontroller för större kontrakt inom flygtjänster (Linköping)](https://haszno.com/hu/allasok/kulso/794628) – Soros Consulting AB – Linköping · **84** · 🆕
@@ -33,21 +48,6 @@
 - [Tränare för Lilla Fotbollsklubben 2-6 år på Kungsholmen](https://haszno.com/hu/allasok/kulso/794639) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
 - [Tränare på Lilla Fotbollsklubben 2-6 år i Nacka](https://haszno.com/hu/allasok/kulso/794640) – Perfect Group in Sweden AB – Nacka · **82** · 🆕
 - [Tandhygienist sökes till kombinerad roll i centrala Göteborg](https://haszno.com/hu/allasok/kulso/794641) – Odonti AB – Göteborg · **84** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Örgryte](https://haszno.com/hu/allasok/kulso/794642) – Perfect Group in Sweden AB – Göteborg · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Mölndal](https://haszno.com/hu/allasok/kulso/794643) – Perfect Group in Sweden AB – Mölndal · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Majorna](https://haszno.com/hu/allasok/kulso/794644) – Perfect Group in Sweden AB – Göteborg · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Kungsbacka](https://haszno.com/hu/allasok/kulso/794645) – Perfect Group in Sweden AB – Kungsbacka · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Lund](https://haszno.com/hu/allasok/kulso/794646) – Perfect Group in Sweden AB – Lund · **82** · 🆕
-- [Junior Account Manager (English and Spanish speaking) to Linköping](https://haszno.com/hu/allasok/kulso/794647) – Avenda Solutions AB – Linköping · **77** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Hyllie](https://haszno.com/hu/allasok/kulso/794648) – Perfect Group in Sweden AB – Malmö · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år på Östermalm](https://haszno.com/hu/allasok/kulso/794649) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Täby](https://haszno.com/hu/allasok/kulso/794650) – Perfect Group in Sweden AB – Täby · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Sollentuna](https://haszno.com/hu/allasok/kulso/794651) – Perfect Group in Sweden AB – Sollentuna · **82** · 🆕
-- [CALZEDONIA söker butikssäljare till Mall of Scandinavia!](https://haszno.com/hu/allasok/kulso/794652) – CALZEDONIA SVERIGE AB – Solna · **84** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Solna](https://haszno.com/hu/allasok/kulso/794653) – Perfect Group in Sweden AB – Solna · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Johanneshov](https://haszno.com/hu/allasok/kulso/794654) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Hägersten](https://haszno.com/hu/allasok/kulso/794655) – Perfect Group in Sweden AB – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/794656) – Perfect Group in Sweden AB – Nacka · **82** · 🆕
 - … 1,011 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
@@ -886,7 +886,7 @@ Haszno Score: **56**/100
 
 Haszno Score: **77**/100
 
-- [Auktoriserad hudterapeut med det lilla extra \| 80-100 %](https://haszno.com/hu/allasok/kulso/783374) – Göteborg · **77** · 🆕
+- [Auktoriserad hudterapeut med det lilla extra \| 80-100 %](https://haszno.com/hu/allasok/kulso/783374) – Göteborg · **77**
 
 ## Advokatbyrån Kaiding AB (1)
 
@@ -1697,12 +1697,12 @@ Haszno Score: **82**/100
 - [Almia söker socionom till Bräcke kommun](https://haszno.com/hu/allasok/kulso/789440) – Bräcke · **86** · 🆕
 - [Almia söker onkologisjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/789439) – Gotland · **86** · 🆕
 - [Almia söker biståndshandläggare till Gävle kommun](https://haszno.com/hu/allasok/kulso/789438) – Gävle · **86** · 🆕
-- [Almia söker sjuksköterska till Skövde](https://haszno.com/hu/allasok/kulso/783384) – Skövde · **86** · 🆕
-- [Almia söker psykiatrisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783383) – Luleå · **86** · 🆕
-- [Almia söker kirurgisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783382) – Luleå · **86** · 🆕
-- [Almia söker barnmorska till Luleå](https://haszno.com/hu/allasok/kulso/783381) – Luleå · **86** · 🆕
-- [Almia söker barnsjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783380) – Luleå · **86** · 🆕
-- [Almia söker operationssjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783379) – Luleå · **86** · 🆕
+- [Almia söker sjuksköterska till Skövde](https://haszno.com/hu/allasok/kulso/783384) – Skövde · **86**
+- [Almia söker psykiatrisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783383) – Luleå · **86**
+- [Almia söker kirurgisjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783382) – Luleå · **86**
+- [Almia söker barnmorska till Luleå](https://haszno.com/hu/allasok/kulso/783381) – Luleå · **86**
+- [Almia söker barnsjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783380) – Luleå · **86**
+- [Almia söker operationssjuksköterska till Luleå](https://haszno.com/hu/allasok/kulso/783379) – Luleå · **86**
 - [Almia söker kirurgisjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/778200) – Gotland · **86**
 - [Almia söker akutsjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/778199) – Gotland · **86**
 - [Almia söker akutsjuksköterska till Varberg](https://haszno.com/hu/allasok/kulso/778198) – Varberg · **86**
@@ -5881,7 +5881,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/783375) – Örebro · **76** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/783375) – Örebro · **76**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/761146) – Uppsala · **76**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/761134) – Malmö · **76**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/761125) – Stockholm · **76**
@@ -6282,11 +6282,12 @@ Haszno Score: **79**/100
 - [Senior Civil engineer](https://haszno.com/hu/allasok/kulso/590212) – Malmö · **75**
 - [Ex Inspector](https://haszno.com/hu/allasok/kulso/541719) – Finspång · **77**
 
-## Ecolytic AB (1)
+## Ecolytic AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Ekonom med erfarenhet från myndighetsorganisation](https://haszno.com/hu/allasok/kulso/794614) – Göteborg · **77** · 🆕
+- [Elektronikmontör med lödcertifikat och IPC klass 3](https://haszno.com/hu/allasok/kulso/796383) – Göteborg · **80** · 🆕
+- [Ekonom med erfarenhet från myndighetsorganisation](https://haszno.com/hu/allasok/kulso/794614) – Göteborg · **80** · 🆕
 
 ## Eda kommun (8)
 
@@ -6775,6 +6776,12 @@ Haszno Score: **81**/100
 - [Gävle söker sin nästa stjärna i klassrummet\: legitimerad vård- och omsorgsl](https://haszno.com/hu/allasok/kulso/640501) – Växjö · **82**
 - [Engagerad handledare till vårt kontor i Kristianstad!](https://haszno.com/hu/allasok/kulso/590235) – Kristianstad · **77**
 - [Engagerad handledare till vårt kontor i Hässleholm!](https://haszno.com/hu/allasok/kulso/590233) – Hässleholm · **82**
+
+## Enter Ställningar AB (1)
+
+Haszno Score: **77**/100
+
+- [Vi söker nya kollegor inom ställningsmontage i Uddevalla](https://haszno.com/hu/allasok/kulso/796380) – Uddevalla · **77** · 🆕
 
 ## Epiroc Rock Drills Aktiebolag (17)
 

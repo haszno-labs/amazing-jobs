@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
+15,465 open jobs · 3,135 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -677,10 +677,10 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796376) – Gävle · **82** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796375) – Stockholm · **82** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796374) – Örebro · **82** · 🆕
 - [Delta i en intervju och hjälp oss göra vardagen lättare!](https://haszno.com/hu/allasok/kulso/700327) – Sweden · **70**
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/680698) – Gävle · **82**
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656007) – Örebro · **82**
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656006) – Stockholm · **82**
 
 ## Processbemanning Svenska AB (5)
 
@@ -4881,6 +4881,14 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Söker ex soldater/värnpliktiga till heltidstjänst Malmö](https://haszno.com/hu/allasok/kulso/774450) – Malmö · **77**
+
+## Solidum Sverige AB (3)
+
+Haszno Score: **82**/100
+
+- [Mandarin -speaking babysitter in Göteborg](https://haszno.com/hu/allasok/kulso/796373) – Göteborg · **82** · 🆕
+- [Tysktalande barnvakt i Nacka 2 dagar/vecka](https://haszno.com/hu/allasok/kulso/796372) – Nacka · **82** · 🆕
+- [Spanish-speaking babysitters / Spansktalande barnvakt in Märsta / Part-time](https://haszno.com/hu/allasok/kulso/796371) – Sigtuna · **82** · 🆕
 
 ## Solle AB (1)
 

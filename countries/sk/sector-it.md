@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-546 open jobs · 251 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+544 open jobs · 250 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -526,7 +526,7 @@ Haszno Score: **67**/100
 
 - [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **67**
 
-## ESET, spol. s r.o. (23)
+## ESET, spol. s r.o. (22)
 
 Haszno Score: **61**/100
 
@@ -550,7 +550,6 @@ Haszno Score: **61**/100
 - [Senior C++ Software Developer with Python (m/f/n)](https://haszno.com/hu/allasok/kulso/566116) – Bratislava · **61**
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **61**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **61**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **68**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Java Streaming Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/546543) – Bratislava · **64**
 
@@ -1662,12 +1661,6 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – Bratislava · **71**
-
-## UNIQA CZ (1)
-
-Haszno Score: **62**/100
-
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **62**
 
 ## UNIQA Group Services (3)
 

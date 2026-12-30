@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,697 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
+4,697 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [AI Automation Engineer at AI startup (£60-65k)](https://haszno.com/hu/allasok/kulso/792456) – Jumpstart – London Area, United Kingdom · **75** · 🆕
 - [Senior Product Engineer (Data)](https://haszno.com/hu/allasok/kulso/793587) – Cera Care – United Kingdom · **70** · 🆕
@@ -45,9 +45,6 @@
 - [Join our team as a Maths &amp; Physics Tutor \| Part-Time \| Remote \| £20–£40/hr](https://haszno.com/hu/allasok/kulso/783727) – FindTutors – United Kingdom · **73** · 🆕
 - [Senior AI Consultant](https://haszno.com/hu/allasok/kulso/783736) – Advancing Analytics – United Kingdom · **70** · 🆕
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/783764) – Revalize – United Kingdom · **73** · 🆕
-- [Systems Engineering Manager, UK Government and Public Sector.](https://haszno.com/hu/allasok/kulso/783782) – Pure Storage – United Kingdom · **73** · 🆕
-- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Capital One – Cambridge, MA · **80** · 🆕
-- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/790102) – Kong Inc. – United Kingdom · remote · **88** · 🆕
 
 ## 1Password (1)
 
@@ -1626,7 +1623,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Cambridge, MA · **80** · 🆕
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/783406) – Cambridge, MA · **80**
 
 ## Capital Private Finance (1)
 
@@ -1878,9 +1875,9 @@ Haszno Score: **82**/100
 
 ## Citi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – London, England, UK · **73**
+- [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – London, England, UK · **75**
 
 ## City and County Healthcare Group Ltd (1)
 
@@ -4706,10 +4703,10 @@ Haszno Score: **77**/100
 
 ## K.A.G. Recruitment Consultancy Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Shift Engineer](https://haszno.com/hu/allasok/kulso/650998) – Burton-on-Trent · **82**
-- [General Manager](https://haszno.com/hu/allasok/kulso/650996) – Bilston · **84**
+- [General Manager](https://haszno.com/hu/allasok/kulso/650996) – Bilston · **82**
 
 ## Kainos (4)
 
@@ -4891,7 +4888,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **88**/100
 
-- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/790102) – United Kingdom · remote · **88** · 🆕
+- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/790102) – United Kingdom · remote · **88**
 
 ## Kuehne+Nagel (1)
 
@@ -5492,7 +5489,7 @@ Haszno Score: **71**/100
 Haszno Score: **84**/100
 
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/651001) – Bellshill · **82**
-- [Recruitment Consultant – International Finance &amp; Professional Services](https://haszno.com/hu/allasok/kulso/650997) – Glasgow · **86**
+- [Recruitment Consultant – International Finance &amp; Professional Services](https://haszno.com/hu/allasok/kulso/650997) – Glasgow · **84**
 - [Finance Business Power BI Partner \| Cumbernauld \| £60k - £70k](https://haszno.com/hu/allasok/kulso/618463) – Cumbernauld · **86**
 - [M&amp;A Deal Originator fully remote](https://haszno.com/hu/allasok/kulso/610898) – London · remote · **84**
 - [Recruitment Consultant – Finance &amp; Professional Services](https://haszno.com/hu/allasok/kulso/607752) – Edinburgh · **84**
@@ -6035,9 +6032,9 @@ Haszno Score: **71**/100
 
 ## NewDay (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – London Area, United Kingdom · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – London Area, United Kingdom · **68**
 
 ## Newforma (1)
 
@@ -6398,9 +6395,9 @@ Haszno Score: **74**/100
 
 ## PA Consulting (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **63**
 
 ## Page Group (3)
 
@@ -7091,7 +7088,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Systems Engineering Manager, UK Government and Public Sector.](https://haszno.com/hu/allasok/kulso/783782) – United Kingdom · **73** · 🆕
+- [Systems Engineering Manager, UK Government and Public Sector.](https://haszno.com/hu/allasok/kulso/783782) – United Kingdom · **73**
 
 ## Pursuit Resources Group (1)
 

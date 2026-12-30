@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-209 open jobs · 110 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -640,12 +640,11 @@ Haszno Score: **70**/100
 
 - [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/783820) – Philippines · **70**
 
-## St Trinity Property Group (2)
+## St Trinity Property Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **71**
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **66**
 
 ## Staff Outsource Solutions (1)
 

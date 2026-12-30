@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-387 open jobs · 229 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+387 open jobs · 229 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – One World Global Services – Canada · **77** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Improvado – Canada · **75** · 🆕
@@ -23,9 +23,6 @@
 - [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Agiloft – Canada · **73** · 🆕
 - [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
 - [Account Executive – SaaS &amp; eCommerce Solutions (North America)](https://haszno.com/hu/allasok/kulso/783756) – ITMD – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **73** · 🆕
-- [Sr. Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/790381) – Neo4j – Canada · remote · **78** · 🆕
-- [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Agiloft – Canada · **73** · 🆕
-- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Convera – Canada · **77** · 🆕
 
 ## 3Y Health (3)
 
@@ -53,7 +50,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Canada · **73** · 🆕
+- [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Canada · **73**
 - [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Canada · **73** · 🆕
 
 ## AI Fund (1)
@@ -356,7 +353,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Canada · **77** · 🆕
+- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Canada · **77**
 
 ## Copernicus Animation Studios (2)
 
@@ -1012,7 +1009,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Sr. Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/790381) – Canada · remote · **78** · 🆕
+- [Sr. Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/790381) – Canada · remote · **78**
 
 ## NerdWallet (2)
 

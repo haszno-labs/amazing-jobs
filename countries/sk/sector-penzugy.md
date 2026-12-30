@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-297 open jobs · 135 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+296 open jobs · 134 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -122,12 +122,6 @@ Haszno Score: **60**/100
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **61**
 - [Accountant PTP - 50% part-time contract](https://haszno.com/hu/allasok/kulso/567166) – Bratislava · **61**
 - [GL Accountant](https://haszno.com/hu/allasok/kulso/555070) – Bratislava · **61**
-
-## Confidential Company (1)
-
-Haszno Score: **51**/100
-
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
 
 ## Constellium Automotive Žilina, s.r.o. (1)
 

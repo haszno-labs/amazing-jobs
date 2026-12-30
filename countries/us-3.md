@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 495 new in 24 h
+10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 465 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,9 +39,9 @@ Haszno Score: **65**/100
 
 ## Leggett &amp; Platt (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sustainability Specialist (REMOTE, REMOTE, US)](https://haszno.com/hu/allasok/kulso/569179) – United States · **70**
+- [Sustainability Specialist (REMOTE, REMOTE, US)](https://haszno.com/hu/allasok/kulso/569179) – United States · **68**
 
 ## Legion Health (8)
 
@@ -4512,8 +4512,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Solutions Engineer - Central](https://haszno.com/hu/allasok/kulso/790386) – United States · remote · **78** · 🆕
-- [Sr. Solutions Engineer (Digital Natives Business)](https://haszno.com/hu/allasok/kulso/790376) – United States · remote · **78** · 🆕
+- [Solutions Engineer - Central](https://haszno.com/hu/allasok/kulso/790386) – United States · remote · **78**
+- [Sr. Solutions Engineer (Digital Natives Business)](https://haszno.com/hu/allasok/kulso/790376) – United States · remote · **78**
 - [Solutions Engineer](https://haszno.com/hu/allasok/kulso/742046) – United States · remote · **78**
 - [Senior Enterprise Account Executive, Financial Services](https://haszno.com/hu/allasok/kulso/642873) – United States · remote · **71**
 - [Senior Partner Architect, AWS](https://haszno.com/hu/allasok/kulso/642862) – United States · remote · **69**
@@ -5247,9 +5247,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Product Designer](https://haszno.com/hu/allasok/kulso/790393) – United States · remote · **72** · 🆕
-- [Engineer](https://haszno.com/hu/allasok/kulso/790390) – United States · remote · **70** · 🆕
-- [Director of Marketing](https://haszno.com/hu/allasok/kulso/790387) – United States · remote · **72** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/790393) – United States · remote · **72**
+- [Engineer](https://haszno.com/hu/allasok/kulso/790390) – United States · remote · **70**
+- [Director of Marketing](https://haszno.com/hu/allasok/kulso/790387) – United States · remote · **72**
 
 ## Noyes Apiaries, Inc. (1)
 
@@ -11581,8 +11581,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/790385) – United States · remote · **74** · 🆕
-- [Head of Channel Sales &amp; Alliances](https://haszno.com/hu/allasok/kulso/790380) – United States · remote · **74** · 🆕
+- [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/790385) – United States · remote · **74**
+- [Head of Channel Sales &amp; Alliances](https://haszno.com/hu/allasok/kulso/790380) – United States · remote · **74**
 - [Senior Director, Commercial Account Management](https://haszno.com/hu/allasok/kulso/790297) – United States · remote · **76** · 🆕
 - [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/790293) – United States · remote · **76** · 🆕
 

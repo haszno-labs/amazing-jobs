@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-554 open jobs · 266 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+553 open jobs · 265 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1031,12 +1031,6 @@ Haszno Score: **77**/100
 - [Front Desk &amp; Office Assistant](https://haszno.com/hu/allasok/kulso/579007) – Košice · **81**
 - [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **74**
 - [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **72**
-
-## localhost.company (1)
-
-Haszno Score: **65**/100
-
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **65**
 
 ## LONGLEGS s. r. o. (1)
 

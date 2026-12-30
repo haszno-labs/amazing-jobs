@@ -1,8 +1,12 @@
 # Ružomberok · Slovakia – Szlovákia
 
-46 open jobs · 40 companies · Haszno Score 71/100
+47 open jobs · 41 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei, s.r.o. – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -182,6 +186,12 @@ Haszno Score: **73**/100
 Haszno Score: **62**/100
 
 - [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **62**
+
+## Panta Rhei, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
 
 ## Performia s. r. o. (1)
 

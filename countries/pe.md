@@ -1,10 +1,10 @@
 # Peru
 
-88 open jobs · 22 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+88 open jobs · 22 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Mindrift – Peru · **77** · 🆕
 - [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – MDY – Peru · **75** · 🆕
@@ -15,8 +15,6 @@
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno mañan](https://haszno.com/hu/allasok/kulso/788450) – Partner Service SAC – Peru · **83** · 🆕
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno tarde](https://haszno.com/hu/allasok/kulso/788517) – Partner Service SAC – Peru · **83** · 🆕
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – MDY – Peru · **75** · 🆕
-- [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Partner Service SAC – Peru · **83** · 🆕
-- [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – TRUSTCORP SAC – Peru · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -161,7 +159,7 @@ Haszno Score: **80**/100
 
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno tarde](https://haszno.com/hu/allasok/kulso/788517) – Peru · **83** · 🆕
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno mañan](https://haszno.com/hu/allasok/kulso/788450) – Peru · **83** · 🆕
-- [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Peru · **83** · 🆕
+- [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Peru · **83**
 - [100 º/º Remoto Trabaja desde casa Home office Con o Sin Experiencia /Asesor de C](https://haszno.com/hu/allasok/kulso/771663) – Peru · **83**
 - [Trabaja desde casa Home office /Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/771613) – Peru · **83**
 - [¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones](https://haszno.com/hu/allasok/kulso/757786) – Peru · **83**
@@ -208,7 +206,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – Peru · **78** · 🆕
+- [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – Peru · **78**
 
 ## Universidad Continental (1)
 

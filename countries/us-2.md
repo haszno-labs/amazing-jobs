@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 495 new in 24 h
+10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 465 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2748,7 +2748,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Platform Engineer (Rails &amp; Database)](https://haszno.com/hu/allasok/kulso/790388) – United States · remote · **74** · 🆕
+- [Senior Platform Engineer (Rails &amp; Database)](https://haszno.com/hu/allasok/kulso/790388) – United States · remote · **74**
 - [Account Executive, SMB](https://haszno.com/hu/allasok/kulso/572978) – United States · remote · **71**
 - [Outbound Sales Development Representative](https://haszno.com/hu/allasok/kulso/572963) – United States · remote · **73**
 
@@ -4142,7 +4142,7 @@ Haszno Score: **76**/100
 
 - [Senior CM&amp;U Project Manager](https://haszno.com/hu/allasok/kulso/784225) – United States · **80** · 🆕
 - [Market Strategy &amp; Growth Leader](https://haszno.com/hu/allasok/kulso/784073) – United States · **80** · 🆕
-- [HMI/Cybersecurity Field Engineer](https://haszno.com/hu/allasok/kulso/783789) – United States · **80** · 🆕
+- [HMI/Cybersecurity Field Engineer](https://haszno.com/hu/allasok/kulso/783789) – United States · **80**
 - [Senior Manager - Engineering Capability &amp; Transformation Leader](https://haszno.com/hu/allasok/kulso/783018) – United States · **80**
 - [Workforce Planning &amp; Analytics Manager](https://haszno.com/hu/allasok/kulso/680055) – United States · **75**
 - [Field Service Sr. Manager - Defense](https://haszno.com/hu/allasok/kulso/680006) – United States · **75**
@@ -4583,7 +4583,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Manager, Philanthropy](https://haszno.com/hu/allasok/kulso/790377) – United States · remote · **76** · 🆕
+- [Manager, Philanthropy](https://haszno.com/hu/allasok/kulso/790377) – United States · remote · **76**
 
 ## Glasco &amp; Co. Landscaping, Inc. (1)
 
@@ -5496,7 +5496,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Field Validation Specialist - South BU (Home Office, US)](https://haszno.com/hu/allasok/kulso/783788) – United States · **70** · 🆕
+- [Field Validation Specialist - South BU (Home Office, US)](https://haszno.com/hu/allasok/kulso/783788) – United States · **70**
 
 ## Grimes Farms Partnership (1)
 
@@ -7755,8 +7755,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Senior Manager, CRM](https://haszno.com/hu/allasok/kulso/790383) – United States · remote · **76** · 🆕
-- [Senior Transportation Analyst](https://haszno.com/hu/allasok/kulso/790382) – United States · remote · **76** · 🆕
+- [Senior Manager, CRM](https://haszno.com/hu/allasok/kulso/790383) – United States · remote · **76**
+- [Senior Transportation Analyst](https://haszno.com/hu/allasok/kulso/790382) – United States · remote · **76**
 
 ## Hunt Forest Resources LLC (1)
 
@@ -12444,7 +12444,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Solutions Consultant (Health Plans)](https://haszno.com/hu/allasok/kulso/790379) – United States · remote · **80** · 🆕
+- [Solutions Consultant (Health Plans)](https://haszno.com/hu/allasok/kulso/790379) – United States · remote · **80**
 - [Director, Clinical Operations and Strategy](https://haszno.com/hu/allasok/kulso/591415) – United States · remote · **73**
 - [Head of Consultant Relations](https://haszno.com/hu/allasok/kulso/591407) – United States · remote · **71**
 - [Medical Director, Clinical Communications](https://haszno.com/hu/allasok/kulso/591402) – United States · remote · **73**

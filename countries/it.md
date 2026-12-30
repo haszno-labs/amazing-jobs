@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,435 open jobs · 1,128 companies · Haszno Score 67/100 · 🆕 111 new in 24 h
+4,435 open jobs · 1,128 companies · Haszno Score 67/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
 
+- [Autista patente c + cqc in Roma](https://haszno.com/hu/allasok/kulso/796370) – Ali Spa - Filiale di Roma – Roma (RM) · **72** · 🆕
 - [Support Customer Interaction Management](https://haszno.com/hu/allasok/kulso/794612) – Adecco Talent Attraction – provincia di Milano · **76** · 🆕
 - [PROGETTISTA ELETTRICO](https://haszno.com/hu/allasok/kulso/794611) – Ali Spa - Filiale di Grosseto – Follonica (GR) · **66** · 🆕
 - [ADDETTO/A AL RIMAGLIO](https://haszno.com/hu/allasok/kulso/794610) – Gi Group SpA Filiale di Rovigo – provincia di Rovigo · **59** · 🆕
@@ -47,8 +48,7 @@
 - [Addetto/a alla pesatura dei prodotti su 3 turni](https://haszno.com/hu/allasok/kulso/792797) – Adecco Talent Attraction – provincia di Vicenza · **76** · 🆕
 - [DISEGNATORE/TRICE TECNICO/A](https://haszno.com/hu/allasok/kulso/792796) – Smart Skills Center Agenzia per il Lavoro Filiale di Prato – Prato,Firenze,Pistoia · **57** · 🆕
 - [FALEGNAME](https://haszno.com/hu/allasok/kulso/791188) – Areajob Filiale di Firenze – Campi Bisenzio (FI) · **74** · 🆕
-- [FALEGNAME JUNIOR](https://haszno.com/hu/allasok/kulso/791187) – Areajob Filiale di Firenze – Calenzano (FI) · **64** · 🆕
-- … 71 more, marked 🆕 in the company list (all parts)
+- … 72 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -699,7 +699,7 @@ Haszno Score: **73**/100
 - [Montatore meccanico](https://haszno.com/hu/allasok/kulso/555761) – provincia di Treviso · **74**
 - [Financial Controller - Sostituzione maternità](https://haszno.com/hu/allasok/kulso/555760) – provincia di Bologna · **74**
 - [Addetto/a pulizie camere hotel](https://haszno.com/hu/allasok/kulso/555759) – provincia di Udine · **74**
-- [Operaio/a Macchinista Vetro - 3 Turni CC](https://haszno.com/hu/allasok/kulso/555758) – provincia di Verona · **71**
+- [Operaio/a Macchinista Vetro - 3 Turni CC](https://haszno.com/hu/allasok/kulso/555758) – provincia di Verona · **66**
 - [Contabile Junior](https://haszno.com/hu/allasok/kulso/555757) – provincia di Monza e della Brianza · **74**
 - [Proposta STD - operai trasfertisti](https://haszno.com/hu/allasok/kulso/555580) – provincia di Venezia · **76**
 - [Operatore CNC\_settore motociclistico](https://haszno.com/hu/allasok/kulso/555579) – provincia di Bologna · **74**
@@ -1464,10 +1464,11 @@ Haszno Score: **59**/100
 
 - [MAGAZZINIERE E DRIVER MEZZI ELETTRICI](https://haszno.com/hu/allasok/kulso/620007) – Rimini (RN) · **59**
 
-## Ali Spa - Filiale di Roma (2)
+## Ali Spa - Filiale di Roma (3)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
+- [Autista patente c + cqc in Roma](https://haszno.com/hu/allasok/kulso/796370) – Roma (RM) · **72** · 🆕
 - [OPERATORI/TRICI FAST FOOD\_ NUOVA APERTURA TIBURTINA](https://haszno.com/hu/allasok/kulso/614279) – Roma (RM) · **60**
 - [Nuova apertura supermercato - Roma zona Ostiense](https://haszno.com/hu/allasok/kulso/614201) – Roma (RM) · **70**
 
@@ -2139,7 +2140,7 @@ Haszno Score: **59**/100
 
 ## Direzione Lavoro (27)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [ADDETTI AL CARICO / SCARICO DEI MEZZI](https://haszno.com/hu/allasok/kulso/777010) – Verona (VR) · **66**
 - [RESPONSABILE LOGISTICA - CONTRACT TEMPORARY](https://haszno.com/hu/allasok/kulso/750348) – Salerno (SA) · **64**
@@ -2160,7 +2161,7 @@ Haszno Score: **67**/100
 - [TECNICO DI LABORATORIO](https://haszno.com/hu/allasok/kulso/555751) – Capriate San Gervasio (BG) · **64**
 - [Magazziniere - Azienda Produttiva](https://haszno.com/hu/allasok/kulso/555434) – Pomezia (RM) · **72**
 - [ADDETTO/A AL PICKING](https://haszno.com/hu/allasok/kulso/554663) – Verona (VR) · **62**
-- [MAGAZZINIERE MULETTISTA](https://haszno.com/hu/allasok/kulso/554213) – Fermo Provincia · **57**
+- [MAGAZZINIERE MULETTISTA](https://haszno.com/hu/allasok/kulso/554213) – Fermo Provincia · **52**
 - [GESTORE SMALL BUSINESS](https://haszno.com/hu/allasok/kulso/552537) – Bergamo (BG) · **62**
 - [GESTORE SMALL BUSINESS](https://haszno.com/hu/allasok/kulso/552536) – Cittadella (PD) · **62**
 - [Commerciale Food HO.RE.CA.](https://haszno.com/hu/allasok/kulso/552374) – Genova (GE) · **74**
@@ -4018,10 +4019,10 @@ Haszno Score: **66**/100
 
 ## Hays (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74**
-- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **67**
+- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **76**
+- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **69**
 
 ## Hofmann Services Bergamo (1)
 
@@ -4722,13 +4723,13 @@ Haszno Score: **57**/100
 
 ## La Soluzione spa Filiale di Verona (5)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [ADDETTO/A VENDITA – REPARTI ELETTRONICA ED ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/621674) – Padova (PD) · **64**
 - [TECNICO COMMERCIALE NOLEGGIO](https://haszno.com/hu/allasok/kulso/618354) – Brescia (BS) · **64**
 - [ADDETTO/A VENDITA – REPARTI ELETTRONICA ED ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/618280) – Vicenza (VI) · **64**
 - [ADDETTO/A VENDITA – REPARTO ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/618128) – Udine (UD) · **64**
-- [CUSTOMER SERVICE LOGISTICA](https://haszno.com/hu/allasok/kulso/557521) – Peschiera Borromeo (MI) · **59**
+- [CUSTOMER SERVICE LOGISTICA](https://haszno.com/hu/allasok/kulso/557521) – Peschiera Borromeo (MI) · **54**
 
 ## LavoroMio S.p.A. - Filiale di Bergamo (1)
 

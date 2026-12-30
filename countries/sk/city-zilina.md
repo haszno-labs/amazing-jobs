@@ -1,11 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-274 open jobs · 164 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+274 open jobs · 164 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Upratovač/ka panelákových vchodov v Žiline](https://haszno.com/hu/allasok/kulso/796367) – Ofelka &amp; Pepko cleaning – Žilina · **69** · 🆕
 - [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/792642) – AZ FLEX, s.r.o. – Žilina · **79** · 🆕
 - [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/792631) – METRO Cash &amp; Carry SR s. r. o. – Žilina · **66** · 🆕
 - [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
@@ -221,12 +222,6 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Servisný technik pre telekomunikácie v okrese Žilina](https://haszno.com/hu/allasok/kulso/608958) – Žilina · **72**
-
-## DSV - Global Transport and Logistics (1)
-
-Haszno Score: **61**/100
-
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **61**
 
 ## EDYMAX Job Management a.s. (1)
 
@@ -661,6 +656,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [O2 Call Centrum – reálny výkon, reálna výplata 1700 €](https://haszno.com/hu/allasok/kulso/576525) – Žilina · **64**
+
+## Ofelka &amp; Pepko cleaning (1)
+
+Haszno Score: **69**/100
+
+- [Upratovač/ka panelákových vchodov v Žiline](https://haszno.com/hu/allasok/kulso/796367) – Žilina · **69** · 🆕
 
 ## OHPEN Technology Slovakia, s.r.o. (3)
 

@@ -378,11 +378,11 @@ Haszno Score: **78**/100
 
 ## Eaton (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Győr · **80**
 - [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **80**
-- [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **80**
+- [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **75**
 
 ## Eatrend Kft. (1)
 
@@ -826,9 +826,9 @@ Haszno Score: **70**/100
 
 ## Leggett &amp; Platt (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **78**
+- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **76**
 
 ## Leitner Leitner Audit Kft. (1)
 
@@ -1137,10 +1137,10 @@ Haszno Score: **65**/100
 
 ## Postaflotta Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **73**
-- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **73**
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **69**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **69**
 
 ## Privatado Kft. (1)
 
@@ -1214,9 +1214,9 @@ Haszno Score: **83**/100
 
 ## Reckitt (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **64**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **67**
 
 ## Rossmann HU (1)
 
@@ -1484,10 +1484,10 @@ Haszno Score: **86**/100
 
 ## Viatris (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **76**
-- [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **85**
+- [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **80**
 - [Statutory Accounting and Controlling Manager](https://haszno.com/hu/allasok/kulso/706650) – Budapest · **74**
 
 ## Visit Hungary Nonprofit Zrt. (1)

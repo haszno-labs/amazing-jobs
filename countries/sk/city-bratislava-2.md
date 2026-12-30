@@ -1,17 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,608 open jobs · 1,001 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+2,605 open jobs · 999 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–Z](city-bratislava.md) · **Z**
-
-## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (2)
-
-Haszno Score: **71**/100
-
-- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **71**
-- [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/574829) – Riazanská, Bratislava · **71**
 
 ## Základná škola, Železničná 14, Bratislava (2)
 

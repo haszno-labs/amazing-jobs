@@ -1,15 +1,14 @@
 # Debrecen · Hungary – Magyarország
 
-112 open jobs · 76 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+112 open jobs · 76 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/794312) – Saubermacher Kristaly Kft. – Debrecen · **78** · 🆕
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Trenkwalder – Debrecen · **77** · 🆕
 - [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -77,7 +76,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78** · 🆕
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78**
 
 ## CATL Debrecen (4)
 
@@ -398,10 +397,10 @@ Haszno Score: **75**/100
 
 ## Postaflotta Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **73**
-- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **73**
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **69**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **69**
 
 ## Raiffeisen Bank Polska S.A. (1)
 

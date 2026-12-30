@@ -1,11 +1,15 @@
 # Austria – Ausztria
 
-379 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+383 open jobs · 54 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Red Bull GmbH – Austria · **86** · 🆕
+- [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Red Bull GmbH – Austria · **86** · 🆕
+- [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Red Bull GmbH – Austria · **88** · 🆕
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – GitLab – Austria · remote · **81** · 🆕
 - [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
@@ -374,10 +378,14 @@ Haszno Score: **74**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **79**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **68**
 
-## Red Bull GmbH (30)
+## Red Bull GmbH (34)
 
 Haszno Score: **83**/100
 
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Austria · **84** · 🆕
+- [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Austria · **88** · 🆕
+- [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Austria · **86** · 🆕
+- [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Austria · **86** · 🆕
 - [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Austria · **86**
 - [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Austria · **86**
 - [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Austria · **88**
@@ -423,7 +431,7 @@ Haszno Score: **67**/100
 
 ## SPAR Österreich (137)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – Austria · **78** · 🆕
 - [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78**
@@ -453,9 +461,9 @@ Haszno Score: **75**/100
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **76**
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **78**
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **78**
-- [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **78**
-- [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **78**
-- [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – Austria · **76**
+- [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **76**
+- [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **76**
+- [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – Austria · **74**
 - [Mitarbeiter Verkauf Samstag (m/w/d) 9 Std./Wo - 3508…](https://haszno.com/hu/allasok/kulso/645407) – Austria · **78**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (w/m/d)…](https://haszno.com/hu/allasok/kulso/645406) – Austria · **76**
 - [Experte InStore Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/645405) – Austria · **76**

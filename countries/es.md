@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-240 open jobs · 110 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+240 open jobs · 110 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
 - [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
@@ -16,7 +16,6 @@
 - [Regulatory and Start Up Specialist (Portuguese speaker)](https://haszno.com/hu/allasok/kulso/790079) – Precision Medicine Group – Spain · remote · **83** · 🆕
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [LLM Engineer — Post-Training (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790089) – EverAI – Spain · remote · **85** · 🆕
-- [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -381,7 +380,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Spain · **70** · 🆕
+- [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Spain · **70**
 
 ## knowmad mood (3)
 

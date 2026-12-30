@@ -87,9 +87,9 @@ Haszno Score: **70**/100
 
 ## Sava Meta (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **64**
+- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **59**
 
 ## YCP (1)
 

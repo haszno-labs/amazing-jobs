@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 495 new in 24 h
+10,136 open jobs · 7,234 companies · Haszno Score 72/100 · 🆕 465 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (495)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (465)
 
 - [Production Support Engineering Lead (OpenText)](https://haszno.com/hu/allasok/kulso/794293) – CIBC US – Chicago, IL · remote · **73** · 🆕
 - [Virtual Sales Leadership](https://haszno.com/hu/allasok/kulso/793566) – Fisher Agencies American Income – United States · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Software Engineer, Agent Systems](https://haszno.com/hu/allasok/kulso/791076) – Serval – New York, NY · **73** · 🆕
 - [TECH311\: Atlassian Administrator](https://haszno.com/hu/allasok/kulso/793661) – JerseySTEM – United States · **77** · 🆕
 - [Business Technical Analyst](https://haszno.com/hu/allasok/kulso/793663) – Centene Corporation – United States · **77** · 🆕
-- … 455 more, marked 🆕 in the company list (all parts)
+- … 425 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -289,9 +289,9 @@ Haszno Score: **73**/100
 
 - [Vice President, Storytelling &amp; Communications](https://haszno.com/hu/allasok/kulso/746649) – United States · remote · **76**
 - [Staff Software Engineer - Data Platform &amp; Entity Resolution](https://haszno.com/hu/allasok/kulso/661495) – United States · remote · **75**
-- [Senior Director, Product Management - Data](https://haszno.com/hu/allasok/kulso/647394) – United States · remote · **73**
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/647390) – United States · remote · **73**
-- [Staff Product Manager - Agentic Activation](https://haszno.com/hu/allasok/kulso/647387) – United States · remote · **75**
+- [Senior Director, Product Management - Data](https://haszno.com/hu/allasok/kulso/647394) – United States · remote · **71**
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/647390) – United States · remote · **71**
+- [Staff Product Manager - Agentic Activation](https://haszno.com/hu/allasok/kulso/647387) – United States · remote · **73**
 - [Director, Revenue Accounting](https://haszno.com/hu/allasok/kulso/602387) – United States · remote · **75**
 - [Sr. Data Scientist, Forward-Deployed](https://haszno.com/hu/allasok/kulso/602380) – United States · remote · **71**
 - [Staff Security Engineer - SecOps &amp; Threats](https://haszno.com/hu/allasok/kulso/602376) – United States · remote · **73**
@@ -1708,7 +1708,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Inspector Scheduler](https://haszno.com/hu/allasok/kulso/783786) – United States · **70** · 🆕
+- [Inspector Scheduler](https://haszno.com/hu/allasok/kulso/783786) – United States · **70**
 
 ## Alta Turf, Inc. (1)
 
@@ -2067,9 +2067,9 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Member of Accounting, Regulated Trading &amp; Derivatives](https://haszno.com/hu/allasok/kulso/790394) – United States · remote · **74** · 🆕
-- [Member of Global Risk Management, Market Risk](https://haszno.com/hu/allasok/kulso/790391) – United States · remote · **72** · 🆕
-- [Member of Legal, Brokerage and Trading](https://haszno.com/hu/allasok/kulso/790389) – United States · remote · **74** · 🆕
+- [Member of Accounting, Regulated Trading &amp; Derivatives](https://haszno.com/hu/allasok/kulso/790394) – United States · remote · **74**
+- [Member of Global Risk Management, Market Risk](https://haszno.com/hu/allasok/kulso/790391) – United States · remote · **72**
+- [Member of Legal, Brokerage and Trading](https://haszno.com/hu/allasok/kulso/790389) – United States · remote · **74**
 
 ## Anchorage Motor Inns of York Inc (1)
 
@@ -3132,8 +3132,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Senior Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/790395) – United States · remote · **80** · 🆕
-- [Talent Recruitment Manager](https://haszno.com/hu/allasok/kulso/790392) – United States · remote · **68** · 🆕
+- [Senior Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/790395) – United States · remote · **80**
+- [Talent Recruitment Manager](https://haszno.com/hu/allasok/kulso/790392) – United States · remote · **68**
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/776767) – United States · remote · **68**
 - [Senior Manager, Sales Technology &amp; AI Enablement](https://haszno.com/hu/allasok/kulso/776763) – United States · remote · **80**
 
@@ -5044,7 +5044,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/783783) – United States · **75** · 🆕
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/783783) – United States · **75**
 - [Senior IT Product Manager](https://haszno.com/hu/allasok/kulso/598557) – United States · **68**
 
 ## Blue Grass Farms, Inc. (1)
@@ -7239,7 +7239,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [2027 Summer Internship Program - IT Encounter modernization and Automation](https://haszno.com/hu/allasok/kulso/783787) – United States · **77** · 🆕
+- [2027 Summer Internship Program - IT Encounter modernization and Automation](https://haszno.com/hu/allasok/kulso/783787) – United States · **77**
 - [2027 Summer Internship Program - Accounting](https://haszno.com/hu/allasok/kulso/783063) – United States · **77**
 - [2027 Summer Internship Program - Finance and Business Analytics Intern](https://haszno.com/hu/allasok/kulso/783062) – United States · **77**
 - [2027 Summer Internship Program - Compliance Analyst](https://haszno.com/hu/allasok/kulso/783061) – United States · **77**
@@ -7632,7 +7632,7 @@ Haszno Score: **75**/100
 - [Business Technical Analyst](https://haszno.com/hu/allasok/kulso/793663) – United States · **77** · 🆕
 - [Senior Director, Specialty Distribution](https://haszno.com/hu/allasok/kulso/793633) – United States · **77** · 🆕
 - [Manager, Program Management](https://haszno.com/hu/allasok/kulso/788473) – United States · **77** · 🆕
-- [Senior Director, Sales (Prescriber Sales)](https://haszno.com/hu/allasok/kulso/783778) – United States · **77** · 🆕
+- [Senior Director, Sales (Prescriber Sales)](https://haszno.com/hu/allasok/kulso/783778) – United States · **77**
 - [Program Manager (Process &amp; Performance Support)](https://haszno.com/hu/allasok/kulso/783066) – United States · **77**
 - [Contract Negotiator II](https://haszno.com/hu/allasok/kulso/783065) – United States · **77**
 - [Contract Negotiator V](https://haszno.com/hu/allasok/kulso/783064) – United States · **77**

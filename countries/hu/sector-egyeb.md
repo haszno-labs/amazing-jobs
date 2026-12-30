@@ -1,13 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-198 open jobs · 115 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+198 open jobs · 115 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
-- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -606,7 +605,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Budapest · **77** · 🆕
+- [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Budapest · **77**
 
 ## Rail clinic s.r.o. (1)
 

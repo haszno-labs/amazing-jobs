@@ -1,26 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,480 open jobs · 1,266 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+3,477 open jobs · 1,265 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Really Great Teacher Company (3)
-
-Haszno Score: **70**/100
-
-- [Online Swedish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/392024) – remote · **71**
-- [Online Finnish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/391982) – remote · **69**
-- [Online Dutch Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/283344) – remote · **71**
-
-## The Shelf (1)
-
-Haszno Score: **71**/100
-
-- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
 
 ## The Studio (4)
 
@@ -611,27 +597,27 @@ Haszno Score: **75**/100
 
 ## Veta Virtual (19)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **75**
-- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **68**
-- [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **73**
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **73**
-- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **75**
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **73**
-- [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **70**
-- [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **75**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **77**
-- [Treasury Analyst](https://haszno.com/hu/allasok/kulso/225548) – remote · **73**
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/225538) – remote · **77**
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/221839) – remote · **79**
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/221833) – remote · **75**
-- [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **73**
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **69**
-- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **69**
-- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **64**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **69**
-- [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **69**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
+- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
+- [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **76**
+- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
+- [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **73**
+- [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **78**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **80**
+- [Treasury Analyst](https://haszno.com/hu/allasok/kulso/225548) – remote · **76**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/225538) – remote · **80**
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/221839) – remote · **78**
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/221833) – remote · **74**
+- [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **72**
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **72**
+- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **72**
+- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **67**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **72**
+- [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **72**
 
 ## Vetric (2)
 

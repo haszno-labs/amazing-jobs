@@ -1,11 +1,12 @@
 # Estonia – Észtország
 
-1,122 open jobs · 357 companies · Haszno Score 58/100 · 🆕 39 new in 24 h
+1,123 open jobs · 358 companies · Haszno Score 58/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
+- [Müügijuht](https://haszno.com/hu/allasok/kulso/796365) – Wilverra Limited – Estonia · remote · **67** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/792616) – Delamode Estonia OÜ – Estonia · **51** · 🆕
 - [Peaprojektijuht](https://haszno.com/hu/allasok/kulso/792615) – Tripod Grupp OÜ – Estonia · **58** · 🆕
 - [Mõõtetööde tehnik](https://haszno.com/hu/allasok/kulso/792614) – Elektrilevi OÜ – Estonia · **56** · 🆕
@@ -2952,3 +2953,9 @@ Haszno Score: **61**/100
 Haszno Score: **56**/100
 
 - [Varuosade müügiesindaja](https://haszno.com/hu/allasok/kulso/590391) – Lehmja · **56**
+
+## Wilverra Limited (1)
+
+Haszno Score: **67**/100
+
+- [Müügijuht](https://haszno.com/hu/allasok/kulso/796365) – Estonia · remote · **67** · 🆕

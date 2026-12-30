@@ -266,10 +266,10 @@ Haszno Score: **79**/100
 
 ## ABAR SK s. r. o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
 - [Predavačka ABAR Tešedíkovo len z obce alebo blízkeho okolia](https://haszno.com/hu/allasok/kulso/560027) – Tešedíkovo · **60**
-- [Predavačka ABAR Velké Zálužie](https://haszno.com/hu/allasok/kulso/560026) – Veľké Zálužie · **60**
+- [Predavačka ABAR Velké Zálužie](https://haszno.com/hu/allasok/kulso/560026) – Veľké Zálužie · **65**
 
 ## ABB (1)
 
@@ -1612,12 +1612,6 @@ Haszno Score: **67**/100
 
 - [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **67**
 - [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **67**
-
-## Arch Telecom (1)
-
-Haszno Score: **61**/100
-
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **61**
 
 ## ARCH&amp;CRAFTS s.r.o. (1)
 
@@ -3764,7 +3758,7 @@ Haszno Score: **71**/100
 
 ## BTCS Slovakia s. r. o. (11)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – Bottova 1, Bratislava · **78**
 - [Investment Data Analyst](https://haszno.com/hu/allasok/kulso/587886) – Bottova, Bratislava · **75**
@@ -3776,7 +3770,7 @@ Haszno Score: **72**/100
 - [Platform Manager Trading &amp; Lending Systems](https://haszno.com/hu/allasok/kulso/576819) – Bottova 1, Bratislava · **64**
 - [Senior IT Workplace Support Engineer](https://haszno.com/hu/allasok/kulso/576774) – Bottova 1/1, Bratislava · **73**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **73**
-- [Wealth Product Delivery Manager](https://haszno.com/hu/allasok/kulso/555604) – Bottova 1, Bratislava · **66**
+- [Wealth Product Delivery Manager](https://haszno.com/hu/allasok/kulso/555604) – Bottova 1, Bratislava · **61**
 
 ## Bubulákovo s.r.o. (1)
 
@@ -4954,12 +4948,6 @@ Haszno Score: **77**/100
 - [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **73**
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80**
 
-## Confidential Company (1)
-
-Haszno Score: **51**/100
-
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **51**
-
 ## Constellium Automotive Žilina, s.r.o. (2)
 
 Haszno Score: **80**/100
@@ -5867,7 +5855,7 @@ Haszno Score: **72**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (10)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Predavač/ka Bratislava Nivy](https://haszno.com/hu/allasok/kulso/576753) – Bratislava · **69**
 - [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **64**
@@ -5877,7 +5865,7 @@ Haszno Score: **67**/100
 - [Asistent/ka predaja pre Bratislavu a okolie](https://haszno.com/hu/allasok/kulso/566113) – Bratislavský kraj · **69**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **69**
 - [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **64**
-- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **64**
+- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **59**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **69**
 
 ## Dejt s. r. o. (2)
@@ -6907,12 +6895,6 @@ Haszno Score: **68**/100
 
 - [Do nášho malého tímu hľadáme administratívno-personálnu pracovníčku/pracovníka](https://haszno.com/hu/allasok/kulso/581883) – Voderady 401, Voderady · **68**
 
-## DSV - Global Transport and Logistics (1)
-
-Haszno Score: **61**/100
-
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **61**
-
 ## DSV Road s. r. o. (5)
 
 Haszno Score: **74**/100
@@ -7260,3 +7242,12 @@ Haszno Score: **76**/100
 Haszno Score: **69**/100
 
 - [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – BBC 5, Plynárenská, Ružinov, Bratislava · **69**
+
+## EHOSS s. r. o. (4)
+
+Haszno Score: **69**/100
+
+- [Менеджер із закупівель / Nákupca pre výrobu (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/593885) – Gogoľova 18, Petržalka · **65**
+- [Програміст 1С\:Підприємство (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587909) – Gogoľova 18, Petržalka · **71**
+- [Комірник виробничого складу / Skladník vo výrobe (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587890) – Gogoľova 18, Petržalka · **69**
+- [Інженер-конструктор промислового обладнання SolidWorks / Konštruktér strojov a zariadení / Mechanical Design Engineer (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587884) – Gogoľova 18, Petržalka · **69**

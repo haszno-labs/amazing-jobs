@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
+15,465 open jobs · 3,135 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -686,17 +686,19 @@ Haszno Score: **71**/100
 - [Transportledare, Stora Enso Skog](https://haszno.com/hu/allasok/kulso/778325) – Hammarö · **74**
 - [Virkesköpare till norra Värmland, Stora Enso Skog](https://haszno.com/hu/allasok/kulso/615323) – Hagfors · **67**
 
-## Stora Hotellet Markaryd AB (1)
+## Stora Hotellet Markaryd AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Receptionist/alltiallo](https://haszno.com/hu/allasok/kulso/791294) – Markaryd · **75** · 🆕
+- [Receptionist/alltiallo](https://haszno.com/hu/allasok/kulso/796378) – Markaryd · **78** · 🆕
+- [Receptionist/alltiallo](https://haszno.com/hu/allasok/kulso/791294) – Markaryd · **78** · 🆕
 
-## Stora Nära Vänner AB (1)
+## Stora Nära Vänner AB (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Erfaren lunchkock sökes-måndag till fredag](https://haszno.com/hu/allasok/kulso/779920) – Stockholm · **73**
+- [Lunchservis sökes till restaurang Dolores](https://haszno.com/hu/allasok/kulso/796385) – Stockholm · **76** · 🆕
+- [Erfaren lunchkock sökes-måndag till fredag](https://haszno.com/hu/allasok/kulso/779920) – Stockholm · **76**
 
 ## Storbutiken i Hyllie AB (2)
 
@@ -4776,6 +4778,12 @@ Haszno Score: **83**/100
 - [Sjuksköterska sökes till Viljan Oderljungavägen, Vidbehovsanställning](https://haszno.com/hu/allasok/kulso/772124) – Perstorp · **84**
 - [Verksamhetschef sökes till Gotland](https://haszno.com/hu/allasok/kulso/541103) – Gotland · **77**
 
+## Villunde Söder AB (1)
+
+Haszno Score: **77**/100
+
+- [Circle k Söderväg sommaren 2027](https://haszno.com/hu/allasok/kulso/796382) – Gotland · **77** · 🆕
+
 ## Viltbilen &amp; Gläntan AB (15)
 
 Haszno Score: **83**/100
@@ -4910,6 +4918,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Business Analyst till Administration Cloud på Spiris](https://haszno.com/hu/allasok/kulso/610637) – Växjö · **72**
+
+## Visual Art Sweden AB (1)
+
+Haszno Score: **79**/100
+
+- [Production Manager](https://haszno.com/hu/allasok/kulso/796381) – Stockholm · **79** · 🆕
 
 ## VITA i Göteborg AB (6)
 

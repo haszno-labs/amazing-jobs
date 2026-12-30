@@ -1,18 +1,18 @@
 # Hungary – Magyarország
 
-4,553 open jobs · 1,846 companies · Haszno Score 77/100 · 🆕 168 new in 24 h
+4,555 open jobs · 1,846 companies · Haszno Score 77/100 · 🆕 168 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,480)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,477)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,756 | 59 |
-| [Debrecen](hu/city-debrecen.md) | 112 | 4 |
+| [Budapest](hu/city-budapest.md) | 1,758 | 59 |
+| [Debrecen](hu/city-debrecen.md) | 112 | 3 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 79 | 6 |
 | [Miskolc](hu/city-miskolc.md) | 76 | 1 |
 | [Győr](hu/city-gyor.md) | 69 |  |
@@ -45,7 +45,7 @@
 | [Érd](hu/city-erd.md) | 16 | 1 |
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Szekszárd](hu/city-szekszard.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,019 | 51 |
+| [Other places – Többi település](hu/city-other.md) | 1,019 | 52 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 650 | 15 |
 
 ## By sector – Szakterület szerint
@@ -53,16 +53,16 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 605 | 16 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 586 | 25 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 445 | 19 |
-| [IT](hu/sector-it.md) | 390 | 14 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 588 | 25 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 446 | 20 |
+| [IT](hu/sector-it.md) | 391 | 15 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 381 | 12 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 360 | 14 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 329 | 12 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 288 | 13 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 286 | 8 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 288 | 12 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 284 | 8 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 253 | 12 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 198 | 2 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 198 | 1 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 197 | 9 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 177 | 8 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 8 |
@@ -77,6 +77,10 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (168)
 
+- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Randstad Hungary – Budapest · **82** · 🆕
+- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – TAKKT Group – Budapest · **82** · 🆕
+- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Reckitt – Budapest · **76** · 🆕
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Randstad Hungary – Alsónémedi · **80** · 🆕
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Magyar Posta Zrt. – Dunakeszi · **80** · 🆕
 - [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – TAKKT Group – Budapest · **80** · 🆕
@@ -113,8 +117,4 @@
 - [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Old Eye Kft. – Buk · **78** · 🆕
 - [Engedélyesi képviselet vezető szakértő](https://haszno.com/hu/allasok/kulso/794389) – Mvm Next Energiakereskedelmi Zrt. – Budapest · **83** · 🆕
 - [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Mega Logistic Zrt. – Kaposvár · **83** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/794334) – Melon Hr Technology Kft. – Kisber · **88** · 🆕
-- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Med Praxis Kft. – Sopron · **78** · 🆕
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Real Fem Bt. – Nyíregyháza · **78** · 🆕
-- [Bérszámfejtési csoportvezető](https://haszno.com/hu/allasok/kulso/794475) – Ict Europa Finance Zrt. – Budapest · **81** · 🆕
 - … 128 more, marked 🆕 in [the company list](hu/companies.md)

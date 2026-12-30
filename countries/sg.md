@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-90 open jobs · 56 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+90 open jobs · 56 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,9 +112,9 @@ Haszno Score: **74**/100
 
 ## Elliott Moss Consulting (1)
 
-Haszno Score: **58**/100
+Haszno Score: **63**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **58**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **63**
 
 ## Filigran (2)
 

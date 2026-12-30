@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-15,453 open jobs · 3,128 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
+15,465 open jobs · 3,135 companies · Haszno Score 75/100 · 🆕 1,051 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,6 +63,12 @@ Haszno Score: **67**/100
 
 - [Verksamhetsstrateg till internationella avdelningen](https://haszno.com/hu/allasok/kulso/580412) – Jönköping · **67**
 - [Donor relations coordinator](https://haszno.com/hu/allasok/kulso/580230) – Jönköping · **67**
+
+## Erikslunds Optik AB (1)
+
+Haszno Score: **77**/100
+
+- [Optikerassistent/säljare Specsavers Västerås - 80%](https://haszno.com/hu/allasok/kulso/796384) – Västerås · **77** · 🆕
 
 ## Erna Media AB (2)
 
@@ -3438,9 +3444,9 @@ Haszno Score: **71**/100
 
 ## Hasselhausen AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Butiksansvarig till Hasselbacken Kött &amp; Chark i Stora Saluhallen](https://haszno.com/hu/allasok/kulso/645392) – Göteborg · **77**
+- [Butiksansvarig till Hasselbacken Kött &amp; Chark i Stora Saluhallen](https://haszno.com/hu/allasok/kulso/645392) – Göteborg · **75**
 
 ## Hässleholm Freeflow Athletic Club (1)
 
@@ -3558,6 +3564,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Servicesäljare - Porsche Center Luleå](https://haszno.com/hu/allasok/kulso/778324) – Luleå · **77**
+
+## Hedlunds Golv i Västerås Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Plattsättare till Hedlunds Golv i Västerås](https://haszno.com/hu/allasok/kulso/796379) – Västerås · **69** · 🆕
 
 ## Heex AB (1)
 
@@ -3863,7 +3875,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Bergarbetare](https://haszno.com/hu/allasok/kulso/783377) – Örnsköldsvik · **73** · 🆕
+- [Bergarbetare](https://haszno.com/hu/allasok/kulso/783377) – Örnsköldsvik · **73**
 
 ## HiQ (1)
 
@@ -6672,21 +6684,3 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Byggnadsplåtslagare](https://haszno.com/hu/allasok/kulso/655999) – Sweden · **65**
-
-## Konsensus Personlig Assistans AB (1)
-
-Haszno Score: **77**/100
-
-- [Professionell personlig assistent sökes](https://haszno.com/hu/allasok/kulso/791284) – Göteborg · **77** · 🆕
-
-## Konstfack (1)
-
-Haszno Score: **64**/100
-
-- [Samordnare för rektor](https://haszno.com/hu/allasok/kulso/583900) – Stockholm · **64**
-
-## Konstruktionssvets L.K. Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Svetsare/Montör](https://haszno.com/hu/allasok/kulso/608140) – Stenungsund · **64**

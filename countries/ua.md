@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+23 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,12 +99,6 @@ Haszno Score: **68**/100
 
 - [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **68**
 
-## Pearl (1)
-
-Haszno Score: **61**/100
-
-- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **61**
-
 ## Playson (1)
 
 Haszno Score: **82**/100
@@ -119,10 +113,10 @@ Haszno Score: **71**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **73**
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **66**
+- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **75**
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **68**
 
 ## Tieto (2)
 

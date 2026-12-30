@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-27 open jobs · 17 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Remington Pharma – Lahore, Punjab, Pakistan · **73** · 🆕
 - [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – HR Ways – Pakistan · **75** · 🆕
 
 ## AceCPAs (1)
@@ -101,6 +102,12 @@ Haszno Score: **74**/100
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **70**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **70**
+
+## Remington Pharma (1)
+
+Haszno Score: **73**/100
+
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **73** · 🆕
 
 ## Taent Sphere 360 (1)
 

@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-513 open jobs · 257 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+512 open jobs · 256 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,12 +123,6 @@ Haszno Score: **80**/100
 Haszno Score: **64**/100
 
 - [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **64**
-
-## Arch Telecom (1)
-
-Haszno Score: **61**/100
-
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **61**
 
 ## Arthur Hunt s.r.o. (2)
 

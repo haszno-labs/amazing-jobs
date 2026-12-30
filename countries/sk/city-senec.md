@@ -55,9 +55,9 @@ Haszno Score: **77**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **64**
+- [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **59**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
