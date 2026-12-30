@@ -1,10 +1,10 @@
 # India
 
-355 open jobs · 224 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
+355 open jobs · 225 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – Unilever – India · **77** · 🆕
 - [PPC Manager](https://haszno.com/hu/allasok/kulso/788427) – Maker Lab – India · **73** · 🆕
@@ -42,10 +42,6 @@
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/777050) – Accenture in India – Pune Division, Maharashtra, India · **76** · 🆕
 - [Lead Prompt Engineer](https://haszno.com/hu/allasok/kulso/777048) – Persistent Systems – Pune City, Maharashtra, India · **74** · 🆕
 - [Customer Support Specialist (Backup Support)](https://haszno.com/hu/allasok/kulso/777813) – Gusti Leder GmbH – India · **85** · 🆕
-- [Sales Engineer East- Municipal](https://haszno.com/hu/allasok/kulso/777821) – Hach – India · **73** · 🆕
-- [Medical Science Liaison](https://haszno.com/hu/allasok/kulso/777862) – Bayer – India · **73** · 🆕
-- [Solution Engineer](https://haszno.com/hu/allasok/kulso/777863) – Matrix Global – India · **77** · 🆕
-- [Senior GSI Partner Manager - India](https://haszno.com/hu/allasok/kulso/777870) – Chainguard – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -183,7 +179,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Medical Science Liaison](https://haszno.com/hu/allasok/kulso/777862) – India · **73** · 🆕
+- [Medical Science Liaison](https://haszno.com/hu/allasok/kulso/777862) – India · **73**
 - [Area Business Lead CKM](https://haszno.com/hu/allasok/kulso/767461) – India · **73**
 
 ## Berlitz (1)
@@ -246,7 +242,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Senior GSI Partner Manager - India](https://haszno.com/hu/allasok/kulso/777870) – India · **77** · 🆕
+- [Senior GSI Partner Manager - India](https://haszno.com/hu/allasok/kulso/777870) – India · **77**
 
 ## ChargePoint (1)
 
@@ -648,7 +644,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **73**/100
 
-- [Sales Engineer East- Municipal](https://haszno.com/hu/allasok/kulso/777821) – India · **73** · 🆕
+- [Sales Engineer East- Municipal](https://haszno.com/hu/allasok/kulso/777821) – India · **73**
 
 ## HackerKernel (1)
 
@@ -664,12 +660,12 @@ Haszno Score: **70**/100
 
 ## HighLevel (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Sr. SDE (Email)](https://haszno.com/hu/allasok/kulso/783853) – India · **77** · 🆕
 - [Lead Backend Engineer - Platform Data](https://haszno.com/hu/allasok/kulso/757699) – India · **77**
 - [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **72**
-- [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **72**
+- [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **70**
 - [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **70**
 
 ## Hitachi Energy (1)
@@ -830,10 +826,10 @@ Haszno Score: **68**/100
 
 ## Mactores (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **68**
-- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **68**
+- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **66**
+- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **66**
 
 ## Maker Lab (1)
 
@@ -857,7 +853,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Solution Engineer](https://haszno.com/hu/allasok/kulso/777863) – India · **77** · 🆕
+- [Solution Engineer](https://haszno.com/hu/allasok/kulso/777863) – India · **77**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – India · **72**
 
 ## Meazure Learning (1)
@@ -865,6 +861,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/783059) – India · **70** · 🆕
+
+## MetLife (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer I](https://haszno.com/hu/allasok/kulso/789101) – Hyderabad, Telangana, India · remote · **73**
 
 ## Miratech (4)
 
@@ -920,13 +922,12 @@ Haszno Score: **70**/100
 - [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – India · **70**
 - [Security Engineer (Product Security)](https://haszno.com/hu/allasok/kulso/569225) – India · **70**
 
-## MSD (4)
+## MSD (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
 - [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – Hyderabad, Telangana, India · **73**
 - [Associate Specialist, - AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/551257) – India · **65**
-- [Associate Specialist - AI Engineer, Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525342) – India · **60**
 - [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **65**
 
 ## MUFG (1)
@@ -1157,9 +1158,9 @@ Haszno Score: **70**/100
 
 ## Rubrik (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Bengaluru, Karnataka, India · **76**
+- [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Bengaluru, Karnataka, India · **71**
 
 ## RWS Group (2)
 
@@ -1324,12 +1325,12 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (4)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Senior Statistical Programmer](https://haszno.com/hu/allasok/kulso/783819) – India · **88** · 🆕
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **88**
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **83**
-- [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **83**
+- [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **81**
 
 ## Sysdig (1)
 

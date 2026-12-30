@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,803 open jobs · 4,561 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Donio – Praha · **69** · 🆕
 - [Quality Specialist - Client Quality Management (pharmacovigilance experience req](https://haszno.com/hu/allasok/kulso/784200) – Ergomed – Czechia · **80** · 🆕
 - [ZKUŠENÝ HR GENERALIST (m/ž) \| BUDOUCÍ HR BUSINESS PARTNER](https://haszno.com/hu/allasok/kulso/784336) – HOFMANN WIZARD s.r.o. – Ostrava, Okres Ostrava · **86** · 🆕
 - [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/784335) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
@@ -5254,9 +5255,9 @@ Haszno Score: **63**/100
 
 ## DeepScout (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – Praha · **69**
+- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – Praha · **67**
 
 ## DEEX DELIVERY EXPRESS s.r.o. (1)
 
@@ -6405,6 +6406,12 @@ Haszno Score: **52**/100
 Haszno Score: **70**/100
 
 - [DISPEČER - SPEDITÉR TUZEMSKÝCH A ZAHRANIČNÍCH PŘEPRAV (m/ž)](https://haszno.com/hu/allasok/kulso/562157) – České Budějovice · **70**
+
+## Donio (1)
+
+Haszno Score: **69**/100
+
+- [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Praha · **69** · 🆕
 
 ## DonLukas s.r.o. (1)
 

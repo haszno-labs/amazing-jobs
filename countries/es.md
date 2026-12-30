@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-234 open jobs · 108 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+234 open jobs · 108 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Spain · **88** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Airalo – Spain · **80** · 🆕
@@ -18,7 +18,6 @@
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/783028) – Description Ciklum – Spain · **77** · 🆕
 - [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Senior Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/783056) – Tucuvi – Spain · **75** · 🆕
-- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -221,7 +220,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **70** · 🆕
+- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **70**
 
 ## Experience IT (3)
 

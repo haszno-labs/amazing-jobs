@@ -574,10 +574,10 @@ Haszno Score: **79**/100
 
 ## Global App Testing (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Remote QA Tester\: Catch the Bugs Before Your Users Do (Flexible Hours)](https://haszno.com/hu/allasok/kulso/394051) – Hungary · remote · **65**
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/327541) – Hungary · remote · **71**
+- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/327541) – Hungary · remote · **66**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 

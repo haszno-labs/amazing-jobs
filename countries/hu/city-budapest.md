@@ -1,15 +1,17 @@
 # Budapest · Hungary – Magyarország
 
-1,692 open jobs · 717 companies · Haszno Score 78/100 · 🆕 24 new in 24 h
+1,696 open jobs · 717 companies · Haszno Score 78/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Tattoo Artist](https://haszno.com/hu/allasok/kulso/788143) – Tattooed Budapest – Budapest · **69** · 🆕
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – TAKKT Group – Budapest · **62** · 🆕
 - [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/787066) – ADAMA Ltd. – Budapest · **88** · 🆕
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – MOL Group – Budapest · **82** · 🆕
+- [Ha újra építenéd a karrieredet,gyere hozzánk értékesítőnek](https://haszno.com/hu/allasok/kulso/789109) – Smart Ingatlan – Budapest XV. kerület · **72** · 🆕
+- [Ha az új évben új céljaid is lesznek, megvalósításához gyere értékesítőnek](https://haszno.com/hu/allasok/kulso/789107) – Smart Ingatlan – Budapest · **74** · 🆕
 - [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Budapest, XV. kerület, Pólus - Boltvezető helyettes, Kereskedelem](https://haszno.com/hu/allasok/kulso/787142) – Rossmann HU – Budapest · **82** · 🆕
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – MOL Group – Budapest · **84** · 🆕
@@ -51,10 +53,11 @@ Haszno Score: **57**/100
 - [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **57**
 - [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **55**
 
-## Abacus Medicine Group (4)
+## Abacus Medicine Group (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
+- [Quality Assurance Officer](https://haszno.com/hu/allasok/kulso/789193) – Budapest · **71**
 - [Sales Order Assistant](https://haszno.com/hu/allasok/kulso/774544) – Budapest · **80**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **82**
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **75**
@@ -351,9 +354,9 @@ Haszno Score: **77**/100
 
 ## Auto Palace Delpest Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **78**
+- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **75**
 
 ## Autohome Magyarország Kft. (1)
 
@@ -678,10 +681,10 @@ Haszno Score: **78**/100
 
 ## Budapest Airport Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Repülőtérforgalmi projekt specialista](https://haszno.com/hu/allasok/kulso/499262) – Budapest · **76**
-- [Műszaki ellenőr - hírközlés](https://haszno.com/hu/allasok/kulso/483995) – Budapest · **77**
+- [Műszaki ellenőr - hírközlés](https://haszno.com/hu/allasok/kulso/483995) – Budapest · **74**
 
 ## Budapest Fovaros Kormanyhivatala (11)
 
@@ -2335,9 +2338,9 @@ Haszno Score: **75**/100
 
 ## Hun Trade Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **73**
+- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **71**
 
 ## Hungarocontrol Zrt. (7)
 
@@ -2747,9 +2750,9 @@ Haszno Score: **81**/100
 
 ## Kozbeszerzesi Hatosag (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Hatósági referens (jogász)](https://haszno.com/hu/allasok/kulso/475810) – Budapest · **78**
+- [Hatósági referens (jogász)](https://haszno.com/hu/allasok/kulso/475810) – Budapest · **75**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (4)
 
@@ -2931,7 +2934,7 @@ Haszno Score: **79**/100
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Budapest · **80**
 - [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **80**
-- [Beszélgess, ajánlj és keress pénzt promóter diákmunkával az Alleeban - Diákmunka](https://haszno.com/hu/allasok/kulso/650829) – Budapest · **80**
+- [Beszélgess, ajánlj és keress pénzt promóter diákmunkával az Alleeban - Diákmunka](https://haszno.com/hu/allasok/kulso/650829) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Budapest · **78**
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Budapest · **78**
@@ -3367,10 +3370,11 @@ Haszno Score: **83**/100
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761001) – Budapest · **83**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761000) – Budapest · **83**
 
-## MOL Group (35)
+## MOL Group (36)
 
 Haszno Score: **79**/100
 
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – Budapest · **82** · 🆕
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/783423) – Budapest · **84** · 🆕
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/779483) – Budapest · **82**
@@ -4412,10 +4416,12 @@ Haszno Score: **77**/100
 
 - [Corporate M&amp;S Finance Business Partner](https://haszno.com/hu/allasok/kulso/693668) – Budapest · **77**
 
-## Smart Ingatlan (2)
+## Smart Ingatlan (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Ha újra építenéd a karrieredet,gyere hozzánk értékesítőnek](https://haszno.com/hu/allasok/kulso/789109) – Budapest XV. kerület · **72** · 🆕
+- [Ha az új évben új céljaid is lesznek, megvalósításához gyere értékesítőnek](https://haszno.com/hu/allasok/kulso/789107) – Budapest · **74** · 🆕
 - [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Budapest · **74**
 - [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **66**
 

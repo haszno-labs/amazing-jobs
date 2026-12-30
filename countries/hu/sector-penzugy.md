@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-380 open jobs · 231 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+378 open jobs · 230 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,10 +222,10 @@ Haszno Score: **75**/100
 
 ## CapsLock (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **85**
-- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **81**
+- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 
 ## Castrol (2)
 
@@ -390,12 +390,6 @@ Haszno Score: **88**/100
 
 - [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **93**
 - [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **83**
-
-## EF (1)
-
-Haszno Score: **55**/100
-
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/525327) – Hungary · **55**
 
 ## Elastic Packaging Kft. (1)
 
@@ -1502,13 +1496,12 @@ Haszno Score: **86**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **86**
 
-## wherewework Jobs (3)
+## wherewework Jobs (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **77**
-- [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **62**
 
 ## Wipro (1)
 

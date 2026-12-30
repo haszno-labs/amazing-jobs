@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-285 open jobs · 176 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+287 open jobs · 176 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Vizes ballon címkézés](https://haszno.com/hu/allasok/kulso/789200) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77** · 🆕
 - [Autófényező](https://haszno.com/hu/allasok/kulso/781683) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/781561) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/781593) – Landewyck Magyarország Kft. – Debrecen · **78** · 🆕
@@ -16,8 +17,6 @@
 - [Gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/781599) – Schaeffler Debrecen Kft. – Debrecen · **78** · 🆕
 - [Műszakvezető - Győr-Moson-Sopron megye](https://haszno.com/hu/allasok/kulso/781586) – Kfc – Mosonmagyaróvár · **70** · 🆕
 - [Operátor/Betanított munkatárs (Marcali, főállás)](https://haszno.com/hu/allasok/kulso/781669) – Energofish Kft. – Marcali · **78** · 🆕
-- [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Aero Space Power Kft. – Kisvarda · **78** · 🆕
-- [Gyártástámogató mérnök/technikus](https://haszno.com/hu/allasok/kulso/781727) – Cellcomp Kft. – Tapolca · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -31,10 +30,11 @@ Haszno Score: **60**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/758067) – Budapest · **60**
 
-## Abacus Medicine Group (1)
+## Abacus Medicine Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
+- [Quality Assurance Officer](https://haszno.com/hu/allasok/kulso/789193) – Budapest · **71**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **82**
 
 ## Adecco Kft. (5)
@@ -51,7 +51,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Kisvarda · **78** · 🆕
+- [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Kisvarda · **78**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **71**
 
 ## Agroradoc Kft. (1)
@@ -165,9 +165,9 @@ Haszno Score: **75**/100
 
 ## Budapest Airport Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Műszaki ellenőr - hírközlés](https://haszno.com/hu/allasok/kulso/483995) – Budapest · **77**
+- [Műszaki ellenőr - hírközlés](https://haszno.com/hu/allasok/kulso/483995) – Budapest · **74**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -198,7 +198,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Gyártástámogató mérnök/technikus](https://haszno.com/hu/allasok/kulso/781727) – Tapolca · **78** · 🆕
+- [Gyártástámogató mérnök/technikus](https://haszno.com/hu/allasok/kulso/781727) – Tapolca · **78**
 
 ## Ceres Zrt. (1)
 
@@ -718,10 +718,11 @@ Haszno Score: **65**/100
 
 - [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **65**
 
-## Mind-Diák Iskolaszövetkezet (13)
+## Mind-Diák Iskolaszövetkezet (14)
 
 Haszno Score: **81**/100
 
+- [Vizes ballon címkézés](https://haszno.com/hu/allasok/kulso/789200) – Budapest IX. · **77** · 🆕
 - [Gyártásfejlesztő mérnök gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/736478) – Budapest XXII. kerület · **88**
 - [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88**
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88**

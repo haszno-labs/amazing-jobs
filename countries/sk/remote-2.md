@@ -1,26 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,209 open jobs · 1,220 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+3,208 open jobs · 1,220 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Volga Partners (9)
-
-Haszno Score: **76**/100
-
-- [Slovenian L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/664629) – remote · **79**
-- [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **79**
-- [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **79**
-- [Professional &amp; Technical SME \| AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/286929) – remote · **75**
-- [AI Evaluators, T1 \| Real Estate SME - Real Estate Agent/Broker](https://haszno.com/hu/allasok/kulso/279976) – remote · **77**
-- [U.S. Gov. SME - AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/278155) – remote · **75**
-- [AI Evaluators, T1 \| Manufacturing SME \| Engineers, Inventory Clerks, Supervisors](https://haszno.com/hu/allasok/kulso/276705) – remote · **67**
-- [AI Evaluators, T1 \| Finance &amp; Insurance SME - Customer Service Reps](https://haszno.com/hu/allasok/kulso/276694) – remote · **75**
-- [U.S. Gov. SME - AI Evaluator \| T1 (others)](https://haszno.com/hu/allasok/kulso/274062) – remote · **75**
 
 ## Volt Management Services Limited (1)
 

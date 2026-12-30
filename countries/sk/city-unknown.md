@@ -586,9 +586,9 @@ Haszno Score: **72**/100
 
 ## GymBeam s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **66**
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **61**
 
 ## HALO reality s. r. o. (3)
 
@@ -656,9 +656,9 @@ Haszno Score: **68**/100
 
 ## Imperial Brands PLC (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **66**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **61**
 
 ## INFUSE (1)
 
@@ -749,9 +749,9 @@ Haszno Score: **59**/100
 
 ## Lenovo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **60**
 
 ## Lepšia Práca (1)
 
@@ -981,9 +981,9 @@ Haszno Score: **71**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **60**
 
 ## O2 Financial Services s.r.o. (1)
 
@@ -1206,9 +1206,9 @@ Haszno Score: **73**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **63**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **58**
 
 ## Revalize (1)
 
@@ -1218,9 +1218,9 @@ Haszno Score: **78**/100
 
 ## Roche (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **66**
 
 ## ROTHLEHNER pracovné plošiny s.r.o. (1)
 
@@ -1424,9 +1424,9 @@ Haszno Score: **63**/100
 
 ## Torsus (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **56**
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **51**
 
 ## Totuus, s. r. o. (1)
 
@@ -1473,7 +1473,7 @@ Haszno Score: **71**/100
 
 ## UNIQA Group Services (10)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**
@@ -1484,7 +1484,7 @@ Haszno Score: **61**/100
 - [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **61**
 - [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **61**
 - [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562261) – Remote work · **56**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **63**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **58**
 
 ## Unlimit Recruitment, s.r.o. (1)
 

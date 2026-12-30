@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-186 open jobs · 108 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+186 open jobs · 108 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – STAFFVIRTUAL – Philippines · **75** · 🆕
 - [US Assurance Associate](https://haszno.com/hu/allasok/kulso/788394) – Sorren Philippines, Inc. – Philippines · **83** · 🆕
@@ -29,7 +29,6 @@
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/782909) – Clark Outsourcing – Philippines · **73** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/783032) – WRS Health – Philippines · **75** · 🆕
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Fresh Prints – Philippines · **77** · 🆕
-- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Kinsta – Philippines · **77** · 🆕
 
 ## 8x8 (1)
 
@@ -348,7 +347,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Philippines · **77** · 🆕
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Philippines · **77**
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **80**
 
 ## LEVEL (2)

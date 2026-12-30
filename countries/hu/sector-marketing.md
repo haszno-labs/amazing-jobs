@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-166 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+167 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -440,10 +440,11 @@ Haszno Score: **73**/100
 
 - [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **73**
 
-## MOL Group (2)
+## MOL Group (3)
 
 Haszno Score: **82**/100
 
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/779483) – Budapest · **82**
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **82**
 
@@ -701,6 +702,6 @@ Haszno Score: **82**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**
+- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **72**

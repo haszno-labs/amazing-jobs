@@ -2424,9 +2424,9 @@ Haszno Score: **57**/100
 
 ## Ecolab Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **83**
+- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **81**
 
 ## Elasio Agenzia per il Lavoro (1)
 

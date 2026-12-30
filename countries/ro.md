@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,021 open jobs · 553 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+2,021 open jobs · 553 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Concentrix Romania – Iași (Iași) · **76** · 🆕
 - [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL – București · **81** · 🆕
@@ -12,7 +12,6 @@
 - [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Wipro – Romania · **78** · 🆕
 - [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
-- [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -241,7 +240,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Romania · **73** · 🆕
+- [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Romania · **73**
 
 ## AllCloud (1)
 
@@ -1213,10 +1212,10 @@ Haszno Score: **70**/100
 
 ## DESIGN LUXURY SOLUTIONS S.R.L. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Consultant Închirieri Imobiliare](https://haszno.com/hu/allasok/kulso/618172) – București · **69**
-- [Sofer Personal - Zona de Nord](https://haszno.com/hu/allasok/kulso/548707) – București · **72**
+- [Sofer Personal - Zona de Nord](https://haszno.com/hu/allasok/kulso/548707) – București · **69**
 - [Manager Birou Vanzari](https://haszno.com/hu/allasok/kulso/544532) – București · **72**
 
 ## DHL SUPPLY CHAIN ROMANIA S.R.L. (1)
@@ -3502,9 +3501,9 @@ Haszno Score: **65**/100
 
 ## QUICK SMART CONSTRUCT S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – București · **69**
+- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – București · **67**
 
 ## RABEN LOGISTICS ROMANIA S.R.L. (1)
 
@@ -4171,9 +4170,9 @@ Haszno Score: **67**/100
 
 ## Software Mind (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Romania · **75**
+- [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Romania · **73**
 
 ## SOLARPRO S.R.L. (2)
 

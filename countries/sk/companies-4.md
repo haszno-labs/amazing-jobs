@@ -36,7 +36,7 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
-- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84** · 🆕
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
 - [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **75**
@@ -533,9 +533,9 @@ Haszno Score: **76**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **63**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **58**
 
 ## Reutter SK s.r.o. (4)
 
@@ -698,9 +698,9 @@ Haszno Score: **59**/100
 
 ## Roche (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **66**
 
 ## ROCKWOOL Slovensko, s.r.o. (1)
 
@@ -3287,6 +3287,12 @@ Haszno Score: **70**/100
 
 - [Servisný technik vysokozdvižných vozíkov](https://haszno.com/hu/allasok/kulso/591860) – Banskobystrický kraj · **70**
 
+## Starr (1)
+
+Haszno Score: **73**/100
+
+- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73** · 🆕
+
 ## STARS REALITY s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -4820,7 +4826,7 @@ Haszno Score: **70**/100
 
 - [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/787244) – Košice · **74** · 🆕
 - [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – Košice · **74**
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78**
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – Trenčín · **74**
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – Bratislava · **74**
 - [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
@@ -5297,9 +5303,9 @@ Haszno Score: **70**/100
 
 ## Torsus (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **56**
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **51**
 
 ## Torsus Slovakia, s. r. o. (12)
 
@@ -5964,10 +5970,11 @@ Haszno Score: **68**/100
 - [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**
 - [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
 
-## UNIQA Group Services (21)
+## UNIQA Group Services (22)
 
 Haszno Score: **66**/100
 
+- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – Nitra Region · **84**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – Nitra Region · **82**
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82**
@@ -5988,7 +5995,7 @@ Haszno Score: **66**/100
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **64**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **64**
 - [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **78**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **63**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **58**
 
 ## UNIQA Mgr. Erich Makai (1)
 
@@ -6463,10 +6470,11 @@ Haszno Score: **75**/100
 - [Asistent/ka predaja Karl Lagerfeld Aupark](https://haszno.com/hu/allasok/kulso/552745) – Einsteinova, Petržalka · **74**
 - [Asistent/ka predaja Camel Active Aupark](https://haszno.com/hu/allasok/kulso/552743) – Einsteinova, Petržalka · **74**
 
-## Vertiv (9)
+## Vertiv (10)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80** · 🆕
 - [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **78**
 - [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **80**
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **73**

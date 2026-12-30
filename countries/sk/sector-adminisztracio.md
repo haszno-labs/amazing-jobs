@@ -6,8 +6,8 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 - [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Trnavský samosprávny kraj – Starohájska, Trnava · **76** · 🆕
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
 
@@ -49,9 +49,9 @@ Haszno Score: **77**/100
 
 ## Adient (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **70**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **68**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -976,9 +976,9 @@ Haszno Score: **71**/100
 
 ## HORNBACH BAUMARKT CS (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – Ružinov · **64** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66** · 🆕
 
 ## Hornooravská nemocnica s poliklinikou Trstená (1)
 
@@ -2527,7 +2527,7 @@ Haszno Score: **64**/100
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **64**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **64**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **63**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **58**
 
 ## Universal Consulting s.r.o. (2)
 

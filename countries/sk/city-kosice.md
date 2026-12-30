@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-548 open jobs · 264 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+549 open jobs · 265 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,6 +46,12 @@ Haszno Score: **58**/100
 Haszno Score: **77**/100
 
 - [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **77**
+
+## Action (1)
+
+Haszno Score: **69**/100
+
+- [Zamestnanec predajne](https://haszno.com/hu/allasok/kulso/788576) – Košice · **69**
 
 ## AdNa, s.r.o. (1)
 
@@ -766,9 +772,9 @@ Haszno Score: **69**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 

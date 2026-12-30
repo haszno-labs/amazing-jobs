@@ -588,7 +588,7 @@ Haszno Score: **62**/100
 
 - [Senior Platform Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/785053) – Bratislava · **66**
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78** · 🆕
-- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **78**
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **73**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **75**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **75**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
@@ -1066,10 +1066,11 @@ Haszno Score: **59**/100
 
 - [Obchodný manažér pre západné Slovensko](https://haszno.com/hu/allasok/kulso/594635) – Slovakia · **59**
 
-## EY (3)
+## EY (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82** · 🆕
 - [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **77**
 - [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
@@ -2986,7 +2987,7 @@ Haszno Score: **77**/100
 
 ## GymBeam s.r.o. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Operátor Výroby](https://haszno.com/hu/allasok/kulso/774174) – Košice · **77**
 - [Senior Autonomous AI Systems Engineer](https://haszno.com/hu/allasok/kulso/594549) – Košice · **70**
@@ -2998,7 +2999,7 @@ Haszno Score: **78**/100
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/578980) – Košice · **81**
 - [Junior Autonomous AI Systems Engineer](https://haszno.com/hu/allasok/kulso/574845) – Košice · **79**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **84**
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **66**
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **61**
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
 
@@ -3053,9 +3054,9 @@ Haszno Score: **78**/100
 
 ## H&amp;M (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **58**
+- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **53**
 
 ## H&amp;O Group (2)
 
@@ -3521,9 +3522,9 @@ Haszno Score: **64**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
@@ -3668,10 +3669,10 @@ Haszno Score: **71**/100
 
 ## HORNBACH BAUMARKT CS (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – Ružinov · **64** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – Ružinov · **64**
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66** · 🆕
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
@@ -4248,9 +4249,9 @@ Haszno Score: **77**/100
 
 ## Imperial Brands PLC (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **66**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **61**
 
 ## IMPHACT s. r. o. (1)
 
@@ -6351,7 +6352,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82** · 🆕
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82**
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **75**
 - [Operátor/ka baliacej linky](https://haszno.com/hu/allasok/kulso/593891) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – Lučenecká cesta 1335/21, Zvolen-Bučina · **81**
@@ -6734,10 +6735,10 @@ Haszno Score: **78**/100
 
 ## Legend (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **76**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **71**
 
 ## Legendhotels Slovakia, s.r.o. (3)
 
@@ -6907,13 +6908,13 @@ Haszno Score: **67**/100
 
 ## Lenovo (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782654) – Bratislava · **80** · 🆕
 - [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/782650) – Bratislava · **80**
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **73**
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **60**
 
 ## Lenovo (Slovakia) s.r.o. (12)
 

@@ -352,9 +352,9 @@ Haszno Score: **68**/100
 
 ## Danfoss (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **77**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## Datacomp s.r.o. (1)
 
@@ -1012,9 +1012,9 @@ Haszno Score: **70**/100
 
 ## Merck Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **76**
+- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **71**
 
 ## MERKURY SHOP s.r.o. (1)
 

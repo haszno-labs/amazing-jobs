@@ -290,9 +290,9 @@ Haszno Score: **71**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **86**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **83**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,110 open jobs · 560 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+1,110 open jobs · 560 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Vybavovateľ/ka a organizátor/ka obradov](https://haszno.com/hu/allasok/kulso/787296) – Pieta pohrebná služba, s.r.o. – Bratislava · **78** · 🆕
 - [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – GEODIS Slovensko s.r.o. – Fraňa Mojtu, Nitra · **84** · 🆕
@@ -13,8 +13,6 @@
 - [Custody produktový špecialista (M/Ž)](https://haszno.com/hu/allasok/kulso/784802) – Tatra banka, a.s. – Bratislava · **84** · 🆕
 - [Landside Operations Specialist](https://haszno.com/hu/allasok/kulso/778956) – A.P. Moller - Maersk – Bratislava · **76** · 🆕
 - [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Gaddiel s.r.o – Žilina · **77** · 🆕
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -91,9 +89,9 @@ Haszno Score: **64**/100
 
 ## AFRY (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **64**
+- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **59**
 
 ## AGEL SK a.s. (3)
 
@@ -1855,7 +1853,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82** · 🆕
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82**
 
 ## KROS a.s. (2)
 
@@ -1891,10 +1889,10 @@ Haszno Score: **71**/100
 
 ## Legend (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **76**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **71**
 
 ## Lekárne Dr.Max (1)
 
@@ -1904,9 +1902,9 @@ Haszno Score: **71**/100
 
 ## Lenovo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **60**
 
 ## Lenovo (Slovakia) s.r.o. (6)
 
@@ -3449,7 +3447,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78**
 - [Property Development Manager](https://haszno.com/hu/allasok/kulso/579113) – Bratislava · **69**
 - [Špecialista/tka mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/575764) – Banskobystrický kraj · **65**
 

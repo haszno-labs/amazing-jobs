@@ -495,9 +495,9 @@ Haszno Score: **73**/100
 
 ## CloudTalk (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **75**
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **70**
 
 ## COFIDIS SA, pobočka zahraničnej banky (1)
 

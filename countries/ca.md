@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-389 open jobs · 233 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+390 open jobs · 233 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Newfold Digital – Greater Toronto Area, Canada · **78** · 🆕
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Mindrift – Canada · **77** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
 - [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada Soccer – Canada · **73** · 🆕
@@ -26,7 +27,6 @@
 - [Actuarial Analyst Intern](https://haszno.com/hu/allasok/kulso/782949) – Coalition – Canada · **75** · 🆕
 - [Remote Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/782979) – Brafton – Canada · **77** · 🆕
 - [Director of Enterprise Data](https://haszno.com/hu/allasok/kulso/783049) – insightsoftware – Canada · **70** · 🆕
-- [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Staples – Canada · **73** · 🆕
 
 ## 3Y Health (2)
 
@@ -666,7 +666,7 @@ Haszno Score: **75**/100
 
 - [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Canada · **77** · 🆕
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **77**
-- [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **72**
+- [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **70**
 
 ## Harris Global Business Services Inc. (1)
 
@@ -856,9 +856,9 @@ Haszno Score: **77**/100
 
 ## Level Access (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **70**
+- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **68**
 
 ## LG2 (1)
 
@@ -1048,10 +1048,11 @@ Haszno Score: **67**/100
 
 - [L3 Technical Support Engineer - Enterprise Networking &amp; AV Solution](https://haszno.com/hu/allasok/kulso/630765) – Canada · remote · **67**
 
-## Newfold Digital (1)
+## Newfold Digital (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **78** · 🆕
 - [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **71**
 
 ## Newfoundland Capital Corporation Limited (1)
@@ -1295,7 +1296,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Canada · **73** · 🆕
+- [Digital Print Expert - Wide Format Printing\: Weekend + 3 mid week days](https://haszno.com/hu/allasok/kulso/777820) – Canada · **73**
 - [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **73**
 
 ## StorMagic (1)
@@ -1406,9 +1407,9 @@ Haszno Score: **49**/100
 
 ## Trimble (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **72**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **70**
 
 ## Trolley (3)
 

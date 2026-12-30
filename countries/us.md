@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,132 open jobs · 7,247 companies · Haszno Score 72/100 · 🆕 513 new in 24 h
+10,132 open jobs · 7,247 companies · Haszno Score 72/100 · 🆕 481 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (513)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (481)
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/788369) – Tango – United States · **73** · 🆕
 - [Territory Manager - Minneapolis Metro Area](https://haszno.com/hu/allasok/kulso/788372) – Accuserve Solutions – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Wealth Strategist- Private Wealth Consulting](https://haszno.com/hu/allasok/kulso/788434) – Edward Jones – United States · **75** · 🆕
 - [Appointment Scheduler](https://haszno.com/hu/allasok/kulso/788437) – Plumbing &amp; Mechanical Systems of South Florida, Inc – United States · **81** · 🆕
 - [Senior Tax Strategist- Private Wealth](https://haszno.com/hu/allasok/kulso/788439) – Edward Jones – United States · **75** · 🆕
-- … 473 more, marked 🆕 in the company list (all parts)
+- … 441 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1309,10 +1309,10 @@ Haszno Score: **65**/100
 
 ## AHEAD (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Software Developer](https://haszno.com/hu/allasok/kulso/647929) – United States · **68**
-- [Security Analyst - Vulnerability Management](https://haszno.com/hu/allasok/kulso/637997) – United States · **68**
+- [Security Analyst - Vulnerability Management](https://haszno.com/hu/allasok/kulso/637997) – United States · **66**
 
 ## AI Fund (5)
 
@@ -1504,7 +1504,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Client Relations Coordinator](https://haszno.com/hu/allasok/kulso/777855) – United States · **73** · 🆕
+- [Client Relations Coordinator](https://haszno.com/hu/allasok/kulso/777855) – United States · **73**
 
 ## Alignment Health (3)
 
@@ -3005,7 +3005,7 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Senior Market Research &amp; Insights Strategist (Contract)](https://haszno.com/hu/allasok/kulso/782923) – United States · **75** · 🆕
-- [Revenue Operations Specialist](https://haszno.com/hu/allasok/kulso/777853) – United States · **75** · 🆕
+- [Revenue Operations Specialist](https://haszno.com/hu/allasok/kulso/777853) – United States · **75**
 
 ## AUGO (2)
 
@@ -7248,7 +7248,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Advisor, Strategic Account Manager (Open to remote) (Wichita, Kansas, US United](https://haszno.com/hu/allasok/kulso/777824) – United States · **77** · 🆕
+- [Advisor, Strategic Account Manager (Open to remote) (Wichita, Kansas, US United](https://haszno.com/hu/allasok/kulso/777824) – United States · **77**
 - [Electrical &amp; Instrumentation Senior Project Engineer](https://haszno.com/hu/allasok/kulso/647876) – United States · **72**
 - [Business Development Representative (Open to remote in the US) (Wayzata, Minneso](https://haszno.com/hu/allasok/kulso/569119) – United States · **70**
 
@@ -7540,9 +7540,9 @@ Haszno Score: **73**/100
 
 ## CCOF (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Financial Data &amp; Systems Analyst](https://haszno.com/hu/allasok/kulso/642877) – United States · remote · **68**
+- [Financial Data &amp; Systems Analyst](https://haszno.com/hu/allasok/kulso/642877) – United States · remote · **66**
 
 ## CD Acres LLC (1)
 
@@ -7799,7 +7799,7 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Senior Manager Sales- Inside (Remote, US)](https://haszno.com/hu/allasok/kulso/788480) – United States · **77** · 🆕
-- [Lead Software Engineer - Public Sector (Remote, US)](https://haszno.com/hu/allasok/kulso/777831) – United States · **77** · 🆕
+- [Lead Software Engineer - Public Sector (Remote, US)](https://haszno.com/hu/allasok/kulso/777831) – United States · **77**
 - [SOFTWARE ENGINEER II - AI-Native Development &amp; Rapid Prototyping (Remote, US)](https://haszno.com/hu/allasok/kulso/609460) – United States · **70**
 - [Senior Director, Enterprise Context and Governance (Remote, US)](https://haszno.com/hu/allasok/kulso/569246) – United States · **70**
 - [Partner Program Senior Manager (Remote, US)](https://haszno.com/hu/allasok/kulso/538038) – United States · **70**
@@ -7824,11 +7824,11 @@ Haszno Score: **73**/100
 
 ## CertiK (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Sr. Security Engineer (Penetration Testing)](https://haszno.com/hu/allasok/kulso/762052) – United States · remote · **85**
 - [Financial Analyst](https://haszno.com/hu/allasok/kulso/706483) – United States · remote · **85**
-- [Software Engineer (Engineer III to Principal) - Formal Methods](https://haszno.com/hu/allasok/kulso/642884) – United States · remote · **78**
+- [Software Engineer (Engineer III to Principal) - Formal Methods](https://haszno.com/hu/allasok/kulso/642884) – United States · remote · **76**
 
 ## Cerveza Acres, LLC (1)
 
@@ -8698,10 +8698,10 @@ Haszno Score: **65**/100
 
 ## Clasp (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Full Stack Engineer, Lending](https://haszno.com/hu/allasok/kulso/642883) – United States · remote · **73**
-- [Director of Product, Clasp Student Finance](https://haszno.com/hu/allasok/kulso/642869) – United States · remote · **71**
+- [Senior Full Stack Engineer, Lending](https://haszno.com/hu/allasok/kulso/642883) – United States · remote · **71**
+- [Director of Product, Clasp Student Finance](https://haszno.com/hu/allasok/kulso/642869) – United States · remote · **69**
 
 ## ClassDojo (2)
 
@@ -9254,7 +9254,7 @@ Haszno Score: **81**/100
 
 - [Summer Internship - Billing Financial Systems](https://haszno.com/hu/allasok/kulso/784080) – United States · **81** · 🆕
 - [Data Center AI and Software Development Intern](https://haszno.com/hu/allasok/kulso/782963) – United States · **81** · 🆕
-- [Summer Internship\: Solutions Engineering](https://haszno.com/hu/allasok/kulso/777861) – United States · **81** · 🆕
+- [Summer Internship\: Solutions Engineering](https://haszno.com/hu/allasok/kulso/777861) – United States · **81**
 
 ## Colorado Federal Agency Inc. (1)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 53 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+63 open jobs · 52 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,12 +126,6 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **78**
-
-## Egis Pharmaceuticals PLC (1)
-
-Haszno Score: **70**/100
-
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **70**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 

@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-512 open jobs · 258 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+514 open jobs · 259 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Revalize – Slovakia · remote · **78** · 🆕
 - [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
 - [Business development manager (new acquisitions in the field of Private Security Service) (m/f)](https://haszno.com/hu/allasok/kulso/787263) – PRO Business Solutions s.r.o. – Bratislava region · **88** · 🆕
@@ -29,6 +30,12 @@ Haszno Score: **84**/100
 Haszno Score: **76**/100
 
 - [Sales Engineer – Robotika a automatizácia](https://haszno.com/hu/allasok/kulso/633639) – Prešovský kraj, Košický kraj · **76**
+
+## Action (1)
+
+Haszno Score: **69**/100
+
+- [Zamestnanec predajne](https://haszno.com/hu/allasok/kulso/788576) – Košice · **69**
 
 ## Action Slovakia s.r.o. (6)
 
@@ -484,9 +491,9 @@ Haszno Score: **79**/100
 
 ## ESET, spol. s r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **78**
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **73**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 
 ## EU Poultry s.r.o. (1)
@@ -639,9 +646,9 @@ Haszno Score: **77**/100
 
 ## H&amp;M (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **58**
+- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **53**
 
 ## Haspo.sk s. r. o. (1)
 
@@ -732,9 +739,9 @@ Haszno Score: **67**/100
 
 ## Imperial Brands PLC (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **66**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **61**
 
 ## Inalfa Roof Systems Group (1)
 
@@ -1333,9 +1340,9 @@ Haszno Score: **73**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **63**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **58**
 
 ## Revalize (1)
 
@@ -1729,10 +1736,11 @@ Haszno Score: **76**/100
 
 - [Asistent/ka predaja do predajne GANT, Aupark, Košice](https://haszno.com/hu/allasok/kulso/774128) – Košice · **76**
 
-## Vertiv (1)
+## Vertiv (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80** · 🆕
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **73**
 
 ## VERY GOODIES SK s. r. o. (1)

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,688 open jobs · 1,100 companies · Haszno Score 76/100 · 🆕 31 new in 24 h
+4,688 open jobs · 1,100 companies · Haszno Score 76/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,7 +24,7 @@ Haszno Score: **76**/100
 - [Temporary Credit Controller needed ASAP!](https://haszno.com/hu/allasok/kulso/784775) – Wokingham · **73**
 - [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **78**
 - [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **80**
-- [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **76**
+- [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **73**
 - [Customer Services Temporary - 6 Months](https://haszno.com/hu/allasok/kulso/753938) – Crawley · **80**
 - [School Administrator Temporary](https://haszno.com/hu/allasok/kulso/753937) – Crawley · **76**
 - [Call Centre Agent - Temporary](https://haszno.com/hu/allasok/kulso/753936) – Burgess Hill · **76**
@@ -506,10 +506,10 @@ Haszno Score: **71**/100
 
 ## RNLI (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Site Reliability Engineer - Temporary (up to 12 months)](https://haszno.com/hu/allasok/kulso/772050) – Poole · **74**
-- [Technician (Inflatable Boat) - Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/753943) – Poole · **74**
+- [Technician (Inflatable Boat) - Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/753943) – Poole · **72**
 
 ## Robert Half (20)
 
@@ -1205,9 +1205,9 @@ Haszno Score: **75**/100
 
 ## Supreme Recruitment Ltd (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Seasonal Road Sweeping Team Member](https://haszno.com/hu/allasok/kulso/753941) – Greenford · **81**
+- [Seasonal Road Sweeping Team Member](https://haszno.com/hu/allasok/kulso/753941) – Greenford · **79**
 
 ## Surecall Recruitment (1)
 
@@ -1689,9 +1689,9 @@ Haszno Score: **79**/100
 
 ## The Work Shop (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Part Time Temporary Forklift Driver](https://haszno.com/hu/allasok/kulso/787602) – Nursling · **67**
+- [Part Time Temporary Forklift Driver](https://haszno.com/hu/allasok/kulso/787602) – Nursling · **64**
 
 ## Thefutureworks (1)
 
@@ -2045,7 +2045,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – United Kingdom · **73** · 🆕
+- [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – United Kingdom · **73**
 
 ## University College Birmingham (4)
 
@@ -2497,7 +2497,7 @@ Haszno Score: **74**/100
 - [Cafe Team Manager](https://haszno.com/hu/allasok/kulso/565967) – London · **66**
 - [Team Manager - Ambient](https://haszno.com/hu/allasok/kulso/554412) – Kettering · **71**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/554411) – Jersey · **71**
-- [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **78**
+- [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **75**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **78**
 - [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **78**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **76**

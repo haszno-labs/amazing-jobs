@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-584 open jobs · 367 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+583 open jobs · 366 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,9 +166,9 @@ Haszno Score: **71**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [CAO/CAMO manager](https://haszno.com/hu/allasok/kulso/660529) – Pogany · **80**
+- [CAO/CAMO manager](https://haszno.com/hu/allasok/kulso/660529) – Pogany · **78**
 
 ## Békés Megyei Központi Kórház (1)
 
@@ -848,9 +848,9 @@ Haszno Score: **78**/100
 
 ## Haworth Schweiz AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Managing Director Germany &amp; Switzerland](https://haszno.com/hu/allasok/kulso/660530) – Hungary · **65**
+- [Managing Director Germany &amp; Switzerland](https://haszno.com/hu/allasok/kulso/660530) – Hungary · **63**
 
 ## Heed Dmc Kft. (1)
 
@@ -894,9 +894,9 @@ Haszno Score: **78**/100
 
 ## Hire-One Kft (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **80**
+- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **75**
 
 ## Hireload (1)
 
@@ -945,9 +945,9 @@ Haszno Score: **73**/100
 
 ## Hun Trade Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **73**
+- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **71**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -2015,9 +2015,9 @@ Haszno Score: **76**/100
 
 ## Spar Magyarország Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Bicske · **80**
+- [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Bicske · **78**
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **83**
 
 ## Sports Direct (1)
@@ -2209,12 +2209,6 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/760906) – Zalaszentgrot · **78**
-
-## UNION Biztosító (1)
-
-Haszno Score: **59**/100
-
-- [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **59**
 
 ## UNIQA Biztosító (2)
 

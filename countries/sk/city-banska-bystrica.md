@@ -1,12 +1,8 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-193 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+193 open jobs · 132 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – TESCO STORES SR, a.s. – Banská Bystrica · **78** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -739,7 +735,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78** · 🆕
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78**
 
 ## TESEC, s.r.o. (1)
 

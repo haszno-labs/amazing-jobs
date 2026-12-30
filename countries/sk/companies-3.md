@@ -1671,9 +1671,9 @@ Haszno Score: **79**/100
 
 ## Merck Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **76**
+- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **71**
 - [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **71**
 
 ## Merck Sharp &amp; Dohme, s.r.o. (1)
@@ -3766,10 +3766,10 @@ Haszno Score: **71**/100
 
 ## O'Reilly Auto Parts (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **75**
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **60**
 
 ## O2 Financial Services s.r.o. (1)
 
@@ -4142,7 +4142,7 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84**
-- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **84**
+- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **79**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **64**
 - [Zriaďovač/ka vstrekolisov \_víkendová zmena (Nastavovač/ka, Zoraďovač/ka)](https://haszno.com/hu/allasok/kulso/594774) – Priemyselná 1, Hlohovec-Šulekovo · **64**

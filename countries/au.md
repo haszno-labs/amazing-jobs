@@ -16,9 +16,9 @@ Haszno Score: **62**/100
 
 ## Airlock Digital (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **65**
+- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **63**
 
 ## Ajax Systems (1)
 

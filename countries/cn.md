@@ -163,9 +163,9 @@ Haszno Score: **81**/100
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **70**
+- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **68**
 
 ## Crown Bioscience (2)
 
@@ -199,9 +199,9 @@ Haszno Score: **76**/100
 
 ## Ergomed (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **75**
+- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **73**
 
 ## EverAI (1)
 

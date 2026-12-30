@@ -1,13 +1,12 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Marshall Ablakgyar Kft. – Eger · **78** · 🆕
-- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Mubea Aerostructures Zrt. – Eger · **78** · 🆕
 
 ## Bardi Auto (1)
 
@@ -65,7 +64,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78** · 🆕
+- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78**
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 

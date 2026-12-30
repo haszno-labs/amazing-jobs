@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **71**
 
 ## Lidl (1)
 

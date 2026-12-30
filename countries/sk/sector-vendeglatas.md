@@ -1,8 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-130 open jobs · 84 companies · Haszno Score 73/100
+131 open jobs · 85 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – EY – Bratislava · **82** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -134,6 +138,12 @@ Haszno Score: **65**/100
 
 - [Chyžná/ upratovačka v Hoteli Zochova chata\* - Zabezpečíte kvalitný pobyt našich hostí](https://haszno.com/hu/allasok/kulso/595214) – Modra-Piesok · **62**
 - [Hľadáme skúseného kuchára pre Hotel Zochova chata\*\*\*\*](https://haszno.com/hu/allasok/kulso/590360) – Modra-Piesok, Okres Pezinok · **67**
+
+## EY (1)
+
+Haszno Score: **82**/100
+
+- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82** · 🆕
 
 ## FBS-SK s. r. o. (1)
 

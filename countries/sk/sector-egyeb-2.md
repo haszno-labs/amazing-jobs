@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,798 open jobs · 2,208 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+4,798 open jobs · 2,208 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

@@ -1,10 +1,10 @@
 # Peru
 
-84 open jobs · 22 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+84 open jobs · 22 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno mañan](https://haszno.com/hu/allasok/kulso/788450) – Partner Service SAC – Peru · **83** · 🆕
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno tarde](https://haszno.com/hu/allasok/kulso/788517) – Partner Service SAC – Peru · **83** · 🆕
@@ -15,8 +15,6 @@
 - [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – GEA Internacional – Peru · **65** · 🆕
 - [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – MDY – Peru · **75** · 🆕
 - [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Universidad Continental – Peru · **70** · 🆕
-- [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – GEA Internacional – Peru · **75** · 🆕
-- [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Atento – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -40,7 +38,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **75** · 🆕
+- [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **75**
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **75**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **75**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Peru · **75**
@@ -90,7 +88,7 @@ Haszno Score: **70**/100
 - [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **75**
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **75**
 - [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – Peru · **65**
-- [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **75** · 🆕
+- [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **75**
 - [Asesor de Call Center / Trabajo remoto desde casa / Gana hasta S/1800 + / Todo V](https://haszno.com/hu/allasok/kulso/771645) – Peru · **75**
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **70**
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **70**

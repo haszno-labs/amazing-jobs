@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-157 open jobs · 100 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+157 open jobs · 100 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Paylocity – Guadalajara, Jalisco, Mexico · **75** · 🆕
 - [Docente virtual de Organización de Eventos - Jornada AM](https://haszno.com/hu/allasok/kulso/788435) – Aprende Institute – Mexico · **77** · 🆕
@@ -30,7 +30,6 @@
 - [Sr. Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/782897) – Mitek Systems – Mexico · **75** · 🆕
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Concentrix – Mexico · **77** · 🆕
 - [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – CommIT – Mexico · **77** · 🆕
-- [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mission Inbox – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -412,7 +411,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mexico · **73** · 🆕
+- [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mexico · **73**
 
 ## Mitek Systems (1)
 

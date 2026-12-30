@@ -61,11 +61,11 @@ Haszno Score: **74**/100
 
 ## GymBeam s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Customer Care Agent s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/585528) – Košice · **79**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **84**
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **66**
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **61**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -169,9 +169,9 @@ Haszno Score: **78**/100
 
 ## Roche (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **66**
 
 ## Silcotec Europe (SK) s. r. o. (1)
 
@@ -205,9 +205,9 @@ Haszno Score: **73**/100
 
 ## Torsus (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **56**
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **51**
 
 ## UNIQA Group Services (1)
 

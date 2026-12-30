@@ -185,9 +185,9 @@ Haszno Score: **68**/100
 
 ## Hire-One Kft (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **80**
+- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **75**
 
 ## Intersnack Magyarország Kft. (1)
 

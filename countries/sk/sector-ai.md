@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-61 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+62 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -244,10 +244,11 @@ Haszno Score: **74**/100
 - [AI Architect](https://haszno.com/hu/allasok/kulso/576827) – Bratislava · **73**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **75**
 
-## UNIQA Group Services (2)
+## UNIQA Group Services (3)
 
-Haszno Score: **59**/100
+Haszno Score: **67**/100
 
+- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – Nitra Region · **84**
 - [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **57**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **61**
 

@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-712 open jobs · 103 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
+713 open jobs · 104 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -482,6 +482,12 @@ Haszno Score: **72**/100
 - [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75** · 🆕
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **68**
 
+## Lenovo (1)
+
+Haszno Score: **80**/100
+
+- [Senior AI Platform Engineer (Generative &amp; Agentic AI)](https://haszno.com/hu/allasok/kulso/789097) – Warsaw, Mazowieckie, Poland · remote · **80**
+
 ## Lingaro (6)
 
 Haszno Score: **76**/100
@@ -790,9 +796,9 @@ Haszno Score: **79**/100
 
 ## Nagarro (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **75**
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **73**
 
 ## Navro (1)
 

@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-251 open jobs · 36 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+251 open jobs · 36 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – adesso Schweiz AG – Basel, Switzerland · **84** · 🆕
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Nestlé – Elvetia · **78** · 🆕
@@ -14,7 +14,6 @@
 - [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Bini's Travel – Switzerland · **75** · 🆕
 - [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Bini's Travel – Switzerland · **75** · 🆕
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
-- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – ifeel – Switzerland · **70** · 🆕
 
 ## ABB (21)
 
@@ -144,7 +143,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – Switzerland · **70** · 🆕
+- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – Switzerland · **70**
 
 ## Luware (1)
 

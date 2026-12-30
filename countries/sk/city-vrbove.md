@@ -6,10 +6,10 @@
 
 ## Danfoss (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **77**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 

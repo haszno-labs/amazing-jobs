@@ -455,9 +455,9 @@ Haszno Score: **52**/100
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **71**
 
 ## Körös-Vidéki Vízügyi Igazgatóság (1)
 

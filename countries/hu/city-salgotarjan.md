@@ -40,9 +40,9 @@ Haszno Score: **83**/100
 
 ## Meh Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **76**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **73**
 
 ## Nograd Varmegyei Szent Lazar Kórház (12)
 

@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,798 open jobs · 2,208 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+4,798 open jobs · 2,208 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 - [Pracovník pohrebnej služby](https://haszno.com/hu/allasok/kulso/787297) – Pieta pohrebná služba, s.r.o. – Bratislava · **78** · 🆕
 - [Montážny borec/borkyňa](https://haszno.com/hu/allasok/kulso/787294) – Systemair Production a. s. – Systemair production, Hlavná, Kalinkovo · **76** · 🆕
 - [Miesič - výroba cesta](https://haszno.com/hu/allasok/kulso/787293) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **78** · 🆕
@@ -5832,9 +5833,9 @@ Haszno Score: **71**/100
 
 ## HORNBACH BAUMARKT CS (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – Ružinov · **64**
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66** · 🆕
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T11:11:30.584Z</updated>
+  <updated>2026-12-30T12:11:31.966Z</updated>
+  <entry>
+    <title>Senior Software Engineer - AI – Newfold Digital</title>
+    <id>https://haszno.com/hu/allasok/kulso/789103</id>
+    <link href="https://haszno.com/hu/allasok/kulso/789103"/>
+    <published>2026-12-30T11:44:07.424Z</published>
+    <updated>2026-12-30T11:44:07.424Z</updated>
+    <summary>Greater Toronto Area, Canada · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Finance Expert (FP&amp;A / Controllership / Accounting Ops): AI Evaluation – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/788390</id>
@@ -397,13 +405,5 @@
     <published>2026-12-27T21:49:12.000Z</published>
     <updated>2026-12-27T21:49:12.000Z</updated>
     <summary>Canada · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Cybersecurity Vulnerability Engineer – Thales</title>
-    <id>https://haszno.com/hu/allasok/kulso/747719</id>
-    <link href="https://haszno.com/hu/allasok/kulso/747719"/>
-    <published>2026-12-27T21:34:58.000Z</published>
-    <updated>2026-12-27T21:34:58.000Z</updated>
-    <summary>Canada · Haszno Score 73/100</summary>
   </entry>
 </feed>

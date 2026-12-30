@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-735 open jobs · 377 companies · Haszno Score 74/100
+736 open jobs · 378 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -218,6 +218,12 @@ Haszno Score: **79**/100
 
 - [Montážny technik (m/ž)](https://haszno.com/hu/allasok/kulso/575095) – Košice · **79**
 - [Technik chladenia (m/ž)](https://haszno.com/hu/allasok/kulso/575089) – Košice · **79**
+
+## Axiom Technologies (1)
+
+Haszno Score: **78**/100
+
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/788577) – Bratislava · remote · **78**
 
 ## Baker Hughes Slovakia, s.r.o. (1)
 
@@ -940,9 +946,9 @@ Haszno Score: **75**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (1)
 
@@ -1713,7 +1719,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **84**
+- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **79**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **66**
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**

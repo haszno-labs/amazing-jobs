@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T11:11:30.584Z</updated>
+  <updated>2026-12-30T12:11:31.966Z</updated>
   <entry>
     <title>Tattoo Artist – Tattooed Budapest</title>
     <id>https://haszno.com/hu/allasok/kulso/788143</id>
@@ -53,6 +53,38 @@
     <published>2026-12-30T07:43:21.917Z</published>
     <updated>2026-12-30T07:43:21.917Z</updated>
     <summary>Portland, OR · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>HR kontrolling gyakornok – Mind-Diák Iskolaszövetkezet</title>
+    <id>https://haszno.com/hu/allasok/kulso/789201</id>
+    <link href="https://haszno.com/hu/allasok/kulso/789201"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Budapest VIII. · Haszno Score 86/100</summary>
+  </entry>
+  <entry>
+    <title>Vizes ballon címkézés – Mind-Diák Iskolaszövetkezet</title>
+    <id>https://haszno.com/hu/allasok/kulso/789200</id>
+    <link href="https://haszno.com/hu/allasok/kulso/789200"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Budapest IX. · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Ha újra építenéd a karrieredet,gyere hozzánk értékesítőnek – Smart Ingatlan</title>
+    <id>https://haszno.com/hu/allasok/kulso/789109</id>
+    <link href="https://haszno.com/hu/allasok/kulso/789109"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Budapest XV. kerület · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Ha az új évben új céljaid is lesznek, megvalósításához gyere értékesítőnek – Smart Ingatlan</title>
+    <id>https://haszno.com/hu/allasok/kulso/789107</id>
+    <link href="https://haszno.com/hu/allasok/kulso/789107"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Budapest · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Felszolgáló- diákmunka | Diák Navigátor – Diák-Navigátor Iskolaszövetkezet</title>
@@ -373,37 +405,5 @@
     <published>2026-12-29T16:08:26.000Z</published>
     <updated>2026-12-29T16:08:26.000Z</updated>
     <summary>Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Műszaki/IT technikus – Pannonjob Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/781658</id>
-    <link href="https://haszno.com/hu/allasok/kulso/781658"/>
-    <published>2026-12-29T16:08:23.000Z</published>
-    <updated>2026-12-29T16:08:23.000Z</updated>
-    <summary>Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Üzemviteli munkatárs – Pannonjob Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/781560</id>
-    <link href="https://haszno.com/hu/allasok/kulso/781560"/>
-    <published>2026-12-29T16:08:20.000Z</published>
-    <updated>2026-12-29T16:08:20.000Z</updated>
-    <summary>Székesfehérvár · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Gépkezelő – Pannonjob Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/781561</id>
-    <link href="https://haszno.com/hu/allasok/kulso/781561"/>
-    <published>2026-12-29T16:08:17.000Z</published>
-    <updated>2026-12-29T16:08:17.000Z</updated>
-    <summary>Székesfehérvár · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Bolti eladó – Korona Zrt.</title>
-    <id>https://haszno.com/hu/allasok/kulso/781562</id>
-    <link href="https://haszno.com/hu/allasok/kulso/781562"/>
-    <published>2026-12-29T15:49:08.000Z</published>
-    <updated>2026-12-29T15:49:08.000Z</updated>
-    <summary>Székesfehérvár · Haszno Score 78/100</summary>
   </entry>
 </feed>

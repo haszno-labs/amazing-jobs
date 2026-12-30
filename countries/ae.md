@@ -1,12 +1,8 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-32 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+32 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – Jobgether – United Arab Emirates · remote · **80** · 🆕
 
 ## AE Studio (1)
 
@@ -147,7 +143,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **80**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – United Arab Emirates · remote · **80** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – United Arab Emirates · remote · **80**
 
 ## Kong Inc. (1)
 

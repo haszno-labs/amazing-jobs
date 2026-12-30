@@ -1,12 +1,8 @@
 # Prešov · Slovakia – Szlovákia
 
-195 open jobs · 114 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+195 open jobs · 114 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – KRONOSPAN, s.r.o. – Presov · **82** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -332,7 +328,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82** · 🆕
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82**
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **75**
 
 ## LABAŠ s.r.o. (1)

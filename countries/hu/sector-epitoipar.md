@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 202 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+290 open jobs · 202 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – BMW Group – Debrecen · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/781681) – Lanzs Kft. – Nyíregyháza · **78** · 🆕
@@ -21,7 +21,6 @@
 - [Villamosrendszer-üzemeltető](https://haszno.com/hu/allasok/kulso/781634) – Tatabanya Eromu Kft. – Tatabánya · **78** · 🆕
 - [Víz-gáz-fűtésszerelő / épületgépész technikus](https://haszno.com/hu/allasok/kulso/781667) – Jakab Kft. – Siófok · **78** · 🆕
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/781668) – Mav Palyamukodtetesi Zrt. – Fonyod · **78** · 🆕
-- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Mubea Aerostructures Zrt. – Eger · **78** · 🆕
 
 ## AFRY (1)
 
@@ -837,7 +836,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78** · 🆕
+- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78**
 
 ## MŰISZ Iskolaszövetkezet (6)
 
@@ -934,10 +933,10 @@ Haszno Score: **85**/100
 
 ## Profession Services (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **77**
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/641897) – Hungary · **72**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/641897) – Hungary · **70**
 - [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Hungary · **75**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/546224) – Hungary · **70**
 

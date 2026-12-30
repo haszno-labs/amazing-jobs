@@ -358,6 +358,12 @@ Haszno Score: **55**/100
 
 - [Advokát / Advokátka](https://haszno.com/hu/allasok/kulso/595171) – Mlynské nivy 10, Bratislava · **55**
 
+## Action (1)
+
+Haszno Score: **69**/100
+
+- [Zamestnanec predajne](https://haszno.com/hu/allasok/kulso/788576) – Košice · **69**
+
 ## Action Slovakia s.r.o. (7)
 
 Haszno Score: **69**/100
@@ -417,9 +423,9 @@ Haszno Score: **71**/100
 
 ## Adient (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **70**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **68**
 
 ## Adient Slovakia s.r.o. (2)
 
@@ -561,9 +567,9 @@ Haszno Score: **76**/100
 
 ## AFRY (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **64**
+- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **59**
 
 ## AG - EXPERT, s.r.o. (1)
 
@@ -2386,6 +2392,12 @@ Haszno Score: **70**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **71**
 - [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **69**
+
+## Axiom Technologies (1)
+
+Haszno Score: **78**/100
+
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/788577) – Bratislava · remote · **78**
 
 ## AXIS-DENT, s.r.o. (3)
 
@@ -4763,10 +4775,10 @@ Haszno Score: **76**/100
 
 ## CloudTalk (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **71**
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **75**
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **70**
 
 ## Človek v ohrození, n.o. (1)
 
@@ -5624,7 +5636,7 @@ Haszno Score: **73**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **77**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **67**

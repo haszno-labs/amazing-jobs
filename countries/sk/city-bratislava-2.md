@@ -1,10 +1,25 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,595 open jobs · 997 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+2,598 open jobs · 999 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–Z](city-bratislava.md) · **Z**
+
+## Zbor väzenskej a justičnej stráže (2)
+
+Haszno Score: **60**/100
+
+- [IT Integračný analytik/ Integračná analytička](https://haszno.com/hu/allasok/kulso/594602) – Bratislava · **58**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/564299) – Bratislava · **61**
+
+## Zebra Technologies Slovakia s.r.o. (3)
+
+Haszno Score: **67**/100
+
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **62**
 
 ## Železnice Slovenskej republiky (9)
 

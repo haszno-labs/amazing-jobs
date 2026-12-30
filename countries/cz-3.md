@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,802 open jobs · 4,560 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,803 open jobs · 4,561 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2171,9 +2171,9 @@ Haszno Score: **64**/100
 
 ## Shiftiary s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Manažer/ka péče o klienty pro software na plánování směn ve zdravotnictví 🏥](https://haszno.com/hu/allasok/kulso/544382) – Praha · **76**
+- [Manažer/ka péče o klienty pro software na plánování směn ve zdravotnictví 🏥](https://haszno.com/hu/allasok/kulso/544382) – Praha · **72**
 
 ## SHISHANG s.r.o. (1)
 
@@ -6080,9 +6080,9 @@ Haszno Score: **70**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – Brno, South Moravia, Czech Republic · **76**
+- [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – Brno, South Moravia, Czech Republic · **71**
 
 ## Unique People spółka z ograniczoną odpowiedzialnością (2)
 

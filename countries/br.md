@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-317 open jobs · 196 companies · Haszno Score 71/100 · 🆕 40 new in 24 h
+318 open jobs · 197 companies · Haszno Score 71/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – MadeinWeb – Brazil · **73** · 🆕
 - [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – BRQ – Brazil · **75** · 🆕
@@ -45,7 +45,6 @@
 - [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Asaas – Brazil · **73** · 🆕
 - [Analista de Qualidade (QA) Júnior](https://haszno.com/hu/allasok/kulso/777807) – 7COMm – Brazil · **73** · 🆕
 - [Aprendiz Paulista - Desenvolvimento de Sistemas](https://haszno.com/hu/allasok/kulso/777816) – Viceri SEIDOR – Brazil · **70** · 🆕
-- [Account Executive](https://haszno.com/hu/allasok/kulso/777832) – Sigga Technologies – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -276,6 +275,12 @@ Haszno Score: **72**/100
 - [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – Brazil · **75** · 🆕
 - [Senior Sonar Technical Consultant](https://haszno.com/hu/allasok/kulso/569126) – Brazil · **68**
 
+## Capgemini (1)
+
+Haszno Score: **76**/100
+
+- [Engenheiro/Engenheira de Prompts \| IA Generativa](https://haszno.com/hu/allasok/kulso/789098) – Recife, Pernambuco, Brazil · **76**
+
 ## Capgemini Technology Services (2)
 
 Haszno Score: **71**/100
@@ -347,9 +352,9 @@ Haszno Score: **70**/100
 
 ## CloudPay (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – Brazil, Costa Rica · **72**
+- [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – Brazil, Costa Rica · **70**
 
 ## Codex (1)
 
@@ -840,9 +845,9 @@ Haszno Score: **68**/100
 
 ## MedSênior Brasil (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de CRM](https://haszno.com/hu/allasok/kulso/637980) – Brazil · **65**
+- [Analista de CRM](https://haszno.com/hu/allasok/kulso/637980) – Brazil · **63**
 
 ## Mercado Livre Brasil (1)
 
@@ -1085,7 +1090,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/777832) – Brazil · **70** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/777832) – Brazil · **70**
 
 ## SoftExpert (1)
 
