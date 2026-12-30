@@ -1059,11 +1059,11 @@ Haszno Score: **75**/100
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmazujvaros · **78**
 - [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmazujvaros · **78**
-- [Pék](https://haszno.com/hu/allasok/kulso/467528) – Balmazujvaros · **76**
+- [Pék](https://haszno.com/hu/allasok/kulso/467528) – Balmazujvaros · **73**
 
 ## Balogh Teszta Zrt. (1)
 
@@ -2565,9 +2565,9 @@ Haszno Score: **83**/100
 
 ## Comscore, Inc. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/685104) – Portland, OR · **86**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/685104) – Portland, OR · **81**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
@@ -4853,7 +4853,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80** · 🆕
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80**
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **80**
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Budapest · **80**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **80**
@@ -8971,9 +8971,9 @@ Haszno Score: **68**/100
 
 ## Mossbau Építőipari Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **75**
 
 ## Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities (1)
 

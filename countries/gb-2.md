@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1155,9 +1155,9 @@ Haszno Score: **75**/100
 
 ## Stripe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Risk Partnerships Manager, Banks &amp; Treasury](https://haszno.com/hu/allasok/kulso/529675) – United Kingdom · **70**
+- [Risk Partnerships Manager, Banks &amp; Treasury](https://haszno.com/hu/allasok/kulso/529675) – United Kingdom · **65**
 
 ## Strive Supply Chain (1)
 
@@ -1237,9 +1237,9 @@ Haszno Score: **72**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **88**
+- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **83**
 
 ## Synergy Plus Recruitment Ltd (1)
 
@@ -1749,10 +1749,10 @@ Haszno Score: **82**/100
 
 ## TJX (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **72**
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **72**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **65**

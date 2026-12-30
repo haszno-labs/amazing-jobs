@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,350 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,338 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,350)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,338)
 
 - [Montör till produktion!](https://haszno.com/hu/allasok/kulso/783386) – OnePartnerGroup GGVV AB – Vaggeryd · **84** · 🆕
 - [Är du intresserad av att jobba som montör på 3M?](https://haszno.com/hu/allasok/kulso/783385) – OnePartnerGroup GGVV AB – Värnamo · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Gymmedarbetare (50%) till Fitness24Seven Kalmar](https://haszno.com/hu/allasok/kulso/781822) – Fitness 24Seven AB – Kalmar · **84** · 🆕
 - [Expert industriell cybersäkerhet CRA och IEC 62443 (Örebro)](https://haszno.com/hu/allasok/kulso/781823) – Soros Consulting AB – Örebro · **84** · 🆕
 - [Vårdenhetschef vuxenpsykiatriska mottagningen Strömstad](https://haszno.com/hu/allasok/kulso/781824) – VÄSTRA GÖTALANDSREGIONEN – Strömstad · **76** · 🆕
-- … 1,310 more, marked 🆕 in the company list (all parts)
+- … 1,298 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2424,7 +2424,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Kontaktpersoner sökes](https://haszno.com/hu/allasok/kulso/772257) – Askersund · **76** · 🆕
+- [Kontaktpersoner sökes](https://haszno.com/hu/allasok/kulso/772257) – Askersund · **76**
 - [Sommarvikarier 2027 Funktionsstöd och Personlig assistans](https://haszno.com/hu/allasok/kulso/700728) – Askersund · **74**
 - [Personlig assistent](https://haszno.com/hu/allasok/kulso/632924) – Askersund · **71**
 - [Sjuksköterskor till Askersunds kommun](https://haszno.com/hu/allasok/kulso/605797) – Askersund · **69**
@@ -3873,14 +3873,14 @@ Haszno Score: **72**/100
 
 - [Stödassistent till boende inom socialpsykiatrin](https://haszno.com/hu/allasok/kulso/779955) – Borås · **76** · 🆕
 - [Socialsekreterare till Multikompetent resurs](https://haszno.com/hu/allasok/kulso/779850) – Borås · **76** · 🆕
-- [Skoladministratör med samordnande roll till Erikslund](https://haszno.com/hu/allasok/kulso/772255) – Borås · **76** · 🆕
-- [Enhetschef inom kommunal primärvård](https://haszno.com/hu/allasok/kulso/772254) – Borås · **76** · 🆕
-- [Lärare årskurs 4-6, matematik och NO på Sjöboskolan](https://haszno.com/hu/allasok/kulso/772253) – Borås · **76** · 🆕
-- [Förskollärare på Äsperedsgårdens förskola](https://haszno.com/hu/allasok/kulso/772252) – Borås · **76** · 🆕
-- [Barnskötare på nya resursavdelningen Ugglan, Bäckaryds förskola](https://haszno.com/hu/allasok/kulso/772251) – Borås · **76** · 🆕
-- [Teamledare till Dialogcentrum](https://haszno.com/hu/allasok/kulso/772250) – Borås · **76** · 🆕
-- [Förskollärare på nya resursavdelningen Ugglan, Bäckaryds förskola](https://haszno.com/hu/allasok/kulso/772249) – Borås · **76** · 🆕
-- [Behandlingsassistent till HVB Torstensonsgatan](https://haszno.com/hu/allasok/kulso/772248) – Borås · **76** · 🆕
+- [Skoladministratör med samordnande roll till Erikslund](https://haszno.com/hu/allasok/kulso/772255) – Borås · **76**
+- [Enhetschef inom kommunal primärvård](https://haszno.com/hu/allasok/kulso/772254) – Borås · **76**
+- [Lärare årskurs 4-6, matematik och NO på Sjöboskolan](https://haszno.com/hu/allasok/kulso/772253) – Borås · **76**
+- [Förskollärare på Äsperedsgårdens förskola](https://haszno.com/hu/allasok/kulso/772252) – Borås · **76**
+- [Barnskötare på nya resursavdelningen Ugglan, Bäckaryds förskola](https://haszno.com/hu/allasok/kulso/772251) – Borås · **76**
+- [Teamledare till Dialogcentrum](https://haszno.com/hu/allasok/kulso/772250) – Borås · **76**
+- [Förskollärare på nya resursavdelningen Ugglan, Bäckaryds förskola](https://haszno.com/hu/allasok/kulso/772249) – Borås · **76**
+- [Behandlingsassistent till HVB Torstensonsgatan](https://haszno.com/hu/allasok/kulso/772248) – Borås · **76**
 - [Anläggningsarbetare, asfalt](https://haszno.com/hu/allasok/kulso/640500) – Borås · **76**
 - [Lärare årskurs 7-9, NO/SO/slöjd/HKK på Fristadskolan](https://haszno.com/hu/allasok/kulso/632957) – Borås · **71**
 - [Fritidsledare - till FUZED](https://haszno.com/hu/allasok/kulso/632801) – Borås · **76**
@@ -3919,14 +3919,14 @@ Haszno Score: **78**/100
 
 ## Borgholms kommun (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sök sommarens soligaste jobb!](https://haszno.com/hu/allasok/kulso/701763) – Borgholm · **73**
-- [Sommarpersonal till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700889) – Borgholm · **74**
-- [Vaktmästare till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700888) – Borgholm · **74**
-- [Butiksbiträde &amp; guide till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700887) – Borgholm · **74**
-- [Cafépersonal till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700886) – Borgholm · **74**
-- [Utbildad barnskötare till Hasselbackens förskola, Köpingsvik](https://haszno.com/hu/allasok/kulso/633077) – Borgholm · **71**
+- [Sommarpersonal till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700889) – Borgholm · **71**
+- [Vaktmästare till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700888) – Borgholm · **71**
+- [Butiksbiträde &amp; guide till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700887) – Borgholm · **71**
+- [Cafépersonal till Borgholms Slott](https://haszno.com/hu/allasok/kulso/700886) – Borgholm · **71**
+- [Utbildad barnskötare till Hasselbackens förskola, Köpingsvik](https://haszno.com/hu/allasok/kulso/633077) – Borgholm · **69**
 - [Administratör till Miljö- och byggnadsnämnden, visstidsanställning](https://haszno.com/hu/allasok/kulso/586868) – Borgholm · **69**
 - [Tillsvidareanställning som sjuksköterska inom kommunal primärvård](https://haszno.com/hu/allasok/kulso/577916) – Borgholm · **69**
 
@@ -4380,7 +4380,7 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Leg Fysioterapeut](https://haszno.com/hu/allasok/kulso/747973) – Burlöv · **72**
-- [Utvecklingschef](https://haszno.com/hu/allasok/kulso/633075) – Burlöv · **67**
+- [Utvecklingschef](https://haszno.com/hu/allasok/kulso/633075) – Burlöv · **65**
 - [HR-specialist](https://haszno.com/hu/allasok/kulso/632506) – Burlöv · **72**
 
 ## BusinessGroup Dalarna AB (1)
@@ -6614,7 +6614,7 @@ Haszno Score: **81**/100
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/639098) – Stockholm · **82**
 - [Entry Level\: DPD Developer](https://haszno.com/hu/allasok/kulso/636506) – Stockholm · **82**
 - [Business Development Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/633098) – Stockholm · **75**
-- [Defense Market Development Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/633096) – Stockholm · **77**
+- [Defense Market Development Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/633096) – Stockholm · **75**
 - [Business Analyst and Transformation Lead \| Early Career Program](https://haszno.com/hu/allasok/kulso/632647) – Stockholm · **82**
 - [Strategic Marketing Director-Brand Comms](https://haszno.com/hu/allasok/kulso/615873) – Stockholm · **75**
 
@@ -6661,7 +6661,7 @@ Haszno Score: **71**/100
 - [Specialistundersköterska](https://haszno.com/hu/allasok/kulso/747960) – Eskilstuna · **76**
 - [Samordnare till Område Stadsmiljö](https://haszno.com/hu/allasok/kulso/747939) – Eskilstuna · **76**
 - [Semestervikarier till vård- och omsorg](https://haszno.com/hu/allasok/kulso/700579) – Eskilstuna · **74**
-- [Stadsjurist till Kommunstyrelseförvaltningen](https://haszno.com/hu/allasok/kulso/633091) – Eskilstuna · **71**
+- [Stadsjurist till Kommunstyrelseförvaltningen](https://haszno.com/hu/allasok/kulso/633091) – Eskilstuna · **69**
 - [Undersköterskor och specialistundersköterskor till nytt boende](https://haszno.com/hu/allasok/kulso/632624) – Eskilstuna · **76**
 - [Socialsekreterare till mottagningsenheten](https://haszno.com/hu/allasok/kulso/632592) – Eskilstuna · **76**
 - [Lärare/verksamhetsansvarig i fritidshem till Slottsskolan](https://haszno.com/hu/allasok/kulso/632556) – Eskilstuna · **76**

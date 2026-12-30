@@ -4699,7 +4699,7 @@ Haszno Score: **52**/100
 
 ## LeTueLezioni (9)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **72**
@@ -4708,8 +4708,8 @@ Haszno Score: **72**/100
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **72**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **72**
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **70**
-- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **70**
-- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **70**
+- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **65**
+- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **65**
 
 ## Lexroom (3)
 

@@ -993,7 +993,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **78**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80** · 🆕
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **80**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/604720) – Hungary · remote · **78**
 - [SAP S/4HANA HR Mini Master (HRMM) System Architect](https://haszno.com/hu/allasok/kulso/585041) – Hungary · remote · **78**

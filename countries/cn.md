@@ -278,9 +278,9 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **88**
+- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **83**
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **83**
 
 ## TCL.Online Services Incorporated (1)
@@ -348,10 +348,10 @@ Haszno Score: **67**/100
 
 ## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **70**
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **78**
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **73**
 
 ## 泰康养老保险股份有限公司 (1)
 

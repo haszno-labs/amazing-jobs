@@ -90,9 +90,9 @@ Haszno Score: **75**/100
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Pék](https://haszno.com/hu/allasok/kulso/467528) – Balmazujvaros · **76**
+- [Pék](https://haszno.com/hu/allasok/kulso/467528) – Balmazujvaros · **73**
 
 ## Beck And Partners Kft. (2)
 
@@ -769,9 +769,9 @@ Haszno Score: **81**/100
 
 ## Mossbau Építőipari Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **75**
 
 ## Multimex Kft. (1)
 

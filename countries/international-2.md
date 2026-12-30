@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,985 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+4,983 open jobs · 1,582 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1860,9 +1860,9 @@ Haszno Score: **75**/100
 - [Japanese Language Evaluator](https://haszno.com/hu/allasok/kulso/214233) – remote · **71**
 - [AI Training Video Production Specialist](https://haszno.com/hu/allasok/kulso/214231) – remote · **75**
 - [Structural Engineering AI Training Specialist](https://haszno.com/hu/allasok/kulso/214230) – remote · **73**
-- [Vietnamese Linguistic AI Training Specialist](https://haszno.com/hu/allasok/kulso/214225) – remote · **79**
-- [QuickBooks Expert with Sales Operations Experience](https://haszno.com/hu/allasok/kulso/214222) – remote · **75**
-- [Retail Operations AI Training Specialist — Task Creation &amp; Model Evaluation (Con](https://haszno.com/hu/allasok/kulso/214221) – remote · **77**
+- [Vietnamese Linguistic AI Training Specialist](https://haszno.com/hu/allasok/kulso/214225) – remote · **75**
+- [QuickBooks Expert with Sales Operations Experience](https://haszno.com/hu/allasok/kulso/214222) – remote · **71**
+- [Retail Operations AI Training Specialist — Task Creation &amp; Model Evaluation (Con](https://haszno.com/hu/allasok/kulso/214221) – remote · **73**
 - [AI Training Specialist - STEM Focus](https://haszno.com/hu/allasok/kulso/214215) – remote · **79**
 - [Bengali Language AI Training Specialist](https://haszno.com/hu/allasok/kulso/214214) – remote · **77**
 - [AI Training Specialist - Data Annotation Expert](https://haszno.com/hu/allasok/kulso/214213) – remote · **77**
@@ -4286,9 +4286,9 @@ Haszno Score: **71**/100
 
 ## Vetto (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Engineering Experts — Planning AI Project](https://haszno.com/hu/allasok/kulso/214224) – remote · **61**
+- [Engineering Experts — Planning AI Project](https://haszno.com/hu/allasok/kulso/214224) – remote · **57**
 
 ## VGW (1)
 
@@ -4846,9 +4846,9 @@ Haszno Score: **75**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
+- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **74**
 - [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **72**
 - [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **74**
 - [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **74**

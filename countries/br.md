@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 63 new in 24 h
+334 open jobs · 201 companies · Haszno Score 71/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
 
 - [Futuras Oportunidades](https://haszno.com/hu/allasok/kulso/783709) – Qualifica – Brazil · **70** · 🆕
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Quality Digital – Brazil · **63** · 🆕
@@ -46,7 +46,7 @@
 - [Data Owner Sênior - SAP S/4HANA Data Migration](https://haszno.com/hu/allasok/kulso/771629) – Addvisor – Brazil · **73** · 🆕
 - [Tech Lead Node.js/React](https://haszno.com/hu/allasok/kulso/771654) – Zallpy Software LTDA – Brazil · **73** · 🆕
 - [Estrategista de Marketing e Growth](https://haszno.com/hu/allasok/kulso/771656) – Connect For People – Brazil · **73** · 🆕
-- … 23 more, marked 🆕 in the company list (all parts)
+- … 21 more, marked 🆕 in the company list (all parts)
 
 ## \#VEMPRAIT4US (7)
 
@@ -139,9 +139,9 @@ Haszno Score: **70**/100
 
 ## ALGAR (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **73**
+- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **68**
 - [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – Brazil · **68**
 
 ## Aliare (1)
@@ -218,7 +218,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Analista Operações - Unidades Ceará (Home Office)](https://haszno.com/hu/allasok/kulso/771767) – Brazil · **75** · 🆕
+- [Analista Operações - Unidades Ceará (Home Office)](https://haszno.com/hu/allasok/kulso/771767) – Brazil · **75**
 
 ## Atlas Governance (1)
 
@@ -309,9 +309,9 @@ Haszno Score: **73**/100
 
 ## Central Ailos (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **70**
+- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **65**
 
 ## CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS (1)
 
@@ -362,9 +362,9 @@ Haszno Score: **65**/100
 
 ## Concurrences (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **73**
+- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **68**
 
 ## Conduent (3)
 
@@ -624,9 +624,9 @@ Haszno Score: **65**/100
 
 ## Grupo RBS (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **70**
+- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **65**
 
 ## Grupo SysMap (2)
 
@@ -664,9 +664,9 @@ Haszno Score: **68**/100
 
 ## Hand Talk (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **73**
+- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **68**
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **68**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **68**
 
@@ -1050,7 +1050,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **70**/100
 
-- [Strategist, SEM](https://haszno.com/hu/allasok/kulso/771766) – Brazil · **70** · 🆕
+- [Strategist, SEM](https://haszno.com/hu/allasok/kulso/771766) – Brazil · **70**
 
 ## Radix (2)
 
@@ -1067,9 +1067,9 @@ Haszno Score: **70**/100
 
 ## RWS Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **70**
+- [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **65**
 
 ## Saint-Gobain Brasil (1)
 
@@ -1289,9 +1289,9 @@ Haszno Score: **70**/100
 
 ## VINCI Energies (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **60**
+- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **55**
 
 ## Virtustant (1)
 

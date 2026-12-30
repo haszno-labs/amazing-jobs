@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
+710 open jobs · 101 companies · Haszno Score 74/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Oversee – Poland · **70** · 🆕
 - [Senior SAP Functional Consultant (FI/CO &amp; S/4HANA)](https://haszno.com/hu/allasok/kulso/783742) – Spyrosoft Ltd – Poland · **83** · 🆕
@@ -38,13 +38,6 @@
 - [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Manager, Business Development - Poland](https://haszno.com/hu/allasok/kulso/770416) – Banyan Software – Poland · remote · **78** · 🆕
 - [Enterprise Account Executive, CEE](https://haszno.com/hu/allasok/kulso/770418) – Horizon3.ai – Poland · remote · **82** · 🆕
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Fusion Consulting – Poland · **77** · 🆕
-- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Affirm – Poland · remote · **82** · 🆕
-- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Affirm – Poland · remote · **80** · 🆕
-- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Affirm – Poland · remote · **78** · 🆕
-- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Affirm – Poland · remote · **82** · 🆕
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Affirm – Poland · remote · **80** · 🆕
-- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Affirm – Poland · remote · **82** · 🆕
 
 ## 360dialog (3)
 
@@ -72,19 +65,19 @@ Haszno Score: **81**/100
 
 - [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **82**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **82**
-- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **82** · 🆕
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **80** · 🆕
-- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **82** · 🆕
-- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **78** · 🆕
-- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **80** · 🆕
-- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **82** · 🆕
+- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **82**
+- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **80**
+- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **82**
+- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **78**
+- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **80**
+- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **82**
 
 ## Akamai Technologies (21)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Poland · **77**
-- [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **77**
+- [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **72**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **70**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **70**
 - [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Poland · **70**
@@ -391,7 +384,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **77** · 🆕
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Poland · **70**
 
@@ -886,9 +879,9 @@ Haszno Score: **70**/100
 
 ## OX Security (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **75**
+- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **70**
 
 ## Össur (1)
 
@@ -991,9 +984,9 @@ Haszno Score: **82**/100
 
 ## Recruitee (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Poland · **77**
+- [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Poland · **72**
 
 ## Remote Labs SRL (11)
 
@@ -1238,9 +1231,9 @@ Haszno Score: **73**/100
 
 ## VirtusLab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **70**
+- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **65**
 
 ## Welo Global (2)
 

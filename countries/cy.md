@@ -54,9 +54,9 @@ Haszno Score: **84**/100
 
 ## Sumsub (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **71**
+- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **66**
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

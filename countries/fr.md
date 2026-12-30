@@ -666,9 +666,9 @@ Haszno Score: **70**/100
 
 ## Ofelia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **70**
+- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
 
 ## Orange S.A. France (254)
 

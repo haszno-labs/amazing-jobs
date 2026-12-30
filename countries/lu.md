@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-167 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+167 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,7 +10,7 @@
 
 ## Amazon (22)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **75**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
@@ -23,12 +23,12 @@ Haszno Score: **76**/100
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Luxemburg · **76**
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Luxemburg · **74**
 - [Sr Engr Design Mgr, MEP, GBDR](https://haszno.com/hu/allasok/kulso/554109) – Luxemburg · **73**
-- [Content Policy Counsel](https://haszno.com/hu/allasok/kulso/549473) – Luxemburg · **78**
-- [Legal Counsel, EU Real Estate and Construction](https://haszno.com/hu/allasok/kulso/549472) – Luxemburg · **76**
-- [Sr Partner Co-Sell Program Lead, EMEA Core](https://haszno.com/hu/allasok/kulso/549463) – Luxemburg · **76**
-- [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **76**
-- [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **76**
-- [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **78**
+- [Content Policy Counsel](https://haszno.com/hu/allasok/kulso/549473) – Luxemburg · **75**
+- [Legal Counsel, EU Real Estate and Construction](https://haszno.com/hu/allasok/kulso/549472) – Luxemburg · **73**
+- [Sr Partner Co-Sell Program Lead, EMEA Core](https://haszno.com/hu/allasok/kulso/549463) – Luxemburg · **73**
+- [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **73**
+- [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **73**
+- [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **75**
 - [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/545884) – Luxemburg · **76**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **76**
 - [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **69**
@@ -146,10 +146,10 @@ Haszno Score: **74**/100
 
 ## Hôpitaux Robert Schuman (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Infirmier en pédiatrie (M/F/D)](https://haszno.com/hu/allasok/kulso/549459) – Luxemburg · **72**
-- [Médecins spécialistes en gériatrie](https://haszno.com/hu/allasok/kulso/549458) – Luxemburg · **72**
+- [Infirmier en pédiatrie (M/F/D)](https://haszno.com/hu/allasok/kulso/549459) – Luxemburg · **69**
+- [Médecins spécialistes en gériatrie](https://haszno.com/hu/allasok/kulso/549458) – Luxemburg · **69**
 
 ## Open Assessment Technologies (1)
 

@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,644 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Senior Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/783664) – Arctic Wolf – United Kingdom · **75** · 🆕
 - [Senior AI Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/783708) – WorkWave – United Kingdom · **80** · 🆕
@@ -32,10 +32,6 @@
 - [Data Engineer, AI &amp; Analytics (FTC)](https://haszno.com/hu/allasok/kulso/776553) – Masabi – United Kingdom · remote · **82** · 🆕
 - [AI Engineer (FTC)](https://haszno.com/hu/allasok/kulso/776555) – Masabi – United Kingdom · remote · **80** · 🆕
 - [Data Scientist, Enterprise Analytics](https://haszno.com/hu/allasok/kulso/770413) – GitLab – United Kingdom · remote · **81** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771765) – CommandLink – United Kingdom · **75** · 🆕
-- [Senior Software Engineer, Backend (International Payments)](https://haszno.com/hu/allasok/kulso/770421) – Affirm – United Kingdom · remote · **80** · 🆕
-- [Senior Software Engineer, Backend (Identity International)](https://haszno.com/hu/allasok/kulso/770422) – Affirm – United Kingdom · remote · **80** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/770428) – Affirm – United Kingdom · remote · **80** · 🆕
 
 ## 1Password (1)
 
@@ -368,9 +364,9 @@ Haszno Score: **80**/100
 - [Manager, Machine Learning Engineering, Checkout](https://haszno.com/hu/allasok/kulso/770433) – United Kingdom · remote · **80**
 - [Manager, Software Engineering](https://haszno.com/hu/allasok/kulso/770432) – United Kingdom · remote · **84**
 - [Senior Manager, Programs - Global Expansion and New Initiatives](https://haszno.com/hu/allasok/kulso/770430) – United Kingdom · remote · **80**
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/770428) – United Kingdom · remote · **80** · 🆕
-- [Senior Software Engineer, Backend (Identity International)](https://haszno.com/hu/allasok/kulso/770422) – United Kingdom · remote · **80** · 🆕
-- [Senior Software Engineer, Backend (International Payments)](https://haszno.com/hu/allasok/kulso/770421) – United Kingdom · remote · **80** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/770428) – United Kingdom · remote · **80**
+- [Senior Software Engineer, Backend (Identity International)](https://haszno.com/hu/allasok/kulso/770422) – United Kingdom · remote · **80**
+- [Senior Software Engineer, Backend (International Payments)](https://haszno.com/hu/allasok/kulso/770421) – United Kingdom · remote · **80**
 - [Analytics Lead, Full Stack](https://haszno.com/hu/allasok/kulso/484798) – United Kingdom · remote · **73**
 
 ## Age Uk (2)
@@ -1548,9 +1544,9 @@ Haszno Score: **68**/100
 
 ## Canadian Solar EMEA GmbH (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **83**
+- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **78**
 
 ## Candidate Source - TEAM (1)
 
@@ -2049,7 +2045,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771765) – United Kingdom · **75** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/771765) – United Kingdom · **75**
 
 ## CommIT (1)
 
@@ -2543,9 +2539,9 @@ Haszno Score: **69**/100
 
 ## e-STORAGE (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684513) – United Kingdom · **75**
+- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684513) – United Kingdom · **70**
 
 ## E.ON (1)
 
@@ -2819,9 +2815,9 @@ Haszno Score: **85**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **83**
+- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **78**
 
 ## Ema (2)
 
@@ -3241,9 +3237,9 @@ Haszno Score: **85**/100
 
 ## Fortis Hayes (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Director of Public Relations and Public Affairs](https://haszno.com/hu/allasok/kulso/684560) – United Kingdom · **70**
+- [Director of Public Relations and Public Affairs](https://haszno.com/hu/allasok/kulso/684560) – United Kingdom · **65**
 
 ## Fortive (2)
 
@@ -4641,10 +4637,10 @@ Haszno Score: **84**/100
 
 ## Kainos (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – United Kingdom · **75** · 🆕
-- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **75**
+- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **70**
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **70**
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **70**
 
@@ -5069,9 +5065,9 @@ Haszno Score: **71**/100
 
 ## LT Selection (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Apprenticeship Tutor - Business Administrator Level 3 and Customer Service Speci](https://haszno.com/hu/allasok/kulso/684550) – United Kingdom · **70**
+- [Apprenticeship Tutor - Business Administrator Level 3 and Customer Service Speci](https://haszno.com/hu/allasok/kulso/684550) – United Kingdom · **65**
 
 ## Luma Education Recruitment Ltd (1)
 
@@ -5786,13 +5782,13 @@ Haszno Score: **72**/100
 
 ## Mozilla (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Director, Direct Sales](https://haszno.com/hu/allasok/kulso/766140) – United Kingdom · remote · **82**
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647915) – United Kingdom · **72**
 - [Policy Communications Lead, Europe](https://haszno.com/hu/allasok/kulso/602150) – United Kingdom · remote · **76**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/537319) – United Kingdom · remote · **75**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529774) – United Kingdom · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529774) – United Kingdom · **65**
 
 ## Mpeople Recruitment (1)
 
@@ -6918,9 +6914,9 @@ Haszno Score: **73**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Media Programmer](https://haszno.com/hu/allasok/kulso/529664) – United Kingdom · **70**
+- [Media Programmer](https://haszno.com/hu/allasok/kulso/529664) – United Kingdom · **65**
 
 ## Proman UK (1)
 
@@ -7333,9 +7329,9 @@ Haszno Score: **75**/100
 
 ## Recruitee (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **77**
+- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **72**
 
 ## Recruitment Helpline (2)
 

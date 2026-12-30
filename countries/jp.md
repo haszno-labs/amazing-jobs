@@ -29,9 +29,9 @@ Haszno Score: **65**/100
 
 ## Akamai Technologies (10)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **77**
+- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **72**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **70**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **70**
 - [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **70**

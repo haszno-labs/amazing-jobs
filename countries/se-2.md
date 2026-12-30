@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,350 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,338 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -318,7 +318,7 @@ Haszno Score: **64**/100
 
 ## Falkenbergs kommun (18)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sommarjobb inom vård och omsorg Ullared och Ätran](https://haszno.com/hu/allasok/kulso/700720) – Falkenberg · **74**
 - [Sommarjobb inom funktionsstöd (LSS)](https://haszno.com/hu/allasok/kulso/700679) – Falkenberg · **74**
@@ -326,8 +326,8 @@ Haszno Score: **72**/100
 - [Sjuksköterska till Hemsjukvård/Kommunal Primärvård - Placering Falkenberg](https://haszno.com/hu/allasok/kulso/638787) – Falkenberg · **76**
 - [Lärare musik, Tångaskolan åk 7-9](https://haszno.com/hu/allasok/kulso/636465) – Falkenberg · **76**
 - [Projektledare – broar, kajer och infrastruktur](https://haszno.com/hu/allasok/kulso/636464) – Falkenberg · **76**
-- [Undersköterska till kvarteret Trädgården](https://haszno.com/hu/allasok/kulso/633079) – Falkenberg · **71**
-- [Specialistundersköterska till Boken](https://haszno.com/hu/allasok/kulso/633063) – Falkenberg · **71**
+- [Undersköterska till kvarteret Trädgården](https://haszno.com/hu/allasok/kulso/633079) – Falkenberg · **69**
+- [Specialistundersköterska till Boken](https://haszno.com/hu/allasok/kulso/633063) – Falkenberg · **69**
 - [Lärare 4-6, Vessigebroskolan](https://haszno.com/hu/allasok/kulso/632923) – Falkenberg · **71**
 - [IT-avdelningen söker Samordnare digital arbetsplats](https://haszno.com/hu/allasok/kulso/615636) – Falkenberg · **69**
 - [Barn- och familjevägledare till Förebyggandeenheten Barn och Unga](https://haszno.com/hu/allasok/kulso/610665) – Falkenberg · **69**
@@ -884,9 +884,9 @@ Haszno Score: **72**/100
 
 ## Folktandvården Gävleborg AB (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Tandsköterska till Folktandvården Slottstorget](https://haszno.com/hu/allasok/kulso/633067) – Gävle · **77**
+- [Tandsköterska till Folktandvården Slottstorget](https://haszno.com/hu/allasok/kulso/633067) – Gävle · **75**
 - [Tandsköterska till Folktandvården Tullhuset, Gävle](https://haszno.com/hu/allasok/kulso/615800) – Gävle · **75**
 - [Tandhygienist till Folktandvården Sandviken](https://haszno.com/hu/allasok/kulso/574306) – Sandviken · **75**
 
@@ -3973,7 +3973,7 @@ Haszno Score: **71**/100
 
 - [Stödassistent gruppbostad LSS, Huddinge kommun](https://haszno.com/hu/allasok/kulso/778234) – Huddinge · **76** · 🆕
 - [Budget- och skuldrådgivare](https://haszno.com/hu/allasok/kulso/778151) – Huddinge · **76** · 🆕
-- [Utvecklingsledare till Äldrekontoret](https://haszno.com/hu/allasok/kulso/772258) – Huddinge · **76** · 🆕
+- [Utvecklingsledare till Äldrekontoret](https://haszno.com/hu/allasok/kulso/772258) – Huddinge · **76**
 - [Skolsköterska till Edboskolan, Huddinge kommun](https://haszno.com/hu/allasok/kulso/610497) – Huddinge · **69**
 - [Nämndsekreterare till Huddinge kommun](https://haszno.com/hu/allasok/kulso/586537) – Huddinge · **69**
 - [Kommunjurist med inriktning mot samhällsbyggnadsrätt till Huddinge kommun](https://haszno.com/hu/allasok/kulso/586535) – Huddinge · **69**
@@ -5014,7 +5014,7 @@ Haszno Score: **72**/100
 - [Verksamhetskoordinator LSS](https://haszno.com/hu/allasok/kulso/747961) – Järfälla · **76**
 - [Kockar till äldreomsorgen – timvikariat](https://haszno.com/hu/allasok/kulso/747956) – Järfälla · **76**
 - [Undersköterska till Viksjö vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/747952) – Järfälla · **76**
-- [Vikariat barnskötare till Fjällens föskola](https://haszno.com/hu/allasok/kulso/633071) – Järfälla · **71**
+- [Vikariat barnskötare till Fjällens föskola](https://haszno.com/hu/allasok/kulso/633071) – Järfälla · **69**
 - [Speciallärare, anpassad grundskola, Tallbohovskolan](https://haszno.com/hu/allasok/kulso/633036) – Järfälla · **71**
 - [Kvalitetschef](https://haszno.com/hu/allasok/kulso/632759) – Järfälla · **76**
 - [Verksamhetschefer till vård- och omsorgsboenden i Järfälla kommun](https://haszno.com/hu/allasok/kulso/615343) – Järfälla · **69**
@@ -5608,10 +5608,10 @@ Haszno Score: **64**/100
 
 ## Kalmar kommun (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Säkerhetssamordnare](https://haszno.com/hu/allasok/kulso/633088) – Kalmar · **71**
-- [Undersköterskor till vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/633064) – Kalmar · **71**
+- [Säkerhetssamordnare](https://haszno.com/hu/allasok/kulso/633088) – Kalmar · **69**
+- [Undersköterskor till vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/633064) – Kalmar · **69**
 - [Kulturutvecklare](https://haszno.com/hu/allasok/kulso/632608) – Kalmar · **76**
 - [Socialsekreterare – för arbete mot självförsörjning inom ekonomiskt bistånd](https://haszno.com/hu/allasok/kulso/575604) – Kalmar · **69**
 - [Stödpedagog](https://haszno.com/hu/allasok/kulso/574278) – Kalmar · **69**
@@ -5861,7 +5861,7 @@ Haszno Score: **71**/100
 
 - [Sommarvikarier till äldreomsorg och funktionsstöd](https://haszno.com/hu/allasok/kulso/701214) – Katrineholm · **71**
 - [Speciallärare till Duveholm och KTC](https://haszno.com/hu/allasok/kulso/638897) – Katrineholm · **76**
-- [Enhetschef till Funktionsstöd LSS](https://haszno.com/hu/allasok/kulso/633087) – Katrineholm · **71**
+- [Enhetschef till Funktionsstöd LSS](https://haszno.com/hu/allasok/kulso/633087) – Katrineholm · **69**
 - [Lokalförsörjningssamordnare till lokalförsörjningsenheten](https://haszno.com/hu/allasok/kulso/632818) – Katrineholm · **76**
 - [Kommunikatör till kommunikationsavdelningen](https://haszno.com/hu/allasok/kulso/615635) – Katrineholm · **69**
 - [Administratör till Social- och omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/605949) – Katrineholm · **69**

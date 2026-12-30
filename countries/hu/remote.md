@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,433 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,431 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -1027,14 +1027,12 @@ Haszno Score: **76**/100
 - [Engineering manager](https://haszno.com/hu/allasok/kulso/319229) – remote · **73**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/305339) – remote · **73**
 
-## Beffio (9)
+## Beffio (7)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Principal / Senior Environment Artist (Unannounced AAA Title \| Remote) Europe](https://haszno.com/hu/allasok/kulso/507801) – remote · **83**
 - [VFX Director (Unannounced Title \| Unity3D) \| North America, Remote](https://haszno.com/hu/allasok/kulso/507800) – remote · **81**
-- [Senior Technical Animator (Unreal Engine \| Remote) Europe](https://haszno.com/hu/allasok/kulso/2417) – remote · **74**
-- [Lead Concept Artist (Stylized Games \| Art Direction) Europe](https://haszno.com/hu/allasok/kulso/2416) – remote · **76**
 - [Senior Character Concept Artist (Stylized Games \| Character Design) Europe](https://haszno.com/hu/allasok/kulso/2415) – remote · **76**
 - [Senior Character Concept Artist (Remote/Permanent) \[European Union\]](https://haszno.com/hu/allasok/kulso/2407) – remote · **76**
 - [Lead Technical Artist (Real-Time Games \| Art &amp; Engineering) Europe](https://haszno.com/hu/allasok/kulso/2406) – remote · **76**
@@ -1682,9 +1680,9 @@ Haszno Score: **71**/100
 
 ## Clera (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Junior Finance Manager](https://haszno.com/hu/allasok/kulso/635817) – remote · **78**
+- [Junior Finance Manager](https://haszno.com/hu/allasok/kulso/635817) – remote · **76**
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/595869) – remote · **73**
 - [Founding GTM Lead](https://haszno.com/hu/allasok/kulso/494053) – remote · **71**
 
@@ -1862,7 +1860,7 @@ Haszno Score: **80**/100
 - [Senior Product Manager – Universal KYC (MetaMask Passport)](https://haszno.com/hu/allasok/kulso/385763) – remote · **80**
 - [Engineering Manager, Rewards](https://haszno.com/hu/allasok/kulso/361934) – remote · **80**
 - [Product Designer, Money](https://haszno.com/hu/allasok/kulso/238241) – remote · **80**
-- [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/214218) – remote · **80**
+- [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/214218) – remote · **76**
 - [Senior Systems Administrator](https://haszno.com/hu/allasok/kulso/2404) – remote · **78**
 
 ## Consult Group (2)
@@ -4898,10 +4896,10 @@ Haszno Score: **76**/100
 
 ## MailerLite (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/680176) – remote · **83**
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/628684) – remote · **85**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/628684) – remote · **83**
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/623310) – remote · **77**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/324455) – remote · **76**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/279961) – remote · **80**
@@ -5177,7 +5175,7 @@ Haszno Score: **64**/100
 - [Accounting Specialist - Fully Remote \| Upto $47/hr](https://haszno.com/hu/allasok/kulso/427752) – remote · **58**
 - [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **77**
 - [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **60**
-- [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **75**
+- [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **70**
 - [Analytics Leader - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/410928) – remote · **60**
 - [Applied Physics PhD - Question Author](https://haszno.com/hu/allasok/kulso/406646) – remote · **75**
 - [Analytical Evaluator - AI Feedback](https://haszno.com/hu/allasok/kulso/406644) – remote · **73**
@@ -8668,3 +8666,9 @@ Haszno Score: **75**/100
 
 - [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Hungary, Portugal, Spain · remote · **80**
 - [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **69**
+
+## Trindent Consulting (1)
+
+Haszno Score: **63**/100
+
+- [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**

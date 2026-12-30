@@ -243,9 +243,9 @@ Haszno Score: **73**/100
 
 ## Recruityard (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **70**
+- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **65**
 
 ## SAP (2)
 

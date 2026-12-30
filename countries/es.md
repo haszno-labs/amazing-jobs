@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-237 open jobs · 110 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+237 open jobs · 110 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
@@ -20,10 +20,6 @@
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
 - [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Docplanner – Spain · remote · **76** · 🆕
 - [Enterprise GTM Strategist (Europe)](https://haszno.com/hu/allasok/kulso/771630) – Wisor.AI – Spain · **70** · 🆕
-- [Ingeniero/a Sénior en Fiabilidad Humana (HRA)](https://haszno.com/hu/allasok/kulso/771756) – Intertek – Spain · **78** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Moniepoint – Spain · **77** · 🆕
-- [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Affirm – Spain · remote · **80** · 🆕
-- [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Affirm – Spain · remote · **82** · 🆕
 
 ## 1NCE (1)
 
@@ -47,8 +43,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Spain · remote · **82** · 🆕
-- [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Spain · remote · **80** · 🆕
+- [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Spain · remote · **82**
+- [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Spain · remote · **80**
 
 ## Agentúra PRO-STAFF s.r.o. (2)
 
@@ -194,9 +190,9 @@ Haszno Score: **74**/100
 
 ## Dexcom (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **75**
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **70**
 
 ## Docplanner (5)
 
@@ -231,9 +227,9 @@ Haszno Score: **73**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **73**
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **68**
 
 ## Fever (6)
 
@@ -332,16 +328,16 @@ Haszno Score: **68**/100
 
 ## Initium Software (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **70**
-- [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **68**
+- [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **63**
 
 ## Intertek (1)
 
 Haszno Score: **78**/100
 
-- [Ingeniero/a Sénior en Fiabilidad Humana (HRA)](https://haszno.com/hu/allasok/kulso/771756) – Spain · **78** · 🆕
+- [Ingeniero/a Sénior en Fiabilidad Humana (HRA)](https://haszno.com/hu/allasok/kulso/771756) – Spain · **78**
 
 ## IRIUM (2)
 
@@ -427,15 +423,15 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **77** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **77**
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **70**
 
 ## Mozilla (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Spain · **70**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **65**
 
 ## Nombre (1)
 
@@ -518,9 +514,9 @@ Haszno Score: **71**/100
 
 ## PSI CRO (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **80**
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **75**
 
 ## Pult (1)
 
@@ -530,10 +526,10 @@ Haszno Score: **70**/100
 
 ## RDT (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **73**
-- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **73**
+- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **68**
+- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **68**
 
 ## Remote Labs SRL (10)
 
@@ -743,9 +739,9 @@ Haszno Score: **75**/100
 
 ## Utopia Co-Living (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **75**
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **70**
 
 ## Veeam Software (1)
 

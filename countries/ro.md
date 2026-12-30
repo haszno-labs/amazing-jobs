@@ -3553,9 +3553,9 @@ Haszno Score: **77**/100
 
 ## Recruitee (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Romania · **77**
+- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Romania · **72**
 
 ## RECRUITIFY &amp; TRAINIFY S.R.L. (1)
 

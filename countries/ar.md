@@ -145,9 +145,9 @@ Haszno Score: **68**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **68**
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **63**
 
 ## Mindrift (5)
 
@@ -173,9 +173,9 @@ Haszno Score: **65**/100
 
 ## On City (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **60**
 
 ## Pomelo (1)
 
@@ -198,9 +198,9 @@ Haszno Score: **65**/100
 
 ## RAB2B (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73**
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **68**
 
 ## Relm Insurance (1)
 

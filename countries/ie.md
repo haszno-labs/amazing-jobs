@@ -127,9 +127,9 @@ Haszno Score: **74**/100
 
 ## Grifols (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **68**
+- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **63**
 
 ## Huntress (4)
 

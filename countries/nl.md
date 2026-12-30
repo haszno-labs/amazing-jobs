@@ -298,16 +298,16 @@ Haszno Score: **68**/100
 
 ## McDermott (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **73**
-- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **73**
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **68**
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **68**
 
 ## Mindler AB (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **81**
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **76**
 
 ## Mobility Care Group BV (1)
 
@@ -323,12 +323,12 @@ Haszno Score: **72**/100
 
 ## Mozilla (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **72**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **70**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **73**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **65**
 
 ## NewCold (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **68**/100
 
 ## Qargo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **73**
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **68**
 
 ## Qblox (1)
 
@@ -499,9 +499,9 @@ Haszno Score: **52**/100
 
 ## werken bij Careyn (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **65**
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **60**
 
 ## Zscaler (4)
 

@@ -67,7 +67,7 @@ Haszno Score: **65**/100
 
 ## OKX (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **79**
 - [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **81**
@@ -76,7 +76,7 @@ Haszno Score: **80**/100
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**
 - [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **79**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **79**
-- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **77**
+- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **72**
 
 ## Welo Global (1)
 

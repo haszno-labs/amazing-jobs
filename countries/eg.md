@@ -33,9 +33,9 @@ Haszno Score: **77**/100
 
 ## Dentsply Sirona (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **65**
+- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **60**
 
 ## DigiHyre (1)
 

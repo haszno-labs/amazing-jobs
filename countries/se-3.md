@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,350 new in 24 h
+14,841 open jobs · 3,043 companies · Haszno Score 75/100 · 🆕 1,338 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -971,11 +971,11 @@ Haszno Score: **75**/100
 
 ## Lekebergs kommun (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Lärare med bred ämneskompetens i årskurs 4–6 till Hidinge skola i Lanna](https://haszno.com/hu/allasok/kulso/778280) – Lekeberg · **76** · 🆕
 - [Specialpedagog till Hidinge skola i Lanna](https://haszno.com/hu/allasok/kulso/758259) – Lekeberg · **76**
-- [Vikariat IT-specialist](https://haszno.com/hu/allasok/kulso/633066) – Lekeberg · **71**
+- [Vikariat IT-specialist](https://haszno.com/hu/allasok/kulso/633066) – Lekeberg · **69**
 - [Specialpedagog](https://haszno.com/hu/allasok/kulso/606036) – Lekeberg · **69**
 - [Lärare i spanska](https://haszno.com/hu/allasok/kulso/580380) – Lekeberg · **69**
 - [Socialsekreterare inom arbetsmarknad och rehabilitering](https://haszno.com/hu/allasok/kulso/541507) – Lekeberg · **69**
@@ -1676,7 +1676,7 @@ Haszno Score: **70**/100
 
 ## Luleå kommun (32)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Skolsköterska till Luleå Gymnasieskola](https://haszno.com/hu/allasok/kulso/774322) – Luleå · **76** · 🆕
 - [Rektor till Luleå Gymnasieskola](https://haszno.com/hu/allasok/kulso/772172) – Luleå · **76** · 🆕
@@ -1684,9 +1684,9 @@ Haszno Score: **71**/100
 - [Projektledare mark och anläggning](https://haszno.com/hu/allasok/kulso/639123) – Luleå · **76**
 - [Projektledare bygg](https://haszno.com/hu/allasok/kulso/639121) – Luleå · **76**
 - [Verksamhetsutvecklare inriktning räddningstjänst under höjd beredskap](https://haszno.com/hu/allasok/kulso/636309) – Luleå · **76**
-- [Arbetsledare inom aktivitetskravet](https://haszno.com/hu/allasok/kulso/633074) – Luleå · **71**
-- [Boendestödjare](https://haszno.com/hu/allasok/kulso/633070) – Luleå · **71**
-- [Undersköterska till Västbergas vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/633068) – Luleå · **71**
+- [Arbetsledare inom aktivitetskravet](https://haszno.com/hu/allasok/kulso/633074) – Luleå · **69**
+- [Boendestödjare](https://haszno.com/hu/allasok/kulso/633070) – Luleå · **69**
+- [Undersköterska till Västbergas vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/633068) – Luleå · **69**
 - [Förskollärare till Stenåsens förskola](https://haszno.com/hu/allasok/kulso/615834) – Luleå · **69**
 - [Områdeschef i grundskolan](https://haszno.com/hu/allasok/kulso/610345) – Luleå · **69**
 - [Personlig assistent sökes!](https://haszno.com/hu/allasok/kulso/608583) – Luleå · **69**
@@ -3013,15 +3013,15 @@ Haszno Score: **82**/100
 
 ## Motala kommun (11)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Undersköterska till Äldreomsorgens Korttidspool dag](https://haszno.com/hu/allasok/kulso/758388) – Motala · **76**
 - [Stödassistent till korttidspool inom LSS/socialpsykiatri](https://haszno.com/hu/allasok/kulso/758387) – Motala · **76**
 - [Timvikarier Anpassad gymnasieskola](https://haszno.com/hu/allasok/kulso/758347) – Motala · **76**
 - [Verksamhetspedagog](https://haszno.com/hu/allasok/kulso/638882) – Motala · **76**
 - [Enhetschef Utförare LSS och socialpsykiatri](https://haszno.com/hu/allasok/kulso/636257) – Motala · **76**
-- [Stödassistent till barnverksamhet LSS](https://haszno.com/hu/allasok/kulso/633089) – Motala · **71**
-- [Planarkitekt, vikariat](https://haszno.com/hu/allasok/kulso/633069) – Motala · **71**
+- [Stödassistent till barnverksamhet LSS](https://haszno.com/hu/allasok/kulso/633089) – Motala · **69**
+- [Planarkitekt, vikariat](https://haszno.com/hu/allasok/kulso/633069) – Motala · **69**
 - [Strateg stadsbyggande](https://haszno.com/hu/allasok/kulso/610311) – Motala · **69**
 - [Brandman Heltid](https://haszno.com/hu/allasok/kulso/541630) – Motala · **69**
 - [Sommarvikarie Brandman heltid](https://haszno.com/hu/allasok/kulso/541486) – Motala · **69**
@@ -3064,11 +3064,11 @@ Haszno Score: **74**/100
 
 ## Mozilla (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **71**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **65**
 
 ## Möllstrands Trafikskola AB (2)
 
@@ -3164,10 +3164,10 @@ Haszno Score: **77**/100
 
 ## MT Search &amp; Recruit AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Portföljförvaltare till Bellpoint Partners](https://haszno.com/hu/allasok/kulso/633062) – Kungsbacka · **75**
-- [HR Business Partner till First Camp Sverige AB](https://haszno.com/hu/allasok/kulso/633061) – Göteborg · **75**
+- [Junior Portföljförvaltare till Bellpoint Partners](https://haszno.com/hu/allasok/kulso/633062) – Kungsbacka · **73**
+- [HR Business Partner till First Camp Sverige AB](https://haszno.com/hu/allasok/kulso/633061) – Göteborg · **73**
 
 ## MTX Rekrytering &amp; Bemanning AB (3)
 
@@ -4321,7 +4321,7 @@ Haszno Score: **75**/100
 - [Brandman Blidö](https://haszno.com/hu/allasok/kulso/717290) – Norrtälje · **76**
 - [Brandman Rimbo](https://haszno.com/hu/allasok/kulso/717289) – Norrtälje · **76**
 - [Skolsköterska Norrtälje kommun 100%](https://haszno.com/hu/allasok/kulso/636421) – Norrtälje · **76**
-- [Socialsekreterare Vuxenenheten](https://haszno.com/hu/allasok/kulso/633081) – Norrtälje · **71**
+- [Socialsekreterare Vuxenenheten](https://haszno.com/hu/allasok/kulso/633081) – Norrtälje · **69**
 - [Modersmålslärare/studiehandledare](https://haszno.com/hu/allasok/kulso/615522) – Norrtälje · **69**
 - [Administratör till socialförvaltningen](https://haszno.com/hu/allasok/kulso/574294) – Norrtälje · **69**
 

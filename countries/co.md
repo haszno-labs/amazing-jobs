@@ -126,9 +126,9 @@ Haszno Score: **65**/100
 
 ## Five9 (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **70**
+- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **65**
 
 ## Fortive (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **70**/100
 
 ## Foundever (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **70**
+- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **65**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -301,9 +301,9 @@ Haszno Score: **75**/100
 
 ## RAB2B (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **73**
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **68**
 
 ## Sezzle (1)
 
@@ -313,19 +313,19 @@ Haszno Score: **75**/100
 
 ## Siigo (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **77** · 🆕
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **77**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **77**
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **72**
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **70**
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **65**
 
 ## SnappyCX (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **70**
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **65**
 
 ## Softtek (1)
 

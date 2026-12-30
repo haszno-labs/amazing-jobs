@@ -22,9 +22,9 @@
 
 ## 3M Consultancy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Workforce Software Consultant](https://haszno.com/hu/allasok/kulso/529773) – Canada · **70**
+- [Senior Workforce Software Consultant](https://haszno.com/hu/allasok/kulso/529773) – Canada · **65**
 
 ## 3Y Health (2)
 
@@ -100,9 +100,9 @@ Haszno Score: **74**/100
 
 ## Alteryx (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **70**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **65**
 
 ## Altra (1)
 
@@ -175,9 +175,9 @@ Haszno Score: **63**/100
 
 ## Arista Networks (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **80**
+- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **75**
 
 ## Asana (1)
 
@@ -471,11 +471,11 @@ Haszno Score: **79**/100
 
 ## Estoras Group of Companies (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **73**
-- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **73**
-- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **73**
+- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **68**
+- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **68**
+- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **68**
 
 ## Ethicrithm (1)
 
@@ -869,9 +869,9 @@ Haszno Score: **68**/100
 
 ## Lincoln Electric (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Software Engineering Spring 2027 Internship (Remote - Canada) (Hamilton, ON, CA,](https://haszno.com/hu/allasok/kulso/529727) – Canada · **65**
+- [Software Engineering Spring 2027 Internship (Remote - Canada) (Hamilton, ON, CA,](https://haszno.com/hu/allasok/kulso/529727) – Canada · **60**
 
 ## LiveBarn (1)
 
@@ -997,11 +997,11 @@ Haszno Score: **73**/100
 
 ## Mozilla (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Contract Staff Software Engineer – Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/746648) – Canada · remote · **78**
 - [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/533945) – Canada · **70**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **65**
 
 ## Mud Club Inc. (1)
 
@@ -1174,9 +1174,9 @@ Haszno Score: **73**/100
 
 ## Resource Environmental Solutions LLC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **78**
+- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **73**
 
 ## Revolution Medicines (2)
 
@@ -1360,9 +1360,9 @@ Haszno Score: **73**/100
 
 ## TELUS (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **75**
+- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **70**
 
 ## Tenstorrent (1)
 
@@ -1505,9 +1505,9 @@ Haszno Score: **65**/100
 
 ## Versaterm (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **68**
+- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **63**
 
 ## Vertex Inc. (1)
 

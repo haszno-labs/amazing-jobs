@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-24 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,9 +99,9 @@ Haszno Score: **72**/100
 
 ## SGS (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77**
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **72**
 
 ## Μητροπολιτικό Κολλέγιο (1)
 

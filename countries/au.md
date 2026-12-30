@@ -109,9 +109,9 @@ Haszno Score: **58**/100
 
 ## Collibra (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **68**
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **63**
 
 ## Commvault (1)
 
@@ -308,10 +308,10 @@ Haszno Score: **83**/100
 
 ## Scale-X Solutions (2)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **63**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **63**
 
 ## Scyne Advisory (1)
 
@@ -378,9 +378,9 @@ Haszno Score: **73**/100
 
 ## Thread Recruitment (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **70**
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **65**
 
 ## Vivanti Consulting (1)
 

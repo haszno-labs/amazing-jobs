@@ -94,6 +94,6 @@ Haszno Score: **76**/100
 
 ## YCP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **73**
+- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **68**

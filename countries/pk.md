@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+29 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,9 +46,9 @@ Haszno Score: **69**/100
 
 ## Cyber System (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **73**
+- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **68**
 
 ## Founder Institute (1)
 

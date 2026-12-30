@@ -41,9 +41,9 @@ Haszno Score: **72**/100
 
 ## ALTEN (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **75**
+- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **70**
 - [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **68**
 - [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **68**
 
@@ -312,9 +312,9 @@ Haszno Score: **70**/100
 
 ## Ingredion (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **73**
+- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **68**
 
 ## IT SCOUT (2)
 
@@ -331,9 +331,9 @@ Haszno Score: **70**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **68**
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **63**
 
 ## Kinsta (1)
 
@@ -410,9 +410,9 @@ Haszno Score: **73**/100
 
 ## Nixtla (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **70**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **65**
 
 ## NTT DATA (1)
 
@@ -460,15 +460,15 @@ Haszno Score: **77**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **70**
+- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **65**
 
 ## RAB2B (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **73**
+- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **68**
 
 ## Reach Digital (1)
 
@@ -635,9 +635,9 @@ Haszno Score: **78**/100
 
 ## WilsonHCG EMEA Ltd (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **83**
+- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **78**
 
 ## Workera AI (1)
 

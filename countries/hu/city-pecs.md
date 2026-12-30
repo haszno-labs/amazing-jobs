@@ -136,9 +136,9 @@ Haszno Score: **92**/100
 
 ## Mossbau Építőipari Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **75**
 
 ## Multi Alarm Zrt. (1)
 

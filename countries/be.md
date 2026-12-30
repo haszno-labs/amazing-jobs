@@ -78,7 +78,7 @@ Haszno Score: **74**/100
 
 ## Colruyt Group (30)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **76**
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **71**
@@ -97,17 +97,17 @@ Haszno Score: **71**/100
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **71**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **71**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **71**
-- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **69**
-- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **69**
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **69**
-- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **69**
-- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **69**
-- [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **74**
-- [Vendeur en boucherie St-Trond](https://haszno.com/hu/allasok/kulso/549467) – Belgia · **74**
-- [Collaborateur en magasin Tongres](https://haszno.com/hu/allasok/kulso/549461) – Belgia · **74**
-- [Business Developer Franchising Flandre](https://haszno.com/hu/allasok/kulso/549460) – Belgia · **74**
-- [Patissier](https://haszno.com/hu/allasok/kulso/549457) – Belgia · **74**
-- [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **74**
+- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **66**
+- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **66**
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **66**
+- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **66**
+- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **66**
+- [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **71**
+- [Vendeur en boucherie St-Trond](https://haszno.com/hu/allasok/kulso/549467) – Belgia · **71**
+- [Collaborateur en magasin Tongres](https://haszno.com/hu/allasok/kulso/549461) – Belgia · **71**
+- [Business Developer Franchising Flandre](https://haszno.com/hu/allasok/kulso/549460) – Belgia · **71**
+- [Patissier](https://haszno.com/hu/allasok/kulso/549457) – Belgia · **71**
+- [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **71**
 - [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **76**
 - [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **74**
 
@@ -131,7 +131,7 @@ Haszno Score: **65**/100
 
 ## Elia Group (17)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
@@ -145,10 +145,10 @@ Haszno Score: **75**/100
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78**
 - [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **73**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **73**
-- [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **74**
-- [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **73**
-- [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **76**
-- [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **76**
+- [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **71**
+- [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **70**
+- [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **73**
+- [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **73**
 - [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74**
 
 ## EMW, Inc. (1)
@@ -227,10 +227,10 @@ Haszno Score: **74**/100
 - [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **66**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
-- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **71**
-- [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **74**
-- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **71**
-- [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **69**
+- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **68**
+- [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
+- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **68**
+- [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **66**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **76**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **76**
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **74**
@@ -257,10 +257,10 @@ Haszno Score: **76**/100
 
 ## Mozilla (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **70**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **70**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **65**
 
 ## Parexel (1)
 

@@ -1,6 +1,6 @@
 # Ecuador
 
-9 open jobs · 6 companies · Haszno Score 73/100
+9 open jobs · 6 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **73**
+- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **68**
 
 ## Localpayment (1)
 
