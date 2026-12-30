@@ -1,8 +1,13 @@
 # Kecskemét · Hungary – Magyarország
 
-61 open jobs · 36 companies · Haszno Score 78/100
+63 open jobs · 37 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Építő Simon Kft. – Kecskemét · **78** · 🆕
+- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Hovany Csoport – Kecskemét · **75** · 🆕
 
 ## ABB (1)
 
@@ -12,9 +17,9 @@ Haszno Score: **75**/100
 
 ## Acps Automotive Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
+- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **75**
 
 ## Bács-Kiskun Megyei Kormányhivatal (3)
 
@@ -24,7 +29,7 @@ Haszno Score: **88**/100
 - [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **90**
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **83**
 
-## Bardi Auto (1)
+## Bardi Auto Zrt. (1)
 
 Haszno Score: **75**/100
 
@@ -47,10 +52,10 @@ Haszno Score: **73**/100
 
 ## Duvenbeck Immo Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **69**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -64,12 +69,18 @@ Haszno Score: **70**/100
 
 - [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **70**
 
+## Építő Simon Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Kecskemét · **78** · 🆕
+
 ## Euronics Vorosko Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **83**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **76**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **76**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83**
 
 ## FORNETTI GROUP (1)
 
@@ -85,9 +96,9 @@ Haszno Score: **76**/100
 
 ## Freudenberg Sealing Technologies Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **73**
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **78**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
@@ -102,10 +113,11 @@ Haszno Score: **78**/100
 
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Kecskemét · **78**
 
-## Hovany Csoport (1)
+## Hovany Csoport (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
+- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Kecskemét · **75** · 🆕
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **68**
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
@@ -140,9 +152,9 @@ Haszno Score: **80**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/660508) – Kecskemét · **80**
+- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/660508) – Kecskemét · **78**
 
 ## Mercedes-Benz Group (3)
 
@@ -208,9 +220,9 @@ Haszno Score: **65**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **76**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
 ## Trenkwalder (8)
 

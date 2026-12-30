@@ -78,9 +78,9 @@ Haszno Score: **76**/100
 
 ## Hydro Extrusion Slovakia a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [CNC zoraďovač](https://haszno.com/hu/allasok/kulso/633694) – Žiar nad Hronom · **77**
+- [CNC zoraďovač](https://haszno.com/hu/allasok/kulso/633694) – Žiar nad Hronom · **79**
 
 ## LAMA SK a. s. (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **73**/100
 
 ## PHARMACOPOLA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Referentka / Referent zákazníckeho servisu Pharmacopola s.r.o.](https://haszno.com/hu/allasok/kulso/633590) – Žiar nad Hronom · **77**
+- [Referentka / Referent zákazníckeho servisu Pharmacopola s.r.o.](https://haszno.com/hu/allasok/kulso/633590) – Žiar nad Hronom · **79**
 
 ## PLANEO (1)
 

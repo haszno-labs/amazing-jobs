@@ -13,9 +13,9 @@ Haszno Score: **75**/100
 
 ## ARBET - WORKS, s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **65**
+- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **67**
 
 ## Asseco Solutions, a.s. (2)
 

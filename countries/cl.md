@@ -1,11 +1,12 @@
 # Chile
 
-29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Cencosud – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Mindrift – Chile · **77** · 🆕
 - [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Fundación de Beneficencia Hogar de Cristo – Chile · **70** · 🆕
 - [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – BancoEstado – Chile · **73** · 🆕
@@ -34,12 +35,18 @@ Haszno Score: **65**/100
 
 ## Blacksmith Agency (4)
 
+Haszno Score: **71**/100
+
+- [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **76**
+- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
+- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **69**
+- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **69**
+
+## Cencosud (1)
+
 Haszno Score: **69**/100
 
-- [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **74**
-- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **67**
-- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **67**
-- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **67**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
 
 ## Fundación de Beneficencia Hogar de Cristo (1)
 
@@ -92,22 +99,16 @@ Haszno Score: **69**/100
 
 ## Pick Up Consultores SPA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **73**
-- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **73**
+- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **68**
 
 ## Rebootmonkey (1)
 
 Haszno Score: **70**/100
 
 - [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Chile · **70**
-
-## Salfa Rent (1)
-
-Haszno Score: **56**/100
-
-- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
 
 ## Sezzle (1)
 

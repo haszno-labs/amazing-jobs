@@ -1,20 +1,23 @@
 # Peru
 
-84 open jobs · 22 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+90 open jobs · 22 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Mindrift – Peru · **77** · 🆕
+- [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – MDY – Peru · **75** · 🆕
+- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Konecta Brasil – Peru · **75** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Mindrift – Peru · **77** · 🆕
+- [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Atento – Peru · **75** · 🆕
+- [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – MDY – Peru · **75** · 🆕
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno mañan](https://haszno.com/hu/allasok/kulso/788450) – Partner Service SAC – Peru · **83** · 🆕
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno tarde](https://haszno.com/hu/allasok/kulso/788517) – Partner Service SAC – Peru · **83** · 🆕
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – MDY – Peru · **75** · 🆕
 - [Home Office Trabaja desde casa/Asesor de Cambio de Plan / Trabaja solo 6 horas/](https://haszno.com/hu/allasok/kulso/783781) – Partner Service SAC – Peru · **83** · 🆕
 - [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – TRUSTCORP SAC – Peru · **78** · 🆕
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – GEA Internacional – Peru · **65** · 🆕
-- [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – GEA Internacional – Peru · **65** · 🆕
-- [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – MDY – Peru · **75** · 🆕
-- [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Universidad Continental – Peru · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -34,16 +37,17 @@ Haszno Score: **70**/100
 
 - [Asistente de Finanzas/Home Office](https://haszno.com/hu/allasok/kulso/738429) – Peru · **70**
 
-## Atento (6)
+## Atento (7)
 
 Haszno Score: **74**/100
 
+- [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Peru · **75** · 🆕
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **75**
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **75**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **75**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Peru · **75**
 - [Trabaja desde casa/Atención al cliente/Planilla Completa + Comisiones](https://haszno.com/hu/allasok/kulso/738412) – Peru · **75**
-- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **70**
+- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **68**
 
 ## BairesDev (4)
 
@@ -56,10 +60,10 @@ Haszno Score: **77**/100
 
 ## Blacksmith Agency (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Peru · remote · **74**
-- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **67**
+- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Peru · remote · **76**
+- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **69**
 
 ## Chamba Talent Sociedad Anonima Cerrada (1)
 
@@ -83,7 +87,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **65** · 🆕
+- [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **65**
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – Peru · **65** · 🆕
 - [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **75**
 - [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **75**
@@ -95,10 +99,11 @@ Haszno Score: **70**/100
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **70**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **70**
 
-## Konecta Brasil (5)
+## Konecta Brasil (6)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **75** · 🆕
 - [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Peru · **75**
 - [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **65**
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **60**
@@ -107,16 +112,18 @@ Haszno Score: **68**/100
 
 ## Marketeros Agencia (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **66**
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **68**
 
-## MDY (13)
+## MDY (15)
 
 Haszno Score: **75**/100
 
+- [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – Peru · **75** · 🆕
+- [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – Peru · **75** · 🆕
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – Peru · **75** · 🆕
-- [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – Peru · **75** · 🆕
+- [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – Peru · **75**
 - [Trabajo desde Casa / A.T.C](https://haszno.com/hu/allasok/kulso/771750) – Peru · **75**
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/771728) – Peru · **75**
 - [Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos +](https://haszno.com/hu/allasok/kulso/767344) – Peru · **75**
@@ -129,10 +136,12 @@ Haszno Score: **75**/100
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **75**
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **70**
 
-## Mindrift (5)
+## Mindrift (7)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Peru · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Peru · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77**
@@ -170,7 +179,7 @@ Haszno Score: **80**/100
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **78**
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **78**
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **78**
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **78**
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **76**
 
 ## Perform (1)
 
@@ -194,9 +203,9 @@ Haszno Score: **70**/100
 
 ## Sodexo Canada Ltd (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/771703) – Peru · **83**
+- [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/771703) – Peru · **78**
 
 ## TRUSTCORP SAC (1)
 
@@ -208,4 +217,4 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Peru · **70** · 🆕
+- [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Peru · **70**

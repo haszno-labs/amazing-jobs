@@ -6,9 +6,9 @@
 
 ## Audia Plastics, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Plánovač / plánovačka výroby](https://haszno.com/hu/allasok/kulso/633587) – Voderady pri Trnave, Voderady · **77**
+- [Plánovač / plánovačka výroby](https://haszno.com/hu/allasok/kulso/633587) – Voderady pri Trnave, Voderady · **79**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 

@@ -35,9 +35,9 @@ Haszno Score: **80**/100
 
 ## Bestreal s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Mzdový účtovník, samostatný účtovník](https://haszno.com/hu/allasok/kulso/633689) – Pod Hájom, Dubnica nad Váhom · **67**
+- [Mzdový účtovník, samostatný účtovník](https://haszno.com/hu/allasok/kulso/633689) – Pod Hájom, Dubnica nad Váhom · **69**
 
 ## COUNTRIA KPD s.r.o. (1)
 

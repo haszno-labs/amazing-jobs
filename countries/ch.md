@@ -1,19 +1,19 @@
 # Switzerland – Svájc
 
-251 open jobs · 36 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+252 open jobs · 36 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
-- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – adesso Schweiz AG – Basel, Switzerland · **84** · 🆕
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **86** · 🆕
+- [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Rocken® – Olten, Solothurn, Switzerland · **74** · 🆕
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Nestlé – Elvetia · **78** · 🆕
 - [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Bini's Travel – Switzerland · **75** · 🆕
 - [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Bini's Travel – Switzerland · **75** · 🆕
 - [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Bini's Travel – Switzerland · **75** · 🆕
-- [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Rocken® – Zurich, Switzerland · **73** · 🆕
 
 ## ABB (21)
 
@@ -49,11 +49,11 @@ Haszno Score: **74**/100
 
 ## adesso Schweiz AG (3)
 
-Haszno Score: **80**/100
+Haszno Score: **86**/100
 
-- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **84** · 🆕
-- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **84**
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **71**
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **86** · 🆕
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **86**
+- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **86**
 
 ## ANGEHEUERT (1)
 
@@ -71,9 +71,9 @@ Haszno Score: **78**/100
 
 ## Aztec Foundation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70**
+- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **65**
 
 ## Bini's Travel (3)
 
@@ -98,9 +98,9 @@ Haszno Score: **76**/100
 
 ## CXC (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **56**
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **51**
 
 ## Daheim bleiben AG (2)
 
@@ -190,13 +190,13 @@ Haszno Score: **73**/100
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **75**
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **64**
 
 ## Neural Concept (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **66**
+- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **68**
 
 ## OTTO'S AG (1)
 
@@ -285,11 +285,12 @@ Haszno Score: **73**/100
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
 
-## Rocken® (1)
+## Rocken® (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **73** · 🆕
+- [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74** · 🆕
+- [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
 ## SBB CFF FFS (53)
 
@@ -379,9 +380,9 @@ Haszno Score: **70**/100
 
 ## TEAM PARTNERS (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **63**
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **65**
 
 ## TT Transport AG (1)
 
@@ -435,9 +436,9 @@ Haszno Score: **73**/100
 
 ## Workiva (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **70**
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **68**
 
 ## yellowshark AG (2)
 

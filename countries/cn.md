@@ -1,16 +1,17 @@
 # China – Kína
 
-95 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+97 open jobs · 56 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
 - [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
+- [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – Databricks – China · remote · **80** · 🆕
 - [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – Kirin – China · **70** · 🆕
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **80** · 🆕
-- [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
 
 ## ABB (2)
 
@@ -19,10 +20,11 @@ Haszno Score: **75**/100
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77**
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **73**
 
-## Abbott (2)
+## Abbott (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77** · 🆕
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 
@@ -54,10 +56,10 @@ Haszno Score: **70**/100
 
 ## Airbnb (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74**
-- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **69**
+- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **76**
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **71**
 
 ## Amgen (3)
 
@@ -71,7 +73,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – China · **70** · 🆕
+- [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – China · **70**
 
 ## Axalta (1)
 
@@ -87,7 +89,7 @@ Haszno Score: **75**/100
 
 ## BJAK (18)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
@@ -101,12 +103,12 @@ Haszno Score: **78**/100
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76**
-- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **80**
-- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **80**
-- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **78**
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **78**
-- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **78**
-- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **80**
+- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **75**
+- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **75**
+- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **73**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **73**
+- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **73**
+- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **75**
 
 ## Bosch Group (1)
 
@@ -143,17 +145,17 @@ Haszno Score: **78**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **68**
+- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **70**
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **53**
-- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **51**
-- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **63**
+- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
+- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
+- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **65**
 
 ## Coherent Corp. (1)
 
@@ -188,6 +190,12 @@ Haszno Score: **77**/100
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
+
+## Databricks (1)
+
+Haszno Score: **80**/100
+
+- [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – China · remote · **80** · 🆕
 
 ## Deloitte (3)
 
@@ -266,9 +274,9 @@ Haszno Score: **78**/100
 
 ## RMG Talent (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **73**
+- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **71**
 
 ## Siemens (1)
 
@@ -278,9 +286,9 @@ Haszno Score: **67**/100
 
 ## STEMCELL Technologies Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **71**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **73**
 
 ## Syneos Health India Private Limited (2)
 
@@ -315,9 +323,9 @@ Haszno Score: **74**/100
 
 ## Watts Water Technologies (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **63**
+- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **65**
 
 ## Welo Global (2)
 
@@ -328,15 +336,15 @@ Haszno Score: **78**/100
 
 ## 北京汽车研究总院有限公司 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – Beijing, China · **69**
+- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – Beijing, China · **64**
 
 ## 友邦科技 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **66**
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **68**
 
 ## 国创中心 (1)
 
@@ -366,9 +374,9 @@ Haszno Score: **71**/100
 
 ## 纬创软件有限公司 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **60**
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **58**
 
 ## 联创科技集团 (1)
 

@@ -70,9 +70,9 @@ Haszno Score: **68**/100
 
 ## ITR VN (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **68**
+- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **70**
 
 ## Newbridge (1)
 

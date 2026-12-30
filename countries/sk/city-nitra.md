@@ -1,14 +1,13 @@
 # Nitra · Slovakia – Szlovákia
 
-376 open jobs · 194 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+376 open jobs · 194 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – GEODIS Slovensko s.r.o. – Fraňa Mojtu, Nitra · **84** · 🆕
 - [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -153,9 +152,9 @@ Haszno Score: **74**/100
 
 ## CARS SERVICE, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Autoklampiar/karosár - plne vybavené karosárske a lakovnícke centrum](https://haszno.com/hu/allasok/kulso/609070) – Rastislavova 2, Mlynárce, Nitra · **75**
+- [Autoklampiar/karosár - plne vybavené karosárske a lakovnícke centrum](https://haszno.com/hu/allasok/kulso/609070) – Rastislavova 2, Mlynárce, Nitra · **77**
 
 ## Cavo Automotive Slovakia s.r.o. (1)
 
@@ -804,9 +803,9 @@ Haszno Score: **59**/100
 
 ## MILÁ DEVA s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Prevádzkar/ prevádzkarka reštaurácie](https://haszno.com/hu/allasok/kulso/616066) – Piaristická 2, Nitra · **69**
+- [Prevádzkar/ prevádzkarka reštaurácie](https://haszno.com/hu/allasok/kulso/616066) – Piaristická 2, Nitra · **71**
 
 ## Miroslava Gabulová (1)
 
@@ -1263,7 +1262,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **64**/100
 
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78** · 🆕
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **56**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **61**
@@ -1326,9 +1325,9 @@ Haszno Score: **67**/100
 
 ## Základná škola - Škultétyho 1, Nitra (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Nitra · **62**
+- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Nitra · **64**
 
 ## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
 

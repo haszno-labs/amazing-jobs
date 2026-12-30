@@ -1,8 +1,13 @@
 # Indonesia – Indonézia
 
-22 open jobs · 18 companies · Haszno Score 71/100
+24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Write Edge – Indonesia · **75** · 🆕
+- [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Write Edge – Indonesia · **75** · 🆕
 
 ## AccorHotel (1)
 
@@ -12,9 +17,9 @@ Haszno Score: **70**/100
 
 ## AXA Mandiri Financial Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **75**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **70**
 
 ## BJAK (2)
 
@@ -49,9 +54,9 @@ Haszno Score: **65**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **72**
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **70**
 
 ## Maker Lab (1)
 
@@ -85,10 +90,10 @@ Haszno Score: **65**/100
 
 ## Shippit (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **66**
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **66**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **68**
 
 ## Tether Operations Limited (1)
 
@@ -107,6 +112,13 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
+
+## Write Edge (2)
+
+Haszno Score: **75**/100
+
+- [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Indonesia · **75** · 🆕
+- [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Indonesia · **75** · 🆕
 
 ## WRS Health (3)
 

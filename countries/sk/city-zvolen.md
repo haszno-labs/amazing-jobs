@@ -1,11 +1,14 @@
 # Zvolen · Slovakia – Szlovákia
 
-107 open jobs · 55 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+109 open jobs · 56 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – BILLA s.r.o. – Zvolen · **84** · 🆕
+- [Obchodný pracovník (ž/m) - Zvolen / Sokolská ul.](https://haszno.com/hu/allasok/kulso/792625) – BILLA s.r.o. – Zvolen · **84** · 🆕
+- [Asistent/ Asistentka predaja - FOKUS očná optika, Zvolen](https://haszno.com/hu/allasok/kulso/791211) – FOKUS očná optika, a.s. – Zvolen · **86** · 🆕
 - [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – INDEX NOSLUŠ s.r.o. – Zvolen · **84** · 🆕
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/784806) – ČSOB Finančná skupina – Zvolen · **78** · 🆕
 
@@ -91,11 +94,12 @@ Haszno Score: **74**/100
 
 - [Špeditér/špeditérka](https://haszno.com/hu/allasok/kulso/585606) – Zvolen · **74**
 
-## BILLA s.r.o. (3)
+## BILLA s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/588111) – Zvolen · **79**
+- [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – Zvolen · **84** · 🆕
+- [Obchodný pracovník (ž/m) - Zvolen / Sokolská ul.](https://haszno.com/hu/allasok/kulso/792625) – Zvolen · **84** · 🆕
 - [Brigádnik (m/ž) - Zvolen - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/582332) – Zvolen · **79**
 - [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **79**
 
@@ -117,6 +121,12 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Samostatný účtovník / účtovníčka pre evidenciu tržieb a fakturáciu](https://haszno.com/hu/allasok/kulso/595022) – Lieskovská cesta, Zvolen · **70**
+
+## FOKUS očná optika, a.s. (1)
+
+Haszno Score: **86**/100
+
+- [Asistent/ Asistentka predaja - FOKUS očná optika, Zvolen](https://haszno.com/hu/allasok/kulso/791211) – Zvolen · **86** · 🆕
 
 ## INDEX NOSLUŠ s.r.o. (4)
 
@@ -285,9 +295,9 @@ Haszno Score: **66**/100
 
 ## RENOVIN s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Interný strategický marketér / marketérka](https://haszno.com/hu/allasok/kulso/633593) – Zvolen · **75**
+- [Interný strategický marketér / marketérka](https://haszno.com/hu/allasok/kulso/633593) – Zvolen · **77**
 
 ## RODMA, s.r.o. (1)
 
@@ -297,9 +307,9 @@ Haszno Score: **79**/100
 
 ## RR Slovakia a.s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **61**
+- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **63**
 
 ## SERVIS s.r.o. (1)
 

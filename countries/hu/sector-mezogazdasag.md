@@ -1,8 +1,20 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 24 companies · Haszno Score 76/100
+31 open jobs · 26 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Agrargep – Szovetseg · **70** · 🆕
+- [Szőlészeti ültetvényfelelős](https://haszno.com/hu/allasok/kulso/794317) – Ungvar Pince Kft. – Olaszliszka · **81** · 🆕
+- [Szőlészeti vezető](https://haszno.com/hu/allasok/kulso/794318) – Ungvar Pince Kft. – Olaszliszka · **81** · 🆕
+
+## Agrargep (1)
+
+Haszno Score: **70**/100
+
+- [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Szovetseg · **70** · 🆕
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -78,9 +90,9 @@ Haszno Score: **76**/100
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **68**
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **70**
 
 ## Lidea Hungary Kft. (1)
 
@@ -151,3 +163,10 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **81**
+
+## Ungvar Pince Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Szőlészeti vezető](https://haszno.com/hu/allasok/kulso/794318) – Olaszliszka · **81** · 🆕
+- [Szőlészeti ültetvényfelelős](https://haszno.com/hu/allasok/kulso/794317) – Olaszliszka · **81** · 🆕

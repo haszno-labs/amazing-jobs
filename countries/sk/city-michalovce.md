@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Convatec (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **71**
 
 ## ELEKTROCONNECT, s.r.o. (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **69**/100
 
 ## SLADOVŇA, a.s. Michalovce (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Mzdový/á účtovník/čka - fakturant/ka](https://haszno.com/hu/allasok/kulso/607504) – Močarianska 14, Michalovce · **75**
+- [Mzdový/á účtovník/čka - fakturant/ka](https://haszno.com/hu/allasok/kulso/607504) – Močarianska 14, Michalovce · **77**
 
 ## SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. (1)
 

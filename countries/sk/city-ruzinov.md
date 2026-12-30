@@ -67,9 +67,9 @@ Haszno Score: **72**/100
 
 ## Bombay Express Bratislava, s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **57**
+- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **59**
 
 ## Bratislavský samosprávny kraj (1)
 
@@ -217,9 +217,9 @@ Haszno Score: **68**/100
 
 ## Junior Achievement Slovensko (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Kreatívny Tvorca digitálneho obsahu pre neziskovku JA Slovensko](https://haszno.com/hu/allasok/kulso/633695) – Haburská 49C, Ružinov · **69**
+- [Kreatívny Tvorca digitálneho obsahu pre neziskovku JA Slovensko](https://haszno.com/hu/allasok/kulso/633695) – Haburská 49C, Ružinov · **71**
 
 ## Justin Paukin (1)
 
@@ -267,9 +267,9 @@ Haszno Score: **65**/100
 
 ## M Concept s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **69**
+- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **71**
 
 ## MARTINA MK s. r. o. (1)
 
@@ -312,9 +312,9 @@ Haszno Score: **79**/100
 
 ## Orot Bratislava s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **57**
+- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **59**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 
@@ -337,9 +337,9 @@ Haszno Score: **74**/100
 
 ## ProPark Slovensko s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **63**
+- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **65**
 
 ## ProSmile Clinic, s. r. o. (3)
 
@@ -412,9 +412,9 @@ Haszno Score: **72**/100
 
 ## Starbucks (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **66**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **68**
 
 ## Storge SK s. r. o. (1)
 

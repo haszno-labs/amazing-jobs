@@ -1,8 +1,12 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-31 open jobs · 25 companies · Haszno Score 72/100
+32 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Software Trainer](https://haszno.com/hu/allasok/kulso/791226) – SNP Slovakia, s. r. o. – Bratislava · **78** · 🆕
 
 ## All Right (1)
 
@@ -86,6 +90,12 @@ Haszno Score: **76**/100
 
 - [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **76**
 
+## SNP Slovakia, s. r. o. (1)
+
+Haszno Score: **78**/100
+
+- [Senior Software Trainer](https://haszno.com/hu/allasok/kulso/791226) – Bratislava · **78** · 🆕
+
 ## SPEAK International School of Slovakia s. r. o. (1)
 
 Haszno Score: **72**/100
@@ -118,9 +128,9 @@ Haszno Score: **69**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
+- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **78**
 - [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **69**
 
 ## The British International School Bratislava (1)

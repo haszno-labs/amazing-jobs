@@ -1,13 +1,19 @@
 # Pécs · Hungary – Magyarország
 
-54 open jobs · 39 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+56 open jobs · 40 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Concentrix – Pécs · **84** · 🆕
-- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Concentrix – Pécs · remote · **80** · 🆕
+- [Ügyfélkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/794425) – Anitaliamo Kft. – Pécs · **78** · 🆕
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/794387) – Filmex Kft. – Pécs · **83** · 🆕
+
+## Anitaliamo Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Ügyfélkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/794425) – Pécs · **78** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -35,16 +41,16 @@ Haszno Score: **73**/100
 
 ## Cnc Partner Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **71**
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **73**
 
 ## Concentrix (7)
 
 Haszno Score: **81**/100
 
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84** · 🆕
-- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80** · 🆕
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
+- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
 - [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **84**
@@ -53,10 +59,10 @@ Haszno Score: **81**/100
 
 ## Decathlon (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
-- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **80**
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **75**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
@@ -72,11 +78,12 @@ Haszno Score: **73**/100
 
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
 
-## Filmex Kft. (1)
+## Filmex Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **70**
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/794387) – Pécs · **83** · 🆕
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **73**
 
 ## Futar Hr Kft. (1)
 
@@ -117,9 +124,9 @@ Haszno Score: **83**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **80**
+- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **78**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
@@ -141,15 +148,15 @@ Haszno Score: **73**/100
 
 ## Novochem Agro Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **70**
+- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **66**
 
 ## OTP Bank (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **78**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **75**
 
 ## Padthaiwokbar Kft. (2)
 
@@ -160,15 +167,15 @@ Haszno Score: **78**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **88**
+- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **85**
 
 ## Prec Tech Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **71**
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **73**
 
 ## Prodiák Iskolaszövetkezet (4)
 
@@ -181,9 +188,9 @@ Haszno Score: **87**/100
 
 ## Raben Trans European Hungary Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **79**
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **81**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -193,9 +200,9 @@ Haszno Score: **83**/100
 
 ## Seiren Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **74**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **76**
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (1)
 

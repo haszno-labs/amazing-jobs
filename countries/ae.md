@@ -1,20 +1,18 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-32 open jobs · 29 companies · Haszno Score 72/100
+33 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – BRD Holding – United Arab Emirates · **73** · 🆕
 
 ## AE Studio (1)
 
 Haszno Score: **80**/100
 
 - [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **80**
-
-## Al-Futtaim (1)
-
-Haszno Score: **60**/100
-
-- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **60**
 
 ## Bain &amp; Company (1)
 
@@ -40,10 +38,11 @@ Haszno Score: **69**/100
 
 - [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
-## BRD Holding (1)
+## BRD Holding (2)
 
 Haszno Score: **73**/100
 
+- [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – United Arab Emirates · **73** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **73**
 
 ## Core42 (1)
@@ -87,15 +86,15 @@ Haszno Score: **71**/100
 
 ## dell (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **73**
+- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **75**
 
 ## Elevenlabs (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – United Arab Emirates · remote · **85**
+- [Strategic Account Executive - UAE](https://haszno.com/hu/allasok/kulso/776775) – United Arab Emirates · remote · **82**
 
 ## Elite HR Consultancy (1)
 
@@ -117,15 +116,15 @@ Haszno Score: **66**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **73**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **71**
 
 ## ExtraHop Networks (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **63**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **65**
 
 ## GE Vernova (1)
 
@@ -171,12 +170,18 @@ Haszno Score: **70**/100
 
 ## techcarrot (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **69**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **71**
 
 ## Tufin (1)
 
 Haszno Score: **68**/100
 
 - [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **68**
+
+## Zscaler (1)
+
+Haszno Score: **83**/100
+
+- [Sales Engineering Director - Emerging Markets](https://haszno.com/hu/allasok/kulso/790447) – United Arab Emirates · remote · **83**

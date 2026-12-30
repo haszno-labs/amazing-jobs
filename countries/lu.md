@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-174 open jobs · 17 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+174 open jobs · 17 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,10 +58,10 @@ Haszno Score: **75**/100
 
 ## Artec Europe SARL (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Research Engineer (3D scanning and calibration algorithms)](https://haszno.com/hu/allasok/kulso/613977) – Luxemburg · **75**
-- [Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/613976) – Luxemburg · **75**
+- [Research Engineer (3D scanning and calibration algorithms)](https://haszno.com/hu/allasok/kulso/613977) – Luxemburg · **77**
+- [Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/613976) – Luxemburg · **77**
 
 ## CACEIS Bank (8)
 
@@ -172,9 +172,9 @@ Haszno Score: **70**/100
 
 ## Open Assessment Technologies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **73**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **68**
 
 ## Post Luxembourg (6)
 
@@ -227,12 +227,12 @@ Haszno Score: **72**/100
 
 ## SES Satellites (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **72**
-- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **74**
-- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **74**
-- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **74**
+- [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **74**
+- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **76**
+- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **76**
+- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **76**
 
 ## Skillbourg (18)
 
@@ -259,17 +259,17 @@ Haszno Score: **82**/100
 
 ## Talent Quanta (12)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Growth Marketing &amp; Business Operations Associate](https://haszno.com/hu/allasok/kulso/747919) – Luxemburg · **78**
-- [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/622138) – Luxemburg · **71**
-- [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/622135) – Luxemburg · **71**
-- [Applied AI Engineer (Consulting Manager)](https://haszno.com/hu/allasok/kulso/622133) – Luxemburg · **73**
-- [AI &amp; Data Solution Architect](https://haszno.com/hu/allasok/kulso/622132) – Luxemburg · **71**
-- [Senior Accounting and Consolidation Consultant](https://haszno.com/hu/allasok/kulso/622130) – Luxemburg · **71**
-- [.NET Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616464) – Luxemburg · remote · **73**
-- [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **73**
-- [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **73**
-- [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **73**
-- [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **71**
-- [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **73**
+- [Growth Marketing &amp; Business Operations Associate](https://haszno.com/hu/allasok/kulso/747919) – Luxemburg · **80**
+- [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/622138) – Luxemburg · **73**
+- [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/622135) – Luxemburg · **73**
+- [Applied AI Engineer (Consulting Manager)](https://haszno.com/hu/allasok/kulso/622133) – Luxemburg · **75**
+- [AI &amp; Data Solution Architect](https://haszno.com/hu/allasok/kulso/622132) – Luxemburg · **73**
+- [Senior Accounting and Consolidation Consultant](https://haszno.com/hu/allasok/kulso/622130) – Luxemburg · **73**
+- [.NET Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616464) – Luxemburg · remote · **75**
+- [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **75**
+- [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **75**
+- [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **75**
+- [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **73**
+- [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **75**

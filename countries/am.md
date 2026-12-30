@@ -6,9 +6,9 @@
 
 ## Codeex (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **70**
+- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **68**
 
 ## ContactLink Solutions (1)
 
@@ -18,10 +18,10 @@ Haszno Score: **68**/100
 
 ## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/707580) – Armenia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697283) – Armenia · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697283) – Armenia · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582812) – Armenia · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573536) – Armenia · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **70**

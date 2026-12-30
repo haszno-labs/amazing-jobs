@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-12 open jobs · 11 companies · Haszno Score 69/100
+11 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **70**/100
 
 - [Business Development Manager (Nordic)](https://haszno.com/hu/allasok/kulso/763140) – Denmark · **70**
-
-## Columbus (1)
-
-Haszno Score: **53**/100
-
-- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **53**
 
 ## Databricks (1)
 
@@ -48,9 +42,9 @@ Haszno Score: **68**/100
 
 ## Rebuild (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [ESPA Lead](https://haszno.com/hu/allasok/kulso/616165) – Danemarca · remote · **66**
+- [ESPA Lead](https://haszno.com/hu/allasok/kulso/616165) – Danemarca · remote · **68**
 
 ## Skillbourg (2)
 
@@ -61,9 +55,9 @@ Haszno Score: **75**/100
 
 ## Tryg (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Ballerup, Capital Region of Denmark, Denmark · **67**
+- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Ballerup, Capital Region of Denmark, Denmark · **69**
 
 ## TSMG (1)
 

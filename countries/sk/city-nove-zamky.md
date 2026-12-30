@@ -249,10 +249,10 @@ Haszno Score: **74**/100
 
 ## S.R.WELDINGSTEEL (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – Nové Zámky · **70**
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – Nové Zámky · **70**
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – Nové Zámky · **72**
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – Nové Zámky · **72**
 
 ## SLOVCLEAN a.s. (1)
 

@@ -1,14 +1,14 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 59 companies · Haszno Score 75/100
+81 open jobs · 58 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **70**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **66**
 
 ## Beck And Partners Kft. (1)
 
@@ -30,11 +30,10 @@ Haszno Score: **68**/100
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **68**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **68**
 
-## Bernath Kalman Reformatus Gimnazium (5)
+## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **88**
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **81**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
@@ -61,15 +60,15 @@ Haszno Score: **77**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **79**/100
+Haszno Score: **73**/100
 
-- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **79**
+- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **73**
 
 ## Business Class Education Centre Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **62**
+- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **58**
 
 ## CATL Debrecen (1)
 
@@ -251,12 +250,6 @@ Haszno Score: **78**/100
 
 - [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **78**
 
-## Mohácsi Tankerületi Központ (1)
-
-Haszno Score: **64**/100
-
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **64**
-
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
 Haszno Score: **78**/100
@@ -271,15 +264,15 @@ Haszno Score: **78**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **70**
+- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **65**
 
 ## RETAILORS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **78**
+- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **76**
 
 ## Sárospataki Tankerületi Központ (2)
 
@@ -296,9 +289,9 @@ Haszno Score: **83**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **76**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
 ## Szederinda Óvoda és Konyha (1)
 
@@ -378,6 +371,6 @@ Haszno Score: **75**/100
 
 ## wppmedia (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Junior Digital Specialist lehetőség szakmai képzéssel – WPP Media](https://haszno.com/hu/allasok/kulso/636676) – Budapest, Hungary · **67**
+- [Junior Digital Specialist lehetőség szakmai képzéssel – WPP Media](https://haszno.com/hu/allasok/kulso/636676) – Budapest, Hungary · **69**

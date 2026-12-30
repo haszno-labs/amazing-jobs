@@ -1,15 +1,15 @@
 # Netherlands – Hollandia
 
-175 open jobs · 64 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+175 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Kong Inc. – Netherlands · remote · **86** · 🆕
 - [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – ING Group – Netherlands · **72** · 🆕
 - [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Beyond – Netherlands · **70** · 🆕
 - [Electronics Hardware Engineer (ATEX / IECEx)](https://haszno.com/hu/allasok/kulso/783690) – IMI – Netherlands · **78** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -34,9 +34,9 @@ Haszno Score: **72**/100
 
 ## Alea (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **65**
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **63**
 
 ## Alfa1 Group (2)
 
@@ -53,9 +53,9 @@ Haszno Score: **78**/100
 
 ## Arkipel (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **63**
+- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **65**
 
 ## ATENA (2)
 
@@ -90,12 +90,11 @@ Haszno Score: **70**/100
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **69**
 
-## Chainguard (4)
+## Chainguard (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **70**
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **70**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **73**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
@@ -120,12 +119,11 @@ Haszno Score: **74**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **77**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **77**
 
-## Deloitte (2)
+## Deloitte (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/780586) – Amsterdam, North Holland, Netherlands · remote · **80**
 
 ## Duijndam Works (2)
 
@@ -149,11 +147,11 @@ Haszno Score: **85**/100
 
 ## Exotec (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **75**
-- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **75**
-- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **75**
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **77**
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **77**
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **77**
 
 ## Fareon-Z Nederland B.V. (8)
 
@@ -227,9 +225,9 @@ Haszno Score: **78**/100
 
 ## INDG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **62**/100
 
-- [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **68**
+- [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **62**
 
 ## ING Group (2)
 
@@ -289,6 +287,12 @@ Haszno Score: **65**/100
 
 - [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **65**
 
+## Kong Inc. (1)
+
+Haszno Score: **86**/100
+
+- [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Netherlands · remote · **86** · 🆕
+
 ## LogIQ (4)
 
 Haszno Score: **73**/100
@@ -313,9 +317,9 @@ Haszno Score: **68**/100
 
 ## Mindler AB (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **76**
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **78**
 
 ## Mobility Care Group BV (1)
 
@@ -342,6 +346,12 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **64**
+
+## Okta (1)
+
+Haszno Score: **69**/100
+
+- [Strategic Account Executive Auth0](https://haszno.com/hu/allasok/kulso/790111) – Netherlands · remote · **69**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 
@@ -381,9 +391,9 @@ Haszno Score: **71**/100
 
 ## ReliaQuest (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **66**
+- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **68**
 
 ## Sagius Uitzenders BV (3)
 
@@ -427,9 +437,9 @@ Haszno Score: **59**/100
 
 ## Time to Hire (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **70**
+- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **65**
 
 ## Umbrellia s. r. o. (1)
 
@@ -476,9 +486,9 @@ Haszno Score: **73**/100
 
 ## VluchtelingenWerk \| Vrijwilligers (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **63**
+- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **65**
 
 ## VM Recruitment s.r.o. (6)
 

@@ -6,6 +6,64 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Vítkovické železniční opravny a.s (1)
+
+Haszno Score: **67**/100
+
+- [Opravár koľajových vozidiel pre Slovensko/Maďarsko](https://haszno.com/hu/allasok/kulso/595037) – 1. mája, Nána · **67**
+
+## VIVA TAXI s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **76**
+
+## VM PROJEKT, s.r.o. (5)
+
+Haszno Score: **77**/100
+
+- [Projektant junior.](https://haszno.com/hu/allasok/kulso/595334) – Bojnická, Bratislava · **72**
+- [Projektant senior](https://haszno.com/hu/allasok/kulso/595332) – Bojnická, Bratislava · **72**
+- [Projektant senior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585519) – Bojnická, Bratislava · **81**
+- [Projektant junior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585516) – Bojnická, Bratislava · **81**
+- [Hľadáme projektanta pozemných stavieb do tímu vo Vrábľoch](https://haszno.com/hu/allasok/kulso/585515) – Vráble · **81**
+
+## VM Telecom, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [VoIP operátor hľadá skúseného PHP senior vývojára/ku](https://haszno.com/hu/allasok/kulso/553740) – Panenská 8, Bratislava · **71**
+
+## VMD Consulting s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **76**
+
+## VMSGroup s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Upratovačka](https://haszno.com/hu/allasok/kulso/591010) – Palárikova 1933, Čadca · **68**
+
+## Vodárenská spoločnosť Ružomberok, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [Prevádzkový/á elektrikár/ka](https://haszno.com/hu/allasok/kulso/594624) – Ružomberok-Černová · **67**
+
+## VODRÁŽKA, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **68**
+
+## Volga Partners (1)
+
+Haszno Score: **79**/100
+
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
+
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (9)
 
 Haszno Score: **82**/100
@@ -98,6 +156,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Pracovník poruchovej ( havarijnej) služby](https://haszno.com/hu/allasok/kulso/556193) – Bratislava · **77**
+
+## Votamax s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Key account manager pro Maďarsko](https://haszno.com/hu/allasok/kulso/792634) – Slovakia · remote · **77** · 🆕
 
 ## VPS Vysoké Tatry, s.r.o. (2)
 
@@ -220,9 +284,9 @@ Haszno Score: **74**/100
 
 ## Všetci pre rodinu, n.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Odborný pracovník pre sociálnu inklúziu a zamestnanosť](https://haszno.com/hu/allasok/kulso/608910) – Košice · **69**
+- [Odborný pracovník pre sociálnu inklúziu a zamestnanosť](https://haszno.com/hu/allasok/kulso/608910) – Košice · **71**
 
 ## VSK PRO-ZEO, s. r. o. (1)
 
@@ -266,10 +330,10 @@ Haszno Score: **66**/100
 
 ## Výskumný ústav zváračský (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Posudzovateľ/ka-audítor/ka na ISO 3834](https://haszno.com/hu/allasok/kulso/609121) – Račianska 71, Bratislava · **70**
-- [Posudzovateľ/ka-audítor/ka na ISO 9001, ISO 14001 a ISO 45001](https://haszno.com/hu/allasok/kulso/609115) – Račianska 71, Bratislava · **70**
+- [Posudzovateľ/ka-audítor/ka na ISO 3834](https://haszno.com/hu/allasok/kulso/609121) – Račianska 71, Bratislava · **72**
+- [Posudzovateľ/ka-audítor/ka na ISO 9001, ISO 14001 a ISO 45001](https://haszno.com/hu/allasok/kulso/609115) – Račianska 71, Bratislava · **72**
 
 ## Vysoká škola zdravotníctva a sociálnej práce sv. Alžbety,n. o. (1)
 
@@ -616,9 +680,9 @@ Haszno Score: **58**/100
 
 ## Winners Investments o.c.p., a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Private Wealth Management Specialist](https://haszno.com/hu/allasok/kulso/608908) – Bratislavský kraj · **75**
+- [Private Wealth Management Specialist](https://haszno.com/hu/allasok/kulso/608908) – Bratislavský kraj · **77**
 
 ## WiseWerk, s. r. o. (1)
 
@@ -925,9 +989,9 @@ Haszno Score: **79**/100
 
 ## Z - TRADE SK s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **69**
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**
 
 ## Z &amp; H Group, s.r.o. (2)
 
@@ -955,9 +1019,9 @@ Haszno Score: **73**/100
 
 ## Základná škola - Škultétyho 1, Nitra (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Nitra · **62**
+- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Nitra · **64**
 
 ## Základná škola s materskou školou, Dubová 1, Bratislava (1)
 
@@ -1041,10 +1105,11 @@ Haszno Score: **61**/100
 - [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/594974) – Železničná 14, Bratislava · **60**
 - [Učiteľ/Učiteľka 2. stupňa](https://haszno.com/hu/allasok/kulso/594970) – Železničná 14, Bratislava · **62**
 
-## Záložňa Breva (8)
+## Záložňa Breva (9)
 
 Haszno Score: **74**/100
 
+- [Leštička/leštič a čistička/čistič šperkov v Prešove, nástupný plat v čistom 830+150 € prémie](https://haszno.com/hu/allasok/kulso/791228) – Prešov · **76** · 🆕
 - [Pomocná pracovná sila na predajni v Poprade, nástupný plat v čistom od 930 €](https://haszno.com/hu/allasok/kulso/651031) – Poprad · **74**
 - [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74**
 - [Analytička/Analytik v Prešove. Ponúkaný nástupný plat v čistom 1.080 €](https://haszno.com/hu/allasok/kulso/609097) – Prešov · **76**
@@ -1274,11 +1339,11 @@ Haszno Score: **72**/100
 
 ## Zeppelin SK s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Slovakia · **72**
-- [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **80**
-- [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **80**
+- [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Slovakia · **74**
+- [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **82**
+- [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **82**
 
 ## Zerrenpach s.r.o. (2)
 
@@ -1486,19 +1551,19 @@ Haszno Score: **65**/100
 
 ## Zurich Insurance (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **80**
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **78**
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82**
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 
 Haszno Score: **84**/100
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/792635) – Bratislava · **86** · 🆕
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Bratislava · **88**
 - [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84**
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **77**
 - [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **81**
 - [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **81**
 - [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/545403) – Bratislava · **85**
@@ -1542,4 +1607,4 @@ Haszno Score: **72**/100
 
 Haszno Score: **65**/100
 
-- [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – Greater Zilina Area · **65** · 🆕
+- [행정 보조](https://haszno.com/hu/allasok/kulso/778952) – Greater Zilina Area · **65**

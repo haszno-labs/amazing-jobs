@@ -21,9 +21,9 @@ Haszno Score: **69**/100
 
 ## Almo Group Transport (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **62**
+- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **64**
 
 ## Alzheimercentrum Piešťany, n.o. (3)
 
@@ -235,9 +235,9 @@ Haszno Score: **79**/100
 
 ## SlavicGastro s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **55**
+- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **57**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

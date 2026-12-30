@@ -74,15 +74,15 @@ Haszno Score: **75**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **69**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Associate, Contract Management](https://haszno.com/hu/allasok/kulso/609013) – Petržalka, Bratislava · **69**
+- [Senior Associate, Contract Management](https://haszno.com/hu/allasok/kulso/609013) – Petržalka, Bratislava · **71**
 
 ## MagnaPharm SK s.r.o. (1)
 
@@ -111,10 +111,10 @@ Haszno Score: **71**/100
 
 ## NMG Pharma GmbH (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **80**
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **80**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82**
 
 ## Siemens Healthcare s. r. o. (1)
 

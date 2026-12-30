@@ -74,9 +74,9 @@ Haszno Score: **79**/100
 
 ## SYSTEM - SK s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Administratívny pracovník v logistike](https://haszno.com/hu/allasok/kulso/633647) – Čadca · **75**
+- [Administratívny pracovník v logistike](https://haszno.com/hu/allasok/kulso/633647) – Čadca · **77**
 
 ## Tatra banka, a.s. (1)
 

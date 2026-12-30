@@ -108,9 +108,9 @@ Haszno Score: **74**/100
 
 ## Bavaria TT s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Prijímací technik / prijímacia technička – bežné opravy](https://haszno.com/hu/allasok/kulso/608889) – Trnava · **77**
+- [Prijímací technik / prijímacia technička – bežné opravy](https://haszno.com/hu/allasok/kulso/608889) – Trnava · **79**
 
 ## BEGAM, spol. s r.o. (1)
 
@@ -285,10 +285,10 @@ Haszno Score: **79**/100
 
 ## Easy Check, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – STK Trnava Global Partner Service, Technická, Trnava · **82**
-- [Zákaznícky servis / Obsluha prevádzky](https://haszno.com/hu/allasok/kulso/633386) – EASY CHECK STK - KO -TACHOGRAFY TRNAVA, Technická, Trnava · **80**
+- [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – STK Trnava Global Partner Service, Technická, Trnava · **84**
+- [Zákaznícky servis / Obsluha prevádzky](https://haszno.com/hu/allasok/kulso/633386) – EASY CHECK STK - KO -TACHOGRAFY TRNAVA, Technická, Trnava · **82**
 
 ## EMIS s.r.o. (1)
 
@@ -368,9 +368,9 @@ Haszno Score: **75**/100
 
 ## Freecars s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Autolakovník](https://haszno.com/hu/allasok/kulso/633492) – Skladová, Trnava · **75**
+- [Autolakovník](https://haszno.com/hu/allasok/kulso/633492) – Skladová, Trnava · **77**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -411,9 +411,9 @@ Haszno Score: **85**/100
 
 ## Green pig, s.r.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609245) – Poštová 10, Trnava · **59**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609245) – Poštová 10, Trnava · **61**
 
 ## HKS Forge, s.r.o. (8)
 
@@ -645,10 +645,10 @@ Haszno Score: **82**/100
 
 ## NMG Pharma GmbH (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **80**
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **80**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82**
 
 ## Notársky úrad JUDr. Iveta Vašková (2)
 
@@ -691,9 +691,9 @@ Haszno Score: **72**/100
 
 ## Peter Oboril (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Revízny technik požiarnych zariadení](https://haszno.com/hu/allasok/kulso/609109) – Chovateľská 8060/2, Trnava · **67**
+- [Revízny technik požiarnych zariadení](https://haszno.com/hu/allasok/kulso/609109) – Chovateľská 8060/2, Trnava · **69**
 
 ## Pivovar Vraník s.r.o. (2)
 
@@ -933,9 +933,9 @@ Haszno Score: **71**/100
 
 ## Trnavská viecha (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **55**
+- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **57**
 
 ## Trnavský samosprávny kraj (3)
 

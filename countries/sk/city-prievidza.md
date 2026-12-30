@@ -1,8 +1,12 @@
 # Prievidza · Slovakia – Szlovákia
 
-59 open jobs · 49 companies · Haszno Score 73/100
+60 open jobs · 50 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – NEW YORKER Slovakia, s.r.o. – Prievidza · **84** · 🆕
 
 ## A.A.Service, spol. s r.o. (1)
 
@@ -24,9 +28,9 @@ Haszno Score: **73**/100
 
 ## BOZPO, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Asistent/Asistentka životného prostredia](https://haszno.com/hu/allasok/kulso/609138) – Prievidza · **79**
+- [Asistent/Asistentka životného prostredia](https://haszno.com/hu/allasok/kulso/609138) – Prievidza · **81**
 
 ## Brose Prievidza, spol. s r.o. (1)
 
@@ -60,9 +64,9 @@ Haszno Score: **69**/100
 
 ## DUKE s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – Prievidza · **75**
+- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – Prievidza · **77**
 
 ## Dustream production s.r.o. (1)
 
@@ -78,10 +82,10 @@ Haszno Score: **76**/100
 
 ## EnergoInvest s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Hľadáme skúseného kúrenára/kúrenárku na stabilnú prácu v tíme](https://haszno.com/hu/allasok/kulso/633698) – Prievidza · **78**
-- [Hľadáme rozpočtára/rozpočtárku, projektového manažéra/manažérku pre TZB (vykurovaciu techniku)](https://haszno.com/hu/allasok/kulso/633696) – K. Nováckeho 699/4b, Prievidza · **80**
+- [Hľadáme skúseného kúrenára/kúrenárku na stabilnú prácu v tíme](https://haszno.com/hu/allasok/kulso/633698) – Prievidza · **80**
+- [Hľadáme rozpočtára/rozpočtárku, projektového manažéra/manažérku pre TZB (vykurovaciu techniku)](https://haszno.com/hu/allasok/kulso/633696) – K. Nováckeho 699/4b, Prievidza · **82**
 
 ## FOKUS očná optika, a.s. (1)
 
@@ -188,6 +192,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70**
+
+## NEW YORKER Slovakia, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – Prievidza · **84** · 🆕
 
 ## PARADIGMA, s.r.o. (1)
 

@@ -1,16 +1,18 @@
 # Argentina – Argentína
 
-64 open jobs · 46 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **73** · 🆕
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **73** · 🆕
+- [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Banco Comafi – Argentina · **70** · 🆕
 - [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Community Sports Partners – Argentina · **70** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Improvado – Argentina · **75** · 🆕
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Syneos Health India Private Limited – Argentina · **88** · 🆕
-- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
-- [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 
 ## Allata (1)
 
@@ -20,21 +22,27 @@ Haszno Score: **65**/100
 
 ## Anyone AI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **70**
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **73**
 
 ## Areti Bank (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **71**
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **73**
 
 ## Avenga (1)
 
 Haszno Score: **68**/100
 
 - [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **68**
+
+## Banco Comafi (1)
+
+Haszno Score: **70**/100
+
+- [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Argentina · **70** · 🆕
 
 ## Baufest (1)
 
@@ -66,6 +74,12 @@ Haszno Score: **75**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75**
 
+## CommIT (1)
+
+Haszno Score: **77**/100
+
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **77** · 🆕
+
 ## Community Sports Partners (1)
 
 Haszno Score: **70**/100
@@ -86,22 +100,22 @@ Haszno Score: **77**/100
 
 ## elev8.io (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **75**
-- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **75**
+- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **70**
+- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **70**
 
 ## Elevenlabs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **78**
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **75**
 
 ## EMCD (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **68**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **66**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -124,9 +138,9 @@ Haszno Score: **73**/100
 
 ## Halker Consulting (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **68**
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **65**
 
 ## Halter (5)
 
@@ -152,10 +166,10 @@ Haszno Score: **75**/100
 
 ## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **70**
@@ -174,9 +188,9 @@ Haszno Score: **65**/100
 
 ## Pomelo (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **62**
 
 ## R/GA (2)
 
@@ -213,7 +227,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77** · 🆕
+- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77**
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **72**
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
@@ -233,9 +247,9 @@ Haszno Score: **78**/100
 
 ## Stefanini (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77**
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **75**
 
 ## Superside (1)
 
@@ -256,7 +270,7 @@ Haszno Score: **70**/100
 Haszno Score: **88**/100
 
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88** · 🆕
-- [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88** · 🆕
+- [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88**
 
 ## Teleperformance (1)
 
@@ -300,8 +314,9 @@ Haszno Score: **75**/100
 
 - [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **75**
 
-## Youtooz (1)
+## Zulay Kitchen (2)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **65**
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **73** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **73** · 🆕

@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-22 open jobs · 15 companies · Haszno Score 73/100
+21 open jobs · 14 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,21 +67,15 @@ Haszno Score: **83**/100
 
 ## Osotspa (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **63**
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **65**
 
 ## Recruitment CoSourcing (1)
 
 Haszno Score: **65**/100
 
 - [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **65**
-
-## Rippling (1)
-
-Haszno Score: **68**/100
-
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **68**
 
 ## Seagate Technology, LLC (1)
 
@@ -91,9 +85,9 @@ Haszno Score: **78**/100
 
 ## Strada Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **73**
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **71**
 
 ## Tilt Collective (1)
 

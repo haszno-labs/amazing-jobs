@@ -1,12 +1,14 @@
 # Vác · Hungary – Magyarország
 
-21 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+24 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
+- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Zollner Kft. – Vác · **81** · 🆕
+- [Gyártási minőségbiztosítási megbízott](https://haszno.com/hu/allasok/kulso/794467) – Zollner Kft. – Vác · **81** · 🆕
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Zollner Kft. – Vác · **81** · 🆕
 
 ## Action Gérontologique (3)
 
@@ -52,7 +54,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -83,3 +85,11 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác · **70**
+
+## Zollner Kft. (3)
+
+Haszno Score: **81**/100
+
+- [Gyártási minőségbiztosítási megbízott](https://haszno.com/hu/allasok/kulso/794467) – Vác · **81** · 🆕
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Vác · **81** · 🆕
+- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Vác · **81** · 🆕

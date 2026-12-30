@@ -1,8 +1,13 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 76/100
+29 open jobs · 19 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Caninus Bt. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -23,6 +28,12 @@ Haszno Score: **94**/100
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **95**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **92**
 
+## Caninus Bt. (1)
+
+Haszno Score: **78**/100
+
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Vecsés · **78** · 🆕
+
 ## CEVA Logistics (4)
 
 Haszno Score: **70**/100
@@ -40,9 +51,9 @@ Haszno Score: **73**/100
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **73**
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **71**
 
 ## Expeditors (2)
 
@@ -53,10 +64,10 @@ Haszno Score: **73**/100
 
 ## Fresh Corner Restaurants Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **78**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **78**
+- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **73**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **73**
 
 ## Kfc (1)
 
@@ -108,12 +119,13 @@ Haszno Score: **70**/100
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **70**
 - [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **70**
 
-## UPS (2)
+## UPS (3)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/777568) – Vecsés · **82**
-- [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **82**
+- [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – Vecsés · **84** · 🆕
+- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/777568) – Vecsés · **84**
+- [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **84**
 
 ## wherewework Jobs (1)
 

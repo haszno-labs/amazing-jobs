@@ -1,14 +1,13 @@
 # Greece – Görögország
 
-26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Mindrift – Greece · **77** · 🆕
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **77** · 🆕
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
 
 ## 3Y Health (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76** · 🆕
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **69**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 

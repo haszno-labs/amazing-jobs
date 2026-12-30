@@ -1,13 +1,15 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-514 open jobs · 259 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+513 open jobs · 257 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Revalize – Slovakia · remote · **78** · 🆕
+- [Key account manager pro Maďarsko](https://haszno.com/hu/allasok/kulso/792634) – Votamax s.r.o. – Slovakia · remote · **77** · 🆕
+- [International Sales Manager/in mit Deutschkenntnissen](https://haszno.com/hu/allasok/kulso/791230) – Crystal Call, a.s. – Hálkova, Bratislava, Slowakei · **84** · 🆕
 - [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
 - [Business development manager (new acquisitions in the field of Private Security Service) (m/f)](https://haszno.com/hu/allasok/kulso/787263) – PRO Business Solutions s.r.o. – Bratislava region · **88** · 🆕
 - [Obchodný manažér/ka - Sales Representative – Letecká a námorná preprava](https://haszno.com/hu/allasok/kulso/787259) – GEODIS Slovensko s.r.o. – Slovakia · **76** · 🆕
@@ -87,9 +89,9 @@ Haszno Score: **83**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **67**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
 
 ## AlfaPro spol. s r.o. (1)
 
@@ -161,15 +163,15 @@ Haszno Score: **78**/100
 
 ## AXASOFT, a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Business Development Manager](https://haszno.com/hu/allasok/kulso/633378) – Panenská, Bratislava · **78**
+- [Senior Business Development Manager](https://haszno.com/hu/allasok/kulso/633378) – Panenská, Bratislava · **80**
 
 ## Axelera AI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **71**
+- [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **73**
 
 ## BANCO CASINO SLOVAKIA a.s. (1)
 
@@ -354,10 +356,11 @@ Haszno Score: **65**/100
 
 - [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **65**
 
-## Crystal Call, a.s. (1)
+## Crystal Call, a.s. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **76**/100
 
+- [International Sales Manager/in mit Deutschkenntnissen](https://haszno.com/hu/allasok/kulso/791230) – Hálkova, Bratislava, Slowakei · **84** · 🆕
 - [Senior Sales Supervisor mit aktiver Telefonie](https://haszno.com/hu/allasok/kulso/594544) – Hálkova, Bratislava, Slowakei · **68**
 
 ## ČSOB Finančná skupina (1)
@@ -411,9 +414,9 @@ Haszno Score: **71**/100
 
 ## DEFEND INSURANCE GROUP (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **66**
+- [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **68**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
@@ -485,9 +488,9 @@ Haszno Score: **77**/100
 
 ## empea, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – Bratislava · **79**
+- [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – Bratislava · **81**
 
 ## ESET, spol. s r.o. (2)
 
@@ -644,12 +647,6 @@ Haszno Score: **77**/100
 - [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 30h týždenne, Bratislava Avion](https://haszno.com/hu/allasok/kulso/553412) – Bratislava · **80**
 - [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/552760) – Bratislava · **80**
 
-## H&amp;M (1)
-
-Haszno Score: **53**/100
-
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **53**
-
 ## Haspo.sk s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -683,9 +680,9 @@ Haszno Score: **81**/100
 
 ## HERO SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **77**
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **79**
 
 ## Hilti Slovakia spol. s r.o. (2)
 
@@ -736,12 +733,6 @@ Haszno Score: **84**/100
 Haszno Score: **67**/100
 
 - [Sales manager - obchodný zástupca](https://haszno.com/hu/allasok/kulso/594582) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **67**
-
-## Imperial Brands PLC (1)
-
-Haszno Score: **61**/100
-
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **61**
 
 ## Inalfa Roof Systems Group (1)
 
@@ -1338,12 +1329,6 @@ Haszno Score: **73**/100
 
 - [Predajca predajného oddelenia Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/548954) – Pri starom letisku 2, Vajnory · **73**
 
-## RETAILORS (1)
-
-Haszno Score: **58**/100
-
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **58**
-
 ## Revalize (1)
 
 Haszno Score: **78**/100
@@ -1766,6 +1751,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Shop Maintenance Manager - Body in White (VCK)](https://haszno.com/hu/allasok/kulso/555080) – Valaliky · **73**
+
+## Votamax s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Key account manager pro Maďarsko](https://haszno.com/hu/allasok/kulso/792634) – Slovakia · remote · **77** · 🆕
 
 ## WARAGOD s.r.o. (2)
 

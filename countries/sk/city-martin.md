@@ -1,8 +1,18 @@
 # Martin · Slovakia – Szlovákia
 
-77 open jobs · 62 companies · Haszno Score 72/100
+78 open jobs · 63 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Atrade24 s. r. o. – Martin · **71** · 🆕
+
+## Atrade24 s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Martin · **71** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -39,9 +49,9 @@ Haszno Score: **79**/100
 
 ## BP AUTO s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **65**
+- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **67**
 
 ## BysReal, s. r. o. (1)
 
@@ -157,9 +167,9 @@ Haszno Score: **66**/100
 
 ## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **77**
+- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **79**
 
 ## Lekárne Dr.Max (1)
 

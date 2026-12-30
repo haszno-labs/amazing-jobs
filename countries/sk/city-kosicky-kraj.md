@@ -280,9 +280,9 @@ Haszno Score: **73**/100
 
 ## LUKA - MON s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Staňte sa súčasťou nášho tímu ako vodár kurenár](https://haszno.com/hu/allasok/kulso/609014) – Košický kraj · **73**
+- [Staňte sa súčasťou nášho tímu ako vodár kurenár](https://haszno.com/hu/allasok/kulso/609014) – Košický kraj · **75**
 
 ## LUTO Group SK, s.r.o. (3)
 

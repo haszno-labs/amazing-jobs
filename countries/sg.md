@@ -1,11 +1,16 @@
 # Singapore – Szingapúr
 
-84 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+91 open jobs · 57 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/791927) – Zurich Insurance – Singapore · **70** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Hire Digital – Singapore · **65** · 🆕
+- [AI Engineer (Management Trainee)](https://haszno.com/hu/allasok/kulso/790523) – Seatrium – Singapore · **65** · 🆕
+- [Programmatic Sales Manager, SEA](https://haszno.com/hu/allasok/kulso/790319) – StackAdapt – Singapore · remote · **78** · 🆕
+- [Dedicated Linux Desktop &amp; Devices Support Engineer, Singapore](https://haszno.com/hu/allasok/kulso/790331) – Canonical – Singapore · remote · **81** · 🆕
 - [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Newbridge – Singapore · **73** · 🆕
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – AsiaLocalize – Singapore · **77** · 🆕
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – AsiaLocalize – Singapore · **77** · 🆕
@@ -24,30 +29,37 @@ Haszno Score: **77**/100
 - [Southeast Asia high-volume data projects](https://haszno.com/hu/allasok/kulso/783842) – Singapore · **77** · 🆕
 - [Collaboration Opportunity – Linguists &amp; Language Specialists](https://haszno.com/hu/allasok/kulso/783675) – Singapore · **77** · 🆕
 
-## Binance (1)
+## Binance (2)
 
 Haszno Score: **82**/100
 
+- [Complaint Analysis Manager](https://haszno.com/hu/allasok/kulso/790432) – Singapore · remote · **82**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82**
 
 ## BJAK (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
-- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
+- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **73**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **69**
 
 ## ByteDance (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **68**
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **61**
+- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **70**
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **63**
+
+## Canonical (1)
+
+Haszno Score: **81**/100
+
+- [Dedicated Linux Desktop &amp; Devices Support Engineer, Singapore](https://haszno.com/hu/allasok/kulso/790331) – Singapore · remote · **81** · 🆕
 
 ## capco (1)
 
@@ -96,21 +108,15 @@ Haszno Score: **76**/100
 
 ## Echodyne (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **71**
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **74**
 
 ## Elliott Moss Consulting (1)
 
 Haszno Score: **58**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **58**
-
-## EY (1)
-
-Haszno Score: **67**/100
-
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **67**
 
 ## Filigran (2)
 
@@ -132,10 +138,11 @@ Haszno Score: **76**/100
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **76**
 - [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **76**
 
-## GitLab (4)
+## GitLab (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Director of Success Architects](https://haszno.com/hu/allasok/kulso/790484) – Singapore · remote · **81**
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83**
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **76**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **76**
@@ -153,6 +160,12 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **69**
+
+## Hire Digital (1)
+
+Haszno Score: **65**/100
+
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Singapore · **65** · 🆕
 
 ## HubSpot (1)
 
@@ -243,9 +256,9 @@ Haszno Score: **80**/100
 
 ## PayPal (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **63**
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **65**
 
 ## Quadmark (1)
 
@@ -271,10 +284,11 @@ Haszno Score: **68**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **68**
 
-## SAP (2)
+## SAP (3)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
+- [Backend Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services](https://haszno.com/hu/allasok/kulso/791074) – Singapore · **68**
 - [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68**
 - [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **61**
 
@@ -286,11 +300,17 @@ Haszno Score: **68**/100
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
 
+## Seatrium (1)
+
+Haszno Score: **65**/100
+
+- [AI Engineer (Management Trainee)](https://haszno.com/hu/allasok/kulso/790523) – Singapore · **65** · 🆕
+
 ## Semgrep (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Singapore · remote · **75**
+- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Singapore · remote · **78**
 
 ## SHIELD (1)
 
@@ -298,10 +318,11 @@ Haszno Score: **65**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – Singapore · **65**
 
-## StackAdapt (1)
+## StackAdapt (2)
 
 Haszno Score: **78**/100
 
+- [Programmatic Sales Manager, SEA](https://haszno.com/hu/allasok/kulso/790319) – Singapore · remote · **78** · 🆕
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78**
 
 ## Temasek (1)
@@ -358,11 +379,12 @@ Haszno Score: **78**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/783855) – Singapore · **78** · 🆕
 
-## Zurich Insurance (1)
+## Zurich Insurance (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Singapore · **68**
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/791927) – Singapore · **70** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Singapore · **70**
 
 ## Zscaler (1)
 

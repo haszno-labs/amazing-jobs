@@ -1,21 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-203 open jobs · 119 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+200 open jobs · 117 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Kenéstechnikai munkatárs](https://haszno.com/hu/allasok/kulso/783367) – Quaker Houghton – Budapest · **77** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
-- [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Randstad Hungary – Budapest · **82** · 🆕
-- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
-- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
-- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78** · 🆕
-- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Acronis – Hungary · **72** · 🆕
-- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Gyor Megyei Jogu Varos Utkezelo Szervezete – Győr · **70** · 🆕
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Mav Palyamukodtetesi Zrt. – Hungary · **70** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -33,7 +26,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **72** · 🆕
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **72**
 
 ## Action Gérontologique (3)
 
@@ -142,9 +135,9 @@ Haszno Score: **86**/100
 
 ## Botok és Kovek Epites és Foldmunka Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **73**
+- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **71**
 
 ## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
 
@@ -160,15 +153,15 @@ Haszno Score: **73**/100
 
 ## BYD (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **70**
+- [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **65**
 
 ## Canonical (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Technical Author (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/702953) – Budapest · remote · **81**
+- [Technical Author (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/702953) – Budapest · remote · **76**
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **74**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
@@ -197,9 +190,9 @@ Haszno Score: **65**/100
 
 ## CS Outsource (1)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
-- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **76**
+- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **80**
 
 ## Darwin Recruitment (1)
 
@@ -302,10 +295,10 @@ Haszno Score: **68**/100
 
 ## Egis Pharmaceuticals PLC (2)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **90**
-- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **92**
+- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **88**
+- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **90**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -349,9 +342,9 @@ Haszno Score: **75**/100
 
 ## Generali (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **72**
+- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **75**
 
 ## Gondozási Központ Szentendre (1)
 
@@ -361,10 +354,10 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **71**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **71**
+- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **73**
 
 ## Groupama (1)
 
@@ -374,9 +367,9 @@ Haszno Score: **73**/100
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **70** · 🆕
+- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **73**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -400,14 +393,14 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Gyöngyös · **78** · 🆕
+- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Gyöngyös · **78**
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **67**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## HRS Reinigungsservice GmbH (1)
 
@@ -446,12 +439,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
-
-## Klinikum Oldenburg gGmbH (1)
-
-Haszno Score: **52**/100
-
-- [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **52**
 
 ## Komfort Bazis Kft. (1)
 
@@ -498,12 +485,12 @@ Haszno Score: **87**/100
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **70** · 🆕
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **88**
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **88**
-- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **88**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **77**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **80**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **80**
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **80**
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
@@ -513,11 +500,11 @@ Haszno Score: **70**/100
 
 ## Medical Egeszsegcentrum Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83**
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83**
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83**
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **78**
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **78**
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **78**
 
 ## Mercedes-Benz Group (1)
 
@@ -559,9 +546,9 @@ Haszno Score: **78**/100
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **73**
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **75**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -576,12 +563,11 @@ Haszno Score: **73**/100
 
 - [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
 
-## Nestlé (2)
+## Nestlé (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80**
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **75**
 
 ## Nestlé USA (1)
 
@@ -610,10 +596,10 @@ Haszno Score: **74**/100
 
 ## Pannonjob Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **85**/100
 
-- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **78** · 🆕
-- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **78** · 🆕
+- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **85**
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **85**
 
 ## Photon Energy Group (1)
 
@@ -651,7 +637,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82** · 🆕
+- [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82**
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **77**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **75**
 
@@ -666,12 +652,6 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **66**
-
-## Rudi Transport Kft (1)
-
-Haszno Score: **75**/100
-
-- [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **75**
 
 ## Schaeffler (1)
 
@@ -694,9 +674,9 @@ Haszno Score: **78**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **88**/100
 
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **78**
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **88**
 
 ## Semmelweis University (1)
 
@@ -706,9 +686,9 @@ Haszno Score: **77**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **63**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
 
 ## Smart Ingatlan (2)
 
@@ -749,9 +729,9 @@ Haszno Score: **73**/100
 
 ## Teva Pharmaceuticals (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **68**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **70**
 
 ## Thermo Fisher Scientific (1)
 

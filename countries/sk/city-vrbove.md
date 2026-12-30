@@ -1,13 +1,18 @@
 # Vrbové · Slovakia – Szlovákia
 
-22 open jobs · 5 companies · Haszno Score 80/100
+23 open jobs · 5 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Danfoss (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **79**/100
+- [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Danfoss – Vrbové · **82** · 🆕
 
+## Danfoss (3)
+
+Haszno Score: **80**/100
+
+- [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Vrbové · **82** · 🆕
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 

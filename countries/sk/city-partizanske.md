@@ -12,9 +12,9 @@ Haszno Score: **69**/100
 
 ## ADOS Partizánske, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – Partizánske · **75**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – Partizánske · **77**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 

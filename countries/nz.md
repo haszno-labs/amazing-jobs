@@ -1,24 +1,29 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 10 companies · Haszno Score 71/100
+21 open jobs · 10 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – Halter – New Zealand · remote · **76** · 🆕
+- [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – Halter – New Zealand · remote · **76** · 🆕
+
 ## Bring On Monday (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **70**
+- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **65**
 
 ## Datacom (5)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **71**
-- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **75**
+- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **73**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **71**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524054) – New Zealand · **65**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524054) – New Zealand · **60**
 
 ## Everlab (1)
 
@@ -26,10 +31,12 @@ Haszno Score: **65**/100
 
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **65**
 
-## Halter (6)
+## Halter (8)
 
 Haszno Score: **75**/100
 
+- [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – New Zealand · remote · **76** · 🆕
+- [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – New Zealand · remote · **76** · 🆕
 - [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76**
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**
@@ -45,9 +52,9 @@ Haszno Score: **68**/100
 
 ## Livestock Improvement Corporation (LIC) (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **63**
+- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **65**
 
 ## Productive Playhouse (1)
 
@@ -57,9 +64,9 @@ Haszno Score: **70**/100
 
 ## Stroke Aotearoa (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **70**
+- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **65**
 
 ## Xe.com (1)
 

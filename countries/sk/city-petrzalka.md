@@ -1,8 +1,13 @@
 # Petržalka · Slovakia – Szlovákia
 
-131 open jobs · 85 companies · Haszno Score 72/100
+133 open jobs · 87 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Automechanik/Automechanička Toyota](https://haszno.com/hu/allasok/kulso/792645) – PPC TEAM s. r. o. – Einsteinova 13, Petržalka · **71** · 🆕
+- [Kaviareň STARBUCKS Bratislava Aupark hľadá nových Baristov a Vedúcich zmeny!](https://haszno.com/hu/allasok/kulso/791222) – Starbucks – Aupark, Einsteinova, Petržalka · **78** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -306,9 +311,9 @@ Haszno Score: **68**/100
 
 ## Mercedes-Benz Slovakia / Mercedes-Benz Financial Services Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **79**
+- [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **81**
 
 ## Mercurius Pro, o. c. p., a. s. (4)
 
@@ -359,9 +364,9 @@ Haszno Score: **76**/100
 
 ## ORION TRADE s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **76**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **78**
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 
@@ -387,6 +392,12 @@ Haszno Score: **72**/100
 
 - [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/548774) – Digital Park II, Einsteinova, Petržalka · **72**
 
+## PPC TEAM s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Automechanik/Automechanička Toyota](https://haszno.com/hu/allasok/kulso/792645) – Einsteinova 13, Petržalka · **71** · 🆕
+
 ## ProPrios, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -395,10 +406,10 @@ Haszno Score: **74**/100
 
 ## REHAU Industries s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **78**
-- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **82**
+- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **80**
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **84**
 
 ## SALESIANER MIETTEX s. r. o. (4)
 
@@ -453,9 +464,9 @@ Haszno Score: **72**/100
 
 ## Spojená škola, Pankúchova 6, Bratislava (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vychovávateľ](https://haszno.com/hu/allasok/kulso/609175) – Pankúchova 6, Petržalka · **71**
+- [Vychovávateľ](https://haszno.com/hu/allasok/kulso/609175) – Pankúchova 6, Petržalka · **73**
 
 ## SPORTISIMO s.r.o. (2)
 
@@ -469,6 +480,12 @@ Haszno Score: **75**/100
 Haszno Score: **59**/100
 
 - [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **59**
+
+## Starbucks (1)
+
+Haszno Score: **78**/100
+
+- [Kaviareň STARBUCKS Bratislava Aupark hľadá nových Baristov a Vedúcich zmeny!](https://haszno.com/hu/allasok/kulso/791222) – Aupark, Einsteinova, Petržalka · **78** · 🆕
 
 ## Stonadent spol. s r. o. (1)
 

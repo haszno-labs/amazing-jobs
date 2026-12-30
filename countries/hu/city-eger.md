@@ -1,14 +1,10 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 13 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Marshall Ablakgyar Kft. – Eger · **78** · 🆕
-
-## Bardi Auto (1)
+## Bardi Auto Zrt. (1)
 
 Haszno Score: **77**/100
 
@@ -30,9 +26,9 @@ Haszno Score: **74**/100
 
 ## Emerson Automation Fcp Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **78**
+- [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **73**
 
 ## Humán Centrum Kft. (2)
 
@@ -51,7 +47,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Eger · **78** · 🆕
+- [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Eger · **78**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -75,9 +71,9 @@ Haszno Score: **77**/100
 
 ## Pandora Ekszer Magyarország Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **69**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **64**
 
 ## Rossmann HU (1)
 

@@ -1,12 +1,12 @@
 # Malaysia – Malajzia
 
-25 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+27 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Creative Strategist (Brand Manager)](https://haszno.com/hu/allasok/kulso/782926) – Dr. Paws – Malaysia · **70** · 🆕
+- [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Write Edge – Malaysia · **75** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -17,9 +17,9 @@ Haszno Score: **70**/100
 
 ## Berlitz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **68**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **70**
 
 ## Binance (1)
 
@@ -34,17 +34,23 @@ Haszno Score: **73**/100
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **73**
 
+## CoinGecko (1)
+
+Haszno Score: **73**/100
+
+- [Operations Associate](https://haszno.com/hu/allasok/kulso/790463) – Malaysia · remote · **73**
+
 ## CONFIDENTIAL (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **63**
 
 ## Dr. Paws (1)
 
 Haszno Score: **70**/100
 
-- [Creative Strategist (Brand Manager)](https://haszno.com/hu/allasok/kulso/782926) – Malaysia · **70** · 🆕
+- [Creative Strategist (Brand Manager)](https://haszno.com/hu/allasok/kulso/782926) – Malaysia · **70**
 
 ## Elfab Limited (1)
 
@@ -96,9 +102,9 @@ Haszno Score: **73**/100
 
 ## Pavebank (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **74**
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **76**
 
 ## PRISM (1)
 
@@ -142,3 +148,9 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **70**
+
+## Write Edge (1)
+
+Haszno Score: **75**/100
+
+- [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Malaysia · **75** · 🆕

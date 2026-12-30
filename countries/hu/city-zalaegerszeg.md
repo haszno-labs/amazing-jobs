@@ -1,12 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-37 open jobs · 21 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+38 open jobs · 21 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Media Markt Magyarország Kft. – Zalaegerszeg · **78** · 🆕
+- [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 
 ## Anton Paar (1)
 
@@ -16,9 +16,9 @@ Haszno Score: **70**/100
 
 ## Biofilter Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **78**
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **73**
 
 ## Elastic Packaging Kft. (1)
 
@@ -28,9 +28,9 @@ Haszno Score: **73**/100
 
 ## Euroleasing Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **75**
+- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **70**
 
 ## Exact Systems (1)
 
@@ -38,13 +38,14 @@ Haszno Score: **72**/100
 
 - [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **72**
 
-## Flextronics International Kft. (3)
+## Flextronics International Kft. (4)
 
-Haszno Score: **85**/100
+Haszno Score: **81**/100
 
-- [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **85**
-- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **85**
-- [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **85**
+- [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Zalaegerszeg · **85** · 🆕
+- [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **80**
+- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **80**
+- [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **80**
 
 ## GARTNER KG (2)
 
@@ -55,30 +56,30 @@ Haszno Score: **73**/100
 
 ## Horvath Jozsef (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **70**
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **68**
 
 ## Integrity Maganklinika Kft. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **76**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **76**
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **76**
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **76**
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **71**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **71**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **71**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **71**
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **76**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **73**
 
 ## Jobcapital Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **73**
+- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **71**
 
 ## JYSK (1)
 
@@ -94,9 +95,9 @@ Haszno Score: **75**/100
 
 ## Media Markt Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Zalaegerszeg · **78** · 🆕
+- [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Zalaegerszeg · **81**
 
 ## OTP Bank (1)
 
@@ -118,25 +119,25 @@ Haszno Score: **73**/100
 
 ## Rheinmetall (10)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **70**
+- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **77**
 - [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **77**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **77**
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **72**
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **77**
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **77**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **75**
+- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **75**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **75**
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **72**
-- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **67**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **62**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **62**
 
 ## Trenkwalder (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **70**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **70**
+- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **65**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **65**
 
 ## wherewework Jobs (1)
 

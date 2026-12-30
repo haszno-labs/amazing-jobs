@@ -6,9 +6,9 @@
 
 ## Bentego (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **66**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **68**
 
 ## Bosch Türkiye (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **67**/100
 
 ## Manay CPA Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **83**
+- [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **78**
 
 ## Mindrift (5)
 

@@ -85,9 +85,9 @@ Haszno Score: **75**/100
 
 ## JANAKA s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **60**
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **62**
 
 ## Jozef Badánik - BADAS (2)
 
@@ -179,9 +179,9 @@ Haszno Score: **73**/100
 
 ## One more time s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **60**
+- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **62**
 
 ## Performia s. r. o. (1)
 
@@ -221,9 +221,9 @@ Haszno Score: **66**/100
 
 ## STOLAMED PLUS,s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **65**
+- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **67**
 
 ## TESEC, s.r.o. (1)
 

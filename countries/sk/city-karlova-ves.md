@@ -141,9 +141,9 @@ Haszno Score: **71**/100
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **75**
+- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **77**
 
 ## TURINI s. r. o. (2)
 

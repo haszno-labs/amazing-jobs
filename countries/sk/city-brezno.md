@@ -1,8 +1,12 @@
 # Brezno · Slovakia – Szlovákia
 
-15 open jobs · 11 companies · Haszno Score 74/100
+16 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci/vedúca odboru životného prostredia a stavebného poriadku](https://haszno.com/hu/allasok/kulso/791221) – Mesto Brezno – Námestie generála Štefánika, Brezno · **74** · 🆕
 
 ## Diago Vibrodiagnostic s. r. o. (1)
 
@@ -28,11 +32,12 @@ Haszno Score: **70**/100
 
 - [Staňte sa lídrom montážnych tímov a pracujte pohodlne z kancelárie](https://haszno.com/hu/allasok/kulso/567174) – Brezno · **70**
 
-## Mesto Brezno (1)
+## Mesto Brezno (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **66**
+- [Vedúci/vedúca odboru životného prostredia a stavebného poriadku](https://haszno.com/hu/allasok/kulso/791221) – Námestie generála Štefánika, Brezno · **74** · 🆕
+- [Špecialista/ka komunikácie, PR a sociálnych sietí](https://haszno.com/hu/allasok/kulso/581922) – Námestie generála Štefánika, Brezno · **69**
 
 ## PLANEO (1)
 

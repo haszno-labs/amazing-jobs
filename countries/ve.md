@@ -1,6 +1,6 @@
 # Venezuela
 
-8 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+8 open jobs · 4 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Adobe (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/702968) – Municipio San Francisco, Zulia State, Venezuela · **82**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/702968) – Municipio San Francisco, Zulia State, Venezuela · **77**
 - [Venture Lead, Creator Services - Adobe Incubator](https://haszno.com/hu/allasok/kulso/693691) – Municipio San Francisco, Zulia State, Venezuela · **71**
 - [Lead Machine Learning Engineer - Incubation](https://haszno.com/hu/allasok/kulso/684181) – Municipio San Francisco, Zulia State, Venezuela · **75**
 - [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/684180) – Municipio San Francisco, Zulia State, Venezuela · **73**

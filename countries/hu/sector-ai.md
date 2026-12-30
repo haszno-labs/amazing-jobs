@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-55 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+54 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Axelera AI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **69**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **71**
 
 ## Bamboo Works (1)
 
@@ -52,12 +52,11 @@ Haszno Score: **86**/100
 
 - [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **86**
 
-## Deloitte (2)
+## Deloitte (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **73**
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **67**
 
 ## DEPT® (1)
 
@@ -67,11 +66,11 @@ Haszno Score: **84**/100
 
 ## Esko (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/738159) – Budapest · remote · **80**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/709389) – Budapest · remote · **78**
-- [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **78**
+- [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **73**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
 
 ## EWOR (1)
@@ -228,9 +227,9 @@ Haszno Score: **78**/100
 
 ## WorldQuant (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **82**
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **77**
 
 ## x1F (1)
 

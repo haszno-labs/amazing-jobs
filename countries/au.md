@@ -1,18 +1,21 @@
 # Australia – Ausztrália
 
-94 open jobs · 57 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+100 open jobs · 56 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
+- [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Welo Global – Australia · remote · **81** · 🆕
+- [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Halter – Australia · remote · **76** · 🆕
 - [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **73** · 🆕
 
 ## ActiveCampaign (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **62**
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **64**
 
 ## Airlock Digital (1)
 
@@ -26,10 +29,12 @@ Haszno Score: **77**/100
 
 - [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **77**
 
-## Alimentiv (1)
+## Alimentiv (3)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
+- [Clinical Operations Lead (Australia)](https://haszno.com/hu/allasok/kulso/790483) – Australia · remote · **83**
+- [Clinical Operations Lead (Maternity Cover )](https://haszno.com/hu/allasok/kulso/790482) – Australia · remote · **83**
 - [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **76**
 
 ## Anteris Technologies (1)
@@ -100,22 +105,23 @@ Haszno Score: **81**/100
 
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Australia · **81**
 
-## Chrysos Corporation (1)
-
-Haszno Score: **58**/100
-
-- [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **58**
-
 ## Commvault (1)
 
 Haszno Score: **78**/100
 
 - [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Australia · remote · **78**
 
-## Datacom (3)
+## Crowdstrike (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
+- [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Australia · **77** · 🆕
+
+## Datacom (4)
+
+Haszno Score: **73**/100
+
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/794287) – Golden Grove, South Australia, Australia · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
@@ -140,15 +146,9 @@ Haszno Score: **75**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **85**
-
-## EXL (1)
-
-Haszno Score: **70**/100
-
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **70**
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82**
 
 ## FICO (1)
 
@@ -177,10 +177,13 @@ Haszno Score: **76**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **76**
 
-## Halter (8)
+## Halter (11)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Field Operations Specialist (Queensland)](https://haszno.com/hu/allasok/kulso/790466) – Australia · remote · **78**
+- [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
+- [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76** · 🆕
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **76**
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78**
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78**
@@ -218,17 +221,17 @@ Haszno Score: **72**/100
 
 ## infisical (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **69**
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **71**
 
 ## Jamf (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **78**
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78**
-- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **71**
+- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **80**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **80**
+- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
 ## Kinsta (2)
 
@@ -245,10 +248,10 @@ Haszno Score: **73**/100
 
 ## LINC Education (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **66**
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **66**
+- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
 
 ## MedHealth (1)
 
@@ -339,10 +342,10 @@ Haszno Score: **73**/100
 
 ## Talentful (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **71**
-- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **71**
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **73**
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **73**
 
 ## Temporal Technologies (1)
 
@@ -364,15 +367,16 @@ Haszno Score: **65**/100
 
 ## Vivanti Consulting (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/698121) – Canberra, Australian Capital Territory, Australia · **69**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/698121) – Canberra, Australian Capital Territory, Australia · **64**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81**
+- [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Australia · remote · **81** · 🆕
+- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **76**
 
 ## Zone &amp;\#038; Co (1)
 
@@ -382,7 +386,7 @@ Haszno Score: **73**/100
 
 ## Zscaler (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **85**
-- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85**
+- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **80**

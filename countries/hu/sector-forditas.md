@@ -1,8 +1,13 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 23 companies · Haszno Score 75/100
+42 open jobs · 24 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [O2C Order &amp; Customer Contact Management Senior Analyst - French and English Speaker](https://haszno.com/hu/allasok/kulso/790510) – Opella – Budapest · **82** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/790537) – Mindrift – Hungary · remote · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -41,12 +46,11 @@ Haszno Score: **76**/100
 
 - [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **76**
 
-## foodora (2)
+## foodora (1)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
 - [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **75**
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **67**
 
 ## GE HealthCare (1)
 
@@ -89,16 +93,22 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/790537) – Hungary · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Hungary · remote · **78**
 
 ## One World Global Services (1)
 
 Haszno Score: **77**/100
 
 - [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
+
+## Opella (1)
+
+Haszno Score: **82**/100
+
+- [O2C Order &amp; Customer Contact Management Senior Analyst - French and English Speaker](https://haszno.com/hu/allasok/kulso/790510) – Budapest · **82** · 🆕
 
 ## Perle (3)
 
@@ -129,10 +139,10 @@ Haszno Score: **83**/100
 
 ## Thermo Fisher Scientific (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Service Support Specialist - English Speaker](https://haszno.com/hu/allasok/kulso/708143) – Budapest · **82**
-- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **82**
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **77**
 
 ## TransPerfect (2)
 

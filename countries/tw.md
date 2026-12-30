@@ -34,10 +34,10 @@ Haszno Score: **65**/100
 
 ## Molex (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671702) – Xinyi District, Taipei City, Taiwan · **67**
-- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **72**
+- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **67**
 
 ## Motive (1)
 
@@ -47,6 +47,6 @@ Haszno Score: **67**/100
 
 ## Salesforce (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **68**
+- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **70**

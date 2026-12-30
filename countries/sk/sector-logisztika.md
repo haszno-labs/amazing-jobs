@@ -1,19 +1,15 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-149 open jobs · 107 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+147 open jobs · 106 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – DHL Express – Bratislava · **76** · 🆕
-
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Industrial konzultant/ka – Senior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/651046) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **72**
-- [Industrial konzultant/ka – Junior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/609174) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **72**
+- [Industrial konzultant/ka – Senior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/651046) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **74**
+- [Industrial konzultant/ka – Junior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/609174) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **74**
 
 ## adapa Slovakia Trebisov s.r.o. (1)
 
@@ -86,9 +82,9 @@ Haszno Score: **82**/100
 
 ## Convatec (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **71**
 
 ## Copo Slovakia s.r.o. (1)
 
@@ -121,12 +117,6 @@ Haszno Score: **67**/100
 
 - [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **67**
 
-## Danfoss (1)
-
-Haszno Score: **67**/100
-
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **67**
-
 ## Danfoss Power Solutions a.s. (1)
 
 Haszno Score: **83**/100
@@ -155,7 +145,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76** · 🆕
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76**
 
 ## DHL Group (1)
 
@@ -412,9 +402,9 @@ Haszno Score: **65**/100
 
 ## Mela-Feed Group Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **77**
+- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **79**
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 
@@ -446,12 +436,11 @@ Haszno Score: **75**/100
 
 - [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **75**
 
-## O'Reilly Auto Parts (2)
+## O'Reilly Auto Parts (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **75**
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **60**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **70**
 
 ## OPmobility (1)
 
@@ -562,9 +551,9 @@ Haszno Score: **73**/100
 
 ## SNP Slovakia, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
-- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **66**
+- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **71**
 
 ## SOITRON, s.r.o. (1)
 
@@ -611,10 +600,10 @@ Haszno Score: **79**/100
 
 ## TLS Logistics, s.r.o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
 - [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **52**
-- [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **77**
+- [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
 
 ## Unomedical s.r.o. (1)
 

@@ -1,14 +1,13 @@
 # Szombathely · Hungary – Magyarország
 
-30 open jobs · 21 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+31 open jobs · 22 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Bpw Hungaria Kft. – Szombathely · **78** · 🆕
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
-- [Minőségellenőr (teszt labor)](https://haszno.com/hu/allasok/kulso/781705) – Isi Automotive Hungary Kft. – Szombathely · **78** · 🆕
-- [Autóvillamossági szerelő/ Tehergépjármű szerelő](https://haszno.com/hu/allasok/kulso/781707) – Truck Repair Kft. – Szombathely · **78** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -21,6 +20,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Könyvelői csoportvezető](https://haszno.com/hu/allasok/kulso/268348) – Szombathely · **75**
+
+## Bpw Hungaria Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Szombathely · **78** · 🆕
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -37,24 +42,24 @@ Haszno Score: **73**/100
 
 ## Faerch Hungary Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **78**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **78**
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **76**
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **81**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **80**
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **80**
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
 
 ## Isi Automotive Hungary Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Minőségellenőr (teszt labor)](https://haszno.com/hu/allasok/kulso/781705) – Szombathely · **78** · 🆕
+- [Minőségellenőr (teszt labor)](https://haszno.com/hu/allasok/kulso/781705) – Szombathely · **78**
 
 ## Jabil Circuit Magyarország Kft. (1)
 
@@ -89,9 +94,9 @@ Haszno Score: **88**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **71**/100
 
-- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **78**
+- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **71**
 
 ## Schaeffler (3)
 
@@ -103,10 +108,10 @@ Haszno Score: **80**/100
 
 ## Schaeffler Savaria Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **76**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **81**
+- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **71**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **76**
 
 ## Sopronkohidai Kft. (1)
 
@@ -123,15 +128,15 @@ Haszno Score: **79**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **72**
 
 ## Truck Repair Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Autóvillamossági szerelő/ Tehergépjármű szerelő](https://haszno.com/hu/allasok/kulso/781707) – Szombathely · **78** · 🆕
+- [Autóvillamossági szerelő/ Tehergépjármű szerelő](https://haszno.com/hu/allasok/kulso/781707) – Szombathely · **78**
 
 ## Vitra Factory Kft. (1)
 
@@ -141,6 +146,6 @@ Haszno Score: **75**/100
 
 ## X Metal Sheet Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **75**
+- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **70**

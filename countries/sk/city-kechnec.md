@@ -38,9 +38,9 @@ Haszno Score: **77**/100
 
 ## Handtmann (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **69**
+- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **71**
 
 ## IBEQ Consulting s. r. o. (1)
 

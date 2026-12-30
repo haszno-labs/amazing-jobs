@@ -1,8 +1,12 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-66 open jobs · 48 companies · Haszno Score 75/100
+67 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný zástupca pre región stredného Slovenska](https://haszno.com/hu/allasok/kulso/792641) – MINIT SLOVAKIA, spol. s r. o. – Žilinský kraj · **78** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -185,6 +189,12 @@ Haszno Score: **66**/100
 
 - [Kuriér DPD- Čadca a Okolie](https://haszno.com/hu/allasok/kulso/582039) – Žilinský kraj · **66**
 
+## MINIT SLOVAKIA, spol. s r. o. (1)
+
+Haszno Score: **78**/100
+
+- [Obchodný zástupca pre región stredného Slovenska](https://haszno.com/hu/allasok/kulso/792641) – Žilinský kraj · **78** · 🆕
+
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
 Haszno Score: **73**/100
@@ -250,9 +260,9 @@ Haszno Score: **84**/100
 
 ## TECH-MASTERS Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Obchodno - technický poradca](https://haszno.com/hu/allasok/kulso/609133) – Bratislavský kraj, Žilinský kraj · **75**
+- [Obchodno - technický poradca](https://haszno.com/hu/allasok/kulso/609133) – Bratislavský kraj, Žilinský kraj · **77**
 
 ## TIM SK s.r.o. (2)
 

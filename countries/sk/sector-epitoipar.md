@@ -208,9 +208,9 @@ Haszno Score: **77**/100
 
 ## Filtračné technológie spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Servisný technik/ technička \| nástup ihneď](https://haszno.com/hu/allasok/kulso/609142) – Jablonové · **69**
+- [Servisný technik/ technička \| nástup ihneď](https://haszno.com/hu/allasok/kulso/609142) – Jablonové · **71**
 
 ## FIRE PREVENTION s.r.o. (2)
 
@@ -278,9 +278,9 @@ Haszno Score: **72**/100
 
 ## KONE (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **74**
 
 ## KRAJSPOL SK, s.r.o. (1)
 
@@ -498,9 +498,9 @@ Haszno Score: **76**/100
 
 ## STOLAMED PLUS,s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **65**
+- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **67**
 
 ## Stores inSPORTline SK, s. r. o. (3)
 

@@ -18,9 +18,9 @@ Haszno Score: **84**/100
 
 ## AGROSERVIS spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – Komárno · **67**
+- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – Komárno · **69**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -77,9 +77,9 @@ Haszno Score: **68**/100
 
 ## Herbal Life s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **65**
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **67**
 
 ## INLEA-SK s.r.o. (1)
 

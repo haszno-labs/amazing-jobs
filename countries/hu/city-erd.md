@@ -26,9 +26,9 @@ Haszno Score: **73**/100
 
 ## Gasztvital Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **78**
+- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **75**
 
 ## Kfc (1)
 

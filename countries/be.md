@@ -1,6 +1,6 @@
 # Belgium
 
-256 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+254 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,13 +32,11 @@ Haszno Score: **81**/100
 - [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **82**
 - [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
 
-## Alan (3)
+## Alan (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
 - [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **61**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 
 ## Altia (4)
 
@@ -253,9 +251,9 @@ Haszno Score: **74**/100
 
 ## KPMG Australia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **63**
+- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **65**
 
 ## MMbau SK, s. r. o. (1)
 
@@ -295,18 +293,18 @@ Haszno Score: **78**/100
 
 ## Proximus (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Internship - Build the future of HR &amp; talent experience…](https://haszno.com/hu/allasok/kulso/683088) – Belgia · **74**
-- [B2B Account Executive - EUI/NATO](https://haszno.com/hu/allasok/kulso/618025) – Belgia · **67**
-- [Sales Advisor Proximus Shop (Aalst)](https://haszno.com/hu/allasok/kulso/618024) – Belgia · **62**
-- [Sales Advisor Proximus Shop (Kuurne)](https://haszno.com/hu/allasok/kulso/617540) – Belgia · **67**
+- [Internship - Build the future of HR &amp; talent experience…](https://haszno.com/hu/allasok/kulso/683088) – Belgia · **76**
+- [B2B Account Executive - EUI/NATO](https://haszno.com/hu/allasok/kulso/618025) – Belgia · **69**
+- [Sales Advisor Proximus Shop (Aalst)](https://haszno.com/hu/allasok/kulso/618024) – Belgia · **64**
+- [Sales Advisor Proximus Shop (Kuurne)](https://haszno.com/hu/allasok/kulso/617540) – Belgia · **69**
 
 ## Regnology (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **70**
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **72**
 
 ## RMT Labs (16)
 
@@ -397,12 +395,12 @@ Haszno Score: **76**/100
 
 ## Talent Quanta (4)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Mobile Developer (React Native) – Belgium](https://haszno.com/hu/allasok/kulso/616465) – Belgia · remote · **73**
-- [Fractional UX/UI Designer – Belgium](https://haszno.com/hu/allasok/kulso/616461) – Belgia · remote · **73**
-- [Frontend Developer (React) – Belgium](https://haszno.com/hu/allasok/kulso/616456) – Belgia · remote · **73**
-- [Fractional Business Analyst – Belgium](https://haszno.com/hu/allasok/kulso/616455) – Belgia · remote · **73**
+- [Mobile Developer (React Native) – Belgium](https://haszno.com/hu/allasok/kulso/616465) – Belgia · remote · **75**
+- [Fractional UX/UI Designer – Belgium](https://haszno.com/hu/allasok/kulso/616461) – Belgia · remote · **75**
+- [Frontend Developer (React) – Belgium](https://haszno.com/hu/allasok/kulso/616456) – Belgia · remote · **75**
+- [Fractional Business Analyst – Belgium](https://haszno.com/hu/allasok/kulso/616455) – Belgia · remote · **75**
 
 ## TEZA DROŻDŻ SPÓŁKA KOMANDYTOWA (1)
 

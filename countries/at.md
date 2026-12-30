@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-379 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+381 open jobs · 54 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
@@ -12,7 +12,9 @@
 - [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – A1 Telekom Austria – Austria · **76** · 🆕
 - [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – TQG – Austria · **73** · 🆕
 - [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – SPAR Österreich – Austria · **78** · 🆕
-- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **81** · 🆕
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792643) – FILAS Group s.r.o. – Rakúsko · **82** · 🆕
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792612) – FILAS Group s.r.o. – Rakúsko · **82** · 🆕
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – The Quality Group GmbH – Austria · **83** · 🆕
 
 ## A1 Telekom Austria (12)
 
@@ -87,9 +89,9 @@ Haszno Score: **65**/100
 
 ## Dedalus (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **72**
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **70**
 
 ## ecosio (1)
 
@@ -160,6 +162,13 @@ Haszno Score: **74**/100
 
 - [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **74**
 
+## FILAS Group s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792643) – Rakúsko · **82** · 🆕
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792612) – Rakúsko · **82** · 🆕
+
 ## FixDistribution s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -187,12 +196,12 @@ Haszno Score: **75**/100
 
 ## Greisinger GmbH (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/610873) – Klamer Straße 10, Münzbach, Rakúsko · **80**
-- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/610872) – Münzbach, 4323, Rakousko · **78**
-- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Klamer Straße 10, Münzbach, Rakúsko · **80**
-- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Münzbach, 4323, Rakousko · **78**
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/610873) – Klamer Straße 10, Münzbach, Rakúsko · **82**
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/610872) – Münzbach, 4323, Rakousko · **80**
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Klamer Straße 10, Münzbach, Rakúsko · **82**
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Münzbach, 4323, Rakousko · **80**
 
 ## HCMS s.r.o. (1)
 
@@ -271,9 +280,9 @@ Haszno Score: **69**/100
 
 ## MYFLEXBOX Austria GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **76**
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **73**
 
 ## Nachhilfeunterricht (1)
 
@@ -557,10 +566,10 @@ Haszno Score: **71**/100
 
 ## SSP Österreich GmbH (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Mitarbeiter Gastronomie &amp; Verkauf (m/w/d) – Flughafen Wien](https://haszno.com/hu/allasok/kulso/610860) – Flughafen Wien, Schwechat, Österreich · **78**
-- [Koch / Köchin (m/w/d) - Vollzeit am Flughafen Wien](https://haszno.com/hu/allasok/kulso/610858) – Flughafen Wien, Schwechat, Österreich · **78**
+- [Mitarbeiter Gastronomie &amp; Verkauf (m/w/d) – Flughafen Wien](https://haszno.com/hu/allasok/kulso/610860) – Flughafen Wien, Schwechat, Österreich · **80**
+- [Koch / Köchin (m/w/d) - Vollzeit am Flughafen Wien](https://haszno.com/hu/allasok/kulso/610858) – Flughafen Wien, Schwechat, Österreich · **80**
 
 ## TE Connectivity (1)
 
@@ -576,9 +585,9 @@ Haszno Score: **77**/100
 
 ## The Quality Group GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – Austria · **81** · 🆕
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/783761) – Austria · **83** · 🆕
 
 ## TQG (1)
 

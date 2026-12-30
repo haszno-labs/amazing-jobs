@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T11:11:30.584Z</updated>
+  <updated>2026-12-30T17:58:46.857Z</updated>
   <entry>
     <title>Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr – Vertragshelden</title>
     <id>https://haszno.com/hu/allasok/kulso/788486</id>
@@ -55,12 +55,28 @@
     <summary>Austria · Haszno Score 78/100</summary>
   </entry>
   <entry>
+    <title>Tesári - šalovači / Murári - Rakúsko – FILAS Group s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/792643</id>
+    <link href="https://haszno.com/hu/allasok/kulso/792643"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Rakúsko · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Tesári - šalovači / Murári - Rakúsko – FILAS Group s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/792612</id>
+    <link href="https://haszno.com/hu/allasok/kulso/792612"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Rakúsko · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
     <title>Key Account Manager (gn) – LEH Österreich – The Quality Group GmbH</title>
     <id>https://haszno.com/hu/allasok/kulso/783761</id>
     <link href="https://haszno.com/hu/allasok/kulso/783761"/>
     <published>2026-12-29T21:24:11.000Z</published>
-    <updated>2026-12-29T21:24:11.000Z</updated>
-    <summary>Austria · Haszno Score 81/100</summary>
+    <updated>2026-12-30T17:58:46.857Z</updated>
+    <summary>Austria · Haszno Score 83/100</summary>
   </entry>
   <entry>
     <title>Werkstudent:in IT-Architektur, -portfolio und InfoSec – ÖBB</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T01:05:03.000Z</published>
     <updated>2026-12-28T03:11:34.528Z</updated>
     <summary>Austria · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Pflichtpraktikant:in Engineering im IT-Bereich (3 Monate) – ÖBB</title>
-    <id>https://haszno.com/hu/allasok/kulso/683087</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683087"/>
-    <published>2026-12-25T01:04:35.000Z</published>
-    <updated>2026-12-28T03:11:34.528Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>HR-Business Partner:innen Support (Teilzeit 30h) – ÖBB</title>
-    <id>https://haszno.com/hu/allasok/kulso/683097</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683097"/>
-    <published>2026-12-25T01:01:10.000Z</published>
-    <updated>2026-12-28T03:11:34.528Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
   </entry>
 </feed>

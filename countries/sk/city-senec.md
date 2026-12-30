@@ -1,8 +1,12 @@
 # Senec · Slovakia – Szlovákia
 
-90 open jobs · 62 companies · Haszno Score 74/100
+91 open jobs · 63 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -81,6 +85,12 @@ Haszno Score: **76**/100
 - [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – Senec · **76**
 - [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **76**
 
+## DHL Supply Chain (1)
+
+Haszno Score: **76**/100
+
+- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76** · 🆕
+
 ## Dokument Logistik, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -89,9 +99,9 @@ Haszno Score: **74**/100
 
 ## DOM SENIOROV CENTRUM ODDYCHU (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – Slnečné jazerá - juh 2769, Senec · **69**
+- [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – Slnečné jazerá - juh 2769, Senec · **71**
 
 ## DSV Road s. r. o. (3)
 

@@ -1,13 +1,14 @@
 # Žilina · Slovakia – Szlovákia
 
-272 open jobs · 162 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+274 open jobs · 164 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/792642) – AZ FLEX, s.r.o. – Žilina · **79** · 🆕
+- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/792631) – METRO Cash &amp; Carry SR s. r. o. – Žilina · **66** · 🆕
 - [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
-- [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Gaddiel s.r.o – Žilina · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -65,6 +66,12 @@ Haszno Score: **81**/100
 Haszno Score: **64**/100
 
 - [Staňte sa expertom, ktorý pomáha klientom rásť v investíciách](https://haszno.com/hu/allasok/kulso/588431) – Hálkova 13, Žilina · **64**
+
+## AZ FLEX, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/792642) – Žilina · **79** · 🆕
 
 ## BALANCED HR s.r.o. (1)
 
@@ -307,7 +314,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Žilina · **77** · 🆕
+- [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Žilina · **77**
 
 ## GeoServices, s. r. o. (1)
 
@@ -473,9 +480,9 @@ Haszno Score: **67**/100
 
 ## Lindex Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **77**
+- [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **79**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -547,15 +554,21 @@ Haszno Score: **78**/100
 
 ## MEDCENTRUM, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Zdravotná sestra - Žilina](https://haszno.com/hu/allasok/kulso/609053) – Jána Milca 33, Žilina · **75**
+- [Zdravotná sestra - Žilina](https://haszno.com/hu/allasok/kulso/609053) – Jána Milca 33, Žilina · **77**
 
 ## Mesto Žilina (1)
 
 Haszno Score: **68**/100
 
 - [Špecialista marketingovej komunikácie (zástup za MD a RD) (m/ž)](https://haszno.com/hu/allasok/kulso/557644) – Námestie obetí komunizmu, Žilina · **68**
+
+## METRO Cash &amp; Carry SR s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/792631) – Žilina · **66** · 🆕
 
 ## MH Teplárenský holding, a.s. (1)
 
@@ -884,9 +897,9 @@ Haszno Score: **79**/100
 
 ## SP resort, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [SP resort - Peter Sagan príjme kuchára/kuchárku](https://haszno.com/hu/allasok/kulso/609144) – Žilina · **69**
+- [SP resort - Peter Sagan príjme kuchára/kuchárku](https://haszno.com/hu/allasok/kulso/609144) – Žilina · **71**
 
 ## Spojená škola Kráľovnej pokoja (2)
 
@@ -925,9 +938,9 @@ Haszno Score: **62**/100
 
 ## Starbucks (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **74**
+- [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **76**
 
 ## Stavebniny DEK s.r.o. (1)
 

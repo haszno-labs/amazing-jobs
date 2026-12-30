@@ -1,8 +1,12 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-34 open jobs · 29 companies · Haszno Score 72/100
+35 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – Starbucks – OD Urban, Hlavná, Staré Mesto · **78** · 🆕
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -18,9 +22,9 @@ Haszno Score: **81**/100
 
 ## ALIEN RESORT s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **69**
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71**
 
 ## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (1)
 
@@ -30,9 +34,9 @@ Haszno Score: **62**/100
 
 ## Avicenna pharmacy, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **69**
+- [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **71**
 
 ## BAM - EKO a.s. (1)
 
@@ -153,6 +157,12 @@ Haszno Score: **74**/100
 - [Staňte sa súčasťou nášho tímu ako Floor Manager/ka, v atraktívnej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/710073) – Zámocké schody, Staré Mesto · **74**
 - [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **74**
 
+## Starbucks (1)
+
+Haszno Score: **78**/100
+
+- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – OD Urban, Hlavná, Staré Mesto · **78** · 🆕
+
 ## Súkromná materská škola Gan Menachem (1)
 
 Haszno Score: **66**/100
@@ -173,9 +183,9 @@ Haszno Score: **71**/100
 
 ## Veľvyslanectvo Slovinskej republiky (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Lokálny vodič/Lokálna vodička](https://haszno.com/hu/allasok/kulso/609108) – Ventúrska 5, Staré Mesto · **72**
+- [Lokálny vodič/Lokálna vodička](https://haszno.com/hu/allasok/kulso/609108) – Ventúrska 5, Staré Mesto · **74**
 
 ## Zipser Balcanica (1)
 

@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-10 open jobs · 9 companies · Haszno Score 72/100
+9 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,12 +28,6 @@ Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **70**
-
-## Newfire Global Partners (1)
-
-Haszno Score: **68**/100
-
-- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **68**
 
 ## SALAX, D.O.O. (1)
 

@@ -1,11 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-35 open jobs · 23 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+37 open jobs · 23 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – ReWorks Solutions – South Africa · **73** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – Mindrift – South Africa · **77** · 🆕
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – ReWorks Solutions – South Africa · **73** · 🆕
 - [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – Exclusively Remote – South Africa · **73** · 🆕
 
@@ -83,9 +85,9 @@ Haszno Score: **70**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **68**
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **70**
 
 ## JWC Distribution Inc. (1)
 
@@ -99,10 +101,11 @@ Haszno Score: **70**/100
 
 - [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70**
 
-## Mindrift (4)
+## Mindrift (5)
 
 Haszno Score: **74**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – South Africa · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **70**
@@ -138,13 +141,14 @@ Haszno Score: **68**/100
 
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **68**
 
-## ReWorks Solutions (3)
+## ReWorks Solutions (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **73** · 🆕
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **73** · 🆕
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **73**
-- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **73**
+- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **68**
 
 ## Veolia (1)
 

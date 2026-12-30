@@ -101,9 +101,9 @@ Haszno Score: **74**/100
 
 ## CANCOM Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Senior Payroll Specialist – German Payroll](https://haszno.com/hu/allasok/kulso/608728) – Košice · **79**
+- [Senior Payroll Specialist – German Payroll](https://haszno.com/hu/allasok/kulso/608728) – Košice · **81**
 
 ## Čerpacie stanice OMV Slovensko (1)
 
@@ -532,9 +532,9 @@ Haszno Score: **77**/100
 
 ## Ministerstvo hospodárstva Slovenskej republiky (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Špecialista/tka na preverovanie zahraničných investícií.](https://haszno.com/hu/allasok/kulso/548239) – Mlynské nivy, Bratislava · **69**
+- [Špecialista/tka na preverovanie zahraničných investícií.](https://haszno.com/hu/allasok/kulso/548239) – Mlynské nivy, Bratislava · **72**
 
 ## MNB s. r. o. (1)
 
@@ -811,9 +811,9 @@ Haszno Score: **76**/100
 
 ## Synpulse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **77**
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **72**
 
 ## Synpulse Slovakia s.r.o. (1)
 
@@ -872,21 +872,21 @@ Haszno Score: **75**/100
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **75**
+- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **77**
 
 ## TMF Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **66**
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **68**
 
 ## TMF Services Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/633491) – Dvořákovo nábrežie 4, Staré Mesto, Bratislava · **69**
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/633491) – Dvořákovo nábrežie 4, Staré Mesto, Bratislava · **71**
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
@@ -931,10 +931,10 @@ Haszno Score: **78**/100
 
 ## Výskumný ústav zváračský (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Posudzovateľ/ka-audítor/ka na ISO 3834](https://haszno.com/hu/allasok/kulso/609121) – Račianska 71, Bratislava · **70**
-- [Posudzovateľ/ka-audítor/ka na ISO 9001, ISO 14001 a ISO 45001](https://haszno.com/hu/allasok/kulso/609115) – Račianska 71, Bratislava · **70**
+- [Posudzovateľ/ka-audítor/ka na ISO 3834](https://haszno.com/hu/allasok/kulso/609121) – Račianska 71, Bratislava · **72**
+- [Posudzovateľ/ka-audítor/ka na ISO 9001, ISO 14001 a ISO 45001](https://haszno.com/hu/allasok/kulso/609115) – Račianska 71, Bratislava · **72**
 
 ## WHC Slovakia s.r.o. (1)
 

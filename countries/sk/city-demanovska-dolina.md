@@ -1,11 +1,13 @@
 # Demänovská Dolina · Slovakia – Szlovákia
 
-28 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+30 open jobs · 9 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Chyžná/chyžný pre Wellness Hotel Chopok \*\*\*\* v Jasnej](https://haszno.com/hu/allasok/kulso/792644) – PROPERTY HOLDING, a.s. – Hotel Chopok, Demänovská Dolina · **84** · 🆕
+- [Čašník/čka - Barman/ka – Hotel SKI JASNÁ](https://haszno.com/hu/allasok/kulso/792636) – Tatry mountain resorts, a.s. – Demänovská Dolina · **84** · 🆕
 - [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Tatry mountain resorts, a.s. – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82** · 🆕
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (8)
@@ -29,14 +31,15 @@ Haszno Score: **68**/100
 
 ## Mikulášska chata s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **75**
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **77**
 
-## PROPERTY HOLDING, a.s. (2)
+## PROPERTY HOLDING, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Chyžná/chyžný pre Wellness Hotel Chopok \*\*\*\* v Jasnej](https://haszno.com/hu/allasok/kulso/792644) – Hotel Chopok, Demänovská Dolina · **84** · 🆕
 - [Kuchár/kuchárka - Wellness Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/579111) – Wellness Hotel Chopok, Demänovská Dolina · **79**
 - [Čašník/čašníčka - Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/565277) – Hotel Chopok, Demänovská Dolina · **79**
 
@@ -62,10 +65,11 @@ Haszno Score: **65**/100
 - [Kuchár / kuchárka v rezorte Hotel Bjornson &amp; Bjornson Tree Houses 13,00 - 13,50€ / hodina netto](https://haszno.com/hu/allasok/kulso/595086) – Jasná Nízke Tatry, Demänovská Dolina · **60**
 - [Prevádzkový a &amp; FB manažér / manažérka hotelového rezortu Bjornson &amp; Bjornson Tree houses Jasná](https://haszno.com/hu/allasok/kulso/548428) – Jasna, Demänovská Dolina · **72**
 
-## Tatry mountain resorts, a.s. (8)
+## Tatry mountain resorts, a.s. (9)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Čašník/čka - Barman/ka – Hotel SKI JASNÁ](https://haszno.com/hu/allasok/kulso/792636) – Demänovská Dolina · **84** · 🆕
 - [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82** · 🆕
 - [Recepčná/ný hotel SKI](https://haszno.com/hu/allasok/kulso/633287) – Demänovská dolina, Demänovská Dolina · **82**
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **77**

@@ -1,8 +1,12 @@
 # Kenya
 
-5 open jobs · 5 companies · Haszno Score 67/100
+6 open jobs · 6 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793613) – Mindrift – Kenya · **77** · 🆕
 
 ## Aiducation International (1)
 
@@ -18,9 +22,15 @@ Haszno Score: **65**/100
 
 ## Career Directions Limited (CDL) (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **71**
+- [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **73**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793613) – Kenya · **77** · 🆕
 
 ## RateHawk (1)
 

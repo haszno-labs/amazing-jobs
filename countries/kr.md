@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-31 open jobs · 18 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+32 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,6 +50,12 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **69**
+
+## FuriosaAI (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer, Machine Learning Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/791072) – Seoul, South Korea · **73**
 
 ## GitLab (5)
 

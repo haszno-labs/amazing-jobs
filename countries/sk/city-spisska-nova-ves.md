@@ -1,8 +1,12 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-53 open jobs · 32 companies · Haszno Score 73/100
+54 open jobs · 32 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Nový rok za volantom? Hľadáme vodiča / vodičku VZV (m/ž) na sezónu v Poprade](https://haszno.com/hu/allasok/kulso/791213) – INDEX NOSLUŠ s.r.o. – Spišská Nová Ves · **82** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
@@ -55,10 +59,11 @@ Haszno Score: **66**/100
 
 - [Koordinátor/ka prevádzky a zákaziek / Office Manager – FENERA](https://haszno.com/hu/allasok/kulso/557390) – Spišská Nová Ves · **66**
 
-## INDEX NOSLUŠ s.r.o. (1)
+## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Nový rok za volantom? Hľadáme vodiča / vodičku VZV (m/ž) na sezónu v Poprade](https://haszno.com/hu/allasok/kulso/791213) – Spišská Nová Ves · **82** · 🆕
 - [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **80**
 
 ## KiK textil a Non-Food spol. s r. o. (1)

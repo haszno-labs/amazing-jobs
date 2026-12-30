@@ -1,8 +1,12 @@
 # Poprad · Slovakia – Szlovákia
 
-103 open jobs · 74 companies · Haszno Score 73/100
+104 open jobs · 74 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Nový rok za volantom? Hľadáme vodiča / vodičku VZV (m/ž) na sezónu v Poprade](https://haszno.com/hu/allasok/kulso/791215) – INDEX NOSLUŠ s.r.o. – Poprad · **82** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -135,10 +139,11 @@ Haszno Score: **69**/100
 
 - [Chyžná/chyžný Hotel Mamut Poprad](https://haszno.com/hu/allasok/kulso/582220) – Moyzesova 5400/28, Poprad · **69**
 
-## INDEX NOSLUŠ s.r.o. (1)
+## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Nový rok za volantom? Hľadáme vodiča / vodičku VZV (m/ž) na sezónu v Poprade](https://haszno.com/hu/allasok/kulso/791215) – Poprad · **82** · 🆕
 - [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548249) – Poprad · **80**
 
 ## Ing. Martin Poljak s.r.o. (1)
@@ -173,9 +178,9 @@ Haszno Score: **78**/100
 
 ## Kidsfun s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **77**
+- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **79**
 
 ## Klinika Plastika s. r. o. (3)
 
@@ -206,9 +211,9 @@ Haszno Score: **74**/100
 
 ## LKQ SK s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca/zástupkyňa pobočka Poprad](https://haszno.com/hu/allasok/kulso/594629) – Poprad · **70**
+- [Obchodný zástupca/zástupkyňa pobočka Poprad](https://haszno.com/hu/allasok/kulso/594629) – Poprad · **75**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 

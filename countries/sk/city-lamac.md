@@ -49,9 +49,9 @@ Haszno Score: **67**/100
 
 ## SIESTA REAL ESTATE s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **63**
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65**
 
 ## SPIRIT s.r.o. (1)
 

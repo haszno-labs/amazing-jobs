@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/rs.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T07:11:28.406Z</updated>
+  <updated>2026-12-30T17:58:46.857Z</updated>
+  <entry>
+    <title>Record POV Videos with Your Phone – Mindrift</title>
+    <id>https://haszno.com/hu/allasok/kulso/793567</id>
+    <link href="https://haszno.com/hu/allasok/kulso/793567"/>
+    <published>2026-12-30T15:04:39.000Z</published>
+    <updated>2026-12-30T15:04:39.000Z</updated>
+    <summary>Serbia · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Senior UI/UX Designer – Parser</title>
     <id>https://haszno.com/hu/allasok/kulso/784182</id>
@@ -163,8 +171,8 @@
     <id>https://haszno.com/hu/allasok/kulso/785123</id>
     <link href="https://haszno.com/hu/allasok/kulso/785123"/>
     <published>2026-12-29T00:00:00.000Z</published>
-    <updated>2026-12-29T00:00:00.000Z</updated>
-    <summary>Nova Pazova · Haszno Score 62/100</summary>
+    <updated>2026-12-30T17:58:46.857Z</updated>
+    <summary>Nova Pazova · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>Menadžer prodaje – NB SOFT Agencija za programiranje</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T00:00:00.000Z</published>
     <updated>2026-12-29T00:00:00.000Z</updated>
     <summary>Temerin · Haszno Score 66/100</summary>
-  </entry>
-  <entry>
-    <title>Vozač taksija – Evo DC d.o.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/785068</id>
-    <link href="https://haszno.com/hu/allasok/kulso/785068"/>
-    <published>2026-12-29T00:00:00.000Z</published>
-    <updated>2026-12-29T00:00:00.000Z</updated>
-    <summary>Niš · Haszno Score 59/100</summary>
   </entry>
 </feed>

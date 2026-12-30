@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-31 open jobs · 9 companies · Haszno Score 84/100
+31 open jobs · 9 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,7 +19,7 @@ Haszno Score: **87**/100
 - [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **88**
 - [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **75**
-- [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **92**
+- [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **88**
 - [Logisztikai gyakornok - ügyfélkapcsolati iroda](https://haszno.com/hu/allasok/kulso/599196) – Hatvan · **86**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
@@ -45,28 +45,28 @@ Haszno Score: **84**/100
 
 ## Lkh Leoni Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **75**
+- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **70**
 
 ## Medical Egeszsegcentrum Kft. (8)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83**
-- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **83**
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83**
-- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **83**
-- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **83**
-- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **83**
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **83**
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83**
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **78**
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **78**
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **78**
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **78**
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **78**
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **78**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **78**
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **78**
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **83**
+- [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **80**
 
 ## Prohuman Zrt. (1)
 

@@ -1,19 +1,20 @@
 # Ukraine – Ukrajna
 
-27 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+27 open jobs · 21 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Playson – Ukraine · remote · **82** · 🆕
 - [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Belkins – Ukraine · **75** · 🆕
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Description Ciklum – Ukraine · **77** · 🆕
 
 ## Alcor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **70**
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **65**
 
 ## Belkins (1)
 
@@ -36,15 +37,15 @@ Haszno Score: **73**/100
 
 ## BrainStack (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **63**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **65**
 
 ## Centro.team (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **63**
+- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **65**
 
 ## CommIT (1)
 
@@ -59,12 +60,11 @@ Haszno Score: **74**/100
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77** · 🆕
 - [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
-- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **75**
 
 ## Fluent Trade Technologies (1)
 
@@ -100,15 +100,21 @@ Haszno Score: **77**/100
 
 ## OSW Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **70**
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **68**
 
 ## Pearl (1)
 
 Haszno Score: **66**/100
 
 - [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **66**
+
+## Playson (1)
+
+Haszno Score: **82**/100
+
+- [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Ukraine · remote · **82** · 🆕
 
 ## PwC Ukraine (1)
 

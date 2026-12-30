@@ -1,12 +1,15 @@
 # France – Franciaország
 
-726 open jobs · 85 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
+728 open jobs · 89 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – Arrow Electronics, Inc. – France · **83** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/793686) – PSI CRO – France · **80** · 🆕
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – SEIDOR – France · **77** · 🆕
+- [Public Sector Partnerships Lead - France](https://haszno.com/hu/allasok/kulso/790078) – Elevenlabs – France · remote · **82** · 🆕
 - [Assistant(e) virtuel(le) freelance (H/F)](https://haszno.com/hu/allasok/kulso/784136) – TheAssistant – France · **70** · 🆕
 - [CDI - Responsable Comptabilité Fournisseur (F/H/X)](https://haszno.com/hu/allasok/kulso/785013) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Stage - LVMH Fashion Group – Stagiaire Contrôle de Gestion…](https://haszno.com/hu/allasok/kulso/785014) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -29,7 +32,7 @@
 - [Stage – Assistant Trade Marketing France- Juillet 2027](https://haszno.com/hu/allasok/kulso/785032) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Chargé(e) de Clientèle – Logistique Import Chine - Freelance](https://haszno.com/hu/allasok/kulso/783728) – Y Strategie – France · **70** · 🆕
 - [Clinical Trial Coordinator - client dedicated](https://haszno.com/hu/allasok/kulso/783774) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – France · **88** · 🆕
-- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – Nagarro – France · **80** · 🆕
+- [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – Grafana Labs – France · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -53,38 +56,38 @@ Haszno Score: **87**/100
 
 ## AI Design Render (30)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Technicien support informatique Senior (H/F)](https://haszno.com/hu/allasok/kulso/618713) – Franta · remote · **67**
-- [Technicien support informatique confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618712) – Franta · remote · **67**
-- [Content Manager Senior (H/F)](https://haszno.com/hu/allasok/kulso/618711) – Franta · **69**
-- [Data Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/618710) – Franta · **71**
-- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/618709) – Franta · remote · **69**
-- [Data Engineer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618708) – Franta · remote · **67**
-- [Data Scientist Junior (H/F)](https://haszno.com/hu/allasok/kulso/618707) – Franta · remote · **67**
-- [Data Scientist confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618706) – Franta · **69**
-- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618705) – Franta · **69**
-- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/618704) – Franta · remote · **69**
-- [Ingénieur Machine Learning confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618703) – Franta · remote · **69**
-- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618702) – Franta · remote · **67**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618701) – Franta · remote · **67**
-- [Analyste LCB-FT / KYC Junior (H/F)](https://haszno.com/hu/allasok/kulso/618700) – Franta · remote · **67**
-- [Responsable marketing (H/F)](https://haszno.com/hu/allasok/kulso/618699) – Franta · remote · **67**
-- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/618698) – Franta · remote · **67**
-- [Ingénieur MLOps Senior (H/F)](https://haszno.com/hu/allasok/kulso/618697) – Franta · remote · **67**
-- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/618696) – Franta · remote · **69**
-- [Assistant achats Senior (H/F)](https://haszno.com/hu/allasok/kulso/618645) – Franta · remote · **67**
-- [Assistant de direction Senior (H/F)](https://haszno.com/hu/allasok/kulso/618644) – Franta · remote · **67**
-- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/618643) – Franta · remote · **67**
-- [Chargé de marketing digital Senior (H/F)](https://haszno.com/hu/allasok/kulso/618636) – Franta · **69**
-- [Data Engineer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618635) – Franta · remote · **67**
-- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/618634) – Franta · remote · **67**
-- [Ingénieur IA générative (LLM) Senior (H/F)](https://haszno.com/hu/allasok/kulso/618632) – Franta · **71**
-- [Ingénieur Machine Learning confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618631) – Franta · remote · **69**
-- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618630) – Franta · remote · **67**
-- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/618629) – Franta · remote · **67**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618628) – Franta · remote · **67**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618627) – Franta · remote · **67**
+- [Technicien support informatique Senior (H/F)](https://haszno.com/hu/allasok/kulso/618713) – Franta · remote · **69**
+- [Technicien support informatique confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618712) – Franta · remote · **69**
+- [Content Manager Senior (H/F)](https://haszno.com/hu/allasok/kulso/618711) – Franta · **71**
+- [Data Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/618710) – Franta · **73**
+- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/618709) – Franta · remote · **71**
+- [Data Engineer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618708) – Franta · remote · **69**
+- [Data Scientist Junior (H/F)](https://haszno.com/hu/allasok/kulso/618707) – Franta · remote · **69**
+- [Data Scientist confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618706) – Franta · **71**
+- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618705) – Franta · **71**
+- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/618704) – Franta · remote · **71**
+- [Ingénieur Machine Learning confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618703) – Franta · remote · **71**
+- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618702) – Franta · remote · **69**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618701) – Franta · remote · **69**
+- [Analyste LCB-FT / KYC Junior (H/F)](https://haszno.com/hu/allasok/kulso/618700) – Franta · remote · **69**
+- [Responsable marketing (H/F)](https://haszno.com/hu/allasok/kulso/618699) – Franta · remote · **69**
+- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/618698) – Franta · remote · **69**
+- [Ingénieur MLOps Senior (H/F)](https://haszno.com/hu/allasok/kulso/618697) – Franta · remote · **69**
+- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/618696) – Franta · remote · **71**
+- [Assistant achats Senior (H/F)](https://haszno.com/hu/allasok/kulso/618645) – Franta · remote · **69**
+- [Assistant de direction Senior (H/F)](https://haszno.com/hu/allasok/kulso/618644) – Franta · remote · **69**
+- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/618643) – Franta · remote · **69**
+- [Chargé de marketing digital Senior (H/F)](https://haszno.com/hu/allasok/kulso/618636) – Franta · **71**
+- [Data Engineer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618635) – Franta · remote · **69**
+- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/618634) – Franta · remote · **69**
+- [Ingénieur IA générative (LLM) Senior (H/F)](https://haszno.com/hu/allasok/kulso/618632) – Franta · **73**
+- [Ingénieur Machine Learning confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618631) – Franta · remote · **71**
+- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618630) – Franta · remote · **69**
+- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/618629) – Franta · remote · **69**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618628) – Franta · remote · **69**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618627) – Franta · remote · **69**
 
 ## Ajax Systems (3)
 
@@ -94,14 +97,12 @@ Haszno Score: **81**/100
 - [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – France · remote · **80**
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82**
 
-## Alan (4)
+## Alan (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **71**
 - [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
 
 ## Algolia (3)
 
@@ -116,6 +117,12 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76**
+
+## Arrow Electronics, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – France · **83** · 🆕
 
 ## B.T.D., s.r.o. (1)
 
@@ -137,17 +144,23 @@ Haszno Score: **65**/100
 
 ## BIOCODEX (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **76**
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **69**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **61**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **56**
 
 ## BJAK (1)
 
 Haszno Score: **78**/100
 
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78**
+
+## Cloudbeds (1)
+
+Haszno Score: **76**/100
+
+- [Sales Manager - France](https://haszno.com/hu/allasok/kulso/790118) – France · remote · **76**
 
 ## Codex (1)
 
@@ -163,10 +176,10 @@ Haszno Score: **64**/100
 
 ## Coexya (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **78**
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **63**
+- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **58**
 
 ## Comextrans, s.r.o. (1)
 
@@ -174,13 +187,12 @@ Haszno Score: **81**/100
 
 - [Vodič/ka MKD C+E do dvojosádky alebo dvojosádka \| Slovensko – Francúzsko – Slovensko](https://haszno.com/hu/allasok/kulso/574911) – Francúzsko · **81**
 
-## Deloitte (3)
+## Deloitte (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **76**
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78**
-- [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **73**
 
 ## Doctolib (1)
 
@@ -221,6 +233,12 @@ Haszno Score: **65**/100
 
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **65**
 
+## Elevenlabs (1)
+
+Haszno Score: **82**/100
+
+- [Public Sector Partnerships Lead - France](https://haszno.com/hu/allasok/kulso/790078) – France · remote · **82** · 🆕
+
 ## Esker (1)
 
 Haszno Score: **64**/100
@@ -229,16 +247,16 @@ Haszno Score: **64**/100
 
 ## Excelya (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **68**
+- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **65**
 
 ## Filigran (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78**
-- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **76**
+- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **71**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **75**
@@ -263,23 +281,24 @@ Haszno Score: **73**/100
 
 ## Golden Hire (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **63**
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **65**
 
-## Grafana Labs (3)
+## Grafana Labs (4)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80** · 🆕
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **78**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**
 
 ## Groupe BBL (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **65**
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **63**
 
 ## Groupe SII (1)
 
@@ -326,9 +345,9 @@ Haszno Score: **68**/100
 
 ## Kolecto (1)
 
-Haszno Score: **48**/100
+Haszno Score: **43**/100
 
-- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **48**
+- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **43**
 
 ## L'atelier des Chefs (1)
 
@@ -595,9 +614,9 @@ Haszno Score: **68**/100
 
 ## MERITIS (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **64**
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **66**
 
 ## microDON (1)
 
@@ -642,13 +661,13 @@ Haszno Score: **85**/100
 
 Haszno Score: **80**/100
 
-- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – France · **80** · 🆕
+- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – France · **80**
 
 ## niederwieser (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – France · **75**
+- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – France · **73**
 
 ## NVIDIA (2)
 
@@ -940,6 +959,12 @@ Haszno Score: **85**/100
 
 - [Clinical Research Associate II/ Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/776554) – France · remote · **85**
 
+## PSI CRO (1)
+
+Haszno Score: **80**/100
+
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/793686) – France · **80** · 🆕
+
 ## Q-Tech (1)
 
 Haszno Score: **68**/100
@@ -1036,19 +1061,19 @@ Haszno Score: **75**/100
 
 ## SEIDOR (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – France · **77** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77**
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
+- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **72**
 
 ## Semperis (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **78**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **72**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **67**
 
 ## Septeo (1)
 
@@ -1106,11 +1131,11 @@ Haszno Score: **70**/100
 
 ## Talent Quanta (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [QA Automation Engineer – France](https://haszno.com/hu/allasok/kulso/616463) – Franta · remote · **73**
-- [Python Developer – France](https://haszno.com/hu/allasok/kulso/616460) – Franta · remote · **73**
-- [DevOps Engineer – France](https://haszno.com/hu/allasok/kulso/616458) – Franta · remote · **73**
+- [QA Automation Engineer – France](https://haszno.com/hu/allasok/kulso/616463) – Franta · remote · **75**
+- [Python Developer – France](https://haszno.com/hu/allasok/kulso/616460) – Franta · remote · **75**
+- [DevOps Engineer – France](https://haszno.com/hu/allasok/kulso/616458) – Franta · remote · **75**
 
 ## TheAssistant (1)
 
@@ -1140,9 +1165,9 @@ Haszno Score: **77**/100
 
 ## Waat (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **63**
+- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **65**
 
 ## Walter Learning (7)
 

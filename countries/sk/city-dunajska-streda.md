@@ -191,9 +191,9 @@ Haszno Score: **71**/100
 
 ## McCarter a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **75**
+- [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **77**
 
 ## McDonald's (1)
 

@@ -1,12 +1,8 @@
 # Israel – Izrael
 
-16 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Associate Forward Deployed Engineer - Delivery](https://haszno.com/hu/allasok/kulso/783038) – DoiT International – Israel · **80** · 🆕
 
 ## Akamai Technologies (4)
 
@@ -27,7 +23,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Associate Forward Deployed Engineer - Delivery](https://haszno.com/hu/allasok/kulso/783038) – Israel · **80** · 🆕
+- [Associate Forward Deployed Engineer - Delivery](https://haszno.com/hu/allasok/kulso/783038) – Israel · **80**
 
 ## Helfy (1)
 
@@ -52,12 +48,6 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **70**
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **70**
 
 ## Quantum Machines (1)
 

@@ -1,8 +1,12 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-38 open jobs · 24 companies · Haszno Score 72/100
+39 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793690) – Mindrift – Slovakia · **72** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -75,10 +79,11 @@ Haszno Score: **69**/100
 
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Vajanského 57, Senec · **69**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793690) – Slovakia · **72** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78**

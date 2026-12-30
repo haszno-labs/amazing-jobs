@@ -1,8 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-150 open jobs · 93 companies · Haszno Score 72/100
+151 open jobs · 94 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný zástupca / zástupkyňa](https://haszno.com/hu/allasok/kulso/792630) – KANDIDÁTI s.r.o. – Bratislavský kraj · **77** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -211,9 +215,9 @@ Haszno Score: **82**/100
 
 ## HERO SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **77**
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **79**
 
 ## Hilti Slovakia spol. s r.o. (1)
 
@@ -245,6 +249,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Výkonný riaditeľ/ka pre riadenie a rozvoj firiem](https://haszno.com/hu/allasok/kulso/576501) – Bratislavský kraj · **77**
+
+## KANDIDÁTI s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca / zástupkyňa](https://haszno.com/hu/allasok/kulso/792630) – Bratislavský kraj · **77** · 🆕
 
 ## KON - RAD spol. s r.o. (1)
 
@@ -445,9 +455,9 @@ Haszno Score: **71**/100
 
 ## RAI - INTERNACIONAL, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Špecialista pre odovzdávanie a preberanie vozidiel /luxusná autopožičovňa](https://haszno.com/hu/allasok/kulso/772433) – Bratislavský kraj · **82**
+- [Špecialista pre odovzdávanie a preberanie vozidiel /luxusná autopožičovňa](https://haszno.com/hu/allasok/kulso/772433) – Bratislavský kraj · **84**
 
 ## Segula Slovensko s.r.o. (1)
 
@@ -570,9 +580,9 @@ Haszno Score: **71**/100
 
 ## Winners Investments o.c.p., a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Private Wealth Management Specialist](https://haszno.com/hu/allasok/kulso/608908) – Bratislavský kraj · **75**
+- [Private Wealth Management Specialist](https://haszno.com/hu/allasok/kulso/608908) – Bratislavský kraj · **77**
 
 ## Wolters Kluwer SR s.r.o. (1)
 

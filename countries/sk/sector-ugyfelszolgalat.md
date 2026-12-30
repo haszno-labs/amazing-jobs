@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-49 open jobs · 36 companies · Haszno Score 74/100
+46 open jobs · 34 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,13 +59,12 @@ Haszno Score: **74**/100
 
 - [IT HelpDesk / L1 technická podpora](https://haszno.com/hu/allasok/kulso/581919) – Sabinovská 6, Bratislava · **74**
 
-## GymBeam s.r.o. (3)
+## GymBeam s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
 - [Customer Care Agent s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/585528) – Košice · **79**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **84**
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **61**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -81,9 +80,9 @@ Haszno Score: **77**/100
 
 ## Herbal Life s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **65**
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **67**
 
 ## I.D.C. Holding, a.s. (1)
 
@@ -167,12 +166,6 @@ Haszno Score: **78**/100
 
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78**
 
-## Roche (1)
-
-Haszno Score: **66**/100
-
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **66**
-
 ## Silcotec Europe (SK) s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -202,12 +195,6 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Business Analyst with AI Expertise, Customer Service](https://haszno.com/hu/allasok/kulso/580650) – Twin City B, Mlynské nivy, Bratislava · **73**
-
-## Torsus (1)
-
-Haszno Score: **51**/100
-
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **51**
 
 ## UNIQA Group Services (1)
 

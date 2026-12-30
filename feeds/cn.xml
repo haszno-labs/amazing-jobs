@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T12:11:31.966Z</updated>
+  <updated>2026-12-30T17:58:46.857Z</updated>
+  <entry>
+    <title>Sr. Technical Service Specialist – Abbott</title>
+    <id>https://haszno.com/hu/allasok/kulso/793673</id>
+    <link href="https://haszno.com/hu/allasok/kulso/793673"/>
+    <published>2026-12-30T13:31:55.000Z</published>
+    <updated>2026-12-30T13:31:55.000Z</updated>
+    <summary>China · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Sr Product Specialist – Danaher</title>
     <id>https://haszno.com/hu/allasok/kulso/788438</id>
@@ -21,6 +29,14 @@
     <published>2026-12-30T07:31:30.000Z</published>
     <updated>2026-12-30T07:31:30.000Z</updated>
     <summary>China · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Enterprise Account Executive - China – Databricks</title>
+    <id>https://haszno.com/hu/allasok/kulso/790317</id>
+    <link href="https://haszno.com/hu/allasok/kulso/790317"/>
+    <published>2026-12-30T06:41:03.000Z</published>
+    <updated>2026-12-30T06:41:03.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>VC Intern 风险投资实习生 – Kirin</title>
@@ -251,8 +267,8 @@
     <id>https://haszno.com/hu/allasok/kulso/697455</id>
     <link href="https://haszno.com/hu/allasok/kulso/697455"/>
     <published>2026-12-26T13:44:38.755Z</published>
-    <updated>2026-12-26T13:44:38.755Z</updated>
-    <summary>Beijing, China · Haszno Score 69/100</summary>
+    <updated>2026-12-30T17:58:46.857Z</updated>
+    <summary>Beijing, China · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>IoT Field Engineer - China &amp; Region – Canonical</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T18:21:57.000Z</published>
     <updated>2026-12-26T07:11:43.708Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Recruiter (Commercial &amp; Corporate Hiring) – BJAK</title>
-    <id>https://haszno.com/hu/allasok/kulso/684020</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684020"/>
-    <published>2026-12-25T18:21:34.000Z</published>
-    <updated>2026-12-26T07:11:43.708Z</updated>
-    <summary>remote · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Consultant, Retail Planning – CENTRIC SOFTWARE INC</title>
-    <id>https://haszno.com/hu/allasok/kulso/680043</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680043"/>
-    <published>2026-12-25T17:02:08.000Z</published>
-    <updated>2026-12-29T20:11:26.903Z</updated>
-    <summary>China · Haszno Score 78/100</summary>
   </entry>
 </feed>

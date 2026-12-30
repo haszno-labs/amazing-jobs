@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T12:11:31.966Z</updated>
+  <updated>2026-12-30T17:58:46.857Z</updated>
   <entry>
     <title>Senior Backend Engineer (PHP, GCP, AI) – Donio</title>
     <id>https://haszno.com/hu/allasok/kulso/789202</id>
@@ -15,12 +15,28 @@
     <summary>Praha · Haszno Score 69/100</summary>
   </entry>
   <entry>
+    <title>Staff DevOps Engineer – Bloomreach</title>
+    <id>https://haszno.com/hu/allasok/kulso/790065</id>
+    <link href="https://haszno.com/hu/allasok/kulso/790065"/>
+    <published>2026-12-30T08:17:21.000Z</published>
+    <updated>2026-12-30T08:17:21.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
     <title>Quality Specialist - Client Quality Management (pharmacovigilance experience req – Ergomed</title>
     <id>https://haszno.com/hu/allasok/kulso/784200</id>
     <link href="https://haszno.com/hu/allasok/kulso/784200"/>
     <published>2026-12-30T02:33:49.000Z</published>
     <updated>2026-12-30T02:33:49.000Z</updated>
     <summary>Czechia · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Montážní technik – pájení mědi a chladicí technika – HOFMANN WIZARD s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/792611</id>
+    <link href="https://haszno.com/hu/allasok/kulso/792611"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Hostomice, Okres Příbram · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>ZKUŠENÝ HR GENERALIST (m/ž) | BUDOUCÍ HR BUSINESS PARTNER – HOFMANN WIZARD s.r.o.</title>
@@ -389,21 +405,5 @@
     <published>2026-12-28T00:00:00.000Z</published>
     <updated>2026-12-28T00:00:00.000Z</updated>
     <summary>Brno · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Kuchař/ka - výroba studené kuchyně – Jednota, obchodní družstvo Tábor</title>
-    <id>https://haszno.com/hu/allasok/kulso/783237</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783237"/>
-    <published>2026-12-28T00:00:00.000Z</published>
-    <updated>2026-12-28T00:00:00.000Z</updated>
-    <summary>Slapy · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>bezpečnostní pracovník – INDUS PRAHA, spol. s r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/783236</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783236"/>
-    <published>2026-12-28T00:00:00.000Z</published>
-    <updated>2026-12-28T00:00:00.000Z</updated>
-    <summary>Brno · Haszno Score 66/100</summary>
   </entry>
 </feed>

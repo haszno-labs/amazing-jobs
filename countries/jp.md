@@ -1,26 +1,35 @@
 # Japan – Japán
 
-51 open jobs · 31 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+55 open jobs · 33 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
+- [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Agilent Technologies – Japan · **77** · 🆕
+- [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Worldwide Clinical Trials – Japan · **77** · 🆕
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Comet Plasma Control Technologies – Yokohama, Kanagawa, Japan · **73** · 🆕
 - [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Celebal Technologies – Tokyo, Japan · **76** · 🆕
 - [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – AsiaLocalize – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **79**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **77**
 
 ## Aghanim (1)
 
 Haszno Score: **76**/100
 
 - [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **76**
+
+## Agilent Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Japan · **77** · 🆕
 
 ## Agora (1)
 
@@ -49,10 +58,11 @@ Haszno Score: **77**/100
 
 - [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – Japan · **77** · 🆕
 
-## Binance (1)
+## Binance (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Compliance Lead, Japan](https://haszno.com/hu/allasok/kulso/790433) – Japan · remote · **82**
 - [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80**
 
 ## BJAK (1)
@@ -61,10 +71,11 @@ Haszno Score: **76**/100
 
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
 
-## Celebal Technologies (2)
+## Celebal Technologies (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Tokyo, Japan · **80** · 🆕
 - [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76** · 🆕
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **80**
 
@@ -134,9 +145,9 @@ Haszno Score: **80**/100
 
 ## Hyred (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **63**
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
 
 ## Keywords Studios Plc (6)
 
@@ -187,9 +198,9 @@ Haszno Score: **80**/100
 
 ## UpGuard (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **76**
+- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **74**
 
 ## Vercel (1)
 
@@ -209,6 +220,12 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **68**
+
+## Worldwide Clinical Trials (1)
+
+Haszno Score: **77**/100
+
+- [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Japan · **77** · 🆕
 
 ## 株式会社ギークリー（GEEKLY） (1)
 

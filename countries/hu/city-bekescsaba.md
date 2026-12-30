@@ -18,9 +18,9 @@ Haszno Score: **69**/100
 
 ## Hirschmann Car Communication Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **75**
 
 ## Hovany Csoport (2)
 
@@ -31,9 +31,9 @@ Haszno Score: **68**/100
 
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **73**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **70**
 
 ## Lidl (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **72**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **78**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **83**
 
 ## UniCredit Group (1)
 

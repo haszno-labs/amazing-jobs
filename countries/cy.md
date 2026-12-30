@@ -18,9 +18,9 @@ Haszno Score: **65**/100
 
 ## Foundever (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **77**
+- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **75**
 
 ## HyperHug (2)
 
@@ -31,9 +31,9 @@ Haszno Score: **70**/100
 
 ## Mayflower (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **63**
+- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **65**
 
 ## Ruby Labs (1)
 
