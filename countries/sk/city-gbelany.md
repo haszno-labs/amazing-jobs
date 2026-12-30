@@ -1,8 +1,12 @@
 # Gbeľany · Slovakia – Szlovákia
 
-19 open jobs · 5 companies · Haszno Score 81/100
+20 open jobs · 5 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Operátor/ka výroby MOBIS - nástup 4.1.2027 - odd. IP - palubné dosky a prístrojovky](https://haszno.com/hu/allasok/kulso/787255) – STAFF AG, a.s. – Gbeľany · **84** · 🆕
 
 ## Constellium Automotive Žilina, s.r.o. (2)
 
@@ -42,8 +46,9 @@ Haszno Score: **75**/100
 - [Operátor/ka výroby v Gbeľanoch, plat aj 1580 EUR brutto a nástup od februára 2027](https://haszno.com/hu/allasok/kulso/753863) – Gbeľany · **78**
 - [Balenie komponentov so zabezpečenou dopravou – práca na dve zmeny!](https://haszno.com/hu/allasok/kulso/582400) – Gbeľany · **71**
 
-## STAFF AG, a.s. (1)
+## STAFF AG, a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Operátor/ka výroby MOBIS - nástup 4.1.2027 - odd. IP - palubné dosky a prístrojovky](https://haszno.com/hu/allasok/kulso/787255) – Gbeľany · **84** · 🆕
 - [Operátor/ka výroby MOBIS - nástup 4.1.2027](https://haszno.com/hu/allasok/kulso/546368) – Gbeľany · **82**

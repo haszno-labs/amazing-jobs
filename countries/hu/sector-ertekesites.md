@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-442 open jobs · 256 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+444 open jobs · 256 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Budapest, XV. kerület, Pólus - Boltvezető helyettes, Kereskedelem](https://haszno.com/hu/allasok/kulso/787142) – Rossmann HU – Budapest · **82** · 🆕
+- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – ÉSZAK-KELET FLÓRA Kft. – Miskolc · **88** · 🆕
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – SPH Engineering – Hungary · remote · **73** · 🆕
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Teya – Budapest · **81** · 🆕
@@ -44,9 +46,9 @@ Haszno Score: **78**/100
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **84**
+- [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **79**
 
 ## Adok Kft. (1)
 
@@ -176,7 +178,7 @@ Haszno Score: **81**/100
 - [Műszaki területi képviselő (Dél-Magyarország)](https://haszno.com/hu/allasok/kulso/781666) – Tolna · **78** · 🆕
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **85**
 - [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **85**
-- [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Heves · **80**
+- [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Heves · **78**
 - [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **78**
 
 ## Bellis Egeszsegtar Kft. (1)
@@ -339,7 +341,7 @@ Haszno Score: **69**/100
 Haszno Score: **74**/100
 
 - [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/750231) – Hungary · **75**
-- [HoReCa Értékesítési Képviselő - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/641899) – Hungary · **75**
+- [HoReCa Értékesítési Képviselő - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/641899) – Hungary · **73**
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/450663) – Budapest · **73**
 
 ## Daniella Kft. (2)
@@ -496,11 +498,12 @@ Haszno Score: **73**/100
 
 - [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – Budapest · **73**
 
-## ÉSZAK-KELET FLÓRA Kft. (1)
+## ÉSZAK-KELET FLÓRA Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **87**/100
 
-- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **83**
+- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – Miskolc · **88** · 🆕
+- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **86**
 
 ## Eurofins (1)
 
@@ -1123,9 +1126,9 @@ Haszno Score: **71**/100
 
 ## Nova Human Resources Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Kereskedelmi Igazgató](https://haszno.com/hu/allasok/kulso/660531) – Budapest · **83**
+- [Kereskedelmi Igazgató](https://haszno.com/hu/allasok/kulso/660531) – Budapest · **81**
 
 ## Orbico Hungary Kft. (1)
 
@@ -1335,9 +1338,9 @@ Haszno Score: **75**/100
 
 ## Q Pharma Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Budapest · **73**
+- [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Budapest · **71**
 
 ## Quantum Machines (1)
 
@@ -1381,10 +1384,11 @@ Haszno Score: **86**/100
 
 - [B2B Sales Manager](https://haszno.com/hu/allasok/kulso/577416) – Budapest HQ · remote · **86**
 
-## Rossmann HU (5)
+## Rossmann HU (6)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Budapest, XV. kerület, Pólus - Boltvezető helyettes, Kereskedelem](https://haszno.com/hu/allasok/kulso/787142) – Budapest · **82** · 🆕
 - [Fót, Móricz Zsigmond utca - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/761032) – Fót · **82**
 - [Budapest, XIII.kerület, Váci Greens- Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/761026) – Budapest · **82**
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **75**
@@ -1393,9 +1397,9 @@ Haszno Score: **76**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **80**
+- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **78**
 
 ## Royal Traktor Zrt. (4)
 

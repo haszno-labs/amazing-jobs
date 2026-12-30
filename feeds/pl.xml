@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T09:50:12.642Z</updated>
+  <updated>2026-12-30T11:11:30.584Z</updated>
   <entry>
     <title>Principal .NET Engineer (Product Owner) – Euroclear</title>
     <id>https://haszno.com/hu/allasok/kulso/787082</id>
@@ -13,6 +13,30 @@
     <published>2026-12-30T09:46:02.076Z</published>
     <updated>2026-12-30T09:46:02.076Z</updated>
     <summary>Cracow, Małopolskie, Poland · remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer, Web – Sprout Social</title>
+    <id>https://haszno.com/hu/allasok/kulso/788453</id>
+    <link href="https://haszno.com/hu/allasok/kulso/788453"/>
+    <published>2026-12-30T08:26:54.000Z</published>
+    <updated>2026-12-30T08:26:54.000Z</updated>
+    <summary>Poland · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer – XTB</title>
+    <id>https://haszno.com/hu/allasok/kulso/788462</id>
+    <link href="https://haszno.com/hu/allasok/kulso/788462"/>
+    <published>2026-12-30T08:17:11.000Z</published>
+    <updated>2026-12-30T08:17:11.000Z</updated>
+    <summary>Poland · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Experience Agent (APAC) – OANDA</title>
+    <id>https://haszno.com/hu/allasok/kulso/788507</id>
+    <link href="https://haszno.com/hu/allasok/kulso/788507"/>
+    <published>2026-12-30T07:13:04.000Z</published>
+    <updated>2026-12-30T07:13:04.000Z</updated>
+    <summary>Poland · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Majster specjalności instalacyjnej na powierzchni – KGHM Polska Miedz</title>
@@ -381,29 +405,5 @@
     <published>2026-12-28T23:30:36.000Z</published>
     <updated>2026-12-28T23:30:36.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Internal Controls Specialist II – Affirm</title>
-    <id>https://haszno.com/hu/allasok/kulso/770434</id>
-    <link href="https://haszno.com/hu/allasok/kulso/770434"/>
-    <published>2026-12-28T23:28:12.000Z</published>
-    <updated>2026-12-28T23:28:12.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Site Reliability Engineer – Akamai Technologies</title>
-    <id>https://haszno.com/hu/allasok/kulso/767443</id>
-    <link href="https://haszno.com/hu/allasok/kulso/767443"/>
-    <published>2026-12-28T21:37:58.000Z</published>
-    <updated>2026-12-28T21:37:58.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Software Verification Specialist – Codekeeper</title>
-    <id>https://haszno.com/hu/allasok/kulso/767454</id>
-    <link href="https://haszno.com/hu/allasok/kulso/767454"/>
-    <published>2026-12-28T21:28:04.000Z</published>
-    <updated>2026-12-28T21:28:04.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
   </entry>
 </feed>

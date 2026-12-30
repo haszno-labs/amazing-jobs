@@ -1,8 +1,15 @@
 # Marketing · Slovakia – Szlovákia
 
-882 open jobs · 514 companies · Haszno Score 73/100
+886 open jobs · 515 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Operátor/ka výroby MOBIS - nástup 4.1.2027 - odd. IP - palubné dosky a prístrojovky](https://haszno.com/hu/allasok/kulso/787255) – STAFF AG, a.s. – Gbeľany · **84** · 🆕
+- [Pomocný kuchár/ka \| Príprava jedál a výdaj s úsmevom na tvári – zvládneš to s nami?](https://haszno.com/hu/allasok/kulso/787252) – Medusa – Bratislava · **66** · 🆕
+- [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Tatry mountain resorts, a.s. – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82** · 🆕
+- [Reklamant tovaru ( m/ž )](https://haszno.com/hu/allasok/kulso/787245) – LABAŠ s.r.o. – Košice · **86** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1549,10 +1556,11 @@ Haszno Score: **66**/100
 - [Skladový Manipulant/Skladová Manipulantka - práca v Senci](https://haszno.com/hu/allasok/kulso/582567) – Diaľničná cesta 24, Senec · **66**
 - [Skladník/Skladníčka VZV (2 zmenná prevádzka) - príspevok na dopravu do zamestnania 87,50 - 122,50 €](https://haszno.com/hu/allasok/kulso/579075) – Diaľničná cesta 10C, Senec · **66**
 
-## LABAŠ s.r.o. (1)
+## LABAŠ s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
+- [Reklamant tovaru ( m/ž )](https://haszno.com/hu/allasok/kulso/787245) – Košice · **86** · 🆕
 - [Skladník/čka - práca s VZV](https://haszno.com/hu/allasok/kulso/556826) – Košice · **81**
 
 ## LAST - stav s.r.o. (1)
@@ -1850,10 +1858,11 @@ Haszno Score: **71**/100
 - [Právnik/právnička](https://haszno.com/hu/allasok/kulso/588224) – Galvaniho 17c, Bratislava · **73**
 - [Zdravotnícky/ka pracovník/čka - dokumentarista/dokumentaristka, Centrálny príjem, Nitra](https://haszno.com/hu/allasok/kulso/574747) – Novozámocká 67, Horné Krškany, Nitra · **68**
 
-## Medusa (2)
+## Medusa (3)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
+- [Pomocný kuchár/ka \| Príprava jedál a výdaj s úsmevom na tvári – zvládneš to s nami?](https://haszno.com/hu/allasok/kulso/787252) – Bratislava · **66** · 🆕
 - [Pomocný kuchár/ka \| Príprava jedál a výdaj s úsmevom na tvári – zvládneš to s nami?](https://haszno.com/hu/allasok/kulso/585251) – Bratislava · **61**
 - [Hľadáme Čašníka I Čašníčku! Práca, kde zákazník vďaka tebe odchádza s úsmevom!](https://haszno.com/hu/allasok/kulso/575757) – Bratislava · **61**
 
@@ -2824,6 +2833,12 @@ Haszno Score: **81**/100
 - [Pridajte sa k nášmu tímu v ŠPRINT plus, s.r.o. – stabilná práca v herni](https://haszno.com/hu/allasok/kulso/785137) – Veľké Kapušany · **82**
 - [Hľadáme ťa !Obsluha baru a výherných prístrojov – krupier/ka – čašník/čka v Košiciach](https://haszno.com/hu/allasok/kulso/564282) – Košice · **79**
 
+## STAFF AG, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Operátor/ka výroby MOBIS - nástup 4.1.2027 - odd. IP - palubné dosky a prístrojovky](https://haszno.com/hu/allasok/kulso/787255) – Gbeľany · **84** · 🆕
+
 ## STAJAN Slovakia, s.r.o. (6)
 
 Haszno Score: **79**/100
@@ -2946,10 +2961,11 @@ Haszno Score: **81**/100
 - [Operátor/ka škrobárne - náborový príspevok 900 EUR](https://haszno.com/hu/allasok/kulso/594460) – Boleráz · **77**
 - [Pracovník laboratória príjmu kukurice](https://haszno.com/hu/allasok/kulso/578903) – Boleráz · **84**
 
-## Tatry mountain resorts, a.s. (3)
+## Tatry mountain resorts, a.s. (4)
 
 Haszno Score: **81**/100
 
+- [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82** · 🆕
 - [Kuchár/kuchárka Hotel Galéria Bešeňová - práca na sezónu](https://haszno.com/hu/allasok/kulso/772315) – Hotel Galeria Thermal Bešeňová, Bešeňová · **86**
 - [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **74**
 - [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **82**

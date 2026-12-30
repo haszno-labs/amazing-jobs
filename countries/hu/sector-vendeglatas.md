@@ -1,13 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-186 open jobs · 91 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+188 open jobs · 92 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Diák-Navigátor Iskolaszövetkezet – Székesfehérvár · **75** · 🆕
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/787129) – Accor – Budapest · **97** · 🆕
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Kfc – Mosonmagyaróvár · **70** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Accor – Budapest · **97** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -15,11 +16,12 @@ Haszno Score: **80**/100
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **80**
 
-## Accor (9)
+## Accor (10)
 
-Haszno Score: **88**/100
+Haszno Score: **89**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Budapest · **97** · 🆕
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/787129) – Budapest · **97** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Budapest · **97**
 - [Szállodai londiner](https://haszno.com/hu/allasok/kulso/577472) – Budapest · **86**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577471) – Budapest · **84**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **86**
@@ -121,6 +123,12 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **75**
+
+## Diák-Navigátor Iskolaszövetkezet (1)
+
+Haszno Score: **75**/100
+
+- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Székesfehérvár · **75** · 🆕
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (6)
 
@@ -360,7 +368,7 @@ Haszno Score: **79**/100
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Szolnok · **80**
 - [Diákmunka a Pizza Hut-ban – tapasztalat, csapat, fejlődés! - XIX. kerület, Üllői út](https://haszno.com/hu/allasok/kulso/687510) – Budapest · **80**
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Budapest · **80**
-- [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **80**
+- [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **80**
 - [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Budapest · **78**
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Budapest · **78**
@@ -453,9 +461,9 @@ Haszno Score: **70**/100
 
 ## Multi Job Iskolaszövetkezet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Hungary · **65**
+- [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Hungary · **63**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

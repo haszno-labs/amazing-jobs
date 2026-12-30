@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-363 open jobs · 235 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+365 open jobs · 236 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Raktáros](https://haszno.com/hu/allasok/kulso/787143) – Mjus World Resort &amp; Thermal Park – Körmend · **77** · 🆕
 - [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nilfisk – Nagykanizsa District · **78** · 🆕
 - [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Omterra – Budapest · **82** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Maslen Kft. – Vác · **78** · 🆕
@@ -21,7 +22,6 @@
 - [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Media Markt Magyarország Kft. – Zalaegerszeg · **78** · 🆕
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/781711) – Sopronkohidai Kft. – Szombathely · **78** · 🆕
 - [Tehergépjármű-vezető](https://haszno.com/hu/allasok/kulso/781736) – Muller Drogeria Magyarország Bt. – Letenye · **78** · 🆕
-- [Kereskedelmi Raktáros](https://haszno.com/hu/allasok/kulso/781737) – Comfort Line Kft. – Nagykanizsa · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -266,7 +266,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Kereskedelmi Raktáros](https://haszno.com/hu/allasok/kulso/781737) – Nagykanizsa · **78** · 🆕
+- [Kereskedelmi Raktáros](https://haszno.com/hu/allasok/kulso/781737) – Nagykanizsa · **78**
 
 ## Conductive Kft. (1)
 
@@ -926,9 +926,9 @@ Haszno Score: **78**/100
 
 ## Meh Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **83**
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **76**
 
 ## Melinda Steel Kft. (1)
@@ -991,6 +991,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **72**
+
+## Mjus World Resort &amp; Thermal Park (1)
+
+Haszno Score: **77**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/787143) – Körmend · **77** · 🆕
 
 ## MOL Group (4)
 
@@ -1093,10 +1099,10 @@ Haszno Score: **81**/100
 
 ## Omterra (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Purchasing Trainee](https://haszno.com/hu/allasok/kulso/782092) – Budapest · **82** · 🆕
-- [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **84**
+- [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **79**
 
 ## Orbico Hungary Kft. (1)
 
@@ -1334,9 +1340,9 @@ Haszno Score: **85**/100
 
 ## Stanley Electric Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Gyöngyös · **78**
+- [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Gyöngyös · **76**
 
 ## Starjobs Magyarország Kft. (2)
 
@@ -1365,9 +1371,9 @@ Haszno Score: **76**/100
 
 ## TAKKT Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **76**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1512,11 +1518,12 @@ Haszno Score: **73**/100
 
 - [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **73**
 
-## WHC Senior (1)
+## WHC Senior (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **66**
+- [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **67**
+- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **69**
 
 ## wherewework Jobs (2)
 

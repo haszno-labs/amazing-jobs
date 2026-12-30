@@ -129,9 +129,9 @@ Haszno Score: **78**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **75**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **70**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -141,9 +141,9 @@ Haszno Score: **76**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **82**
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **85**
 
 ## Givaudan (1)
 
@@ -271,9 +271,9 @@ Haszno Score: **72**/100
 
 ## SunTech (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **77**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **72**
 
 ## Tmf Magyarország Kft. (2)
 

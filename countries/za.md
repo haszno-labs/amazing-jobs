@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-34 open jobs · 23 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+35 open jobs · 23 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – ReWorks Solutions – South Africa · **73** · 🆕
 - [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – Exclusively Remote – South Africa · **73** · 🆕
 
 ## 1Nebula (1)
@@ -133,16 +134,17 @@ Haszno Score: **70**/100
 
 ## QuickTeam (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
+- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **68**
 
-## ReWorks Solutions (2)
+## ReWorks Solutions (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75**
-- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75**
+- [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **73** · 🆕
+- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **73**
+- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **73**
 
 ## Veolia (1)
 

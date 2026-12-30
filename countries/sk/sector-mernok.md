@@ -1071,9 +1071,9 @@ Haszno Score: **73**/100
 
 ## iStyle s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **79**
+- [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **81**
 
 ## it smart s.r.o. (1)
 
@@ -2375,9 +2375,9 @@ Haszno Score: **79**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **86**
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **81**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **77**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**
 

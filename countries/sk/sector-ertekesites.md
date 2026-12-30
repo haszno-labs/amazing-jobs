@@ -1,12 +1,16 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-509 open jobs · 257 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+512 open jobs · 258 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Account Executive (Food&amp;Beverage)](https://haszno.com/hu/allasok/kulso/785363) – Revalize – Slovakia · remote · **78** · 🆕
+- [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
+- [Business development manager (new acquisitions in the field of Private Security Service) (m/f)](https://haszno.com/hu/allasok/kulso/787263) – PRO Business Solutions s.r.o. – Bratislava region · **88** · 🆕
+- [Obchodný manažér/ka - Sales Representative – Letecká a námorná preprava](https://haszno.com/hu/allasok/kulso/787259) – GEODIS Slovensko s.r.o. – Slovakia · **76** · 🆕
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/787246) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
 
 ## 1.day s.r.o. (7)
 
@@ -561,6 +565,12 @@ Haszno Score: **61**/100
 
 - [Regionálny/-a manažér/-ka pre RETAIL - Severné Slovensko](https://haszno.com/hu/allasok/kulso/576583) – Trenčiansky kraj, Žilinský kraj · **61**
 
+## GEODIS Slovensko s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Obchodný manažér/ka - Sales Representative – Letecká a námorná preprava](https://haszno.com/hu/allasok/kulso/787259) – Slovakia · **76** · 🆕
+
 ## GLENMARK PHARMACEUTICALS SK, s. r. o. (1)
 
 Haszno Score: **56**/100
@@ -756,13 +766,14 @@ Haszno Score: **61**/100
 
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/595068) – Mlynské nivy, Bratislava · **61**
 
-## iStyle s.r.o. (3)
+## iStyle s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **73**
-- [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **77**
-- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **80**
+- [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
+- [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **75**
+- [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **79**
+- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **82**
 
 ## iSTYLE Slovakia (1)
 
@@ -1266,10 +1277,11 @@ Haszno Score: **69**/100
 
 - [Medicínsky Sales Reprezentant pre Nitru a okolie](https://haszno.com/hu/allasok/kulso/585552) – Trnavský kraj, Nitriansky kraj · **69**
 
-## PRO Business Solutions s.r.o. (1)
+## PRO Business Solutions s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
+- [Business development manager (new acquisitions in the field of Private Security Service) (m/f)](https://haszno.com/hu/allasok/kulso/787263) – Bratislava region · **88** · 🆕
 - [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **75**
 
 ## Pro Futuro Consulting (1)
@@ -1569,6 +1581,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/787246) – Bratislava · **86** · 🆕
 - [Zástupca vedúceho predajne (M/Ž) Terno Pukanec](https://haszno.com/hu/allasok/kulso/779602) – Pukanec · **86**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Lehnice](https://haszno.com/hu/allasok/kulso/756885) – Lehnice · **86**
 - [Vedúci predajne (M/Ž) Terno Láb](https://haszno.com/hu/allasok/kulso/756883) – Láb · **86**
@@ -1579,7 +1592,6 @@ Haszno Score: **82**/100
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/593878) – Bratislava · **72**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/592168) – Bratislava · **77**
 - [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **81**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/588136) – Bratislava · **81**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) - Holíč](https://haszno.com/hu/allasok/kulso/587798) – Holíč · **81**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585633) – Bratislava · **81**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585632) – Bratislava · **81**

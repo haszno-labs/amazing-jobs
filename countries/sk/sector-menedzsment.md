@@ -1,11 +1,14 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,107 open jobs · 558 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+1,110 open jobs · 560 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Vybavovateľ/ka a organizátor/ka obradov](https://haszno.com/hu/allasok/kulso/787296) – Pieta pohrebná služba, s.r.o. – Bratislava · **78** · 🆕
+- [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – GEODIS Slovensko s.r.o. – Fraňa Mojtu, Nitra · **84** · 🆕
+- [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – INDEX NOSLUŠ s.r.o. – Zvolen · **84** · 🆕
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/784805) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **86** · 🆕
 - [Custody produktový špecialista (M/Ž)](https://haszno.com/hu/allasok/kulso/784802) – Tatra banka, a.s. – Bratislava · **84** · 🆕
 - [Landside Operations Specialist](https://haszno.com/hu/allasok/kulso/778956) – A.P. Moller - Maersk – Bratislava · **76** · 🆕
@@ -1321,6 +1324,12 @@ Haszno Score: **60**/100
 
 - [Geodet, Autorizovaný geodet, Projektant pozemkových úprav](https://haszno.com/hu/allasok/kulso/579277) – Slovakia · **60**
 
+## GEODIS Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – Fraňa Mojtu, Nitra · **84** · 🆕
+
 ## GEPARD FINANCE, s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -1588,10 +1597,11 @@ Haszno Score: **72**/100
 
 - [Správca/správkyňa projektovej a produktovej dokumentácie](https://haszno.com/hu/allasok/kulso/633656) – Vavrečka · **72**
 
-## INDEX NOSLUŠ s.r.o. (6)
+## INDEX NOSLUŠ s.r.o. (7)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – Zvolen · **84** · 🆕
 - [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/774117) – Žilina · **84**
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – Zavar · **82**
 - [Poď pracovať ako teamleader do modernej výroby v Zavare pri Trnave so skvelou mzdou 1798€!](https://haszno.com/hu/allasok/kulso/579020) – Zavar · **79**
@@ -2635,6 +2645,12 @@ Haszno Score: **82**/100
 
 - [Horeca Premium Segment Executive - BA, TT kraj](https://haszno.com/hu/allasok/kulso/574510) – Bratislavský kraj, Trnavský kraj · **82**
 - [Sr Business Planning Manager](https://haszno.com/hu/allasok/kulso/549856) – Galvaniho 19, Bratislava · **82**
+
+## Pieta pohrebná služba, s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Vybavovateľ/ka a organizátor/ka obradov](https://haszno.com/hu/allasok/kulso/787296) – Bratislava · **78** · 🆕
 
 ## Plastics Academy (1)
 

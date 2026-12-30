@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-54 open jobs · 39 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+54 open jobs · 39 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **78**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **78**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
 
 ## Filmex Kft. (1)
 

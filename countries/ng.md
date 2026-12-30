@@ -1,8 +1,12 @@
 # Nigeria – Nigéria
 
-4 open jobs · 4 companies · Haszno Score 70/100
+5 open jobs · 5 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customer Experience QA Lead](https://haszno.com/hu/allasok/kulso/788436) – Raenest Business – Nigeria · **70** · 🆕
 
 ## GUS Consulting Ltd (1)
 
@@ -27,3 +31,9 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **65**
+
+## Raenest Business (1)
+
+Haszno Score: **70**/100
+
+- [Customer Experience QA Lead](https://haszno.com/hu/allasok/kulso/788436) – Nigeria · **70** · 🆕

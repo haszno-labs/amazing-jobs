@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-75 open jobs · 51 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+76 open jobs · 52 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Diák-Navigátor Iskolaszövetkezet – Székesfehérvár · **75** · 🆕
 - [Olvasztár](https://haszno.com/hu/allasok/kulso/782096) – Arconic – Székesfehérvár · **73** · 🆕
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
 - [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Pannonjob Kft. – Székesfehérvár · **78** · 🆕
@@ -69,6 +70,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
+
+## Diák-Navigátor Iskolaszövetkezet (1)
+
+Haszno Score: **75**/100
+
+- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Székesfehérvár · **75** · 🆕
 
 ## Emerson Process Management Mo Kft. (3)
 

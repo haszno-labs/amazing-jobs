@@ -1,8 +1,14 @@
 # Trnava · Slovakia – Szlovákia
 
-282 open jobs · 152 companies · Haszno Score 74/100
+285 open jobs · 154 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Trnavský samosprávny kraj – Starohájska, Trnava · **76** · 🆕
+- [Manikérka](https://haszno.com/hu/allasok/kulso/787257) – DoMiSTAR s. r. o. – Trnava · **71** · 🆕
+- [Jednodňová brigáda v Trnave \| Skenovanie štítkov na oblečení \| 8. 1. 2027](https://haszno.com/hu/allasok/kulso/787249) – PROPLUSCO spol. s r. o. – Trnava · **74** · 🆕
 
 ## 1.day s.r.o. (2)
 
@@ -242,6 +248,12 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Maliar - štukatér / maliarka - štukatérka](https://haszno.com/hu/allasok/kulso/566270) – Trojičné námestie, Trnava · **68**
+
+## DoMiSTAR s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Manikérka](https://haszno.com/hu/allasok/kulso/787257) – Trnava · **71** · 🆕
 
 ## Dr. Martin - Zubná klinika (1)
 
@@ -721,6 +733,12 @@ Haszno Score: **65**/100
 
 - [Údržbár](https://haszno.com/hu/allasok/kulso/592643) – Trnava · **65**
 
+## PROPLUSCO spol. s r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Jednodňová brigáda v Trnave \| Skenovanie štítkov na oblečení \| 8. 1. 2027](https://haszno.com/hu/allasok/kulso/787249) – Trnava · **74** · 🆕
+
 ## Prvý domov s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -919,10 +937,11 @@ Haszno Score: **55**/100
 
 - [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **55**
 
-## Trnavský samosprávny kraj (2)
+## Trnavský samosprávny kraj (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76** · 🆕
 - [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **66**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **72**
 

@@ -1,11 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-271 open jobs · 161 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+272 open jobs · 162 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – iStyle s.r.o. – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
 - [Specialista kvality](https://haszno.com/hu/allasok/kulso/778955) – Gaddiel s.r.o – Žilina · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
@@ -376,6 +377,12 @@ Haszno Score: **82**/100
 
 - [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/774117) – Žilina · **84**
 - [Projektový inžinier - rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/557281) – Žilina · **79**
+
+## iStyle s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
 
 ## IWG Management Services (Slovakia) s. r. o. (1)
 

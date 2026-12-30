@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-584 open jobs · 367 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+584 open jobs · 367 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – MOL Group – Budapest · **82** · 🆕
 - [Fund Valuations Senior Analyst](https://haszno.com/hu/allasok/kulso/783422) – Janus Henderson Investors – Budapest · **84** · 🆕
@@ -15,8 +15,6 @@
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Processhunt Kft. – Pest · **86** · 🆕
 - [univerzális tanácsadó - Nagykanizsa](https://haszno.com/hu/allasok/kulso/781731) – K H Bank Zrt. – Nagykanizsa · **78** · 🆕
 - [Telepi koordinátor](https://haszno.com/hu/allasok/kulso/781723) – Bovinia Kft. – Takacsi · **78** · 🆕
-- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Diageo – Budapest · **78** · 🆕
-- [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Cib Bank Zrt. – Hungary · **70** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -271,7 +269,7 @@ Haszno Score: **90**/100
 - [NPI Projekt vezető \| NPI Project Leader](https://haszno.com/hu/allasok/kulso/599217) – Hatvan · **86**
 - [Projektmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599215) – Maklár · **84**
 - [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **92**
-- [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **92**
+- [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **88**
 - [Trainee for Competitor analysis](https://haszno.com/hu/allasok/kulso/599190) – Budapest · **85**
 - [Lab Digitalization Team Lead](https://haszno.com/hu/allasok/kulso/599189) – Budapest · **92**
 - [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/599187) – Miskolc · **92**
@@ -355,9 +353,9 @@ Haszno Score: **76**/100
 
 ## Castrol (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Hungary - Budapest · **91**
+- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Hungary - Budapest · **89**
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **71**
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **69**
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Hungary - Budapest · **91**
@@ -391,7 +389,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Hungary · **70** · 🆕
+- [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Hungary · **70**
 
 ## Citi (2)
 
@@ -509,7 +507,7 @@ Haszno Score: **84**/100
 
 ## DEPT® (13)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
@@ -523,7 +521,7 @@ Haszno Score: **84**/100
 - [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/602984) – Budapest · **88**
 - [Mid/Senior Project Manager (Creative)](https://haszno.com/hu/allasok/kulso/602983) – Budapest · **84**
 - [Influencer Manager](https://haszno.com/hu/allasok/kulso/602980) – Budapest · **84**
-- [AI Consultant (German Speaking)](https://haszno.com/hu/allasok/kulso/602977) – Berlin, Hamburg, Budapest, Zagreb, Skopje · **90**
+- [AI Consultant (German Speaking)](https://haszno.com/hu/allasok/kulso/602977) – Berlin, Hamburg, Budapest, Zagreb, Skopje · **86**
 
 ## DHL Global Forwarding (1)
 
@@ -542,7 +540,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **78** · 🆕
+- [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **78**
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **80**
 - [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **76**
 - [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **71**
@@ -965,9 +963,9 @@ Haszno Score: **76**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Budapest · **76**
+- [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Budapest · **74**
 
 ## IMI (1)
 
@@ -1636,9 +1634,9 @@ Haszno Score: **87**/100
 
 ## Pannonpharma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [EHS szakértő](https://haszno.com/hu/allasok/kulso/484125) – Pecsvarad · **78**
+- [EHS szakértő](https://haszno.com/hu/allasok/kulso/484125) – Pecsvarad · **75**
 
 ## Paramount (1)
 
@@ -2214,9 +2212,9 @@ Haszno Score: **78**/100
 
 ## UNION Biztosító (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **64**
+- [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **59**
 
 ## UNIQA Biztosító (2)
 

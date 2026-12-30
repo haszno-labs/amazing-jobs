@@ -1,16 +1,16 @@
 # China – Kína
 
-93 open jobs · 54 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+95 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
+- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
 - [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – Kirin – China · **70** · 🆕
-- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **77** · 🆕
+- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – GE Vernova – China · **80** · 🆕
 - [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – Averna – China · **70** · 🆕
-- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Crown Bioscience – Suzhou, Jiangsu, China · **72** · 🆕
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – 立邦中国 – Shanghai, China · **74** · 🆕
 
 ## ABB (2)
 
@@ -32,7 +32,7 @@ Haszno Score: **75**/100
 
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
 
 ## adidas (1)
 
@@ -72,6 +72,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Business Development Manager（photoelectricity）](https://haszno.com/hu/allasok/kulso/782985) – China · **70** · 🆕
+
+## Axalta (1)
+
+Haszno Score: **73**/100
+
+- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – China · **73** · 🆕
 
 ## Bausch Health (1)
 
@@ -166,7 +172,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/782616) – Shanghai, China · **72**
-- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72** · 🆕
+- [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72**
 
 ## Cummins (1)
 
@@ -174,12 +180,13 @@ Haszno Score: **71**/100
 
 - [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **71**
 
-## Danaher (3)
+## Danaher (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80** · 🆕
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
-- [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **75**
+- [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
 
 ## Deloitte (3)
@@ -216,15 +223,15 @@ Haszno Score: **75**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **77** · 🆕
+- [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80** · 🆕
 
 ## Gilead Sciences (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **65**
+- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **63**
 
 ## Global LT (1)
 
@@ -259,9 +266,9 @@ Haszno Score: **78**/100
 
 ## RMG Talent (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **75**
+- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **73**
 
 ## Siemens (1)
 
@@ -327,9 +334,9 @@ Haszno Score: **69**/100
 
 ## 友邦科技 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **68**
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **66**
 
 ## 国创中心 (1)
 
@@ -354,7 +361,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **71**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **74** · 🆕
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **74**
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **67**
 
 ## 纬创软件有限公司 (1)

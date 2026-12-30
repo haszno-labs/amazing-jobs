@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-375 open jobs · 193 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+376 open jobs · 194 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – GEODIS Slovensko s.r.o. – Fraňa Mojtu, Nitra · **84** · 🆕
 - [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 
@@ -418,6 +419,12 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Dispečer/ka - Nitra](https://haszno.com/hu/allasok/kulso/574491) – Nitra · **82**
+
+## GEODIS Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – Fraňa Mojtu, Nitra · **84** · 🆕
 
 ## Gestamp Nitra, s. r. o. (1)
 

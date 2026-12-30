@@ -6190,9 +6190,9 @@ Haszno Score: **72**/100
 
 ## Upvest.cz (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Office manager](https://haszno.com/hu/allasok/kulso/544384) – Praha · **66**
+- [Office manager](https://haszno.com/hu/allasok/kulso/544384) – Praha · **62**
 
 ## UPWARD s.r.o. (1)
 
@@ -6852,9 +6852,9 @@ Haszno Score: **58**/100
 
 ## Via Tempia (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Říčany u Prahy · **69**
+- [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Říčany u Prahy · **67**
 
 ## ViaRoute s.r.o. (1)
 

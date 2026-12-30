@@ -1,8 +1,13 @@
 # Egypt – Egyiptom
 
-21 open jobs · 16 companies · Haszno Score 71/100
+23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – HYPR Service – Egypt · **77** · 🆕
+- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – COGNNA – Egypt · **70** · 🆕
 
 ## Borders &amp; Gates (1)
 
@@ -16,6 +21,12 @@ Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/780579) – Cairo, Egypt · **78**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **76**
+
+## COGNNA (1)
+
+Haszno Score: **70**/100
+
+- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **70** · 🆕
 
 ## Dawam Business Solutions (1)
 
@@ -49,6 +60,12 @@ Haszno Score: **68**/100
 Haszno Score: **69**/100
 
 - [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **69**
+
+## HYPR Service (1)
+
+Haszno Score: **77**/100
+
+- [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – Egypt · **77** · 🆕
 
 ## Lamdax (1)
 

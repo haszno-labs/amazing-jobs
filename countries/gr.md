@@ -1,12 +1,13 @@
 # Greece – Görögország
 
-24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+26 open jobs · 16 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **80** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Mindrift – Greece · **77** · 🆕
+- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Lifted (an Upwork Company) – Greece · **77** · 🆕
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Netcompany – Patras, Western Greece, Greece · **76** · 🆕
 
 ## 3Y Health (1)
@@ -47,6 +48,12 @@ Haszno Score: **74**/100
 - [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **75**
 - [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **73**
 
+## DOTSOFT SA (1)
+
+Haszno Score: **77**/100
+
+- [AI Engineer \| NLP &amp; Large Language Models Specialist](https://haszno.com/hu/allasok/kulso/788154) – Salonica, Central Macedonia, Greece · **77**
+
 ## EverAI (1)
 
 Haszno Score: **78**/100
@@ -76,15 +83,16 @@ Haszno Score: **68**/100
 
 ## Lifted (an Upwork Company) (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **80** · 🆕
-- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **80**
+- [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77** · 🆕
+- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
 
-## Mindrift (2)
+## Mindrift (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **70**
 

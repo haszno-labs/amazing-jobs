@@ -4766,9 +4766,9 @@ Haszno Score: **67**/100
 
 ## Mancala Gaming s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Paralegal / Legal Specialist](https://haszno.com/hu/allasok/kulso/544383) – Praha · **77**
+- [Paralegal / Legal Specialist](https://haszno.com/hu/allasok/kulso/544383) – Praha · **73**
 - [Account Manager (Thailand/China/Philippines)](https://haszno.com/hu/allasok/kulso/543280) – Czechia · remote · **77**
 - [Office IT Administrator / L1 IT Support Specialist](https://haszno.com/hu/allasok/kulso/542142) – Praha · **79**
 - [Promo Manager](https://haszno.com/hu/allasok/kulso/540879) – Praha · **84**
@@ -9105,9 +9105,9 @@ Haszno Score: **64**/100
 
 ## Pears Health Cyber Europe s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [HR Systems / IT Support Specialista (součást HR týmu)](https://haszno.com/hu/allasok/kulso/542134) – Chrudim · **77**
+- [HR Systems / IT Support Specialista (součást HR týmu)](https://haszno.com/hu/allasok/kulso/542134) – Chrudim · **74**
 
 ## Pears Health Cyber s.r.o. (1)
 

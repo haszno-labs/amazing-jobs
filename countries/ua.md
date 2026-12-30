@@ -1,14 +1,13 @@
 # Ukraine – Ukrajna
 
-27 open jobs · 20 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+27 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Belkins – Ukraine · **75** · 🆕
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Description Ciklum – Ukraine · **77** · 🆕
-- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Sigma Software – Ukraine · **73** · 🆕
 
 ## Alcor (1)
 
@@ -62,10 +61,10 @@ Haszno Score: **74**/100
 
 ## EverAI (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
-- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **78**
+- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **75**
 
 ## Fluent Trade Technologies (1)
 
@@ -119,10 +118,10 @@ Haszno Score: **71**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **73** · 🆕
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **68**
+- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **73**
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **66**
 
 ## Tieto (2)
 

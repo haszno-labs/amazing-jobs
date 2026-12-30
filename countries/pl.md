@@ -1,12 +1,15 @@
 # Poland – Lengyelország
 
-709 open jobs · 100 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+712 open jobs · 103 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
+- [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Sprout Social – Poland · **70** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – XTB – Poland · **70** · 🆕
+- [Customer Experience Agent (APAC)](https://haszno.com/hu/allasok/kulso/788507) – OANDA – Poland · **70** · 🆕
 - [Majster specjalności instalacyjnej na powierzchni](https://haszno.com/hu/allasok/kulso/784941) – KGHM Polska Miedz – Polonia · **76** · 🆕
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – KGHM Polska Miedz – Polonia · **78** · 🆕
 - [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Ledgebrook – Poland · **75** · 🆕
@@ -31,7 +34,6 @@
 - [Customer Success Manager - Remote, Poland](https://haszno.com/hu/allasok/kulso/783000) – Okendo – Poland · **73** · 🆕
 - [\[MSO\] Senior Python Developer (Infrastructure)](https://haszno.com/hu/allasok/kulso/783009) – Software Mind – Poland · **80** · 🆕
 - [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – JLL – Poland · **75** · 🆕
-- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Lingaro – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -328,9 +330,9 @@ Haszno Score: **73**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **78**
+- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **75**
 
 ## Ergomed (1)
 
@@ -485,7 +487,7 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77** · 🆕
-- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77** · 🆕
+- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82**
 - [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66**
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80**
@@ -810,6 +812,12 @@ Haszno Score: **73**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **73**
 
+## OANDA (1)
+
+Haszno Score: **70**/100
+
+- [Customer Experience Agent (APAC)](https://haszno.com/hu/allasok/kulso/788507) – Poland · **70** · 🆕
+
 ## Okendo (1)
 
 Haszno Score: **73**/100
@@ -885,9 +893,9 @@ Haszno Score: **65**/100
 
 ## Parexel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **75**
+- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **73**
 
 ## PKO Bank Polski (82)
 
@@ -1078,10 +1086,10 @@ Haszno Score: **72**/100
 
 ## Spacelift (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Product Manager (Remote, European Union)](https://haszno.com/hu/allasok/kulso/667136) – Warsaw, Poland · remote · **86**
-- [Senior/Staff Security Engineer (Remote, European Union)](https://haszno.com/hu/allasok/kulso/667135) – Warsaw, Poland · remote · **89**
+- [Senior/Staff Security Engineer (Remote, European Union)](https://haszno.com/hu/allasok/kulso/667135) – Warsaw, Poland · remote · **86**
 
 ## Sphera (3)
 
@@ -1090,6 +1098,12 @@ Haszno Score: **69**/100
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **70**
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **70**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **68**
+
+## Sprout Social (1)
+
+Haszno Score: **70**/100
+
+- [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Poland · **70** · 🆕
 
 ## Spyrosoft Ltd (4)
 
@@ -1241,3 +1255,9 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **68**
+
+## XTB (1)
+
+Haszno Score: **70**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – Poland · **70** · 🆕

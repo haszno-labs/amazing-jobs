@@ -1,11 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-75 open jobs · 27 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+76 open jobs · 27 companies · Haszno Score 81/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – ÉSZAK-KELET FLÓRA Kft. – Miskolc · **88** · 🆕
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Dauch – Miskolc · **78** · 🆕
 
 ## Bart Lux Kereskedelmi Kft. (1)
@@ -35,7 +36,7 @@ Haszno Score: **83**/100
 
 ## Bosch (19)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
 - [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
@@ -47,7 +48,7 @@ Haszno Score: **88**/100
 - [Villamos karbantartó technikus \| Electrical Maintenance Technician](https://haszno.com/hu/allasok/kulso/599213) – Miskolc · **88**
 - [Beszerzési Minőségbiztosítási Mérnök - autóipari terület \| Purchasing Quality Engineer - automotive area](https://haszno.com/hu/allasok/kulso/599212) – Miskolc · **88**
 - [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **88**
-- [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **92**
+- [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **88**
 - [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **92**
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
@@ -90,11 +91,12 @@ Haszno Score: **73**/100
 
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **73**
 
-## ÉSZAK-KELET FLÓRA Kft. (1)
+## ÉSZAK-KELET FLÓRA Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **87**/100
 
-- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **83**
+- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – Miskolc · **88** · 🆕
+- [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **86**
 
 ## Fogarasi Ép-Gépész Kft. (1)
 
@@ -114,9 +116,9 @@ Haszno Score: **79**/100
 
 ## Hell Energy Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **73**
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **71**
 
 ## Humán Centrum Kft. (1)
 

@@ -1,19 +1,23 @@
 # Canada – Kanada
 
-385 open jobs · 231 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
+389 open jobs · 233 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Mindrift – Canada · **77** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
+- [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada Soccer – Canada · **73** · 🆕
+- [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Dot Compliance – Canada · **75** · 🆕
+- [Virtual Executive Assistant](https://haszno.com/hu/allasok/kulso/788555) – Credit Law Solutions – Canada · **70** · 🆕
 - [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – AI Talent Hire – Canada · **73** · 🆕
 - [User Interface Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784138) – AI Talent Hire – Canada · **73** · 🆕
 - [Product Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784141) – AI Talent Hire – Canada · **73** · 🆕
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Improvado – Canada · **73** · 🆕
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Improvado – Canada · **75** · 🆕
 - [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Harris – Canada · **77** · 🆕
 - [Senior Director, Software Engineering - Contract Intelligence](https://haszno.com/hu/allasok/kulso/783700) – Agiloft – Canada · **73** · 🆕
-- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Tenstorrent – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
 - [Account Executive – SaaS &amp; eCommerce Solutions (North America)](https://haszno.com/hu/allasok/kulso/783756) – ITMD – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **73** · 🆕
 - [Staff Software Engineer - Procurement Integrations](https://haszno.com/hu/allasok/kulso/783772) – Agiloft – Canada · **73** · 🆕
 - [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Convera – Canada · **75** · 🆕
@@ -241,11 +245,12 @@ Haszno Score: **73**/100
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – Vaughan, Ontario, Canada · **73** · 🆕
 
-## Canada Soccer (1)
+## Canada Soccer (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **70**
+- [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada · **73** · 🆕
+- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **73**
 
 ## Canadian Climate Institute (1)
 
@@ -299,9 +304,9 @@ Haszno Score: **65**/100
 
 ## Circana (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Director, Client Sales &amp; Insights - Home Durables](https://haszno.com/hu/allasok/kulso/638026) – Canada · **75**
+- [Director, Client Sales &amp; Insights - Home Durables](https://haszno.com/hu/allasok/kulso/638026) – Canada · **73**
 
 ## Clipboard (1)
 
@@ -360,6 +365,12 @@ Haszno Score: **65**/100
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Canada · **65**
 
+## Credit Law Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Virtual Executive Assistant](https://haszno.com/hu/allasok/kulso/788555) – Canada · **70** · 🆕
+
 ## Cresta (1)
 
 Haszno Score: **73**/100
@@ -412,11 +423,12 @@ Haszno Score: **71**/100
 
 - [Senior Full-Stack Platform Engineer - AI-Assisted Engineering](https://haszno.com/hu/allasok/kulso/609499) – Canada · **71**
 
-## Dot Compliance (1)
+## Dot Compliance (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **66**
+- [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Canada · **75** · 🆕
+- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **68**
 
 ## Draganfly Innovations, Inc. (1)
 
@@ -471,9 +483,9 @@ Haszno Score: **75**/100
 
 ## Enterprise Solutions Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **79**
+- [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **81**
 
 ## Estoras Group of Companies (3)
 
@@ -584,9 +596,9 @@ Haszno Score: **65**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **73**
+- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **76**
 
 ## Geotab (1)
 
@@ -712,9 +724,9 @@ Haszno Score: **63**/100
 
 ## Improvado (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Canada · **73** · 🆕
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Canada · **75** · 🆕
 
 ## Indegene Private limited (1)
 
@@ -953,6 +965,12 @@ Haszno Score: **76**/100
 Haszno Score: **80**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/708717) – Vancouver, British Columbia, Canada · **80**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Canada · **77** · 🆕
 
 ## Mindtickle (1)
 
@@ -1325,9 +1343,9 @@ Haszno Score: **70**/100
 
 ## Tenstorrent (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
+- [Sr. Manager, Cost Accounting](https://haszno.com/hu/allasok/kulso/783716) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
 
 ## Thales (1)
 
@@ -1402,9 +1420,9 @@ Haszno Score: **68**/100
 
 ## TTEC Digital (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Senior Data Scientist, Marketing Analytics](https://haszno.com/hu/allasok/kulso/638016) – Canada · **68**
+- [Senior Data Scientist, Marketing Analytics](https://haszno.com/hu/allasok/kulso/638016) – Canada · **66**
 - [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – Canada · **68**
 
 ## Turtles (1)
@@ -1497,9 +1515,9 @@ Haszno Score: **65**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80**
 
 ## Workleap (4)
 
@@ -1538,10 +1556,10 @@ Haszno Score: **78**/100
 
 ## YouSet (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – Canada · **70**
-- [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – Canada · **70**
+- [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – Canada · **68**
 
 ## Yubico (1)
 

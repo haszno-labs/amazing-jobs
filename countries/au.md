@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **70** · 🆕
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – nemetschek – Australia · **73** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **73**/100
 
 ## nemetschek (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **70** · 🆕
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **73** · 🆕
 
 ## One World Global Services (1)
 

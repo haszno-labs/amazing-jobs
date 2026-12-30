@@ -222,6 +222,6 @@ Haszno Score: **73**/100
 
 ## Zeelo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **65**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **63**

@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-22 open jobs · 15 companies · Haszno Score 72/100
+22 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – Thailand · **77**
+- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – Thailand · **80**
 
 ## GSG Impact (1)
 

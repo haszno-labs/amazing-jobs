@@ -362,9 +362,9 @@ Haszno Score: **68**/100
 
 ## Qblox (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Netherlands · **70**
+- [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Netherlands · **68**
 
 ## Rebootmonkey (2)
 

@@ -133,9 +133,9 @@ Haszno Score: **63**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **72**
+- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **75**
 
 ## Instructure (1)
 

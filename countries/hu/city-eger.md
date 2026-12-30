@@ -88,6 +88,6 @@ Haszno Score: **75**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **80**
+- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **78**

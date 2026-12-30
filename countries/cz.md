@@ -1749,9 +1749,9 @@ Haszno Score: **59**/100
 
 ## Aricoma (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [AI konzultant se zaměřením na Copilot](https://haszno.com/hu/allasok/kulso/544387) – Praha · **68**
+- [AI konzultant se zaměřením na Copilot](https://haszno.com/hu/allasok/kulso/544387) – Praha · **64**
 
 ## Arimatie s.r.o. (1)
 
@@ -7306,15 +7306,15 @@ Haszno Score: **69**/100
 
 ## Ematiq a.s. (7)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **75**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **67**
-- [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **70**
-- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **70**
-- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **70**
-- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **70**
-- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **68**
+- [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **75**
+- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **75**
+- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **75**
+- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **75**
+- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **73**
 
 ## EMERGE, a.s. (1)
 

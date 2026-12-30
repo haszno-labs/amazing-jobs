@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-568 open jobs · 429 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+569 open jobs · 429 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Trnavský samosprávny kraj – Starohájska, Trnava · **76** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/778951) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – UNIQA Group Services – Nitra · **78** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Unilabs Slovensko, s. r. o. – Bratislava · **71** · 🆕
@@ -2477,10 +2478,11 @@ Haszno Score: **82**/100
 
 - [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **82**
 
-## Trnavský samosprávny kraj (2)
+## Trnavský samosprávny kraj (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76** · 🆕
 - [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **66**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **72**
 

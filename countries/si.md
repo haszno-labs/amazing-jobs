@@ -1,11 +1,14 @@
 # Slovenia – Szlovénia
 
-1,093 open jobs · 144 companies · Haszno Score 62/100 · 🆕 56 new in 24 h
+1,096 open jobs · 144 companies · Haszno Score 62/100 · 🆕 59 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (59)
 
+- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/787237) – BE HEALTHY – Ljubljana · **66** · 🆕
+- [Tehnik v farmacevtskem podjetju na oddelku tehtanja surovin m/ž/d](https://haszno.com/hu/allasok/kulso/787236) – Kariera d.o.o. – Osrednjeslovenska · **66** · 🆕
+- [Natakar - Marche Lukovica (m/ž)](https://haszno.com/hu/allasok/kulso/787235) – Lagardère Travel Retail Slovenia d.o.o. – Lukovica pri Domžalah · **64** · 🆕
 - [PRODAJALCI (m/ž) na Savinjskem](https://haszno.com/hu/allasok/kulso/786504) – Poslovni sistem Mercator d.o.o. – Celje, Loče, Slovenske Konjice · **66** · 🆕
 - [PRODAJALCI (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/786503) – Poslovni sistem Mercator d.o.o. – Hrastnik, Kisovec · **66** · 🆕
 - [Skladiščnik - prodajalec (m/ž) Interspar Kranj](https://haszno.com/hu/allasok/kulso/786499) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
@@ -43,10 +46,7 @@
 - [Proizvodni delavec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/785858) – Trenkwalder kadrovske storitve d.o.o. – Celje · **66** · 🆕
 - [Monter - ključavničar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/785857) – Trenkwalder kadrovske storitve d.o.o. – Slovenske Konjice · **66** · 🆕
 - [CNC rezkalec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/785856) – Trenkwalder kadrovske storitve d.o.o. – Slovenske Konjice · **66** · 🆕
-- [Električarji (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/785855) – Trenkwalder kadrovske storitve d.o.o. – Vorarlberg · **66** · 🆕
-- [Mizarji in monterji, krovski kleparji (m/ž) - Avstrija / Švica / Leichtenstein](https://haszno.com/hu/allasok/kulso/785854) – Trenkwalder kadrovske storitve d.o.o. – Vorarlberg · **66** · 🆕
-- [Strojne instalacije, prezračevanje in klimatizacija (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/785853) – Trenkwalder kadrovske storitve d.o.o. – Vorarlberg · **66** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 19 more, marked 🆕 in the company list (all parts)
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -133,10 +133,11 @@ Haszno Score: **59**/100
 - [Sodelavec v logistiki II - oddelek prevzem blaga (m/ž)](https://haszno.com/hu/allasok/kulso/545260) – Koper · **59**
 - [Svetovalec pri prodaji BAUHAUS Koper (m/ž)](https://haszno.com/hu/allasok/kulso/545259) – Koper · **59**
 
-## BE HEALTHY (10)
+## BE HEALTHY (11)
 
 Haszno Score: **62**/100
 
+- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/787237) – Ljubljana · **66** · 🆕
 - [Mehatronik / Vzdrževalec strojev in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/634374) – Kranj · **64**
 - [Samostojni računovodja (m/ž)](https://haszno.com/hu/allasok/kulso/633315) – Šenčur · **64**
 - [Influencer marketing specialist (m/ž)](https://haszno.com/hu/allasok/kulso/633314) – Šenčur · **64**
@@ -580,10 +581,11 @@ Haszno Score: **59**/100
 
 - [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **59**
 
-## Kariera d.o.o. (105)
+## Kariera d.o.o. (106)
 
 Haszno Score: **62**/100
 
+- [Tehnik v farmacevtskem podjetju na oddelku tehtanja surovin m/ž/d](https://haszno.com/hu/allasok/kulso/787236) – Osrednjeslovenska · **66** · 🆕
 - [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/772009) – Gorenjska · **66**
 - [Sestavljalec komponent m/ž/d](https://haszno.com/hu/allasok/kulso/759484) – Savinjska · **66**
 - [Terenski delavec – vzdrževalec cest m/ž/d](https://haszno.com/hu/allasok/kulso/752460) – Podravska · **66**
@@ -759,10 +761,11 @@ Haszno Score: **63**/100
 - [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/548537) – Zgornji Brnik · **61**
 - [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/543702) – Zgornji Brnik · **64**
 
-## Lagardère Travel Retail Slovenia d.o.o. (1)
+## Lagardère Travel Retail Slovenia d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
+- [Natakar - Marche Lukovica (m/ž)](https://haszno.com/hu/allasok/kulso/787235) – Lukovica pri Domžalah · **64** · 🆕
 - [Šankist - Marche Lukovica (m/ž)](https://haszno.com/hu/allasok/kulso/549479) – Lukovica pri Domžalah · **59**
 
 ## Lango d.o.o (1)

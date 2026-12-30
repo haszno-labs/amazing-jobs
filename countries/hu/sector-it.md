@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-385 open jobs · 224 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+386 open jobs · 225 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – TAKKT Group – Budapest · **62** · 🆕
 - [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Stefanini EMEA – Hungary · remote · **73** · 🆕
 - [Head of IT Security](https://haszno.com/hu/allasok/kulso/783418) – IdomSoft Zrt. – 13th district of Budapest · **88** · 🆕
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Ericsson – Budapest · **78** · 🆕
@@ -13,8 +14,6 @@
 - [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – BairesDev – Budapest · remote · **80** · 🆕
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/781658) – Pannonjob Kft. – Hungary · **70** · 🆕
 - [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Cloud Network Technology Kft. – Komárom · **78** · 🆕
-- [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/781693) – Baromfi Coop Kft. – Nyirkercs · **78** · 🆕
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Dahua Technology Hungary – Budapest · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -61,10 +60,10 @@ Haszno Score: **62**/100
 
 ## Arista Networks (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Hungary · remote · **81**
-- [Senior Software Engineer - C++ - Platform - Hungary](https://haszno.com/hu/allasok/kulso/694400) – Budapest · **83**
+- [Senior Software Engineer - C++ - Platform - Hungary](https://haszno.com/hu/allasok/kulso/694400) – Budapest · **78**
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **78**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
 
@@ -108,7 +107,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/781693) – Nyirkercs · **78** · 🆕
+- [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/781693) – Nyirkercs · **78**
 
 ## Beck And Partners Kft. (2)
 
@@ -311,7 +310,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Budapest · **73** · 🆕
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/774551) – Budapest · **73**
 
 ## Dam Invisible Technology Zrt. (1)
 
@@ -1289,6 +1288,12 @@ Haszno Score: **69**/100
 Haszno Score: **65**/100
 
 - [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Hungary · **65**
+
+## TAKKT Group (1)
+
+Haszno Score: **62**/100
+
+- [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **62** · 🆕
 
 ## Talan (1)
 

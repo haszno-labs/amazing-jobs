@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-378 open jobs · 52 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+379 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
 - [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Voestalpine – Austria · **76** · 🆕
 - [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – A1 Telekom Austria – Austria · **76** · 🆕
@@ -591,6 +592,12 @@ Haszno Score: **61**/100
 
 - [Elektrikar za hišne inštalacije m/ž](https://haszno.com/hu/allasok/kulso/548802) – Graz, Lipnica, Bad Radkersburg z okolico · **61**
 
+## Vertragshelden (1)
+
+Haszno Score: **70**/100
+
+- [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Austria · **70** · 🆕
+
 ## Vienna Insurance Group AG (1)
 
 Haszno Score: **67**/100
@@ -647,6 +654,6 @@ Haszno Score: **74**/100
 
 ## Wire (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **65**
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **63**

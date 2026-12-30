@@ -137,9 +137,9 @@ Haszno Score: **69**/100
 
 ## Budapest Waterworks (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior beruházási mérnök](https://haszno.com/hu/allasok/kulso/694404) – Budapest · **69**
+- [Senior beruházási mérnök](https://haszno.com/hu/allasok/kulso/694404) – Budapest · **64**
 
 ## Canonical (1)
 
@@ -443,9 +443,9 @@ Haszno Score: **82**/100
 
 ## HumanField Executive and Specialist Search (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **65**
+- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **60**
 
 ## Humanfield Kft. (2)
 
@@ -971,9 +971,9 @@ Haszno Score: **73**/100
 
 ## Szenzortechnika Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Szerviztechnikus – biztonságtechnikai rendszerek](https://haszno.com/hu/allasok/kulso/641874) – Hungary · **65**
+- [Szerviztechnikus – biztonságtechnikai rendszerek](https://haszno.com/hu/allasok/kulso/641874) – Hungary · **63**
 
 ## Szolnoki Tankerületi Központ (1)
 

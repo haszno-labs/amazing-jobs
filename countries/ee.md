@@ -1,11 +1,16 @@
 # Estonia – Észtország
 
-1,092 open jobs · 351 companies · Haszno Score 58/100 · 🆕 8 new in 24 h
+1,097 open jobs · 353 companies · Haszno Score 58/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Infrastruktuuri süsteemiadministraator](https://haszno.com/hu/allasok/kulso/787242) – Primend OÜ – Estonia · **51** · 🆕
+- [Hommikune puhastusteenindaja Viru Keskusesse](https://haszno.com/hu/allasok/kulso/787241) – SOL Baltics OÜ – Estonia · **58** · 🆕
+- [Kontoriassistent](https://haszno.com/hu/allasok/kulso/787240) – PTT Recycling OÜ – Estonia · **51** · 🆕
+- [Avavangla üksuse juht](https://haszno.com/hu/allasok/kulso/787239) – Vanglad – Jõhvi · **64** · 🆕
+- [Senior Analyst](https://haszno.com/hu/allasok/kulso/787238) – Cybernetica AS – Estonia · **64** · 🆕
 - [Turvatöötaja Maardu Maximasse](https://haszno.com/hu/allasok/kulso/785957) – Forus – Estonia · **58** · 🆕
 - [Tarneahelajuht](https://haszno.com/hu/allasok/kulso/785835) – Standwood OÜ – Estonia · **51** · 🆕
 - [Lasteaed Mesipuu abiõpetaja](https://haszno.com/hu/allasok/kulso/785834) – Lasteaed Mesipuu – Estonia · **51** · 🆕
@@ -373,10 +378,11 @@ Haszno Score: **46**/100
 
 - [Tootmismeister](https://haszno.com/hu/allasok/kulso/611931) – Estonia · **46**
 
-## Cybernetica AS (2)
+## Cybernetica AS (3)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
+- [Senior Analyst](https://haszno.com/hu/allasok/kulso/787238) – Estonia · **64** · 🆕
 - [Senior Cybersecurity Consultant](https://haszno.com/hu/allasok/kulso/592474) – Estonia · **59**
 - [Solutions Engineer for Surveillance Systems](https://haszno.com/hu/allasok/kulso/592262) – Estonia · **59**
 
@@ -572,9 +578,9 @@ Haszno Score: **57**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - Estonia)](https://haszno.com/hu/allasok/kulso/476541) – Estonia · remote · **78**
+- [Affiliate Manager (Remote - Estonia)](https://haszno.com/hu/allasok/kulso/476541) – Estonia · remote · **75**
 
 ## EY Estonia (6)
 
@@ -1598,6 +1604,12 @@ Haszno Score: **57**/100
 
 - [Põltsamaa Kultuurikeskuse direktor](https://haszno.com/hu/allasok/kulso/634755) – Põltsamaa vald · **57**
 
+## Primend OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Infrastruktuuri süsteemiadministraator](https://haszno.com/hu/allasok/kulso/787242) – Estonia · **51** · 🆕
+
 ## Productive Playhouse (1)
 
 Haszno Score: **70**/100
@@ -1618,6 +1630,12 @@ Haszno Score: **69**/100
 
 - [Töökeskkonna tehnik](https://haszno.com/hu/allasok/kulso/611946) – Rõngu · **67**
 - [Mõõteinsener / mõõtetehnik](https://haszno.com/hu/allasok/kulso/591635) – Elva vald · **70**
+
+## PTT Recycling OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Kontoriassistent](https://haszno.com/hu/allasok/kulso/787240) – Estonia · **51** · 🆕
 
 ## Puhastusimport OÜ (1)
 
@@ -2119,10 +2137,11 @@ Haszno Score: **46**/100
 
 - [Komplekteerija - andmesisestaja](https://haszno.com/hu/allasok/kulso/612630) – Estonia · **46**
 
-## SOL Baltics OÜ (16)
+## SOL Baltics OÜ (17)
 
 Haszno Score: **55**/100
 
+- [Hommikune puhastusteenindaja Viru Keskusesse](https://haszno.com/hu/allasok/kulso/787241) – Estonia · **58** · 🆕
 - [Õhtune puhastusteenindaja riigiasutusse](https://haszno.com/hu/allasok/kulso/775674) – Estonia · **58**
 - [Hommikune puhastusteenindaja Järvakandi tootmisettevõttesse](https://haszno.com/hu/allasok/kulso/774097) – Estonia · **58**
 - [Hommikune puhastusteenindaja Tori kauplusesse](https://haszno.com/hu/allasok/kulso/612530) – Estonia · **53**
@@ -2814,10 +2833,11 @@ Haszno Score: **52**/100
 - [Vastavuskontrolli analüütik](https://haszno.com/hu/allasok/kulso/633237) – Estonia · **52**
 - [Andmeanalüütik](https://haszno.com/hu/allasok/kulso/610924) – Estonia · **52**
 
-## Vanglad (3)
+## Vanglad (4)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
+- [Avavangla üksuse juht](https://haszno.com/hu/allasok/kulso/787239) – Jõhvi · **64** · 🆕
 - [Inspektor- kontaktisik](https://haszno.com/hu/allasok/kulso/610935) – Jõhvi · **62**
 - [Pesumaja meister](https://haszno.com/hu/allasok/kulso/592405) – Estonia · **51**
 - [Puhastusteenindaja](https://haszno.com/hu/allasok/kulso/591885) – Estonia · **51**

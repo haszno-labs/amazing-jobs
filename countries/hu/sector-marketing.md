@@ -1,11 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-165 open jobs · 105 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+166 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Tattoo Artist](https://haszno.com/hu/allasok/kulso/788143) – Tattooed Budapest – Budapest · **69** · 🆕
 - [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – 4flow – Budapest · remote · **78** · 🆕
 
 ## 4flow (1)
@@ -22,9 +23,9 @@ Haszno Score: **85**/100
 
 ## Agroinform Media Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Újságíró-szerkesztő – mezőgazdaság, erdészet, vadászat](https://haszno.com/hu/allasok/kulso/650832) – Budapest · **78**
+- [Újságíró-szerkesztő – mezőgazdaság, erdészet, vadászat](https://haszno.com/hu/allasok/kulso/650832) – Budapest · **76**
 
 ## Alveola Kft. (1)
 
@@ -176,18 +177,18 @@ Haszno Score: **72**/100
 
 ## EUTALENTS (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **78**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **78**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **78**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **78**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
 
 ## Fivess Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing asszisztens](https://haszno.com/hu/allasok/kulso/650833) – Budapest · **73**
+- [Marketing asszisztens](https://haszno.com/hu/allasok/kulso/650833) – Budapest · **71**
 
 ## Formlabs (9)
 
@@ -625,6 +626,12 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **76**
+
+## Tattooed Budapest (1)
+
+Haszno Score: **69**/100
+
+- [Tattoo Artist](https://haszno.com/hu/allasok/kulso/788143) – Budapest · **69** · 🆕
 
 ## Tchibo Budapest Kft. (1)
 

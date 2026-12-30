@@ -1,12 +1,8 @@
 # Indonesia – Indonézia
 
-22 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+22 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – WRS Health – Indonesia · **75** · 🆕
 
 ## AccorHotel (1)
 
@@ -53,15 +49,15 @@ Haszno Score: **65**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **75**
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **72**
 
 ## Maker Lab (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **65**
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **68**
 
 ## NOUS AI, Inc. (1)
 
@@ -116,6 +112,6 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **75**
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **75**

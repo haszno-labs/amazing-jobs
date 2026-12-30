@@ -1,8 +1,12 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-38 open jobs · 22 companies · Haszno Score 73/100
+39 open jobs · 22 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obsluha pariaceho stroja](https://haszno.com/hu/allasok/kulso/787264) – MILSY a.s. Bánovce nad Bebravou – Partizánska 224, Bánovce nad Bebravou · **82** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -107,11 +111,12 @@ Haszno Score: **79**/100
 
 - [Hľadáme ASAP Skladníkov VZV - Bánovce nad Bebravou - od 1200 brutto + bonusy (p323)](https://haszno.com/hu/allasok/kulso/585107) – Bánovce nad Bebravou · **79**
 
-## MILSY a.s. Bánovce nad Bebravou (1)
+## MILSY a.s. Bánovce nad Bebravou (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **70**
+- [Obsluha pariaceho stroja](https://haszno.com/hu/allasok/kulso/787264) – Partizánska 224, Bánovce nad Bebravou · **82** · 🆕
+- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **73**
 
 ## MTA SLOVAKIA s.r.o. (2)
 

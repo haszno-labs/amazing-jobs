@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-476 open jobs · 276 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+477 open jobs · 277 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Získaj odmenu od 1746 eur ako Operátor/Operátorka prebaľovania a manipulácie s dielmi – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/787267) – Formel D Slovakia s.r.o. – Bratislava · **84** · 🆕
 - [Pracovná ponuka pre pozíciu CNC frézovanie](https://haszno.com/hu/allasok/kulso/785786) – Kufferath, s.r.o. – Nitra · **73** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
@@ -463,6 +464,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/576554) – Malacky · **77**
+
+## Formel D Slovakia s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Získaj odmenu od 1746 eur ako Operátor/Operátorka prebaľovania a manipulácie s dielmi – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/787267) – Bratislava · **84** · 🆕
 
 ## FOURMIS, s.r.o. (1)
 

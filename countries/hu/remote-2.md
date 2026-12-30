@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,422 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+3,420 open jobs · 1,255 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Travel Diaries (1)
-
-Haszno Score: **64**/100
-
-- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **64**
 
 ## Trax (1)
 
@@ -414,9 +408,9 @@ Haszno Score: **70**/100
 
 ## Vendasta (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **74**
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 
@@ -642,9 +636,9 @@ Haszno Score: **78**/100
 
 ## Wabtec (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **70**
+- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **72**
 
 ## water IT Security GmbH (5)
 
@@ -791,11 +785,11 @@ Haszno Score: **67**/100
 
 ## Wintermeyer Ventures (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/785273) – remote · **80** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **80**
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **67**
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/785273) – remote · **83** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **83**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **70**
 
 ## WIRE IT (19)
 

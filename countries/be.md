@@ -163,9 +163,9 @@ Haszno Score: **73**/100
 
 ## Esko (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **72**
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **70**
 
 ## Flosum (1)
 

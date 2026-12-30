@@ -1,8 +1,12 @@
 # Ivanka pri Dunaji · Slovakia – Szlovákia
 
-18 open jobs · 12 companies · Haszno Score 67/100
+19 open jobs · 12 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/787243) – METRO Cash &amp; Carry SR s. r. o. – Ivanka pri Dunaji · **66** · 🆕
 
 ## Košík.cz s.r.o. (1)
 
@@ -10,10 +14,11 @@ Haszno Score: **70**/100
 
 - [Poďte s nami rozbehnúť úplne nový sklad!](https://haszno.com/hu/allasok/kulso/579268) – Ivanka pri Dunaji 1208/, Ivanka pri Dunaji · **70**
 
-## METRO Cash &amp; Carry SR s. r. o. (6)
+## METRO Cash &amp; Carry SR s. r. o. (7)
 
-Haszno Score: **58**/100
+Haszno Score: **59**/100
 
+- [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/787243) – Ivanka pri Dunaji · **66** · 🆕
 - [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **52**
 - [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **61**
 - [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **61**

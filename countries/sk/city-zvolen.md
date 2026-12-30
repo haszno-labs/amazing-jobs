@@ -1,11 +1,12 @@
 # Zvolen · Slovakia – Szlovákia
 
-106 open jobs · 55 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+107 open jobs · 55 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – INDEX NOSLUŠ s.r.o. – Zvolen · **84** · 🆕
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/784806) – ČSOB Finančná skupina – Zvolen · **78** · 🆕
 
 ## AGEL SK a.s. (19)
@@ -117,10 +118,11 @@ Haszno Score: **70**/100
 
 - [Samostatný účtovník / účtovníčka pre evidenciu tržieb a fakturáciu](https://haszno.com/hu/allasok/kulso/595022) – Lieskovská cesta, Zvolen · **70**
 
-## INDEX NOSLUŠ s.r.o. (3)
+## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – Zvolen · **84** · 🆕
 - [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **81**
 - [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
 - [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **74**

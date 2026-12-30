@@ -422,9 +422,9 @@ Haszno Score: **75**/100
 
 ## Eurofins (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/527313) – Hungary · **69**
+- [HR generalista](https://haszno.com/hu/allasok/kulso/527313) – Hungary · **64**
 
 ## Euronics Vorosko Kft. (1)
 
@@ -538,9 +538,9 @@ Haszno Score: **83**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
+- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **83**
 
 ## Givaudan (1)
 
@@ -593,9 +593,9 @@ Haszno Score: **73**/100
 
 ## Hell Energy Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **73**
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **71**
 
 ## HSP Group (1)
 
@@ -625,16 +625,16 @@ Haszno Score: **73**/100
 
 ## HumanField Executive and Specialist Search (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **65**
+- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **60**
 
 ## IFF (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Analyst, People Operations (Danish or Finnish Speaker)](https://haszno.com/hu/allasok/kulso/673594) – Budapest · remote · **78**
-- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – Hungary · remote · **71**
+- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – Hungary · remote · **66**
 
 ## IKR Agrár Kft. (1)
 
@@ -1512,9 +1512,9 @@ Haszno Score: **88**/100
 
 ## Wolt (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **82**
+- [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**
 
 ## Work Vox B V (1)
 

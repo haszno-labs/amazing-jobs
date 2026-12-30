@@ -1,11 +1,13 @@
 # Spain – Spanyolország
 
-232 open jobs · 107 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+234 open jobs · 108 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Spain · **88** · 🆕
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Airalo – Spain · **80** · 🆕
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Kerakoll – Spain · **70** · 🆕
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Tusclasesparticulares – Spain · **77** · 🆕
@@ -17,8 +19,6 @@
 - [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Senior Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/783056) – Tucuvi – Spain · **75** · 🆕
 - [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Exoticca – Spain · **70** · 🆕
-- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – BMAT – Spain · **70** · 🆕
-- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Tusclasesparticulares – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -31,6 +31,12 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **64**
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **88**/100
+
+- [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – Spain · **88** · 🆕
 
 ## Ad4screen (1)
 
@@ -52,10 +58,11 @@ Haszno Score: **81**/100
 - [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **81**
 - [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **81**
 
-## Airalo (1)
+## Airalo (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80** · 🆕
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **73**
 
 ## Aitana (1)
@@ -111,7 +118,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **70** · 🆕
+- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **70**
 
 ## Boston Scientific (1)
 
@@ -363,11 +370,11 @@ Haszno Score: **70**/100
 
 ## knowmad mood (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **75**
-- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **70**
-- [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **70**
+- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **68**
+- [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **68**
 
 ## Kong Inc. (1)
 
@@ -437,9 +444,9 @@ Haszno Score: **65**/100
 
 ## OGA.ai (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **64**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **62**
 
 ## Omilia (1)
 
@@ -703,7 +710,7 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77** · 🆕
-- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77** · 🆕
+- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77**
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **72**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **72**

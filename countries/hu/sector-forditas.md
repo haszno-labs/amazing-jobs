@@ -81,9 +81,9 @@ Haszno Score: **89**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **76**
+- [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **73**
 
 ## Mindrift (4)
 

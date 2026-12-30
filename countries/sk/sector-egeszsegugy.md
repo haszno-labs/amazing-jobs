@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-254 open jobs · 171 companies · Haszno Score 72/100
+255 open jobs · 172 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Praktická sestra / zdravotnícky asistent](https://haszno.com/hu/allasok/kulso/787295) – ZSS Nestor o.z. – Zázrivá · **74** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -1112,3 +1116,9 @@ Haszno Score: **67**/100
 Haszno Score: **74**/100
 
 - [Zdravotná sestra - zubný/á asistent/ka – Zúbkové víly Nitra](https://haszno.com/hu/allasok/kulso/784980) – Nitra · **74**
+
+## ZSS Nestor o.z. (1)
+
+Haszno Score: **74**/100
+
+- [Praktická sestra / zdravotnícky asistent](https://haszno.com/hu/allasok/kulso/787295) – Zázrivá · **74** · 🆕

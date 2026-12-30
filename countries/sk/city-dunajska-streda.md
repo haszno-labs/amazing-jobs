@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-91 open jobs · 50 companies · Haszno Score 75/100
+92 open jobs · 50 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Miesič - výroba cesta](https://haszno.com/hu/allasok/kulso/787293) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **78** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -217,10 +221,11 @@ Haszno Score: **70**/100
 - [Koordinátor/koordinátorka mestských služieb a životného prostredia](https://haszno.com/hu/allasok/kulso/580625) – Hlavná 50/16, Dunajská Streda · **71**
 - [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **69**
 
-## MINIT SLOVAKIA, spol. s r. o. (6)
+## MINIT SLOVAKIA, spol. s r. o. (7)
 
 Haszno Score: **76**/100
 
+- [Miesič - výroba cesta](https://haszno.com/hu/allasok/kulso/787293) – Dunajská Streda · **78** · 🆕
 - [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – Dunajská Streda · **76**
 - [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – Dunajská Streda · **76**
 - [Údržbár - elektrotechnik](https://haszno.com/hu/allasok/kulso/556321) – Dunajská Streda · **76**

@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-30 open jobs · 21 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+30 open jobs · 21 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,9 +71,9 @@ Haszno Score: **77**/100
 
 ## Meh Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **83**
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 

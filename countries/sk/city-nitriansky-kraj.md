@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-146 open jobs · 95 companies · Haszno Score 73/100
+147 open jobs · 96 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný Zástupca - GASTRO](https://haszno.com/hu/allasok/kulso/787265) – GASTRO STAR, s.r.o. – Banskobystrický kraj, Nitriansky kraj · **79** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -202,6 +206,12 @@ Haszno Score: **69**/100
 Haszno Score: **61**/100
 
 - [Regionálny manažér a špecialista na biostimuláciu](https://haszno.com/hu/allasok/kulso/544611) – Banskobystrický kraj, Nitriansky kraj · **61**
+
+## GASTRO STAR, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obchodný Zástupca - GASTRO](https://haszno.com/hu/allasok/kulso/787265) – Banskobystrický kraj, Nitriansky kraj · **79** · 🆕
 
 ## Geis SK s.r.o. (1)
 

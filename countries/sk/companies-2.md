@@ -6,6 +6,15 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## EKOFLUID, s.r.o. (4)
+
+Haszno Score: **78**/100
+
+- [Elektrikár/ka junior/ka](https://haszno.com/hu/allasok/kulso/588071) – Ku Bratke, Levice · **79**
+- [Pracovník/čka povrchovej úpravy](https://haszno.com/hu/allasok/kulso/587762) – Ku Bratke, Levice · **79**
+- [Technický/á manažér/ka - náhradné diely a zákaznícky servis](https://haszno.com/hu/allasok/kulso/579011) – Ku Bratke 5189, Levice · **77**
+- [Delivery Lead Onsite Service (m/ž)](https://haszno.com/hu/allasok/kulso/576648) – Ku Bratke, Levice · **77**
+
 ## EKOLAB s.r.o. (3)
 
 Haszno Score: **81**/100
@@ -1707,10 +1716,11 @@ Haszno Score: **74**/100
 - [Facility Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/633599) – Slovakia · **72**
 - [Sales Assistant vo fitness klube FORM FACTORY (m/ž)](https://haszno.com/hu/allasok/kulso/592684) – Bratislava · **75**
 
-## Formel D Slovakia s.r.o. (8)
+## Formel D Slovakia s.r.o. (9)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Získaj odmenu od 1746 eur ako Operátor/Operátorka prebaľovania a manipulácie s dielmi – Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/787267) – Bratislava · **84** · 🆕
 - [Hľadáme skúseného Kontrolóra kvality (m/ž)](https://haszno.com/hu/allasok/kulso/609066) – Košice · **82**
 - [Hľadáme šikovných kontrolórov/kontrolórky kvality na 2 zmeny](https://haszno.com/hu/allasok/kulso/609012) – Trenčín · **82**
 - [Hľadáme šikovného vodiča VZV (m/ž)](https://haszno.com/hu/allasok/kulso/594882) – Vráble · **68**
@@ -2200,6 +2210,12 @@ Haszno Score: **76**/100
 
 - [Čašník/čašníčka pre pokojnú a elegantnú kaviareň v Nitre](https://haszno.com/hu/allasok/kulso/582417) – Nitra · **76**
 
+## GASTRO STAR, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obchodný Zástupca - GASTRO](https://haszno.com/hu/allasok/kulso/787265) – Banskobystrický kraj, Nitriansky kraj · **79** · 🆕
+
 ## GASTRO-DIAMONDS s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -2304,6 +2320,13 @@ Haszno Score: **59**/100
 Haszno Score: **60**/100
 
 - [Geodet, Autorizovaný geodet, Projektant pozemkových úprav](https://haszno.com/hu/allasok/kulso/579277) – Slovakia · **60**
+
+## GEODIS Slovensko s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – Fraňa Mojtu, Nitra · **84** · 🆕
+- [Obchodný manažér/ka - Sales Representative – Letecká a námorná preprava](https://haszno.com/hu/allasok/kulso/787259) – Slovakia · **76** · 🆕
 
 ## GeoServices, s. r. o. (1)
 
@@ -3911,6 +3934,12 @@ Haszno Score: **79**/100
 
 - [Konštruktér / ka](https://haszno.com/hu/allasok/kulso/554504) – Krásna Hôrka 290, Tvrdošín · **79**
 
+## Hydinárska farma Topoľnica (1)
+
+Haszno Score: **69**/100
+
+- [Pracovníčka/pracovník na farme – zber a balenie vajec (dlhý/krátky týždeň)](https://haszno.com/hu/allasok/kulso/787262) – Topoľnica · **69** · 🆕
+
 ## Hydro Extrusion Slovakia a.s. (1)
 
 Haszno Score: **77**/100
@@ -4288,10 +4317,11 @@ Haszno Score: **78**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **79**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **77**
 
-## INDEX NOSLUŠ s.r.o. (102)
+## INDEX NOSLUŠ s.r.o. (103)
 
 Haszno Score: **79**/100
 
+- [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – Zvolen · **84** · 🆕
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82** · 🆕
 - [Senior Executive Assistant pre CCO s anglickým jazykom (m/ž)](https://haszno.com/hu/allasok/kulso/779611) – Dunajská Streda · **84**
 - [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – Nitra · **84**
@@ -4792,14 +4822,15 @@ Haszno Score: **79**/100
 - [Junior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/581986) – Vajnorská 100/B, Bratislava · **79**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576325) – Nové Mesto, Bratislava · **79**
 
-## iStyle s.r.o. (4)
+## iStyle s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **73**
-- [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **77**
-- [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **79**
-- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **80**
+- [Apple Expert/ Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/787266) – Aupark Žilina, Veľká Okružná, Žilina · **84** · 🆕
+- [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **75**
+- [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **79**
+- [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **81**
+- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **82**
 
 ## iSTYLE Slovakia (1)
 
@@ -6525,10 +6556,11 @@ Haszno Score: **66**/100
 
 - [Beauty &amp; Fragrance Expert](https://haszno.com/hu/allasok/kulso/585472) – Bratislava · **66**
 
-## LABAŠ s.r.o. (21)
+## LABAŠ s.r.o. (22)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Reklamant tovaru ( m/ž )](https://haszno.com/hu/allasok/kulso/787245) – Košice · **86** · 🆕
 - [Obchodný zástupca ( m/ž ) pre Nitriansky kraj](https://haszno.com/hu/allasok/kulso/778098) – Nitriansky kraj · **86**
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – Košice · **86**
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Košice](https://haszno.com/hu/allasok/kulso/756862) – Košice · **86**

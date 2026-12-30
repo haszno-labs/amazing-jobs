@@ -1,11 +1,13 @@
 # Argentina – Argentína
 
-62 open jobs · 44 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+64 open jobs · 46 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Community Sports Partners – Argentina · **70** · 🆕
+- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Improvado – Argentina · **75** · 🆕
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Softtek – Argentina · **77** · 🆕
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Syneos Health India Private Limited – Argentina · **88** · 🆕
@@ -63,6 +65,12 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75**
+
+## Community Sports Partners (1)
+
+Haszno Score: **70**/100
+
+- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Argentina · **70** · 🆕
 
 ## Consultec-TI (1)
 
@@ -135,6 +143,12 @@ Haszno Score: **71**/100
 Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
+
+## Improvado (1)
+
+Haszno Score: **75**/100
+
+- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75** · 🆕
 
 ## Mindrift (5)
 

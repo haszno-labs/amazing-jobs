@@ -1,12 +1,14 @@
 # Bulgaria – Bulgária
 
-1,147 open jobs · 411 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+1,150 open jobs · 414 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – MariaDB – Bulgaria · **78** · 🆕
+- [Работник, кухня](https://haszno.com/hu/allasok/kulso/787234) – МАРЦИГАНИЦА ЕКО ТУР ЕООД – Добростан · **59** · 🆕
+- [Главен вътрешен одитор](https://haszno.com/hu/allasok/kulso/787233) – ОБЩИНА РАЗГРАД – Разград · **59** · 🆕
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/787232) – ЕТ РЕНИ-2000 - АНГЕЛ АНГЕЛОВ – Русе · **59** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -262,7 +264,7 @@ Haszno Score: **49**/100
 
 Haszno Score: **78**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – Bulgaria · **78** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – Bulgaria · **78**
 
 ## MAX STREICHER GmbH &amp; Co. KG auf Aktien (1)
 
@@ -1615,6 +1617,12 @@ Haszno Score: **49**/100
 
 - [ТРАКТОРИСТ / МЕХАНИЗАТОР](https://haszno.com/hu/allasok/kulso/549960) – Церетелево · **49**
 
+## ЕТ РЕНИ-2000 - АНГЕЛ АНГЕЛОВ (1)
+
+Haszno Score: **59**/100
+
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/787232) – Русе · **59** · 🆕
+
 ## ЕТ Стамен Ванчев (1)
 
 Haszno Score: **59**/100
@@ -2092,6 +2100,12 @@ Haszno Score: **56**/100
 
 - [Офис служител](https://haszno.com/hu/allasok/kulso/545528) – Сапарево · **56**
 
+## МАРЦИГАНИЦА ЕКО ТУР ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Работник, кухня](https://haszno.com/hu/allasok/kulso/787234) – Добростан · **59** · 🆕
+
 ## МАССА 88 ЕООД (1)
 
 Haszno Score: **49**/100
@@ -2363,6 +2377,12 @@ Haszno Score: **61**/100
 Haszno Score: **59**/100
 
 - [Главен вътрешен одитор](https://haszno.com/hu/allasok/kulso/543179) – Несебър · **59**
+
+## ОБЩИНА РАЗГРАД (1)
+
+Haszno Score: **59**/100
+
+- [Главен вътрешен одитор](https://haszno.com/hu/allasok/kulso/787233) – Разград · **59** · 🆕
 
 ## Община Шумен (1)
 

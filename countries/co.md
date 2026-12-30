@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-108 open jobs · 53 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+109 open jobs · 54 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – teleperformance.com – Colombia · **75** · 🆕
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Keyrus – Colombia · **73** · 🆕
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – HIGHSCALE – Colombia · **73** · 🆕
 - [Asesor comercial de cierre Bogotá (Virtual)](https://haszno.com/hu/allasok/kulso/783773) – HOTELES DECAMERON COLOMBIA S. A. S. – Colombia · **70** · 🆕
@@ -338,6 +339,12 @@ Haszno Score: **65**/100
 Haszno Score: **55**/100
 
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **55**
+
+## teleperformance.com (1)
+
+Haszno Score: **75**/100
+
+- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75** · 🆕
 
 ## TGP (1)
 

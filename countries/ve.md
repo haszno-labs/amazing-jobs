@@ -1,8 +1,12 @@
 # Venezuela
 
-7 open jobs · 3 companies · Haszno Score 74/100
+8 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Key Account Manager - RAC ( Room Air Conditioner)](https://haszno.com/hu/allasok/kulso/788553) – Midea – Venezuela · **70** · 🆕
 
 ## Adobe (4)
 
@@ -18,6 +22,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Senior Technical Project Manager](https://haszno.com/hu/allasok/kulso/771724) – Venezuela · **73**
+
+## Midea (1)
+
+Haszno Score: **70**/100
+
+- [Key Account Manager - RAC ( Room Air Conditioner)](https://haszno.com/hu/allasok/kulso/788553) – Venezuela · **70** · 🆕
 
 ## Mindrift (2)
 

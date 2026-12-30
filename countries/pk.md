@@ -1,13 +1,8 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+28 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Mashreq – Pakistan · **75** · 🆕
-- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – HR Ways – Pakistan · **75** · 🆕
 
 ## AceCPAs (1)
 
@@ -59,7 +54,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75** · 🆕
+- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75**
 - [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **68**
 
 ## JWC Distribution Inc. (1)
@@ -78,7 +73,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **75** · 🆕
+- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **75**
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **70**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **68**
 

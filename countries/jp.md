@@ -1,13 +1,14 @@
 # Japan – Japán
 
-50 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+51 open jobs · 31 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Comet Plasma Control Technologies – Yokohama, Kanagawa, Japan · **73** · 🆕
 - [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Celebal Technologies – Tokyo, Japan · **76** · 🆕
+- [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – AsiaLocalize – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -41,6 +42,12 @@ Haszno Score: **70**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **70**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **70**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **70**
+
+## AsiaLocalize (1)
+
+Haszno Score: **77**/100
+
+- [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – Japan · **77** · 🆕
 
 ## Binance (1)
 

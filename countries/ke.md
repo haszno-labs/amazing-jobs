@@ -30,6 +30,6 @@ Haszno Score: **70**/100
 
 ## Socomec Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **65**
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **63**

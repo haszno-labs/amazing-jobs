@@ -533,6 +533,12 @@ Haszno Score: **60**/100
 
 - [Geodet, Autorizovaný geodet, Projektant pozemkových úprav](https://haszno.com/hu/allasok/kulso/579277) – Slovakia · **60**
 
+## GEODIS Slovensko s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Obchodný manažér/ka - Sales Representative – Letecká a námorná preprava](https://haszno.com/hu/allasok/kulso/787259) – Slovakia · **76** · 🆕
+
 ## Geraso s.r.o. (1)
 
 Haszno Score: **71**/100

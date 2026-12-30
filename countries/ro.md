@@ -1,6 +1,6 @@
 # Romania – Románia
 
-2,019 open jobs · 552 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+2,021 open jobs · 553 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,11 +8,11 @@
 
 - [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Concentrix Romania – Iași (Iași) · **76** · 🆕
 - [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL – București · **81** · 🆕
+- [C++ Developer](https://haszno.com/hu/allasok/kulso/788489) – Teramind – Romania · **70** · 🆕
+- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Wipro – Romania · **78** · 🆕
 - [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Lux Med – Romania · remote · **74** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/777841) – Alias Intelligence – Romania · **73** · 🆕
-- [Beauty Sales Consultant - Showroom Băneasa](https://haszno.com/hu/allasok/kulso/774131) – eMAG – București · **72** · 🆕
-- [Șofer marfă internațional cat. B – cerințe\: tahograf și CPP](https://haszno.com/hu/allasok/kulso/774132) – TRANS GLOBAL CONECT S.R.L. – București · **67** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1521,7 +1521,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Beauty Sales Consultant - Showroom Băneasa](https://haszno.com/hu/allasok/kulso/774131) – București · **72** · 🆕
+- [Beauty Sales Consultant - Showroom Băneasa](https://haszno.com/hu/allasok/kulso/774131) – București · **72**
 - [Sales Manager ADS Polish Speaker](https://haszno.com/hu/allasok/kulso/618850) – București · **67**
 - [Product Manager SDA](https://haszno.com/hu/allasok/kulso/616073) – București · **74**
 - [Retail Delivery Consultant - Showroom Titan](https://haszno.com/hu/allasok/kulso/612446) – București · **70**
@@ -4327,6 +4327,12 @@ Haszno Score: **70**/100
 
 - [Inginer constructii](https://haszno.com/hu/allasok/kulso/613032) – Iași (Iași) · **70**
 
+## Teramind (1)
+
+Haszno Score: **70**/100
+
+- [C++ Developer](https://haszno.com/hu/allasok/kulso/788489) – Romania · **70** · 🆕
+
 ## Terapia (1)
 
 Haszno Score: **67**/100
@@ -4444,7 +4450,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **67**/100
 
-- [Șofer marfă internațional cat. B – cerințe\: tahograf și CPP](https://haszno.com/hu/allasok/kulso/774132) – București · **67** · 🆕
+- [Șofer marfă internațional cat. B – cerințe\: tahograf și CPP](https://haszno.com/hu/allasok/kulso/774132) – București · **67**
 
 ## Transavia (2)
 
@@ -4650,14 +4656,15 @@ Haszno Score: **81**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **57**/100
+Haszno Score: **60**/100
 
-- [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Romania · **57**
+- [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Romania · **60**
 
-## Wipro (59)
+## Wipro (60)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Romania · **78** · 🆕
 - [Clerical Support Assistant (Part-Time, 10 hrs/week,…](https://haszno.com/hu/allasok/kulso/555949) – Timișoara · **68**
 - [PR2PO Buyer with English/ French](https://haszno.com/hu/allasok/kulso/555948) – București · **73**
 - [PR to PO Buyer with English/Spanish/German, Hybrid](https://haszno.com/hu/allasok/kulso/555947) – București · **75**

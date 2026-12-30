@@ -1,12 +1,8 @@
 # Türkiye – Törökország
 
-23 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+23 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Viatris – Turkey · **80** · 🆕
 
 ## Bentego (1)
 
@@ -52,9 +48,9 @@ Haszno Score: **78**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **72**
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **75**
 
 ## Kake (1)
 
@@ -102,7 +98,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Turkey · **80** · 🆕
+- [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Turkey · **80**
 - [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **80**
 
 ## Welo Global (1)
