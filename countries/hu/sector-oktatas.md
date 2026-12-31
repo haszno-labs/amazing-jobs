@@ -1,13 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-77 open jobs · 55 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+76 open jobs · 54 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Raiffeisenlandesbank Niederösterreich-Wien AG – Und · **77** · 🆕
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/803241) – Budapesti Gepeszeti Szc Magyar Hajozasi Technikum – Budapest · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -72,7 +71,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/803241) – Budapest · **70** · 🆕
+- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/803241) – Budapest · **70**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -241,12 +240,6 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
-
-## Magyar Képzőművészeti Egyetem (1)
-
-Haszno Score: **73**/100
-
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **73**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 

@@ -1,12 +1,8 @@
 # Saudi Arabia – Szaúd-Arábia
 
-11 open jobs · 9 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+11 open jobs · 9 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – dell – Saudi Arabia · **77** · 🆕
 
 ## Cohere (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – Saudi Arabia · **77** · 🆕
+- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – Saudi Arabia · **77**
 
 ## HCLTech (1)
 

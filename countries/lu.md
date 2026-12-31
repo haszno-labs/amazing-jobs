@@ -1,11 +1,12 @@
 # Luxembourg – Luxemburg
 
-176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Cactus – Luxemburg · **76** · 🆕
 - [AML Compliance Analyst with Portuguese Language, KYC](https://haszno.com/hu/allasok/kulso/805752) – Amazon – Luxemburg · **78** · 🆕
 - [Data Engineer I, SCOT FO Science &amp; Tech, Network Design](https://haszno.com/hu/allasok/kulso/805753) – Amazon – Luxemburg · **78** · 🆕
@@ -124,11 +125,11 @@ Haszno Score: **61**/100
 
 Haszno Score: **74**/100
 
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Luxemburg · **78** · 🆕
 - [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Luxemburg · **78** · 🆕
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76**
 - [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **75**
 - [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **75**
 - [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/622034) – Luxemburg · **73**

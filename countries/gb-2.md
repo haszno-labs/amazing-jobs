@@ -1,22 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,738 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+4,674 open jobs · 1,085 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Reddit (1)
-
-Haszno Score: **82**/100
-
-- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **82**
-
-## RedTech Recruitment (1)
-
-Haszno Score: **66**/100
-
-- [AI R&amp;D Software Engineer - Graduate Considered](https://haszno.com/hu/allasok/kulso/697453) – Cambridge, England, UK · **66**
 
 ## Reed (286)
 
@@ -1228,12 +1216,6 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Refuse Loader](https://haszno.com/hu/allasok/kulso/619044) – Guildford · **69**
-
-## Surrey County Council (1)
-
-Haszno Score: **68**/100
-
-- [Programme Support Officer](https://haszno.com/hu/allasok/kulso/544672) – Woking · **68**
 
 ## Suvoda (1)
 
@@ -2699,7 +2681,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Anatomic Pathologist](https://haszno.com/hu/allasok/kulso/798347) – United Kingdom · **75** · 🆕
+- [Anatomic Pathologist](https://haszno.com/hu/allasok/kulso/798347) – United Kingdom · **75**
 
 ## Zone &amp;\#038; Co (1)
 

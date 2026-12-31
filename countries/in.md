@@ -1,10 +1,10 @@
 # India
 
-343 open jobs · 234 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+345 open jobs · 235 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [AI Engineer - AI, Data &amp; Platforms - Assistant Vice President/Vice President](https://haszno.com/hu/allasok/kulso/815588) – KKR – Gurugram, Haryana, India · **71** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/815585) – BNP Paribas – Bengaluru, Karnataka, India · **75** · 🆕
@@ -28,11 +28,6 @@
 - [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – Embrace Software Inc – India · **78** · 🆕
 - [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – Fortive – India · **77** · 🆕
 - [Senior Salesforce Administrator](https://haszno.com/hu/allasok/kulso/802608) – Precision Medicine Group – India · **80** · 🆕
-- [FBS AI Engineer, Assoc](https://haszno.com/hu/allasok/kulso/796945) – Capgemini – Hyderabad, Telangana, India · remote · **80** · 🆕
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/796942) – Meril – Vapi, Gujarat, India · **73** · 🆕
-- [Prior Authorization Specialist Remote (IN)](https://haszno.com/hu/allasok/kulso/798332) – Snapscale – India · **75** · 🆕
-- [Senior Technology Business Manager](https://haszno.com/hu/allasok/kulso/798351) – Teladoc Health – India · **75** · 🆕
-- [Senior Corporate Lawyer\_Contractor](https://haszno.com/hu/allasok/kulso/798371) – Zazz – India · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -119,9 +114,9 @@ Haszno Score: **70**/100
 
 ## Archer (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **71**
+- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **66**
 
 ## Arista Networks (2)
 
@@ -225,7 +220,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [FBS AI Engineer, Assoc](https://haszno.com/hu/allasok/kulso/796945) – Hyderabad, Telangana, India · remote · **80** · 🆕
+- [FBS AI Engineer, Assoc](https://haszno.com/hu/allasok/kulso/796945) – Hyderabad, Telangana, India · remote · **80**
 
 ## Capgemini Technology Services (1)
 
@@ -250,6 +245,12 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/623054) – India · remote · **68**
+
+## Chitkara University (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/816151) – Rajpura, Punjab, India · **71**
 
 ## Chubb (1)
 
@@ -857,7 +858,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/796942) – Vapi, Gujarat, India · **73** · 🆕
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/796942) – Vapi, Gujarat, India · **73**
 
 ## MetLife (1)
 
@@ -1259,7 +1260,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Prior Authorization Specialist Remote (IN)](https://haszno.com/hu/allasok/kulso/798332) – India · **75** · 🆕
+- [Prior Authorization Specialist Remote (IN)](https://haszno.com/hu/allasok/kulso/798332) – India · **75**
 
 ## Solvative (1)
 
@@ -1304,10 +1305,10 @@ Haszno Score: **71**/100
 
 ## SS&amp;C Technologies (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Lead Software Engineer – Generative AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/680689) – Hyderabad, Telangana, India · **73**
-- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **67**
+- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **62**
 
 ## Study.com (2)
 
@@ -1367,7 +1368,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Technology Business Manager](https://haszno.com/hu/allasok/kulso/798351) – India · **75** · 🆕
+- [Senior Technology Business Manager](https://haszno.com/hu/allasok/kulso/798351) – India · **75**
 
 ## Teradyne (1)
 
@@ -1419,10 +1420,11 @@ Haszno Score: **80**/100
 - [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/790520) – Chennai, Tamil Nadu, India · **80**
 
-## UST (2)
+## UST (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Senior AI Engineer I](https://haszno.com/hu/allasok/kulso/816147) – Trivandrum, Kerala, India · **74**
 - [ML Engineer](https://haszno.com/hu/allasok/kulso/805610) – Noida, Uttar Pradesh, India · **74**
 - [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://haszno.com/hu/allasok/kulso/673599) – Kochi, Kerala, India · **65**
 
@@ -1539,7 +1541,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Senior Corporate Lawyer\_Contractor](https://haszno.com/hu/allasok/kulso/798371) – India · **75** · 🆕
+- [Senior Corporate Lawyer\_Contractor](https://haszno.com/hu/allasok/kulso/798371) – India · **75**
 
 ## ZUUZ (1)
 

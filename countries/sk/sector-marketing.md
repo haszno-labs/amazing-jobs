@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-889 open jobs · 518 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+886 open jobs · 517 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1302,12 +1302,6 @@ Haszno Score: **70**/100
 
 - [Inšpektor práce/inšpektorka práce - oddelenie BOZP](https://haszno.com/hu/allasok/kulso/576721) – INŠPEKTORÁT PRÁCE BANSKÁ BYSTRICA, Partizánska cesta, Banská Bystrica · **70**
 
-## Inter Cars Slovenská republika s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Dolný Hričov · **74**
-
 ## International Mobility Slovakia s. r. o. (2)
 
 Haszno Score: **68**/100
@@ -1745,9 +1739,9 @@ Haszno Score: **78**/100
 - [Operátor výroby/ Kontrolór kvality (m/ž) - Práca na víkendy alebo 3 zmeny](https://haszno.com/hu/allasok/kulso/549140) – Trnava · **81**
 - [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
 
-## Manuvia, a. s. (13)
+## Manuvia, a. s. (12)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Právnik / Legal Counsel – rezidenčné nehnuteľnosti m/ž](https://haszno.com/hu/allasok/kulso/812135) – Bratislavský kraj · **78** · 🆕
 - [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/806079) – Bratislava · **78** · 🆕
@@ -1759,7 +1753,6 @@ Haszno Score: **72**/100
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **71**
 - [Práca pri Prešove - Župčany- operátor/ka výroby elektrických zariadení (349\*5.002) stredná škola podmienkou!!!vlastná doprava !!!](https://haszno.com/hu/allasok/kulso/574680) – Prešov · **61**
 - [Prémiový bankový poradca (m/ž) – až 12 platov navyše na odmenách!](https://haszno.com/hu/allasok/kulso/545783) – Žilina · **73**
-- [Produkčný a marketingový koordinátor pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545597) – Bratislava · **62**
 - [Nákupca pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545404) – Bratislava · **69**
 - [Prípravár projektov (m/ž)](https://haszno.com/hu/allasok/kulso/545392) – Prešov · **73**
 
@@ -1858,12 +1851,11 @@ Haszno Score: **59**/100
 
 - [Pediater–Skvelá príležitosť pre atestovaných aj lekárov v príprave](https://haszno.com/hu/allasok/kulso/594620) – Bratislava · **59**
 
-## Medirex Group (2)
+## Medirex Group (1)
 
 Haszno Score: **69**/100
 
 - [Právnik/právnička](https://haszno.com/hu/allasok/kulso/588224) – Galvaniho 17c, Bratislava · **69**
-- [Zdravotnícky/ka pracovník/čka - dokumentarista/dokumentaristka, Centrálny príjem, Nitra](https://haszno.com/hu/allasok/kulso/574747) – Novozámocká 67, Horné Krškany, Nitra · **68**
 
 ## Medusa (4)
 

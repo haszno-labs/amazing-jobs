@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-573 open jobs · 433 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+571 open jobs · 432 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -282,13 +282,12 @@ Haszno Score: **71**/100
 
 - [Hľadáme milovníka obuvi na pozíciu asistenta predaja SECRETSHOES](https://haszno.com/hu/allasok/kulso/547127) – Nivy centrum, Mlynské nivy, Bratislava · **71**
 
-## CALZEDONIA SLOVAK s.r.o. (3)
+## CALZEDONIA SLOVAK s.r.o. (2)
 
 Haszno Score: **75**/100
 
 - [INTIMISSIMI \| Asistent/ka predaja - Mlyny Nitra \| Plný úväzok alebo Skrátený úväzok 30/20 hodín týždenne!](https://haszno.com/hu/allasok/kulso/588313) – Mlyny, Štefánikova trieda, Nitra · **72**
 - [TEZENIS \| Asistent/ka predaja -Avion \| Plný úväzok](https://haszno.com/hu/allasok/kulso/588120) – AVION Shopping Park, Ivanská cesta, Bratislava · **77**
-- [TEZENIS \| Asistent/ka predaja - Nivy Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/575431) – Nivy, Ružinov · **76**
 
 ## Cambridge International School (1)
 
@@ -452,12 +451,6 @@ Haszno Score: **64**/100
 Haszno Score: **84**/100
 
 - [Referent/-ka váhy, TransPlus](https://haszno.com/hu/allasok/kulso/547894) – Rohožník · **84**
-
-## DataCentrum elektronizácie územnej samosprávy Slovenska (1)
-
-Haszno Score: **64**/100
-
-- [Junior systémový administrátor/systémová administrátorka](https://haszno.com/hu/allasok/kulso/546919) – Námestie Mateja Korvína, Bratislava · **64**
 
 ## DATALOGIC SLOVAKIA, s.r.o. (1)
 

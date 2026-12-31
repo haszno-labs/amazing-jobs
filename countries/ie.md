@@ -1,15 +1,14 @@
 # Ireland – Írország
 
-50 open jobs · 39 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+50 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
 - [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Freebird Club – Ireland · **70** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Smartling – Ireland · remote · **78** · 🆕
-- [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Mindrift – Ireland · **77** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -149,7 +148,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Ireland · **77** · 🆕
+- [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Ireland · **77**
 
 ## OpenText (3)
 

@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,593 open jobs · 996 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+2,580 open jobs · 994 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -793,14 +793,13 @@ Haszno Score: **69**/100
 
 - [Advokát/Advokátka - Advokátsky koncipient/Advokátska koncipientka s praxou](https://haszno.com/hu/allasok/kulso/608872) – Bratislava · **69**
 
-## BDO, spol. s r. o. (4)
+## BDO, spol. s r. o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Advokát - Finančné právo &amp; Banking](https://haszno.com/hu/allasok/kulso/594471) – Bratislava · **58**
 - [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **58**
 - [Corporate Income Tax Consultant](https://haszno.com/hu/allasok/kulso/584243) – Bratislava · **65**
-- [Advokátsky koncipient (vhodné pre absolventov aj koncipientov s praxou)](https://haszno.com/hu/allasok/kulso/575152) – Bratislava · **62**
 
 ## BE-SOFT a.s. (1)
 
@@ -1660,12 +1659,6 @@ Haszno Score: **81**/100
 - [Technický špecialista/špecialistka pre stavebné materiály](https://haszno.com/hu/allasok/kulso/554779) – Bratislava · **79**
 - [Senior účtovník/-čka, Premac](https://haszno.com/hu/allasok/kulso/547115) – Bratislava · **82**
 
-## DataCentrum elektronizácie územnej samosprávy Slovenska (1)
-
-Haszno Score: **64**/100
-
-- [Junior systémový administrátor/systémová administrátorka](https://haszno.com/hu/allasok/kulso/546919) – Námestie Mateja Korvína, Bratislava · **64**
-
 ## Dataswans s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -2418,12 +2411,6 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Grafik/čka - dtp pracovník príprava dát do tlače operátor hárkovej tlače.](https://haszno.com/hu/allasok/kulso/556593) – Vajnorská 89, Bratislava · **74**
-
-## FINAL - CD Bratislava, spol. s r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Vodič/ka / interné zásobovanie medzi prevádzkami skupiny FINAL-CD (ponuka pre dôchodcov)](https://haszno.com/hu/allasok/kulso/547323) – Bratislava · **64**
 
 ## Finančné riaditeľstvo SR (7)
 
@@ -3348,12 +3335,12 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Bratislava · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594506) – Bratislava · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **74**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590461) – Bratislava · **77**
 - [UX/UI Designer &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/590443) – Bratislava · **79**
@@ -3834,15 +3821,13 @@ Haszno Score: **66**/100
 - [Transakčný právnik/ transakčná právnička](https://haszno.com/hu/allasok/kulso/594689) – Legionárska 10, Bratislava · **60**
 - [Majster - stavebný technik](https://haszno.com/hu/allasok/kulso/579290) – Bratislava · **71**
 
-## Lugera &amp; Maklér spol.s r.o. (20)
+## Lugera &amp; Maklér spol.s r.o. (18)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Junior projektant/-ka -mosty/cesty](https://haszno.com/hu/allasok/kulso/544418) – Bratislava · **71**
 - [Produktový/á manažér/ka](https://haszno.com/hu/allasok/kulso/544404) – Bratislava · **66**
 - [Senior interný právnik/právnička](https://haszno.com/hu/allasok/kulso/544398) – Bratislava · **66**
-- [Manažér/ka kľúčových zákazníkov](https://haszno.com/hu/allasok/kulso/544190) – Bratislava · **62**
-- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/544188) – Bratislava · **62**
 - [Junior Projektant / Projektantka – nosné konštrukcie a statika](https://haszno.com/hu/allasok/kulso/544184) – Bratislava · **62**
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **66**
 - [Stavbyvedúci / Stavbyvedúca](https://haszno.com/hu/allasok/kulso/543930) – Bratislava · **69**
@@ -3934,7 +3919,7 @@ Haszno Score: **81**/100
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/557048) – Bratislava · **81**
 - [Špecialista fakturácie / Billing Specialist](https://haszno.com/hu/allasok/kulso/554914) – Bratislava · **83**
 
-## Manuvia, a. s. (21)
+## Manuvia, a. s. (20)
 
 Haszno Score: **75**/100
 
@@ -3949,7 +3934,6 @@ Haszno Score: **75**/100
 - [Produktový špecialista – platobné karty (m/ž)](https://haszno.com/hu/allasok/kulso/640574) – Bratislava · **78**
 - [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Bratislava, Košický kraj · **74**
 - [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **71**
-- [Produkčný a marketingový koordinátor pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545597) – Bratislava · **62**
 - [Nákupca pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545404) – Bratislava · **69**
 - [Junior špecialista pre poisťovacie operácie m/ž s AJ](https://haszno.com/hu/allasok/kulso/545221) – Bratislava · **73**
 - [Senior AML Compliance špecialista (m/ž) pre TOP banku na trhu](https://haszno.com/hu/allasok/kulso/545211) – Bratislava · **73**
@@ -4690,7 +4674,7 @@ Haszno Score: **82**/100
 
 - [Disponent/ka leteckej prepravy](https://haszno.com/hu/allasok/kulso/608911) – Kopčianska 92, Petržalka, Bratislava · **82**
 
-## O2 Slovakia, s.r.o. (8)
+## O2 Slovakia, s.r.o. (7)
 
 Haszno Score: **68**/100
 
@@ -4700,7 +4684,6 @@ Haszno Score: **68**/100
 - [Senior SOC Engineer – L2/L3](https://haszno.com/hu/allasok/kulso/587897) – Bratislava · **69**
 - [Group Procurement &amp; Finance Data Architecture and Automation Manager](https://haszno.com/hu/allasok/kulso/582259) – Bratislava · **69**
 - [RAN Reporting Specialist](https://haszno.com/hu/allasok/kulso/576642) – Bratislava · **69**
-- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574667) – Bratislava · **64**
 - [Konzultant/ka predaja O2 Bratislava (OC Central)](https://haszno.com/hu/allasok/kulso/567247) – Bratislava · **69**
 
 ## OBI Slovakia s.r.o. (2)
@@ -5461,20 +5444,14 @@ Haszno Score: **72**/100
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
 
-## PwC Slovakia (10)
+## PwC Slovakia (4)
 
-Haszno Score: **74**/100
+Haszno Score: **80**/100
 
 - [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **70**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **68**
-- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **68**
-- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **72**
-- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **70**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **72**
 
 ## Qualysoft Digital - Erika Brestenská - Fervora (1)
 
@@ -7512,3 +7489,46 @@ Haszno Score: **61**/100
 Haszno Score: **74**/100
 
 - [Šofér/ka limuzíny / Preprava osôb / Výlety v rámci EU](https://haszno.com/hu/allasok/kulso/579056) – Bratislava · **74**
+
+## Západoslovenská energetika, a.s. (15)
+
+Haszno Score: **78**/100
+
+- [Špecialista akvizícií (m/ž) - segment SME Bratislava](https://haszno.com/hu/allasok/kulso/608720) – Bratislava · **82**
+- [Public Affairs Expert (m/ž) – zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/591653) – Bratislava · **70**
+- [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **79**
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/588192) – Bratislava · **75**
+- [Poradca pre predaj a obsluhu zákazníkov (m/ž) – Bratislava](https://haszno.com/hu/allasok/kulso/585469) – Bratislava · **81**
+- [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/579269) – Bratislava · **70**
+- [Vedúci tímu Account Managerov a Key Account Managerov (m/ž) - Bratislava (celé Slovensko)](https://haszno.com/hu/allasok/kulso/578300) – Bratislava · **82**
+- [Technický dozor investora junior (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/575366) – Bratislava · **81**
+- [Technický dozor investora senior (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/575365) – Bratislava · **81**
+- [Špecialista prevádzky VN, NN (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/575260) – Bratislava · **79**
+- [Vedúci tímu prevádzky a výstavby (m/ž) – Bratislava](https://haszno.com/hu/allasok/kulso/575187) – Bratislava · **79**
+- [Vedúci tímu AI (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/574742) – Bratislava · **79**
+- [AI Platform Engineer (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/574740) – Bratislava · **79**
+- [AI Enablement špecialista (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/574738) – Bratislava · **79**
+- [Špecialista distribučnej technickej registratúry (m/ž)](https://haszno.com/hu/allasok/kulso/555326) – Bratislava · **79**
+
+## Závodná jedáleň Olšovská (1)
+
+Haszno Score: **64**/100
+
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/576849) – Metodova, Bratislava · **64**
+
+## Zbor väzenskej a justičnej stráže (2)
+
+Haszno Score: **60**/100
+
+- [IT Integračný analytik/ Integračná analytička](https://haszno.com/hu/allasok/kulso/594602) – Bratislava · **58**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/564299) – Bratislava · **61**
+
+## Zebra Technologies Slovakia s.r.o. (5)
+
+Haszno Score: **71**/100
+
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **74** · 🆕
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74** · 🆕
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **72**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **72**
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **64**

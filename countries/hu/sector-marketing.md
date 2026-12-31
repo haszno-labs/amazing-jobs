@@ -137,7 +137,7 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
-- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82**
+- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **77**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **73**
 - [UX Designer](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
@@ -358,9 +358,9 @@ Haszno Score: **75**/100
 
 ## Kraken (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **65**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **60**
 
 ## Larkin Lane Films Budapest Kft. (1)
 

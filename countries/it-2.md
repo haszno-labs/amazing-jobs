@@ -1,25 +1,10 @@
 # Italy – Olaszország
 
-4,469 open jobs · 1,140 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,463 open jobs · 1,138 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Ferrara (2)
-
-Haszno Score: **67**/100
-
-- [ADDETTO/A ALLA SEGNALETICA STRADALE a FERRARA](https://haszno.com/hu/allasok/kulso/556391) – Ferrara (FE) · **72**
-- [RESPONSABILE SALA-RISTORANTE](https://haszno.com/hu/allasok/kulso/547621) – Bologna (BO) · **62**
-
-## Orienta Filiale di Firenze - Divisione Altro Lavoro (3)
-
-Haszno Score: **65**/100
-
-- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/617811) – San Giovanni in Persiceto (BO) · **58**
-- [ADDETTO/A HSE (Health, Safety &amp; Environment) JUNIOR](https://haszno.com/hu/allasok/kulso/554683) – Campi Bisenzio (FI) · **74**
-- [IMPIEGATO/A CONTABILE JUNIOR](https://haszno.com/hu/allasok/kulso/554674) – Calenzano (FI) · **62**
 
 ## Orienta Filiale di Foligno (1)
 
@@ -184,9 +169,9 @@ Haszno Score: **62**/100
 - [IMPIEGATO/A DI MAGAZZINO PART-TIME](https://haszno.com/hu/allasok/kulso/560529) – Fontevivo (PR) · **60**
 - [ADDETTI/E ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/547240) – Parma (PR) · **62**
 
-## Orienta Filiale di Pescara (12)
+## Orienta Filiale di Pescara (11)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
 - [OPERATORI/TRICI MULTISERVIZI – PULIZIE INDUSTRIALI E SANIFICAZIONE](https://haszno.com/hu/allasok/kulso/616102) – Fara San Martino (CH) · **64**
 - [ADDETTO/A PULZIE PERIODICHE](https://haszno.com/hu/allasok/kulso/613928) – Novara (NO) · **64**
@@ -196,7 +181,6 @@ Haszno Score: **66**/100
 - [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/565508) – Verona (VR) · **64**
 - [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/563151) – Negrar (VR) · **64**
 - [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/554044) – Vigevano (PV) · **60**
-- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/549988) – Pescara Provincia · **55**
 - [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **64**
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **74**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **74**

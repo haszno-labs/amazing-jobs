@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-89 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+90 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -267,10 +267,11 @@ Haszno Score: **68**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **68**
 
-## Remote People (1)
+## Remote People (2)
 
 Haszno Score: **75**/100
 
+- [Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/816149) – Singapore · **75**
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Singapore · **75** · 🆕
 
 ## SAP (4)

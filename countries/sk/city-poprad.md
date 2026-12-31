@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-105 open jobs · 75 companies · Haszno Score 73/100
+104 open jobs · 74 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,12 +48,6 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Pokladník / pokladníčka v kasíne Poprad - živá hra](https://haszno.com/hu/allasok/kulso/575417) – Poprad · **71**
-
-## Čerpacie stanice OMV Slovensko (1)
-
-Haszno Score: **56**/100
-
-- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **56**
 
 ## ČSOB Finančná skupina (2)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-393 open jobs · 235 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+392 open jobs · 235 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
 - [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
@@ -29,7 +29,6 @@
 - [Financial Accountant – AI-First Finance Team](https://haszno.com/hu/allasok/kulso/802672) – High 5 Games – Canada · **77** · 🆕
 - [Director, Customer Success](https://haszno.com/hu/allasok/kulso/804295) – HighlightTA – Canada · remote · **74** · 🆕
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/804302) – HighlightTA – Canada · remote · **76** · 🆕
-- [Senior Data Analyst (SQL, Power BI, Looker)](https://haszno.com/hu/allasok/kulso/798318) – NearSource Technologies – Canada · **70** · 🆕
 
 ## 3Y Health (3)
 
@@ -389,13 +388,12 @@ Haszno Score: **75**/100
 - [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **73**
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **73**
 
-## Deloitte (3)
+## Deloitte (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **80**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/662690) – Calgary, Alberta, Canada · **73**
-- [Senior Applied AI Engineer, Innovation Studio](https://haszno.com/hu/allasok/kulso/582134) – Toronto, Ontario, Canada · **70**
 
 ## Disability Management Institute (2)
 
@@ -1003,7 +1001,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Data Analyst (SQL, Power BI, Looker)](https://haszno.com/hu/allasok/kulso/798318) – Canada · **70** · 🆕
+- [Senior Data Analyst (SQL, Power BI, Looker)](https://haszno.com/hu/allasok/kulso/798318) – Canada · **70**
 
 ## Nelson Education LTD (2)
 

@@ -1,11 +1,12 @@
 # Germany – Németország
 
-2,384 open jobs · 885 companies · Haszno Score 75/100 · 🆕 138 new in 24 h
+2,381 open jobs · 884 companies · Haszno Score 75/100 · 🆕 133 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (138)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (133)
 
+- [Sicherheitsingenieur / Fachkraft für Arbeitssicherheit…](https://haszno.com/hu/allasok/kulso/815597) – Allianz – Germania · **76** · 🆕
 - [Senior Electronics Engineer - Robotics Systems &amp; Hardware Development (m/f/d)](https://haszno.com/hu/allasok/kulso/812703) – Agilerobotsse – Munich, Bavaria · **80** · 🆕
 - [Senior Firmware Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/812702) – Agilerobotsse – Munich, Bavaria · **80** · 🆕
 - [Senior Full Stack Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/812701) – Agilerobotsse – Munich, Bavaria · **80** · 🆕
@@ -45,8 +46,7 @@
 - [(Senior) Performance Marketing - Media Buying/ Paid Social Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/812728) – Rosental Organics GmbH – Berlin, Berlin, Deutschland · **82** · 🆕
 - [Senior IT Systemadministrator (m/w/d) M365 &amp; Azure](https://haszno.com/hu/allasok/kulso/812737) – ANGEHEUERT GmbH Personalberatung – Berlin · **86** · 🆕
 - [Senior Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/812736) – ANGEHEUERT GmbH Personalberatung – Berlin · **82** · 🆕
-- [Vertriebsprofi - Kreditberatung im Homeoffice (w/m/d)](https://haszno.com/hu/allasok/kulso/813042) – Smava GmbH – Germany · **75** · 🆕
-- … 98 more, marked 🆕 in the company list (all parts)
+- … 93 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -85,7 +85,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Head of GTM Systems &amp; AI (m/f/d)](https://haszno.com/hu/allasok/kulso/798099) – Berlin, Remote · **73** · 🆕
+- [Head of GTM Systems &amp; AI (m/f/d)](https://haszno.com/hu/allasok/kulso/798099) – Berlin, Remote · **73**
 
 ## A-LEVEL (1)
 
@@ -299,10 +299,11 @@ Haszno Score: **69**/100
 
 - [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/622161) – Berlin · **69**
 
-## Allianz (116)
+## Allianz (114)
 
 Haszno Score: **73**/100
 
+- [Sicherheitsingenieur / Fachkraft für Arbeitssicherheit…](https://haszno.com/hu/allasok/kulso/815597) – Germania · **76** · 🆕
 - [Werkstudent im Bereich Haftpflichtversicherung (m/w/d)](https://haszno.com/hu/allasok/kulso/796387) – Germania · **76**
 - [Werkstudent Kundenservice &amp; Altersvorsorge (m/w/d)](https://haszno.com/hu/allasok/kulso/783392) – Germania · **76**
 - [Working student - Allianz Consulting - Project Management…](https://haszno.com/hu/allasok/kulso/772329) – Germania · **78**
@@ -404,9 +405,6 @@ Haszno Score: **73**/100
 - [Recruiting Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/548489) – Germania · **71**
 - [CRM Specialist](https://haszno.com/hu/allasok/kulso/548488) – Germania · **73**
 - [Underwriting Integrity Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/548487) – Germania · **71**
-- [Intern (m/f/d) Private Equity Fund Investments](https://haszno.com/hu/allasok/kulso/546080) – Germania · **71**
-- [Investment Support &amp; Reporting Specialist (m/f/d) Indirect…](https://haszno.com/hu/allasok/kulso/546074) – Germania · **71**
-- [Investment Support &amp; Reporting Specialist (m/f/d)…](https://haszno.com/hu/allasok/kulso/545890) – Germania · **71**
 - [Executive Assistant Program (m/w/d)](https://haszno.com/hu/allasok/kulso/545887) – Germania · **69**
 - [Intern (m/f/d) in Macroeconomics and Capital Markets…](https://haszno.com/hu/allasok/kulso/544728) – Germania · **78**
 - [Werkstudent im Bereich Global Broker (m/w/d)](https://haszno.com/hu/allasok/kulso/544727) – Germania · **74**
@@ -2284,7 +2282,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/798098) – Munich · **81** · 🆕
+- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/798098) – Munich · **81**
 - [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/689049) – Germany · **80**
 - [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/671073) – Germany · **75**
 - [Business Development Intern to the Senior Growth Leadership (m/w/d)](https://haszno.com/hu/allasok/kulso/630999) – Munich · **78**
@@ -2458,7 +2456,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Account Manager im Online Marketing in Vollzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/798333) – Germany · **78** · 🆕
+- [Account Manager im Online Marketing in Vollzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/798333) – Germany · **78**
 
 ## freiheit.com technologies (2)
 
@@ -2592,7 +2590,7 @@ Haszno Score: **78**/100
 - [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/706238) – Germany · remote · **83**
 - [New Business Account Executive - DACH](https://haszno.com/hu/allasok/kulso/684193) – Remote, Remote · **71**
 - [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/684192) – Remote, Remote · **73**
-- [New Business Account Executive - DACH](https://haszno.com/hu/allasok/kulso/665650) – Germany · remote · **81**
+- [New Business Account Executive - DACH](https://haszno.com/hu/allasok/kulso/665650) – Germany · remote · **79**
 - [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/662076) – Germany · **73**
 
 ## Glimmer (1)
@@ -4181,7 +4179,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/798302) – Germany · **77** · 🆕
+- [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/798302) – Germany · **77**
 - [Neuroscience Tutor – Help Students Understand the Brain](https://haszno.com/hu/allasok/kulso/747678) – Germany · **77**
 - [Film and Audiovisual Studies Teacher – Remote Work](https://haszno.com/hu/allasok/kulso/647968) – Germany · **70**
 
@@ -5484,12 +5482,6 @@ Haszno Score: **77**/100
 
 - [Junior Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/782715) – Munich · **77**
 
-## SIMON Fleisch GmbH (1)
-
-Haszno Score: **65**/100
-
-- [Hľadáme pracovníkov na mäsových produktov v Nemecku](https://haszno.com/hu/allasok/kulso/549578) – Kenn, Nemecko · **65**
-
 ## Simplyright GmbH (10)
 
 Haszno Score: **82**/100
@@ -5770,8 +5762,8 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Projektassistenz Beschaffung International - Asia Sourcing…](https://haszno.com/hu/allasok/kulso/796390) – Germania · **76**
-- [Sous Chef Event Catering (m/w/d)](https://haszno.com/hu/allasok/kulso/796389) – Germania · **76** · 🆕
-- [Spezialist kaufmännisches Facility Management - Vertrags- &amp;…](https://haszno.com/hu/allasok/kulso/796388) – Germania · **76** · 🆕
+- [Sous Chef Event Catering (m/w/d)](https://haszno.com/hu/allasok/kulso/796389) – Germania · **76**
+- [Spezialist kaufmännisches Facility Management - Vertrags- &amp;…](https://haszno.com/hu/allasok/kulso/796388) – Germania · **76**
 - [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/783394) – Germania · **76**
 - [Mitarbeiter Küche/Service Restaurant Experimenta (m/w/d)](https://haszno.com/hu/allasok/kulso/783393) – Germania · **76**
 - [Junior Data Analyst Mobility - Fuhrpark (w/m/d)](https://haszno.com/hu/allasok/kulso/763329) – Germania · **76**

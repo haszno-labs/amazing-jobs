@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,699 open jobs · 7,632 companies · Haszno Score 72/100 · 🆕 483 new in 24 h
+10,700 open jobs · 7,633 companies · Haszno Score 72/100 · 🆕 456 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
-
-## Derringer Trucking and Harvesting, LLC (1)
-
-Haszno Score: **79**/100
-
-- [Farmworkers and Laborers](https://haszno.com/hu/allasok/kulso/774036) – Branford, FL · **79**
 
 ## DeRuyter Management, LLC (1)
 
@@ -77,7 +71,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [R&amp;D Technologist](https://haszno.com/hu/allasok/kulso/798362) – United States · **75** · 🆕
+- [R&amp;D Technologist](https://haszno.com/hu/allasok/kulso/798362) – United States · **75**
 
 ## Detillion Landscaping Company Inc (1)
 
@@ -381,7 +375,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - Electronic Security Solutions](https://haszno.com/hu/allasok/kulso/798357) – United States · **70** · 🆕
+- [Account Executive - Electronic Security Solutions](https://haszno.com/hu/allasok/kulso/798357) – United States · **70**
 
 ## Diversified Radiology (1)
 
@@ -1266,7 +1260,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Software Engineer, GTM AI Systems](https://haszno.com/hu/allasok/kulso/798340) – United States · **70** · 🆕
+- [Software Engineer, GTM AI Systems](https://haszno.com/hu/allasok/kulso/798340) – United States · **70**
 
 ## E&amp;S Farms Inc. (1)
 
@@ -2074,7 +2068,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Sr Director, Corporate Development](https://haszno.com/hu/allasok/kulso/798309) – United States · **73** · 🆕
+- [Sr Director, Corporate Development](https://haszno.com/hu/allasok/kulso/798309) – United States · **73**
 - [Principal Security Architect](https://haszno.com/hu/allasok/kulso/782956) – United States · **73**
 
 ## Engineered Intelligence Inc. (1)
@@ -6719,7 +6713,7 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Agile Coach (Release Train Engineer)](https://haszno.com/hu/allasok/kulso/808343) – United States · **77** · 🆕
-- [Full Stack Developer](https://haszno.com/hu/allasok/kulso/798359) – United States · **77** · 🆕
+- [Full Stack Developer](https://haszno.com/hu/allasok/kulso/798359) – United States · **77**
 - [Business/Technical Analyst, HHS Technology](https://haszno.com/hu/allasok/kulso/793692) – United States · **77**
 - [AI/ML Software Engineer (FWA - Anomaly)](https://haszno.com/hu/allasok/kulso/788398) – United States · **77**
 - [HIM Coder II](https://haszno.com/hu/allasok/kulso/784203) – United States · **77**
@@ -9567,7 +9561,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Remote Hospice Triage RN PT Every Saturday 8\:30a-5p CST](https://haszno.com/hu/allasok/kulso/798367) – United States · **70** · 🆕
+- [Remote Hospice Triage RN PT Every Saturday 8\:30a-5p CST](https://haszno.com/hu/allasok/kulso/798367) – United States · **70**
 
 ## Intellum (1)
 
@@ -10828,7 +10822,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Security Consultant](https://haszno.com/hu/allasok/kulso/798361) – United States · **70** · 🆕
+- [Security Consultant](https://haszno.com/hu/allasok/kulso/798361) – United States · **70**
 
 ## Jensen Ranch Co (1)
 
@@ -12748,3 +12742,15 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704800) – Bergenfield, NJ · **68**
+
+## King &amp; King Farms, Inc. (1)
+
+Haszno Score: **77**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699452) – Ash, NC · **77**
+
+## King and Rector Farms Partnership (1)
+
+Haszno Score: **64**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705105) – New Berlin, IL · **64**

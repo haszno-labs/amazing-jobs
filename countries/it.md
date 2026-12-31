@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,469 open jobs · 1,140 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,463 open jobs · 1,138 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -334,7 +334,7 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (508)
+## Adecco Talent Attraction (505)
 
 Haszno Score: **73**/100
 
@@ -766,7 +766,6 @@ Haszno Score: **73**/100
 - [Addetto/a servizio mensa](https://haszno.com/hu/allasok/kulso/549038) – provincia di Brescia · **72**
 - [Magazziniere Mulettista - Villa Carcina](https://haszno.com/hu/allasok/kulso/549037) – provincia di Brescia · **74**
 - [Addetto/a alle pulizie](https://haszno.com/hu/allasok/kulso/549036) – provincia di Siena · **72**
-- [Addetto/a al confezionamento](https://haszno.com/hu/allasok/kulso/549035) – provincia di Piacenza · **71**
 - [Chef de rang\_Bologna](https://haszno.com/hu/allasok/kulso/549034) – provincia di Bologna · **74**
 - [In Store Specialist Perugia](https://haszno.com/hu/allasok/kulso/549031) – provincia di Ancona · **76**
 - [Manutentore](https://haszno.com/hu/allasok/kulso/548883) – provincia di Treviso · **76**
@@ -779,7 +778,6 @@ Haszno Score: **73**/100
 - [addetto allo stampaggio LH](https://haszno.com/hu/allasok/kulso/548474) – provincia di Bergamo · **74**
 - [Meccanico/a Junior – Revisioni Auto e Cambio Gomme](https://haszno.com/hu/allasok/kulso/548472) – provincia di Torino · **74**
 - [OSS - Clinica Polispecialistica - Gardone Riviera (BS)](https://haszno.com/hu/allasok/kulso/548471) – provincia di Brescia · **76**
-- [Operaio/a addetto/a alla bonifica industriale con trasferte](https://haszno.com/hu/allasok/kulso/548262) – provincia di Pavia · **71**
 - [ASA/OSS - Segrate (MI)](https://haszno.com/hu/allasok/kulso/548261) – provincia di Milano · **72**
 - [Sales Promoter Abbiategrasso](https://haszno.com/hu/allasok/kulso/548054) – provincia di Milano · **76**
 - [Sales Promoter Lodi](https://haszno.com/hu/allasok/kulso/548053) – provincia di Lodi · **76**
@@ -817,7 +815,6 @@ Haszno Score: **73**/100
 - [Addetto al controllo qualità](https://haszno.com/hu/allasok/kulso/545628) – provincia di Mantova · **74**
 - [Operaio/a settore stampaggio plastico](https://haszno.com/hu/allasok/kulso/545627) – provincia di Como · **74**
 - [Medico - Cure Palliative \| Firenze e Massa](https://haszno.com/hu/allasok/kulso/545157) – provincia di Firenze · **74**
-- [Operaio/a Generico/a di Fonderia – Categorie Protette](https://haszno.com/hu/allasok/kulso/545156) – provincia di Udine · **69**
 - [Operaio/ia Grafico](https://haszno.com/hu/allasok/kulso/545155) – provincia di Bergamo · **72**
 - [Infermiere/a Clinica Ospedaliera - Verona](https://haszno.com/hu/allasok/kulso/544941) – provincia di Verona · **74**
 - [Fisioterapista - Servizi Domiciliari - Sondrio e Provincia](https://haszno.com/hu/allasok/kulso/544940) – provincia di Sondrio · **74**
@@ -2617,12 +2614,6 @@ Haszno Score: **59**/100
 
 - [CONSULENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/553559) – San Fior (TV) · **59**
 
-## Etjca SpA Crema (1)
-
-Haszno Score: **54**/100
-
-- [ADDETTO/A AL CONFEZIONAMENTO FULL-TIME TURNI DIURNI](https://haszno.com/hu/allasok/kulso/547611) – Crema (CR) · **54**
-
 ## Etjca SpA Faenza (4)
 
 Haszno Score: **70**/100
@@ -3337,12 +3328,6 @@ Haszno Score: **71**/100
 - [Manutentore elettrico](https://haszno.com/hu/allasok/kulso/545413) – provincia di Genova · **74**
 - [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/545176) – provincia di Genova · **74**
 - [Saldatore](https://haszno.com/hu/allasok/kulso/545173) – provincia di Genova · **74**
-
-## Gi Group SpA Filiale di Gravellona Toce (VB) (1)
-
-Haszno Score: **54**/100
-
-- [ISTRUTTORE TECNICO](https://haszno.com/hu/allasok/kulso/549043) – provincia di Verbano-Cusio-Ossola · **54**
 
 ## Gi Group SpA Filiale di Imola (4)
 
@@ -6838,3 +6823,18 @@ Haszno Score: **62**/100
 Haszno Score: **59**/100
 
 - [TIROCINANTE AMMINISTRATIVO](https://haszno.com/hu/allasok/kulso/554687) – Cuneo Provincia · **59**
+
+## Orienta Filiale di Ferrara (2)
+
+Haszno Score: **67**/100
+
+- [ADDETTO/A ALLA SEGNALETICA STRADALE a FERRARA](https://haszno.com/hu/allasok/kulso/556391) – Ferrara (FE) · **72**
+- [RESPONSABILE SALA-RISTORANTE](https://haszno.com/hu/allasok/kulso/547621) – Bologna (BO) · **62**
+
+## Orienta Filiale di Firenze - Divisione Altro Lavoro (3)
+
+Haszno Score: **65**/100
+
+- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/617811) – San Giovanni in Persiceto (BO) · **58**
+- [ADDETTO/A HSE (Health, Safety &amp; Environment) JUNIOR](https://haszno.com/hu/allasok/kulso/554683) – Campi Bisenzio (FI) · **74**
+- [IMPIEGATO/A CONTABILE JUNIOR](https://haszno.com/hu/allasok/kulso/554674) – Calenzano (FI) · **62**

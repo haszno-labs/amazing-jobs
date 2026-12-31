@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-63 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+62 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,12 +101,11 @@ Haszno Score: **64**/100
 
 - [Lekár/ka na Ortopedickú kliniku s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/591713) – Nové Zámky · **64**
 
-## GASTRO - HAAL, s.r.o. (3)
+## GASTRO - HAAL, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **75**
-- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **74**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **77**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)

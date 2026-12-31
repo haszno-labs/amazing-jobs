@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-197 open jobs · 115 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+197 open jobs · 116 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
 - [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – WHC Senior – Győr · **80** · 🆕
 - [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – WHC Diák Iskolaszövetkezet – Mosonmagyaróvár · **90** · 🆕
 - [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – WHC PERSONAL KFT. – Székesfehérvár · **90** · 🆕
@@ -290,9 +291,9 @@ Haszno Score: **68**/100
 
 ## Egis Pharmaceuticals PLC (2)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **90**
+- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **85**
 - [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **85**
 
 ## EPTA GROUP (5)
@@ -430,9 +431,9 @@ Haszno Score: **72**/100
 
 ## KUMA - Kunstacademie Maldegem (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **64**
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **59**
 
 ## Lidl (3)
 
@@ -442,21 +443,26 @@ Haszno Score: **77**/100
 - [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Körmend · **75**
 - [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **75**
 
+## Magyar Logisztikai Egyesület (1)
+
+Haszno Score: **81**/100
+
+- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81** · 🆕
+
 ## MATERASSO Slovakia s.r.o (1)
 
 Haszno Score: **70**/100
 
 - [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **70**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
-- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
@@ -720,9 +726,9 @@ Haszno Score: **75**/100
 
 ## TRIDELTA CAMPUS HERMSDORF (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **64**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **59**
 
 ## TRIGO (1)
 

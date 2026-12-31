@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-101 open jobs · 82 companies · Haszno Score 71/100
+100 open jobs · 81 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,12 +80,6 @@ Haszno Score: **74**/100
 - [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **73**
-
-## CALZEDONIA SLOVAK s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [TEZENIS \| Asistent/ka predaja - Nivy Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/575431) – Nivy, Ružinov · **76**
 
 ## CAPEXUS SK s.r.o. (1)
 

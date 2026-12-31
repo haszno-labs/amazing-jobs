@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-733 open jobs · 379 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+729 open jobs · 379 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1111,10 +1111,10 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **74**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **69**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **79**
 
 ## Kanal1 Group s. r. o. (1)
@@ -1238,17 +1238,14 @@ Haszno Score: **71**/100
 - [Majster - stavebný technik](https://haszno.com/hu/allasok/kulso/579290) – Bratislava · **71**
 - [Majster - stavebný technik](https://haszno.com/hu/allasok/kulso/554074) – Trnava · **71**
 
-## Lugera &amp; Maklér spol.s r.o. (40)
+## Lugera &amp; Maklér spol.s r.o. (37)
 
 Haszno Score: **70**/100
 
 - [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
 - [Stavbyvedúci/-ca - inžinierske stavby](https://haszno.com/hu/allasok/kulso/544596) – Bratislavský kraj · **71**
-- [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **62**
 - [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **62**
-- [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **64**
 - [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **62**
-- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **62**
 - [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **62**
 - [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **62**
 - [Elektrotechnický/á Inžinier/ka](https://haszno.com/hu/allasok/kulso/544171) – Žilina · **67**
@@ -1362,15 +1359,14 @@ Haszno Score: **78**/100
 - [Inžinier/Inžinierka zavádzania výrobných technológií (FAT/SAT)](https://haszno.com/hu/allasok/kulso/546378) – Nitriansky kraj · **84**
 - [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 
-## Manuvia, a. s. (19)
+## Manuvia, a. s. (18)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Inžinier/ka pre elektrotechniku](https://haszno.com/hu/allasok/kulso/756910) – Zvolen, okres Zvolen · **73**
 - [Inžinier TZB do stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/756869) – Nitra · **78**
 - [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Nitriansky kraj · **78**
 - [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **76**
-- [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **64**
 - [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **64**
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **64**
 - [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **67**
@@ -2293,9 +2289,9 @@ Haszno Score: **75**/100
 
 ## THYZONA s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **69**
+- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **64**
 
 ## Todos s.r.o. (1)
 

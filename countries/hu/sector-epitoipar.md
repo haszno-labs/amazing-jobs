@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 205 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+294 open jobs · 205 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -249,9 +249,9 @@ Haszno Score: **73**/100
 
 ## Dauch (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **75**
+- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **70**
 
 ## Diamond Electric Kft. (1)
 
@@ -758,10 +758,12 @@ Haszno Score: **77**/100
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/248668) – Ujfeherto · **75**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/248666) – Eperjeske · **75**
 
-## McCone Properties (2)
+## McCone Properties (4)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
+- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **72**
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/816113) – Budapest · **72**
 - [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/688918) – Budapest · **65**
 - [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
 

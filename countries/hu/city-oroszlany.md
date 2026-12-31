@@ -1,6 +1,6 @@
 # Oroszlány · Hungary – Magyarország
 
-20 open jobs · 8 companies · Haszno Score 86/100
+19 open jobs · 7 companies · Haszno Score 87/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **75**/100
 
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **75**
-
-## BorgWarner (1)
-
-Haszno Score: **65**/100
-
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **65**
 
 ## Humán Navigátor Kft. (2)
 

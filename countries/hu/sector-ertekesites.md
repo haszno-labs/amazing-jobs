@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-432 open jobs · 255 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+431 open jobs · 255 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Temu – Hungary · **61** · 🆕
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/813702) – Ibo Szivattyu Kft. – Hungary · **70** · 🆕
 - [HORECA területi értékesítő (fűszerek, fűszerkeverékek)](https://haszno.com/hu/allasok/kulso/813704) – Midl Fuszeruzem Zrt. – Hungary · **70** · 🆕
 - [Regional Sales Manager SINSAY](https://haszno.com/hu/allasok/kulso/813705) – Lpp Hungary Kft. – Budapest · **85** · 🆕
@@ -24,7 +25,6 @@
 - [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Tenengroup Ltd. – Hungary · **73** · 🆕
 - [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78** · 🆕
-- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Reckitt – Budapest · **76** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -337,13 +337,12 @@ Haszno Score: **75**/100
 
 - [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **75**
 
-## Deichmann (3)
+## Deichmann (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/659251) – Budapest · **71**
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **71**
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **64**
 
 ## DEKRA (1)
 
@@ -671,9 +670,9 @@ Haszno Score: **65**/100
 
 ## Hoya Vision Care (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **76**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **71**
 
 ## HR Energy Recruitment Agency (1)
 
@@ -1299,9 +1298,9 @@ Haszno Score: **69**/100
 
 ## Procter &amp; Gamble (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **77**
+- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **72**
 
 ## Prodiák Iskolaszövetkezet (2)
 
@@ -1355,7 +1354,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76** · 🆕
+- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76**
 
 ## regio játék (1)
 
@@ -1525,6 +1524,12 @@ Haszno Score: **75**/100
 - [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **75**
 - [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **75**
 
+## Temu (1)
+
+Haszno Score: **61**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
+
 ## Tenengroup Ltd. (1)
 
 Haszno Score: **73**/100
@@ -1651,12 +1656,6 @@ Haszno Score: **86**/100
 Haszno Score: **70**/100
 
 - [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
-
-## VÖRÖSKŐ Kft. (1)
-
-Haszno Score: **78**/100
-
-- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **78**
 
 ## Wast Bet Trans Kft. (1)
 

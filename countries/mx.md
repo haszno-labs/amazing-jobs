@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-164 open jobs · 105 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+164 open jobs · 105 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – GSB Solutions – Mexico · **73** · 🆕
 - [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **75** · 🆕
@@ -12,8 +12,6 @@
 - [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – SOTI – Mexico · **73** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
-- [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
-- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **85** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -62,7 +60,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **85**/100
 
-- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Mexico · **85** · 🆕
+- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Mexico · **85**
 
 ## Assessment Systems Corporation (1)
 
@@ -355,7 +353,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – Mexico · **70** · 🆕
+- [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – Mexico · **70**
 
 ## Kinsta (1)
 
@@ -454,9 +452,9 @@ Haszno Score: **65**/100
 
 ## Palmstreet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **70**
+- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **68**
 
 ## Paylocity (1)
 

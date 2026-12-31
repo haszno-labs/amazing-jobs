@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T19:11:26.862Z</updated>
+  <updated>2026-12-31T21:11:25.845Z</updated>
   <entry>
     <title>Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team – GovTech Singapore</title>
     <id>https://haszno.com/hu/allasok/kulso/812692</id>
@@ -69,6 +69,14 @@
     <published>2026-12-30T02:43:59.000Z</published>
     <updated>2026-12-30T02:43:59.000Z</updated>
     <summary>Singapore · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Algorithm Application Engineer – Remote People</title>
+    <id>https://haszno.com/hu/allasok/kulso/816149</id>
+    <link href="https://haszno.com/hu/allasok/kulso/816149"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>AI Engineer – A*STAR - Agency for Science, Technology and Research</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T18:22:00.000Z</published>
     <updated>2026-12-30T19:11:36.031Z</updated>
     <summary>remote · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>Field Sales Account Manager – Forcepoint</title>
-    <id>https://haszno.com/hu/allasok/kulso/680027</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680027"/>
-    <published>2026-12-25T17:27:08.000Z</published>
-    <updated>2026-12-31T13:11:31.301Z</updated>
-    <summary>Singapore · Haszno Score 70/100</summary>
   </entry>
 </feed>

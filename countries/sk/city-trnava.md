@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-288 open jobs · 157 companies · Haszno Score 74/100
+287 open jobs · 156 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -657,12 +657,6 @@ Haszno Score: **62**/100
 
 - [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **62**
 - [Administratívny pracovník na notárskom úrade](https://haszno.com/hu/allasok/kulso/595336) – Trojičné námestie 8A, Trnava · **62**
-
-## O2 Slovakia, s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574669) – Trnava · **64**
 
 ## Optotune Slovakia s.r.o. (2)
 

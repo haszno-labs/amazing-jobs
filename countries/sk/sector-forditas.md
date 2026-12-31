@@ -1,13 +1,12 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-39 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+39 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/800836) – Mindrift – Slovakia · remote · **78** · 🆕
-- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – RWS Group – Slovakia · **72** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -118,7 +117,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **72**/100
 
-- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **72** · 🆕
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **72**
 
 ## Slovenská poľnohospodárska univerzita (1)
 

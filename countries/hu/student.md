@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-577 open jobs · 142 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
+575 open jobs · 141 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **77**/100
 
 ## Accent Hotel Solutions Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **80**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **75**
 
 ## adm Group (1)
 
@@ -679,21 +679,15 @@ Haszno Score: **79**/100
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **78**
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Hungary · **78**
 
-## Magyar Képzőművészeti Egyetem (1)
-
-Haszno Score: **73**/100
-
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **73**
-
 ## Márta Mária Otthon (1)
 
 Haszno Score: **77**/100
 
 - [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (9)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (8)
 
-Haszno Score: **89**/100
+Haszno Score: **90**/100
 
 - [Biztosítóberendezési lakatos](https://haszno.com/hu/allasok/kulso/771848) – Szolnok · **92**
 - [Beruházási projektkoordinátor](https://haszno.com/hu/allasok/kulso/771842) – Pécs · **92**
@@ -703,7 +697,6 @@ Haszno Score: **89**/100
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
-- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **80**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 

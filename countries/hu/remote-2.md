@@ -129,7 +129,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
+- [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **79**
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **81**
 - [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
 - [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **73**
@@ -174,9 +174,9 @@ Haszno Score: **79**/100
 
 ## Trek Travel (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **71**
+- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73**
 
 ## Tremendous (1)
 
@@ -535,9 +535,9 @@ Haszno Score: **80**/100
 
 ## Vega (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **71**
+- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **73**
 
 ## Velixo (1)
 

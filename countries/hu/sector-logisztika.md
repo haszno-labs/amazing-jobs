@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-353 open jobs · 225 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+354 open jobs · 226 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
@@ -16,7 +16,6 @@
 - [Beszerzés és üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/813681) – Melon Hr Technology Kft. – Budapest · **85** · 🆕
 - [Flottaoperátor Orosz/Ukrán és Angol Nyelvtudással](https://haszno.com/hu/allasok/kulso/813682) – Nexways Cargo Kft. – Budapest · **78** · 🆕
 - [Eladó - raktáros - Karcag](https://haszno.com/hu/allasok/kulso/810168) – JYSK – Hajdúszoboszló · **82** · 🆕
-- [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Iyuno – Budapest · **75** · 🆕
 - [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. – Maglod · **78** · 🆕
 - [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – WHC Diák Iskolaszövetkezet – Eger · **90** · 🆕
 - [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – WHC PERSONAL KFT. – Veresegyház · **90** · 🆕
@@ -675,7 +674,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Budapest · **75** · 🆕
+- [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Budapest · **75**
 
 ## Junula Rapido Kft. (1)
 
@@ -1345,6 +1344,12 @@ Haszno Score: **69**/100
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **62**
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Dunaharaszti · **70**
+
+## Trivium Packaging (1)
+
+Haszno Score: **76**/100
+
+- [Planner](https://haszno.com/hu/allasok/kulso/816108) – Szenna · **76**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

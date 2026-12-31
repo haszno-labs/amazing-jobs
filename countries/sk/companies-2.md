@@ -1474,12 +1474,6 @@ Haszno Score: **71**/100
 - [Montážnik/elektromontážnik - práca na rannú zmenu](https://haszno.com/hu/allasok/kulso/585243) – Potvorice · **71**
 - [Operatívny a strategický nákupca](https://haszno.com/hu/allasok/kulso/585160) – Potvorice · **71**
 
-## FINAL - CD Bratislava, spol. s r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Vodič/ka / interné zásobovanie medzi prevádzkami skupiny FINAL-CD (ponuka pre dôchodcov)](https://haszno.com/hu/allasok/kulso/547323) – Bratislava · **64**
-
 ## FINALCAST, s.r.o. (2)
 
 Haszno Score: **73**/100
@@ -2218,12 +2212,11 @@ Haszno Score: **73**/100
 - [Office Managerka &amp; Fakturantka](https://haszno.com/hu/allasok/kulso/594262) – GASTMA s.r.o., Hraničná, Košice · **70**
 - [Projektant profesionálnych kuchyň Autocad - externá spolupráca](https://haszno.com/hu/allasok/kulso/585376) – Hraničná 2, Juh · **75**
 
-## GASTRO - HAAL, s.r.o. (3)
+## GASTRO - HAAL, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **75**
-- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **74**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **77**
 
 ## GASTRO DOM NZ, s.r.o. (1)
@@ -4359,7 +4352,7 @@ Haszno Score: **74**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **75**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **73**
 
-## INDEX NOSLUŠ s.r.o. (104)
+## INDEX NOSLUŠ s.r.o. (103)
 
 Haszno Score: **79**/100
 
@@ -4433,7 +4426,6 @@ Haszno Score: **79**/100
 - [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **74**
 - [Vodič VZV do moderného skladu (Chocholná - Velčice)\: Zárobok až 1 350 €, voľné víkendy a firemný autobus](https://haszno.com/hu/allasok/kulso/575432) – Chocholná - Velčice · **74**
 - [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **74**
-- [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **70**
 - [Senior B2B Obchodný zástupca m/ž - predaj služieb – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/575207) – Bratislava · **81**
 - [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **70**
 - [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **79**
@@ -4712,15 +4704,13 @@ Haszno Score: **76**/100
 
 - [Farmaceut/ka s vášňou pre zdravie a inovácie](https://haszno.com/hu/allasok/kulso/582009) – Obchodná 9652/11, Zvolen · **76**
 
-## Inter Cars Slovenská republika s.r.o. (5)
+## Inter Cars Slovenská republika s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Hľadáme predajcu pre predaj náhradných dielov pre nákladné vozidlá pre oblasť západného Slovenska.](https://haszno.com/hu/allasok/kulso/650960) – Dunajská Streda · **84**
 - [Hľadáme skúseného obchodného zástupcu pre dynamický tím na predaj LKW dielov.](https://haszno.com/hu/allasok/kulso/633488) – Poprad · **74**
 - [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **76**
-- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Dolný Hričov · **74**
-- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Dolný Hričov · **74**
 
 ## Intercable Automotive Solutions Slovakia s. r. o. (3)
 
@@ -5547,7 +5537,7 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (29)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
@@ -5555,8 +5545,8 @@ Haszno Score: **80**/100
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Bratislava · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **74**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594506) – Bratislava · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **74**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **69**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **74**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **77**

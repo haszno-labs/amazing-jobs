@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-108 open jobs · 74 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+109 open jobs · 74 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -297,10 +297,11 @@ Haszno Score: **77**/100
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **80**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **74**
 
-## McCone Properties (1)
+## McCone Properties (2)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
+- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **72**
 - [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
 
 ## Medicare Zrt. (1)

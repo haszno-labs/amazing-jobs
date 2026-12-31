@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+33 open jobs · 29 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,12 +161,6 @@ Haszno Score: **80**/100
 Haszno Score: **83**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **83**
-
-## Lloyds Ventures (1)
-
-Haszno Score: **55**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **55**
 
 ## myAlfred (1)
 

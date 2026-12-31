@@ -1,6 +1,6 @@
 # Hlohovec · Slovakia – Szlovákia
 
-44 open jobs · 24 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+43 open jobs · 24 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,11 +93,10 @@ Haszno Score: **74**/100
 
 - [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Hlohovec · **74** · 🆕
 
-## Lugera &amp; Maklér spol.s r.o. (2)
+## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **62**
 - [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/542903) – Hlohovec · **71**
 
 ## Manuvia, a. s. (3)

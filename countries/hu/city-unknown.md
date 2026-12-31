@@ -406,7 +406,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Hungary · **73** · 🆕
+- [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Hungary · **73**
 - [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/660520) – Hungary · **66**
 
 ## Centervill Kft. (1)
@@ -508,10 +508,10 @@ Haszno Score: **70**/100
 
 ## CS Outsource (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Plumbing Operations Virtual Assistant](https://haszno.com/hu/allasok/kulso/793335) – Hungary · remote · **82**
-- [Lead Manager](https://haszno.com/hu/allasok/kulso/743667) – Hungary · **74**
+- [Lead Manager](https://haszno.com/hu/allasok/kulso/743667) – Hungary · **69**
 - [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **75**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **77**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **67**
@@ -1164,9 +1164,9 @@ Haszno Score: **70**/100
 
 ## Kraken (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **65**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **60**
 
 ## Kv Cad Kft. (1)
 
@@ -1210,10 +1210,10 @@ Haszno Score: **69**/100
 
 ## Leggett &amp; Platt (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/567849) – Hungary · remote · **74**
-- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **76**
+- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **73**
 - [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/492573) – Hungary · remote · **71**
 
 ## Leicon Kft. (1)
@@ -1430,7 +1430,7 @@ Haszno Score: **78**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/804456) – Hungary · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/800739) – Hungary · remote · **78** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798516) – Hungary · remote · **78** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798516) – Hungary · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/790537) – Hungary · remote · **78**
 
 ## Mito (1)
@@ -2071,6 +2071,12 @@ Haszno Score: **77**/100
 
 - [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
 
+## Temu (1)
+
+Haszno Score: **61**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
+
 ## Tenengroup Ltd. (1)
 
 Haszno Score: **73**/100
@@ -2107,6 +2113,12 @@ Haszno Score: **86**/100
 Haszno Score: **67**/100
 
 - [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Hungary · **67**
+
+## The Flex (1)
+
+Haszno Score: **68**/100
+
+- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **68** · 🆕
 
 ## Thermo Fisher Scientific (2)
 

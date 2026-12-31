@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-10,699 open jobs · 7,632 companies · Haszno Score 72/100 · 🆕 483 new in 24 h
+10,700 open jobs · 7,633 companies · Haszno Score 72/100 · 🆕 456 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## King &amp; King Farms, Inc. (1)
-
-Haszno Score: **77**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699452) – Ash, NC · **77**
-
-## King and Rector Farms Partnership (1)
-
-Haszno Score: **64**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705105) – New Berlin, IL · **64**
 
 ## King Cut Landscaping, Inc. (1)
 
@@ -1682,7 +1670,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Mortgage Underwriter](https://haszno.com/hu/allasok/kulso/798338) – United States · **73** · 🆕
+- [Mortgage Underwriter](https://haszno.com/hu/allasok/kulso/798338) – United States · **73**
 - [Mortgage Account Manager](https://haszno.com/hu/allasok/kulso/793636) – United States · **73**
 
 ## Lennard Ag (2)
@@ -5118,6 +5106,12 @@ Haszno Score: **70**/100
 - [Farm Equipment Mechanic](https://haszno.com/hu/allasok/kulso/699595) – Winnie, TX · **68**
 - [Farm Laborer](https://haszno.com/hu/allasok/kulso/699491) – Pearsall, TX · **70**
 
+## Molex (1)
+
+Haszno Score: **76**/100
+
+- [Sr. Engineer, LLM](https://haszno.com/hu/allasok/kulso/816152) – Austin, TX · **76** · 🆕
+
 ## Molina Healthcare (2)
 
 Haszno Score: **73**/100
@@ -5509,7 +5503,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Senior IT &amp; Cloud Solutions Engineer](https://haszno.com/hu/allasok/kulso/798308) – United States · **78** · 🆕
+- [Senior IT &amp; Cloud Solutions Engineer](https://haszno.com/hu/allasok/kulso/798308) – United States · **78**
 
 ## Mt Airy Orchards (1)
 
@@ -6487,10 +6481,10 @@ Haszno Score: **65**/100
 
 ## Newsweek (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Director of Program Management](https://haszno.com/hu/allasok/kulso/751248) – United States · remote · **78**
-- [Director of Engineering](https://haszno.com/hu/allasok/kulso/665884) – United States · remote · **73**
+- [Director of Engineering](https://haszno.com/hu/allasok/kulso/665884) – United States · remote · **71**
 
 ## Newton Farms, LLC (1)
 
@@ -9553,7 +9547,7 @@ Haszno Score: **76**/100
 - [Staff Platform Engineer](https://haszno.com/hu/allasok/kulso/746619) – United States · remote · **76**
 - [Head of Machine Learning](https://haszno.com/hu/allasok/kulso/746614) – United States · remote · **78**
 - [Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/737461) – United States · remote · **78**
-- [Trust &amp; Safety Lead, Education](https://haszno.com/hu/allasok/kulso/665886) – United States · remote · **73**
+- [Trust &amp; Safety Lead, Education](https://haszno.com/hu/allasok/kulso/665886) – United States · remote · **71**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/665879) – United States · remote · **75**
 
 ## Pleasant Hill Farm and Market Inc. (1)
@@ -9808,10 +9802,10 @@ Haszno Score: **77**/100
 
 ## Postman (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/719251) – Seattle, WA · **76**
-- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **69**
+- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **64**
 
 ## Potts Nurseries LLC (1)
 
@@ -12171,3 +12165,9 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Farmworker Laborer and Crop](https://haszno.com/hu/allasok/kulso/703905) – Smithsburg, MD · **76**
+
+## RIO Brazos Plants LLC (1)
+
+Haszno Score: **68**/100
+
+- [Planting Technician](https://haszno.com/hu/allasok/kulso/701723) – Alpine, TX · **68**

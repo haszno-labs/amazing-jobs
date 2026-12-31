@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-10,699 open jobs · 7,632 companies · Haszno Score 72/100 · 🆕 483 new in 24 h
+10,700 open jobs · 7,633 companies · Haszno Score 72/100 · 🆕 456 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (483)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (456)
 
+- [Sr. Engineer, LLM](https://haszno.com/hu/allasok/kulso/816152) – Molex – Austin, TX · **76** · 🆕
 - [Senior Substation Engineer](https://haszno.com/hu/allasok/kulso/812909) – WSP Africa – United States · **73** · 🆕
 - [Senior Technical Account Manager](https://haszno.com/hu/allasok/kulso/812911) – Cortico-X LLC – United States · **78** · 🆕
 - [GSI Project Site Quality Lead](https://haszno.com/hu/allasok/kulso/812912) – GE Vernova – United States · **80** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Client Success Manager](https://haszno.com/hu/allasok/kulso/814723) – Maven Clinic – United States · remote · **76** · 🆕
 - [Sales Engineer, Majors Enterprise](https://haszno.com/hu/allasok/kulso/812952) – Fortinet – United States · **77** · 🆕
 - [Executive Assistant to the President (Remote – Eastern Time Zone)](https://haszno.com/hu/allasok/kulso/812953) – Trojan Technologies – United States · **70** · 🆕
-- [CRM Consultant (Creatio)](https://haszno.com/hu/allasok/kulso/812955) – Net at Work, LLC – United States · **78** · 🆕
-- … 443 more, marked 🆕 in the company list (all parts)
+- … 416 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1254,7 +1254,7 @@ Haszno Score: **81**/100
 - [Nebraska \| Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth Addiction &amp; Mental Health Care](https://haszno.com/hu/allasok/kulso/790437) – United States · remote · **82**
 - [Alaska \| Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth Addiction &amp; Mental Health Care](https://haszno.com/hu/allasok/kulso/770679) – United States · remote · **82**
 - [Arizona Full-Time - Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth Addiction &amp; Mental Health Care](https://haszno.com/hu/allasok/kulso/770675) – United States · remote · **82**
-- [llinois \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/665882) – United States · remote · **77**
+- [llinois \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/665882) – United States · remote · **75**
 - [Alaska \| Full Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656908) – United States · remote · **77**
 - [Alaska \| Part Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656903) – United States · remote · **75**
 - [Arizona \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/656882) – United States · remote · **75**
@@ -2761,7 +2761,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Grants Coordinator](https://haszno.com/hu/allasok/kulso/798310) – United States · **75** · 🆕
+- [Grants Coordinator](https://haszno.com/hu/allasok/kulso/798310) – United States · **75**
 - [Financial Institutions Examiner - Senior](https://haszno.com/hu/allasok/kulso/643371) – United States · **68**
 
 ## Arizona Wholesale Growers, Inc. (1)
@@ -4981,7 +4981,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **74**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798335) – United States · **77** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798335) – United States · **77**
 - [Project Manager, Enterprise Implementations](https://haszno.com/hu/allasok/kulso/747746) – United States · **77**
 - [Principal Product Manager, Awareness to Revenue](https://haszno.com/hu/allasok/kulso/626976) – United States · **70**
 - [Principal IT Vendor Relationship Manager](https://haszno.com/hu/allasok/kulso/626904) – United States · **70**
@@ -7276,7 +7276,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [ABMS-DI ICAM Privileged Access Management PAM Engineering Lead](https://haszno.com/hu/allasok/kulso/798363) – United States · **85** · 🆕
+- [ABMS-DI ICAM Privileged Access Management PAM Engineering Lead](https://haszno.com/hu/allasok/kulso/798363) – United States · **85**
 - [Innovation Product Manager](https://haszno.com/hu/allasok/kulso/763098) – United States · **85**
 - [Experienced Background Investigator (NORTHEAST REGION)](https://haszno.com/hu/allasok/kulso/747645) – United States · **85**
 - [Experienced Background Investigator (MIDWEST REGION)](https://haszno.com/hu/allasok/kulso/747643) – United States · **85**
@@ -7406,7 +7406,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Counter-Threat Intelligence Engineer](https://haszno.com/hu/allasok/kulso/798343) – United States · **75** · 🆕
+- [Counter-Threat Intelligence Engineer](https://haszno.com/hu/allasok/kulso/798343) – United States · **75**
 - [Account Executive, SaaS/New Curriculum (Inside) - AZ, CA, HI, TX](https://haszno.com/hu/allasok/kulso/666499) – United States · **70**
 - [Account Executive, SaaS/New Curriculum (Inside)](https://haszno.com/hu/allasok/kulso/609495) – United States · **68**
 
@@ -12157,3 +12157,9 @@ Haszno Score: **64**/100
 Haszno Score: **69**/100
 
 - [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/700008) – Churchs Ferry, ND · **69**
+
+## Derringer Trucking and Harvesting, LLC (1)
+
+Haszno Score: **79**/100
+
+- [Farmworkers and Laborers](https://haszno.com/hu/allasok/kulso/774036) – Branford, FL · **79**

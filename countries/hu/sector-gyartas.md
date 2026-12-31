@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+291 open jobs · 175 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,12 +141,6 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – Budapest · **77**
-
-## BorgWarner (1)
-
-Haszno Score: **65**/100
-
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **65**
 
 ## Bosch (5)
 

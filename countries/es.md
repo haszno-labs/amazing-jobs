@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
 - [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – START Center for Cancer Research – Spain · **75** · 🆕
@@ -20,7 +20,6 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Mindrift – Spain · **77** · 🆕
 - [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Recavia Capital – Spain · **70** · 🆕
 - [Revenue Strategy &amp; Operations Senior Manager – Planning &amp; Analytics](https://haszno.com/hu/allasok/kulso/799670) – Dandy – Spain · remote · **76** · 🆕
-- [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Grupo Planeta – Spain · **70** · 🆕
 
 ## 011h (1)
 
@@ -305,7 +304,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Spain · **70** · 🆕
+- [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Spain · **70**
 
 ## Hopper (1)
 

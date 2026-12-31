@@ -695,9 +695,9 @@ Haszno Score: **87**/100
 
 ## Procter &amp; Gamble (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **77**
+- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **72**
 
 ## Procter Gamble Hyginett Kft. Csomor (1)
 
@@ -823,12 +823,6 @@ Haszno Score: **80**/100
 Haszno Score: **68**/100
 
 - [Media Communications Planner](https://haszno.com/hu/allasok/kulso/657115) – Budapest · **68**
-
-## PULLMAN (1)
-
-Haszno Score: **67**/100
-
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **67**
 
 ## Puppetworks Budapest Produkcios Kft. (11)
 
@@ -989,8 +983,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Budapest · **82** · 🆕
-- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Alsónémedi · **80** · 🆕
+- [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Budapest · **82**
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Alsónémedi · **80**
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82**
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781252) – Budapest · **80**
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **77**
@@ -1040,7 +1034,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **72**/100
 
-- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76** · 🆕
+- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76**
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/694225) – Budapest · **67**
 
 ## Recruit Kft. (1)
@@ -1174,11 +1168,11 @@ Haszno Score: **70**/100
 
 ## Roche (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Employee Lifecycle Management Specialist - German speaking ( Maternity cover)](https://haszno.com/hu/allasok/kulso/783417) – Budapest · **84**
 - [Digital Campaign Delivery Specialist](https://haszno.com/hu/allasok/kulso/761047) – Budapest · **78**
-- [Product Owner (Martech &amp; AI)](https://haszno.com/hu/allasok/kulso/743663) – Budapest · **78**
+- [Product Owner (Martech &amp; AI)](https://haszno.com/hu/allasok/kulso/743663) – Budapest · **73**
 - [Global SHE Audit Manager](https://haszno.com/hu/allasok/kulso/710003) – Budapest · **78**
 
 ## Rockwool Hungary Kft. (1)
@@ -2487,7 +2481,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82** · 🆕
+- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82**
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **80**
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **82**
 - [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
@@ -2639,6 +2633,12 @@ Haszno Score: **77**/100
 
 - [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
 
+## Temu (1)
+
+Haszno Score: **61**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
+
 ## Ten Pao Electronics Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -2774,6 +2774,12 @@ Haszno Score: **76**/100
 Haszno Score: **71**/100
 
 - [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/660617) – Budapest · **71**
+
+## The Flex (1)
+
+Haszno Score: **68**/100
+
+- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **68** · 🆕
 
 ## The HEINEKEN Company (1)
 
@@ -3084,9 +3090,9 @@ Haszno Score: **70**/100
 
 ## TRIDELTA CAMPUS HERMSDORF (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **64**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **59**
 
 ## TRIGO (2)
 
@@ -3102,6 +3108,13 @@ Haszno Score: **80**/100
 - [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/781568) – Székesfehérvár · **83**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **78**
 - [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **78**
+
+## Trivium Packaging (2)
+
+Haszno Score: **77**/100
+
+- [Line Leader](https://haszno.com/hu/allasok/kulso/816111) – Szenna · **78**
+- [Planner](https://haszno.com/hu/allasok/kulso/816108) – Szenna · **76**
 
 ## Truck Repair Kft. (1)
 
@@ -3730,12 +3743,11 @@ Haszno Score: **70**/100
 
 - [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
 
-## VÖRÖSKŐ Kft. (2)
+## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**
-- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **78**
 
 ## VT METAL KFT. (1)
 

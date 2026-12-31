@@ -366,10 +366,10 @@ Haszno Score: **78**/100
 
 ## Ebury (2)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **91**
-- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **83**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **79**
 
 ## Elastic Packaging Kft. (1)
 
@@ -783,9 +783,9 @@ Haszno Score: **70**/100
 
 ## Leggett &amp; Platt (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **76**
+- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **73**
 
 ## Leitner Leitner Audit Kft. (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-213 open jobs · 114 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+212 open jobs · 113 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Peak Support – Philippines · **73** · 🆕
 - [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – One Behavioral – Philippines · **70** · 🆕
@@ -19,7 +19,6 @@
 - [MSP - Recruiter](https://haszno.com/hu/allasok/kulso/802610) – Axiom Path – Philippines · **70** · 🆕
 - [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/804257) – LevelUp – Philippines · remote · **84** · 🆕
 - [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Winning Assistants – Philippines · **75** · 🆕
-- [Director of Client Services](https://haszno.com/hu/allasok/kulso/798326) – Plan Left – Philippines · **73** · 🆕
 
 ## 8x8 (1)
 
@@ -500,7 +499,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Director of Client Services](https://haszno.com/hu/allasok/kulso/798326) – Philippines · **73** · 🆕
+- [Director of Client Services](https://haszno.com/hu/allasok/kulso/798326) – Philippines · **73**
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **68**
 
 ## PlanetArt (1)
@@ -637,12 +636,6 @@ Haszno Score: **83**/100
 Haszno Score: **70**/100
 
 - [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/783820) – Philippines · **70**
-
-## St Trinity Property Group (1)
-
-Haszno Score: **66**/100
-
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **66**
 
 ## Staff Outsource Solutions (1)
 

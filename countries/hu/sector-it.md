@@ -1,16 +1,15 @@
 # IT · Hungary – Magyarország
 
-376 open jobs · 226 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+376 open jobs · 226 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/813739) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Cib Bank Zrt. – Hungary · **77** · 🆕
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
-- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – TAKKT Group – Budapest · **82** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -945,9 +944,9 @@ Haszno Score: **88**/100
 
 ## MVM (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **84**
+- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **79**
 
 ## Mylife Diabetes Care AG (1)
 
@@ -1285,7 +1284,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **82**/100
 
-- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82** · 🆕
+- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82**
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **82**
 
 ## Talan (1)

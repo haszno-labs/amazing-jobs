@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-327 open jobs · 203 companies · Haszno Score 71/100 · 🆕 36 new in 24 h
+327 open jobs · 203 companies · Haszno Score 71/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Bemol – Brazil · **70** · 🆕
 - [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Stefanini – Brazil · **67** · 🆕
@@ -38,10 +38,6 @@
 - [Engenheiro(a) de Soluções Sênior \| Backend &amp; Platform Engineer](https://haszno.com/hu/allasok/kulso/802627) – BRQ – Brazil · **73** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/804260) – Amplitude – Brazil · remote · **80** · 🆕
 - [DevSecOps Sênior](https://haszno.com/hu/allasok/kulso/802654) – MadeinWeb – Brazil · **73** · 🆕
-- [Developer Full Stack .Net - Pl.](https://haszno.com/hu/allasok/kulso/798320) – Ben Fatto – Brazil · **73** · 🆕
-- [Consultor de Ciência de Dados - Sênior](https://haszno.com/hu/allasok/kulso/798330) – UniSoma – Brazil · **70** · 🆕
-- [Tech Lead - 100% Remoto](https://haszno.com/hu/allasok/kulso/798349) – TotalPass – Brazil · **70** · 🆕
-- [Consultor SAP SD Retail - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/798368) – Iconit Nextgen Solutions – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -232,7 +228,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Developer Full Stack .Net - Pl.](https://haszno.com/hu/allasok/kulso/798320) – Brazil · **73** · 🆕
+- [Developer Full Stack .Net - Pl.](https://haszno.com/hu/allasok/kulso/798320) – Brazil · **73**
 - [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Brazil · **68**
 
 ## Berlitz (1)
@@ -701,7 +697,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Consultor SAP SD Retail - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/798368) – Brazil · **73** · 🆕
+- [Consultor SAP SD Retail - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/798368) – Brazil · **73**
 - [Consultor(a) SAP ABAP HCM Sênior (Remoto) - 226008-1](https://haszno.com/hu/allasok/kulso/777944) – Brazil · **73**
 
 ## iFood (2)
@@ -1189,7 +1185,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Tech Lead - 100% Remoto](https://haszno.com/hu/allasok/kulso/798349) – Brazil · **70** · 🆕
+- [Tech Lead - 100% Remoto](https://haszno.com/hu/allasok/kulso/798349) – Brazil · **70**
 
 ## TownSq (1)
 
@@ -1235,7 +1231,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Consultor de Ciência de Dados - Sênior](https://haszno.com/hu/allasok/kulso/798330) – Brazil · **70** · 🆕
+- [Consultor de Ciência de Dados - Sênior](https://haszno.com/hu/allasok/kulso/798330) – Brazil · **70**
 
 ## V8 Tech (1)
 

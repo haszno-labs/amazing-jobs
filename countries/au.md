@@ -1,17 +1,16 @@
 # Australia – Ausztrália
 
-101 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+101 open jobs · 58 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
 - [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – LeoLabs – Australia · **70** · 🆕
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – ClickUp – Australia · remote · **78** · 🆕
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Deccan AI – Australia · **77** · 🆕
-- [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -145,7 +144,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Australia · **70** · 🆕
+- [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Australia · **70**
 
 ## Dropbox (1)
 

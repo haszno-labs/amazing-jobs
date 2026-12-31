@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-202 open jobs · 115 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+200 open jobs · 115 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -392,12 +392,11 @@ Haszno Score: **64**/100
 
 - [Architekt/ka](https://haszno.com/hu/allasok/kulso/588173) – Slovenská 32, Prešov · **64**
 
-## LUTO Group SK, s.r.o. (2)
+## LUTO Group SK, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [Operátor v strojárskej výrobe (muž/žena) - aj bez praxe!](https://haszno.com/hu/allasok/kulso/578347) – Prešov · **84**
-- [Operátor v strojárskej výrobe (muž/ žena) - aj bez praxe !](https://haszno.com/hu/allasok/kulso/574788) – Prešov · **76**
 
 ## MAFRESTAV, s. r. o. (1)
 
@@ -508,12 +507,11 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa pre Maďarsko](https://haszno.com/hu/allasok/kulso/753849) – Jilemnického 3, Prešov · **77**
 
-## O2 Slovakia, s.r.o. (2)
+## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
 - [Konzultant/ka predaja O2 Prešov (NOVUM)](https://haszno.com/hu/allasok/kulso/791203) – Prešov · **74**
-- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574585) – Prešov · **64**
 
 ## Občianske združenie Barlička (3)
 

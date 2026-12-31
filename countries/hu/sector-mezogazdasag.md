@@ -60,9 +60,9 @@ Haszno Score: **70**/100
 
 ## Kisalfoldi Mg Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Elletős állatgondozó](https://haszno.com/hu/allasok/kulso/669303) – Nagyszentjanos · **76**
+- [Elletős állatgondozó](https://haszno.com/hu/allasok/kulso/669303) – Nagyszentjanos · **74**
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 

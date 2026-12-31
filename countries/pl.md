@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-705 open jobs · 105 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+706 open jobs · 105 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/815595) – Lux Med – Polonia · **78** · 🆕
 - [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **75** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Trimble – Poland · **77** · 🆕
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
@@ -19,7 +20,6 @@
 - [Specjalistka/Specjalista ds. jakości danych](https://haszno.com/hu/allasok/kulso/805590) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Mindrift – Poland · **77** · 🆕
 - [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/802505) – TransPerfect – Poland · **80** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Mindrift – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -475,7 +475,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **71**/100
 
-- [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **76**
+- [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **74**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74**
 - [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **74**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – Polonia · **74**
@@ -576,20 +576,21 @@ Haszno Score: **71**/100
 - [Category Manager (Pets)](https://haszno.com/hu/allasok/kulso/549996) – Polonia · **66**
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Rypin /…](https://haszno.com/hu/allasok/kulso/549995) – Polonia · **71**
 - [Lider – Liderka Zmiany / Sinsay / Będzin A Centrum / Będzin…](https://haszno.com/hu/allasok/kulso/549994) – Polonia · **71**
-- [Sprzedawca – Sprzedawczyni 0,75/0,5 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/546670) – Polonia · **74**
-- [Category Manager (Toys)](https://haszno.com/hu/allasok/kulso/546669) – Polonia · **69**
-- [Category Manager – Sinsay Quick Home &amp; Accessories](https://haszno.com/hu/allasok/kulso/546668) – Polonia · **74**
-- [E-commerce Researcher (Sinsay Quick Home &amp; ACC)](https://haszno.com/hu/allasok/kulso/546667) – Polonia · **74**
-- [Lider / Liderka ds. Utrzymania Ruchu](https://haszno.com/hu/allasok/kulso/546666) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,75 etatu / Cropp / Libero /…](https://haszno.com/hu/allasok/kulso/546665) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Fabryka…](https://haszno.com/hu/allasok/kulso/546664) – Polonia · **74**
-- [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,75/0,5 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/546670) – Polonia · **71**
+- [Category Manager (Toys)](https://haszno.com/hu/allasok/kulso/546669) – Polonia · **66**
+- [Category Manager – Sinsay Quick Home &amp; Accessories](https://haszno.com/hu/allasok/kulso/546668) – Polonia · **71**
+- [E-commerce Researcher (Sinsay Quick Home &amp; ACC)](https://haszno.com/hu/allasok/kulso/546667) – Polonia · **71**
+- [Lider / Liderka ds. Utrzymania Ruchu](https://haszno.com/hu/allasok/kulso/546666) – Polonia · **71**
+- [Sprzedawca - Sprzedawczyni 0,75 etatu / Cropp / Libero /…](https://haszno.com/hu/allasok/kulso/546665) – Polonia · **71**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Fabryka…](https://haszno.com/hu/allasok/kulso/546664) – Polonia · **71**
+- [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **71**
+- [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **71**
 
-## Lux Med (125)
+## Lux Med (126)
 
 Haszno Score: **72**/100
 
+- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/815595) – Polonia · **78** · 🆕
 - [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Polonia · **76**
 - [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Polonia · **78**
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Polonia · **78**
@@ -728,7 +729,7 @@ Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808213) – Poland · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Poland · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Poland · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Poland · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **72**

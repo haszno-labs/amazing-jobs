@@ -182,9 +182,9 @@ Haszno Score: **74**/100
 
 ## Vercel (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **73**
+- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **71**
 
 ## Welo Global (2)
 

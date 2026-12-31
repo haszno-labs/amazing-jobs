@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-69 open jobs · 48 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+69 open jobs · 48 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
@@ -14,9 +14,6 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
 - [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
-- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Improvado – Argentina · **75** · 🆕
-- [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
-- [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
 
 ## AgileEngine (1)
 
@@ -150,7 +147,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75** · 🆕
+- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75**
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75**
 
 ## Lux Decor Collection (1)
@@ -276,7 +273,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **70**/100
 
-- [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – Argentina · **70** · 🆕
+- [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – Argentina · **70**
 
 ## Teleperformance (1)
 
@@ -300,7 +297,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – Argentina · **70** · 🆕
+- [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – Argentina · **70**
 
 ## Veolia (1)
 

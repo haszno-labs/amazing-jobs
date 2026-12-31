@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,718 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,700 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2641,9 +2641,9 @@ Haszno Score: **56**/100
 
 ## Be a Future s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Kvalita není náhoda – hledáme Test QA Leada](https://haszno.com/hu/allasok/kulso/544138) – Praha · **77**
+- [Kvalita není náhoda – hledáme Test QA Leada](https://haszno.com/hu/allasok/kulso/544138) – Praha · **73**
 - [Senior IT analytik](https://haszno.com/hu/allasok/kulso/542154) – Praha · **77**
 
 ## Beach club Harcov - Liberec, z.s. (1)
@@ -6744,12 +6744,6 @@ Haszno Score: **64**/100
 - [koordinátor/ka registrací veterinárních léčivých přípravků](https://haszno.com/hu/allasok/kulso/562640) – Terezín · **67**
 - [VETERINÁRNÍ OBCHODNÍ ZÁSTUPCE /ZÁSTUPKYNĚ PRO PET SEGMENT](https://haszno.com/hu/allasok/kulso/561048) – Terezín · **61**
 
-## Dype s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [IT Developer Python, Docker, AI](https://haszno.com/hu/allasok/kulso/548579) – Czechia · remote · **67**
-
 ## DŽV Rychnov nad Kněžnou a.s. (1)
 
 Haszno Score: **64**/100
@@ -7410,12 +7404,6 @@ Haszno Score: **57**/100
 
 - [OPERÁTOR/KA KOVOVÝROBY - ZÁMEČNÍK (m/ž)](https://haszno.com/hu/allasok/kulso/562304) – Nová Ves · **62**
 - [OPERÁTOR/KA VÝROBY](https://haszno.com/hu/allasok/kulso/562303) – Nová Ves · **52**
-
-## Ententee s.r.o (1)
-
-Haszno Score: **65**/100
-
-- [Senior Full-stack .NET + React Developer \| Remote, 1× měsíčně v Praze](https://haszno.com/hu/allasok/kulso/544373) – Praha · **65**
 
 ## ENVIRMINE-ENERGO, a.s. (1)
 
@@ -10084,9 +10072,9 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (242)
+## HOFMANN WIZARD s.r.o. (232)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Řidič/ka C + E \| denní směna \| až 50.000Kč](https://haszno.com/hu/allasok/kulso/813832) – Stod · **84** · 🆕
 - [️Soustružník CNC (m/ž) \| 2 směny \| 50 000 Kč bonus za nástup](https://haszno.com/hu/allasok/kulso/805388) – Přerov · **86** · 🆕
@@ -10139,16 +10127,6 @@ Haszno Score: **79**/100
 - [Vedoucí elektroúdržby - 1 směna, 13. plat](https://haszno.com/hu/allasok/kulso/547107) – Jihlava · **81**
 - [Hlavní účetní (m/ž) - měsíční bonusy, půlroční odměny](https://haszno.com/hu/allasok/kulso/547106) – Jihlava · **81**
 - [Zkušební technik / COP technik (m/ž)](https://haszno.com/hu/allasok/kulso/547104) – Brandýs nad Labem-Stará Boleslav · **72**
-- [Finanční Controller/ka ve výrobní společnosti](https://haszno.com/hu/allasok/kulso/547102) – Rakovník · **74**
-- [Servisní technik elektro](https://haszno.com/hu/allasok/kulso/547101) – Praha - východ · **72**
-- [Švadlena (m/ž) \| pouze ranní směna!](https://haszno.com/hu/allasok/kulso/547100) – Znojmo · **72**
-- [Mechatronik/údržbář 40 000 - 50 000 Kč fix + ranní směny po-pá](https://haszno.com/hu/allasok/kulso/547099) – Rakovník · **72**
-- [SERVISNÍ TECHNIK (m/ž) \| MĚŘIDLA A OŽIVOVÁNÍ ️ \| AŽ 60 000 Kč](https://haszno.com/hu/allasok/kulso/547098) – Frýdek-Místek, Okres Frýdek - Místek · **72**
-- [️ELEKTROMONTÉR (m/ž) \| PRÁCE V TERÉNU \| VHODNÉ I PRO ABSOLVENTY](https://haszno.com/hu/allasok/kulso/547097) – Ostrava, Okres Frýdek - Místek · **72**
-- [Obsluha CNC - frézař (ž/m)](https://haszno.com/hu/allasok/kulso/547096) – Okres Znojmo · **70**
-- [Projektant potrubních systémů (M/Ž)](https://haszno.com/hu/allasok/kulso/547095) – Hradec Králové, Královéhradecký kraj · **72**
-- [Skladník - Řidič VZV (M/Ž)](https://haszno.com/hu/allasok/kulso/547094) – Mladá Boleslav · **70**
-- [Obchodní manažer / Manažer klíčových zákazníků (m/ž)](https://haszno.com/hu/allasok/kulso/547093) – Česká Lípa · **72**
 - [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **70**
 - [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **72**
 - [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **70**
@@ -10665,3 +10643,60 @@ Haszno Score: **60**/100
 Haszno Score: **64**/100
 
 - [Řidič (m/ž)](https://haszno.com/hu/allasok/kulso/561401) – Jeneč · **64**
+
+## HP Autoservis s.r.o. (2)
+
+Haszno Score: **62**/100
+
+- [DĚLNÍK (m/ž) v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560121) – Czechia · **62**
+- [KVALIFIKOVANÝ STAVEBNÍ DĚLNÍK (m/ž) hlavní stavební výroby](https://haszno.com/hu/allasok/kulso/560119) – Czechia · **62**
+
+## HP TRONIC, s.r.o. (1)
+
+Haszno Score: **59**/100
+
+- [Maséři (kromě odborných masérů ve zdravotnictví)](https://haszno.com/hu/allasok/kulso/560696) – Czechia · **59**
+
+## HPM Solution s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Montér nástaveb na užitkové vozy](https://haszno.com/hu/allasok/kulso/558678) – Zásada · **72**
+
+## HR systém, s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [IT TECHNIK](https://haszno.com/hu/allasok/kulso/559882) – Frýdek-Místek · **75**
+- [IT specialista – správa a rozvoj firemního softwaru (m/ž)](https://haszno.com/hu/allasok/kulso/558615) – Frýdek-Místek · **77**
+
+## Hradecká pekárna, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [MISTR PEKÁRNY (m/ž)](https://haszno.com/hu/allasok/kulso/562139) – Hradec Králové · **74**
+
+## HŘEBÍK H + H s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Obsluha strojů na výrobu potravin a příbuzných výrobků (M/Ž)](https://haszno.com/hu/allasok/kulso/564571) – Hrejkovice · **63**
+
+## HRIN družstvo (1)
+
+Haszno Score: **56**/100
+
+- [dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560408) – Praha · **56**
+
+## Hroch resorts, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [MARKETINGOVÝ/á MANAŽER/ka](https://haszno.com/hu/allasok/kulso/563556) – Sobotín · **70**
+
+## HS LINE, s.r.o. (2)
+
+Haszno Score: **70**/100
+
+- [Mechanik/čka a opravář/ka průmyslových strojů](https://haszno.com/hu/allasok/kulso/558416) – Cheb · **70**
+- [Dělník/ce v textilní výrobě](https://haszno.com/hu/allasok/kulso/558414) – Cheb · **70**

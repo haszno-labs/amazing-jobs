@@ -1,72 +1,10 @@
 # Czechia – Csehország
 
-7,718 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,700 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Publicis Groupe (5)
-
-Haszno Score: **69**/100
-
-- [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **64**
-- [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **67**
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **67**
-- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **74**
-- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **74**
-
-## Půjčovna MARENT s. r. o. (1)
-
-Haszno Score: **52**/100
-
-- [MECHANICI/OPRAVÁŘI STAVEBNÍCH STROJŮ (M+Ž)](https://haszno.com/hu/allasok/kulso/561914) – Most · **52**
-
-## Pulire s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Uklízeči a pomocníci v domácnostech, hotelích, administrativních, průmyslových a jiných objektech](https://haszno.com/hu/allasok/kulso/559281) – Praha · **64**
-
-## PULS investiční s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Pracovníci v elektrotechnice](https://haszno.com/hu/allasok/kulso/563304) – Chomutov · **63**
-
-## Purem Rakovník spol. s r.o. (5)
-
-Haszno Score: **73**/100
-
-- [Mistr výroby (m/ž)](https://haszno.com/hu/allasok/kulso/564194) – Rakovník · **65**
-- [Technik výrobní kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558401) – Rakovník · **76**
-- [Inženýr zákaznické kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558400) – Rakovník · **74**
-- [Inženýr dodavatelské kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558399) – Rakovník · **74**
-- [Programový inženýr kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558397) – Rakovník · **76**
-
-## PURETA s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [prodejce "back office" M/Ž](https://haszno.com/hu/allasok/kulso/562898) – Hodonín · **68**
-
-## Purkyňovo gymnázium, Strážnice, Masarykova 379, příspěvková organizace (1)
-
-Haszno Score: **56**/100
-
-- [učitel/učitelka všeobecně vzdělávacích předmětů- matematika, fyzika](https://haszno.com/hu/allasok/kulso/560716) – Strážnice · **56**
-
-## Puzzle Park, s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Manažer provozovny](https://haszno.com/hu/allasok/kulso/562766) – Praha · **66**
-
-## PVK Company s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [manipulační dělník/skladník (m/ž)](https://haszno.com/hu/allasok/kulso/558429) – Teplice · **70**
 
 ## PWO Czech Republic a.s. (2)
 
@@ -1073,12 +1011,11 @@ Haszno Score: **63**/100
 
 - [SPRÁVCE BUDOVY, NÁJMŮ A PROVOZUSCHOPNOSTI](https://haszno.com/hu/allasok/kulso/563277) – Opava · **63**
 
-## ROUVY (4)
+## ROUVY (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **74**
-- [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **68**
 - [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **73**
 - [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **71**
 
@@ -2309,12 +2246,6 @@ Haszno Score: **64**/100
 Haszno Score: **60**/100
 
 - [ŘIDIČ / ŘIDIČKA](https://haszno.com/hu/allasok/kulso/564888) – Nemyčeves · **60**
-
-## SJ REAL s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Technický pracovník remeselného pivovaru](https://haszno.com/hu/allasok/kulso/548980) – Žilinský kraj · **67**
 
 ## SJOT s.r.o. (3)
 

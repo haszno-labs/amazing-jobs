@@ -1195,7 +1195,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **72** · 🆕
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **72**
 
 ## SALESROUTE s.r.o. (2)
 

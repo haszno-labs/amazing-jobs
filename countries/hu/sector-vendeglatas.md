@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-193 open jobs · 97 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+192 open jobs · 96 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **80**/100
 
 ## Accent Hotel Solutions Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **80**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **75**
 
 ## Accor (9)
 
@@ -540,12 +540,6 @@ Haszno Score: **78**/100
 
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **70**
-
-## PULLMAN (1)
-
-Haszno Score: **67**/100
-
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **67**
 
 ## R Ing Kft. (3)
 
