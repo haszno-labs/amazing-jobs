@@ -372,9 +372,9 @@ Haszno Score: **78**/100
 
 ## Fovarosi Vizmuvek Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **72**
+- [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **67**
 - [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **81**
 - [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **78**
 

@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-78 open jobs · 47 companies · Haszno Score 73/100
+79 open jobs · 47 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,10 +74,11 @@ Haszno Score: **76**/100
 
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Liptovský Mikuláš (M/Ž)](https://haszno.com/hu/allasok/kulso/772020) – Liptovský Mikuláš · **76**
 
-## DARA group, s. r. o. (2)
+## DARA group, s. r. o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/805711) – FLOW Food &amp; Drinks, Tranovského, Liptovský Mikuláš · **74**
 - [Zmenový kuchár/ hlavný kuchár/ Kuchár/ Pomocný kuchár/Brigádnik do kuchyne](https://haszno.com/hu/allasok/kulso/787261) – Námestie mieru 1, Liptovský Mikuláš · **76**
 - [Barman](https://haszno.com/hu/allasok/kulso/591664) – Liptovský Mikuláš · **65**
 

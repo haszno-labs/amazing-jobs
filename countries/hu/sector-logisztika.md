@@ -24,9 +24,9 @@ Haszno Score: **76**/100
 
 ## A.P. Moller - Maersk (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **71**
+- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **73**
 
 ## Abai Fórum Étterem (1)
 
@@ -765,13 +765,13 @@ Haszno Score: **78**/100
 
 ## Lidl (5)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Raktári munkatárs hulladékkezelés területen - Ecser (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/794487) – Ecser · **84**
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **77**
-- [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **75**
-- [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **77**
-- [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **77**
+- [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **70**
+- [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **72**
+- [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **72**
 
 ## Lidl Magyarország (1)
 
@@ -1109,10 +1109,11 @@ Haszno Score: **65**/100
 
 - [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **65**
 
-## POSTAAUTÓ DUNA ZRT. (3)
+## POSTAAUTÓ DUNA ZRT. (4)
 
 Haszno Score: **82**/100
 
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **84**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **84**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **77**
@@ -1450,12 +1451,11 @@ Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **73**
 
-## WHC Diák Iskolaszövetkezet (2)
+## WHC Diák Iskolaszövetkezet (1)
 
 Haszno Score: **75**/100
 
 - [Adminisztrációs logisztikai gyakornok (WHC023966)](https://haszno.com/hu/allasok/kulso/686436) – Budapest · **75**
-- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **75**
 
 ## WHC Heads (1)
 
@@ -1465,10 +1465,10 @@ Haszno Score: **75**/100
 
 ## WHC Senior (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **67**
-- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **69**
+- [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **69**
+- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **71**
 
 ## wherewework Jobs (2)
 

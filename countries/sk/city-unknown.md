@@ -1022,6 +1022,12 @@ Haszno Score: **73**/100
 
 - [Sales Manager/ka- pharma](https://haszno.com/hu/allasok/kulso/566003) – Slovakia · **73**
 
+## Polnovakia Agrar, s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Stabilná práca pre vodiča kamiónu v Bolerázi s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/805401) – Slovakia · **76**
+
 ## Power AS s. r. o. (4)
 
 Haszno Score: **81**/100
@@ -1205,11 +1211,12 @@ Haszno Score: **69**/100
 
 - [Obchodný spolupracovník / Klientsky konzultant](https://haszno.com/hu/allasok/kulso/783445) – Slovakia · remote · **69**
 
-## Seasons s.r.o. (1)
+## Seasons s.r.o. (2)
 
-Haszno Score: **58**/100
+Haszno Score: **66**/100
 
-- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz)](https://haszno.com/hu/allasok/kulso/592010) – Slovakia · **58**
+- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz) 130€deň](https://haszno.com/hu/allasok/kulso/805701) – Slovakia · **70**
+- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz)](https://haszno.com/hu/allasok/kulso/592010) – Slovakia · **61**
 
 ## SERIO s.r.o. (2)
 

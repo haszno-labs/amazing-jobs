@@ -1,6 +1,6 @@
 # Vrbové · Slovakia – Szlovákia
 
-23 open jobs · 5 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+24 open jobs · 5 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,10 +34,11 @@ Haszno Score: **76**/100
 
 - [Hľadáme skúseného strojníka na kolesový bager do stabilnej firmy](https://haszno.com/hu/allasok/kulso/585650) – Vrbové · **76**
 
-## Semikron Danfoss, s.r.o. (17)
+## Semikron Danfoss, s.r.o. (18)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Senior aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/805580) – Šteruská 3, Vrbové · **84**
 - [Aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/595065) – Šteruská 3, Vrbové · **70**
 - [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **81**
 - [Mechanik/ Mechanička strojnej dielne](https://haszno.com/hu/allasok/kulso/585758) – Vrbové · **81**

@@ -16,9 +16,9 @@ Haszno Score: **75**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **68**
 
 ## Antikvárium.hu Kft. (1)
 
@@ -150,9 +150,9 @@ Haszno Score: **73**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **73**
+- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **68**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

@@ -1,8 +1,16 @@
 # Slovenia – Szlovénia
 
-1,041 open jobs · 138 companies · Haszno Score 62/100
+1,046 open jobs · 140 companies · Haszno Score 62/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **64** · 🆕
+- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **64** · 🆕
+- [Področni podsekretar - DM 9501 v Oddelku za projekte (m/ž)](https://haszno.com/hu/allasok/kulso/805555) – JŠRIPS RS – Ljubljana · **59** · 🆕
+- [Vodja okoljske skladnosti (m/ž)](https://haszno.com/hu/allasok/kulso/805554) – Reciklarna d.o.o. – Brežice · **66** · 🆕
+- [Svetovalec za pravne zadeve (m/ž)](https://haszno.com/hu/allasok/kulso/805553) – Reciklarna d.o.o. – Brežice · **66** · 🆕
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -472,6 +480,12 @@ Haszno Score: **64**/100
 - [Samostojni knjigovodja (m/ž)](https://haszno.com/hu/allasok/kulso/543717) – Ljubljana, Celje · **61**
 - [Elektro monter na terenu - Osrednja Slovenija (m/ž)](https://haszno.com/hu/allasok/kulso/543252) – Osrednjeslovenska · **64**
 
+## JŠRIPS RS (1)
+
+Haszno Score: **59**/100
+
+- [Področni podsekretar - DM 9501 v Oddelku za projekte (m/ž)](https://haszno.com/hu/allasok/kulso/805555) – Ljubljana · **59** · 🆕
+
 ## Juteks d.o.o. (1)
 
 Haszno Score: **56**/100
@@ -648,6 +662,13 @@ Haszno Score: **63**/100
 - [FARMACEVTSKI DELAVEC v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554185) – Novo mesto · **57**
 - [SAMOSTOJNI STROKOVNI SODELAVEC v Kakovosti v obratu Ljutomer, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/552726) – Ljutomer · **57**
 - [SAMOSTOJNI STROKOVNI SODELAVEC v Oddelku za pakiranje, Pogodbena proizvodnja (m/ž)](https://haszno.com/hu/allasok/kulso/543697) – Novo mesto · **61**
+
+## Kuehne+Nagel d.o.o. (2)
+
+Haszno Score: **64**/100
+
+- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Zgornji Brnik · **64** · 🆕
+- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Zgornji Brnik · **64** · 🆕
 
 ## Lagardère Travel Retail Slovenia d.o.o. (2)
 
@@ -919,14 +940,16 @@ Haszno Score: **59**/100
 - [Preddelavec - operater (m/ž)](https://haszno.com/hu/allasok/kulso/543982) – Medvode · **59**
 - [Preddelavec - operater (m/ž)](https://haszno.com/hu/allasok/kulso/543981) – Medvode · **59**
 
-## Reciklarna d.o.o. (4)
+## Reciklarna d.o.o. (6)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Strojnik (m/ž) PE Ljubljana](https://haszno.com/hu/allasok/kulso/772011) – PE Ljubljana družbe Reciklarna d.o.o. · **64**
-- [Strojnik (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543263) – PE Logatec družbe Reciklarna d.o.o. · **62**
-- [Pomožni vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543262) – PE Logatec družbe Reciklarna d.o.o. · **62**
-- [Strojnik / vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543261) – PE Logatec družbe Reciklarna d.o.o. · **62**
+- [Vodja okoljske skladnosti (m/ž)](https://haszno.com/hu/allasok/kulso/805554) – Brežice · **66** · 🆕
+- [Svetovalec za pravne zadeve (m/ž)](https://haszno.com/hu/allasok/kulso/805553) – Brežice · **66** · 🆕
+- [Strojnik (m/ž) PE Ljubljana](https://haszno.com/hu/allasok/kulso/772011) – PE Ljubljana družbe Reciklarna d.o.o. · **66**
+- [Strojnik (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543263) – PE Logatec družbe Reciklarna d.o.o. · **64**
+- [Pomožni vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543262) – PE Logatec družbe Reciklarna d.o.o. · **64**
+- [Strojnik / vzdrževalec (m/ž) PE Logatec](https://haszno.com/hu/allasok/kulso/543261) – PE Logatec družbe Reciklarna d.o.o. · **64**
 
 ## REM d.o.o. (1)
 

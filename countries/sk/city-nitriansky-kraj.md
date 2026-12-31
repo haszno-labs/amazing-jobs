@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-147 open jobs · 96 companies · Haszno Score 73/100
+148 open jobs · 96 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805395) – ČSOB Finančná skupina – Nitriansky kraj · **76** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -108,10 +112,11 @@ Haszno Score: **71**/100
 
 - [Area Manager Pharma Zapadné Slovensko](https://haszno.com/hu/allasok/kulso/587120) – Bratislavský kraj, Trenčiansky kraj, Nitriansky kraj · **71**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805395) – Nitriansky kraj · **76** · 🆕
 - [Reprezentant ČSOB Poisťovne pre západné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639165) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76**
 - [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588231) – Nitriansky kraj · **67**
 - [Vzťahový manažér pre Poštovú banku - región juh (M/Ž)](https://haszno.com/hu/allasok/kulso/585161) – Nitriansky kraj · **71**

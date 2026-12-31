@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-278 open jobs · 172 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+279 open jobs · 172 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,13 +150,13 @@ Haszno Score: **70**/100
 
 ## Bosch (5)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
 - [CNC operátor](https://haszno.com/hu/allasok/kulso/599205) – Maklár · **86**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **90**
-- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
+- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **90**
 
 ## Boss Hungaria Kft. (1)
 
@@ -346,9 +346,9 @@ Haszno Score: **78**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **75**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **70**
 
 ## Faerch Hungary Kft. (2)
 
@@ -408,9 +408,9 @@ Haszno Score: **76**/100
 
 ## FrieslandCampina (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **75**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **70**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **75**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
@@ -457,9 +457,9 @@ Haszno Score: **78**/100
 
 ## HAJDU Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **78**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **73**
 
 ## Harman Professional Kft. (1)
 
@@ -498,10 +498,11 @@ Haszno Score: **78**/100
 
 - [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **78**
 
-## Humán Centrum Kft. (12)
+## Humán Centrum Kft. (13)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/805994) – Veszprém · **86**
 - [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Veszprém · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/747890) – Újhartyán · **84**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **88**

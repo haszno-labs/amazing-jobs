@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-168 open jobs · 100 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+170 open jobs · 101 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **70**
+- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **65**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -251,9 +251,9 @@ Haszno Score: **58**/100
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **70**
+- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **65**
 
 ## Haema Plasma Kft. (2)
 
@@ -349,9 +349,9 @@ Haszno Score: **64**/100
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **72**
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **67**
 
 ## Márta Mária Otthon (1)
 
@@ -459,9 +459,9 @@ Haszno Score: **78**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **73**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -560,11 +560,11 @@ Haszno Score: **73**/100
 
 ## Semmelweis University (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **77**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **77**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **77**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **72**
 
 ## Skin + Me (1)
 
@@ -627,6 +627,13 @@ Haszno Score: **60**/100
 Haszno Score: **77**/100
 
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **77**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
+
+Haszno Score: **78**/100
+
+- [Szociális gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/806074) – Budapest · **78**
+- [Szociális Gondozó és ápoló- foglalkoztatás segítő (X. ker.)](https://haszno.com/hu/allasok/kulso/806071) – Budapest · **78**
 
 ## University of Debrecen (1)
 

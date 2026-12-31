@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-40 open jobs · 24 companies · Haszno Score 73/100
+41 open jobs · 25 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,6 +64,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Kontrolór kvality na dohodu \| 7,20 €hod. + príplatky \| Nástupný bonus 200 €](https://haszno.com/hu/allasok/kulso/564290) – Dolný Kubín · **70**
+
+## KAMAC s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Pracovník/čka v e-shope](https://haszno.com/hu/allasok/kulso/805702) – Matúškova, Dolný Kubín · **71**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 

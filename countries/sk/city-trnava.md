@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-284 open jobs · 153 companies · Haszno Score 74/100
+293 open jobs · 158 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,6 +10,13 @@ Haszno Score: **80**/100
 
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/585730) – Trnava · **81**
 - [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **79**
+
+## 3D ortodoncia, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Zdravotná sestra/ brat, dentálna hygienička/hygienik, zdravotnícky asistent/ka](https://haszno.com/hu/allasok/kulso/805405) – Poliklinika Družba, Starohájska, Trnava · **82**
+- [Zdravotná sestra/ brat, dentálna hygienička/hygienik, zdravotnícky asistent/ka](https://haszno.com/hu/allasok/kulso/805391) – Poliklinika Družba, Starohájska, Trnava · **82**
 
 ## A&amp;A Telepartners s. r. o. (1)
 
@@ -105,6 +112,12 @@ Haszno Score: **74**/100
 Haszno Score: **79**/100
 
 - [Prijímací technik / prijímacia technička – bežné opravy](https://haszno.com/hu/allasok/kulso/608889) – Trnava · **79**
+
+## Beauty Shop s.r.o. - PUPA MILANO (1)
+
+Haszno Score: **84**/100
+
+- [Predajca/Predajkyňa kozmetiky Trnava OC Arena](https://haszno.com/hu/allasok/kulso/805573) – Trnava · **84**
 
 ## BEGAM, spol. s r.o. (1)
 
@@ -481,10 +494,11 @@ Haszno Score: **73**/100
 
 - [Pracovník prevádzky (m/ž) - obchodný dom v Trnave (Trstínska)](https://haszno.com/hu/allasok/kulso/544841) – Trnava · **73**
 
-## Ko.Ma.Co-sk s.r.o. (1)
+## Ko.Ma.Co-sk s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Predavač/ka v obchode s potravinami - predajňa Špačince](https://haszno.com/hu/allasok/kulso/805710) – Trnava · **82**
 - [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Trnava · **82**
 
 ## KONN s.r.o. (1)
@@ -508,10 +522,12 @@ Haszno Score: **72**/100
 - [Zodpovedný/á farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582049) – Trnava · **73**
 - [Farmaceutický/á laborant/ka - Trnava](https://haszno.com/hu/allasok/kulso/552564) – Trnava · **71**
 
-## Lindström, s.r.o. (3)
+## Lindström, s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
+- [Pracovník (pracovníčka) rohožovej práčovne - pridaj sa k nášmu tímu a získaj stabilnú prácu! Práca s vecnými bremenami!](https://haszno.com/hu/allasok/kulso/805568) – Trnava · **86**
+- [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/805560) – Trnava · **86**
 - [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/588326) – Trnava · **77**
 - [Pre technikov údržby hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554772) – Trnava · **79**
 - [Pre pracovníkov rohožovej práčovne hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554770) – Trnava · **76**
@@ -537,6 +553,12 @@ Haszno Score: **73**/100
 
 - [Vývojový senior konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/543726) – Trnava · **73**
 - [Senior Project Quality Engineer/-ka](https://haszno.com/hu/allasok/kulso/543297) – Trnava · **73**
+
+## Lycos Malt s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Pracovník/pracovníčka expedície](https://haszno.com/hu/allasok/kulso/805582) – Trnava · **75**
 
 ## MAGNUS GAME, s.r.o. (2)
 
@@ -664,6 +686,12 @@ Haszno Score: **71**/100
 
 - [CNC obrábač, Trnava/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/585388) – Trnava · **70**
 - [Údržbár Trnava-HPP/IČO/ bonusy /dlhodobá práca/3 zmeny!!](https://haszno.com/hu/allasok/kulso/585170) – Trnava · **71**
+
+## Panta Rhei, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Brigádnik/brigádnička do Café Dias City Arena v Trnave – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/805406) – City Aréna, Kollárova, Trnava · **86**
 
 ## PERFORA s.r.o. (1)
 
@@ -956,6 +984,12 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Referent/ka finančnej učtárne - hlavný/á účtovník, účtovníčka](https://haszno.com/hu/allasok/kulso/546909) – Bučianska, Trnava · **71**
+
+## Ústredie práce, sociálnych vecí a rodiny SR (1)
+
+Haszno Score: **69**/100
+
+- [Zamestnanec/zamestnankyňa pri výkone práce vo verejnom záujme – koordinátor/koordinátorka ochrany detí pred násilím v rámci Národného projektu](https://haszno.com/hu/allasok/kulso/805802) – Úrad práce, sociálnych vecí a rodiny, Jána Bottu, Trnava · **69**
 
 ## VisionX by FASHIONOPTIC (1)
 

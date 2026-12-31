@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-60 open jobs · 48 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+61 open jobs · 49 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,6 +136,12 @@ Haszno Score: **81**/100
 
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **81**
 
+## Howmet-Köfém Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/806008) – Székesfehérvár · remote · **86**
+
 ## HSP Group (1)
 
 Haszno Score: **81**/100
@@ -175,9 +181,9 @@ Haszno Score: **78**/100
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **70**
+- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **66**
 
 ## Merkbau Zrt. (1)
 

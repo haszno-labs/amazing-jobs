@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+163 open jobs · 102 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
@@ -22,8 +22,6 @@
 - [Docente Instalaciones eléctricas virtual Jornada AM](https://haszno.com/hu/allasok/kulso/788449) – Aprende Institute – Mexico · **77** · 🆕
 - [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Welo Global – Mexico · remote · **83** · 🆕
 - [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Aprende Institute – Mexico · **77** · 🆕
-- [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/788468) – Dropbox – Mexico · **77** · 🆕
-- [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Assessment Systems Corporation – Mexico · **70** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -78,7 +76,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Mexico · **70** · 🆕
+- [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Mexico · **70**
 
 ## Baufest (1)
 
@@ -221,7 +219,7 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/790375) – Mexico · remote · **80**
-- [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/788468) – Mexico · **77** · 🆕
+- [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/788468) – Mexico · **77**
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80**
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
 
@@ -615,12 +613,11 @@ Haszno Score: **65**/100
 
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/602863) – Mexico · **65**
 
-## Twilio (2)
+## Twilio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **75**
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **70**
 
 ## Valtech (1)
 
@@ -671,9 +668,9 @@ Haszno Score: **78**/100
 
 ## Workera AI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Mexico · remote · **69**
+- [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Mexico · remote · **67**
 
 ## Zaelab (1)
 

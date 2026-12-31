@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-30 open jobs · 19 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+30 open jobs · 19 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,9 +34,9 @@ Haszno Score: **70**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **72**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **67**
 
 ## Flextronics International Kft. (4)
 
@@ -104,9 +104,9 @@ Haszno Score: **84**/100
 
 ## Praktiker (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **73**
+- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **68**
 
 ## Rheinmetall (8)
 
@@ -129,6 +129,6 @@ Haszno Score: **75**/100
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **78**
+- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **73**

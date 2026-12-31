@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-255 open jobs · 172 companies · Haszno Score 72/100
+258 open jobs · 173 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,13 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/772430) – Komenského 1033/29, Levice · **72**
+
+## 3D ortodoncia, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Zdravotná sestra/ brat, dentálna hygienička/hygienik, zdravotnícky asistent/ka](https://haszno.com/hu/allasok/kulso/805405) – Poliklinika Družba, Starohájska, Trnava · **82**
+- [Zdravotná sestra/ brat, dentálna hygienička/hygienik, zdravotnícky asistent/ka](https://haszno.com/hu/allasok/kulso/805391) – Poliklinika Družba, Starohájska, Trnava · **82**
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -355,10 +362,11 @@ Haszno Score: **69**/100
 
 - [Sestra – ambulancia všeobecného lekárstva pre dospelých](https://haszno.com/hu/allasok/kulso/578905) – Poliklinika Mýtna, Mýtna, Bratislava · **69**
 
-## ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. (2)
+## ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Psycholog ve zdravotnictví](https://haszno.com/hu/allasok/kulso/805814) – Úvalská, Strašnice · **82**
 - [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **79**
 - [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **79**
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-196 open jobs · 115 companies · Haszno Score 75/100
+197 open jobs · 115 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,9 +63,9 @@ Haszno Score: **80**/100
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **83**
+- [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **78**
 
 ## Baker McKenzie (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **75**/100
 
 ## Generali (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **75**
+- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **70**
 
 ## Gondozási Központ Szentendre (1)
 
@@ -400,9 +400,9 @@ Haszno Score: **76**/100
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **70**
+- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **65**
 
 ## Jobmate (1)
 
@@ -463,7 +463,7 @@ Haszno Score: **87**/100
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
-- [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
+- [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
@@ -721,9 +721,9 @@ Haszno Score: **75**/100
 
 ## Tiszasas Községi Önkormányzat (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Család- és Gyermekjóléti Szolgálat](https://haszno.com/hu/allasok/kulso/575278) – Tiszasas · **78**
+- [Család- és Gyermekjóléti Szolgálat](https://haszno.com/hu/allasok/kulso/575278) – Tiszasas · **73**
 
 ## TRIDELTA CAMPUS HERMSDORF (2)
 
@@ -738,10 +738,11 @@ Haszno Score: **71**/100
 
 - [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **71**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
 
 Haszno Score: **76**/100
 
+- [Parkfenntartási-Közterületi szolgáltatási munkatárs – segédmunka (XI. ker.)](https://haszno.com/hu/allasok/kulso/806066) – Budapest · **75**
 - [Lakossági kérdezőbiztos munkatárs (X., XIV. &amp; XIX. ker.)](https://haszno.com/hu/allasok/kulso/796358) – Budapest · **76**
 
 ## Újpetre Község Önkormányzata (1)

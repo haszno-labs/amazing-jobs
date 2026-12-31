@@ -1,12 +1,17 @@
 # Estonia – Észtország
 
-1,034 open jobs · 346 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,043 open jobs · 347 companies · Haszno Score 58/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
+- [Kaubapaigutaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805421) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805420) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/805419) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Senior Data Engineer (Risk Data Service) (m/f/d)](https://haszno.com/hu/allasok/kulso/805418) – Riverty – Estonia · remote · **66** · 🆕
+- [Senior Software Engineer (Risk Data Service team) (m/f/d)](https://haszno.com/hu/allasok/kulso/805417) – Riverty – Estonia · **58** · 🆕
 - [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – RWS Group – Estonia · **77** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – PSI CRO – Estonia · **80** · 🆕
 
@@ -426,6 +431,12 @@ Haszno Score: **56**/100
 
 - [Haldusjuht](https://haszno.com/hu/allasok/kulso/612037) – Estonia · remote · **56**
 
+## Eastcon AG Eesti OÜ (1)
+
+Haszno Score: **62**/100
+
+- [Tootekonsultant-müügiesindaja](https://haszno.com/hu/allasok/kulso/805422) – Tallinn · remote · **62**
+
 ## Eesti Geoloogiateenistus (1)
 
 Haszno Score: **59**/100
@@ -587,10 +598,11 @@ Haszno Score: **56**/100
 
 - [Müügi- ja kliendisuhete koordinator / Müügispetsialist](https://haszno.com/hu/allasok/kulso/612039) – Estonia · **56**
 
-## Fontes PMP (7)
+## Fontes PMP (8)
 
 Haszno Score: **56**/100
 
+- [Koolijuht (Rocca al Mare Kool)](https://haszno.com/hu/allasok/kulso/805723) – Estonia · **58**
 - [Riskijuht (Elering)](https://haszno.com/hu/allasok/kulso/791196) – Estonia · **58**
 - [Group CFO (Askend)](https://haszno.com/hu/allasok/kulso/753879) – Estonia · **58**
 - [Elektriehituse ärijuht (Viru Energo)](https://haszno.com/hu/allasok/kulso/753878) – Estonia · **58**
@@ -1723,10 +1735,13 @@ Haszno Score: **59**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **59**
 
-## Rimi Eesti Food AS (59)
+## Rimi Eesti Food AS (62)
 
 Haszno Score: **71**/100
 
+- [Kaubapaigutaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805421) – Estonia · **74** · 🆕
+- [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805420) – Estonia · **74** · 🆕
+- [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/805419) – Estonia · **74** · 🆕
 - [Kokk-pagar - Postimaja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/791190) – Estonia · **74**
 - [E-poe komplekteerija - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785832) – Estonia · remote · **74**
 - [Kaubapaigutaja - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/785831) – Estonia · **74**
@@ -1787,13 +1802,15 @@ Haszno Score: **71**/100
 - [E-poe kuller - Lõunakeskuse RImi Hüpermarket](https://haszno.com/hu/allasok/kulso/590288) – Estonia · **72**
 - [E-poe kuller (käsundusleping) - Auriga Rimi Supermarket](https://haszno.com/hu/allasok/kulso/590287) – Estonia · **72**
 
-## Riverty (3)
+## Riverty (5)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer (Payments) (m/f/d)](https://haszno.com/hu/allasok/kulso/591974) – Estonia · remote · **59**
-- [IT Support Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/590441) – Estonia · remote · **62**
-- [Software Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/590276) – Estonia · remote · **62**
+- [Senior Data Engineer (Risk Data Service) (m/f/d)](https://haszno.com/hu/allasok/kulso/805418) – Estonia · remote · **66** · 🆕
+- [Senior Software Engineer (Risk Data Service team) (m/f/d)](https://haszno.com/hu/allasok/kulso/805417) – Estonia · **58** · 🆕
+- [Senior Software Engineer (Payments) (m/f/d)](https://haszno.com/hu/allasok/kulso/591974) – Estonia · remote · **61**
+- [IT Support Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/590441) – Estonia · remote · **64**
+- [Software Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/590276) – Estonia · remote · **64**
 
 ## RM tools, UAB (1)
 
@@ -2022,10 +2039,11 @@ Haszno Score: **61**/100
 - [Tooteomanik (veebiplatvormide ja iseteenindusportaalide teenuse üksus)](https://haszno.com/hu/allasok/kulso/591562) – Estonia · remote · **64**
 - [Vanemarendaja (hädaabiteenuse üksus)](https://haszno.com/hu/allasok/kulso/590482) – Estonia · remote · **64**
 
-## Siseturvalisuse karjäärikeskus (20)
+## Siseturvalisuse karjäärikeskus (21)
 
 Haszno Score: **55**/100
 
+- [Viru-Nigula valla piirkonnapolitseinik](https://haszno.com/hu/allasok/kulso/805607) – Estonia · **58**
 - [Ida-Harju politseijaoskonna piirkonnapolitseinik](https://haszno.com/hu/allasok/kulso/775665) – Estonia · **58**
 - [Kriisivalmiduse osakonna nõunik](https://haszno.com/hu/allasok/kulso/753876) – Estonia · **58**
 - [Rahandusosakonna ekspert](https://haszno.com/hu/allasok/kulso/636398) – Estonia · **56**
@@ -2399,10 +2417,11 @@ Haszno Score: **56**/100
 - [Loodusõpetuse õpetaja](https://haszno.com/hu/allasok/kulso/636396) – Estonia · **56**
 - [Kunstiõpetaja](https://haszno.com/hu/allasok/kulso/636393) – Estonia · **56**
 
-## Tallinna Linnatransport (1)
+## Tallinna Linnatransport (2)
 
-Haszno Score: **41**/100
+Haszno Score: **43**/100
 
+- [JUHTIMISKESKUSE ELEKTRIDISPETŠER](https://haszno.com/hu/allasok/kulso/805423) – Estonia · **44**
 - [KÜBERTURBE JUHT](https://haszno.com/hu/allasok/kulso/591877) – Estonia · **41**
 
 ## Tallinna Linnavaraamet (1)

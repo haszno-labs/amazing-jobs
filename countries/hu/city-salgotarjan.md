@@ -1,6 +1,6 @@
 # Salgótarján · Hungary – Magyarország
 
-25 open jobs · 12 companies · Haszno Score 80/100
+26 open jobs · 13 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,6 +69,12 @@ Haszno Score: **76**/100
 Haszno Score: **62**/100
 
 - [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **62**
+
+## POSTAAUTÓ DUNA ZRT. (1)
+
+Haszno Score: **84**/100
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **84**
 
 ## Raiffeisen Bank Zrt. (1)
 

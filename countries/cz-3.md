@@ -1,10 +1,48 @@
 # Czechia – Csehország
 
-7,786 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+7,789 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Projekce Guňka s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Inženýr/Inženýrka projektant/projektantka inženýrských děl](https://haszno.com/hu/allasok/kulso/564946) – Ostrava · **70**
+
+## Proks Plastic, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [obslužný personál](https://haszno.com/hu/allasok/kulso/558748) – Obříství · **67**
+
+## Propagační podnik Hradec Králové s.r.o. (9)
+
+Haszno Score: **70**/100
+
+- [FAKTURANT / FAKTURANTKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563496) – Hradec Králové · **68**
+- [Vedoucí seřizovač/ technik- pracovní pozice vhodná i pro OZP](https://haszno.com/hu/allasok/kulso/563465) – Hradec Králové · **71**
+- [PRACOVNÍK / PRACOVNICE MANIPULACE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563457) – Hradec Králové · **68**
+- [MISTR/ MISTROVÁ DÍLNY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562622) – Hradec Králové · **73**
+- [SEŘIZOVAČ / SEŘIZOVAČKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562609) – Hradec Králové · **68**
+- [OBSLUHA BLISTROVACÍHO STROJE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562602) – Hradec Králové · **71**
+- [ASISTENT/ ASISTENTKA VEDENÍ FIRMY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562595) – Hradec Králové · **71**
+- [VÝSTUPNÍ KONTROLA / KOMPLETACE - vyhrazeno pro OZP](https://haszno.com/hu/allasok/kulso/562588) – Hradec Králové · **71**
+- [PRACOVNÍK/CE ZÁSOBOVÁNÍ - ŘIDIČ/KA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562578) – Hradec Králové · **68**
+
+## PRORESTA, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Automechanik - karosář M/Ž](https://haszno.com/hu/allasok/kulso/562338) – Příbram · **64**
+
+## PROROK SPORT, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Pracovník úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/558601) – Dolní Bečva · **70**
 
 ## ProSmile Clinic, s. r. o. (2)
 
@@ -4853,12 +4891,6 @@ Haszno Score: **77**/100
 Haszno Score: **60**/100
 
 - [Rozpočtář, kalkulant staveb (m/ž)](https://haszno.com/hu/allasok/kulso/563525) – Frýdlant nad Ostravicí · **60**
-
-## Tepsivo s.r.o. (1)
-
-Haszno Score: **69**/100
-
-- [Office Manager / Office Managerka a asistent/ka CEO](https://haszno.com/hu/allasok/kulso/542157) – Praha · **69**
 
 ## TEPVOS, spol. s r.o. (1)
 

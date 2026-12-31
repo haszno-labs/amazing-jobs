@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-317 open jobs · 195 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
+313 open jobs · 193 companies · Haszno Score 71/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [TECNICO DE PLANEJAMENTO](https://haszno.com/hu/allasok/kulso/802521) – VINCI Energies – Brazil · **63** · 🆕
 - [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/802526) – Community Sports Partners – Brazil · **73** · 🆕
@@ -40,7 +40,6 @@
 - [\[Job - 32084\] FullStack .NET Tech Lead, Brazil](https://haszno.com/hu/allasok/kulso/788414) – CI&amp;T – Brazil · **77** · 🆕
 - [AGILISTA](https://haszno.com/hu/allasok/kulso/788433) – Quality Digital – Brazil · **73** · 🆕
 - [\[Cross Sell\] Analista de Cobrança Sênior (Operações Banco)](https://haszno.com/hu/allasok/kulso/788465) – Contabilizei – Brazil · **77** · 🆕
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788479) – Improvado – Brazil · **75** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -122,13 +121,6 @@ Haszno Score: **70**/100
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **70**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **70**
 - [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **70**
-
-## Akamai Technologies (2)
-
-Haszno Score: **70**/100
-
-- [Senior Applications Programmer](https://haszno.com/hu/allasok/kulso/573539) – Brazil · **70**
-- [Associate Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573491) – Brazil · **70**
 
 ## ALGAR (2)
 
@@ -541,13 +533,6 @@ Haszno Score: **72**/100
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **72**
 
-## Fortive (2)
-
-Haszno Score: **70**/100
-
-- [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **70**
-- [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **70**
-
 ## Founder Institute (2)
 
 Haszno Score: **73**/100
@@ -685,7 +670,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788479) – Brazil · **75** · 🆕
+- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788479) – Brazil · **75**
 
 ## INDT INNOVATION &amp; TECH SERVICES (1)
 
@@ -818,9 +803,9 @@ Haszno Score: **63**/100
 
 ## Mercado Livre Brasil (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Especialista de Automação e Inteligência Artificial - Mercado Envios](https://haszno.com/hu/allasok/kulso/522973) – Osasco, São Paulo, Brazil · **64**
+- [Especialista de Automação e Inteligência Artificial - Mercado Envios](https://haszno.com/hu/allasok/kulso/522973) – Osasco, São Paulo, Brazil · **59**
 
 ## Mercos (1)
 

@@ -23,7 +23,7 @@ Haszno Score: **87**/100
 - [Logisztikai gyakornok - ügyfélkapcsolati iroda](https://haszno.com/hu/allasok/kulso/599196) – Hatvan · **86**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
-- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
+- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **90**
 
 ## Delogist Kft. (1)
 

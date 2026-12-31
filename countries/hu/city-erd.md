@@ -68,9 +68,9 @@ Haszno Score: **88**/100
 
 ## SZOCIÁLIS GONDOZÓ KÖZPONT (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [szervezeti egységvezető](https://haszno.com/hu/allasok/kulso/575288) – Érd · **72**
+- [szervezeti egységvezető](https://haszno.com/hu/allasok/kulso/575288) – Érd · **67**
 
 ## Timar Vaskereskedelmi Kft. (1)
 

@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-274 open jobs · 164 companies · Haszno Score 73/100
+280 open jobs · 170 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -153,6 +153,12 @@ Haszno Score: **72**/100
 
 - [QA Engineer - junior/medior m/f](https://haszno.com/hu/allasok/kulso/594482) – Kálov 356, Žilina · **68**
 - [QA Tester Brigádnik (študent/študentka / part-time)](https://haszno.com/hu/allasok/kulso/588116) – Kálov 356, Žilina · **75**
+
+## COOP Jednota (1)
+
+Haszno Score: **66**/100
+
+- [Predavač/predavačka v predajni Supermarket Žilina, Predmestská 71, týždenný pracovný úväzok 35,00 hod.](https://haszno.com/hu/allasok/kulso/805695) – Žilina · **66**
 
 ## ČSOB Finančná skupina (2)
 
@@ -403,6 +409,12 @@ Haszno Score: **61**/100
 
 - [Predavačka 1090€ Žilina Hájik JANUS NÁPOJE](https://haszno.com/hu/allasok/kulso/557768) – Hájik, Žilina · **61**
 
+## KANTHAKA-GASTRO s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Čašník / Čašníčka v montessori detskom kútiku](https://haszno.com/hu/allasok/kulso/805699) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **77**
+
 ## KAZAČOK, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -440,6 +452,12 @@ Haszno Score: **79**/100
 - [Špecialista/ka zákazníckej podpory účtovného programu OMEGA](https://haszno.com/hu/allasok/kulso/608892) – Bytčická, Žilina · **82**
 - [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – Bytčická, Žilina · **82**
 - [Business Owner pre KROS stavebné riešenia](https://haszno.com/hu/allasok/kulso/592566) – Bytčická, Žilina · **73**
+
+## LAMA SK a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Upratovač v obchodnom reťazci Metro Žilina](https://haszno.com/hu/allasok/kulso/805706) – Žilina · **76**
 
 ## LCH &amp; LO s.r.o. (1)
 
@@ -678,6 +696,12 @@ Haszno Score: **79**/100
 - [Vodič VZV Žilina,HPP/3 zmeny ! až 1200€ netto !](https://haszno.com/hu/allasok/kulso/576416) – Žilina · **79**
 - [Zvárač ZM1 – Žilina,1370€HPP/3 zmeny !](https://haszno.com/hu/allasok/kulso/574956) – Žilina · **79**
 
+## Panta Rhei, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Brigádnik/brigádnička do Café Dias Aupark v Žiline – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/805410) – Aupark Žilina, Veľká Okružná, Žilina · **86**
+
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
 Haszno Score: **56**/100
@@ -785,6 +809,12 @@ Haszno Score: **61**/100
 Haszno Score: **65**/100
 
 - [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **65**
+
+## Reiwag Facility Service Sk s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Upratovačka/upratovač](https://haszno.com/hu/allasok/kulso/805562) – Žilina · **77**
 
 ## Renovo Group s. r. o. (1)
 
@@ -981,6 +1011,12 @@ Haszno Score: **82**/100
 
 - [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Žilina · **84**
 - [Akvizičný leasingový manažér (M/Ž) pre región Orava a Kysuce](https://haszno.com/hu/allasok/kulso/587871) – Žilina · **79**
+
+## TCHIBO SLOVENSKO spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme Predajkyňu/Predajcu do Tchibo obchodu](https://haszno.com/hu/allasok/kulso/805691) – Aupark Žilina, Veľká Okružná, Žilina · **71**
 
 ## teamative Slovakia s. r. o. (1)
 

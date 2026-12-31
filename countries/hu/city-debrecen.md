@@ -20,9 +20,9 @@ Haszno Score: **80**/100
 
 ## ALDI (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **77**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **72**
 
 ## ALDI International IT Services (Hungary) (1)
 

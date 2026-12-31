@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-478 open jobs · 278 companies · Haszno Score 73/100
+479 open jobs · 279 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1271,6 +1271,12 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Operátor výroby - Robotník v Čabe na 12 hod zmeny. Vyrábajú sa keramické výrobky. (M/ž)](https://haszno.com/hu/allasok/kulso/579252) – Čab · **71**
+
+## Polnovakia Agrar, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme operátora výroby pre výrobu kŕmnych zmesí v Spišských Vlachoch](https://haszno.com/hu/allasok/kulso/805402) – Okolie 9, Spišské Vlachy · **84**
 
 ## Porsche Werkzeugbau s. r. o. (3)
 

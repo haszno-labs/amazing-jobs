@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-369 open jobs · 222 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+370 open jobs · 223 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -178,9 +178,9 @@ Haszno Score: **68**/100
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **68**
+- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **63**
 
 ## Bro Hungary Kft. (1)
 
@@ -196,9 +196,9 @@ Haszno Score: **78**/100
 
 ## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **80**
+- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **75**
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
@@ -208,9 +208,9 @@ Haszno Score: **75**/100
 
 ## BUDAPESTI SZENT MARGIT KÓRHÁZ (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **78**
+- [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **73**
 
 ## Bunge Zrt. (5)
 
@@ -361,9 +361,9 @@ Haszno Score: **69**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **75**
+- [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **70**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Paks · **81**
 
 ## Eaton (3)
@@ -572,10 +572,10 @@ Haszno Score: **70**/100
 
 ## Grant Thornton (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/663950) – Budapest · **75**
-- [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **75**
+- [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **70**
 
 ## Grawe Eletbiztosito Zrt. (1)
 
@@ -624,6 +624,12 @@ Haszno Score: **71**/100
 Haszno Score: **81**/100
 
 - [Global Outperformer Development Program – Finance &amp; Commercial Track (Hungarian language required)](https://haszno.com/hu/allasok/kulso/589109) – Budapest · **81**
+
+## Howmet-Köfém Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/806001) – Székesfehérvár · **88**
 
 ## Hubner H Kft. (1)
 

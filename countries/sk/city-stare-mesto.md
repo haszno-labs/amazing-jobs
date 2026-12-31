@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-35 open jobs · 30 companies · Haszno Score 72/100
+36 open jobs · 31 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,6 +81,12 @@ Haszno Score: **75**/100
 Haszno Score: **61**/100
 
 - [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **61**
+
+## FaxCopy a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Odborný predajca (ž/m)](https://haszno.com/hu/allasok/kulso/805801) – Aupark Košice \| nákupno-zábavné centrum, Námestie osloboditeľov, Staré Mesto · **84**
 
 ## FIVESTARLIVING s.r.o. (1)
 

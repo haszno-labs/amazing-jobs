@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-512 open jobs · 256 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+512 open jobs · 257 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 
 ## 1.day s.r.o. (7)
@@ -227,6 +228,12 @@ Haszno Score: **78**/100
 - [Vedúci predajne (ž/m) Trainee - Trenčiansky kraj](https://haszno.com/hu/allasok/kulso/576665) – Trenčiansky kraj · **79**
 - [Vedúci predajne (ž/m) Trainee - Prešov](https://haszno.com/hu/allasok/kulso/546377) – Prešov · **82**
 
+## BizLink Group (1)
+
+Haszno Score: **71**/100
+
+- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – Greater Trencin Area · **71** · 🆕
+
 ## BL INT, s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -317,10 +324,12 @@ Haszno Score: **76**/100
 
 - [Predavač/ka v značkovej predajni GARMIN - dočasný zástup](https://haszno.com/hu/allasok/kulso/567194) – Bratislava-Avion, Ivanská cesta, Ružinov · **76**
 
-## COOP Jednota (3)
+## COOP Jednota (5)
 
-Haszno Score: **57**/100
+Haszno Score: **61**/100
 
+- [Predavač/predavačka v predajni MIX, Zamarovce na týždenný skrátený úväzok 30,00 hod.](https://haszno.com/hu/allasok/kulso/805696) – Zamarovce · **66**
+- [Predavač/predavačka v predajni Supermarket Žilina, Predmestská 71, týždenný pracovný úväzok 35,00 hod.](https://haszno.com/hu/allasok/kulso/805695) – Žilina · **66**
 - [Predavač/predavačka v predajni MIX, Fačkov na týždenný skrátený úväzok 30,00 hod.,](https://haszno.com/hu/allasok/kulso/609170) – Fačkov · **64**
 - [Vedúci-vedúca predajne Potraviny COOP Jednota Liptovské Revúce](https://haszno.com/hu/allasok/kulso/595261) – Liptovské Revúce · **52**
 - [Predavač/Predavačka v obslužnom úseku - predajňa Tempo Nitra](https://haszno.com/hu/allasok/kulso/574737) – Nitra · **56**
@@ -488,9 +497,9 @@ Haszno Score: **69**/100
 
 ## EU Poultry s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Sales Manager / Obchodný manažér / Key Account Manager](https://haszno.com/hu/allasok/kulso/582033) – Digital Park II, Einsteinova, Petržalka · **77**
+- [Sales Manager / Obchodný manažér / Key Account Manager](https://haszno.com/hu/allasok/kulso/582033) – Digital Park II, Einsteinova, Petržalka · **79**
 
 ## EUROPERSONAL (1)
 
@@ -822,10 +831,11 @@ Haszno Score: **77**/100
 
 - [Hľadáš brigádu? Brigáduj na našej predajni a zarob si počas celého roka!](https://haszno.com/hu/allasok/kulso/574841) – Bratislava · **77**
 
-## Ko.Ma.Co-sk s.r.o. (2)
+## Ko.Ma.Co-sk s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Predavač/ka v obchode s potravinami - predajňa Špačince](https://haszno.com/hu/allasok/kulso/805710) – Trnava · **82**
 - [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Trnava · **82**
 - [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Modra · **73**
 
@@ -903,20 +913,16 @@ Haszno Score: **76**/100
 
 - [Senior sales and business manager](https://haszno.com/hu/allasok/kulso/609107) – Bratislavský kraj · **76**
 
-## Lidl Slovenská republika, s.r.o. (10)
+## Lidl Slovenská republika, s.r.o. (6)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/778089) – Moldava nad Bodvou · **74**
 - [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **69**
 - [Asistent manažéra predajne (m/ž), Žilina](https://haszno.com/hu/allasok/kulso/543314) – Žilina · **67**
 - [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **67**
-- [Asistent manažéra predajne (m/ž), Turzovka](https://haszno.com/hu/allasok/kulso/543312) – Turzovka · **67**
 - [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/542891) – Moldava nad Bodvou · **69**
-- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **64**
-- [Otvor s nami novú predajňu\: Predavač - pokladník (m/ž), Košťany nad Turcom](https://haszno.com/hu/allasok/kulso/541456) – Košťany nad Turcom · **64**
 - [Brigáda pre študenta v predajni (m/ž), Revúca](https://haszno.com/hu/allasok/kulso/541455) – Revúca · **69**
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **67**
 
 ## Lindström, s.r.o. (2)
 

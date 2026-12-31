@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-40 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+41 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,10 +75,11 @@ Haszno Score: **73**/100
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **73**
 
-## Humán Centrum Kft. (1)
+## Humán Centrum Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
+- [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/805994) – Veszprém · **86**
 - [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Veszprém · **77**
 
 ## Job Force Iskolaszövetkezet (1)

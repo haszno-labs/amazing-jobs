@@ -1,11 +1,13 @@
 # Portugal – Portugália
 
-71 open jobs · 45 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+73 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – NOS – Portugalia · **74** · 🆕
+- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Crossjoin Solutions – Almada, Setúbal, Portugal · **74** · 🆕
 
@@ -107,9 +109,9 @@ Haszno Score: **66**/100
 
 ## Devoteam (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **71**
+- [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **74**
 
 ## EDP (1)
 
@@ -221,11 +223,13 @@ Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77**
 
-## NOS (1)
+## NOS (3)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **66**
+- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74** · 🆕
+- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74** · 🆕
+- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **69**
 
 ## Okendo (1)
 

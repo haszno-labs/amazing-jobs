@@ -1,8 +1,12 @@
 # Pezinok · Slovakia – Szlovákia
 
-51 open jobs · 37 companies · Haszno Score 73/100
+53 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
 
 ## ALEGO - Záhrady a závlahy, s.r.o. (1)
 
@@ -17,6 +21,12 @@ Haszno Score: **75**/100
 - [Špecialista oddelenia (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/594548) – Pezinok · **70**
 - [Brigádnik, práca vhodná pre študenta (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/580683) – Pezinok · **77**
 - [Obchodný pracovník (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/566412) – Pezinok · **79**
+
+## Botanic Food s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Skladník/údržbár - práca vhodná pre mužov](https://haszno.com/hu/allasok/kulso/805810) – Pezinok · **77**
 
 ## Casa Slovensko n.o. (3)
 
@@ -213,10 +223,11 @@ Haszno Score: **70**/100
 - [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/633605) – Myslenická 1, Pezinok · **74**
 - [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **66**
 
-## Tatra banka, a.s. (2)
+## Tatra banka, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Pezinok · **84** · 🆕
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **81**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **77**
 

@@ -1,18 +1,22 @@
 # Austria – Ausztria
 
-379 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+385 open jobs · 54 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Nachhilfeunterricht – Austria · **77** · 🆕
+- [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – ÖBB – Austria · **76** · 🆕
+- [Mitarbeiter Verkauf (m/w/d) 30 Std./Wo - 1010 Wien,…](https://haszno.com/hu/allasok/kulso/805842) – SPAR Österreich – Austria · **78** · 🆕
+- [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/805845) – SPAR Österreich – Austria · **80** · 🆕
+- [Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR](https://haszno.com/hu/allasok/kulso/805855) – SPAR Österreich – Austria · **76** · 🆕
+- [Mitarbeiter Verkauf Backstube 20-38,5 Wochenstunden](https://haszno.com/hu/allasok/kulso/805894) – SPAR Österreich – Austria · **78** · 🆕
 - [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Red Bull GmbH – Austria · **86** · 🆕
 - [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Red Bull GmbH – Austria · **86** · 🆕
 - [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Red Bull GmbH – Austria · **88** · 🆕
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – GitLab – Austria · remote · **81** · 🆕
-- [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
 
 ## A1 Telekom Austria (12)
 
@@ -59,6 +63,12 @@ Haszno Score: **72**/100
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **71**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **73**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
+
+## APLEND, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Business Development Manager pre hotelierstvo a gastronómiu](https://haszno.com/hu/allasok/kulso/805813) – Rakúsko · **86**
 
 ## BJAK (6)
 
@@ -294,10 +304,11 @@ Haszno Score: **66**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **66**
 
-## ÖBB (38)
+## ÖBB (39)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76**
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – Austria · **76**
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – Austria · **76**
@@ -415,10 +426,14 @@ Haszno Score: **67**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **67**
 
-## SPAR Österreich (135)
+## SPAR Österreich (139)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Mitarbeiter Verkauf Backstube 20-38,5 Wochenstunden](https://haszno.com/hu/allasok/kulso/805894) – Austria · **78** · 🆕
+- [Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR](https://haszno.com/hu/allasok/kulso/805855) – Austria · **76** · 🆕
+- [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/805845) – Austria · **80** · 🆕
+- [Mitarbeiter Verkauf (m/w/d) 30 Std./Wo - 1010 Wien,…](https://haszno.com/hu/allasok/kulso/805842) – Austria · **78** · 🆕
 - [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – Austria · **78**
@@ -603,7 +618,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **70**/100
 
-- [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Austria · **70** · 🆕
+- [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Austria · **70**
 
 ## Vienna Insurance Group AG (1)
 

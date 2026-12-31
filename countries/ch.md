@@ -1,11 +1,19 @@
 # Switzerland – Svájc
 
-249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+257 open jobs · 36 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
+- [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Nestlé – Elvetia · **78** · 🆕
+- [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Nestlé – Elvetia · **76** · 🆕
+- [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Nestlé – Elvetia · **76** · 🆕
+- [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – UBS – Elvetia · **76** · 🆕
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Nestlé – Elvetia · **76** · 🆕
+- [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
+- [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **86** · 🆕
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Rocken® – Olten, Solothurn, Switzerland · **74** · 🆕
 
@@ -139,10 +147,14 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (35)
+## Nestlé (39)
 
 Haszno Score: **73**/100
 
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76** · 🆕
+- [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76** · 🆕
+- [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Elvetia · **76** · 🆕
+- [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Elvetia · **78** · 🆕
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78**
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
@@ -279,10 +291,11 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74** · 🆕
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (52)
+## SBB CFF FFS (53)
 
 Haszno Score: **72**/100
 
+- [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – Elvetia · **76** · 🆕
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76**
 - [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76**
 - [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
@@ -376,10 +389,12 @@ Haszno Score: **65**/100
 
 - [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **65**
 
-## UBS (27)
+## UBS (29)
 
 Haszno Score: **72**/100
 
+- [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – Elvetia · **80** · 🆕
+- [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – Elvetia · **76** · 🆕
 - [Proxy Voting - Securities Specialist (temp 6 months)](https://haszno.com/hu/allasok/kulso/710127) – Elvetia · **73**
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/710126) – Elvetia · **73**
 - [Project Support – Fund Migration 80-100%- Temporary…](https://haszno.com/hu/allasok/kulso/710116) – Elvetia · **73**
@@ -419,6 +434,12 @@ Haszno Score: **63**/100
 Haszno Score: **73**/100
 
 - [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **73**
+
+## Vertosoft (1)
+
+Haszno Score: **75**/100
+
+- [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Fully, Valais, Switzerland · remote · **75** · 🆕
 
 ## Workiva (1)
 

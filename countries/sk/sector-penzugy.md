@@ -1,12 +1,14 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-296 open jobs · 134 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+297 open jobs · 134 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **80** · 🆕
+- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
+- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **81** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 - [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
 
@@ -135,12 +137,13 @@ Haszno Score: **64**/100
 - [Accountant](https://haszno.com/hu/allasok/kulso/651052) – Bratislava · **70**
 - [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **58**
 
-## Covestro (2)
+## Covestro (3)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
+- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78** · 🆕
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **66**
 
 ## Covestro (Slovakia) Services s. r. o. (3)
 
@@ -224,11 +227,10 @@ Haszno Score: **68**/100
 
 - [Finance &amp; Controlling Specialist](https://haszno.com/hu/allasok/kulso/587148) – Vajnorská 100, Bratislava · **68**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (2)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **72**
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **79**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
@@ -388,9 +390,9 @@ Haszno Score: **81**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **80** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81** · 🆕
 
 ## Kanadevia Inova (2)
 
@@ -770,9 +772,9 @@ Haszno Score: **61**/100
 
 ## Spin Master (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **69**
+- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **64**
 
 ## Spin Master International B.V. (1)
 
@@ -844,10 +846,11 @@ Haszno Score: **72**/100
 
 - [Privátny bankár/privátna bankárka - Manažér/manažérka privátnych investorov](https://haszno.com/hu/allasok/kulso/609079) – Bratislava · **72**
 
-## Tatra banka, a.s. (16)
+## Tatra banka, a.s. (17)
 
 Haszno Score: **80**/100
 
+- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Pezinok · **84** · 🆕
 - [Bankár senior (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/772031) – Banská Bystrica · **84**
 - [Bankár senior (M/Ž) v Žiline](https://haszno.com/hu/allasok/kulso/772030) – Žilina · **84**
 - [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu – skrátený úväzok](https://haszno.com/hu/allasok/kulso/608735) – Banská Bystrica · **84**
@@ -951,9 +954,9 @@ Haszno Score: **82**/100
 
 ## Wolt (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **72**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **67**
 
 ## Wood &amp; Company, a.s. (4)
 

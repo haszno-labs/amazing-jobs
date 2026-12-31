@@ -1,14 +1,13 @@
 # IT · Slovakia – Szlovákia
 
-544 open jobs · 250 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Bloomreach – Slovakia · remote · **80** · 🆕
-- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Devoteam – Bratislava · **82** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -73,6 +72,12 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [IT špecialista/špecialistka, ERP a Business Intelligence](https://haszno.com/hu/allasok/kulso/565012) – Bánovce nad Bebravou · **73**
+
+## Amabrands s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [AI Builder – full-stack vývoj interných nástrojov (PHP/Symfony + AI agenti)](https://haszno.com/hu/allasok/kulso/805415) – Piešťany · **69**
 
 ## ANECT a.s. (1)
 
@@ -330,9 +335,9 @@ Haszno Score: **70**/100
 
 ## Covestro (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **76**
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **78**
 
 ## ČSOB Finančná skupina (9)
 
@@ -400,9 +405,9 @@ Haszno Score: **82**/100
 
 ## Devoteam (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Bratislava · **82** · 🆕
+- [ServiceNow Security Solution Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785765) – Bratislava · **85**
 
 ## DHA a.s. (1)
 
@@ -448,6 +453,12 @@ Haszno Score: **82**/100
 Haszno Score: **81**/100
 
 - [IT špecialista / IT špecialistka](https://haszno.com/hu/allasok/kulso/579035) – Robotnícka, Považská Bystrica · **81**
+
+## DSI DATA, a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Správca počítačovej siete (prevádzka počítačových sietí LAN a správa IT)](https://haszno.com/hu/allasok/kulso/805694) – Námestovo · **76**
 
 ## DUNEA, a.s. (2)
 
@@ -824,6 +835,12 @@ Haszno Score: **71**/100
 - [Senior Java Developer for Underwritting](https://haszno.com/hu/allasok/kulso/581866) – Bratislava · **71**
 - [Junior Developer](https://haszno.com/hu/allasok/kulso/581855) – Bratislava · **71**
 - [Junior Security &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/581848) – Bratislava · **71**
+
+## JUMP soft a.s. (1)
+
+Haszno Score: **77**/100
+
+- [SysAdmin](https://haszno.com/hu/allasok/kulso/805569) – Landererova, Bratislava · **77**
 
 ## Kanadevia Inova (1)
 
@@ -1587,6 +1604,12 @@ Haszno Score: **81**/100
 - [Senior Backend Developer / Analytik pre digitálne kanály Tatra banky (M/Ž)](https://haszno.com/hu/allasok/kulso/575045) – Bratislava · **81**
 - [Senior IT architekt (M/Ž)](https://haszno.com/hu/allasok/kulso/555314) – Bratislava · **79**
 - [Enterprise Architect (M/Ž) – AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/548257) – Bratislava · **84**
+
+## TatryPEM s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [IT technik / IT technička – podpora hotelov a reštaurácií (L1)](https://haszno.com/hu/allasok/kulso/805808) – Prešovský kraj · **71**
 
 ## teamative a.s. (1)
 

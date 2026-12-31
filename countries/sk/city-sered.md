@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-58 open jobs · 28 companies · Haszno Score 73/100
+57 open jobs · 27 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,12 +97,6 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Farmaceut/ka - Sereď](https://haszno.com/hu/allasok/kulso/595135) – Sereď · **64**
-
-## Lidl Slovenská republika, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 

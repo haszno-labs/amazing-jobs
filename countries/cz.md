@@ -1,16 +1,25 @@
 # Czechia – Csehország
 
-7,786 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+7,789 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Mindrift – Czechia · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/802619) – MarketFully – Czechia · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802646) – Mindrift – Czechia · **77** · 🆕
+- [Mistr výroby (montáže), Praha](https://haszno.com/hu/allasok/kulso/805389) – ManpowerGroup s.r.o. – Praha · **84** · 🆕
+- [️Soustružník CNC (m/ž) \| 2 směny \| 50 000 Kč bonus za nástup](https://haszno.com/hu/allasok/kulso/805388) – HOFMANN WIZARD s.r.o. – Přerov · **86** · 🆕
+- [Automechanik Brno (m/ž) \| 50 000 Kč nástupní bonus](https://haszno.com/hu/allasok/kulso/805387) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
+- [Mechanik údržby (m/ž) \| 13. mzda \| nástupní bonus 50 000 Kč](https://haszno.com/hu/allasok/kulso/805386) – HOFMANN WIZARD s.r.o. – Přerov · **86** · 🆕
+- [Laser, měření, PTI a LID – hledáme technika do týmu (m/ž)](https://haszno.com/hu/allasok/kulso/805385) – HOFMANN WIZARD s.r.o. – Přerov · **86** · 🆕
+- [Mechanik opto-elektron. přístrojů (m/ž) \| 2 směny \| 50 000 Kč nástup](https://haszno.com/hu/allasok/kulso/805384) – HOFMANN WIZARD s.r.o. – Přerov · **86** · 🆕
+- [️Mechanik / mechanička \| 1 směna \| nástupní bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805383) – HOFMANN WIZARD s.r.o. – Kuřim · **86** · 🆕
+- [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805382) – HOFMANN WIZARD s.r.o. – Kuřim · **86** · 🆕
+- [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805381) – HOFMANN WIZARD s.r.o. – Hulín · **86** · 🆕
 - [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Mixit s.r.o. – Praha · **77** · 🆕
 - [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Donio – Praha · **69** · 🆕
 - [Staff DevOps Engineer](https://haszno.com/hu/allasok/kulso/790065) – Bloomreach – Czechia · remote · **80** · 🆕
@@ -460,12 +469,6 @@ Haszno Score: **73**/100
 
 - [montážní dělník (m/ž)](https://haszno.com/hu/allasok/kulso/563020) – Adamov · **71**
 - [lakýrník (m/ž)](https://haszno.com/hu/allasok/kulso/561831) – Adamov · **75**
-
-## Adastra, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Python/DevSecOps Engineer - od backendu až po CI/CD a security](https://haszno.com/hu/allasok/kulso/544389) – Praha · **65**
 
 ## Addict Agency (1)
 
@@ -6942,9 +6945,9 @@ Haszno Score: **64**/100
 
 ## Edmund (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540880) – Praha · **72**
+- [🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540880) – Praha · **69**
 - [Customer Success Lead pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540873) – Praha · **72**
 
 ## EDSCHA AUTOMOTIVE KAMENICE s.r.o. (3)
@@ -10120,10 +10123,18 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (242)
+## HOFMANN WIZARD s.r.o. (249)
 
 Haszno Score: **79**/100
 
+- [️Soustružník CNC (m/ž) \| 2 směny \| 50 000 Kč bonus za nástup](https://haszno.com/hu/allasok/kulso/805388) – Přerov · **86** · 🆕
+- [Automechanik Brno (m/ž) \| 50 000 Kč nástupní bonus](https://haszno.com/hu/allasok/kulso/805387) – Brno · **86** · 🆕
+- [Mechanik údržby (m/ž) \| 13. mzda \| nástupní bonus 50 000 Kč](https://haszno.com/hu/allasok/kulso/805386) – Přerov · **86** · 🆕
+- [Laser, měření, PTI a LID – hledáme technika do týmu (m/ž)](https://haszno.com/hu/allasok/kulso/805385) – Přerov · **86** · 🆕
+- [Mechanik opto-elektron. přístrojů (m/ž) \| 2 směny \| 50 000 Kč nástup](https://haszno.com/hu/allasok/kulso/805384) – Přerov · **86** · 🆕
+- [️Mechanik / mechanička \| 1 směna \| nástupní bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805383) – Kuřim · **86** · 🆕
+- [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805382) – Kuřim · **86** · 🆕
+- [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805381) – Hulín · **86** · 🆕
 - [Montážní technik – pájení mědi a chladicí technika](https://haszno.com/hu/allasok/kulso/792611) – Hostomice, Okres Příbram · **84**
 - [ZKUŠENÝ HR GENERALIST (m/ž) \| BUDOUCÍ HR BUSINESS PARTNER](https://haszno.com/hu/allasok/kulso/784336) – Ostrava, Okres Ostrava · **86**
 - [️Montér/ka výtahů - až 60 000, bonusy za dokončenou montáž](https://haszno.com/hu/allasok/kulso/784335) – Brno · **86**
@@ -10191,7 +10202,6 @@ Haszno Score: **79**/100
 - [Automechanik/čka, autoelektrikář/ka náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546901) – Popůvky, Brno - venkov - Popůvky · **70**
 - [Obchodní zástupce pro Polsko \| Služební vůz i soukromě \| 60-80 000 Kč](https://haszno.com/hu/allasok/kulso/546900) – Ostrava, Okres Ostrava · **72**
 - [Specialista/ka logistiky \| mzda 44 689 Kč \| 27,5 dní dovolené](https://haszno.com/hu/allasok/kulso/546899) – Tlumačov · **72**
-- [Skladník s VZV (m/z)](https://haszno.com/hu/allasok/kulso/546898) – Stod · **70**
 - [Procesní inženýr – automatizovaná výroba (M/Ž)](https://haszno.com/hu/allasok/kulso/546897) – Louny, Okres Louny · **72**
 - [Senior Controller/ka](https://haszno.com/hu/allasok/kulso/546896) – Brno · **72**
 - [ŘIDIČ/KA C + E \| DENNÍ SMĚNA \| AŽ 50.000KČ](https://haszno.com/hu/allasok/kulso/546895) – Stod · **70**
@@ -10603,72 +10613,3 @@ Haszno Score: **74**/100
 Haszno Score: **64**/100
 
 - [VEDOUCÍ PROVOZU V UBYTOVÁNÍ, STRAVOVÁNÍ A POHOSTINSTVÍ M/Ž](https://haszno.com/hu/allasok/kulso/559720) – Kurdějov · **64**
-
-## Hotel Liberec s.r.o. (2)
-
-Haszno Score: **72**/100
-
-- [KUCHAŘ/KA](https://haszno.com/hu/allasok/kulso/783211) – Liberec · **75**
-- [ČÍŠNÍK/SERVÍRKA](https://haszno.com/hu/allasok/kulso/563276) – Liberec · **69**
-
-## Hotel Lucia, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Recepční v hotelích a dalších ubytovacích zařízeních](https://haszno.com/hu/allasok/kulso/560856) – Veselí nad Lužnicí · **67**
-
-## HOTEL OBEREGGEN (1)
-
-Haszno Score: **72**/100
-
-- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **72**
-
-## Hotel Ondrášův dvůr, s.r.o. (2)
-
-Haszno Score: **67**/100
-
-- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
-- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**
-
-## Hotel Pod Kapličkou s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Šéfkuchař](https://haszno.com/hu/allasok/kulso/564043) – Malá Morávka · **60**
-
-## Hotel Říčky s.r.o. (2)
-
-Haszno Score: **72**/100
-
-- [Číšník / servírka](https://haszno.com/hu/allasok/kulso/561670) – Říčky v Orlických horách · **73**
-- [Číšník / servírka](https://haszno.com/hu/allasok/kulso/560893) – Říčky v Orlických horách · **70**
-
-## Hotel Stará škola s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/562982) – Sloup · **60**
-
-## Hotel Start Jičín, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [RECEPČNÍ M/Ž](https://haszno.com/hu/allasok/kulso/560711) – Jičín · **67**
-
-## HOTEL U HRADU s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Servírka / Číšník](https://haszno.com/hu/allasok/kulso/561818) – Mladá Boleslav · **64**
-
-## Hotel U Zeleného stromu s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [pokojská na hotelu](https://haszno.com/hu/allasok/kulso/561062) – Nepomuk · **64**
-
-## HOTEL ZÁMEČEK MIKULOV s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [ČÍŠNÍK/SERVÍRKA](https://haszno.com/hu/allasok/kulso/559750) – Mikulov · **64**

@@ -1,17 +1,35 @@
 # Luxembourg – Luxemburg
 
-167 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+177 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Cactus – Luxemburg · **76** · 🆕
+- [AML Compliance Analyst with Portuguese Language, KYC](https://haszno.com/hu/allasok/kulso/805752) – Amazon – Luxemburg · **78** · 🆕
+- [Data Engineer I, SCOT FO Science &amp; Tech, Network Design](https://haszno.com/hu/allasok/kulso/805753) – Amazon – Luxemburg · **78** · 🆕
+- [Labour Relations Manager, Global Corporate Employee…](https://haszno.com/hu/allasok/kulso/805755) – Amazon – Luxemburg · **78** · 🆕
+- [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/805758) – Amazon – Luxemburg · **78** · 🆕
+- [Manager, Investigations, VRMO KYC / SVR](https://haszno.com/hu/allasok/kulso/805761) – Amazon – Luxemburg · **78** · 🆕
+- [Software Dev Engineer](https://haszno.com/hu/allasok/kulso/805762) – Amazon – Luxemburg · **76** · 🆕
+- [Business Intel Engineer](https://haszno.com/hu/allasok/kulso/805763) – Amazon – Luxemburg · **78** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/805764) – Amazon – Luxemburg · **78** · 🆕
+- [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [FO G7500 15/15 - Open Base](https://haszno.com/hu/allasok/kulso/798447) – Global Jet Luxembourg – Luxembourg · **70** · 🆕
 
-## Amazon (26)
+## Amazon (34)
 
 Haszno Score: **75**/100
 
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/805764) – Luxemburg · **78** · 🆕
+- [Business Intel Engineer](https://haszno.com/hu/allasok/kulso/805763) – Luxemburg · **78** · 🆕
+- [Software Dev Engineer](https://haszno.com/hu/allasok/kulso/805762) – Luxemburg · **76** · 🆕
+- [Manager, Investigations, VRMO KYC / SVR](https://haszno.com/hu/allasok/kulso/805761) – Luxemburg · **78** · 🆕
+- [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/805758) – Luxemburg · **78** · 🆕
+- [Labour Relations Manager, Global Corporate Employee…](https://haszno.com/hu/allasok/kulso/805755) – Luxemburg · **78** · 🆕
+- [Data Engineer I, SCOT FO Science &amp; Tech, Network Design](https://haszno.com/hu/allasok/kulso/805753) – Luxemburg · **78** · 🆕
+- [AML Compliance Analyst with Portuguese Language, KYC](https://haszno.com/hu/allasok/kulso/805752) – Luxemburg · **78** · 🆕
 - [Sr. Compliance Assurance Mgr, Governance and External…](https://haszno.com/hu/allasok/kulso/784961) – Luxemburg · **80**
 - [Sr. Program Manager, Environmental, Health &amp; Safety](https://haszno.com/hu/allasok/kulso/784960) – Luxemburg · **76**
 - [Supply Planning Manager, Amazon Robotics, Tech Supply Chain…](https://haszno.com/hu/allasok/kulso/784959) – Luxemburg · **78**
@@ -69,10 +87,11 @@ Haszno Score: **80**/100
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **79**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
 
-## Cactus (10)
+## Cactus (11)
 
 Haszno Score: **69**/100
 
+- [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Luxemburg · **76** · 🆕
 - [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72**
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **64**
@@ -103,10 +122,11 @@ Haszno Score: **61**/100
 
 - [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **61**
 
-## Ferrero International S.A. (46)
+## Ferrero International S.A. (47)
 
 Haszno Score: **74**/100
 
+- [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Luxemburg · **78** · 🆕
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**

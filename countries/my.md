@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-26 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,11 @@
 - [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Write Edge – Malaysia · **75** · 🆕
 - [Intake Associate - Malaysia](https://haszno.com/hu/allasok/kulso/795540) – Lyra Health – Malaysia · remote · **82** · 🆕
 
-## Akamai Technologies (2)
+## Akamai Technologies (1)
 
 Haszno Score: **70**/100
 
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **70**
-- [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **70**
 
 ## Berlitz (1)
 

@@ -1,8 +1,13 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-146 open jobs · 105 companies · Haszno Score 75/100
+150 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – ZF Group – Levice · **75** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -91,6 +96,12 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Logistic Teamleader - Máte logistiku v krvi? Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/582291) – Drevárska 23/1649, Pezinok · **79**
+
+## Covestro (1)
+
+Haszno Score: **78**/100
+
+- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78** · 🆕
 
 ## Covestro (Slovakia) Services s. r. o. (2)
 
@@ -285,9 +296,9 @@ Haszno Score: **76**/100
 
 ## Honeywell Technologies (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **75**
+- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **70**
 
 ## HOPI SK s.r.o. (1)
 
@@ -555,6 +566,12 @@ Haszno Score: **83**/100
 
 - [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **83**
 
+## SpedDKa s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Hľadáme obchodníka pre fulfillment služby](https://haszno.com/hu/allasok/kulso/805579) – Zvolen · **82**
+
 ## SUPER EXPRES TRADE, s. r. o. (1)
 
 Haszno Score: **55**/100
@@ -599,6 +616,12 @@ Haszno Score: **66**/100
 - [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **52**
 - [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
 
+## TN logistica SK, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Disponent medzinárodnej kamiónovej dopravy s Ukrajinským/Srbským/ Rumunským/Talianskym jazykom aj bez praxe](https://haszno.com/hu/allasok/kulso/805700) – TN Logistica, Senec · **79**
+
 ## Unomedical s.r.o. (1)
 
 Haszno Score: **81**/100
@@ -620,9 +643,9 @@ Haszno Score: **81**/100
 
 ## Vertiv (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
+- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **75**
 
 ## Vertiv Slovakia, a. s. (3)
 
@@ -674,3 +697,9 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/566245) – Nové Mesto nad Váhom · **81**
+
+## ZF Group (1)
+
+Haszno Score: **75**/100
+
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – Levice · **75** · 🆕

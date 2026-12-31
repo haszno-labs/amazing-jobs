@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,458 open jobs · 1,261 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+3,459 open jobs · 1,262 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -829,7 +829,7 @@ Haszno Score: **78**/100
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77** · 🆕
-- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81** · 🆕
+- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **77**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **79**
@@ -883,7 +883,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **87**
+- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **85**
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **83**
 - [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **78**
 - [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **78**

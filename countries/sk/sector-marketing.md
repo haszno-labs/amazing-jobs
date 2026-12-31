@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-891 open jobs · 517 companies · Haszno Score 73/100
+897 open jobs · 521 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,6 +112,12 @@ Haszno Score: **76**/100
 
 - [Pracovník/pracovníčka marketingu](https://haszno.com/hu/allasok/kulso/585135) – Veľké Dravce · **76**
 
+## AGS Bratislava International Movers, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Sťahovacie práce, balič/team leader - Bratislava a pracujeme aj vo Viedni](https://haszno.com/hu/allasok/kulso/805412) – Bratislava · **79**
+
 ## AJ Metal Design a.s. (1)
 
 Haszno Score: **71**/100
@@ -153,6 +159,12 @@ Haszno Score: **74**/100
 Haszno Score: **60**/100
 
 - [Obchodník/obchodníčka pre AI &amp; ERP s poľštinou (Apertia.ai, AutoERP.cz) \| Odmena bez stropu \| Práca na diaľku \| Iba akvizícia \| SK/PL](https://haszno.com/hu/allasok/kulso/588129) – Slovakia · remote · **60**
+
+## APLEND, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [B2B Marketing &amp; Brand Manager](https://haszno.com/hu/allasok/kulso/805812) – Bratislava · **86**
 
 ## ARPROG, akciová spoločnosť Poprad (1)
 
@@ -376,6 +388,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Pomocný tlačiar/tlačiarka a prípravár/prípravárka](https://haszno.com/hu/allasok/kulso/594732) – Vinohrady 9, Nové Zámky-Pri Bani · **65**
+
+## Botanic Food s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Skladník/údržbár - práca vhodná pre mužov](https://haszno.com/hu/allasok/kulso/805810) – Pezinok · **77**
 
 ## BOURBON AP Nitra, s.r.o. (4)
 
@@ -814,13 +832,19 @@ Haszno Score: **69**/100
 
 ## ESET, spol. s r.o. (5)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **75**
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **73**
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – Bratislava · **64**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/567135) – Bratislava · **61**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **64**
 - [UI/UX Product Designer – Design System (m/f/n)](https://haszno.com/hu/allasok/kulso/546555) – Bratislava · **64**
+
+## EU Poultry s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Marketing Specialist (Middle)](https://haszno.com/hu/allasok/kulso/805692) – Digital Park II, Einsteinova, Petržalka · **84**
 
 ## EUCOS SK s.r.o. (1)
 
@@ -1399,13 +1423,6 @@ Haszno Score: **62**/100
 
 - [Máš rád prácu s ľuďmi a telefonovanie ti nerobí problém? Pomôž nám starať sa o zákazníko Zákaznícka podpora /Telefonická komunikácia so zákazníkmi](https://haszno.com/hu/allasok/kulso/591600) – Kolta · **62**
 
-## Kaufland Slovenská republika v.o.s. (2)
-
-Haszno Score: **66**/100
-
-- [Pracovník prevádzky a príprava online objednávok (eFood) na skrátený úväzok (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545606) – Bratislava · **64**
-- [Pracovník prevádzky a príprava online objednávok (eFood) (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545227) – Bratislava · **68**
-
 ## KELLYS BICYCLES s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -1629,10 +1646,11 @@ Haszno Score: **82**/100
 - [Servisný technik/čka v teréne – samostatná práca s profi výbavou a vlastnou firemnou dodávkou, BA/TT kraj](https://haszno.com/hu/allasok/kulso/633693) – Bratislavský kraj, Trnavský kraj · **82**
 - [Servisný technik-čka Nové Mesto n/V a okolie – dynamická práca s profi výbavou a vlastnou dodávkou](https://haszno.com/hu/allasok/kulso/609156) – Trenčiansky kraj · **82**
 
-## Lindström, s.r.o. (1)
+## Lindström, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
+- [Pracovník (pracovníčka) rohožovej práčovne - pridaj sa k nášmu tímu a získaj stabilnú prácu! Práca s vecnými bremenami!](https://haszno.com/hu/allasok/kulso/805568) – Trnava · **86**
 - [Pre pracovníkov rohožovej práčovne hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554770) – Trnava · **76**
 
 ## LMT Group s.r.o. (1)
@@ -1853,10 +1871,11 @@ Haszno Score: **69**/100
 - [Právnik/právnička](https://haszno.com/hu/allasok/kulso/588224) – Galvaniho 17c, Bratislava · **69**
 - [Zdravotnícky/ka pracovník/čka - dokumentarista/dokumentaristka, Centrálny príjem, Nitra](https://haszno.com/hu/allasok/kulso/574747) – Novozámocká 67, Horné Krškany, Nitra · **68**
 
-## Medusa (3)
+## Medusa (4)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
+- [Hľadáme pokladníčku/pokladníka s príjemným vystupovaním a zodpovedným prístupom](https://haszno.com/hu/allasok/kulso/805804) – Bratislava · **66**
 - [Pomocný kuchár/ka \| Príprava jedál a výdaj s úsmevom na tvári – zvládneš to s nami?](https://haszno.com/hu/allasok/kulso/787252) – Bratislava · **66**
 - [Pomocný kuchár/ka \| Príprava jedál a výdaj s úsmevom na tvári – zvládneš to s nami?](https://haszno.com/hu/allasok/kulso/585251) – Bratislava · **61**
 - [Hľadáme Čašníka I Čašníčku! Práca, kde zákazník vďaka tebe odchádza s úsmevom!](https://haszno.com/hu/allasok/kulso/575757) – Bratislava · **61**
@@ -2343,12 +2362,13 @@ Haszno Score: **71**/100
 
 - [Technik OTK (m/ž) pre strojársky priemysel – stabilná práca v dynamickom tíme s možnosťou rastu](https://haszno.com/hu/allasok/kulso/556027) – Bratislavský kraj, Košický kraj · **71**
 
-## Polnovakia Agrar, s.r.o. (2)
+## Polnovakia Agrar, s.r.o. (3)
 
 Haszno Score: **80**/100
 
-- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Trnavská 1, Bernolákovo · **80**
-- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755399) – Trnavská 1, Bernolákovo · **80**
+- [Stabilná práca pre vodiča kamiónu v Bolerázi s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/805401) – Slovakia · **76**
+- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Trnavská 1, Bernolákovo · **82**
+- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755399) – Trnavská 1, Bernolákovo · **82**
 
 ## PPA CONTROLL, a.s. (1)
 
@@ -3190,6 +3210,12 @@ Haszno Score: **66**/100
 Haszno Score: **71**/100
 
 - [Hľadáme skúseného čašníka/čku do príjemného tímu](https://haszno.com/hu/allasok/kulso/608940) – Sládkovičova 37, Banská Bystrica · **71**
+
+## Ústredie práce, sociálnych vecí a rodiny SR (1)
+
+Haszno Score: **69**/100
+
+- [Zamestnanec/zamestnankyňa pri výkone práce vo verejnom záujme – koordinátor/koordinátorka ochrany detí pred násilím v rámci Národného projektu](https://haszno.com/hu/allasok/kulso/805802) – Úrad práce, sociálnych vecí a rodiny, Jána Bottu, Trnava · **69**
 
 ## V + V JASNÁ, s.r.o. (1)
 

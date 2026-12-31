@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,074 open jobs · 393 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+1,073 open jobs · 392 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1047,12 +1047,6 @@ Haszno Score: **59**/100
 Haszno Score: **49**/100
 
 - [МАГИСТЪР ФАРМАЦЕВТ ЦЕНТЪР](https://haszno.com/hu/allasok/kulso/774180) – София · **49**
-
-## Гамитреид 2 ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Общ работник](https://haszno.com/hu/allasok/kulso/541907) – Камено · **54**
 
 ## Ге Ес Трейд ЕООД (1)
 

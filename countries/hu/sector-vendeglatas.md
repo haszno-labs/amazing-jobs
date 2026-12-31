@@ -217,12 +217,12 @@ Haszno Score: **73**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Kollázs Restaurant Server](https://haszno.com/hu/allasok/kulso/795730) – Budapest · **78**
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **71**
-- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **71**
-- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **71**
+- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **66**
+- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **66**
 
 ## Fresh Corner Restaurants Kft. (3)
 
@@ -290,9 +290,9 @@ Haszno Score: **78**/100
 
 ## ISS International Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **80**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **75**
 
 ## Jetwing Hungary Kft. (1)
 
@@ -321,10 +321,10 @@ Haszno Score: **78**/100
 
 ## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **83**
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **83**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **78**
 
 ## Kfc (27)
 
@@ -400,10 +400,10 @@ Haszno Score: **79**/100
 
 ## Mákvirág Étterem (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **71**
-- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **69**
+- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **66**
+- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **64**
 
 ## Malom Hotel és Étterem Kft. (1)
 
@@ -438,10 +438,10 @@ Haszno Score: **80**/100
 
 ## MEININGER Hotels (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/750257) – Budapest · **70**
-- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **72**
+- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **67**
 
 ## Memoar Estate Kft. (1)
 
@@ -689,9 +689,9 @@ Haszno Score: **72**/100
 
 ## UNIONE Sárvár Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **78**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **73**
 
 ## Vakok Allami Intezete (1)
 

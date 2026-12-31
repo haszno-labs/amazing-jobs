@@ -1,8 +1,12 @@
 # Levice · Slovakia – Szlovákia
 
-97 open jobs · 37 companies · Haszno Score 75/100
+99 open jobs · 39 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – ZF Group – Levice · **75** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -142,6 +146,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **73**
+
+## Ján Trnkus ml. UNISERVIS (1)
+
+Haszno Score: **67**/100
+
+- [Mechanik](https://haszno.com/hu/allasok/kulso/805408) – Levice · **67**
 
 ## JYSK s.r.o. (1)
 
@@ -285,3 +295,9 @@ Haszno Score: **71**/100
 - [Operátor logistiky - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566427) – Levice · **67**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **71**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566420) – Levice · **71**
+
+## ZF Group (1)
+
+Haszno Score: **75**/100
+
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – Levice · **75** · 🆕

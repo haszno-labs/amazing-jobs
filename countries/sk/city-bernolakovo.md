@@ -55,10 +55,10 @@ Haszno Score: **57**/100
 
 ## Polnovakia Agrar, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Trnavská 1, Bernolákovo · **80**
-- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755399) – Trnavská 1, Bernolákovo · **80**
+- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Trnavská 1, Bernolákovo · **82**
+- [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755399) – Trnavská 1, Bernolákovo · **82**
 
 ## Schwarzwasser Medica, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Šurany · Slovakia – Szlovákia
 
-25 open jobs · 13 companies · Haszno Score 76/100
+24 open jobs · 12 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,12 +43,6 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Stály dohľad herne-čašník/čašníčka](https://haszno.com/hu/allasok/kulso/585246) – Šurany · **76**
-
-## Lidl Slovenská republika, s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Predavač - pokladník (m/ž), Šurany](https://haszno.com/hu/allasok/kulso/542894) – Šurany · **64**
 
 ## LOKO TRANS Slovakia, s.r.o. (1)
 

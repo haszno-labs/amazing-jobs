@@ -1,19 +1,52 @@
 # France – Franciaország
 
-715 open jobs · 84 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+755 open jobs · 84 companies · Haszno Score 75/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
-- [Gestionnaire de paie (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798404) – LegalPlace – France · **73** · 🆕
-- [Conseiller Comptable &amp; Digital (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798419) – LegalPlace – France · **73** · 🆕
-- [Mechanical Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798420) – ThrustMe – France · **73** · 🆕
-- [Systems Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798423) – ThrustMe – France · **73** · 🆕
-- [Collaborateur Comptable Confirmé (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798424) – LegalPlace – France · **73** · 🆕
-- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – Arrow Electronics, Inc. – France · **83** · 🆕
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/793686) – PSI CRO – France · **80** · 🆕
-- [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – SEIDOR – France · **77** · 🆕
+- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/805770) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Alternance - Chargé.e de communication &amp; évènementiel…](https://haszno.com/hu/allasok/kulso/805771) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Responsable Ressources Humaines Retail - Paris (F/H)](https://haszno.com/hu/allasok/kulso/805772) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Coordinatrice/teur Collections Maroquinerie &amp; Petite…](https://haszno.com/hu/allasok/kulso/805773) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant.e Collection Merchandising Maroquinerie…](https://haszno.com/hu/allasok/kulso/805835) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant(e) Ressources Humaines Généraliste et…](https://haszno.com/hu/allasok/kulso/805836) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Responsable Développement Produits HQ (F/H) – Pôle Exotique](https://haszno.com/hu/allasok/kulso/805837) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage &amp; vendanges - Analyses sensorielles et vinification…](https://haszno.com/hu/allasok/kulso/805838) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Data Scientist (M/F)](https://haszno.com/hu/allasok/kulso/805839) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STG - Global Consumer &amp; Social Insights](https://haszno.com/hu/allasok/kulso/805840) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Conseiller(e) de vente (F/H) // Axe Exploitation - Parly 2…](https://haszno.com/hu/allasok/kulso/805841) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage Mars 2027 - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/805843) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DEVELOPPEMENT BRODERIES (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805844) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING SHOES – JUILLET…](https://haszno.com/hu/allasok/kulso/805846) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage Sommellerie - Restaurant italien Langosteria (H/F)](https://haszno.com/hu/allasok/kulso/805847) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage Gouvernant H/F](https://haszno.com/hu/allasok/kulso/805848) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Conseiller clientèle (F/H) - Paris](https://haszno.com/hu/allasok/kulso/805849) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant Business Development](https://haszno.com/hu/allasok/kulso/805850) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant Chef de Projets Images](https://haszno.com/hu/allasok/kulso/805851) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant E-Business &amp; CRM France](https://haszno.com/hu/allasok/kulso/805852) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant E-Commerce France](https://haszno.com/hu/allasok/kulso/805853) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING MRTW &amp; TEXTILE…](https://haszno.com/hu/allasok/kulso/805854) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E COLLECTION MERCHANDISING SHOES (F/H/X)…](https://haszno.com/hu/allasok/kulso/805856) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E COLLECTION MERCHANDISING WOMEN RTW…](https://haszno.com/hu/allasok/kulso/805857) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E CHEF DE PRODUIT PAP DENIM (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805858) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW &amp; TEXTILE…](https://haszno.com/hu/allasok/kulso/805859) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E STUDIO BRODERIE (F/H/X) – JUILLET 2027](https://haszno.com/hu/allasok/kulso/805885) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DEVELOPPEMENT FLOU (F/H/X) – JUILLET…](https://haszno.com/hu/allasok/kulso/805886) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage - Assistant Business Analyst Grands Comptes- Juillet…](https://haszno.com/hu/allasok/kulso/805887) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE – ASSISTANT.E DÉVELOPPEMENT READY TO WEAR JERSEY…](https://haszno.com/hu/allasok/kulso/805888) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage - Assistant Digital Media](https://haszno.com/hu/allasok/kulso/805889) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant Juriste Droit des Affaires / Droit de la…](https://haszno.com/hu/allasok/kulso/805890) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Stage - Assistant Planning et Coordination Marketing 360](https://haszno.com/hu/allasok/kulso/805891) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805892) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) –…](https://haszno.com/hu/allasok/kulso/805895) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805896) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E STUDIO JERSEY (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805897) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage - Assistant Chef de Projet Art, Culture &amp; Patrimoine](https://haszno.com/hu/allasok/kulso/805898) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -337,10 +370,50 @@ Haszno Score: **68**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
 
-## LVMH Moët Hennessy Louis Vuitton SE (211)
+## LVMH Moët Hennessy Louis Vuitton SE (251)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Stage - Assistant Chef de Projet Art, Culture &amp; Patrimoine](https://haszno.com/hu/allasok/kulso/805898) – Franta · **86** · 🆕
+- [STAGE - ASSISTANT.E STUDIO JERSEY (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805897) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805896) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) –…](https://haszno.com/hu/allasok/kulso/805895) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805892) – Franta · **84** · 🆕
+- [Stage - Assistant Planning et Coordination Marketing 360](https://haszno.com/hu/allasok/kulso/805891) – Franta · **86** · 🆕
+- [Stage - Assistant Juriste Droit des Affaires / Droit de la…](https://haszno.com/hu/allasok/kulso/805890) – Franta · **86** · 🆕
+- [Stage - Assistant Digital Media](https://haszno.com/hu/allasok/kulso/805889) – Franta · **86** · 🆕
+- [STAGE – ASSISTANT.E DÉVELOPPEMENT READY TO WEAR JERSEY…](https://haszno.com/hu/allasok/kulso/805888) – Franta · **84** · 🆕
+- [Stage - Assistant Business Analyst Grands Comptes- Juillet…](https://haszno.com/hu/allasok/kulso/805887) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DEVELOPPEMENT FLOU (F/H/X) – JUILLET…](https://haszno.com/hu/allasok/kulso/805886) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E STUDIO BRODERIE (F/H/X) – JUILLET 2027](https://haszno.com/hu/allasok/kulso/805885) – Franta · **84** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW &amp; TEXTILE…](https://haszno.com/hu/allasok/kulso/805859) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E CHEF DE PRODUIT PAP DENIM (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805858) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E COLLECTION MERCHANDISING WOMEN RTW…](https://haszno.com/hu/allasok/kulso/805857) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E COLLECTION MERCHANDISING SHOES (F/H/X)…](https://haszno.com/hu/allasok/kulso/805856) – Franta · **84** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING MRTW &amp; TEXTILE…](https://haszno.com/hu/allasok/kulso/805854) – Franta · **84** · 🆕
+- [Stage - Assistant E-Commerce France](https://haszno.com/hu/allasok/kulso/805853) – Franta · **86** · 🆕
+- [Stage - Assistant E-Business &amp; CRM France](https://haszno.com/hu/allasok/kulso/805852) – Franta · **86** · 🆕
+- [Stage - Assistant Chef de Projets Images](https://haszno.com/hu/allasok/kulso/805851) – Franta · **86** · 🆕
+- [Stage - Assistant Business Development](https://haszno.com/hu/allasok/kulso/805850) – Franta · **86** · 🆕
+- [Conseiller clientèle (F/H) - Paris](https://haszno.com/hu/allasok/kulso/805849) – Franta · **86** · 🆕
+- [Stage Gouvernant H/F](https://haszno.com/hu/allasok/kulso/805848) – Franta · **86** · 🆕
+- [Stage Sommellerie - Restaurant italien Langosteria (H/F)](https://haszno.com/hu/allasok/kulso/805847) – Franta · **86** · 🆕
+- [STAGE – ASSISTANT.E RETAIL MERCHANDISING SHOES – JUILLET…](https://haszno.com/hu/allasok/kulso/805846) – Franta · **84** · 🆕
+- [STAGE - ASSISTANT.E DEVELOPPEMENT BRODERIES (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805844) – Franta · **84** · 🆕
+- [Stage Mars 2027 - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/805843) – Franta · **84** · 🆕
+- [Conseiller(e) de vente (F/H) // Axe Exploitation - Parly 2…](https://haszno.com/hu/allasok/kulso/805841) – Franta · **84** · 🆕
+- [STG - Global Consumer &amp; Social Insights](https://haszno.com/hu/allasok/kulso/805840) – Franta · **86** · 🆕
+- [Data Scientist (M/F)](https://haszno.com/hu/allasok/kulso/805839) – Franta · **84** · 🆕
+- [Stage &amp; vendanges - Analyses sensorielles et vinification…](https://haszno.com/hu/allasok/kulso/805838) – Franta · **86** · 🆕
+- [Responsable Développement Produits HQ (F/H) – Pôle Exotique](https://haszno.com/hu/allasok/kulso/805837) – Franta · **86** · 🆕
+- [Stage - Assistant(e) Ressources Humaines Généraliste et…](https://haszno.com/hu/allasok/kulso/805836) – Franta · **86** · 🆕
+- [Stage - Assistant.e Collection Merchandising Maroquinerie…](https://haszno.com/hu/allasok/kulso/805835) – Franta · **86** · 🆕
+- [Coordinatrice/teur Collections Maroquinerie &amp; Petite…](https://haszno.com/hu/allasok/kulso/805773) – Franta · **86** · 🆕
+- [Responsable Ressources Humaines Retail - Paris (F/H)](https://haszno.com/hu/allasok/kulso/805772) – Franta · **84** · 🆕
+- [Alternance - Chargé.e de communication &amp; évènementiel…](https://haszno.com/hu/allasok/kulso/805771) – Franta · **86** · 🆕
+- [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/805770) – Franta · **84** · 🆕
+- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – Franta · **86** · 🆕
 - [Stage – Assistant Trade Marketing France- Juillet 2027](https://haszno.com/hu/allasok/kulso/785032) – Franta · **86**
 - [Stage – Assistant Juriste Propriété Intellectuelle](https://haszno.com/hu/allasok/kulso/785031) – Franta · **84**
 - [Stage - Assistant Store Planning et Construction](https://haszno.com/hu/allasok/kulso/785030) – Franta · **86**

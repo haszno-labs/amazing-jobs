@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-73 open jobs · 60 companies · Haszno Score 74/100
+74 open jobs · 60 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,11 +41,12 @@ Haszno Score: **71**/100
 
 - [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **71**
 
-## DanCzek Bratislava, s.r.o. (1)
+## DanCzek Bratislava, s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/588150) – Trnavský kraj · **70**
+- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/805572) – Trnavský kraj · **82**
+- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/588150) – Trnavský kraj · **73**
 
 ## DHL Group (1)
 

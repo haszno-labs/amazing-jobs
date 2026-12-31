@@ -248,9 +248,9 @@ Haszno Score: **78**/100
 
 ## BUDAPESTI UZSOKI UTCAI KÓRHÁZ (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Ügykezelő](https://haszno.com/hu/allasok/kulso/575297) – Budapest · **78**
+- [Ügykezelő](https://haszno.com/hu/allasok/kulso/575297) – Budapest · **73**
 
 ## BYD Hungary (1)
 
@@ -414,9 +414,9 @@ Haszno Score: **64**/100
 
 ## Észak-Budapesti Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575321) – Budapest · **70**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575321) – Budapest · **65**
 
 ## Eto Futball Kft. (1)
 
@@ -444,10 +444,10 @@ Haszno Score: **67**/100
 
 ## Expeditors (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **73**
-- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **73**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **68**
+- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **68**
 
 ## Extor Energy Zrt. (1)
 
@@ -457,9 +457,9 @@ Haszno Score: **78**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **71**
+- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **66**
 
 ## Faerch Hungary Kft. (1)
 
@@ -707,9 +707,9 @@ Haszno Score: **69**/100
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **75**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **70**
 
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
@@ -820,9 +820,9 @@ Haszno Score: **61**/100
 
 ## Magyar Tudományos Akadémia Titkársága (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **72**
+- [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **67**
 
 ## Mam Hungaria Kft. (1)
 
@@ -1259,9 +1259,9 @@ Haszno Score: **70**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **70**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **65**
 
 ## Synlab Hungary Kft. (1)
 

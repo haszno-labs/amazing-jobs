@@ -214,9 +214,9 @@ Haszno Score: **78**/100
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
+- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **70**
 
 ## Kecskeméti Tankerületi Központ (1)
 

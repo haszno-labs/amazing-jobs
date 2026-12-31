@@ -1,8 +1,16 @@
 # Belgium
 
-252 open jobs · 41 companies · Haszno Score 73/100
+257 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Colruyt Group – Belgia · **76** · 🆕
+- [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Colruyt Group – Belgia · **76** · 🆕
+- [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Colruyt Group – Belgia · **76** · 🆕
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Colruyt Group – Belgia · **76** · 🆕
+- [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Elia Group – Belgia · **80** · 🆕
 
 ## AB InBev (13)
 
@@ -68,10 +76,14 @@ Haszno Score: **71**/100
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
-## Colruyt Group (30)
+## Colruyt Group (34)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Belgia · **76** · 🆕
+- [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Belgia · **76** · 🆕
+- [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Belgia · **76** · 🆕
+- [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Belgia · **76** · 🆕
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **76**
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **71**
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **66**
@@ -121,10 +133,11 @@ Haszno Score: **62**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **62**
 
-## Elia Group (17)
+## Elia Group (18)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80** · 🆕
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **78**

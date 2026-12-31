@@ -1,12 +1,8 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-134 open jobs · 84 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+136 open jobs · 85 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – EY – Bratislava · **82** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -38,12 +34,13 @@ Haszno Score: **60**/100
 
 - [Receptionist (m/f)](https://haszno.com/hu/allasok/kulso/594822) – Jurkovičova Tepláreň, Bratislava · **60**
 
-## APLEND, s.r.o. (2)
+## APLEND, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82**
-- [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **75**
+- [Finančný manažér/ka pre hotelierstvo a gastronómiu](https://haszno.com/hu/allasok/kulso/805811) – Bratislava · **86**
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **84**
+- [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
 
 ## AVA Trade, s. r. o. (1)
 
@@ -143,7 +140,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82** · 🆕
+- [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82**
 
 ## FBS-SK s. r. o. (1)
 
@@ -382,6 +379,12 @@ Haszno Score: **66**/100
 
 - [Kuchár/Kuchárka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/595268) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **60**
 - [Čašník/Čašníčka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/548248) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **72**
+
+## OMNITRADE, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Pomocný kuchár/kuchárka na Hotel Boboty](https://haszno.com/hu/allasok/kulso/805576) – Hotel Boboty, Terchová-Vrátna · **82**
 
 ## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Binance – Philippines · remote · **84** · 🆕
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Remote Workmate – Philippines · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – STAFFVIRTUAL – Philippines · **75** · 🆕
 - [US Assurance Associate](https://haszno.com/hu/allasok/kulso/788394) – Sorren Philippines, Inc. – Philippines · **83** · 🆕
 - [US Client Accounting Services (CAS) Manager/Supervisor (Day shift)](https://haszno.com/hu/allasok/kulso/788395) – Sorren Philippines, Inc. – Philippines · **83** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 8x8 (1)
 
@@ -224,7 +224,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Talent Connect - WAH 2025](https://haszno.com/hu/allasok/kulso/788495) – Philippines · **77** · 🆕
+- [Talent Connect - WAH 2025](https://haszno.com/hu/allasok/kulso/788495) – Philippines · **77**
 
 ## CrossCountry Consulting (1)
 

@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-25 open jobs · 19 companies · Haszno Score 75/100
+26 open jobs · 20 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,6 +73,12 @@ Haszno Score: **76**/100
 Haszno Score: **82**/100
 
 - [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – Humenné · **82**
+
+## MERKURY SHOP s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Pokladník/Pokladníčka - Merkury Market Humenné](https://haszno.com/hu/allasok/kulso/805707) – Humenné · **86**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 

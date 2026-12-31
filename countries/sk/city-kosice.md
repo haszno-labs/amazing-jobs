@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-553 open jobs · 265 companies · Haszno Score 74/100
+558 open jobs · 268 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,9 +102,9 @@ Haszno Score: **76**/100
 
 ## APLEND, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82**
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **84**
 
 ## AQUA PRO EUROPE, a.s. (1)
 
@@ -149,6 +149,12 @@ Haszno Score: **67**/100
 Haszno Score: **60**/100
 
 - [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/594780) – Košice · **60**
+
+## ASGuard security s.r.o (1)
+
+Haszno Score: **79**/100
+
+- [Administratívny pracovník/pracovníčka/personálny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/805690) – Werferova 1, Košice · **79**
 
 ## ATENA (1)
 
@@ -268,9 +274,9 @@ Haszno Score: **73**/100
 
 ## cargo-partner (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **66**
+- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **61**
 
 ## Carmeuse Slovakia, s.r.o. (2)
 
@@ -546,6 +552,13 @@ Haszno Score: **60**/100
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594755) – Košice · **57**
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/588357) – Košice · **57**
 - [Security Monitoring Analyst (m/f/n)](https://haszno.com/hu/allasok/kulso/565158) – Košice · **61**
+
+## Evanjelické gymnázium Jána Ámosa Komenského, Škultétyho 10, Košice (2)
+
+Haszno Score: **69**/100
+
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/805565) – Škultétyho 10, Košice · **68**
+- [Pomocná sila v školskej jedálni](https://haszno.com/hu/allasok/kulso/805564) – Škultétyho 10, Košice · **70**
 
 ## Ewals Cargo Care Shared Services Centre s.r.o. (1)
 
@@ -921,6 +934,13 @@ Haszno Score: **72**/100
 Haszno Score: **63**/100
 
 - [Pracovníčka/pracovník kompletizácie a balenia krabičkovej stravy](https://haszno.com/hu/allasok/kulso/585477) – Teplého 13, Košice · **63**
+
+## KNH Slovakia s. r. o. (2)
+
+Haszno Score: **73**/100
+
+- [Skladník / skladníčka](https://haszno.com/hu/allasok/kulso/805558) – Južná trieda, Košice · **74**
+- [Vodič / vodička dodávky](https://haszno.com/hu/allasok/kulso/805416) – Košice · **72**
 
 ## Kodano.sk s. r. o. (1)
 

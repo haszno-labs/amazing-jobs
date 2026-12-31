@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-152 open jobs · 99 companies · Haszno Score 72/100
+153 open jobs · 99 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -429,9 +429,9 @@ Haszno Score: **59**/100
 
 ## Reiwag Facility Service Sk s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [upratovač/vonkajšia udržba](https://haszno.com/hu/allasok/kulso/581859) – KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group, Piaristická, Trenčín · **70**
+- [upratovač/vonkajšia udržba](https://haszno.com/hu/allasok/kulso/581859) – KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group, Piaristická, Trenčín · **73**
 
 ## Rental Real Estate Properties s.r.o., organizačná zložka v SR (1)
 
@@ -532,10 +532,11 @@ Haszno Score: **59**/100
 
 - [„Vedúci/a oddelenia regionálnych pobočiek Trenčianskeho múzea v Trenčíne“](https://haszno.com/hu/allasok/kulso/592674) – Jilemnického 532/2, Trenčín · **59**
 
-## Trenčiansky samosprávny kraj (2)
+## Trenčiansky samosprávny kraj (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Vedúci/ vedúca oddelenia vnútornej prevádzky a údržby majetku](https://haszno.com/hu/allasok/kulso/805799) – K dolnej stanici 7282/20a, Trenčín · **74**
 - [Vedúci/vedúca oddelenia územného plánovania a životného prostredia TSK](https://haszno.com/hu/allasok/kulso/579423) – Trenčiansky samosprávny kraj, K dolnej stanici, Trenčín · **71**
 - [Vedúci/vedúca oddelenia školstva, kultúry, mládeže a športu Trenčianskeho samosprávneho kraja](https://haszno.com/hu/allasok/kulso/579010) – K dolnej stanici 7282/20a, Trenčín · **69**
 

@@ -1,16 +1,15 @@
 # China – Kína
 
-98 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+98 open jobs · 55 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
-- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
 
 ## ABB (2)
 
@@ -80,7 +79,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – China · **73** · 🆕
+- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – China · **73**
 
 ## Bausch Health (1)
 

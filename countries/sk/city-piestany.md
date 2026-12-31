@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-100 open jobs · 44 companies · Haszno Score 72/100
+102 open jobs · 46 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,6 +32,12 @@ Haszno Score: **65**/100
 - [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **64**
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **66**
 - [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **66**
+
+## Amabrands s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [AI Builder – full-stack vývoj interných nástrojov (PHP/Symfony + AI agenti)](https://haszno.com/hu/allasok/kulso/805415) – Piešťany · **69**
 
 ## ARRIVA (4)
 
@@ -173,6 +179,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Hľadáš brigádu pred Vianocami ? Mzda od 1100 Eur Balenie na e-shop v Piešťanoch ! Možné výplaty každý týždeň. S nástupom ihned'](https://haszno.com/hu/allasok/kulso/585657) – Piešťany · **69**
+
+## Modivo Slovakia, s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Staň sa súčasťou novej značky ShockPrice! Asistent predaja (m/ž) \| 20 hod./týždeň](https://haszno.com/hu/allasok/kulso/805805) – Piešťany · **76**
 
 ## Národný ústav reumatických chorôb (1)
 

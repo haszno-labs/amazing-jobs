@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-36 open jobs · 24 companies · Haszno Score 75/100
+37 open jobs · 25 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -147,6 +147,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590312) – Trnavský kraj, Žilinský kraj, Prešovský kraj · **69**
+
+## TatryPEM s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [IT technik / IT technička – podpora hotelov a reštaurácií (L1)](https://haszno.com/hu/allasok/kulso/805808) – Prešovský kraj · **71**
 
 ## TOBI TEAN s.r.o. (1)
 

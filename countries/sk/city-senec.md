@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-90 open jobs · 62 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+91 open jobs · 63 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -345,6 +345,12 @@ Haszno Score: **81**/100
 Haszno Score: **84**/100
 
 - [Predavačka v predajni second hand textilu na skrátený úväzok (20 hodín) - Senec](https://haszno.com/hu/allasok/kulso/609021) – Námestie 1. mája, Senec · **84**
+
+## TN logistica SK, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Disponent medzinárodnej kamiónovej dopravy s Ukrajinským/Srbským/ Rumunským/Talianskym jazykom aj bez praxe](https://haszno.com/hu/allasok/kulso/805700) – TN Logistica, Senec · **79**
 
 ## Tomra (1)
 

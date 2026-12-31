@@ -1,15 +1,13 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 71/100
+13 open jobs · 11 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Akamai Technologies (4)
+## Akamai Technologies (2)
 
 Haszno Score: **70**/100
 
-- [API Security \| Sr. Product Manager - Remote](https://haszno.com/hu/allasok/kulso/573560) – Israel · **70**
-- [Senior C++ Developer - Remote](https://haszno.com/hu/allasok/kulso/573546) – Israel · **70**
 - [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Israel · **70**
 - [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Israel · **70**
 

@@ -1,6 +1,6 @@
 # Voderady · Slovakia – Szlovákia
 
-23 open jobs · 12 companies · Haszno Score 72/100
+24 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,10 +66,11 @@ Haszno Score: **72**/100
 
 - [Maintenance technician](https://haszno.com/hu/allasok/kulso/595345) – Voderady · **72**
 
-## Nagel Slovensko s.r.o. (1)
+## Nagel Slovensko s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Referent/ka zákazníckeho servisu - staňte sa súčasťou nášho tímu a pomáhajte nám poskytovať prvotriednu starostlivosť o zákazníkov](https://haszno.com/hu/allasok/kulso/805567) – Voderady · **84**
 - [Skladový/á pracovník/čka prekládkového skladu vo Voderadoch so zárobkom až 1500 eur Brutto / mesačne](https://haszno.com/hu/allasok/kulso/567314) – Voderady · **79**
 
 ## POSS-SLPC s.r.o. (2)

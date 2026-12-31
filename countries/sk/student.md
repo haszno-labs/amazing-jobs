@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-390 open jobs · 235 companies · Haszno Score 71/100
+390 open jobs · 236 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -289,9 +289,9 @@ Haszno Score: **77**/100
 
 ## Covestro (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
 
 ## Covestro (Slovakia) Services s. r. o. (1)
 
@@ -387,13 +387,12 @@ Haszno Score: **76**/100
 
 - [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **76**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (3)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Košice · **77**
 - [Brigáda pre študentov /tky VŠ - Účtovník/čka s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545065) – Košice · **72**
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **72**
 
 ## Dexfinity (1)
 
@@ -696,14 +695,19 @@ Haszno Score: **69**/100
 
 - [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **69**
 
-## Kaufland Slovenská republika v.o.s. (5)
+## KANTHAKA-GASTRO s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
+
+- [Čašník / Čašníčka v montessori detskom kútiku](https://haszno.com/hu/allasok/kulso/805699) – ZOC MAX Žilina, Prielohy 979/10, Žilina · **77**
+
+## Kaufland Slovenská republika v.o.s. (4)
+
+Haszno Score: **69**/100
 
 - [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **72**
 - [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **64**
 - [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **69**
-- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Rača)](https://haszno.com/hu/allasok/kulso/545219) – Bratislava · **64**
 - [Brigádnik - študent (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544843) – Stará Ľubovňa · **69**
 
 ## KFC - Kentucky Fried Chicken (1)
@@ -760,10 +764,11 @@ Haszno Score: **63**/100
 
 - [Barista a predajca pekárskych výrobkov (brigáda)](https://haszno.com/hu/allasok/kulso/591945) – Vetvárska 9, Bratislava · **63**
 
-## LAMA SK a. s. (3)
+## LAMA SK a. s. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Upratovač v obchodnom reťazci Metro Žilina](https://haszno.com/hu/allasok/kulso/805706) – Žilina · **76**
 - [Údržbár Metro Nitra](https://haszno.com/hu/allasok/kulso/609052) – Nitra · **72**
 - [Bezpečnostný pracovník na obchodnú prevádzku v Leviciach](https://haszno.com/hu/allasok/kulso/576602) – Levice · **71**
 - [Upratovač/upratovačka v obchodnom reťazci Metro Nitra](https://haszno.com/hu/allasok/kulso/575180) – Nitra · **71**
@@ -786,12 +791,10 @@ Haszno Score: **69**/100
 
 - [LARA BAGS hľadá brigádnikov/brigádničky (BB/ZV) - Predavač/ka](https://haszno.com/hu/allasok/kulso/556942) – Banskobystrický kraj · **69**
 
-## Lidl Slovenská republika, s.r.o. (3)
+## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
-- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **64**
 - [Brigáda pre študenta v predajni (m/ž), Revúca](https://haszno.com/hu/allasok/kulso/541455) – Revúca · **69**
 
 ## Lindex Slovakia s.r.o. (1)
@@ -1045,10 +1048,12 @@ Haszno Score: **76**/100
 
 - [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **76**
 
-## Panta Rhei, s.r.o. (1)
+## Panta Rhei, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
+- [Brigádnik/brigádnička do Café Dias Aupark v Žiline – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/805410) – Aupark Žilina, Veľká Okružná, Žilina · **86**
+- [Brigádnik/brigádnička do Café Dias City Arena v Trnave – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/805406) – City Aréna, Kollárova, Trnava · **86**
 - [Brigádnik/brigádnička do Café Dias Aupark v Košiciach – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/581783) – Aupark Košice \| nákupno-zábavné centrum, Námestie osloboditeľov, Staré Mesto · **81**
 
 ## PATRÍCIA HECHT, s. r. o. (1)

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-392 open jobs · 236 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
@@ -26,7 +26,6 @@
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Mindrift – Canada · **77** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
 - [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada Soccer – Canada · **73** · 🆕
-- [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Dot Compliance – Canada · **75** · 🆕
 
 ## 3Y Health (3)
 
@@ -70,13 +69,6 @@ Haszno Score: **73**/100
 - [Product Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784141) – Canada · **73**
 - [User Interface Designer (AI Enabled)](https://haszno.com/hu/allasok/kulso/784138) – Canada · **73**
 - [Graphic Web Designer](https://haszno.com/hu/allasok/kulso/784119) – Canada · **73**
-
-## Akamai Technologies (2)
-
-Haszno Score: **70**/100
-
-- [Software Engineer II](https://haszno.com/hu/allasok/kulso/573543) – Canada · **70**
-- [Solutions Architect II](https://haszno.com/hu/allasok/kulso/573542) – Canada · **70**
 
 ## ALFACONSEIL.CA (1)
 
@@ -398,10 +390,10 @@ Haszno Score: **68**/100
 
 ## D2L (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **73**
-- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **73**
+- [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **71**
+- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **71**
 
 ## Deloitte (3)
 
@@ -440,7 +432,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Canada · **75** · 🆕
+- [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Canada · **75**
 - [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **68**
 
 ## Draganfly Innovations, Inc. (1)
@@ -717,6 +709,12 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/708718) – Montreal, Quebec, Canada · **64**
+
+## iA Financial Group (Industrial Alliance) (1)
+
+Haszno Score: **75**/100
+
+- [Automation &amp; AI Specialist](https://haszno.com/hu/allasok/kulso/805608) – Toronto, Ontario, Canada · **75**
 
 ## IG Wealth Management (1)
 
@@ -1302,13 +1300,6 @@ Haszno Score: **73**/100
 - [Lead, Vertical &amp; Performance Solutions](https://haszno.com/hu/allasok/kulso/766408) – Canada · remote · **78**
 - [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **69**
 - [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **71**
-
-## Stantec (2)
-
-Haszno Score: **70**/100
-
-- [Senior Oracle WebLogic/Fusion Middleware Administrator](https://haszno.com/hu/allasok/kulso/573556) – Canada · **70**
-- [Program Management Information Systems (PMIS) Coordinator](https://haszno.com/hu/allasok/kulso/573474) – Canada · **70**
 
 ## Staples (2)
 

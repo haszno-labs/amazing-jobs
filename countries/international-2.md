@@ -1,16 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,012 open jobs · 1,590 companies · Haszno Score 73/100 · 🆕 98 new in 24 h
+5,010 open jobs · 1,590 companies · Haszno Score 73/100 · 🆕 97 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## Morrow Dynamics (1)
-
-Haszno Score: **59**/100
-
-- [Telefonverkäufer (m/w/d) B2B für Sicherheitsrobotik](https://haszno.com/hu/allasok/kulso/419882) – remote · **59**
 
 ## Motorola Solutions (2)
 
@@ -150,8 +144,8 @@ Haszno Score: **79**/100
 - [Senior Site Reliability Engineer (SRE)](https://haszno.com/hu/allasok/kulso/795189) – remote · **85** · 🆕
 - [Senior Site Reliability Engineer (SRE, Compute Node Team)](https://haszno.com/hu/allasok/kulso/795188) – remote · **85** · 🆕
 - [Partner Solutions Architect](https://haszno.com/hu/allasok/kulso/789967) – remote · **83**
-- [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/789954) – remote · **83** · 🆕
-- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/789953) – remote · **83** · 🆕
+- [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/789954) – remote · **83**
+- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/789953) – remote · **83**
 - [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – remote · **79**
 - [Senior/Staff Site Reliability Engineer (Server Infrastructure)](https://haszno.com/hu/allasok/kulso/737185) – remote · **81**
 - [Senior System Engineer (Virtual Private Cloud Team)](https://haszno.com/hu/allasok/kulso/737048) – remote · **81**
@@ -1238,8 +1232,9 @@ Haszno Score: **70**/100
 
 ## Powerprozesse (13)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Senior DevOps Engineer / SRE (100% Remote)](https://haszno.com/hu/allasok/kulso/804459) – remote · **82** · 🆕
 - [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – D](https://haszno.com/hu/allasok/kulso/800740) – remote · **78** · 🆕
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/800735) – remote · **82** · 🆕
 - [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/799135) – remote · **78** · 🆕
@@ -1251,7 +1246,6 @@ Haszno Score: **77**/100
 - [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/483569) – remote · **73**
 - [Sales Development Representative (m/w/d)](https://haszno.com/hu/allasok/kulso/479989) – remote · **73**
 - [Software-Architect / System-Designer (100% Remote)](https://haszno.com/hu/allasok/kulso/479987) – remote · **77**
-- [Senior DevOps Engineer / SRE (100% Remote)](https://haszno.com/hu/allasok/kulso/477381) – remote · **77**
 - [Opener im Vertrieb (m/w/d), 100% Remote](https://haszno.com/hu/allasok/kulso/473162) – remote · **73**
 
 ## PPMI (3)
@@ -2492,10 +2486,10 @@ Haszno Score: **80**/100
 
 ## SikhRI (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Translator (Braj)](https://haszno.com/hu/allasok/kulso/225196) – remote · **69**
-- [Translator (Persian)](https://haszno.com/hu/allasok/kulso/224267) – remote · **69**
+- [Translator (Braj)](https://haszno.com/hu/allasok/kulso/225196) – remote · **72**
+- [Translator (Persian)](https://haszno.com/hu/allasok/kulso/224267) – remote · **72**
 
 ## SIL International (1)
 
@@ -2606,12 +2600,6 @@ Haszno Score: **74**/100
 - [Senior Video Editor](https://haszno.com/hu/allasok/kulso/264398) – remote · **75**
 - [Explosives &amp; Energetic Materials Expert for AI Safety Audit](https://haszno.com/hu/allasok/kulso/264044) – remote · **75**
 
-## Snackathon Foods (1)
-
-Haszno Score: **73**/100
-
-- [Buyer – Product Discovery &amp; Development](https://haszno.com/hu/allasok/kulso/527828) – remote · **73**
-
 ## Snappy Shopper (1)
 
 Haszno Score: **68**/100
@@ -2677,9 +2665,9 @@ Haszno Score: **71**/100
 
 ## Software Mind (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **83**
+- [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **80**
 - [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **76**
 - [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **76**
 
@@ -4478,10 +4466,10 @@ Haszno Score: **76**/100
 
 ## Vigil (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior CA GEN Consultant](https://haszno.com/hu/allasok/kulso/234279) – remote · **73**
-- [Senior Legacy Conversion Consultant](https://haszno.com/hu/allasok/kulso/228008) – remote · **67**
+- [Senior CA GEN Consultant](https://haszno.com/hu/allasok/kulso/234279) – remote · **76**
+- [Senior Legacy Conversion Consultant](https://haszno.com/hu/allasok/kulso/228008) – remote · **70**
 
 ## Vimachem (2)
 
@@ -4723,7 +4711,7 @@ Haszno Score: **78**/100
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77** · 🆕
-- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81** · 🆕
+- [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
 - [Project Beid - Korean E-commerce Product Matching Annotation Reviewer](https://haszno.com/hu/allasok/kulso/696338) – remote · **83**
 - [Project Beid - Korean E-commerce Product Matching Annotator](https://haszno.com/hu/allasok/kulso/696337) – remote · **63**
@@ -4800,7 +4788,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **87**
+- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **85**
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **83**
 - [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **78**
 - [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **78**
@@ -5013,7 +5001,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **72**/100
 
-- [ROBOTICS ENGINEER](https://haszno.com/hu/allasok/kulso/789447) – remote · **68** · 🆕
+- [ROBOTICS ENGINEER](https://haszno.com/hu/allasok/kulso/789447) – remote · **68**
 - [Robotics Engineer](https://haszno.com/hu/allasok/kulso/442898) – remote · **75**
 
 ## XION (2)

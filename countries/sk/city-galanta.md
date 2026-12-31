@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-48 open jobs · 38 companies · Haszno Score 72/100
+47 open jobs · 38 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,13 +37,12 @@ Haszno Score: **72**/100
 - [Farmaceut / farmaceutka - BENU Galanta](https://haszno.com/hu/allasok/kulso/575142) – Galanta · **73**
 - [Odborný zástupca/Odborná zástupkyňa lekárne - Galanta nová lekáreň](https://haszno.com/hu/allasok/kulso/575046) – Galanta · **71**
 
-## BILLA s.r.o. (3)
+## BILLA s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82**
 - [Špecialista oddelenia (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/584540) – Galanta · **79**
-- [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **77**
 
 ## Black Swan Investment Fund 1, s. r. o. (1)
 

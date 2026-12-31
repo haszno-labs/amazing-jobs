@@ -6,9 +6,9 @@
 
 ## Bardi Auto (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **77**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **72**
 
 ## Decathlon (2)
 

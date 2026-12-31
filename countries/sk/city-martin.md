@@ -186,12 +186,6 @@ Haszno Score: **82**/100
 
 - [Zdravotná/ý sestra/brat do detskej očnej ambulancie](https://haszno.com/hu/allasok/kulso/633383) – Martin · **82**
 
-## Lidl Slovenská republika, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **67**
-
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
 Haszno Score: **76**/100
@@ -273,6 +267,12 @@ Haszno Score: **75**/100
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
+
+## Reiwag Facility Service Sk s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Upratovačka/upratovač](https://haszno.com/hu/allasok/kulso/805561) – Martin · **80**
 
 ## Slovak Woodcraft v.o.s. (1)
 

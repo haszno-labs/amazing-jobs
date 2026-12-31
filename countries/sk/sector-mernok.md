@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-736 open jobs · 379 companies · Haszno Score 73/100
+740 open jobs · 381 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -801,6 +801,12 @@ Haszno Score: **76**/100
 
 - [Bezpečnostný technik/technička, technik/technička PO](https://haszno.com/hu/allasok/kulso/585244) – Považská Bystrica · **76**
 
+## GALVEX, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Mikrobiológ / Mikrobiologička, chemický laborant / laborantka](https://haszno.com/hu/allasok/kulso/805709) – Jegorovova cesta, Banská Bystrica · **71**
+
 ## GaMa Bratislava, s. r. o. (2)
 
 Haszno Score: **65**/100
@@ -1204,6 +1210,12 @@ Haszno Score: **70**/100
 
 - [Biomedicínsky/-a inžinier/-ka](https://haszno.com/hu/allasok/kulso/587165) – Slovakia · **71**
 - [Senior biomedicínsky/a inžinier/ka](https://haszno.com/hu/allasok/kulso/565888) – Slovakia · **69**
+
+## LiV - EPI, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Referent/ka inžinierskej činnosti](https://haszno.com/hu/allasok/kulso/805697) – Trenčianska 56F, Ružinov, Bratislava · **82**
 
 ## LIVONEC SK, s.r.o. (1)
 
@@ -1730,11 +1742,12 @@ Haszno Score: **74**/100
 - [Nástrojár - Toolshop technician M/Ž](https://haszno.com/hu/allasok/kulso/553573) – Lozorno · **73**
 - [Technik/Technička automatizovanej lakovacej linky](https://haszno.com/hu/allasok/kulso/545992) – Hlohovec · **76**
 
-## OPmobility C-Power Slovakia s.r.o. (1)
+## OPmobility C-Power Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
-- [Procesný inžinier](https://haszno.com/hu/allasok/kulso/791227) – Lozorno · **79**
+- [Industrial Project Engineer](https://haszno.com/hu/allasok/kulso/805687) – Lozorno · **86**
+- [Procesný inžinier](https://haszno.com/hu/allasok/kulso/791227) – Lozorno · **82**
 
 ## Optotune Slovakia s.r.o. (1)
 
@@ -1953,10 +1966,11 @@ Haszno Score: **76**/100
 
 - [Pridajte sa k nášmu tímu ako technik a predajca strojov pre kovovýrobu](https://haszno.com/hu/allasok/kulso/578953) – Trenčín-Zlatovce · **76**
 
-## Semikron Danfoss, s.r.o. (4)
+## Semikron Danfoss, s.r.o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Senior aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/805580) – Šteruská 3, Vrbové · **84**
 - [Aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/595065) – Šteruská 3, Vrbové · **70**
 - [Procesný/á inžinier/ka - Spájkovanie](https://haszno.com/hu/allasok/kulso/585565) – Šteruská cesta, Vrbové · **81**
 - [Elektrotechnický/á inžinier/ka pre testovanie v skúšobnom laboratóriu](https://haszno.com/hu/allasok/kulso/585562) – Šteruská 3, Vrbové · **81**

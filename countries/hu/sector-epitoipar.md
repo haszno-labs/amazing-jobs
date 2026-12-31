@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-285 open jobs · 200 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+288 open jobs · 203 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,6 +173,12 @@ Haszno Score: **77**/100
 - [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Devavanya · **78**
 - [Autószerelő / Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/629872) – Devavanya · **76**
 
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **84**/100
+
+- [FESTŐ](https://haszno.com/hu/allasok/kulso/806007) – Budapest · **84**
+
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
 Haszno Score: **81**/100
@@ -284,9 +290,9 @@ Haszno Score: **75**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **75**
+- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **70**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Paks · **81**
 
 ## E On Del Dunantuli Aramhalozati Zrt. (1)
@@ -351,9 +357,9 @@ Haszno Score: **75**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **72**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **67**
 
 ## Facility Concept Kft. (1)
 
@@ -582,6 +588,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/781609) – Gyöngyös · **81**
+
+## Invest Work (1)
+
+Haszno Score: **70**/100
+
+- [Ingatlaniroda VEZETŐ](https://haszno.com/hu/allasok/kulso/806006) – Budapest · **70**
 
 ## Ipartechnologia Kft. (1)
 
@@ -1221,6 +1233,12 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Autóvillamossági szerelő/ Tehergépjármű szerelő](https://haszno.com/hu/allasok/kulso/781707) – Szombathely · **78**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **79**/100
+
+- [Parkfenntartó – Segédmunkás (XXII. ker.)](https://haszno.com/hu/allasok/kulso/806064) – Budapest · **79**
 
 ## Univill Trade Kft. (1)
 

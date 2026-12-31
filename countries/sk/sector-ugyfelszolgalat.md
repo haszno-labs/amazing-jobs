@@ -1,8 +1,14 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-46 open jobs · 34 companies · Haszno Score 75/100
+48 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Alfa Centauri spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [IT Helpdesk špecialista/IT Helpdesk špecialistka (junior/medior)](https://haszno.com/hu/allasok/kulso/805411) – Pri strelnici 3, Bratislava · **71**
 
 ## Beiersdorf Slovakia, s.r.o. (1)
 
@@ -165,6 +171,12 @@ Haszno Score: **88**/100
 Haszno Score: **78**/100
 
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78**
+
+## Regal Rexnord (1)
+
+Haszno Score: **75**/100
+
+- [Customer Care Advocate III](https://haszno.com/hu/allasok/kulso/805372) – Nové Mesto nad Váhom · **75**
 
 ## Silcotec Europe (SK) s. r. o. (1)
 

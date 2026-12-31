@@ -1,12 +1,8 @@
 # AI – MI · Hungary – Magyarország
 
-52 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+52 open jobs · 35 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI Engineer (Microsoft Copilot Studio &amp; Azure AI Foundry)](https://haszno.com/hu/allasok/kulso/785779) – Jobot – Portland, OR · **75** · 🆕
 
 ## Axelera AI (1)
 
@@ -114,7 +110,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [AI Engineer (Microsoft Copilot Studio &amp; Azure AI Foundry)](https://haszno.com/hu/allasok/kulso/785779) – Portland, OR · **75** · 🆕
+- [AI Engineer (Microsoft Copilot Studio &amp; Azure AI Foundry)](https://haszno.com/hu/allasok/kulso/785779) – Portland, OR · **75**
 
 ## Larkin Lane Films Budapest Kft. (1)
 

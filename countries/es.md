@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-242 open jobs · 113 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,12 +67,6 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Prácticas en Administración de Base de Datos](https://haszno.com/hu/allasok/kulso/602872) – Spain · **65**
-
-## Akamai Technologies (1)
-
-Haszno Score: **70**/100
-
-- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **70**
 
 ## Alan (2)
 
@@ -199,9 +193,9 @@ Haszno Score: **74**/100
 
 ## Dexcom (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **72**
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **70**
 
 ## Docplanner (6)
 
@@ -348,9 +342,9 @@ Haszno Score: **68**/100
 
 ## Initium Software (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **66**
+- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **68**
 
 ## Intertek (1)
 

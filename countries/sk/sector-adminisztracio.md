@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-575 open jobs · 431 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+579 open jobs · 434 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,6 +141,12 @@ Haszno Score: **83**/100
 Haszno Score: **71**/100
 
 - [Recepčná - asistentka](https://haszno.com/hu/allasok/kulso/580657) – Záhradnícka, Bratislava · **71**
+
+## ASGuard security s.r.o (1)
+
+Haszno Score: **79**/100
+
+- [Administratívny pracovník/pracovníčka/personálny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/805690) – Werferova 1, Košice · **79**
 
 ## ASKO - NÁBYTOK, spol. s r.o. (1)
 
@@ -380,9 +386,9 @@ Haszno Score: **76**/100
 
 ## Covestro (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **78**
+- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **80**
 
 ## Covestro (Slovakia) Services s. r. o. (1)
 
@@ -639,9 +645,9 @@ Haszno Score: **81**/100
 
 ## EU Poultry s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **70**
+- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **72**
 
 ## EUROGASTROP, s.r.o. (1)
 
@@ -1556,10 +1562,11 @@ Haszno Score: **85**/100
 - [HR generalist medior](https://haszno.com/hu/allasok/kulso/582023) – Mobis Slovakia s.r.o., Gbeľany · **85**
 - [Machinery Administration Specialist - senior](https://haszno.com/hu/allasok/kulso/580637) – Mobis Slovakia s.r.o., Gbeľany · **85**
 
-## Modivo Slovakia, s. r. o. (4)
+## Modivo Slovakia, s. r. o. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Staň sa súčasťou novej značky ShockPrice! Asistent predaja (m/ž) \| 20 hod./týždeň](https://haszno.com/hu/allasok/kulso/805805) – Piešťany · **76**
 - [Hľadáme Asistenta predaja (m/ž) – HalfPrice Promenada (40 hod.úväzok)](https://haszno.com/hu/allasok/kulso/772542) – Nitra · **76**
 - [Asistent predaja HalfPrice (m/ž) \| Avion Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/594995) – Bratislava · **62**
 - [Asistent predaja HalfPrice (m/ž) \| Eurovea Bratislava \| Plný aj skrátený úväzok](https://haszno.com/hu/allasok/kulso/587786) – Bratislava · **71**
@@ -1609,6 +1616,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Referent účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/553897) – Bratislava · **70**
+
+## Nagel Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Referent/ka zákazníckeho servisu - staňte sa súčasťou nášho tímu a pomáhajte nám poskytovať prvotriednu starostlivosť o zákazníkov](https://haszno.com/hu/allasok/kulso/805567) – Voderady · **84**
 
 ## Nakladatelství C.H.Beck, s.r.o.,organizačná zložka (1)
 
@@ -1731,6 +1744,12 @@ Haszno Score: **70**/100
 
 - [Mzdový/-á referent/-ka](https://haszno.com/hu/allasok/kulso/578957) – Mierová 959/17, Jelka · **71**
 - [Referent/-ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578955) – Mierová 959/17, Jelka · **69**
+
+## Obec Malé Leváre (1)
+
+Haszno Score: **71**/100
+
+- [Samostatný referent/ Samostatná referentka obecného úradu (pokladňa, správa cintorína, podateľňa a registratúra)](https://haszno.com/hu/allasok/kulso/805693) – Obecný úrad, Malé Leváre · **71**
 
 ## Obec Žitná - Radiša (1)
 

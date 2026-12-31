@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-151 open jobs · 94 companies · Haszno Score 72/100
+152 open jobs · 94 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,10 +46,11 @@ Haszno Score: **76**/100
 
 - [Medicínsky reprezentant / medicínska reprezentantka pre oblasť ortopédie](https://haszno.com/hu/allasok/kulso/554212) – Bratislavský kraj · **76**
 
-## ALS SK, s. r. o. (1)
+## ALS SK, s. r. o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **69**/100
 
+- [Vzorkár/vzorkárka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/805688) – Bratislavský kraj · **76**
 - [Vzorkár/ka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/609250) – Bratislavský kraj · **62**
 
 ## ant s.r.o. (1)

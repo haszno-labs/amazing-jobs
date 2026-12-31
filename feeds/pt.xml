@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T07:15:41.418Z</updated>
+  <updated>2026-12-31T08:11:28.606Z</updated>
+  <entry>
+    <title>Técnico/a de Data Center Senior – NOS</title>
+    <id>https://haszno.com/hu/allasok/kulso/805595</id>
+    <link href="https://haszno.com/hu/allasok/kulso/805595"/>
+    <published>2026-12-31T03:50:50.000Z</published>
+    <updated>2026-12-31T03:50:50.000Z</updated>
+    <summary>Portugalia · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Network &amp; Infrastructure Engineer – NOS</title>
+    <id>https://haszno.com/hu/allasok/kulso/805596</id>
+    <link href="https://haszno.com/hu/allasok/kulso/805596"/>
+    <published>2026-12-31T03:50:18.000Z</published>
+    <updated>2026-12-31T03:50:18.000Z</updated>
+    <summary>Portugalia · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Senior Product Manager – Teya</title>
     <id>https://haszno.com/hu/allasok/kulso/802552</id>
@@ -339,8 +355,8 @@
     <id>https://haszno.com/hu/allasok/kulso/671700</id>
     <link href="https://haszno.com/hu/allasok/kulso/671700"/>
     <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-30T17:58:46.857Z</updated>
-    <summary>Porto, Portugal · Haszno Score 71/100</summary>
+    <updated>2026-12-31T08:11:28.606Z</updated>
+    <summary>Porto, Portugal · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Administrative &amp; Support Agent – Gopuff</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T03:36:00.000Z</published>
     <updated>2026-12-29T04:55:18.595Z</updated>
     <summary>Portugalia · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Automation AI Engineer Expert – EDP</title>
-    <id>https://haszno.com/hu/allasok/kulso/653391</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653391"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-29T04:55:18.595Z</updated>
-    <summary>Lisbon, Portugal · Haszno Score 66/100</summary>
-  </entry>
-  <entry>
-    <title>Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to- – Fusion Consulting</title>
-    <id>https://haszno.com/hu/allasok/kulso/598425</id>
-    <link href="https://haszno.com/hu/allasok/kulso/598425"/>
-    <published>2026-12-21T23:29:36.000Z</published>
-    <updated>2026-12-29T04:55:18.595Z</updated>
-    <summary>Portugal · Haszno Score 70/100</summary>
   </entry>
 </feed>

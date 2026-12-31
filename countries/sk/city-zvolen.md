@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-109 open jobs · 56 companies · Haszno Score 75/100
+110 open jobs · 56 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -315,10 +315,11 @@ Haszno Score: **72**/100
 
 - [Referentka/asistentka obsluhy a príjmu - auto pneu centrum](https://haszno.com/hu/allasok/kulso/588254) – Zvolen · **72**
 
-## SpedDKa s.r.o. (2)
+## SpedDKa s.r.o. (3)
 
 Haszno Score: **82**/100
 
+- [Hľadáme obchodníka pre fulfillment služby](https://haszno.com/hu/allasok/kulso/805579) – Zvolen · **82**
 - [Hľadáme spoľahlivých pracovníkov na balenie a picking tovaru](https://haszno.com/hu/allasok/kulso/772402) – Spedka.eu - fulfillment pre eshopy, špedícia, VGP Park, Hala C, Severná, Zvolen · **84**
 - [HR koordinátor pre fulfillment/skladovanie](https://haszno.com/hu/allasok/kulso/548763) – Zvolen · **79**
 

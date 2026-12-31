@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-30 open jobs · 17 companies · Haszno Score 75/100
+31 open jobs · 17 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,11 +82,12 @@ Haszno Score: **76**/100
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585418) – Plastic Omnium Auto Exteriors, Lozorno · **73**
 - [Nástrojár - Toolshop technician M/Ž](https://haszno.com/hu/allasok/kulso/553573) – Lozorno · **73**
 
-## OPmobility C-Power Slovakia s.r.o. (1)
+## OPmobility C-Power Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
-- [Procesný inžinier](https://haszno.com/hu/allasok/kulso/791227) – Lozorno · **79**
+- [Industrial Project Engineer](https://haszno.com/hu/allasok/kulso/805687) – Lozorno · **86**
+- [Procesný inžinier](https://haszno.com/hu/allasok/kulso/791227) – Lozorno · **82**
 
 ## PERSONALITY, s.r.o. (2)
 

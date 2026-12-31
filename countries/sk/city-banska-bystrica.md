@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-193 open jobs · 132 companies · Haszno Score 73/100
+196 open jobs · 135 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **74**/100
 
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/581839) – Banská Bystrica · **74**
+
+## ADOS Babeľová s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme zdravotnú sestru / zdravotného brata do ADOS v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/805575) – Banská Bystrica · **79**
 
 ## ADRIAN GROUP s. r. o. (1)
 
@@ -224,6 +230,12 @@ Haszno Score: **76**/100
 
 - [MDM Specialist (m/f/d) - Focus Source-to-Pay (S2P)](https://haszno.com/hu/allasok/kulso/592788) – Banská Bystrica · **76**
 
+## DOMATOS s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Traktorista/tka – údržba pozemných komunikácií](https://haszno.com/hu/allasok/kulso/805400) – Šalková, Banská Bystrica · **82**
+
 ## DOS-TRADING spol. s r. o. (1)
 
 Haszno Score: **59**/100
@@ -293,6 +305,12 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Kuchár / Kuchárka do StreetFoodie (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/582246) – Dolná, Banská Bystrica · **76**
+
+## GALVEX, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Mikrobiológ / Mikrobiologička, chemický laborant / laborantka](https://haszno.com/hu/allasok/kulso/805709) – Jegorovova cesta, Banská Bystrica · **71**
 
 ## Gastro HM, s. r. o. (1)
 

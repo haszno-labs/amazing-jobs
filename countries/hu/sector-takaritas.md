@@ -12,9 +12,9 @@ Haszno Score: **90**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **68**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (2)
 
@@ -51,9 +51,9 @@ Haszno Score: **78**/100
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **85**
+- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **88**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 

@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-375 open jobs · 193 companies · Haszno Score 73/100
+378 open jobs · 194 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -279,10 +279,11 @@ Haszno Score: **73**/100
 - [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **68**
 - [E-shop administrátor/ka](https://haszno.com/hu/allasok/kulso/575151) – Priemyselná 11, Nitra · **77**
 
-## ELDY s.r.o. (2)
+## ELDY s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Staň sa súčasťou REMAX Family ako realitný/á maklér/ka – pripoj sa k značke, ktorá predáva najviac nehnuteľností na svete!](https://haszno.com/hu/allasok/kulso/805414) – Nitra · **84**
 - [Realitný maklér/ka – začni podnikať s najúspešnejšou kanceláriou REMAX na Slovensku](https://haszno.com/hu/allasok/kulso/608454) – Nitra · **80**
 - [Začni podnikať v realitách s podporou najúspešnejšej kancelárie REMAX na Slovensku](https://haszno.com/hu/allasok/kulso/592067) – Nitra · **75**
 
@@ -408,10 +409,11 @@ Haszno Score: **82**/100
 
 - [Dispečer/ka - Nitra](https://haszno.com/hu/allasok/kulso/574491) – Nitra · **82**
 
-## GEODIS Slovensko s.r.o. (1)
+## GEODIS Slovensko s.r.o. (2)
 
 Haszno Score: **84**/100
 
+- [Junior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/805703) – Fraňa Mojtu, Nitra · **84**
 - [Koordinátor/ka prepravy- Špeditér/ka](https://haszno.com/hu/allasok/kulso/787260) – Fraňa Mojtu, Nitra · **84**
 
 ## Gestamp Nitra, s. r. o. (1)
@@ -999,6 +1001,12 @@ Haszno Score: **78**/100
 
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **79**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **77**
+
+## ProJob s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Hľadáme skladového manipulanta do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/805413) – Nitra · **74**
 
 ## PROPLUSCO spol. s r. o. (4)
 

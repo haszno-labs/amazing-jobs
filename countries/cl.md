@@ -1,6 +1,6 @@
 # Chile
 
-29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **73**/100
 
 - [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73**
 - [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73**
-
-## BCI (1)
-
-Haszno Score: **65**/100
-
-- [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **65**
 
 ## Blacksmith Agency (4)
 

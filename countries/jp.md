@@ -1,6 +1,6 @@
 # Japan – Japán
 
-55 open jobs · 32 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,19 +40,11 @@ Haszno Score: **65**/100
 
 - [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **65**
 
-## Akamai Technologies (10)
+## Akamai Technologies (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **72**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **70**
-- [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **70**
-- [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **70**
-- [Strategic Account Executive - Remote](https://haszno.com/hu/allasok/kulso/573537) – Japan · **70**
-- [Security Consultant - Remote](https://haszno.com/hu/allasok/kulso/573528) – Japan · **70**
-- [Senior Security Architect - Remote](https://haszno.com/hu/allasok/kulso/573527) – Japan · **70**
-- [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **70**
-- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **70**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **70**
 
 ## AsiaLocalize (1)
