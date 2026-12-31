@@ -6,19 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## EDYMAX Job Management a.s. (8)
-
-Haszno Score: **78**/100
-
-- [Montážny pracovník (operátor ) v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/609184) – Košice · **68**
-- [Hľadáme sekvencéra na zásobovanie výrobnej linky podľa sekvenčných hárkov](https://haszno.com/hu/allasok/kulso/581999) – Bratislavská, Žilina · **81**
-- [Skúsený/á Vodič/ka VZV - zabezpečená doprava do/z práce z AS Žilina](https://haszno.com/hu/allasok/kulso/576582) – Žilinský kraj · **81**
-- [Skladový manipulant (Feeder / Picker) Nechaj sa do/z práce doviezť z viacerých smerov (CA ,LM, RK, TS.](https://haszno.com/hu/allasok/kulso/574908) – Sv. Jána Nepomuckého, Teplička nad Váhom · **79**
-- [Inšpektor/ka kvality - pre ľudí z okolia Hričova - bez dopravy!](https://haszno.com/hu/allasok/kulso/574870) – Bratislavská, Dolný Hričov · **79**
-- [Operátor/-ka výroby - zabezpečená doprava do/z práce v rámci Žiliny](https://haszno.com/hu/allasok/kulso/574867) – Žilinský kraj · **81**
-- [Spoľahlivý operátor kolesovej linky? Dopravíme vás z CA, LM, RK a ďalších](https://haszno.com/hu/allasok/kulso/574843) – Sv. Jána Nepomuckého, Teplička nad Váhom · **79**
-- [Špecialista/tka automatizovanej výrobnej linky s vyhláškou 21](https://haszno.com/hu/allasok/kulso/566124) – Horná Streda · **79**
-
 ## EF Logistic Services s.r.o. (4)
 
 Haszno Score: **77**/100

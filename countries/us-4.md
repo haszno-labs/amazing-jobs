@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 359 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -955,8 +955,8 @@ Haszno Score: **75**/100
 
 - [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/790385) – United States · remote · **74**
 - [Head of Channel Sales &amp; Alliances](https://haszno.com/hu/allasok/kulso/790380) – United States · remote · **74**
-- [Senior Director, Commercial Account Management](https://haszno.com/hu/allasok/kulso/790297) – United States · remote · **76** · 🆕
-- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/790293) – United States · remote · **76** · 🆕
+- [Senior Director, Commercial Account Management](https://haszno.com/hu/allasok/kulso/790297) – United States · remote · **76**
+- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/790293) – United States · remote · **76**
 
 ## SalesRoads (1)
 
@@ -1993,7 +1993,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Certified Medical Assistant](https://haszno.com/hu/allasok/kulso/788400) – United States · **70** · 🆕
+- [Certified Medical Assistant](https://haszno.com/hu/allasok/kulso/788400) – United States · **70**
 
 ## Sharecropper Farms, LLC (1)
 
@@ -5138,7 +5138,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/788369) – United States · **73** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/788369) – United States · **73**
 
 ## Tanium (2)
 
@@ -5987,9 +5987,9 @@ Haszno Score: **60**/100
 
 ## The Movement Cooperative (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Product Manager I](https://haszno.com/hu/allasok/kulso/661520) – United States · remote · **68**
+- [Product Manager I](https://haszno.com/hu/allasok/kulso/661520) – United States · remote · **66**
 
 ## The New Republic (1)
 
@@ -7982,7 +7982,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Benefits Data Analyst](https://haszno.com/hu/allasok/kulso/788407) – United States · **73** · 🆕
+- [Benefits Data Analyst](https://haszno.com/hu/allasok/kulso/788407) – United States · **73**
 - [Benefits Data Analytics Administrator](https://haszno.com/hu/allasok/kulso/784128) – United States · **73**
 
 ## Unisys (2)
@@ -10181,7 +10181,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/788384) – United States · **73** · 🆕
+- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/788384) – United States · **73**
 - [Paralegal](https://haszno.com/hu/allasok/kulso/684541) – United States · **68**
 - [Identity and Access Management Engineer](https://haszno.com/hu/allasok/kulso/666479) – United States · **68**
 
@@ -10572,9 +10572,9 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Senior Product-Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/799901) – United States · remote · **83** · 🆕
-- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/790292) – United States · remote · **85** · 🆕
-- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/790291) – United States · remote · **81** · 🆕
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/790290) – United States · remote · **83** · 🆕
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/790292) – United States · remote · **85**
+- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/790291) – United States · remote · **81**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/790290) – United States · remote · **83**
 - [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **78**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573040) – United States · remote · **78**
 
@@ -11129,8 +11129,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Support Operations Lead](https://haszno.com/hu/allasok/kulso/790298) – United States · remote · **82** · 🆕
-- [Solutions Integration Architect - Workday](https://haszno.com/hu/allasok/kulso/790294) – United States · remote · **78** · 🆕
+- [Support Operations Lead](https://haszno.com/hu/allasok/kulso/790298) – United States · remote · **82**
+- [Solutions Integration Architect - Workday](https://haszno.com/hu/allasok/kulso/790294) – United States · remote · **78**
 - [Enterprise Solution Engineer (Pre-Sales)](https://haszno.com/hu/allasok/kulso/652057) – United States · remote · **73**
 - [Enterprise Account Executive - Central](https://haszno.com/hu/allasok/kulso/652054) – United States · remote · **75**
 - [GTM Recruiter](https://haszno.com/hu/allasok/kulso/647393) – United States · remote · **75**

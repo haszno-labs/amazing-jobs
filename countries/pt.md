@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-73 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+72 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,6 @@
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Crossjoin Solutions – Almada, Setúbal, Portugal · **74** · 🆕
-
-## Accenture (1)
-
-Haszno Score: **70**/100
-
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **70**
 
 ## act digital (1)
 

@@ -1,10 +1,10 @@
 # India
 
-340 open jobs · 228 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+340 open jobs · 228 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – Embrace Software Inc – India · **78** · 🆕
 - [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – Fortive – India · **77** · 🆕
@@ -28,7 +28,6 @@
 - [Technical Operations Manager](https://haszno.com/hu/allasok/kulso/793672) – Tarantula.net India Private Limited – India · **78** · 🆕
 - [Young Minds](https://haszno.com/hu/allasok/kulso/793758) – OBEROI LAW CHAMBERS – India · **70** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/790520) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – Unilever – India · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -1316,9 +1315,9 @@ Haszno Score: **78**/100
 
 ## Tarini Consulting (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **66**
+- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **68**
 
 ## Teikametrics (1)
 
@@ -1360,7 +1359,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – India · **77** · 🆕
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – India · **77**
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – India · **70**
 - [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – India · **70**
 

@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-431 open jobs · 255 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+433 open jobs · 256 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Bicske - Értékesítési operációs manager](https://haszno.com/hu/allasok/kulso/806628) – Spar Magyarország Kft. – Bicske · **77** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Mountex Kft. – Hungary · **70** · 🆕
@@ -105,6 +106,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **69**
+
+## Árukereső (1)
+
+Haszno Score: **59**/100
+
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Budapest Metropolitan Area · **59** · 🆕
 
 ## AstraZeneca (1)
 
@@ -406,9 +413,9 @@ Haszno Score: **65**/100
 
 ## DNV (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – Budapest · **69**
+- [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – Budapest · **64**
 
 ## Doktor Domus Kft. (1)
 
@@ -442,9 +449,9 @@ Haszno Score: **70**/100
 
 ## DXC Technology (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior SAP Sales &amp; Distribution (SD) Consultant](https://haszno.com/hu/allasok/kulso/735193) – Budapest · **82**
+- [Senior SAP Sales &amp; Distribution (SD) Consultant](https://haszno.com/hu/allasok/kulso/735193) – Budapest · **77**
 
 ## Ebury (4)
 
@@ -461,11 +468,12 @@ Haszno Score: **66**/100
 
 - [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **66**
 
-## Elanco (1)
+## Elanco (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/791042) – Hungary · **67**
+- [Key Account Manager, Poultry Vaccines, Hungary](https://haszno.com/hu/allasok/kulso/807179) – Hungary · **68**
+- [Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/791042) – Hungary · **70**
 
 ## Emauzer Kft. (1)
 
@@ -792,9 +800,9 @@ Haszno Score: **70**/100
 
 ## Job Force Iskolaszövetkezet (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **76**
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **74**
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **74**
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **74**
 

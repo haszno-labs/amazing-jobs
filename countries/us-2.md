@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 359 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2470,7 +2470,7 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Medical, Legal and Regulatory (MLR) Coordinator](https://haszno.com/hu/allasok/kulso/793584) – United States · **80** · 🆕
-- [Associate Programmatic Media Trader](https://haszno.com/hu/allasok/kulso/788379) – United States · **80** · 🆕
+- [Associate Programmatic Media Trader](https://haszno.com/hu/allasok/kulso/788379) – United States · **80**
 - [Director, Medical](https://haszno.com/hu/allasok/kulso/675744) – United States · **75**
 - [WMS Workflow Architect](https://haszno.com/hu/allasok/kulso/631245) – United States · **73**
 
@@ -3144,7 +3144,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Attorney Sales Representative](https://haszno.com/hu/allasok/kulso/788386) – United States · **73** · 🆕
+- [Attorney Sales Representative](https://haszno.com/hu/allasok/kulso/788386) – United States · **73**
 - [Title Examiner](https://haszno.com/hu/allasok/kulso/675591) – United States · **68**
 
 ## First Choice Lawncare, Inc. (1)
@@ -3431,7 +3431,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Marketing Analyst](https://haszno.com/hu/allasok/kulso/790300) – United States · remote · **73** · 🆕
+- [Marketing Analyst](https://haszno.com/hu/allasok/kulso/790300) – United States · remote · **73**
 
 ## FloQast (1)
 
@@ -4635,7 +4635,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/790296) – United States · remote · **76** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/790296) – United States · remote · **76**
 - [Business Development Representative, Provider](https://haszno.com/hu/allasok/kulso/763078) – United States · **73**
 
 ## Garner Lawn and Construction (1)
@@ -5740,7 +5740,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - Online Division - Grand Canyon University](https://haszno.com/hu/allasok/kulso/788399) – United States · **70** · 🆕
+- [Account Executive - Online Division - Grand Canyon University](https://haszno.com/hu/allasok/kulso/788399) – United States · **70**
 
 ## Grand Headwaters LLC (1)
 
@@ -6484,7 +6484,7 @@ Haszno Score: **75**/100
 
 - [Full Stack Developer](https://haszno.com/hu/allasok/kulso/798359) – United States · **77** · 🆕
 - [Business/Technical Analyst, HHS Technology](https://haszno.com/hu/allasok/kulso/793692) – United States · **77** · 🆕
-- [AI/ML Software Engineer (FWA - Anomaly)](https://haszno.com/hu/allasok/kulso/788398) – United States · **77** · 🆕
+- [AI/ML Software Engineer (FWA - Anomaly)](https://haszno.com/hu/allasok/kulso/788398) – United States · **77**
 - [HIM Coder II](https://haszno.com/hu/allasok/kulso/784203) – United States · **77**
 - [Information Security Systems Officer (ISSO)](https://haszno.com/hu/allasok/kulso/777899) – United States · **77**
 - [Training and Documentation Specailist](https://haszno.com/hu/allasok/kulso/777867) – United States · **77**
@@ -6943,7 +6943,7 @@ Haszno Score: **80**/100
 - [DD-061 Lithuanian Interpreter - Milpitas, CA](https://haszno.com/hu/allasok/kulso/788502) – United States · **83**
 - [AP-029 Polish Interpreter - San Francisco, CA](https://haszno.com/hu/allasok/kulso/788455) – United States · **83**
 - [DD-060 Burmese Interpreter - Elk Grove](https://haszno.com/hu/allasok/kulso/788432) – United States · **83**
-- [SB-039 Spanish Interpreter - Ontario, CA](https://haszno.com/hu/allasok/kulso/788374) – United States · **83** · 🆕
+- [SB-039 Spanish Interpreter - Ontario, CA](https://haszno.com/hu/allasok/kulso/788374) – United States · **83**
 - [JB-006 Farsi Interpreter - Remote (SHD)](https://haszno.com/hu/allasok/kulso/671130) – United States · **78**
 - [AP-001 Spanish Interpreter - Philadelphia, PA](https://haszno.com/hu/allasok/kulso/671041) – United States · **78**
 - [AP-007 K'iche' Interpreter - Philadelphia, PA](https://haszno.com/hu/allasok/kulso/671034) – United States · **78**
@@ -7860,7 +7860,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Oracle Cloud Procure-to-Pay Consultant (1670)](https://haszno.com/hu/allasok/kulso/788378) – United States · **73** · 🆕
+- [Oracle Cloud Procure-to-Pay Consultant (1670)](https://haszno.com/hu/allasok/kulso/788378) – United States · **73**
 - [Resource Management Lead - Early-Career Leadership Opportunity \| MBA Graduate(16](https://haszno.com/hu/allasok/kulso/666408) – United States · **68**
 
 ## Hight Family Farms, LLC (1)
@@ -8736,7 +8736,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Strategic Account Manager – Data Centers (Remote with Travel)](https://haszno.com/hu/allasok/kulso/788405) – United States · **70** · 🆕
+- [Strategic Account Manager – Data Centers (Remote with Travel)](https://haszno.com/hu/allasok/kulso/788405) – United States · **70**
 
 ## HW Media (1)
 
@@ -12389,7 +12389,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Assistant Clinical Director, Georgia (BCBA Required)](https://haszno.com/hu/allasok/kulso/788406) – United States · **70** · 🆕
+- [Assistant Clinical Director, Georgia (BCBA Required)](https://haszno.com/hu/allasok/kulso/788406) – United States · **70**
 
 ## Keyrus (1)
 

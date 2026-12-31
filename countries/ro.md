@@ -78,7 +78,7 @@ Haszno Score: **82**/100
 - [INGINER RETELE ELECTROENERGETICE - ANRE IV A B](https://haszno.com/hu/allasok/kulso/607186) – Timișoara · **82**
 - [Junior – Middle Financial Controller (English &amp; German) \| Satu Mare](https://haszno.com/hu/allasok/kulso/556691) – Baia Mare · **83**
 - [Inginer proces tratare/epurare](https://haszno.com/hu/allasok/kulso/556678) – București · **81**
-- [Plant Manager, Pitesti](https://haszno.com/hu/allasok/kulso/548063) – Pitești · **82**
+- [Plant Manager, Pitesti](https://haszno.com/hu/allasok/kulso/548063) – Pitești · **79**
 - [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **84**
 
 ## Adobe (3)
@@ -799,9 +799,9 @@ Haszno Score: **67**/100
 
 ## CASA NOASTRA S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [ECONOMIST- departament Contabilitate](https://haszno.com/hu/allasok/kulso/548064) – Craiova · **69**
+- [ECONOMIST- departament Contabilitate](https://haszno.com/hu/allasok/kulso/548064) – Craiova · **66**
 
 ## CATENA MANAGEMENT SRL (1)
 
@@ -831,9 +831,9 @@ Haszno Score: **74**/100
 
 ## CGS Nexus Romania (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Consultant Relatii Clienti - Brasov/Targu Jiu](https://haszno.com/hu/allasok/kulso/548062) – Brașov · **59**
+- [Consultant Relatii Clienti - Brasov/Targu Jiu](https://haszno.com/hu/allasok/kulso/548062) – Brașov · **56**
 
 ## CHI MEDICAL S.R.L. (3)
 
@@ -1223,12 +1223,12 @@ Haszno Score: **68**/100
 
 ## dm (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Manipulant marfă Bucureşti Sun Plaza Mall](https://haszno.com/hu/allasok/kulso/806100) – București · **74** · 🆕
 - [Responsabil Magazin Adjunct Suceava Iulius Mall](https://haszno.com/hu/allasok/kulso/683139) – Suceava · **74**
 - [Achizitor Manager Expansiune](https://haszno.com/hu/allasok/kulso/612656) – Timișoara · **72**
-- [Manager Logistică](https://haszno.com/hu/allasok/kulso/548061) – Timișoara · **72**
+- [Manager Logistică](https://haszno.com/hu/allasok/kulso/548061) – Timișoara · **69**
 
 ## DM DROGERIE MARKT SRL (3)
 
@@ -1259,7 +1259,7 @@ Haszno Score: **73**/100
 - [Lucrator depozit (Chitila)](https://haszno.com/hu/allasok/kulso/612737) – Ilfov · **74**
 - [Sofer distributie medicamente Chitila](https://haszno.com/hu/allasok/kulso/612638) – Chitila · **74**
 - [Farmacist in Medgidia - Perioada determinata de 2 ani](https://haszno.com/hu/allasok/kulso/612634) – Medgidia · **74**
-- [Farmacist in Cluj/Turda/Campia Turzii/Dej](https://haszno.com/hu/allasok/kulso/548067) – Cluj-Napoca · **74**
+- [Farmacist in Cluj/Turda/Campia Turzii/Dej](https://haszno.com/hu/allasok/kulso/548067) – Cluj-Napoca · **71**
 
 ## Dr. Max (1)
 
@@ -2421,7 +2421,7 @@ Haszno Score: **73**/100
 - [Șef Șantier Instalații Electrice și Curenți Slabi \| Cluj](https://haszno.com/hu/allasok/kulso/612533) – Cluj-Napoca · **74**
 - [Șef Șantier Instalații Mecanice și Sanitare \| Cluj](https://haszno.com/hu/allasok/kulso/612455) – Cluj-Napoca · **74**
 - [Inginer Decontare Instalații – Devizier](https://haszno.com/hu/allasok/kulso/612454) – Cluj-Napoca · **74**
-- [Coordonator Livrări și Suport Tehnic – Limba Germană](https://haszno.com/hu/allasok/kulso/548068) – Cluj-Napoca · **74**
+- [Coordonator Livrări și Suport Tehnic – Limba Germană](https://haszno.com/hu/allasok/kulso/548068) – Cluj-Napoca · **71**
 
 ## JOBWELL S.R.L. (1)
 
@@ -4522,10 +4522,10 @@ Haszno Score: **62**/100
 
 ## UPGRADE BURGER S.R.L. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Lucrător bucătărie – Autostrada A1 \| 3.600 lei net](https://haszno.com/hu/allasok/kulso/548066) – București · **72**
-- [Lucrător bucătărie – Autostrada A1 \| 3.600 lei net](https://haszno.com/hu/allasok/kulso/548065) – București · **72**
+- [Lucrător bucătărie – Autostrada A1 \| 3.600 lei net](https://haszno.com/hu/allasok/kulso/548066) – București · **69**
+- [Lucrător bucătărie – Autostrada A1 \| 3.600 lei net](https://haszno.com/hu/allasok/kulso/548065) – București · **69**
 
 ## UPS (1)
 

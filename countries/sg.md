@@ -89,9 +89,9 @@ Haszno Score: **71**/100
 
 ## Codex Solutions (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **63**
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **58**
 
 ## Crowdstrike (4)
 

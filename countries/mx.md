@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-164 open jobs · 103 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+164 open jobs · 103 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
@@ -16,7 +16,6 @@
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/793659) – Valtech – Mexico · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mindrift – Mexico · **77** · 🆕
 - [Senior Data Engineer (TypeScript) - Real Estate - Mexico](https://haszno.com/hu/allasok/kulso/795539) – Truelogic – Mexico · remote · **84** · 🆕
-- [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Paylocity – Guadalajara, Jalisco, Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -467,7 +466,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Guadalajara, Jalisco, Mexico · **75** · 🆕
+- [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Guadalajara, Jalisco, Mexico · **75**
 
 ## Peek (1)
 

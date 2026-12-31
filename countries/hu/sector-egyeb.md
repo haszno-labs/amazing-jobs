@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-192 open jobs · 111 companies · Haszno Score 74/100
+190 open jobs · 111 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,9 @@ Haszno Score: **77**/100
 
 ## Agromilk Co. ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85**
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **80**
 
 ## Arconic (1)
 
@@ -254,12 +254,11 @@ Haszno Score: **70**/100
 
 - [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
 
-## DP World (2)
+## DP World (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **72**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -700,12 +699,11 @@ Haszno Score: **75**/100
 
 - [Vízmérő leolvasó](https://haszno.com/hu/allasok/kulso/761035) – Püspökladány · **75**
 
-## TRIDELTA CAMPUS HERMSDORF (2)
+## TRIDELTA CAMPUS HERMSDORF (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
 - [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **67**
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **62**
 
 ## TRIGO (1)
 

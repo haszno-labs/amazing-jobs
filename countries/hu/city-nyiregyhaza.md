@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-35 open jobs · 23 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+34 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -133,12 +133,6 @@ Haszno Score: **82**/100
 - [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **81**
 - [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **81**
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **83**
-
-## Randstad Hungary (1)
-
-Haszno Score: **70**/100
-
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **70**
 
 ## Real Fem Bt. (1)
 

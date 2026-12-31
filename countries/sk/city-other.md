@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,728 open jobs
+1,727 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1383,11 +1383,10 @@
 
 - [Autoelektrikár nákladných vozidiel](https://haszno.com/hu/allasok/kulso/633541) – REYLON SM, s.r.o. – Kútniky · **79**
 
-## Kúty (3)
+## Kúty (2)
 
 - [Hľadáš prácu od pondelka do piatku? \| Výpomoc na hraničnom priechode Brodské](https://haszno.com/hu/allasok/kulso/584257) – PROPLUSCO spol. s r. o. – Kúty · **76**
 - [Výpravca / Výpravkyňa pre obvod NŽST Kúty](https://haszno.com/hu/allasok/kulso/576528) – Železnice Slovenskej republiky – Kúty · **73**
-- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – PROPLUSCO spol. s r. o. – Kúty · **63**
 
 ## Kvačany (1)
 

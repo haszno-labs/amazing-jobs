@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
+389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
@@ -23,7 +23,6 @@
 - [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – One World Global Services – Canada · **77** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Improvado – Canada · **75** · 🆕
 - [Software Engineer, Automation and Integrations (Legal Technology)](https://haszno.com/hu/allasok/kulso/795545) – BetterUp – Canada · remote · **74** · 🆕
-- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Mindrift – Canada · **77** · 🆕
 
 ## 3Y Health (3)
 
@@ -963,7 +962,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Canada · **77** · 🆕
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Canada · **77**
 
 ## Mindtickle (1)
 

@@ -1,14 +1,13 @@
 # Greece – Görögország
 
-26 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+26 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Mindrift – Greece · **77** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798389) – PSI CRO – Greece · **80** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Mindrift – Greece · **77** · 🆕
 
 ## 3Y Health (1)
 
@@ -93,15 +92,15 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Greece · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77**
 
 ## Netcompany (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **69**
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **69**
 
 ## PSI CRO (1)
 

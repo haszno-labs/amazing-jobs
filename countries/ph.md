@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
+208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Binance – Philippines · remote · **84** · 🆕
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Remote Workmate – Philippines · **75** · 🆕
@@ -43,10 +43,6 @@
 - [Marketing Campaign Manager](https://haszno.com/hu/allasok/kulso/793751) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
 - [Sales Development Representative (B2B \| Outbound)](https://haszno.com/hu/allasok/kulso/793757) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
 - [Intake Associate - Philippines](https://haszno.com/hu/allasok/kulso/795538) – Lyra Health – Philippines · remote · **82** · 🆕
-- [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – STAFFVIRTUAL – Philippines · **75** · 🆕
-- [US Assurance Associate](https://haszno.com/hu/allasok/kulso/788394) – Sorren Philippines, Inc. – Philippines · **83** · 🆕
-- [US Client Accounting Services (CAS) Manager/Supervisor (Day shift)](https://haszno.com/hu/allasok/kulso/788395) – Sorren Philippines, Inc. – Philippines · **83** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 8x8 (1)
 
@@ -628,10 +624,10 @@ Haszno Score: **65**/100
 Haszno Score: **83**/100
 
 - [US Client Accounting Services Manager (Night shift - AYC)](https://haszno.com/hu/allasok/kulso/788408) – Philippines · **83**
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/788397) – Philippines · **83** · 🆕
-- [Tax Senior Associate](https://haszno.com/hu/allasok/kulso/788396) – Philippines · **83** · 🆕
-- [US Client Accounting Services (CAS) Manager/Supervisor (Day shift)](https://haszno.com/hu/allasok/kulso/788395) – Philippines · **83** · 🆕
-- [US Assurance Associate](https://haszno.com/hu/allasok/kulso/788394) – Philippines · **83** · 🆕
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/788397) – Philippines · **83**
+- [Tax Senior Associate](https://haszno.com/hu/allasok/kulso/788396) – Philippines · **83**
+- [US Client Accounting Services (CAS) Manager/Supervisor (Day shift)](https://haszno.com/hu/allasok/kulso/788395) – Philippines · **83**
+- [US Assurance Associate](https://haszno.com/hu/allasok/kulso/788394) – Philippines · **83**
 
 ## Sourcefit (1)
 
@@ -665,7 +661,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – Philippines · **75** · 🆕
+- [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – Philippines · **75**
 
 ## Stranger Soccer (1)
 

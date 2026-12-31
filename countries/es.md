@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+238 open jobs · 111 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/802497) – PSI CRO – Spain · **80** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Mindrift – Spain · **77** · 🆕
@@ -18,7 +18,6 @@
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
 - [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Twilio – Spain · remote · **82** · 🆕
-- [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Spain · **88** · 🆕
 
 ## 011h (1)
 
@@ -30,7 +29,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **88**/100
 
-- [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – Spain · **88** · 🆕
+- [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – Spain · **88**
 
 ## Ad4screen (1)
 
@@ -65,13 +64,6 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Prácticas en Administración de Base de Datos](https://haszno.com/hu/allasok/kulso/602872) – Spain · **65**
-
-## Alan (2)
-
-Haszno Score: **64**/100
-
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **64**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **64**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -206,12 +198,11 @@ Haszno Score: **77**/100
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **76**
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **71**
 
-## Domingo Alonso Group (2)
+## Domingo Alonso Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **74**/100
 
 - [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **74**
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **62**
 
 ## Ecolab Inc. (1)
 
@@ -756,9 +747,9 @@ Haszno Score: **70**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **80**
+- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **78**
 
 ## Verint (1)
 

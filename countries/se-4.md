@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 909 new in 24 h
+13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 832 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -473,12 +473,12 @@ Haszno Score: **73**/100
 - [Barnmorskor till Förlossningen i Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/701677) – Karlstad · **71**
 - [Undersköterskor till Intensivvården Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/701256) – Torsby · **71**
 - [Vårdadministratörer till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700823) – Karlstad · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700688) – Arvika · **74**
-- [Ambulanssjuksköterskor/sjuksköterskor till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700687) – Arvika · **74**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700686) – Karlstad · **74**
-- [Ambulanssjuksköterskor/sjuksköterskor till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700685) – Karlstad · **74**
-- [Ambulanssjuksköterskor/sjuksköterskor till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700682) – Årjäng · **74**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700681) – Årjäng · **74**
+- [Ambulanssjukvårdare, Prio 1 behörighet till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700688) – Arvika · **71**
+- [Ambulanssjuksköterskor/sjuksköterskor till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700687) – Arvika · **71**
+- [Ambulanssjukvårdare, Prio 1 behörighet till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700686) – Karlstad · **71**
+- [Ambulanssjuksköterskor/sjuksköterskor till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700685) – Karlstad · **71**
+- [Ambulanssjuksköterskor/sjuksköterskor till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700682) – Årjäng · **71**
+- [Ambulanssjukvårdare, Prio 1 behörighet till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700681) – Årjäng · **71**
 - [Ambulanssjukvårdare, Prio 1 behörighet till Råda, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700680) – Hagfors · **74**
 - [Ambulanssjuksköterskor/sjuksköterskor till Råda, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700672) – Hagfors · **74**
 - [Ambulanssjukvårdare, Prio 1 behörighet till Sunne, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700669) – Sunne · **74**
@@ -1884,9 +1884,9 @@ Haszno Score: **75**/100
 
 ## SH i Norrköping AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Kock](https://haszno.com/hu/allasok/kulso/654848) – Norrköping · **77**
+- [Kock](https://haszno.com/hu/allasok/kulso/654848) – Norrköping · **75**
 
 ## Shamaskraft AB (1)
 
@@ -2892,7 +2892,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Underskötersk till Nattpatrullen, Söderhamns Kommun](https://haszno.com/hu/allasok/kulso/787517) – Söderhamn · **74** · 🆕
+- [Underskötersk till Nattpatrullen, Söderhamns Kommun](https://haszno.com/hu/allasok/kulso/787517) – Söderhamn · **74**
 - [Enhetschef till Myndighet Försörjning Söderhamns kommun](https://haszno.com/hu/allasok/kulso/639072) – Söderhamn · **72**
 - [Sjuksköterskor till Hemsjukvården Söderhamns kommun](https://haszno.com/hu/allasok/kulso/638826) – Söderhamn · **72**
 - [Socialsekreterare till Myndighet Barn och Unga i Söderhamns kommun](https://haszno.com/hu/allasok/kulso/607267) – Söderhamn · **67**
@@ -3846,7 +3846,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Säsongspersonal](https://haszno.com/hu/allasok/kulso/787365) – Åre · **80** · 🆕
+- [Säsongspersonal](https://haszno.com/hu/allasok/kulso/787365) – Åre · **80**
 - [Kock](https://haszno.com/hu/allasok/kulso/700573) – Åre · **78**
 
 ## Strålsäkerhetsmyndigheten (5)
@@ -3863,7 +3863,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Spamedarbetare](https://haszno.com/hu/allasok/kulso/787487) – Borgholm · **80** · 🆕
+- [Spamedarbetare](https://haszno.com/hu/allasok/kulso/787487) – Borgholm · **80**
 - [Executive Chef](https://haszno.com/hu/allasok/kulso/778341) – Borgholm · **80**
 - [Massage/SPA/Hudterapeut](https://haszno.com/hu/allasok/kulso/778322) – Borgholm · **78**
 
@@ -4884,7 +4884,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Pigga och glada timvikarier till våra förskolor i Täby och Åkersberga!](https://haszno.com/hu/allasok/kulso/787355) – Täby · **78** · 🆕
+- [Pigga och glada timvikarier till våra förskolor i Täby och Åkersberga!](https://haszno.com/hu/allasok/kulso/787355) – Täby · **78**
 - [Erfaren barnskötare med driv och engagemang till vår förskola i Ullna.](https://haszno.com/hu/allasok/kulso/580422) – Täby · **71**
 
 ## Täby kommun (3)

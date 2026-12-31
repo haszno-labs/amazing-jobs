@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-976 open jobs
+977 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,7 +88,7 @@
 
 ## Bag (1)
 
-- [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Kfc – Bag · **77** · 🆕
+- [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Kfc – Bag · **77**
 
 ## Baja (6)
 
@@ -283,8 +283,10 @@
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **79**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77**
 
-## Budapest Metropolitan Area (9)
+## Budapest Metropolitan Area (11)
 
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
+- [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76** · 🆕
 - [IRÁNYÍTÁSTECHNIKAI RENDSZERMÉRNÖK](https://haszno.com/hu/allasok/kulso/774542) – SCADA GROUP – Budapest Metropolitan Area · **70**
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – MOL Group – Budapest Metropolitan Area · **84**
 - [Social Media &amp; Digital Marketing Manager – Automotive New Brand Launch (Hungarian speaking)](https://haszno.com/hu/allasok/kulso/703484) – MOBILIZE Talent Acquisition – Budapest Metropolitan Area · **66**
@@ -926,7 +928,7 @@
 
 ## Inarcs (2)
 
-- [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Kfc – Inarcs · **77** · 🆕
+- [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Kfc – Inarcs · **77**
 - [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Kfc – Inarcs · **77**
 
 ## Iregszemcse (1)
@@ -1583,7 +1585,7 @@
 ## Rabahidveg (5)
 
 - [Junior német bérszámfejtési munkatárs](https://haszno.com/hu/allasok/kulso/660626) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85**
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85**
+- [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **83**
 - [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **78**
 - [Német nyelvű ügyintéző](https://haszno.com/hu/allasok/kulso/392437) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **80**
 - [Business Unit Controller](https://haszno.com/hu/allasok/kulso/254488) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **75**
@@ -1692,7 +1694,7 @@
 
 ## Slovakia; Budapest (1)
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Wolt – Bratislava, Slovakia; Budapest, Hungary · **82**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Wolt – Bratislava, Slovakia; Budapest, Hungary · **77**
 
 ## Solymar (1)
 
@@ -1982,12 +1984,11 @@
 
 - [falugondnok](https://haszno.com/hu/allasok/kulso/754803) – Újpetre Község Önkormányzata – Újpetre · **83**
 
-## Und (4)
+## Und (3)
 
 - [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/749102) – HRS Reinigungsservice GmbH – Und · **75**
 - [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – AWO-Sozialdienst Rostock gGmbH – Und · **64**
 - [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – TRIDELTA CAMPUS HERMSDORF – Und · **67**
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – TRIDELTA CAMPUS HERMSDORF – Und · **62**
 
 ## Vacratot (1)
 

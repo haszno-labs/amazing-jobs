@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-512 open jobs · 257 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+511 open jobs · 257 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -414,11 +414,10 @@ Haszno Score: **68**/100
 
 - [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **68**
 
-## DEICHMANN-OBUV SK s.r.o. (2)
+## DEICHMANN-OBUV SK s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
-- [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **59**
 - [Vedúci/a predajne Bratislava Polus](https://haszno.com/hu/allasok/kulso/574659) – Bratislava · **69**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (5)

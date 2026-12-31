@@ -131,7 +131,7 @@ Haszno Score: **78**/100
 
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Vecsés · **78** · 🆕
 
-## CEVA SANTE ANIMALE (3)
+## Ceva Santé Animale (3)
 
 Haszno Score: **71**/100
 

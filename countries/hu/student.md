@@ -160,7 +160,7 @@ Haszno Score: **72**/100
 
 - [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Cegléd · **72**
 
-## CEVA SANTE ANIMALE (1)
+## Ceva Santé Animale (1)
 
 Haszno Score: **71**/100
 
@@ -444,9 +444,9 @@ Haszno Score: **80**/100
 
 ## Job Force Iskolaszövetkezet (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **76**
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **74**
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **74**
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **74**
 

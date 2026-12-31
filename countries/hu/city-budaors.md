@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 33 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+51 open jobs · 32 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,12 +196,6 @@ Haszno Score: **73**/100
 Haszno Score: **66**/100
 
 - [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **66**
-
-## UPS (1)
-
-Haszno Score: **70**/100
-
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **70**
 
 ## Veolia (5)
 

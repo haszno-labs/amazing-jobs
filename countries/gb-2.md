@@ -1,16 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,765 open jobs · 1,096 companies · Haszno Score 77/100 · 🆕 111 new in 24 h
+4,764 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## rated traders ltd (1)
-
-Haszno Score: **76**/100
-
-- [Finance Support Officer](https://haszno.com/hu/allasok/kulso/566057) – Sittingbourne · **76**
 
 ## Rayment Recruitment (1)
 

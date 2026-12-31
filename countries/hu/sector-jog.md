@@ -187,9 +187,9 @@ Haszno Score: **66**/100
 
 ## Merkbau Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **65**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **63**
 
 ## Metro Kereskedelmi Kft. (1)
 

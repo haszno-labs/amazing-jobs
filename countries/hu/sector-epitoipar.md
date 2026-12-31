@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-286 open jobs · 202 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+285 open jobs · 201 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -195,7 +195,7 @@ Haszno Score: **65**/100
 
 - [Villamos építésvezető](https://haszno.com/hu/allasok/kulso/687534) – Hungary · **65**
 
-## CEVA SANTE ANIMALE (1)
+## Ceva Santé Animale (1)
 
 Haszno Score: **75**/100
 
@@ -966,12 +966,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Székesfehérvár · **78** · 🆕
-
-## Randstad Hungary (1)
-
-Haszno Score: **70**/100
-
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **70**
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (1)
 

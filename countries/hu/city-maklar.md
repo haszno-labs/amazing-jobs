@@ -1,8 +1,12 @@
 # Maklár · Hungary – Magyarország
 
-20 open jobs · 4 companies · Haszno Score 84/100
+21 open jobs · 4 companies · Haszno Score 84/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 
 ## Bosch (15)
 
@@ -37,9 +41,10 @@ Haszno Score: **76**/100
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/560336) – Maklár · **77**
 - [Raktári operátor](https://haszno.com/hu/allasok/kulso/560004) – Maklár · **75**
 
-## wherewework Jobs (2)
+## wherewework Jobs (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82** · 🆕
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **75**
 - [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **77**

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 359 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (392)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (359)
 
 - [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/805617) – Roku – Boston, MA · remote · **78** · 🆕
 - [Staff, Internal Audit](https://haszno.com/hu/allasok/kulso/802494) – SoFi – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Manager Underwriting Operations](https://haszno.com/hu/allasok/kulso/802566) – Mutual Of Omaha – United States · **75** · 🆕
 - [SB-041 Chuukese Interpreter - Waianae, HI](https://haszno.com/hu/allasok/kulso/802567) – Hanna Interpreting Services LLC – United States · **83** · 🆕
 - [Remote Account Advisor](https://haszno.com/hu/allasok/kulso/802568) – Nuvant Consulting Group – United States · **73** · 🆕
-- … 352 more, marked 🆕 in the company list (all parts)
+- … 319 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -866,7 +866,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Territory Manager - Minneapolis Metro Area](https://haszno.com/hu/allasok/kulso/788372) – United States · **70** · 🆕
+- [Territory Manager - Minneapolis Metro Area](https://haszno.com/hu/allasok/kulso/788372) – United States · **70**
 
 ## ACD Connect (2)
 
@@ -1724,7 +1724,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [Territory Manager](https://haszno.com/hu/allasok/kulso/788404) – United States · **75** · 🆕
+- [Territory Manager](https://haszno.com/hu/allasok/kulso/788404) – United States · **75**
 - [Government Business Development Leader](https://haszno.com/hu/allasok/kulso/661976) – United States · **70**
 - [Specification Consultant I - Remote Texas](https://haszno.com/hu/allasok/kulso/609450) – United States · **68**
 
@@ -2757,14 +2757,14 @@ Haszno Score: **82**/100
 
 ## Armada (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Sales Coordinator, AI Factory](https://haszno.com/hu/allasok/kulso/737384) – United States · remote · **80**
 - [Senior Sales Strategy and Operations Manager](https://haszno.com/hu/allasok/kulso/737379) – United States · remote · **78**
 - [Senior Mission Success Engineer, US Federal](https://haszno.com/hu/allasok/kulso/696319) – United States · remote · **78**
 - [Senior Product Manager, Federal](https://haszno.com/hu/allasok/kulso/696311) – United States · remote · **80**
-- [Senior Data Center Commissioning Engineer](https://haszno.com/hu/allasok/kulso/661522) – United States · remote · **77**
-- [Senior Legal Counsel - Commercial](https://haszno.com/hu/allasok/kulso/661519) – United States · remote · **73**
+- [Senior Data Center Commissioning Engineer](https://haszno.com/hu/allasok/kulso/661522) – United States · remote · **75**
+- [Senior Legal Counsel - Commercial](https://haszno.com/hu/allasok/kulso/661519) – United States · remote · **71**
 - [Senior Mechanical Design Engineer – Liquid Cooling Systems](https://haszno.com/hu/allasok/kulso/661517) – United States · remote · **77**
 
 ## Armadale Farms, Inc. (1)
@@ -6638,7 +6638,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Personal Lines Client Account Manager](https://haszno.com/hu/allasok/kulso/788382) – United States · **75** · 🆕
+- [Personal Lines Client Account Manager](https://haszno.com/hu/allasok/kulso/788382) – United States · **75**
 - [Sales Producer (Marine Insurance Agency)](https://haszno.com/hu/allasok/kulso/662001) – United States · **70**
 - [Senior Account Executive, Private Equity, Commercial Lines](https://haszno.com/hu/allasok/kulso/622429) – United States · **68**
 
@@ -8910,7 +8910,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [DWM Telecom Engineer I - Senior Cloud Communication (AIM)](https://haszno.com/hu/allasok/kulso/788393) – United States · **70** · 🆕
+- [DWM Telecom Engineer I - Senior Cloud Communication (AIM)](https://haszno.com/hu/allasok/kulso/788393) – United States · **70**
 
 ## City of Fun Carnival, Inc. (1)
 
@@ -9359,7 +9359,7 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Underwriting Technician, Private Non Profit](https://haszno.com/hu/allasok/kulso/788409) – United States · **73**
-- [Underwriting Consultant - Private/Non-Profit Underwriting Center](https://haszno.com/hu/allasok/kulso/788402) – United States · **73** · 🆕
+- [Underwriting Consultant - Private/Non-Profit Underwriting Center](https://haszno.com/hu/allasok/kulso/788402) – United States · **73**
 
 ## CNBNC Inc. (1)
 

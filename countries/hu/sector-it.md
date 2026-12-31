@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 227 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+381 open jobs · 227 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
 - [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – TAKKT Group – Budapest · **82** · 🆕
 - [Group DS Business Compliance Data Analyst Intern](https://haszno.com/hu/allasok/kulso/794281) – MOL Group – Budapest · **82** · 🆕
@@ -19,7 +20,6 @@
 - [Avaloq Technical Developer](https://haszno.com/hu/allasok/kulso/794423) – Academic Work Switzerland SA – Hungary · **70** · 🆕
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Trenkwalder – Debrecen · **77** · 🆕
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – TAKKT Group – Budapest · **64** · 🆕
-- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Stefanini EMEA – Hungary · remote · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -414,11 +414,11 @@ Haszno Score: **73**/100
 
 ## DXC Technology (3)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Junior SAP Logistics Consultant](https://haszno.com/hu/allasok/kulso/738162) – Budapest · **78**
-- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – Budapest · **84**
-- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – Budapest · **84**
+- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – Budapest · **79**
+- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – Budapest · **79**
 
 ## Dynata (1)
 
@@ -483,10 +483,10 @@ Haszno Score: **76**/100
 
 ## EUROAPI (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **71**
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **71**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **73**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **73**
 
 ## Eurofins (1)
 
@@ -545,7 +545,7 @@ Haszno Score: **68**/100
 
 ## Formlabs (15)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **94**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **94**
@@ -557,7 +557,7 @@ Haszno Score: **89**/100
 - [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **87**
 - [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **87**
 - [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **82**
-- [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **84**
+- [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **79**
 - [Technical Support Specialist - Italian speaking](https://haszno.com/hu/allasok/kulso/44041) – Budapest, Hungary · **89**
 - [Technical Support Specialist - German speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44040) – Budapest, Hungary · **87**
 - [Technical Support Specialist - French speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44038) – Budapest, Hungary · **87**
@@ -1263,7 +1263,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73** · 🆕
+- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73**
 
 ## Supercharge (3)
 
@@ -1466,10 +1466,11 @@ Haszno Score: **75**/100
 
 - [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **75**
 
-## wherewework Jobs (1)
+## wherewework Jobs (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **75**
 
 ## Wise (5)

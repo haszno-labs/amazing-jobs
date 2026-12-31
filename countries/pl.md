@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-709 open jobs · 106 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+709 open jobs · 106 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Kierownik/ Kierowniczka Sekcji Danych AML](https://haszno.com/hu/allasok/kulso/805585) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Analityczka biznesowa/Analityk biznesowy ds. klientów…](https://haszno.com/hu/allasok/kulso/805587) – PKO Bank Polski – Polonia · **82** · 🆕
@@ -25,7 +25,6 @@
 - [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – IQVIA – Poland · **77** · 🆕
 - [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – U.S. Bank – Poland · **83** · 🆕
 - [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – GitLab – Poland · remote · **81** · 🆕
-- [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 
 ## 360dialog (3)
 
@@ -327,7 +326,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Cracow, Małopolskie, Poland · remote · **76** · 🆕
+- [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Cracow, Małopolskie, Poland · remote · **76**
 - [Lead Expert Software Engineer](https://haszno.com/hu/allasok/kulso/773655) – Cracow, Małopolskie, Poland · remote · **74**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Cracow, Małopolskie, Poland · remote · **78**
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Cracow, Małopolskie, Poland · remote · **76**
@@ -733,9 +732,9 @@ Haszno Score: **72**/100
 
 ## Manara (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **70**
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **68**
 
 ## Masabi (1)
 

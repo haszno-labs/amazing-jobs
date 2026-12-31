@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 359 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -800,7 +800,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Ga Interpreter](https://haszno.com/hu/allasok/kulso/788373) – United States · **77** · 🆕
+- [Ga Interpreter](https://haszno.com/hu/allasok/kulso/788373) – United States · **77**
 - [Zarma Interpreter](https://haszno.com/hu/allasok/kulso/782938) – United States · **77**
 - [Seraiki Interpreter](https://haszno.com/hu/allasok/kulso/609566) – United States · **70**
 - [Slovene/Slovenian Interpreter](https://haszno.com/hu/allasok/kulso/609565) – United States · **70**
@@ -1917,7 +1917,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Specialty Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/788388) – United States · **78** · 🆕
+- [Specialty Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/788388) – United States · **78**
 
 ## LongView Farms (1)
 
@@ -5827,9 +5827,9 @@ Haszno Score: **70**/100
 
 ## NetBox Labs (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Strategic Tech Alliance Manager](https://haszno.com/hu/allasok/kulso/656851) – United States · remote · **75**
+- [Strategic Tech Alliance Manager](https://haszno.com/hu/allasok/kulso/656851) – United States · remote · **73**
 - [Director, Total Rewards](https://haszno.com/hu/allasok/kulso/573009) – United States · remote · **73**
 - [Senior Frontend Engineer, Foundations](https://haszno.com/hu/allasok/kulso/572999) – United States · remote · **73**
 
@@ -7472,7 +7472,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Senior Technical Support Lead (6 Month Fixed-Term)](https://haszno.com/hu/allasok/kulso/788383) – United States · **83** · 🆕
+- [Senior Technical Support Lead (6 Month Fixed-Term)](https://haszno.com/hu/allasok/kulso/788383) – United States · **83**
 - [Manager, GTM FP&amp;A](https://haszno.com/hu/allasok/kulso/738377) – United States · **83**
 - [Retail Support Lead](https://haszno.com/hu/allasok/kulso/602941) – United States · **76**
 
@@ -9212,10 +9212,10 @@ Haszno Score: **69**/100
 
 ## Polygon Labs (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Director of Product, Wallets &amp; Treasury](https://haszno.com/hu/allasok/kulso/661521) – United States · remote · **69**
-- [BSA/AML Officer](https://haszno.com/hu/allasok/kulso/661518) – United States · remote · **71**
+- [Director of Product, Wallets &amp; Treasury](https://haszno.com/hu/allasok/kulso/661521) – United States · remote · **67**
+- [BSA/AML Officer](https://haszno.com/hu/allasok/kulso/661518) – United States · remote · **69**
 - [Forward Deployed Engineer, Payments](https://haszno.com/hu/allasok/kulso/661516) – United States · remote · **69**
 
 ## Ponce Harvesting, LLC (1)
@@ -10288,7 +10288,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Lead Business Intelligence Analyst (CirrusMD)](https://haszno.com/hu/allasok/kulso/788389) – United States · **75** · 🆕
+- [Lead Business Intelligence Analyst (CirrusMD)](https://haszno.com/hu/allasok/kulso/788389) – United States · **75**
 - [1099 User Experience Researcher](https://haszno.com/hu/allasok/kulso/626939) – United States · **68**
 
 ## Quantum Machines (1)
@@ -10525,7 +10525,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Remote Evening Body Radiologist - Radiology Partners Houston](https://haszno.com/hu/allasok/kulso/788376) – United States · **75** · 🆕
+- [Remote Evening Body Radiologist - Radiology Partners Houston](https://haszno.com/hu/allasok/kulso/788376) – United States · **75**
 - [Manager, Revenue Cycle](https://haszno.com/hu/allasok/kulso/784222) – United States · **75**
 - [Remote Evening Neuroradiologist - Synergy Radiology Associates](https://haszno.com/hu/allasok/kulso/747783) – United States · **75**
 - [Remote Early AM General Radiologist - Radiology Partners Houston](https://haszno.com/hu/allasok/kulso/747782) – United States · **75**
@@ -11254,8 +11254,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Claims Specialist](https://haszno.com/hu/allasok/kulso/790299) – United States · remote · **78** · 🆕
-- [Underwriter](https://haszno.com/hu/allasok/kulso/790295) – United States · remote · **78** · 🆕
+- [Claims Specialist](https://haszno.com/hu/allasok/kulso/790299) – United States · remote · **78**
+- [Underwriter](https://haszno.com/hu/allasok/kulso/790295) – United States · remote · **78**
 
 ## ResMed (1)
 

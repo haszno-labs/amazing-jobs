@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 909 new in 24 h
+13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 832 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -153,8 +153,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Barnskötare, Storsjö förskola](https://haszno.com/hu/allasok/kulso/787531) – Umeå · **76** · 🆕
-- [Boendehandledare, Boendestöd Väst](https://haszno.com/hu/allasok/kulso/787527) – Umeå · **76** · 🆕
+- [Barnskötare, Storsjö förskola](https://haszno.com/hu/allasok/kulso/787531) – Umeå · **76**
+- [Boendehandledare, Boendestöd Väst](https://haszno.com/hu/allasok/kulso/787527) – Umeå · **76**
 - [Elevassistent, Hedlundaskolan](https://haszno.com/hu/allasok/kulso/775808) – Umeå · **76**
 - [Lärare i fritidshem, Backens skola](https://haszno.com/hu/allasok/kulso/759657) – Umeå · **76**
 - [Sjuksköterska, Holmsunds vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/755736) – Umeå · **76**
@@ -329,7 +329,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Låssmed/Låstekniker med inriktning mot låsteknik](https://haszno.com/hu/allasok/kulso/787512) – Falkenberg · **77** · 🆕
+- [Låssmed/Låstekniker med inriktning mot låsteknik](https://haszno.com/hu/allasok/kulso/787512) – Falkenberg · **77**
 
 ## Universeum AB (1)
 
@@ -930,8 +930,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Museibonde till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787514) – Västerås · **76** · 🆕
-- [Museiintendent till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787493) – Västerås · **76** · 🆕
+- [Museibonde till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787514) – Västerås · **76**
+- [Museiintendent till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787493) – Västerås · **76**
 - [Familjebehandlare till stödinsatsteam](https://haszno.com/hu/allasok/kulso/745692) – Västerås · **76**
 - [Ekonom till Teknik- och fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/745673) – Västerås · **76**
 - [Förstelärare till Grytaskolans anpassade grundskola](https://haszno.com/hu/allasok/kulso/745662) – Västerås · **76**
@@ -1012,9 +1012,9 @@ Haszno Score: **73**/100
 - [Arbetsterapeut, Närhälsan Solgärde rehabmottagning](https://haszno.com/hu/allasok/kulso/789354) – Kungälv · **76** · 🆕
 - [Undersköterska? Välkommen till Barnhjärtcentrum, tjänsten gäller vikariat](https://haszno.com/hu/allasok/kulso/789331) – Göteborg · **76** · 🆕
 - [Barnhjärtcentrum avdelning söker barnsjuksköterska](https://haszno.com/hu/allasok/kulso/789328) – Göteborg · **76** · 🆕
-- [Medicinsk sekreterare till Ortopeden, Skövde](https://haszno.com/hu/allasok/kulso/787538) – Skövde · **76** · 🆕
-- [Specialistläkare till En Väg In- möjlighet till distansarbete](https://haszno.com/hu/allasok/kulso/787518) – Göteborg · **76** · 🆕
-- [Senior kemist/biokemist inom precisionsdiagnostik](https://haszno.com/hu/allasok/kulso/787482) – Göteborg · **76** · 🆕
+- [Medicinsk sekreterare till Ortopeden, Skövde](https://haszno.com/hu/allasok/kulso/787538) – Skövde · **76**
+- [Specialistläkare till En Väg In- möjlighet till distansarbete](https://haszno.com/hu/allasok/kulso/787518) – Göteborg · **76**
+- [Senior kemist/biokemist inom precisionsdiagnostik](https://haszno.com/hu/allasok/kulso/787482) – Göteborg · **76**
 - [Vi söker sjuksköterskor till ortopedi och kirurgi under sommaren 2027](https://haszno.com/hu/allasok/kulso/785887) – Kungälv · **76**
 - [Undersköterskor sökes till ortopedi och kirurgi sommaren 2027](https://haszno.com/hu/allasok/kulso/785886) – Kungälv · **76**
 - [Tandsköterska, Stenungsund, Strandvägen](https://haszno.com/hu/allasok/kulso/784914) – Stenungsund · **76**
@@ -2433,7 +2433,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Key Account Manager till Cactus Utilities – bygg långsiktiga kundrelationer](https://haszno.com/hu/allasok/kulso/787479) – Göteborg · **82** · 🆕
+- [Key Account Manager till Cactus Utilities – bygg långsiktiga kundrelationer](https://haszno.com/hu/allasok/kulso/787479) – Göteborg · **82**
 - [Projektsäljare till Nordskiffer Region Väst](https://haszno.com/hu/allasok/kulso/787453) – Göteborg · **82** · 🆕
 - [Försäljningschef till Nääs Fabriker](https://haszno.com/hu/allasok/kulso/774384) – Göteborg · **82**
 - [Servicechef region väst till Hörmann](https://haszno.com/hu/allasok/kulso/639055) – Göteborg · **80**

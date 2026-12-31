@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,935 open jobs · 3,746 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+10,932 open jobs · 3,746 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,248)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,269)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,615 | 10 |
+| [Bratislava](sk/city-bratislava.md) | 2,613 | 10 |
 | [Košice](sk/city-kosice.md) | 557 | 1 |
 | [Nitra](sk/city-nitra.md) | 379 | 1 |
 | [Trnava](sk/city-trnava.md) | 292 |  |
@@ -105,21 +105,21 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 16 |  |
 | [Zavar](sk/city-zavar.md) | 16 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,728 | 2 |
+| [Other places – Többi település](sk/city-other.md) | 1,727 | 2 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 371 | 5 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 390 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,856 | 8 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 388 |  |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,854 | 8 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,113 | 4 |
 | [Marketing](sk/sector-marketing.md) | 897 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 740 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 579 | 4 |
 | [IT](sk/sector-it.md) | 548 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 512 | 2 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 511 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 479 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 294 | 5 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |

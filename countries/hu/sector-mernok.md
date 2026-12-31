@@ -17,7 +17,7 @@
 - [Műszaki projektkoordinátor](https://haszno.com/hu/allasok/kulso/794471) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **78** · 🆕
 - [Elektrotechnikus - Kutatási és Fejlesztési területre](https://haszno.com/hu/allasok/kulso/794473) – Unix Auto Kft. – Budapest · **88** · 🆕
 - [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/794400) – Vertikal Group Nyrt. – Dombovar · **78** · 🆕
-- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/790511) – EUROAPI – Budapest · **82** · 🆕
+- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/790511) – EUROAPI – Budapest · **84** · 🆕
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 - [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 
@@ -174,7 +174,7 @@ Haszno Score: **73**/100
 
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Hungary · **73** · 🆕
 
-## CEVA SANTE ANIMALE (2)
+## Ceva Santé Animale (2)
 
 Haszno Score: **76**/100
 
@@ -303,10 +303,10 @@ Haszno Score: **84**/100
 
 ## EUROAPI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/790511) – Budapest · **82** · 🆕
-- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/782645) – Budapest · **82**
+- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/790511) – Budapest · **84** · 🆕
+- [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/782645) – Budapest · **84**
 
 ## Eve Power Hungary Kft. (1)
 
@@ -1094,9 +1094,9 @@ Haszno Score: **76**/100
 
 ## Wise (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [WiseWomenCode - Budapest](https://haszno.com/hu/allasok/kulso/577463) – Budapest · **81**
+- [WiseWomenCode - Budapest](https://haszno.com/hu/allasok/kulso/577463) – Budapest · **76**
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **74**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)

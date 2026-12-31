@@ -1,19 +1,16 @@
 # Japan – Japán
 
-47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
 - [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Agilent Technologies – Japan · **77** · 🆕
 - [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Worldwide Clinical Trials – Japan · **77** · 🆕
-- [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Comet Plasma Control Technologies – Yokohama, Kanagawa, Japan · **73** · 🆕
-- [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Celebal Technologies – Tokyo, Japan · **76** · 🆕
-- [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – AsiaLocalize – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -51,7 +48,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – Japan · **77** · 🆕
+- [Japanese Interpreter Role](https://haszno.com/hu/allasok/kulso/788377) – Japan · **77**
 
 ## Binance (2)
 
@@ -71,7 +68,7 @@ Haszno Score: **76**/100
 Haszno Score: **79**/100
 
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Tokyo, Japan · **80** · 🆕
-- [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76** · 🆕
+- [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76**
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **80**
 
 ## Chaos (1)
@@ -97,7 +94,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Yokohama, Kanagawa, Japan · **73** · 🆕
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/787081) – Yokohama, Kanagawa, Japan · **73**
 
 ## Cresta (1)
 

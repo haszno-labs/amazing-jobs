@@ -237,7 +237,7 @@ Haszno Score: **87**/100
 - [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **87**
 - [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **87**
 - [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **87**
-- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **77**
+- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **72**
 
 ## Eduneo (1)
 

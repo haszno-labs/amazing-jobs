@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-312 open jobs · 192 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
+312 open jobs · 192 companies · Haszno Score 71/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [TECNICO DE PLANEJAMENTO](https://haszno.com/hu/allasok/kulso/802521) – VINCI Energies – Brazil · **63** · 🆕
 - [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/802526) – Community Sports Partners – Brazil · **73** · 🆕
@@ -35,8 +35,6 @@
 - [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – MJV INNOVATION – Brazil · **73** · 🆕
 - [Analista de Implantação PL](https://haszno.com/hu/allasok/kulso/793719) – NSTECH – Brazil · **75** · 🆕
 - [Senior Data Engineer (TypeScript) - Real Estate - Brazil](https://haszno.com/hu/allasok/kulso/795537) – Truelogic – Brazil · remote · **84** · 🆕
-- [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – MadeinWeb – Brazil · **73** · 🆕
-- [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – BRQ – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -251,7 +249,7 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Engenheiro(a) de Soluções Sênior \| Backend &amp; Platform Engineer](https://haszno.com/hu/allasok/kulso/802627) – Brazil · **73** · 🆕
-- [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – Brazil · **73** · 🆕
+- [Engenheiro(a) de Soluções Sênior \| FDE – AI Agent Engineer](https://haszno.com/hu/allasok/kulso/788385) – Brazil · **73**
 
 ## Capgemini (1)
 
@@ -769,7 +767,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [DevSecOps Sênior](https://haszno.com/hu/allasok/kulso/802654) – Brazil · **73** · 🆕
-- [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – Brazil · **73** · 🆕
+- [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – Brazil · **73**
 - [Pessoa Desenvolvedora FullStack SR \| Foco em Automações](https://haszno.com/hu/allasok/kulso/771682) – Brazil · **73**
 
 ## Magazine Luiza (2)

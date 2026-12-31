@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-188 open jobs · 95 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+188 open jobs · 95 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Hartai Edvard – Balatonkenese · **70** · 🆕
@@ -15,8 +15,6 @@
 - [Wine Estate General Manager (Hospitality &amp; Guest Operations)](https://haszno.com/hu/allasok/kulso/794367) – Memoar Estate Kft. – Csopak · **78** · 🆕
 - [Deputy Restaurant Leader - Industrial Catering](https://haszno.com/hu/allasok/kulso/794397) – Welstory Hungary Korlátolt Felelősségű Társaság – Racalmas · **78** · 🆕
 - [Recepciós / Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/794411) – Sci Halozat Zrt. – Budapest · **81** · 🆕
-- [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Kfc – Bag · **77** · 🆕
-- [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Kfc – Inarcs · **77** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -39,7 +37,7 @@ Haszno Score: **89**/100
 - [Szállodai londiner](https://haszno.com/hu/allasok/kulso/577472) – Budapest · **86**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577471) – Budapest · **84**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **86**
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/577469) – Budapest · **83**
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/577469) – Budapest · **78**
 - [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **88**
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **92**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
@@ -321,8 +319,8 @@ Haszno Score: **73**/100
 - [Éttermi munkatárs - Dunaharaszti](https://haszno.com/hu/allasok/kulso/803300) – Dunaharaszti · **77**
 - [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Szigetszentmiklós · **77**
 - [Éttermi munkatárs - Szigethalom](https://haszno.com/hu/allasok/kulso/803297) – Tokol · **77**
-- [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Inarcs · **77** · 🆕
-- [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Bag · **77** · 🆕
+- [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Inarcs · **77**
+- [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Bag · **77**
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Mosonmagyaróvár · **77**
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77**
 - [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**

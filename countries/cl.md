@@ -1,14 +1,13 @@
 # Chile
 
-28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Mindrift – Chile · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Cencosud – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Mindrift – Chile · **77** · 🆕
 
 ## BairesDev (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Chile · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Chile · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Chile · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **70**

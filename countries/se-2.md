@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 909 new in 24 h
+13,631 open jobs · 2,915 companies · Haszno Score 76/100 · 🆕 832 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,7 +30,7 @@ Haszno Score: **81**/100
 - [Lokalvårdare till First Camp City Strömstad](https://haszno.com/hu/allasok/kulso/789285) – Strömstad · **84** · 🆕
 - [Receptionist till First Camp City Strömstad](https://haszno.com/hu/allasok/kulso/789283) – Strömstad · **84** · 🆕
 - [Vaktmästare till First Camp](https://haszno.com/hu/allasok/kulso/789280) – Strömstad · **84** · 🆕
-- [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/787364) – Lycksele · **84** · 🆕
+- [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/787364) – Lycksele · **84**
 - [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/785884) – Rättvik · **84**
 - [Aktivitetsledare till First Camp](https://haszno.com/hu/allasok/kulso/785883) – Rättvik · **84**
 - [Bar/bistro-medarbetare till First Camp](https://haszno.com/hu/allasok/kulso/785882) – Rättvik · **84**
@@ -684,8 +684,8 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Doktorand i försvarssystem](https://haszno.com/hu/allasok/kulso/792723) – Stockholm · **76** · 🆕
-- [Verksamhetskoordinator till institutionen för försvarssystem](https://haszno.com/hu/allasok/kulso/787541) – Stockholm · **76** · 🆕
-- [Doktorand i försvarssystem, kognitiva operationer förstärkta med cyber](https://haszno.com/hu/allasok/kulso/787528) – Stockholm · **78** · 🆕
+- [Verksamhetskoordinator till institutionen för försvarssystem](https://haszno.com/hu/allasok/kulso/787541) – Stockholm · **76**
+- [Doktorand i försvarssystem, kognitiva operationer förstärkta med cyber](https://haszno.com/hu/allasok/kulso/787528) – Stockholm · **78**
 - [Doktorand i försvarssystem](https://haszno.com/hu/allasok/kulso/778293) – Stockholm · **76**
 - [Uppdrag som föreståndare för Campus totalförsvar med grundanställning](https://haszno.com/hu/allasok/kulso/586644) – Stockholm · **69**
 - [Kurssamordnare med fokus på Utvecklande ledarskap (UL) och HLKK](https://haszno.com/hu/allasok/kulso/584323) – Karlstad · **69**
@@ -1652,7 +1652,7 @@ Haszno Score: **72**/100
 - [Arbetsterapeut till Sydväst Redegatan](https://haszno.com/hu/allasok/kulso/792739) – Göteborg · **76** · 🆕
 - [Socialsekreterare till mottaget försörjningsstöd](https://haszno.com/hu/allasok/kulso/792721) – Göteborg · **76** · 🆕
 - [Receptionist - Kontorsservice](https://haszno.com/hu/allasok/kulso/791400) – Göteborg · **76** · 🆕
-- [Lärare till Rambergsskolans SU-grupp åk 4-6](https://haszno.com/hu/allasok/kulso/787504) – Göteborg · **76** · 🆕
+- [Lärare till Rambergsskolans SU-grupp åk 4-6](https://haszno.com/hu/allasok/kulso/787504) – Göteborg · **76**
 - [Socialsekreterare till myndighet äldre i nordost](https://haszno.com/hu/allasok/kulso/787473) – Göteborg · **76** · 🆕
 - [Socialsekreterare till Barn och Unga 2, Socialförvaltningen Nordost](https://haszno.com/hu/allasok/kulso/785924) – Göteborg · **76**
 - [1\:e socialsekreterare till mottaget Barn och Unga](https://haszno.com/hu/allasok/kulso/779847) – Göteborg · **76**
@@ -2538,8 +2538,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [Betongarbetare till uppdrag i norra Stockholm!](https://haszno.com/hu/allasok/kulso/787540) – Stockholm · **84** · 🆕
-- [Mark och anläggare till Uppsala!](https://haszno.com/hu/allasok/kulso/787523) – Uppsala · **80** · 🆕
+- [Betongarbetare till uppdrag i norra Stockholm!](https://haszno.com/hu/allasok/kulso/787540) – Stockholm · **84**
+- [Mark och anläggare till Uppsala!](https://haszno.com/hu/allasok/kulso/787523) – Uppsala · **80**
 - [Mark och anläggare till norra Stockholm](https://haszno.com/hu/allasok/kulso/785932) – Stockholm · **80**
 - [Mark och anläggare till södra Stockholm!](https://haszno.com/hu/allasok/kulso/785927) – Stockholm · **80**
 - [Snickare till norra Stockholm](https://haszno.com/hu/allasok/kulso/785903) – Stockholm · **84**
@@ -2651,9 +2651,9 @@ Haszno Score: **83**/100
 - [Hemstädare / Home cleaner Hemfrid - Skövde](https://haszno.com/hu/allasok/kulso/789369) – Skövde · **84** · 🆕
 - [Hemstädare / Home cleaner Hemfrid - Motala](https://haszno.com/hu/allasok/kulso/789359) – Motala · **84** · 🆕
 - [Hemstädare / Home cleaner Hemfrid - Nyköping](https://haszno.com/hu/allasok/kulso/789338) – Nyköping · **84** · 🆕
-- [Städare inom fönsterputs, flytt- och storstädning – Hemfrid Kalmar](https://haszno.com/hu/allasok/kulso/787535) – Kalmar · **84** · 🆕
-- [Hemstädare i Jönköping (extrajobb)](https://haszno.com/hu/allasok/kulso/787521) – Jönköping · **84** · 🆕
-- [Hemfrid Linköping söker stor - och flyttstädare i Linköping.](https://haszno.com/hu/allasok/kulso/787506) – Linköping · **84** · 🆕
+- [Städare inom fönsterputs, flytt- och storstädning – Hemfrid Kalmar](https://haszno.com/hu/allasok/kulso/787535) – Kalmar · **84**
+- [Hemstädare i Jönköping (extrajobb)](https://haszno.com/hu/allasok/kulso/787521) – Jönköping · **84**
+- [Hemfrid Linköping söker stor - och flyttstädare i Linköping.](https://haszno.com/hu/allasok/kulso/787506) – Linköping · **84**
 - [Städare för stor- och flyttstädning – Hemfrid Linköping](https://haszno.com/hu/allasok/kulso/787454) – Linköping · **84** · 🆕
 - [Hemstädare / Home cleaner Hemfrid - Örebro](https://haszno.com/hu/allasok/kulso/787413) – Örebro · **84** · 🆕
 - [Medarbetare till serviceteam i Ystad!](https://haszno.com/hu/allasok/kulso/779916) – Malmö · **84**
@@ -4727,7 +4727,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **59**/100
 
-- [Erfaren tankbils chaufför omgående start](https://haszno.com/hu/allasok/kulso/787509) – Sweden · **59** · 🆕
+- [Erfaren tankbils chaufför omgående start](https://haszno.com/hu/allasok/kulso/787509) – Sweden · **59**
 
 ## Kalles Bud &amp; Transport i Norr Aktiebolag (1)
 
@@ -5918,7 +5918,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **71**/100
 
-- [Undersköterska, Vårdbiträde &amp; Biträde till Onsala hemtjänst](https://haszno.com/hu/allasok/kulso/787519) – Kungsbacka · **76** · 🆕
+- [Undersköterska, Vårdbiträde &amp; Biträde till Onsala hemtjänst](https://haszno.com/hu/allasok/kulso/787519) – Kungsbacka · **76**
 - [HR-chef med fokus på utveckling och transformation](https://haszno.com/hu/allasok/kulso/774501) – Kungsbacka · **76**
 - [Stödassistent till Munkhättans gruppbostad, vikariat](https://haszno.com/hu/allasok/kulso/772149) – Kungsbacka · **76**
 - [Lärare i matematik, NO, engelska och teknik till Åsaskolan](https://haszno.com/hu/allasok/kulso/745661) – Kungsbacka · **76**
@@ -6486,8 +6486,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Terminalarbetare till extrajobb i Norrköping](https://haszno.com/hu/allasok/kulso/787360) – Norrköping · **82** · 🆕
-- [Servitör/servitris till extrajobb i Göteborg](https://haszno.com/hu/allasok/kulso/787359) – Göteborg · **82** · 🆕
+- [Terminalarbetare till extrajobb i Norrköping](https://haszno.com/hu/allasok/kulso/787360) – Norrköping · **82**
+- [Servitör/servitris till extrajobb i Göteborg](https://haszno.com/hu/allasok/kulso/787359) – Göteborg · **82**
 - [Restaurangbiträde till uppdrag i Stockholm](https://haszno.com/hu/allasok/kulso/775711) – Stockholm · **82**
 - [Butiksmedarbetare till extrajobb i Västerås](https://haszno.com/hu/allasok/kulso/775710) – Västerås · **82**
 - [Lagerarbetare till extrajobb i Malmö](https://haszno.com/hu/allasok/kulso/775709) – Malmö · **82**

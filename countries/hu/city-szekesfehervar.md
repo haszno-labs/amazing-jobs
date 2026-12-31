@@ -22,9 +22,9 @@ Haszno Score: **81**/100
 
 ## Agromilk Co. ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85**
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **80**
 
 ## Ananda Hungary Kft. (1)
 
@@ -242,10 +242,10 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **77**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
 

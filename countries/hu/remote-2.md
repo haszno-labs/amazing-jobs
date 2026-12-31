@@ -1,12 +1,90 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,461 open jobs · 1,262 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+3,481 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Flex (2)
+
+Haszno Score: **69**/100
+
+- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **69**
+- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **69**
+
+## The Global Talent Co. (2)
+
+Haszno Score: **71**/100
+
+- [German-Speaking Telesales Agent](https://haszno.com/hu/allasok/kulso/454871) – Hungary, Romania, Türkiye · remote · **73**
+- [German-Speaking Customer Service Agent](https://haszno.com/hu/allasok/kulso/399305) – remote · **68**
+
+## The Guestbook (1)
+
+Haszno Score: **71**/100
+
+- [Regional Development Manager, EMEA (Consultant)](https://haszno.com/hu/allasok/kulso/111701) – remote · **71**
+
+## The OE Agency (1)
+
+Haszno Score: **77**/100
+
+- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/785572) – remote · **77**
+
+## The Platform Group AG (1)
+
+Haszno Score: **76**/100
+
+- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **76**
+
+## The Really Great Teacher Company (3)
+
+Haszno Score: **70**/100
+
+- [Online Swedish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/392024) – remote · **71**
+- [Online Finnish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/391982) – remote · **69**
+- [Online Dutch Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/283344) – remote · **71**
+
+## The Shelf (1)
+
+Haszno Score: **71**/100
+
+- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
+
+## The Studio (3)
+
+Haszno Score: **72**/100
+
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **77**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
+- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **65**
+
+## Thomson Reuters (1)
+
+Haszno Score: **71**/100
+
+- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **71**
+
+## ThreatDown (1)
+
+Haszno Score: **73**/100
+
+- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/791823) – remote · **73**
+
+## ThriveCart (1)
+
+Haszno Score: **69**/100
+
+- [Sales Team Manager](https://haszno.com/hu/allasok/kulso/69170) – remote · **69**
+
+## Tiens (1)
+
+Haszno Score: **70**/100
+
+- [Market Support Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/279956) – Hungary, Türkiye · remote · **70**
 
 ## Tiger Resourcing Group (1)
 
@@ -69,6 +147,12 @@ Haszno Score: **70**/100
 - [Senior Solutions Consultant (Supply Chain Business Process Architect)](https://haszno.com/hu/allasok/kulso/385766) – remote · **66**
 - [Sales Executive, Senior](https://haszno.com/hu/allasok/kulso/351664) – remote · **73**
 
+## Tracklings (1)
+
+Haszno Score: **64**/100
+
+- [Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE](https://haszno.com/hu/allasok/kulso/807153) – remote · **64**
+
 ## TrackMan (1)
 
 Haszno Score: **74**/100
@@ -87,11 +171,10 @@ Haszno Score: **83**/100
 
 - [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **83**
 
-## TransPerfect (18)
+## TransPerfect (16)
 
 Haszno Score: **76**/100
 
-- [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/782273) – remote · **83**
 - [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **81**
 - [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
@@ -103,7 +186,6 @@ Haszno Score: **76**/100
 - [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
 - [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **71**
 - [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **76**
-- [TransPerfect \| Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://haszno.com/hu/allasok/kulso/243183) – remote · **78**
 - [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **74**
 - [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
 - [Freelance English into Traditional Chinese (Taiwan) Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1981) – remote · **72**
@@ -112,9 +194,9 @@ Haszno Score: **76**/100
 
 ## Travel Diaries (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **64**
+- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **66**
 
 ## Trax (1)
 
@@ -570,9 +652,9 @@ Haszno Score: **74**/100
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **76**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
 - [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
-- [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **73**
-- [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **78**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **80**
+- [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
+- [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **74**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **76**
 - [Treasury Analyst](https://haszno.com/hu/allasok/kulso/225548) – remote · **72**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/225538) – remote · **76**
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/221839) – remote · **78**

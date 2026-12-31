@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-107 open jobs · 74 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+106 open jobs · 74 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -140,13 +140,12 @@ Haszno Score: **73**/100
 
 - [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **73**
 
-## DP World (3)
+## DP World (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **75**
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **72**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -406,12 +405,12 @@ Haszno Score: **78**/100
 
 ## Schaeffler (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **79**
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **77**
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **75**
 
 ## Schaeffler Debrecen Kft. (3)
 

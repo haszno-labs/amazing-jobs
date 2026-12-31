@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Belvaros Lipotvaros Egeszsegugyi – Szolgalat · **70** · 🆕
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
@@ -14,7 +14,6 @@
 - [Szenior értékpapír ügyintéző](https://haszno.com/hu/allasok/kulso/803274) – Richter Gedeon Nyrt. – Budapest · **88** · 🆕
 - [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Hovany Csoport – Kecskemét · **75** · 🆕
-- [Laboratóriumi analitikus / asszisztens (Központi Kémia Laboratórium)](https://haszno.com/hu/allasok/kulso/794319) – Synlab Hungary Kft. – Budapest · **81** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -328,9 +327,9 @@ Haszno Score: **81**/100
 
 ## Delivery Hero (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/563896) – Budapest · **86**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/563896) – Budapest · **81**
 
 ## Devop.One (1)
 
@@ -455,9 +454,9 @@ Haszno Score: **67**/100
 
 ## Focus Consulting Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **65**
+- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **63**
 
 ## Ford Magyarország (1)
 
@@ -1223,7 +1222,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Laboratóriumi analitikus / asszisztens (Központi Kémia Laboratórium)](https://haszno.com/hu/allasok/kulso/794319) – Budapest · **81** · 🆕
+- [Laboratóriumi analitikus / asszisztens (Központi Kémia Laboratórium)](https://haszno.com/hu/allasok/kulso/794319) – Budapest · **81**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 

@@ -241,9 +241,9 @@ Haszno Score: **68**/100
 
 ## JEX (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Senior Back-end Developer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/735208) – Rotterdam, South Holland, Netherlands · **67**
+- [Senior Back-end Developer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/735208) – Rotterdam, South Holland, Netherlands · **62**
 
 ## Job Partners s. r. o. (2)
 

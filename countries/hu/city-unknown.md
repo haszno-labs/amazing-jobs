@@ -333,6 +333,12 @@ Haszno Score: **68**/100
 - [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://haszno.com/hu/allasok/kulso/601397) – Hungary · **68**
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Hungary · **68**
 
+## BookXchange (1)
+
+Haszno Score: **61**/100
+
+- [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – Hungary · **61** · 🆕
+
 ## Borsodi Sorgyar Kft. (1)
 
 Haszno Score: **73**/100
@@ -610,11 +616,12 @@ Haszno Score: **68**/100
 
 - [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
 
-## Elanco (1)
+## Elanco (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/791042) – Hungary · **67**
+- [Key Account Manager, Poultry Vaccines, Hungary](https://haszno.com/hu/allasok/kulso/807179) – Hungary · **68**
+- [Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/791042) – Hungary · **70**
 
 ## Elevenlabs (1)
 
@@ -745,9 +752,9 @@ Haszno Score: **68**/100
 
 ## Focus Consulting Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **65**
+- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **63**
 
 ## Foodnet Zrt. (1)
 
@@ -1389,9 +1396,9 @@ Haszno Score: **65**/100
 
 ## Merkbau Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **65**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **63**
 
 ## MET Group (1)
 
@@ -1941,12 +1948,6 @@ Haszno Score: **73**/100
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – Hungary · remote · **73**
 
-## Sportserve (1)
-
-Haszno Score: **63**/100
-
-- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **63**
-
 ## St Trinity Property Group (2)
 
 Haszno Score: **70**/100
@@ -1970,7 +1971,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73** · 🆕
+- [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Hungary · remote · **73**
 
 ## Strada (2)
 
@@ -2062,9 +2063,9 @@ Haszno Score: **77**/100
 
 ## teraleads (1)
 
-Haszno Score: **73**/100
+Haszno Score: **65**/100
 
-- [Senior Financial Analyst / Finance Manager](https://haszno.com/hu/allasok/kulso/778928) – Hungary · remote · **73**
+- [Senior Financial Analyst / Finance Manager](https://haszno.com/hu/allasok/kulso/778928) – Hungary · **65**
 
 ## Tesco Bst Zrt. (1)
 
@@ -2200,10 +2201,11 @@ Haszno Score: **69**/100
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **70**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
 
-## Veeva Systems (14)
+## Veeva Systems (15)
 
 Haszno Score: **81**/100
 
+- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
 - [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **87**
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Hungary · remote · **80**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **78**
