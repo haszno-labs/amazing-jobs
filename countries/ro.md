@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,017 open jobs · 551 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+2,015 open jobs · 550 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802492) – Mindrift – Romania · **77** · 🆕
 - [Customer Support Representative with French (Romania, full remote) (Bucharest-WS](https://haszno.com/hu/allasok/kulso/798313) – Wipro – Romania · **81** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Mindrift – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Mindrift – Romania · **77** · 🆕
@@ -14,20 +15,12 @@
 - [Agent cu Italiana- Chat- Hibrid- Iasi](https://haszno.com/hu/allasok/kulso/785827) – Concentrix Romania – Iași (Iași) · **76** · 🆕
 - [DEPOT COORDINATOR CHITILA](https://haszno.com/hu/allasok/kulso/785828) – MAERSK LOGISTICS &amp; SERVICES ROMANIA SRL – București · **81** · 🆕
 - [C++ Developer](https://haszno.com/hu/allasok/kulso/788489) – Teramind – Romania · **73** · 🆕
-- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Wipro – Romania · **81** · 🆕
-- [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – AIS CLINICS &amp; HOSPITAL – București · **74** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
 Haszno Score: **77**/100
 
 - [Inginer productie](https://haszno.com/hu/allasok/kulso/608077) – Pitești · **77**
-
-## Accenture (1)
-
-Haszno Score: **70**/100
-
-- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Romania · **70**
 
 ## ACCENTURE SERVICES SRL (1)
 
@@ -225,7 +218,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – București · **74** · 🆕
+- [Asistent medical generalist/ imagistica- Sector 5](https://haszno.com/hu/allasok/kulso/784938) – București · **74**
 - [Medic specialist/ Medic primar- Sector 5](https://haszno.com/hu/allasok/kulso/612834) – București · **72**
 
 ## Ajax Systems (1)
@@ -501,11 +494,11 @@ Haszno Score: **74**/100
 
 ## Aurora Multimarket (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Seasonal Category Manager](https://haszno.com/hu/allasok/kulso/753873) – București · **74**
 - [Lucrator Comercial - Buzau](https://haszno.com/hu/allasok/kulso/612843) – Buzău · **69**
-- [Agent Securitate (Bacău - Izvoare)](https://haszno.com/hu/allasok/kulso/548076) – Bacău · **72**
+- [Agent Securitate (Bacău - Izvoare)](https://haszno.com/hu/allasok/kulso/548076) – Bacău · **69**
 
 ## AUTO AS INTERNATIONAL SRL (8)
 
@@ -677,9 +670,9 @@ Haszno Score: **71**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Romania · **72**
+- [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Romania · **70**
 
 ## BRANDIS S.R.L. (1)
 
@@ -1410,13 +1403,13 @@ Haszno Score: **59**/100
 
 ## Eaton (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Operations Excellence Manager](https://haszno.com/hu/allasok/kulso/613582) – Arad · **70**
 - [LSD Network Scheduler](https://haszno.com/hu/allasok/kulso/566196) – Arad · **75**
 - [Sustaining Engineer](https://haszno.com/hu/allasok/kulso/565304) – Arad · **75**
 - [Data Management Specialist](https://haszno.com/hu/allasok/kulso/565303) – Arad · **71**
-- [Production Planner](https://haszno.com/hu/allasok/kulso/548080) – Sârbi (Bihor) · **78**
+- [Production Planner](https://haszno.com/hu/allasok/kulso/548080) – Sârbi (Bihor) · **75**
 
 ## ECO WOOD SRL (1)
 
@@ -2838,13 +2831,12 @@ Haszno Score: **72**/100
 - [Accident Prevention Regulations - Operational support (F/M)](https://haszno.com/hu/allasok/kulso/552773) – Sibiu · **75**
 - [Senior Critical Parts Specialist- Global Supply Chain](https://haszno.com/hu/allasok/kulso/552772) – Sibiu · **75**
 
-## Masabi (3)
+## Masabi (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Romania · remote · **78**
 - [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Romania · remote · **78**
-- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **73**
 
 ## MATECO S.R.L. (1)
 
@@ -2958,12 +2950,12 @@ Haszno Score: **73**/100
 
 ## Mindrift (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802492) – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Romania · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **70**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **70**
 
 ## MIRA INSURANCE BROKERAJ SRL (2)
 
@@ -3767,11 +3759,11 @@ Haszno Score: **70**/100
 - [Asistent Medical - Sala Angiografie](https://haszno.com/hu/allasok/kulso/618863) – București · **67**
 - [Operator Call Center Full Time](https://haszno.com/hu/allasok/kulso/618862) – București · **71**
 - [Manager Control Financiar](https://haszno.com/hu/allasok/kulso/618860) – București · **71**
-- [Asistent Medical Radioterapie](https://haszno.com/hu/allasok/kulso/548286) – București · **74**
-- [Asistent Medical Radiologie-RMN - Contract colaborare](https://haszno.com/hu/allasok/kulso/548285) – București · **74**
-- [Asistent medical generalist - Recoltare](https://haszno.com/hu/allasok/kulso/548081) – București · **74**
-- [INFIRMIER / INFIRMIERA SECTIE SPITAL](https://haszno.com/hu/allasok/kulso/548078) – București · **64**
-- [SPECIALIST MANAGEMENTUL TIMPULUI](https://haszno.com/hu/allasok/kulso/548077) – București · **64**
+- [Asistent Medical Radioterapie](https://haszno.com/hu/allasok/kulso/548286) – București · **71**
+- [Asistent Medical Radiologie-RMN - Contract colaborare](https://haszno.com/hu/allasok/kulso/548285) – București · **71**
+- [Asistent medical generalist - Recoltare](https://haszno.com/hu/allasok/kulso/548081) – București · **71**
+- [INFIRMIER / INFIRMIERA SECTIE SPITAL](https://haszno.com/hu/allasok/kulso/548078) – București · **61**
+- [SPECIALIST MANAGEMENTUL TIMPULUI](https://haszno.com/hu/allasok/kulso/548077) – București · **61**
 - [Medic Medicină de Urgență / Medicină Generală cu Atestat](https://haszno.com/hu/allasok/kulso/547839) – București · **74**
 
 ## S.C.PayPoint Services SRL (1)
@@ -3961,7 +3953,7 @@ Haszno Score: **72**/100
 - [Adjunct șef raion Pauza Mică Alba Iulia](https://haszno.com/hu/allasok/kulso/553805) – Alba Iulia · **73**
 - [Șef Recepție Marfă Braila](https://haszno.com/hu/allasok/kulso/553803) – Brăila · **71**
 - [Șofer Oradea](https://haszno.com/hu/allasok/kulso/550153) – Oradea · **68**
-- [Operator SEAP](https://haszno.com/hu/allasok/kulso/548079) – Pantelimon (Ilfov) · **74**
+- [Operator SEAP](https://haszno.com/hu/allasok/kulso/548079) – Pantelimon (Ilfov) · **71**
 
 ## SENIC COM SRL (1)
 
@@ -4236,9 +4228,9 @@ Haszno Score: **77**/100
 
 ## SUPERDIET CLINIC SRL (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **73**
+- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **71**
 
 ## SURUB TRADE SRL (1)
 
@@ -4654,7 +4646,7 @@ Haszno Score: **60**/100
 Haszno Score: **73**/100
 
 - [Customer Support Representative with French (Romania, full remote) (Bucharest-WS](https://haszno.com/hu/allasok/kulso/798313) – Romania · **81** · 🆕
-- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Romania · **81** · 🆕
+- [Sr. Customer Care Representative with Dutch (full remote) (Bucharest-WSM1, RO)](https://haszno.com/hu/allasok/kulso/788519) – Romania · **81**
 - [PR2PO Buyer with English/ French](https://haszno.com/hu/allasok/kulso/555948) – București · **73**
 - [PR to PO Buyer with English/Spanish/German, Hybrid](https://haszno.com/hu/allasok/kulso/555947) – București · **75**
 - [T&amp;E Helpdesk Officer with Italian, Timisoara](https://haszno.com/hu/allasok/kulso/555811) – Timișoara · **73**

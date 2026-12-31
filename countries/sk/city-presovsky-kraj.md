@@ -32,9 +32,9 @@ Haszno Score: **73**/100
 
 ## AVANTRA s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Majster/ka stavebnej výroby](https://haszno.com/hu/allasok/kulso/585299) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **69**
+- [Majster/ka stavebnej výroby](https://haszno.com/hu/allasok/kulso/585299) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **65**
 
 ## Doprastav, a.s. (2)
 
@@ -57,9 +57,9 @@ Haszno Score: **64**/100
 
 ## ESPIK Group s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca/Obchodná zástupkyňa pre Prešovský kraj](https://haszno.com/hu/allasok/kulso/588061) – Prešovský kraj · **79**
+- [Obchodný zástupca/Obchodná zástupkyňa pre Prešovský kraj](https://haszno.com/hu/allasok/kulso/588061) – Prešovský kraj · **75**
 
 ## EUROtruck, s.r.o. (1)
 
@@ -69,11 +69,11 @@ Haszno Score: **79**/100
 
 ## Geis SK s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Vodič/ka - Kuriér/ka (C) - pobočka Poprad](https://haszno.com/hu/allasok/kulso/574494) – Prešovský kraj · **78**
 - [Dopravca/kyňa s vlastným vozidlom pre pobočku Poprad](https://haszno.com/hu/allasok/kulso/574493) – Prešovský kraj · **78**
-- [Vodič/ka - Kuriér/ka (C) - pobočka Prešov (Petrovany)](https://haszno.com/hu/allasok/kulso/554070) – Prešovský kraj · **78**
+- [Vodič/ka - Kuriér/ka (C) - pobočka Prešov (Petrovany)](https://haszno.com/hu/allasok/kulso/554070) – Prešovský kraj · **75**
 
 ## IMEnergy, s.r.o. (1)
 

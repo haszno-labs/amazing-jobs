@@ -25,12 +25,12 @@ Haszno Score: **82**/100
 
 ## Bidfood Slovakia s. r. o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/579431) – Nové Mesto nad Váhom · **73**
 - [Skladník/ -čka - VZV, Mrazený sklad](https://haszno.com/hu/allasok/kulso/576574) – Piešťanská 71, Nové Mesto nad Váhom · **73**
 - [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/556711) – Nové Mesto nad Váhom · **73**
-- [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **76**
+- [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **73**
 
 ## Delikomat Slovensko, spol. s r.o. (1)
 
@@ -161,10 +161,10 @@ Haszno Score: **75**/100
 
 ## Neumann Consulting s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **62**
-- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **71**
+- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **67**
 
 ## NT Automation s.r.o. (1)
 
@@ -248,16 +248,16 @@ Haszno Score: **74**/100
 
 ## Vertiv (10)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Material Management Analyst](https://haszno.com/hu/allasok/kulso/792443) – Nové Mesto nad Váhom · **82**
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80** · 🆕
 - [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **78**
-- [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **80**
+- [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **78**
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **73**
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
-- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **82**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **79**
+- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
 - [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **73**
 
@@ -293,8 +293,8 @@ Haszno Score: **73**/100
 - [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **71**
 - [Elektromechanik špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/566188) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
 - [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **71**
-- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **76**
-- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **74**
+- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **73**
+- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
 
 ## VIDLIČKA, s.r.o. (1)
 
@@ -304,10 +304,10 @@ Haszno Score: **70**/100
 
 ## WERCHEM, spol. s r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Samostatná účtovníčka / samostatný účtovník](https://haszno.com/hu/allasok/kulso/556710) – WERCHEM, spol. s r.o., Piešťanská, Nové Mesto nad Váhom · **71**
-- [Asistent nákupného oddelenia](https://haszno.com/hu/allasok/kulso/556180) – Nové Mesto nad Váhom · **74**
+- [Asistent nákupného oddelenia](https://haszno.com/hu/allasok/kulso/556180) – Nové Mesto nad Váhom · **71**
 
 ## ZF Active Safety Slovakia s.r.o. (6)
 

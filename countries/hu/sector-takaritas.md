@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-51 open jobs · 38 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+48 open jobs · 35 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest Gyógyfürdői és Hévizei Zrt. – Budapest · **85** · 🆕
 
 ## Accor (1)
 
@@ -57,7 +53,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **85** · 🆕
+- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **85**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
@@ -104,17 +100,11 @@ Haszno Score: **76**/100
 
 - [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **76**
 
-## Elmu Halozati Eloszto Kft. (1)
+## Festo (1)
 
 Haszno Score: **73**/100
 
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **73**
-
-## Festo (1)
-
-Haszno Score: **75**/100
-
-- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **75**
+- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **73**
 
 ## Fmmd Kft. (1)
 
@@ -127,12 +117,6 @@ Haszno Score: **83**/100
 Haszno Score: **83**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **83**
-
-## Garazs Varazs Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **73**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -179,9 +163,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **83**
+- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **81**
 - [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **78**
 
 ## Raben Trans European Hungary Kft. (1)
@@ -224,12 +208,6 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Budapest XVIII. kerület · **75**
-
-## Tovabb Elni Egyesulet (1)
-
-Haszno Score: **76**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 

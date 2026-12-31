@@ -1,11 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-41 open jobs · 24 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+41 open jobs · 24 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/800739) – Mindrift – Hungary · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798516) – Mindrift – Hungary · remote · **78** · 🆕
 - [O2C Order &amp; Customer Contact Management Senior Analyst - French and English Speaker](https://haszno.com/hu/allasok/kulso/790510) – Opella – Budapest · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/790537) – Mindrift – Hungary · remote · **78** · 🆕
@@ -42,9 +43,9 @@ Haszno Score: **95**/100
 
 ## Ecopro Bm Hungary Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **76**
+- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **81**
 
 ## foodora (1)
 
@@ -93,9 +94,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/800739) – Hungary · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798516) – Hungary · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/790537) – Hungary · remote · **78** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78**
 
 ## One World Global Services (1)
@@ -120,9 +121,9 @@ Haszno Score: **72**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **73**
+- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **78**
 
 ## SME Careers (1)
 

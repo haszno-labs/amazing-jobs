@@ -1,12 +1,8 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-35 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+35 open jobs · 30 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – Starbucks – OD Urban, Hlavná, Staré Mesto · **78** · 🆕
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -64,9 +60,9 @@ Haszno Score: **72**/100
 
 ## DENROL s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **76**
+- [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **72**
 
 ## Doklado s.r.o. (1)
 
@@ -76,9 +72,9 @@ Haszno Score: **75**/100
 
 ## Emineo Partners - financial services, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **79**
+- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **75**
 
 ## Eneida s. r. o. (1)
 
@@ -94,10 +90,10 @@ Haszno Score: **70**/100
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **77**
-- [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **80**
+- [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **77**
 
 ## Huawei Technologies (Czech) s.r.o. (1)
 
@@ -146,9 +142,9 @@ Haszno Score: **82**/100
 
 ## Precise Group s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **74**
+- [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **70**
 
 ## Prvý Šenk s. r. o. (2)
 
@@ -161,7 +157,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – OD Urban, Hlavná, Staré Mesto · **78** · 🆕
+- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – OD Urban, Hlavná, Staré Mesto · **78**
 
 ## Súkromná materská škola Gan Menachem (1)
 
@@ -189,6 +185,6 @@ Haszno Score: **74**/100
 
 ## Zipser Balcanica (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/587992) – Sky Park Bratislava, Čulenova, Staré Mesto · **61**
+- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/587992) – Sky Park Bratislava, Čulenova, Staré Mesto · **57**

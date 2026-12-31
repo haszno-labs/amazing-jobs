@@ -1,6 +1,6 @@
 # Vác · Hungary – Magyarország
 
-24 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+21 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,12 +18,11 @@ Haszno Score: **62**/100
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
 
-## Bernath Kalman Reformatus Gimnazium (5)
+## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **88**
-- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **81**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
@@ -41,7 +40,7 @@ Haszno Score: **69**/100
 - [Directeurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771853) – Vác · **70**
 - [Animateurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771850) – Vác · **72**
 - [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **62**
-- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **72**
+- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **70**
 
 ## Humán Centrum Kft. (2)
 
@@ -55,12 +54,6 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78**
-
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **81**/100
-
-- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Vác · **81**
 
 ## Praktiker (1)
 
@@ -79,12 +72,6 @@ Haszno Score: **58**/100
 Haszno Score: **75**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
-
-## Vaci Varosfejleszto Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác · **70**
 
 ## Zollner Kft. (3)
 

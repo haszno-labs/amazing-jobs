@@ -89,9 +89,9 @@ Haszno Score: **77**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Farmaceutický/á laborant/ka - Komárno](https://haszno.com/hu/allasok/kulso/588385) – Komárno · **73**
+- [Farmaceutický/á laborant/ka - Komárno](https://haszno.com/hu/allasok/kulso/588385) – Komárno · **69**
 - [Farmaceut/ka - Komárno](https://haszno.com/hu/allasok/kulso/584485) – Komárno · **73**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
@@ -128,9 +128,9 @@ Haszno Score: **81**/100
 
 ## REAL - K, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Odborný predajca/predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/588210) – Real-K, Novozámocká cesta, Tehelňa, Komárno · **81**
+- [Odborný predajca/predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/588210) – Real-K, Novozámocká cesta, Tehelňa, Komárno · **77**
 
 ## RIEKER OBUV s.r.o. (3)
 

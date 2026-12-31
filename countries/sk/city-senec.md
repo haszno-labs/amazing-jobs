@@ -67,10 +67,10 @@ Haszno Score: **66**/100
 
 ## DEVICE s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Stavbyvedúci - Pozemné stavby](https://haszno.com/hu/allasok/kulso/595306) – Senec · **68**
-- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
+- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **77**
 
 ## DHL Group (2)
 
@@ -177,9 +177,9 @@ Haszno Score: **70**/100
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Skladník na 1 zmenu - VZV](https://haszno.com/hu/allasok/kulso/556173) – Senec · **76**
+- [Skladník na 1 zmenu - VZV](https://haszno.com/hu/allasok/kulso/556173) – Senec · **73**
 
 ## KUEHNE + NAGEL, s. r. o. (2)
 
@@ -225,9 +225,9 @@ Haszno Score: **74**/100
 
 ## LUMAX, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **66**
+- [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **62**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -244,15 +244,15 @@ Haszno Score: **76**/100
 
 ## Mea Stoma s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Zubný/á asistent/ka](https://haszno.com/hu/allasok/kulso/587990) – Námestie 1. mája 10, Senec · **74**
+- [Zubný/á asistent/ka](https://haszno.com/hu/allasok/kulso/587990) – Námestie 1. mája 10, Senec · **70**
 
 ## Mesto Senec - Mestský úrad (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/554497) – Hviezdoslavova 55, Senec · **71**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/554497) – Hviezdoslavova 55, Senec · **68**
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 

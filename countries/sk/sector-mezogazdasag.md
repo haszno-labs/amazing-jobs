@@ -56,9 +56,9 @@ Haszno Score: **69**/100
 
 ## SANAGRO a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **79**
+- [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **75**
 
 ## Tatra Forest Slovakia, s.r.o. (1)
 

@@ -62,9 +62,9 @@ Haszno Score: **65**/100
 
 ## BIC Slovakia, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **79**
+- [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **75**
 - [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **79**
 
 ## BOSTA TRANS s. r. o. (1)
@@ -82,9 +82,9 @@ Haszno Score: **82**/100
 
 ## Convatec (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **71**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **69**
 
 ## Copo Slovakia s.r.o. (1)
 
@@ -303,18 +303,18 @@ Haszno Score: **73**/100
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Logistics Engineer / Change coordinator](https://haszno.com/hu/allasok/kulso/574503) – Priemyselná, Krakovany, Piešťany - Krakovany · **84**
-- [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
+- [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
 
 ## INCAR, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553566) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **79**
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553565) – Prešovský kraj, Košický kraj · **79**
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553564) – Banskobystrický kraj, Žilinský kraj · **79**
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553566) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76**
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553565) – Prešovský kraj, Košický kraj · **76**
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553564) – Banskobystrický kraj, Žilinský kraj · **76**
 
 ## InoBat Europe j.s.a. (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **73**/100
 
 ## Lenovo (Slovakia) s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **86**
+- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **84**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/633558) – Bratislava · **82**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (1)
@@ -432,9 +432,9 @@ Haszno Score: **75**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **70**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **68**
 
 ## OPmobility (1)
 
@@ -444,9 +444,9 @@ Haszno Score: **84**/100
 
 ## ORION TRANS EUROPE s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **77**
+- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **74**
 
 ## Peek &amp; Cloppenburg (1)
 
@@ -536,10 +536,10 @@ Haszno Score: **61**/100
 
 ## SMINLO, s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Transport koordinátor/ka námorných prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588372) – Bratislavský kraj · **73**
-- [Transport koordinátor/ka leteckých prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588121) – Bratislavský kraj · **73**
+- [Transport koordinátor/ka námorných prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588372) – Bratislavský kraj · **69**
+- [Transport koordinátor/ka leteckých prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588121) – Bratislavský kraj · **69**
 - [Transport koordinátor/ka námorných prepráv Senior- KE](https://haszno.com/hu/allasok/kulso/582289) – Košice · **73**
 - [Transport koordinátor/ka leteckých prepráv Senior- KE](https://haszno.com/hu/allasok/kulso/579040) – Košice · **73**
 
@@ -613,16 +613,16 @@ Haszno Score: **88**/100
 
 ## VEDOS, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/633480) – Budča · **82**
-- [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/553887) – Prešovský kraj, Košický kraj · **82**
+- [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/553887) – Prešovský kraj, Košický kraj · **79**
 
 ## Vertiv (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **82**
+- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
 
 ## Vertiv Slovakia, a. s. (3)
 

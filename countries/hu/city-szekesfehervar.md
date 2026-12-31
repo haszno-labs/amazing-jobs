@@ -1,17 +1,18 @@
 # Székesfehérvár · Hungary – Magyarország
 
-79 open jobs · 53 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+79 open jobs · 53 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
 - [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Rack Auto Kft. – Székesfehérvár · **78** · 🆕
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Grafton Recruitment – Székesfehérvár · **77** · 🆕
+- [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 - [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – OTP Bank – Székesfehérvár · **85** · 🆕
-- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Diák-Navigátor Iskolaszövetkezet – Székesfehérvár · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -62,25 +63,18 @@ Haszno Score: **63**/100
 
 - [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641765) – Székesfehérvár · **63**
 
-## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **73**/100
-
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
-
 ## Diák-Navigátor Iskolaszövetkezet (1)
 
 Haszno Score: **75**/100
 
-- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Székesfehérvár · **75** · 🆕
+- [Felszolgáló- diákmunka \| Diák Navigátor](https://haszno.com/hu/allasok/kulso/788570) – Székesfehérvár · **75**
 
-## Emerson Process Management Mo Kft. (3)
+## Emerson Process Management Mo Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **86**
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **84**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **72**
 
 ## EUTALENTS (1)
 
@@ -145,10 +139,11 @@ Haszno Score: **78**/100
 
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78**
 
-## Hydro Extrusion Hungary Kft. (2)
+## Hydro Extrusion Hungary Kft. (3)
 
 Haszno Score: **82**/100
 
+- [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Székesfehérvár · **83** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83** · 🆕
 - [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
 
@@ -160,9 +155,9 @@ Haszno Score: **73**/100
 
 ## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **76**
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **74**
 
 ## K H Bank Zrt. (1)
 
@@ -225,6 +220,12 @@ Haszno Score: **86**/100
 
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **86**
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
+
+## Meh Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Székesfehérvár · **83** · 🆕
 
 ## METRO Magyarország (1)
 

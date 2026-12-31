@@ -1,12 +1,8 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-67 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+67 open jobs · 49 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Obchodný zástupca pre región stredného Slovenska](https://haszno.com/hu/allasok/kulso/792641) – MINIT SLOVAKIA, spol. s r. o. – Žilinský kraj · **78** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -16,10 +12,10 @@ Haszno Score: **76**/100
 
 ## ALEX PETERSON s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Regionálny obchodný zástupca (Klimatizačná technika)](https://haszno.com/hu/allasok/kulso/552394) – Žilinský kraj · **81**
-- [Regionálny obchodný zástupca (m/ž) - meracia a regulačná technika](https://haszno.com/hu/allasok/kulso/549872) – Žilinský kraj · **81**
+- [Regionálny obchodný zástupca (m/ž) - meracia a regulačná technika](https://haszno.com/hu/allasok/kulso/549872) – Žilinský kraj · **77**
 
 ## ANJ Nutrition Group s. r. o. (1)
 
@@ -53,9 +49,9 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Vedúci predajne (ž/m) Trainee - Žilinský kraj (Bytča)](https://haszno.com/hu/allasok/kulso/588106) – Žilinský kraj · **79**
+- [Vedúci predajne (ž/m) Trainee - Žilinský kraj (Bytča)](https://haszno.com/hu/allasok/kulso/588106) – Žilinský kraj · **75**
 
 ## BRC Slovakia s.r.o. (2)
 
@@ -66,9 +62,9 @@ Haszno Score: **82**/100
 
 ## ČSOB Finančná skupina (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588232) – Žilinský kraj · **71**
+- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588232) – Žilinský kraj · **67**
 - [Vzťahový manažér pre Poštovú banku - región sever (M/Ž)](https://haszno.com/hu/allasok/kulso/585164) – Žilinský kraj · **71**
 - [Obchodný manažér pre región Orava - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/576773) – Žilinský kraj · **71**
 
@@ -129,17 +125,17 @@ Haszno Score: **73**/100
 
 ## HANT BA, a.s. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588303) – Banskobystrický kraj, Žilinský kraj · **81**
-- [Prípravár/ka pre stavebnú výrobu](https://haszno.com/hu/allasok/kulso/588301) – Banskobystrický kraj, Žilinský kraj · **81**
-- [Stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/588299) – Banskobystrický kraj, Žilinský kraj · **81**
+- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588303) – Banskobystrický kraj, Žilinský kraj · **77**
+- [Prípravár/ka pre stavebnú výrobu](https://haszno.com/hu/allasok/kulso/588301) – Banskobystrický kraj, Žilinský kraj · **77**
+- [Stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/588299) – Banskobystrický kraj, Žilinský kraj · **77**
 
 ## INCAR, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553564) – Banskobystrický kraj, Žilinský kraj · **79**
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553564) – Banskobystrický kraj, Žilinský kraj · **76**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -162,11 +158,11 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Žilinský kraj · **72**
 - [Obchodný manažér/Obchodná manažérka (B2B)](https://haszno.com/hu/allasok/kulso/544173) – Žilinský kraj · **62**
-- [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **69**
+- [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **65**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543535) – Žilinský kraj · **71**
 - [Obchodný zástupca/Obchodná zástupkyňa pre Žilinský kraj](https://haszno.com/hu/allasok/kulso/543306) – Žilinský kraj · **71**
 
@@ -193,7 +189,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [Obchodný zástupca pre región stredného Slovenska](https://haszno.com/hu/allasok/kulso/792641) – Žilinský kraj · **78** · 🆕
+- [Obchodný zástupca pre región stredného Slovenska](https://haszno.com/hu/allasok/kulso/792641) – Žilinský kraj · **78**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 

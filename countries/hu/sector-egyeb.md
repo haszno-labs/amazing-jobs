@@ -1,12 +1,8 @@
 # Other – Egyéb · Hungary – Magyarország
 
-197 open jobs · 115 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+196 open jobs · 115 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -139,9 +135,9 @@ Haszno Score: **71**/100
 
 ## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **85**
+- [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **83**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
@@ -151,9 +147,9 @@ Haszno Score: **73**/100
 
 ## Canonical (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Technical Author (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/702953) – Budapest · remote · **76**
+- [Technical Author (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/702953) – Budapest · remote · **74**
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **74**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
@@ -176,9 +172,9 @@ Haszno Score: **67**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **65**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
 
 ## CS Outsource (1)
 
@@ -213,9 +209,9 @@ Haszno Score: **80**/100
 
 ## Deutsche Telekom (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Aktuelle Jobangebote weltweit](https://haszno.com/hu/allasok/kulso/710020) – Budapest · **69**
+- [Aktuelle Jobangebote weltweit](https://haszno.com/hu/allasok/kulso/710020) – Budapest · **67**
 
 ## DHL (1)
 
@@ -225,9 +221,9 @@ Haszno Score: **84**/100
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (24)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Budapest · **72** · 🆕
+- [DOLGOZZ JANUÁRBAN A BUDAKESZI PEPCOBAN!](https://haszno.com/hu/allasok/kulso/787231) – Budapest · **72**
 - [Munka jó célért! Gyűjts az SOS Gyermekfalunak, 2580 Ft/órás béren!](https://haszno.com/hu/allasok/kulso/781784) – Budapest · **72**
 - [ÉJJELI BAGOLY VAGY? AKKOR TÉGED VÁR A MEKI CSAPATA!](https://haszno.com/hu/allasok/kulso/639230) – Budapest · **70**
 - [SZERETSZ VEZETNI? DOLGOZZ AZ EGYIK LEGNAGYOBB AUTÓKÖLCSÖNZŐNÉL!](https://haszno.com/hu/allasok/kulso/639229) – Budapest · **67**
@@ -238,15 +234,15 @@ Haszno Score: **68**/100
 - [Éld meg másképp a munkát a budapesti dm üzletekben!](https://haszno.com/hu/allasok/kulso/639217) – Budapest · **67**
 - [KERESS AKÁR BR. 3050 FORINTOT ÓRÁNKÉNT KÜLDEMÉNYFELDOLGOZÓKÉNT!](https://haszno.com/hu/allasok/kulso/639215) – Pest · **63**
 - [DIÁKMUNKA A LIDL-NÉL KIEMELT ÓRABÉREN!](https://haszno.com/hu/allasok/kulso/639212) – Budapest · **63**
-- [ÉJJELI BAGOLY VAGY? TÉGED VÁR A KASZINÓ!](https://haszno.com/hu/allasok/kulso/639210) – Budapest · **67**
+- [ÉJJELI BAGOLY VAGY? TÉGED VÁR A KASZINÓ!](https://haszno.com/hu/allasok/kulso/639210) – Budapest · **63**
 - [CSATLAKOZZ A GINGER &amp; PARIS CSAPATÁHOZ, AKÁR AZONNALI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639153) – Budapest · **67**
 - [H&amp;M MŰSZAKOK ADVENT ELŐTT - KARÁCSONY ELŐTTI KIFIZETÉSSEL!](https://haszno.com/hu/allasok/kulso/639152) – Budapest · **69**
 - [Dolgozz ez Euronics üzletében kasszásként Kazincbarcikán!](https://haszno.com/hu/allasok/kulso/639149) – Borsod-Abaúj-Zemplén · **67**
 - [FOGADJ A JÓ HANGULATRA, LÉGY TERMINÁLKEZELŐ AZ ÜGETŐSZILVESZTEREN!](https://haszno.com/hu/allasok/kulso/639148) – Budapest · **67**
-- [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **70**
-- [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **70**
+- [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **67**
+- [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **67**
 - [Éld meg másképp a munkát a Dunakeszi, Nádas utcai dm üzletben!](https://haszno.com/hu/allasok/kulso/639144) – Pest · **67**
-- [Világmárka épül a CAMPONA-ban – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639143) – Budapest · **70**
+- [Világmárka épül a CAMPONA-ban – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639143) – Budapest · **67**
 - [EGY JÓ CSAPAT, PÖRGŐS NAPOK ÉS KÁVÉILLAT – VÁR A TCHIBO!](https://haszno.com/hu/allasok/kulso/639142) – Budapest · **67**
 - [Éld meg másképp a munkát az nagykőrösi dm üzletben](https://haszno.com/hu/allasok/kulso/639141) – Pest · **67**
 - [Éld meg másképp a munkát a egri dm üzletben!](https://haszno.com/hu/allasok/kulso/639137) – Heves · **67**
@@ -287,10 +283,10 @@ Haszno Score: **68**/100
 
 ## Egis Pharmaceuticals PLC (2)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **88**
-- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **90**
+- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **88**
 
 ## EPTA GROUP (5)
 
@@ -310,9 +306,9 @@ Haszno Score: **87**/100
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [főnővér](https://haszno.com/hu/allasok/kulso/655439) – Farkasgyepü · **75**
+- [főnővér](https://haszno.com/hu/allasok/kulso/655439) – Farkasgyepü · **70**
 
 ## Formlabs (1)
 
@@ -359,9 +355,9 @@ Haszno Score: **73**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **75**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **73**
 
 ## Győri Tankerületi Központ (1)
 
@@ -500,19 +496,18 @@ Haszno Score: **78**/100
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **84**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **79**
 
-## Mind-Diák Iskolaszövetkezet (7)
+## Mind-Diák Iskolaszövetkezet (6)
 
 Haszno Score: **81**/100
 
 - [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Budapest V. · **82**
 - [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **81**
-- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **78**
-- [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **80**
+- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **75**
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
@@ -563,9 +558,9 @@ Haszno Score: **69**/100
 
 ## Nyíregyházi Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **73**
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **68**
 
 ## Oberbank (1)
 

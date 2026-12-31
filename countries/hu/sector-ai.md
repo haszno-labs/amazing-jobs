@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-54 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+52 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **83**/100
 
 ## Cheppers Szolgáltató Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **76**
+- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **74**
 
 ## DATAPAO (1)
 
@@ -66,12 +66,12 @@ Haszno Score: **84**/100
 
 ## Esko (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/738159) – Budapest · remote · **80**
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/709389) – Budapest · remote · **73**
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/709389) – Budapest · remote · **71**
 - [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **73**
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **78**
 
 ## EWOR (1)
 
@@ -85,14 +85,12 @@ Haszno Score: **80**/100
 
 - [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **80**
 
-## Hiflylabs (4)
+## Hiflylabs (2)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
 - [Senior Data Scientist with AI product mindset](https://haszno.com/hu/allasok/kulso/569881) – Budapest · **86**
 - [Expression of Interest - Mobile Development Consultant](https://haszno.com/hu/allasok/kulso/569880) – Budapest · **86**
-- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **72**
-- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **78**
 
 ## Humanfield Kft. (1)
 
@@ -138,9 +136,9 @@ Haszno Score: **76**/100
 
 ## McKinsey &amp; Company (1)
 
-Haszno Score: **75**/100
+Haszno Score: **68**/100
 
-- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **75**
+- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **68**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -178,16 +176,16 @@ Haszno Score: **66**/100
 
 ## SAP (8)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
 - [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
-- [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
-- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
+- [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **76**
+- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **73**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **71**
-- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **71**
+- [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **69**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **71**
-- [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76**
+- [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **69**
 
 ## SEON (1)
 
@@ -227,9 +225,9 @@ Haszno Score: **78**/100
 
 ## WorldQuant (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **77**
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **75**
 
 ## x1F (1)
 

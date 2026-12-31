@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-22 open jobs · 16 companies · Haszno Score 74/100
+21 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,7 +64,7 @@ Haszno Score: **78**/100
 
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **78**
 
-## Mindrift (5)
+## Mindrift (4)
 
 Haszno Score: **72**/100
 
@@ -72,7 +72,6 @@ Haszno Score: **72**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **70**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **70**
 
 ## Sezzle (1)
 

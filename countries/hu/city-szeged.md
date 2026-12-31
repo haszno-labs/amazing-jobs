@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-48 open jobs · 42 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+43 open jobs · 38 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **73**/100
 
 ## Antikvárium.hu Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **79**
+- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **77**
 
 ## Bafu Kft. (1)
 
@@ -82,12 +82,6 @@ Haszno Score: **70**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **70**
 
-## E Hungary Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **76**
-
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **81**/100
@@ -124,11 +118,10 @@ Haszno Score: **78**/100
 
 - [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **78**
 
-## Lpp Hungary Kft. (2)
+## Lpp Hungary Kft. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **81**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
@@ -175,12 +168,6 @@ Haszno Score: **75**/100
 
 - [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **75**
 
-## MŰISZ Iskolaszövetkezet (1)
-
-Haszno Score: **87**/100
-
-- [Tester trainee for Sizer](https://haszno.com/hu/allasok/kulso/360406) – Szeged · **87**
-
 ## Mvm Demasz Aramhalozati Kft. (1)
 
 Haszno Score: **73**/100
@@ -211,12 +198,6 @@ Haszno Score: **83**/100
 
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83** · 🆕
 
-## Rackhost Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **69**
-
 ## Securitas (1)
 
 Haszno Score: **92**/100
@@ -228,12 +209,6 @@ Haszno Score: **92**/100
 Haszno Score: **70**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **70**
-
-## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
-
-Haszno Score: **73**/100
-
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 

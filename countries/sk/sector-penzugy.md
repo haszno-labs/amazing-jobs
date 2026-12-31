@@ -1,21 +1,20 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-296 open jobs · 134 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+296 open jobs · 134 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **80** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 - [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – INDEX NOSLUŠ s.r.o. – Horná Streda · **82** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **84**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **81**
 
 ## Amazon (1)
 
@@ -96,10 +95,10 @@ Haszno Score: **59**/100
 
 ## BTCS Slovakia s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Investment Data Analyst](https://haszno.com/hu/allasok/kulso/587886) – Bottova, Bratislava · **75**
-- [Operational Risk Controller/Risk Officer](https://haszno.com/hu/allasok/kulso/576833) – Bottova 1, Bratislava · **73**
+- [Operational Risk Controller/Risk Officer](https://haszno.com/hu/allasok/kulso/576833) – Bottova 1, Bratislava · **69**
 
 ## CANCOM Slovakia s.r.o. (1)
 
@@ -227,10 +226,10 @@ Haszno Score: **68**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **75**
-- [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **82**
+- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **72**
+- [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **79**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
 
@@ -283,9 +282,9 @@ Haszno Score: **81**/100
 
 ## Faurecia Automotive Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Controller trainee](https://haszno.com/hu/allasok/kulso/553425) – Lozorno, P3 Logistic Park, Lozorno · **79**
+- [Controller trainee](https://haszno.com/hu/allasok/kulso/553425) – Lozorno, P3 Logistic Park, Lozorno · **76**
 
 ## feeling LIVE, s.r.o. (1)
 
@@ -344,8 +343,8 @@ Haszno Score: **76**/100
 - [Accounts payable Specialist with German language (m/f)](https://haszno.com/hu/allasok/kulso/609171) – Bratislava · **80**
 - [Senior Payroll specialist\: in-house payroll -Hungary (m/f)](https://haszno.com/hu/allasok/kulso/609022) – Bratislava · **78**
 - [Experienced Business Controller with Technical Background (m/f)](https://haszno.com/hu/allasok/kulso/556192) – Bratislava · **77**
-- [Business Controlling Coordinator (m/f)](https://haszno.com/hu/allasok/kulso/555730) – Bratislava · **71**
-- [Global Process Owner General Accounting and Controlling (m/f)](https://haszno.com/hu/allasok/kulso/555715) – Bratislava · **73**
+- [Business Controlling Coordinator (m/f)](https://haszno.com/hu/allasok/kulso/555730) – Bratislava · **68**
+- [Global Process Owner General Accounting and Controlling (m/f)](https://haszno.com/hu/allasok/kulso/555715) – Bratislava · **70**
 - [Treasury Controlling &amp; Reporting Analyst (m/f)](https://haszno.com/hu/allasok/kulso/549709) – Bratislava · **76**
 - [Senior Payroll Specialist for Nordics (m/f)](https://haszno.com/hu/allasok/kulso/549705) – Bratislava · **80**
 - [Team Lead Business Controlling (m/f)](https://haszno.com/hu/allasok/kulso/548951) – Bratislava · **76**
@@ -366,7 +365,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82** · 🆕
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/784803) – Horná Streda · **82**
 
 ## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
 
@@ -469,7 +468,7 @@ Haszno Score: **85**/100
 
 ## Manuvia, a. s. (11)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Premium bankár/bankárka](https://haszno.com/hu/allasok/kulso/756911) – Prievidza · **73**
 - [Bankár/ka](https://haszno.com/hu/allasok/kulso/756908) – Banskobystrický kraj · **73**
@@ -480,7 +479,7 @@ Haszno Score: **76**/100
 - [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Bratislava · **78**
 - [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Poprad, okres Poprad · **76**
 - [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76**
-- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **73**
+- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **69**
 - [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **73**
 
 ## Marlink s.r.o. - Maritime &amp; Enterprise Satellite Communications (1)
@@ -509,9 +508,9 @@ Haszno Score: **79**/100
 
 ## MATTONI 1873 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Business Controller (m/ž)](https://haszno.com/hu/allasok/kulso/553899) – Bratislava · **69**
+- [Business Controller (m/ž)](https://haszno.com/hu/allasok/kulso/553899) – Bratislava · **66**
 
 ## mBank S.A., pobočka zahraničnej banky (2)
 
@@ -570,9 +569,9 @@ Haszno Score: **62**/100
 
 ## NB Consult s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Účtovník/Asistent audítora](https://haszno.com/hu/allasok/kulso/587984) – Banská Bystrica · **74**
+- [Účtovník/Asistent audítora](https://haszno.com/hu/allasok/kulso/587984) – Banská Bystrica · **70**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -598,11 +597,11 @@ Haszno Score: **69**/100
 
 ## ON Semiconductor Slovakia, a.s. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566425) – Bratislava · **81**
 - [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **81**
-- [Accounting Controller](https://haszno.com/hu/allasok/kulso/555606) – District Piešťany · **86**
+- [Accounting Controller](https://haszno.com/hu/allasok/kulso/555606) – District Piešťany · **83**
 
 ## Penta Bank, a. s. (4)
 
@@ -615,9 +614,9 @@ Haszno Score: **77**/100
 
 ## PORSCHE SK (1)
 
-Haszno Score: **56**/100
+Haszno Score: **52**/100
 
-- [Insurance Specialist](https://haszno.com/hu/allasok/kulso/588172) – Bratislava · **56**
+- [Insurance Specialist](https://haszno.com/hu/allasok/kulso/588172) – Bratislava · **52**
 
 ## Precision for Medicine (1)
 
@@ -627,7 +626,7 @@ Haszno Score: **67**/100
 
 ## Prima banka Slovensko, a.s. (28)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Osobný bankár - Žarnovica (M/Ž)](https://haszno.com/hu/allasok/kulso/608875) – Žarnovica · **84**
 - [Produktový manažér pre elektronické bankovníctvo (M/Ž)](https://haszno.com/hu/allasok/kulso/585391) – Bratislava · **81**
@@ -650,7 +649,7 @@ Haszno Score: **82**/100
 - [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **76**
 - [Administratívny pracovník na centrálu banky (M/Ž)](https://haszno.com/hu/allasok/kulso/566446) – Žilina · **81**
 - [Osobný bankár - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/566388) – Zvolen · **81**
-- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **84**
+- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **81**
 - [Osobný bankár - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/552397) – Bardejov · **84**
 - [Osobný bankár - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/550042) – Humenné · **84**
 - [Osobný bankár - Skalica (M/Ž)](https://haszno.com/hu/allasok/kulso/549876) – Skalica · **84**
@@ -666,11 +665,11 @@ Haszno Score: **70**/100
 
 ## PwC (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Manažér/ka valuácií – Treasury &amp; Financial Risk Management (m/ž)](https://haszno.com/hu/allasok/kulso/585753) – Bratislava · **73**
 - [Senior Treasury Management System Implementation Specialist (m/f)](https://haszno.com/hu/allasok/kulso/585317) – Bratislava · **73**
-- [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
+- [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
 
 ## PwC Slovakia (5)
 
@@ -933,7 +932,7 @@ Haszno Score: **78**/100
 - [Vnútorný audítor/audítorka senior pre oblasť IKT a kybernetickej bezpečnosti](https://haszno.com/hu/allasok/kulso/574855) – Bratislava · **79**
 - [Osobný bankár/bankárka Bratislava - MC Bory Mall](https://haszno.com/hu/allasok/kulso/567089) – Bratislava · **77**
 - [Manažér/Manažérka investičného bankovníctva a štruktúrovaného financovania](https://haszno.com/hu/allasok/kulso/557845) – Bratislava · **79**
-- [Hľadáme brigádnika/brigádničku do tímu Privátnych bankárov!](https://haszno.com/hu/allasok/kulso/555324) – Bratislava · **73**
+- [Hľadáme brigádnika/brigádničku do tímu Privátnych bankárov!](https://haszno.com/hu/allasok/kulso/555324) – Bratislava · **70**
 - [Osobný bankár/bankárka Magnifica centrum Košice](https://haszno.com/hu/allasok/kulso/552255) – Košice · **80**
 - [Osobný bankár/bankárka Magnifica centrum Žilina](https://haszno.com/hu/allasok/kulso/552249) – Žilina · **80**
 

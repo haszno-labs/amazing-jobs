@@ -85,16 +85,16 @@ Haszno Score: **72**/100
 
 ## NEW VELO s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **74**
+- [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **71**
 
 ## Odyssey44 a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **82**
-- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **82**
+- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **79**
+- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **79**
 
 ## SKYLEX, s. r. o., advokátska kancelária (1)
 

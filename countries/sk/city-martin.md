@@ -1,19 +1,14 @@
 # Martin · Slovakia – Szlovákia
 
-79 open jobs · 63 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+79 open jobs · 63 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – BILLA s.r.o. – Martin · **84** · 🆕
-- [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Atrade24 s. r. o. – Martin · **71** · 🆕
 
 ## Atrade24 s. r. o. (1)
 
 Haszno Score: **71**/100
 
-- [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Martin · **71** · 🆕
+- [Vedúci majster výroby / Koordinátor výroby](https://haszno.com/hu/allasok/kulso/791207) – Martin · **71**
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -29,9 +24,9 @@ Haszno Score: **74**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/Farmaceutka (M/Ž) - Martin - skrátený úväzok PO - PIA 6 hod. PO - PIA do 14\:30](https://haszno.com/hu/allasok/kulso/555480) – Martin · **73**
+- [Farmaceut/Farmaceutka (M/Ž) - Martin - skrátený úväzok PO - PIA 6 hod. PO - PIA do 14\:30](https://haszno.com/hu/allasok/kulso/555480) – Martin · **69**
 
 ## Biely zub, s.r.o. (1)
 
@@ -43,7 +38,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **80**/100
 
-- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84** · 🆕
+- [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84**
 - [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **79**
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **79**
 - [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **79**
@@ -75,9 +70,9 @@ Haszno Score: **66**/100
 
 ## CORADO - SOAT, spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **67**
+- [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **64**
 
 ## ČSOB Finančná skupina (1)
 
@@ -105,11 +100,11 @@ Haszno Score: **75**/100
 
 ## FAMIS PRO, s.r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **75**
-- [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **75**
-- [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **75**
+- [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **71**
+- [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **71**
+- [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **71**
 
 ## FENIX Security s.r.o. (1)
 
@@ -399,6 +394,6 @@ Haszno Score: **66**/100
 
 ## Zberné suroviny Žilina a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Vodič/ka nákladného motorového vozidla Martin](https://haszno.com/hu/allasok/kulso/553741) – Martin · **80**
+- [Vodič/ka nákladného motorového vozidla Martin](https://haszno.com/hu/allasok/kulso/553741) – Martin · **77**

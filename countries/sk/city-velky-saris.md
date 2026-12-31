@@ -47,9 +47,9 @@ Haszno Score: **76**/100
 
 ## SERVIS s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/588052) – Veľký Šariš · **72**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/588052) – Veľký Šariš · **68**
 
 ## SPI GLOBAL PLAY s.r.o. (1)
 

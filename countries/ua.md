@@ -1,12 +1,13 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+24 open jobs · 20 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Playson – Ukraine · remote · **82** · 🆕
+- [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Description Ciklum – Ukraine · **77** · 🆕
+- [Affiliate Business Development Manager, CIS](https://haszno.com/hu/allasok/kulso/804023) – OKX – Ukraine · remote · **83** · 🆕
 
 ## Alcor (1)
 
@@ -44,16 +45,11 @@ Haszno Score: **65**/100
 
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **65**
 
-## CommIT (1)
-
-Haszno Score: **70**/100
-
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **70**
-
-## Description Ciklum (1)
+## Description Ciklum (2)
 
 Haszno Score: **77**/100
 
+- [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Ukraine · **77** · 🆕
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77**
 
 ## EverAI (1)
@@ -93,6 +89,12 @@ Haszno Score: **77**/100
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **82**
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **71**
 
+## OKX (1)
+
+Haszno Score: **83**/100
+
+- [Affiliate Business Development Manager, CIS](https://haszno.com/hu/allasok/kulso/804023) – Ukraine · remote · **83** · 🆕
+
 ## OSW Group (1)
 
 Haszno Score: **68**/100
@@ -103,7 +105,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **82**/100
 
-- [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Ukraine · remote · **82** · 🆕
+- [Service Desk/System Administrator](https://haszno.com/hu/allasok/kulso/790096) – Ukraine · remote · **82**
 
 ## PwC Ukraine (1)
 
@@ -120,10 +122,10 @@ Haszno Score: **72**/100
 
 ## Tieto (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78**
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **78**
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **76**
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **76**
 
 ## Valtech (1)
 

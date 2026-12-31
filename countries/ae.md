@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-32 open jobs · 28 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+31 open jobs · 27 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,11 +59,11 @@ Haszno Score: **77**/100
 
 ## CPX (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
-- [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **67**
-- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **67**
+- [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **65**
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **65**
 - [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
 ## Dalil Information Technology \| UAE (1)
@@ -110,9 +110,9 @@ Haszno Score: **59**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **71**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **73**
 
 ## ExtraHop Networks (1)
 
@@ -155,12 +155,6 @@ Haszno Score: **60**/100
 Haszno Score: **71**/100
 
 - [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **71**
-
-## NVIDIA (1)
-
-Haszno Score: **70**/100
-
-- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **70**
 
 ## techcarrot (1)
 

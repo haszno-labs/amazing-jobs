@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **65**/100
 
 ## Datacom (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **71**
+- [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **69**
 - [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **73**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **71**
@@ -45,9 +45,9 @@ Haszno Score: **75**/100
 
 ## HighlightTA (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **68**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **71**
 
 ## Livestock Improvement Corporation (LIC) (1)
 

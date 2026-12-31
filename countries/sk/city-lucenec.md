@@ -1,13 +1,8 @@
 # Lučenec · Slovakia – Szlovákia
 
-34 open jobs · 31 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+34 open jobs · 31 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Špecialista oddelenia (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792627) – BILLA s.r.o. – Lučenec · **84** · 🆕
-- [Obchodný pracovník (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792626) – BILLA s.r.o. – Lučenec · **84** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -32,8 +27,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **84**/100
 
-- [Špecialista oddelenia (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792627) – Lučenec · **84** · 🆕
-- [Obchodný pracovník (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792626) – Lučenec · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792627) – Lučenec · **84**
+- [Obchodný pracovník (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792626) – Lučenec · **84**
 
 ## Call4U s.r.o. (1)
 
@@ -79,9 +74,9 @@ Haszno Score: **72**/100
 
 ## I.K. Cafe s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **66**
+- [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **62**
 
 ## JYSK s.r.o. (1)
 
@@ -115,10 +110,10 @@ Haszno Score: **70**/100
 
 ## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
-- [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **74**
+- [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **71**
 
 ## Moja Srdcovka (1)
 
@@ -152,9 +147,9 @@ Haszno Score: **74**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **84**
+- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **81**
 
 ## REALTHERM Slovakia s.r.o. (1)
 

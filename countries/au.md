@@ -1,11 +1,16 @@
 # Australia – Ausztrália
 
-101 open jobs · 58 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+105 open jobs · 59 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
+- [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
+- [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – LeoLabs – Australia · **70** · 🆕
+- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – ClickUp – Australia · remote · **78** · 🆕
+- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Deccan AI – Australia · **77** · 🆕
 - [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Twilio – Australia · remote · **80** · 🆕
@@ -40,9 +45,9 @@ Haszno Score: **81**/100
 
 ## Anteris Technologies (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **71**
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **69**
 
 ## Anton Paar USA (1)
 
@@ -106,6 +111,12 @@ Haszno Score: **81**/100
 
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Australia · **81**
 
+## ClickUp (1)
+
+Haszno Score: **78**/100
+
+- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – Australia · remote · **78** · 🆕
+
 ## Commvault (1)
 
 Haszno Score: **78**/100
@@ -127,10 +138,11 @@ Haszno Score: **73**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
 
-## Deccan AI (1)
+## Deccan AI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Australia · **77** · 🆕
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 
 ## Deloitte (1)
@@ -184,10 +196,12 @@ Haszno Score: **76**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **76**
 
-## Halter (11)
+## Halter (13)
 
 Haszno Score: **76**/100
 
+- [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Australia · remote · **76** · 🆕
+- [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Australia · remote · **76** · 🆕
 - [Field Operations Specialist (Queensland)](https://haszno.com/hu/allasok/kulso/790466) – Australia · remote · **78**
 - [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76** · 🆕
@@ -252,6 +266,12 @@ Haszno Score: **73**/100
 
 - [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Australia · **73**
 
+## LeoLabs (1)
+
+Haszno Score: **70**/100
+
+- [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – Australia · **70** · 🆕
+
 ## LINC Education (2)
 
 Haszno Score: **68**/100
@@ -291,16 +311,16 @@ Haszno Score: **75**/100
 
 ## Permhunt (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Australia · **68**
-- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **68**
+- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **66**
 
 ## Pont3 Pty Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **73**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **71**
 
 ## Precision Medicine Group (1)
 
@@ -353,17 +373,11 @@ Haszno Score: **73**/100
 - [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **73**
 - [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **73**
 
-## Temporal Technologies (1)
-
-Haszno Score: **75**/100
-
-- [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **75**
-
 ## TeraRecon, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **73**
+- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **71**
 
 ## Thread Recruitment (1)
 

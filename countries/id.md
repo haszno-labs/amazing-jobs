@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-23 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **70**/100
 
 ## AXA Mandiri Financial Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **70**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **68**
 
 ## BJAK (2)
 
@@ -45,12 +45,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
-
-## Game5Mobile (1)
-
-Haszno Score: **65**/100
-
-- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **65**
 
 ## Lifted (an Upwork Company) (1)
 

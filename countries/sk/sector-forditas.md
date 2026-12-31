@@ -1,13 +1,14 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-40 open jobs · 25 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+39 open jobs · 25 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – RWS Group – Slovakia · **70** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798392) – Mindrift – Slovakia · **72** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/800836) – Mindrift – Slovakia · remote · **78** · 🆕
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – RWS Group – Slovakia · **72** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/799136) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Mindrift – Slovakia · remote · **78** · 🆕
 
@@ -25,9 +26,9 @@ Haszno Score: **63**/100
 
 ## Duálna akadémia,z.z.p.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **71**
+- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **68**
 
 ## EMPIRE SK s. r. o. (1)
 
@@ -49,9 +50,9 @@ Haszno Score: **77**/100
 
 ## International House Bratislava, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **80**
+- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **77**
 
 ## IT - svet mladých, o.z. (6)
 
@@ -62,7 +63,7 @@ Haszno Score: **74**/100
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **73**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **73**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **73**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **76**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **73**
 
 ## Jazyková škola LUKRA (1)
 
@@ -82,15 +83,14 @@ Haszno Score: **69**/100
 
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Vajanského 57, Senec · **69**
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798392) – Slovakia · **72** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/800836) – Slovakia · remote · **78** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/799136) – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Slovakia · remote · **78** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **78**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78**
 
 ## Newport Group, a.s. (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **79**/100
 
 ## RWS Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **70** · 🆕
+- [AI Data Specialist - Slovak](https://haszno.com/hu/allasok/kulso/798303) – Slovakia · **72** · 🆕
 
 ## Slovenská poľnohospodárska univerzita (1)
 
@@ -155,7 +155,7 @@ Haszno Score: **72**/100
 - [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
 - [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **73**
-- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **73**
 
 ## Volga Partners (1)
 

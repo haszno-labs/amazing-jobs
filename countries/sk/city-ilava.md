@@ -1,21 +1,21 @@
 # Ilava · Slovakia – Szlovákia
 
-24 open jobs · 13 companies · Haszno Score 75/100
+24 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Global Category Manager](https://haszno.com/hu/allasok/kulso/552758) – Ilava · **82**
+- [Global Category Manager](https://haszno.com/hu/allasok/kulso/552758) – Ilava · **79**
 
 ## Comextrans, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Autoelektrikár/ka](https://haszno.com/hu/allasok/kulso/555893) – Ilava · **82**
-- [Prijímací technik/čka](https://haszno.com/hu/allasok/kulso/555892) – Ilava · **82**
+- [Autoelektrikár/ka](https://haszno.com/hu/allasok/kulso/555893) – Ilava · **79**
+- [Prijímací technik/čka](https://haszno.com/hu/allasok/kulso/555892) – Ilava · **79**
 
 ## DOMATOS s.r.o. (1)
 
@@ -66,7 +66,7 @@ Haszno Score: **79**/100
 - [Skladník/skladníčka špeciál s nástupným bonusom 1000€!](https://haszno.com/hu/allasok/kulso/555207) – Ilava · **79**
 - [Inžinier/ Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/555194) – Ilava · **79**
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/554782) – Ilava · **79**
-- [Elektrikár/Elektrikárka](https://haszno.com/hu/allasok/kulso/554502) – Ilava · **80**
+- [Elektrikár/Elektrikárka](https://haszno.com/hu/allasok/kulso/554502) – Ilava · **77**
 
 ## PEOPABLE, s. r. o. (1)
 
@@ -91,4 +91,4 @@ Haszno Score: **74**/100
 - [Junior Projektový manažér](https://haszno.com/hu/allasok/kulso/585062) – Ľ. Štúra, Ilava · **73**
 - [Špecialista zákazníckeho servisu (m/ž)](https://haszno.com/hu/allasok/kulso/584432) – Ľ. Štúra, Ilava · **76**
 - [Hľadáme skúseného Team leadera do dynamického skladového tímu. Práca na 2 zmeny. (m/ž)](https://haszno.com/hu/allasok/kulso/580664) – Ľ. Štúra, Ilava · **73**
-- [Konštruktér/R&amp;D Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/555879) – Ľ. Štúra, Ilava · **76**
+- [Konštruktér/R&amp;D Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/555879) – Ľ. Štúra, Ilava · **73**

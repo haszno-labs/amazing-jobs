@@ -1,12 +1,8 @@
 # Ružomberok · Slovakia – Szlovákia
 
-47 open jobs · 41 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+47 open jobs · 41 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei, s.r.o. – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **69**/100
 
 ## AGEL SK a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Staňte sa súčasťou nového tímu - Manažér/ka JZS/vedúca sestra (m/ž) v zdravotníckom zariadení v Ružomberku](https://haszno.com/hu/allasok/kulso/588298) – Ružomberok · **81**
+- [Staňte sa súčasťou nového tímu - Manažér/ka JZS/vedúca sestra (m/ž) v zdravotníckom zariadení v Ružomberku](https://haszno.com/hu/allasok/kulso/588298) – Ružomberok · **77**
 
 ## BESTRENT s. r. o. (1)
 
@@ -83,9 +79,9 @@ Haszno Score: **79**/100
 
 ## J.Ch. real invest s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Predavač/predavačka, Pekár/pekárka](https://haszno.com/hu/allasok/kulso/556183) – Hlavná stanica, Ružomberok · **75**
+- [Predavač/predavačka, Pekár/pekárka](https://haszno.com/hu/allasok/kulso/556183) – Hlavná stanica, Ružomberok · **72**
 
 ## JANAKA s. r. o. (1)
 
@@ -121,9 +117,9 @@ Haszno Score: **64**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Farmaceutický/á laborant/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/588354) – Ružomberok · **73**
+- [Farmaceutický/á laborant/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/588354) – Ružomberok · **69**
 - [Farmaceut/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/585777) – Ružomberok · **73**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
@@ -134,16 +130,16 @@ Haszno Score: **75**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **73**
+- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **69**
 
 ## Mondi SCP, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Strojný špecialista/tka pre Centrálnu údržbu v Mondi SCP](https://haszno.com/hu/allasok/kulso/585570) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
-- [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **82**
+- [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
 
 ## Motajka Grill &amp;Bar (1)
 
@@ -191,7 +187,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **84**/100
 
-- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84** · 🆕
+- [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84**
 
 ## Performia s. r. o. (1)
 
@@ -213,9 +209,9 @@ Haszno Score: **72**/100
 
 ## RK SPIRIT, s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Realitný maklér/ka/Obchodný riaditeľ/ka, Ružomberok](https://haszno.com/hu/allasok/kulso/552744) – Bystrická cesta 5649/4a, Ružomberok · **69**
+- [Realitný maklér/ka/Obchodný riaditeľ/ka, Ružomberok](https://haszno.com/hu/allasok/kulso/552744) – Bystrická cesta 5649/4a, Ružomberok · **66**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -225,9 +221,9 @@ Haszno Score: **69**/100
 
 ## STAVMAT STAVEBNINY, s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Obchodný zástupca/obchodná zástupkyňa v stavebninách](https://haszno.com/hu/allasok/kulso/588099) – Bystrická cesta 68, Ružomberok · **66**
+- [Obchodný zástupca/obchodná zástupkyňa v stavebninách](https://haszno.com/hu/allasok/kulso/588099) – Bystrická cesta 68, Ružomberok · **62**
 
 ## STOLAMED PLUS,s.r.o. (1)
 

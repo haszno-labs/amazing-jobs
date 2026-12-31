@@ -1,12 +1,8 @@
 # Jaslovské Bohunice · Slovakia – Szlovákia
 
-22 open jobs · 4 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+22 open jobs · 4 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Zámočník - reaktor (m/ž)](https://haszno.com/hu/allasok/kulso/784804) – Slovenské elektrárne, a.s. – Jaslovské Bohunice · **84** · 🆕
 
 ## Ochrana a bezpečnosť SE, s.r.o. (1)
 
@@ -22,9 +18,9 @@ Haszno Score: **74**/100
 
 ## Slovenské elektrárne, a.s. (19)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Zámočník - reaktor (m/ž)](https://haszno.com/hu/allasok/kulso/784804) – Jaslovské Bohunice · **84** · 🆕
+- [Zámočník - reaktor (m/ž)](https://haszno.com/hu/allasok/kulso/784804) – Jaslovské Bohunice · **84**
 - [Supervízor BOZP a OPP (m/ž)](https://haszno.com/hu/allasok/kulso/578248) – Jaslovské Bohunice · **82**
 - [Manažér inžinieringu (Manažér inžinierskeho kompetenčného centra) \| JE Jaslovské Bohunice (m/ž)](https://haszno.com/hu/allasok/kulso/575373) – Jaslovské Bohunice · **79**
 - [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| JE Jaslovské Bohunice](https://haszno.com/hu/allasok/kulso/575204) – Jaslovské Bohunice · **79**
@@ -39,8 +35,8 @@ Haszno Score: **80**/100
 - [Elektrikár - vodné hospodárstvo \| Vhodné pre absolventa (m/ž)](https://haszno.com/hu/allasok/kulso/554915) – Jaslovské Bohunice · **81**
 - [Špecialista pre kvalitu materiálov a zváranie (m/ž)](https://haszno.com/hu/allasok/kulso/554768) – Jaslovské Bohunice · **79**
 - [Senior inžinier životného cyklu vybraných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/554766) – Jaslovské Bohunice · **79**
-- [Špecialista konfigurácie (m/ž)](https://haszno.com/hu/allasok/kulso/554505) – Jaslovské Bohunice · **82**
-- [Vedúci administratívy ľudských zdrojov (m/ž)](https://haszno.com/hu/allasok/kulso/554064) – Jaslovské Bohunice · **82**
+- [Špecialista konfigurácie (m/ž)](https://haszno.com/hu/allasok/kulso/554505) – Jaslovské Bohunice · **79**
+- [Vedúci administratívy ľudských zdrojov (m/ž)](https://haszno.com/hu/allasok/kulso/554064) – Jaslovské Bohunice · **79**
 - [Architekt kybernetickej bezpečnosti pre ICS (m/ž) \| JE Bohunice](https://haszno.com/hu/allasok/kulso/548412) – Jaslovské Bohunice · **84**
 - [Špecialista pre bezpečnostné predpisy (m/ž)](https://haszno.com/hu/allasok/kulso/547897) – Jaslovské Bohunice · **82**
 

@@ -189,16 +189,16 @@ Haszno Score: **73**/100
 
 ## ŠIMÁK ZÁMOK PEZINOK (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Koordinátor/ka koncertov a eventov](https://haszno.com/hu/allasok/kulso/588222) – Šimák Zámok Pezinok, Mladoboleslavská, Pezinok · **68**
+- [Koordinátor/ka koncertov a eventov](https://haszno.com/hu/allasok/kulso/588222) – Šimák Zámok Pezinok, Mladoboleslavská, Pezinok · **64**
 
 ## SOLUZIONA s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – Pezinok · **74**
-- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **71**
+- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **67**
 
 ## Special Service International SK s.r.o. (1)
 
@@ -222,11 +222,11 @@ Haszno Score: **79**/100
 
 ## TERNO real estate s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Predavač Pokladník (M/Ž) Terno Pezinok](https://haszno.com/hu/allasok/kulso/753848) – Pezinok · **86**
 - [Predavač Pokladník (M/Ž) Terno- Pezinok](https://haszno.com/hu/allasok/kulso/593874) – Pezinok · **72**
-- [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **81**
+- [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **77**
 
 ## TESCO STORES SR, a.s. (1)
 

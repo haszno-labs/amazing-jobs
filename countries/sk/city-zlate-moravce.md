@@ -50,9 +50,9 @@ Haszno Score: **72**/100
 
 ## ELYTS Services s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Operátor / nastavovač transferových lisov (m/ž)](https://haszno.com/hu/allasok/kulso/553758) – Zlaté Moravce · **74**
+- [Operátor / nastavovač transferových lisov (m/ž)](https://haszno.com/hu/allasok/kulso/553758) – Zlaté Moravce · **71**
 
 ## Estamp Slovakia s.r.o. (2)
 

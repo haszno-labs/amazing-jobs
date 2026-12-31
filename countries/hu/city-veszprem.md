@@ -1,13 +1,13 @@
 # Veszprém · Hungary – Magyarország
 
-39 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+40 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
 - [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Magnum Icc Hungary Supply Kft. – Veszprém · **81** · 🆕
-- [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Humán Centrum Kft. – Veszprém · **77** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -41,9 +41,9 @@ Haszno Score: **83**/100
 
 ## Commit Smart Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **73**
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **71**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -79,7 +79,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Veszprém · **77** · 🆕
+- [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Veszprém · **77**
 
 ## Job Force Iskolaszövetkezet (1)
 
@@ -179,10 +179,11 @@ Haszno Score: **78**/100
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 
-## Valeo Auto Electric Magyarország Kft. (1)
+## Valeo Auto Electric Magyarország Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Veszprém · **83** · 🆕
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **76**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)

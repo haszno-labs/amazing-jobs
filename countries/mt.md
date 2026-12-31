@@ -45,6 +45,6 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 40900041769 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **59**
+- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **56**

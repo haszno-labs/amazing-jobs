@@ -93,9 +93,9 @@ Haszno Score: **84**/100
 
 ## Pho Company, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Čašník/čka, Barman/ ka do ázijskej reštaurácie](https://haszno.com/hu/allasok/kulso/588361) – Štefánikova, Bardejov · **64**
+- [Čašník/čka, Barman/ ka do ázijskej reštaurácie](https://haszno.com/hu/allasok/kulso/588361) – Štefánikova, Bardejov · **60**
 
 ## Prima banka Slovensko, a.s. (1)
 

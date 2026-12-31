@@ -44,11 +44,11 @@ Haszno Score: **72**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Špecialista oddelenia (ž/m) - Piešťany](https://haszno.com/hu/allasok/kulso/595169) – Piešťany · **70**
 - [Zástupca vedúceho predajne senior (ž/m)- Piešťany](https://haszno.com/hu/allasok/kulso/595167) – Piešťany · **70**
-- [Obchodný pracovník (ž/m) - Piešťany, Krajinská ul.](https://haszno.com/hu/allasok/kulso/588076) – Piešťany · **79**
+- [Obchodný pracovník (ž/m) - Piešťany, Krajinská ul.](https://haszno.com/hu/allasok/kulso/588076) – Piešťany · **75**
 
 ## Bytový podnik Piešťany, s.r.o. (3)
 
@@ -113,10 +113,10 @@ Haszno Score: **76**/100
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Top práca od nového roka pri Piešťanoch – 2 zmeny, doprava zadarmo z okolia](https://haszno.com/hu/allasok/kulso/594934) – Piešťany · **70**
-- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **86**
+- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **83**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -126,9 +126,9 @@ Haszno Score: **73**/100
 
 ## Klíma pre Teba s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Servisný technik HVAC zariadení](https://haszno.com/hu/allasok/kulso/554506) – Piešťany · **71**
+- [Servisný technik HVAC zariadení](https://haszno.com/hu/allasok/kulso/554506) – Piešťany · **68**
 
 ## KLIMATECH s. r. o. (1)
 
@@ -269,10 +269,10 @@ Haszno Score: **77**/100
 
 ## STAKOTRA MANUFACTURING, s.r.o. (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Geodet/Geodetka](https://haszno.com/hu/allasok/kulso/595047) – Piešťany · **77**
-- [Strojný zámočník/dispečer - strojná zámočníčka/dispečerka](https://haszno.com/hu/allasok/kulso/582553) – Piešťany · **81**
+- [Strojný zámočník/dispečer - strojná zámočníčka/dispečerka](https://haszno.com/hu/allasok/kulso/582553) – Piešťany · **77**
 - [Obrábač/Obrábačka kovov](https://haszno.com/hu/allasok/kulso/576771) – Piešťany · **81**
 - [Strojný zámočník / Strojná zámočníčka](https://haszno.com/hu/allasok/kulso/574820) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **81**
 - [Programátor / Programátorka CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/574819) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **81**
@@ -289,11 +289,11 @@ Haszno Score: **76**/100
 
 ## Technický skúšobný ústav Piešťany, a. s. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Kalibračný technik / Kalibračná technička – nalaď svoju kariéru na správnu frekvenciu](https://haszno.com/hu/allasok/kulso/592829) – Krajinská, Piešťany · **60**
 - [Finančný/á riaditeľ/ka (CFO) – stratégia, čísla a rozhodnutia](https://haszno.com/hu/allasok/kulso/565004) – Krajinská, Piešťany · **69**
-- [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **72**
+- [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **69**
 
 ## TOP GAME GROUP, s.r.o. (1)
 

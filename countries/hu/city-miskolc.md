@@ -1,18 +1,24 @@
 # Miskolc · Hungary – Magyarország
 
-76 open jobs · 27 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+77 open jobs · 28 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – ÉSZAK-KELET FLÓRA Kft. – Miskolc · **88** · 🆕
+- [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Avalon Park Kft. – Miskolc · **78** · 🆕
+
+## Avalon Park Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Miskolc · **78** · 🆕
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
+- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **70**
 
 ## Beck And Partners Kft. (1)
 
@@ -94,7 +100,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **87**/100
 
-- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – Miskolc · **88** · 🆕
+- [Bolti eladó – virág- és dekorációs nagykereskedés \| Miskolc](https://haszno.com/hu/allasok/kulso/787141) – Miskolc · **88**
 - [Webáruház-adminisztrátor és e-commerce koordinátor](https://haszno.com/hu/allasok/kulso/775549) – Miskolc · **86**
 
 ## Fogarasi Ép-Gépész Kft. (1)
@@ -153,13 +159,13 @@ Haszno Score: **74**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **72**
+- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **75**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **79**
@@ -167,13 +173,13 @@ Haszno Score: **78**/100
 - [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **79**
 - [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **79**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **79**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **79**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **83**
+- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **81**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

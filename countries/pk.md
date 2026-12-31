@@ -46,9 +46,9 @@ Haszno Score: **70**/100
 
 ## Cyber System (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **68**
+- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **66**
 
 ## Founder Institute (1)
 

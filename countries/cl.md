@@ -1,17 +1,14 @@
 # Chile
 
-29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Mindrift – Chile · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Cencosud – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Mindrift – Chile · **77** · 🆕
-- [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Fundación de Beneficencia Hogar de Cristo – Chile · **70** · 🆕
-- [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – BancoEstado – Chile · **73** · 🆕
-- [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – BancoEstado – Chile · **73** · 🆕
-- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Snowflake – Chile · **73** · 🆕
 
 ## BairesDev (1)
 
@@ -23,8 +20,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73** · 🆕
-- [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73** · 🆕
+- [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73**
+- [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73**
 
 ## BCI (1)
 
@@ -51,7 +48,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Chile · **70** · 🆕
+- [Psicologo Free Lance - Teletrabajo](https://haszno.com/hu/allasok/kulso/784068) – Chile · **70**
 
 ## GEA Internacional (1)
 
@@ -81,14 +78,14 @@ Haszno Score: **70**/100
 
 ## Mindrift (6)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Chile · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Chile · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **70**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **70**
 
 ## Perform (1)
 
@@ -119,7 +116,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Chile · **73** · 🆕
+- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Chile · **73**
 
 ## Tenpo (1)
 

@@ -121,9 +121,9 @@ Haszno Score: **82**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [Customer Service](https://haszno.com/hu/allasok/kulso/588170) – Bratislava · **83**
+- [Customer Service](https://haszno.com/hu/allasok/kulso/588170) – Bratislava · **79**
 
 ## Manuvia, a. s. (1)
 
@@ -140,10 +140,10 @@ Haszno Score: **86**/100
 
 ## Netzon Slovakia s. r. o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Customer Support Agent - Flemish Speaker](https://haszno.com/hu/allasok/kulso/579147) – Remote work · **73**
-- [Customer Service Specialist - Fluent English](https://haszno.com/hu/allasok/kulso/552755) – Bratislava · **76**
+- [Customer Service Specialist - Fluent English](https://haszno.com/hu/allasok/kulso/552755) – Bratislava · **73**
 - [New Balance EMEA / Customer Service Agent (Full-Time) - German Speaker](https://haszno.com/hu/allasok/kulso/546546) – Bratislava · **80**
 - [New Balance EMEA / Customer Service Agent (Full-Time) - French Speaker](https://haszno.com/hu/allasok/kulso/546535) – Bratislava · **80**
 - [New Balance EMEA / Customer Service Agent (Full-Time) - Dutch Speaker](https://haszno.com/hu/allasok/kulso/546382) – Bratislava · **80**

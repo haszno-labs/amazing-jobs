@@ -1,12 +1,8 @@
 # Prievidza · Slovakia – Szlovákia
 
-60 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+60 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – NEW YORKER Slovakia, s.r.o. – Prievidza · **84** · 🆕
 
 ## A.A.Service, spol. s r.o. (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **68**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Farmaceut/Farmaceutka (M/Ž) - Prievidza](https://haszno.com/hu/allasok/kulso/554345) – Prievidza · **76**
+- [Farmaceut/Farmaceutka (M/Ž) - Prievidza](https://haszno.com/hu/allasok/kulso/554345) – Prievidza · **73**
 
 ## Bistro.sk, s. r. o. (1)
 
@@ -132,9 +128,9 @@ Haszno Score: **68**/100
 
 ## JRJ Company, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **66**
+- [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **62**
 
 ## Kaufland Slovenská republika v.o.s. (3)
 
@@ -197,7 +193,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **84**/100
 
-- [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – Prievidza · **84** · 🆕
+- [Asistent/ka predaja - NEW Yorker - Prievidza (OC Korzo)](https://haszno.com/hu/allasok/kulso/792638) – Prievidza · **84**
 
 ## PARADIGMA, s.r.o. (1)
 
@@ -251,10 +247,10 @@ Haszno Score: **59**/100
 
 ## Scheuch s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **74**
-- [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **80**
+- [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **77**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
 
 ## Slovenské Tradičné s.r.o. (1)
@@ -295,9 +291,9 @@ Haszno Score: **72**/100
 
 ## Work care agency s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Obsadzujeme pozíciu Operátor výroby v Prievidzi](https://haszno.com/hu/allasok/kulso/588008) – Prievidza · **76**
+- [Obsadzujeme pozíciu Operátor výroby v Prievidzi](https://haszno.com/hu/allasok/kulso/588008) – Prievidza · **72**
 
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 

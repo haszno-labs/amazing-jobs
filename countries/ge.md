@@ -1,11 +1,12 @@
 # Georgia – Grúzia
 
-10 open jobs · 7 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+10 open jobs · 7 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802659) – Mindrift – Georgia · **77** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793714) – Improvado – Georgia · **75** · 🆕
 
 ## Crystalia Glass (2)
@@ -29,10 +30,10 @@ Haszno Score: **73**/100
 
 ## Mindrift (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802659) – Georgia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738410) – Georgia · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/569274) – Georgia · **70**
 
 ## Pavebank (2)
 

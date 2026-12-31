@@ -1,8 +1,14 @@
 # South Korea – Dél-Korea
 
-32 open jobs · 19 companies · Haszno Score 73/100
+34 open jobs · 20 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – GitLab – South Korea · remote · **81** · 🆕
+- [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – Deccan AI – South Korea · **77** · 🆕
+- [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – Elevenlabs – South Korea · remote · **82** · 🆕
 
 ## Aghanim (1)
 
@@ -40,11 +46,17 @@ Haszno Score: **73**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **73**
 
-## Duolingo (1)
+## Deccan AI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **77**/100
 
-- [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **69**
+- [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – South Korea · **77** · 🆕
+
+## Elevenlabs (1)
+
+Haszno Score: **82**/100
+
+- [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – South Korea · remote · **82** · 🆕
 
 ## FuriosaAI (1)
 
@@ -52,10 +64,11 @@ Haszno Score: **73**/100
 
 - [Software Engineer, Machine Learning Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/791072) – Seoul, South Korea · **73**
 
-## GitLab (5)
+## GitLab (6)
 
 Haszno Score: **78**/100
 
+- [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – South Korea · remote · **81** · 🆕
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83**
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **78**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **76**
@@ -64,9 +77,9 @@ Haszno Score: **78**/100
 
 ## Google (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **71**
+- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **69**
 
 ## Harper (1)
 
@@ -82,9 +95,9 @@ Haszno Score: **62**/100
 
 ## Hyundai Motor Company (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **77**
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **72**
 
 ## ICEYE (1)
 

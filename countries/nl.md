@@ -1,17 +1,13 @@
 # Netherlands – Hollandia
 
-176 open jobs · 68 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+175 open jobs · 69 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Mindrift – Netherlands · **77** · 🆕
 - [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/798472) – Nerdio – Netherlands · **78** · 🆕
-- [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Kong Inc. – Netherlands · remote · **86** · 🆕
-- [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – ING Group – Netherlands · **72** · 🆕
-- [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Beyond – Netherlands · **70** · 🆕
-- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796369) – Medikus UBT Německo – Holandsko · **74** · 🆕
-- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796364) – Medikus UBT Německo – Holandsko · **74** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -49,9 +45,9 @@ Haszno Score: **68**/100
 
 ## Algolia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **78**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76**
 
 ## Arkipel (1)
 
@@ -83,7 +79,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Netherlands · **70** · 🆕
+- [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Netherlands · **70**
 
 ## BJAK (2)
 
@@ -92,11 +88,10 @@ Haszno Score: **70**/100
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **69**
 
-## Chainguard (3)
+## Chainguard (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **70**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **73**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
@@ -235,7 +230,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **67**/100
 
-- [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72** · 🆕
+- [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72**
 - [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **61**
 
 ## International Comprehensive Care Association (1)
@@ -246,9 +241,9 @@ Haszno Score: **68**/100
 
 ## JEX (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Back-end Developer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/735208) – Rotterdam, South Holland, Netherlands · **69**
+- [Senior Back-end Developer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/735208) – Rotterdam, South Holland, Netherlands · **67**
 
 ## Job Partners s. r. o. (2)
 
@@ -291,7 +286,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **86**/100
 
-- [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Netherlands · remote · **86** · 🆕
+- [Enterprise Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/790072) – Netherlands · remote · **86**
 
 ## LogIQ (4)
 
@@ -319,8 +314,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796369) – Holandsko · **74** · 🆕
-- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796364) – Holandsko · **74** · 🆕
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796369) – Holandsko · **74**
+- [Tesár/tesárka, šalovač-debniar, betonár, stavbár do Holandska, holandská pracovná zmluva, celoročná práca, pekné ubytovanie-každý má svoju izbu](https://haszno.com/hu/allasok/kulso/796364) – Holandsko · **74**
 
 ## Mindler AB (1)
 
@@ -328,11 +323,17 @@ Haszno Score: **78**/100
 
 - [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **78**
 
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Netherlands · **77** · 🆕
+
 ## Mobility Care Group BV (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/683010) – Oosterhout, North Brabant, Netherlands · **72**
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/683010) – Oosterhout, North Brabant, Netherlands · **70**
 
 ## Mora Montagebedrijf BV (1)
 
@@ -483,13 +484,13 @@ Haszno Score: **74**/100
 - [Práca s cibuľkami kvetov \| Stačia ti základy AJ \| Kúsok od Amsterdamu \| CZ koordinátorka na mieste \| nástup ešte pred Vianocami \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548965) – Holandsko · **77**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548937) – Netherlands · **73**
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/548743) – Netherlands · **67**
-- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/548589) – Netherlands · **76**
+- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/548589) – Netherlands · **73**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| kozmetika, oblečenie, umelecké produkty \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548580) – Holandsko · **77**
 - [Sklady - Amsterdam \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548205) – Amsterdam, Holandsko · **81**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547877) – Holandsko · **81**
 - [Sklady/haly/skleníky - Amsterdam a okolie \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/547858) – Amsterdam, Holandsko · **81**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/547296) – Netherlands · **73**
-- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **76**
+- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **73**
 
 ## Veeam Software (1)
 
@@ -520,11 +521,10 @@ Haszno Score: **52**/100
 
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **52**
 
-## Zscaler (4)
+## Zscaler (3)
 
 Haszno Score: **81**/100
 
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81**
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85**
 - [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **78**
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **78**

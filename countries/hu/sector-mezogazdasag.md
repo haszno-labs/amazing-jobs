@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-32 open jobs · 27 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,18 +39,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **73**
-
-## Equi Sound Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **73**
-
-## Europe Tanacsado Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **68**
 
 ## Faber Kft. (1)
 
@@ -110,9 +98,9 @@ Haszno Score: **80**/100
 
 ## Nyirsegviz Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **76**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
 
 ## Pest Megyei Kormányhivatal (2)
 

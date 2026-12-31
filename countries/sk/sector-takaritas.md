@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 76/100
+26 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Arcos FM SK, s.r.o. (Saller Group) (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Správca budov/spolupracovník Facility managementu (m/ž)](https://haszno.com/hu/allasok/kulso/552588) – Toryská 5, Košice - mestská časť Západ · **82**
+- [Správca budov/spolupracovník Facility managementu (m/ž)](https://haszno.com/hu/allasok/kulso/552588) – Toryská 5, Košice - mestská časť Západ · **79**
 
 ## BAM - EKO a.s. (1)
 
@@ -72,10 +72,10 @@ Haszno Score: **82**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **72**
-- [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **81**
+- [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **77**
 
 ## PERSONALITY, s.r.o. (1)
 

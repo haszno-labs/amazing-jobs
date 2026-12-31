@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-48 open jobs · 35 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+48 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Smartling – Ireland · remote · **78** · 🆕
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Mindrift – Ireland · **77** · 🆕
 
 ## 8 West Consulting (1)
@@ -109,13 +110,12 @@ Haszno Score: **91**/100
 
 - [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
-## Grafana Labs (3)
+## Grafana Labs (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 
 ## Huntress (4)
 
@@ -134,9 +134,9 @@ Haszno Score: **77**/100
 
 ## OpenText (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **74**
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **67**
 
@@ -163,6 +163,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [New Installations Sales Executive](https://haszno.com/hu/allasok/kulso/618598) – Dublin · **69**
+
+## Smartling (1)
+
+Haszno Score: **78**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Ireland · remote · **78** · 🆕
 
 ## SMBC Group (1)
 

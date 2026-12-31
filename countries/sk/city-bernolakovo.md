@@ -42,9 +42,9 @@ Haszno Score: **82**/100
 
 ## HERZ, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **66**
+- [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **62**
 
 ## OBEC Bernolákovo (2)
 

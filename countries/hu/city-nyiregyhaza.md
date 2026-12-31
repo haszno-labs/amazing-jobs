@@ -83,10 +83,10 @@ Haszno Score: **65**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **79**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **75**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
@@ -102,16 +102,16 @@ Haszno Score: **70**/100
 
 ## Nyíregyházi Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **73**
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **68**
 
 ## Nyirsegviz Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **76**
-- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **76**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **81**
 
 ## Opus Titasz Zrt. (2)
 

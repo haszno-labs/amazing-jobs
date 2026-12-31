@@ -1,12 +1,8 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-39 open jobs · 22 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+39 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Obsluha pariaceho stroja](https://haszno.com/hu/allasok/kulso/787264) – MILSY a.s. Bánovce nad Bebravou – Partizánska 224, Bánovce nad Bebravou · **82** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -115,7 +111,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Obsluha pariaceho stroja](https://haszno.com/hu/allasok/kulso/787264) – Partizánska 224, Bánovce nad Bebravou · **82** · 🆕
+- [Obsluha pariaceho stroja](https://haszno.com/hu/allasok/kulso/787264) – Partizánska 224, Bánovce nad Bebravou · **82**
 - [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **73**
 
 ## MTA SLOVAKIA s.r.o. (2)
@@ -151,8 +147,8 @@ Haszno Score: **74**/100
 
 ## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Procesný inžinier/Procesná inžinierka pre úspešnú spoločnosť](https://haszno.com/hu/allasok/kulso/554202) – Bánovce nad Bebravou · **75**
-- [Nástrojár/Nástrojárka pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554200) – Bánovce nad Bebravou · **82**
-- [Nastavovač/Nastavovačka strižných strojov pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554198) – Bánovce nad Bebravou · **82**
+- [Procesný inžinier/Procesná inžinierka pre úspešnú spoločnosť](https://haszno.com/hu/allasok/kulso/554202) – Bánovce nad Bebravou · **72**
+- [Nástrojár/Nástrojárka pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554200) – Bánovce nad Bebravou · **79**
+- [Nastavovač/Nastavovačka strižných strojov pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554198) – Bánovce nad Bebravou · **79**

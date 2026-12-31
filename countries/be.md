@@ -1,17 +1,8 @@
 # Belgium
 
-252 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+252 open jobs · 41 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
-
-- [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – iTutorOnline – Belgium · **77** · 🆕
-- [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – iTutorOnline – Belgium · **77** · 🆕
-- [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – iTutorOnline – Belgium · **77** · 🆕
-- [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – iTutorOnline – Belgium · **77** · 🆕
-- [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – iTutorOnline – Belgium · **77** · 🆕
-- [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Syensqo – Belgia · **80** · 🆕
 
 ## AB InBev (13)
 
@@ -27,8 +18,8 @@ Haszno Score: **80**/100
 - [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **81**
 - [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **82**
 - [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **79**
-- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **80**
-- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **82**
+- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **77**
+- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **79**
 - [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
 
 ## Alan (1)
@@ -72,10 +63,10 @@ Haszno Score: **60**/100
 
 ## Car Specialist, s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **74**
-- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **74**
+- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
+- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
 ## Colruyt Group (30)
 
@@ -186,11 +177,11 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – Belgium · **77** · 🆕
-- [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – Belgium · **77** · 🆕
-- [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – Belgium · **77** · 🆕
-- [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – Belgium · **77** · 🆕
-- [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – Belgium · **77** · 🆕
+- [Online bijlesleerkracht fysica](https://haszno.com/hu/allasok/kulso/784140) – Belgium · **77**
+- [Online bijlesleerkracht wiskunde](https://haszno.com/hu/allasok/kulso/784114) – Belgium · **77**
+- [Online bijlesleerkracht economie](https://haszno.com/hu/allasok/kulso/784112) – Belgium · **77**
+- [Online bijlesleerkracht programmeren](https://haszno.com/hu/allasok/kulso/784109) – Belgium · **77**
+- [Online bijlesleerkracht chemie](https://haszno.com/hu/allasok/kulso/784100) – Belgium · **77**
 
 ## Jan De Nul Group (12)
 
@@ -382,7 +373,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Belgia · **80** · 🆕
+- [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Belgia · **80**
 - [Change Management Commercial Excellence - Business Analyst…](https://haszno.com/hu/allasok/kulso/618090) – Belgia · **73**
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Belgia · **76**
 - [Maintenance](https://haszno.com/hu/allasok/kulso/610971) – Belgia · **78**
@@ -425,7 +416,7 @@ Haszno Score: **73**/100
 - [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **71**
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **68**
-- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**
+- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **71**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
 - [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**
 - [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**

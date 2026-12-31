@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-95 open jobs · 51 companies · Haszno Score 73/100
+95 open jobs · 51 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,9 +73,9 @@ Haszno Score: **76**/100
 
 ## Comextrans, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vodič/ka vnútroštátnej dopravy C+E \| Pravidelná linka Ilava - Nová Dubnica](https://haszno.com/hu/allasok/kulso/588356) – Trenčiansky kraj · **81**
+- [Vodič/ka vnútroštátnej dopravy C+E \| Pravidelná linka Ilava - Nová Dubnica](https://haszno.com/hu/allasok/kulso/588356) – Trenčiansky kraj · **77**
 
 ## ČSOB Finančná skupina (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **81**/100
 
 ## fpoho, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca / obchodná zástupkyňa \| Stredné Slovensko](https://haszno.com/hu/allasok/kulso/588212) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **79**
+- [Obchodný zástupca / obchodná zástupkyňa \| Stredné Slovensko](https://haszno.com/hu/allasok/kulso/588212) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **75**
 
 ## GEPARD FINANCE, s.r.o. (1)
 
@@ -163,8 +163,8 @@ Haszno Score: **69**/100
 - [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **62**
 - [IT špecialista/špecialistka pre Power BI](https://haszno.com/hu/allasok/kulso/543940) – Trenčiansky kraj · **65**
 - [Technický manažér/manažérka](https://haszno.com/hu/allasok/kulso/543939) – Trenčiansky kraj · **67**
-- [Lakovač/Lakovačka](https://haszno.com/hu/allasok/kulso/543935) – Trenčiansky kraj · **69**
-- [Koordinátor/Koordinátorka kvality](https://haszno.com/hu/allasok/kulso/543931) – Trenčiansky kraj · **71**
+- [Lakovač/Lakovačka](https://haszno.com/hu/allasok/kulso/543935) – Trenčiansky kraj · **65**
+- [Koordinátor/Koordinátorka kvality](https://haszno.com/hu/allasok/kulso/543931) – Trenčiansky kraj · **67**
 - [Manažér/ Manažérka technického oddelenia](https://haszno.com/hu/allasok/kulso/543926) – Trenčiansky kraj · **71**
 - [Komplexný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/543741) – Trenčiansky kraj · **73**
 - [Servisný technik/servisná technička bezpečnostných technológií](https://haszno.com/hu/allasok/kulso/543735) – Trenčiansky kraj · **69**
@@ -244,11 +244,11 @@ Haszno Score: **77**/100
 
 ## REWA-TECH, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Servisný technik, elektro-mechanika](https://haszno.com/hu/allasok/kulso/585678) – Trenčiansky kraj · **81**
-- [Servisný technik - hydraulika](https://haszno.com/hu/allasok/kulso/585677) – Trenčiansky kraj · **81**
-- [Projektový manažér/ manažérka](https://haszno.com/hu/allasok/kulso/585293) – Trenčiansky kraj · **81**
+- [Servisný technik, elektro-mechanika](https://haszno.com/hu/allasok/kulso/585678) – Trenčiansky kraj · **77**
+- [Servisný technik - hydraulika](https://haszno.com/hu/allasok/kulso/585677) – Trenčiansky kraj · **77**
+- [Projektový manažér/ manažérka](https://haszno.com/hu/allasok/kulso/585293) – Trenčiansky kraj · **77**
 
 ## SANAS, a.s. (1)
 

@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-24 open jobs · 23 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+22 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 - [Distribution Complaint Coordinator](https://haszno.com/hu/allasok/kulso/791048) – GRUNDFOS – Tatabánya · **76** · 🆕
 
-## Bardi Auto Zrt. (1)
+## Bardi Auto (1)
 
 Haszno Score: **75**/100
 
@@ -19,12 +19,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **78**
-
-## Delego Szemelyzeti Szolgáltató Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **73**
 
 ## GRUNDFOS (1)
 
@@ -79,12 +73,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **70**
-
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **78**/100
-
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **78**
 
 ## Pepco Hungary Kft. (1)
 

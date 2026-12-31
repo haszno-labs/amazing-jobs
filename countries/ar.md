@@ -1,23 +1,23 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 71/100 · 🆕 12 new in 24 h
+67 open jobs · 47 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
+- [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Improvado – Argentina · **75** · 🆕
 - [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
 - [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **73** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **75** · 🆕
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
-- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **73** · 🆕
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **75** · 🆕
 - [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Banco Comafi – Argentina · **70** · 🆕
-- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Community Sports Partners – Argentina · **70** · 🆕
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Improvado – Argentina · **75** · 🆕
-- [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Syneos Health India Private Limited – Argentina · **88** · 🆕
+- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Community Sports Partners – Argentina · **73** · 🆕
 
 ## Allata (1)
 
@@ -81,9 +81,9 @@ Haszno Score: **77**/100
 
 ## Community Sports Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Argentina · **70** · 🆕
+- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Argentina · **73** · 🆕
 
 ## Consultec-TI (1)
 
@@ -91,10 +91,11 @@ Haszno Score: **68**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **68**
 
-## CookUnity (2)
+## CookUnity (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80** · 🆕
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
@@ -105,17 +106,11 @@ Haszno Score: **70**/100
 - [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **70**
 - [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **70**
 
-## Elevenlabs (1)
-
-Haszno Score: **75**/100
-
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **75**
-
 ## EMCD (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **66**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **68**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -135,12 +130,6 @@ Haszno Score: **73**/100
 
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73**
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **73**
-
-## Halker Consulting (1)
-
-Haszno Score: **65**/100
-
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **65**
 
 ## Halter (5)
 
@@ -163,7 +152,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75** · 🆕
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75** · 🆕
+- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75**
 
 ## Mindrift (3)
 
@@ -193,9 +182,9 @@ Haszno Score: **62**/100
 
 ## R/GA (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **73**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **71**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
 
 ## R/GA Careers Page (1)
@@ -268,7 +257,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **88**/100
 
-- [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88** · 🆕
+- [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88**
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88**
 
 ## TalentCross (1)
@@ -283,17 +272,17 @@ Haszno Score: **65**/100
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **65**
 
-## The Ward Law Group (1)
-
-Haszno Score: **68**/100
-
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **68**
-
 ## Tort Experts (1)
 
 Haszno Score: **65**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **65**
+
+## TransPerfect (1)
+
+Haszno Score: **80**/100
+
+- [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – Argentina · **80** · 🆕
 
 ## VEO Branding Company (1)
 
@@ -327,7 +316,7 @@ Haszno Score: **75**/100
 
 ## Zulay Kitchen (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **73** · 🆕
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **73** · 🆕
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **75** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **75** · 🆕

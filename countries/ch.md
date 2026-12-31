@@ -1,19 +1,13 @@
 # Switzerland – Svájc
 
-249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+249 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **86** · 🆕
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Rocken® – Olten, Solothurn, Switzerland · **74** · 🆕
-- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Nestlé – Elvetia · **78** · 🆕
-- [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – SBB CFF FFS – Elvetia · **76** · 🆕
-- [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – SBB CFF FFS – Elvetia · **76** · 🆕
-- [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Bini's Travel – Switzerland · **75** · 🆕
-- [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Bini's Travel – Switzerland · **75** · 🆕
-- [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Bini's Travel – Switzerland · **75** · 🆕
 
 ## ABB (21)
 
@@ -79,9 +73,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Switzerland · **75** · 🆕
-- [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Switzerland · **75** · 🆕
-- [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Switzerland · **75** · 🆕
+- [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784134) – Switzerland · **75**
+- [Selbstständige\:r Reiseberater\:in Skandinavien und Nordeuropa](https://haszno.com/hu/allasok/kulso/784113) – Switzerland · **75**
+- [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784101) – Switzerland · **75**
 
 ## Bundesamt für Bauten und Logistik BBL (2)
 
@@ -149,7 +143,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78** · 🆕
+- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78**
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
@@ -193,9 +187,9 @@ Haszno Score: **68**/100
 
 ## OTTO'S AG (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **76**
+- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **74**
 
 ## PSI CRO (1)
 
@@ -208,9 +202,9 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76**
-- [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **74**
+- [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **71**
 - [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **78**
-- [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **78**
+- [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **76**
 - [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **76**
 - [Global Insights Solution Manager - Account Insights](https://haszno.com/hu/allasok/kulso/633522) – Elvetia · **76**
 - [Congresses &amp; Events Manager](https://haszno.com/hu/allasok/kulso/633444) – Elvetia · **74**
@@ -289,8 +283,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76** · 🆕
-- [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76** · 🆕
+- [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76**
+- [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76**
 - [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
 - [Teamleiter\:in Instandhaltung Anlagen](https://haszno.com/hu/allasok/kulso/633524) – Elvetia · **74**
 - [IAM Plattform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/633523) – Elvetia · **74**
@@ -388,7 +382,7 @@ Haszno Score: **72**/100
 
 - [Proxy Voting - Securities Specialist (temp 6 months)](https://haszno.com/hu/allasok/kulso/710127) – Elvetia · **73**
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/710126) – Elvetia · **73**
-- [Project Support – Fund Migration 80-100%- Temporary…](https://haszno.com/hu/allasok/kulso/710116) – Elvetia · **76**
+- [Project Support – Fund Migration 80-100%- Temporary…](https://haszno.com/hu/allasok/kulso/710116) – Elvetia · **73**
 - [Conseiller-ère Clientèle privée Affluent - Fribourg](https://haszno.com/hu/allasok/kulso/633521) – Elvetia · **69**
 - [Contact Center Platform AI Lead, 80-100%](https://haszno.com/hu/allasok/kulso/633445) – Elvetia · **76**
 - [Privatkundenberater/in Affluent Rapperswil, 80 - 100%](https://haszno.com/hu/allasok/kulso/633442) – Elvetia · **69**
@@ -416,9 +410,9 @@ Haszno Score: **72**/100
 
 ## Universit T (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **65**
+- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **63**
 
 ## Veeam Software (1)
 

@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-80 open jobs · 41 companies · Haszno Score 73/100
+80 open jobs · 41 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -130,9 +130,9 @@ Haszno Score: **73**/100
 
 ## KONŠTRUKTA - Defence, a. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Obchodný riaditeľ/obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/588043) – Dubnica nad Váhom · **66**
+- [Obchodný riaditeľ/obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/588043) – Dubnica nad Váhom · **62**
 
 ## KUKA Slovakia s.r.o. (1)
 
@@ -169,9 +169,9 @@ Haszno Score: **76**/100
 
 ## Matador Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Sieťový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/588305) – Dubnica nad Váhom · **69**
+- [Sieťový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/588305) – Dubnica nad Váhom · **65**
 - [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **69**
 
 ## Mesto Dubnica nad Váhom (3)
@@ -184,12 +184,12 @@ Haszno Score: **61**/100
 
 ## ODIMON s. r. o. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Senior účtovník/účtovníčka - hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/585153) – Dubnica nad Váhom · **71**
 - [AI Marketing Specialist – PPC &amp; sociálne siete (ODIMON)](https://haszno.com/hu/allasok/kulso/582587) – Kvášovec, Dubnica nad Váhom · **69**
-- [Odborný predajca/predajkyňa zbraní a poľovníckych potrieb pre e-shop a kamennú predajňu ODIMON Dubnica nad Váhom - hľadáme rodeného Obchodníka](https://haszno.com/hu/allasok/kulso/582068) – Kvášovec, Dubnica nad Váhom · **69**
-- [Odborný predajca poľovníckych potrieb pre-shop a kamennú predajňu ODIMON - Rumunsko - Căutăm un om de vânzări nativ pentru România](https://haszno.com/hu/allasok/kulso/579256) – Kvášovec, Dubnica nad Váhom · **69**
+- [Odborný predajca/predajkyňa zbraní a poľovníckych potrieb pre e-shop a kamennú predajňu ODIMON Dubnica nad Váhom - hľadáme rodeného Obchodníka](https://haszno.com/hu/allasok/kulso/582068) – Kvášovec, Dubnica nad Váhom · **65**
+- [Odborný predajca poľovníckych potrieb pre-shop a kamennú predajňu ODIMON - Rumunsko - Căutăm un om de vânzări nativ pentru România](https://haszno.com/hu/allasok/kulso/579256) – Kvášovec, Dubnica nad Váhom · **65**
 
 ## P&amp;P Construction s.r.o. (2)
 
@@ -200,9 +200,9 @@ Haszno Score: **76**/100
 
 ## PEOPABLE, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **69**
+- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **65**
 
 ## Poke House Dubnica s. r. o. (1)
 
@@ -220,9 +220,9 @@ Haszno Score: **73**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Lakovač/ka s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/554190) – Dubnica nad Váhom · **74**
+- [Lakovač/ka s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/554190) – Dubnica nad Váhom · **71**
 
 ## SAVYZA, s. r. o. (2)
 
@@ -262,10 +262,10 @@ Haszno Score: **72**/100
 
 ## Talent Solutions, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [CNC frézar/CNC frézarka](https://haszno.com/hu/allasok/kulso/557064) – Dubnica nad Váhom · **79**
-- [Hľadáme CNC horizontára / horizontárku s praxou.](https://haszno.com/hu/allasok/kulso/554501) – Dubnica nad Váhom · **84**
+- [Hľadáme CNC horizontára / horizontárku s praxou.](https://haszno.com/hu/allasok/kulso/554501) – Dubnica nad Váhom · **81**
 
 ## TSS Group a. s. (5)
 

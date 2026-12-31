@@ -1,11 +1,15 @@
 # Colombia – Kolumbia
 
-110 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
+- [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
+- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – teleperformance.com – Colombia · **75** · 🆕
+- [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – NovoPayment – Colombia · **70** · 🆕
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Improvado – Colombia · **75** · 🆕
 - [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Hustler Marketing – Colombia · **75** · 🆕
 - [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Sweat Pants Agency – Colombia · **73** · 🆕
@@ -95,12 +99,6 @@ Haszno Score: **73**/100
 - [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **70**
 - [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **70**
 
-## Equisoft (1)
-
-Haszno Score: **65**/100
-
-- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **65**
-
 ## First Line Software (1)
 
 Haszno Score: **65**/100
@@ -118,6 +116,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **78**
+
+## GoFasti (1)
+
+Haszno Score: **73**/100
+
+- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – Colombia · **73** · 🆕
 
 ## Gorilla Logic (2)
 
@@ -201,22 +205,27 @@ Haszno Score: **65**/100
 
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
 
-## Mindrift (6)
+## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **70**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **70**
 
 ## NetPartners International (1)
 
 Haszno Score: **70**/100
 
 - [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **70**
+
+## NovoPayment (1)
+
+Haszno Score: **70**/100
+
+- [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – Colombia · **70** · 🆕
 
 ## NTT DATA (13)
 
@@ -320,6 +329,12 @@ Haszno Score: **73**/100
 
 - [Freelance Graphic Designer (Email Specialist)](https://haszno.com/hu/allasok/kulso/783848) – Colombia · **73**
 
+## Superside (1)
+
+Haszno Score: **80**/100
+
+- [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Colombia · **80** · 🆕
+
 ## Sweat Pants Agency (1)
 
 Haszno Score: **73**/100
@@ -346,10 +361,11 @@ Haszno Score: **55**/100
 
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **55**
 
-## teleperformance.com (1)
+## teleperformance.com (2)
 
 Haszno Score: **75**/100
 
+- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **75** · 🆕
 - [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75** · 🆕
 
 ## TGP (1)

@@ -17,9 +17,9 @@ Haszno Score: **80**/100
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **73**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **70**
 
 ## Eatrend Kft. (1)
 

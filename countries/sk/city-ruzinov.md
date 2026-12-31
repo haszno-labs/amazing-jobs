@@ -154,9 +154,9 @@ Haszno Score: **69**/100
 
 ## Emerson s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Technik / Technička STK a EK - Bratislava](https://haszno.com/hu/allasok/kulso/552580) – Rožňavská 2, Ružinov · **69**
+- [Technik / Technička STK a EK - Bratislava](https://haszno.com/hu/allasok/kulso/552580) – Rožňavská 2, Ružinov · **66**
 
 ## EUROHOTEL a.s. (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **77**/100
 
 ## JUDr. Martina Košťáliková, notárka (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **68**
+- [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **64**
 
 ## Junior Achievement Slovensko (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **82**/100
 
 ## Letisko M.R.Štefánika - Airport Bratislava, a.s. (BTS) (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vodič/Vodička špeciálnych mechanizmov (Údržba letiska)](https://haszno.com/hu/allasok/kulso/588360) – Letisko / Airport, Letisko Bratislava M. R. Štefánika, Ružinov · **81**
+- [Vodič/Vodička špeciálnych mechanizmov (Údržba letiska)](https://haszno.com/hu/allasok/kulso/588360) – Letisko / Airport, Letisko Bratislava M. R. Štefánika, Ružinov · **77**
 
 ## Letové prevádzkové služby Slovenskej republiky, štátny podnik (2)
 
@@ -387,9 +387,9 @@ Haszno Score: **68**/100
 
 ## Slavonia CEE (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Office manažér/Office manažérka](https://haszno.com/hu/allasok/kulso/588174) – Trade Center, Mlynské nivy 73, Ružinov · **66**
+- [Office manažér/Office manažérka](https://haszno.com/hu/allasok/kulso/588174) – Trade Center, Mlynské nivy 73, Ružinov · **62**
 
 ## Slovenská inovačná a energetická agentúra (2)
 

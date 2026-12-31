@@ -118,9 +118,9 @@ Haszno Score: **82**/100
 
 ## Siemens Healthcare s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **68**
+- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **65**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **60**/100
 
 ## SLOVNAFT, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
+- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **69**
 
 ## TramaTM s. r. o. (1)
 

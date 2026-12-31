@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-30T19:11:36.031Z</updated>
+  <updated>2026-12-31T07:15:41.418Z</updated>
+  <entry>
+    <title>AI Application Engineer, APJ – Arize AI</title>
+    <id>https://haszno.com/hu/allasok/kulso/804245</id>
+    <link href="https://haszno.com/hu/allasok/kulso/804245"/>
+    <published>2026-12-31T02:56:29.000Z</published>
+    <updated>2026-12-31T02:56:29.000Z</updated>
+    <summary>remote · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>G03 - Platform Operations Engineer – FPT Asia Pacific Pte Ltd</title>
+    <id>https://haszno.com/hu/allasok/kulso/802596</id>
+    <link href="https://haszno.com/hu/allasok/kulso/802596"/>
+    <published>2026-12-31T01:44:33.000Z</published>
+    <updated>2026-12-31T01:44:33.000Z</updated>
+    <summary>Singapore · Haszno Score 83/100</summary>
+  </entry>
   <entry>
     <title>Associate AI Engineer – Zurich Insurance</title>
     <id>https://haszno.com/hu/allasok/kulso/791927</id>
@@ -387,23 +403,7 @@
     <id>https://haszno.com/hu/allasok/kulso/677988</id>
     <link href="https://haszno.com/hu/allasok/kulso/677988"/>
     <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-27T01:14:33.864Z</updated>
-    <summary>Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Staff ML Inference Engineer – Cloudera</title>
-    <id>https://haszno.com/hu/allasok/kulso/677987</id>
-    <link href="https://haszno.com/hu/allasok/kulso/677987"/>
-    <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-27T01:14:33.864Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>AI Technical Enablement Specialist – Quadmark</title>
-    <id>https://haszno.com/hu/allasok/kulso/662025</id>
-    <link href="https://haszno.com/hu/allasok/kulso/662025"/>
-    <published>2026-12-24T18:45:56.000Z</published>
-    <updated>2026-12-28T20:11:44.947Z</updated>
-    <summary>Singapore · Haszno Score 68/100</summary>
+    <updated>2026-12-31T07:15:41.418Z</updated>
+    <summary>Haszno Score 63/100</summary>
   </entry>
 </feed>

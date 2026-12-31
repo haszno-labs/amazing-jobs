@@ -1,14 +1,8 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 52 companies · Haszno Score 77/100
+65 open jobs · 50 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Apex Tool Group Hungaria Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **70**
 
 ## Arrabona Burger Kft. (1)
 
@@ -22,7 +16,7 @@ Haszno Score: **66**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **66**
 
-## Bardi Auto Zrt. (2)
+## Bardi Auto (2)
 
 Haszno Score: **76**/100
 
@@ -40,13 +34,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/341112) – Győr · **70**
-
-## Borondy Zsuzsanna Erzsebet (2)
-
-Haszno Score: **68**/100
-
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **68**
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
 
 ## Ceres Zrt. (1)
 
@@ -74,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Deutsche Bahn (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **69**
+- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **67**
 - [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **73**
 
 ## DS Smith (2)
@@ -151,21 +138,21 @@ Haszno Score: **78**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **75**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **73**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **83**
+- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **78**
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 
@@ -251,12 +238,11 @@ Haszno Score: **83**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **83**
 
-## Mind-Diák Iskolaszövetkezet (2)
+## Mind-Diák Iskolaszövetkezet (1)
 
-Haszno Score: **84**/100
+Haszno Score: **88**/100
 
 - [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
-- [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **79**
 
 ## Off Highway Hungary Kft. (1)
 

@@ -1,30 +1,24 @@
 # Austria – Ausztria
 
-379 open jobs · 54 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+379 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Nachhilfeunterricht – Austria · **77** · 🆕
 - [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Red Bull GmbH – Austria · **86** · 🆕
 - [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Red Bull GmbH – Austria · **86** · 🆕
 - [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Red Bull GmbH – Austria · **88** · 🆕
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – GitLab – Austria · remote · **81** · 🆕
 - [Customer Success &amp; Quality Manager (m/w/d) – Beschwerdemanagement und Kundenbetr](https://haszno.com/hu/allasok/kulso/788486) – Vertragshelden – Austria · **70** · 🆕
-- [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Voestalpine – Austria · **78** · 🆕
-- [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Voestalpine – Austria · **76** · 🆕
-- [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – A1 Telekom Austria – Austria · **76** · 🆕
-- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – TQG – Austria · **73** · 🆕
-- [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – SPAR Österreich – Austria · **78** · 🆕
-- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792643) – FILAS Group s.r.o. – Rakúsko · **82** · 🆕
-- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792612) – FILAS Group s.r.o. – Rakúsko · **82** · 🆕
 
 ## A1 Telekom Austria (12)
 
 Haszno Score: **75**/100
 
-- [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – Austria · **76** · 🆕
+- [Leitung Immobilienportfolio- und Property Management (w/m/d)](https://haszno.com/hu/allasok/kulso/784948) – Austria · **76**
 - [Presales Solution Designer für ICT-Lösungen (w/m/d)](https://haszno.com/hu/allasok/kulso/717448) – Austria · **76**
 - [Lehre im A1 Shop Wels max.center –…](https://haszno.com/hu/allasok/kulso/617550) – Austria · **69**
 - [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – Austria · **76**
@@ -63,7 +57,7 @@ Haszno Score: **72**/100
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **71**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **73**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **71**
-- [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **76**
+- [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **73**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
 
 ## BJAK (6)
@@ -104,9 +98,9 @@ Haszno Score: **78**/100
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **71**
+- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **66**
 
 ## Erste Group (40)
 
@@ -139,11 +133,11 @@ Haszno Score: **73**/100
 - [Teamleiter\:in Geschäftsstellen Unteres Lavanttal](https://haszno.com/hu/allasok/kulso/556294) – Austria · **71**
 - [Kreditsachbearbeiter\:in](https://haszno.com/hu/allasok/kulso/556293) – Austria · **71**
 - [Teamleiter\:in Retail Raum Klagenfurt](https://haszno.com/hu/allasok/kulso/556284) – Austria · **71**
-- [Payroll &amp; HR Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/548309) – Austria · **74**
-- [Facility Manager (w/m/d) Bautechnik](https://haszno.com/hu/allasok/kulso/548305) – Austria · **74**
-- [Traineeprogramm Future Banking (all genders)](https://haszno.com/hu/allasok/kulso/548304) – Austria · **74**
-- [Internship Group Retail Transformation (all genders)](https://haszno.com/hu/allasok/kulso/548303) – Austria · **73**
-- [Privatkundenbetreuer\:in Wohnbau](https://haszno.com/hu/allasok/kulso/548287) – Austria · **74**
+- [Payroll &amp; HR Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/548309) – Austria · **71**
+- [Facility Manager (w/m/d) Bautechnik](https://haszno.com/hu/allasok/kulso/548305) – Austria · **71**
+- [Traineeprogramm Future Banking (all genders)](https://haszno.com/hu/allasok/kulso/548304) – Austria · **71**
+- [Internship Group Retail Transformation (all genders)](https://haszno.com/hu/allasok/kulso/548303) – Austria · **70**
+- [Privatkundenbetreuer\:in Wohnbau](https://haszno.com/hu/allasok/kulso/548287) – Austria · **71**
 - [Kommerzkundenberater\:in Junior](https://haszno.com/hu/allasok/kulso/545888) – Austria · **76**
 - [Junior-Kundenbetreuer\:in (mit erster Bankerfahrung)](https://haszno.com/hu/allasok/kulso/544544) – Austria · **74**
 - [Department Head Leasing and Factoring Solutions (all humans)](https://haszno.com/hu/allasok/kulso/544542) – Austria · **76**
@@ -169,8 +163,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792643) – Rakúsko · **82** · 🆕
-- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792612) – Rakúsko · **82** · 🆕
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792643) – Rakúsko · **82**
+- [Tesári - šalovači / Murári - Rakúsko](https://haszno.com/hu/allasok/kulso/792612) – Rakúsko · **82**
 
 ## FixDistribution s. r. o. (1)
 
@@ -214,9 +208,9 @@ Haszno Score: **81**/100
 
 ## HCMS s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **76**
+- [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **72**
 
 ## hello again GmbH (1)
 
@@ -226,9 +220,9 @@ Haszno Score: **76**/100
 
 ## Helvetia Insurance Austria (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **64**
+- [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **62**
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
@@ -257,9 +251,9 @@ Haszno Score: **69**/100
 
 ## Lindström, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Fast Track Sales Representative - Rakúsko, Viedeň a okolie - Obchodná výzva pre ľudí, ktorí chcú viac!](https://haszno.com/hu/allasok/kulso/554662) – Rakúsko · **82**
+- [Fast Track Sales Representative - Rakúsko, Viedeň a okolie - Obchodná výzva pre ľudí, ktorí chcú viac!](https://haszno.com/hu/allasok/kulso/554662) – Rakúsko · **79**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -276,10 +270,10 @@ Haszno Score: **79**/100
 
 ## MARKMONT, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/587826) – Rakúsko · **79**
-- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **79**
+- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/587826) – Rakúsko · **75**
+- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **75**
 
 ## MB cleaning &amp; Services, s. r. o. (1)
 
@@ -287,16 +281,11 @@ Haszno Score: **69**/100
 
 - [Chyžná/ý v hoteli vo Viedni](https://haszno.com/hu/allasok/kulso/574574) – Viedeň, Rakúsko · **69**
 
-## MYFLEXBOX Austria GmbH (1)
+## Nachhilfeunterricht (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **73**
-
-## Nachhilfeunterricht (1)
-
-Haszno Score: **72**/100
-
+- [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Austria · **77** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Austria · **72**
 
 ## Navy Federal Credit Union (1)
@@ -410,8 +399,8 @@ Haszno Score: **83**/100
 - [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **81**
 - [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **79**
 - [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **79**
-- [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
-- [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
+- [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **79**
+- [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **81**
 - [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**
 
 ## SALESIANER MIETTEX s. r. o. (1)
@@ -430,7 +419,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **74**/100
 
-- [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – Austria · **78** · 🆕
+- [Verkäufer Trockensortiment (m/w/d) 20-30 Std./Wo](https://haszno.com/hu/allasok/kulso/785025) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2700 Wr. Neustadt,…](https://haszno.com/hu/allasok/kulso/764556) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) XX Std./Wo](https://haszno.com/hu/allasok/kulso/764555) – Austria · **78**
 - [Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/764554) – Austria · **78**
@@ -602,7 +591,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **73**/100
 
-- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – Austria · **73** · 🆕
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – Austria · **73**
 
 ## Trummer kadrovska agencija d.o.o. (1)
 
@@ -626,8 +615,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Austria · **76** · 🆕
-- [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Austria · **78** · 🆕
+- [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Austria · **76**
+- [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Austria · **78**
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Austria · **78**
 - [Jira und Confluence Cloud Expert\:in](https://haszno.com/hu/allasok/kulso/622058) – Austria · **73**
 - [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/622056) – Austria · **71**
@@ -641,8 +630,8 @@ Haszno Score: **73**/100
 - [Elektrobetriebs- und Steuerungstechniker\:in](https://haszno.com/hu/allasok/kulso/555646) – Austria · **71**
 - [SAP SuccessFactors Learning (LMS) Support Specialist 2nd…](https://haszno.com/hu/allasok/kulso/555645) – Austria · **71**
 - [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **71**
-- [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **69**
-- [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **74**
+- [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **66**
+- [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **71**
 - [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
 - [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **78**
 - [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **78**

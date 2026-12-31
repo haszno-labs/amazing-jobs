@@ -39,9 +39,9 @@ Haszno Score: **76**/100
 
 ## EKOLEKAREN s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **69**
+- [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **65**
 
 ## IMET, a.s. (1)
 
@@ -76,10 +76,10 @@ Haszno Score: **78**/100
 
 ## Predajno-servisná sieť a importér Škoda Auto (2)
 
-Haszno Score: **63**/100
+Haszno Score: **59**/100
 
-- [Autolakýrnik](https://haszno.com/hu/allasok/kulso/555476) – Skalica · **61**
-- [Servisný poradca / Prijímací technik pre poistné udalosti](https://haszno.com/hu/allasok/kulso/554075) – Skalica · **64**
+- [Autolakýrnik](https://haszno.com/hu/allasok/kulso/555476) – Skalica · **57**
+- [Servisný poradca / Prijímací technik pre poistné udalosti](https://haszno.com/hu/allasok/kulso/554075) – Skalica · **61**
 
 ## Prima banka Slovensko, a.s. (1)
 

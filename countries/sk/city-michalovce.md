@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-41 open jobs · 31 companies · Haszno Score 74/100
+41 open jobs · 31 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Convatec (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **71**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **69**
 
 ## ELEKTROCONNECT, s.r.o. (1)
 
@@ -55,9 +55,9 @@ Haszno Score: **76**/100
 
 ## KUBA-JODA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Dispečer / dispečerka medzinárodnej prepravy osôb](https://haszno.com/hu/allasok/kulso/553411) – Michalovce · **79**
+- [Dispečer / dispečerka medzinárodnej prepravy osôb](https://haszno.com/hu/allasok/kulso/553411) – Michalovce · **76**
 
 ## LEKOS - Internet a televízia (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **71**/100
 
 ## MALKI s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **81**
+- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **78**
 
 ## Manuvia, a. s. (3)
 
@@ -93,9 +93,9 @@ Haszno Score: **73**/100
 
 ## ORION TRANS EUROPE s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **77**
+- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **74**
 
 ## Pulse Europe s. r. o. (2)
 
@@ -130,9 +130,9 @@ Haszno Score: **69**/100
 
 ## StoneR s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **79**
+- [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **76**
 
 ## Súkromná bezpečnostná služba SHIELD, spol. s r.o. (1)
 
@@ -148,11 +148,11 @@ Haszno Score: **67**/100
 
 ## Unomedical s.r.o. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Engineer II - Research and Development](https://haszno.com/hu/allasok/kulso/608882) – Priemyselný park 3, Michalovce · **84**
 - [Technician I](https://haszno.com/hu/allasok/kulso/585791) – Priemyselný park 3, Michalovce · **81**
-- [Production Operator](https://haszno.com/hu/allasok/kulso/585790) – Priemyselný park 3, Michalovce · **81**
+- [Production Operator](https://haszno.com/hu/allasok/kulso/585790) – Priemyselný park 3, Michalovce · **77**
 - [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **81**
 - [Advanced Operations Project Engineer Ostomy Care](https://haszno.com/hu/allasok/kulso/576727) – Priemyselný park 3, Michalovce · **83**
 - [Technical Production Operator](https://haszno.com/hu/allasok/kulso/565160) – Priemyselný park 3, Michalovce · **81**
@@ -165,9 +165,9 @@ Haszno Score: **70**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **73**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 

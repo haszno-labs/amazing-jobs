@@ -4,7 +4,7 @@
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Bardi Auto Zrt. (1)
+## Bardi Auto (1)
 
 Haszno Score: **77**/100
 

@@ -152,9 +152,9 @@ Haszno Score: **61**/100
 
 ## Penta Hospitals SK, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Lekár (absolvent) Nemocnica Galanta](https://haszno.com/hu/allasok/kulso/588383) – Galanta · **71**
+- [Lekár (absolvent) Nemocnica Galanta](https://haszno.com/hu/allasok/kulso/588383) – Galanta · **67**
 
 ## pre Vás, s. r. o. (1)
 

@@ -57,9 +57,9 @@ Haszno Score: **71**/100
 
 ## D.A. PRESS, spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
+- [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **59**
 
 ## Danucem Slovensko a.s. (1)
 

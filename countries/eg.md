@@ -1,14 +1,14 @@
 # Egypt – Egyiptom
 
-24 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **70** · 🆕
+- [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
+- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **73** · 🆕
 - [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – HYPR Service – Egypt · **77** · 🆕
-- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – COGNNA – Egypt · **70** · 🆕
 
 ## Borders &amp; Gates (1)
 
@@ -27,7 +27,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **70** · 🆕
+- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **70**
 
 ## Dawam Business Solutions (1)
 
@@ -37,17 +37,17 @@ Haszno Score: **65**/100
 
 ## Deloitte (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80**
-- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
+- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **78**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
 
 ## DigiHyre (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **68**
+- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **66**
 
 ## Docusign (2)
 
@@ -80,17 +80,18 @@ Haszno Score: **70**/100
 
 - [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70**
 
-## Müller\`s Solutions (1)
+## Müller\`s Solutions (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Egypt · **70** · 🆕
+- [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Egypt · **73** · 🆕
+- [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Egypt · **73** · 🆕
 
 ## Qsource (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **68**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **66**
 
 ## RayaCX (1)
 
@@ -112,9 +113,9 @@ Haszno Score: **70**/100
 
 ## Robusta Technology Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **65**
+- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **63**
 
 ## TP (2)
 

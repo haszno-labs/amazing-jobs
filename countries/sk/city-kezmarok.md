@@ -1,12 +1,8 @@
 # Kežmarok · Slovakia – Szlovákia
 
-20 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+20 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – BILLA s.r.o. – Kežmarok · **84** · 🆕
 
 ## AGEL SK a.s. (8)
 
@@ -25,7 +21,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **84**/100
 
-- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – Kežmarok · **84** · 🆕
+- [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – Kežmarok · **84**
 
 ## BUILDING ROOFS s. r. o. (1)
 

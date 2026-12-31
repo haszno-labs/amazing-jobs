@@ -30,9 +30,9 @@ Haszno Score: **76**/100
 
 ## IPM Industries, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Technológ](https://haszno.com/hu/allasok/kulso/588011) – Detva · **77**
+- [Technológ](https://haszno.com/hu/allasok/kulso/588011) – Detva · **73**
 - [Zámočník, zvárač](https://haszno.com/hu/allasok/kulso/575031) – Detva · **77**
 
 ## JOB FARM s.r.o. (1)

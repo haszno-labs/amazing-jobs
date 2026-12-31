@@ -1,33 +1,34 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 51 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+60 open jobs · 48 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag – Budapest · **78** · 🆕
 - [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/794410) – Sci Halozat Zrt. – Budapest · **81** · 🆕
 - [Regulatory Affairs Responsible](https://haszno.com/hu/allasok/kulso/790513) – Opella – Budapest · **80** · 🆕
 
 ## Abacus Medicine Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **75**
+- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **73**
 - [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **71**
 
 ## ABBYY (2)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **78**
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **76**
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
 
 ## ACCA Careers (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Regulatory Capital Associate (SA-CCR)](https://haszno.com/hu/allasok/kulso/696526) – Budapest · **70**
+- [Regulatory Capital Associate (SA-CCR)](https://haszno.com/hu/allasok/kulso/696526) – Budapest · **68**
 
 ## Atlas HXM (1)
 
@@ -56,9 +57,9 @@ Haszno Score: **74**/100
 
 ## BlackRock (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **73**
+- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **71**
 
 ## Borsodi Sorgyar Kft. (1)
 
@@ -84,18 +85,6 @@ Haszno Score: **64**/100
 Haszno Score: **80**/100
 
 - [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **80**
-
-## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
-
-Haszno Score: **70**/100
-
-- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **70**
-
-## Byborg Enterprises (1)
-
-Haszno Score: **74**/100
-
-- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **74**
 
 ## Canonical (1)
 
@@ -124,9 +113,9 @@ Haszno Score: **78**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
 
 ## GE Vernova (2)
 
@@ -159,12 +148,6 @@ Haszno Score: **73**/100
 
 - [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **73**
 
-## Integritas Hatosag (1)
-
-Haszno Score: **69**/100
-
-- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **69**
-
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
 Haszno Score: **81**/100
@@ -190,23 +173,11 @@ Haszno Score: **78**/100
 - [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **78**
 - [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **78**
 
-## Magyar Posta Zrt. (1)
-
-Haszno Score: **75**/100
-
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **75**
-
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
 Haszno Score: **70**/100
 
 - [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **70**
-
-## Melon Hr Technology Kft. (1)
-
-Haszno Score: **74**/100
-
-- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **74**
 
 ## Merkbau Zrt. (1)
 
@@ -222,10 +193,10 @@ Haszno Score: **75**/100
 
 ## MOL Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Group Compliance gyakornok](https://haszno.com/hu/allasok/kulso/740331) – Budapest · **80**
-- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **79**
+- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **77**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -265,11 +236,23 @@ Haszno Score: **81**/100
 
 - [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/794410) – Budapest · **81** · 🆕
 
+## Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag (1)
+
+Haszno Score: **78**/100
+
+- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Budapest · **78** · 🆕
+
 ## SunTech (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **72**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **70**
+
+## Szikora Ugyvedi (1)
+
+Haszno Score: **70**/100
+
+- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/803218) – Iroda · **70**
 
 ## Tmf Magyarország Kft. (2)
 
@@ -298,9 +281,9 @@ Haszno Score: **75**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
 
 ## VOIS (2)
 
@@ -311,9 +294,9 @@ Haszno Score: **72**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **73**
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **71**
 
 ## Yadimen Consulting Limited (1)
 

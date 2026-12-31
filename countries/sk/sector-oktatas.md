@@ -1,12 +1,8 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-32 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+32 open jobs · 26 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Software Trainer](https://haszno.com/hu/allasok/kulso/791226) – SNP Slovakia, s. r. o. – Bratislava · **78** · 🆕
 
 ## All Right (1)
 
@@ -94,7 +90,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Senior Software Trainer](https://haszno.com/hu/allasok/kulso/791226) – Bratislava · **78** · 🆕
+- [Senior Software Trainer](https://haszno.com/hu/allasok/kulso/791226) – Bratislava · **78**
 
 ## SPEAK International School of Slovakia s. r. o. (1)
 
@@ -159,10 +155,10 @@ Haszno Score: **55**/100
 
 ## Západoslovenská energetika, a.s. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **83**
-- [Agile Coach (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/588114) – Košice · **83**
+- [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **79**
+- [Agile Coach (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/588114) – Košice · **79**
 
 ## Zbor väzenskej a justičnej stráže (1)
 

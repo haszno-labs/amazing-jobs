@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-27 open jobs · 24 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+26 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **63**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **61**
 
 ## Dr. Paws (1)
 
@@ -119,12 +119,6 @@ Haszno Score: **70**/100
 
 - [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70**
 
-## Respond.io (1)
-
-Haszno Score: **73**/100
-
-- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **73**
-
 ## SEAhub Asia (2)
 
 Haszno Score: **66**/100
@@ -146,9 +140,9 @@ Haszno Score: **68**/100
 
 ## U Mobile (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **70**
+- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **68**
 
 ## Write Edge (1)
 

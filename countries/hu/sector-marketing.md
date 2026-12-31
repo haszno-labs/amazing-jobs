@@ -1,13 +1,17 @@
 # Marketing · Hungary – Magyarország
 
-165 open jobs · 110 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+160 open jobs · 107 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Job Szemelyzeti Tanacsado Kft. – Hungary · **75** · 🆕
+- [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Tesco Global Zrt. – Budaörs · **85** · 🆕
 - [Expert Communication and Change - 12-month fixed-term contract](https://haszno.com/hu/allasok/kulso/791047) – Fressnapf Deutschland – Budapest · **80** · 🆕
 - [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Építő Simon Kft. – Kecskemét · **78** · 🆕
+- [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/803236) – Dotroll Kft. – Budapest · **78** · 🆕
 - [Tattoo Artist](https://haszno.com/hu/allasok/kulso/788143) – Tattooed Budapest – Budapest · **69** · 🆕
 
 ## 4flow (1)
@@ -34,24 +38,17 @@ Haszno Score: **69**/100
 
 - [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **69**
 
-## Arteus Invest Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Junior brand manager](https://haszno.com/hu/allasok/kulso/254447) – Budapest · **70**
-
 ## AsiaLocalize (1)
 
 Haszno Score: **78**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
-## Bardi Auto Zrt. (2)
+## Bardi Auto (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **80**
-- [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/349617) – Budapest · **75**
 
 ## Bardon Bardon Kft. (1)
 
@@ -82,15 +79,15 @@ Haszno Score: **87**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **73**
+- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **71**
 
 ## Canonical (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/703480) – Budapest · remote · **70**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/703480) – Budapest · remote · **68**
 
 ## CapsLock (2)
 
@@ -162,6 +159,12 @@ Haszno Score: **67**/100
 
 - [DOLGOZZ TE IS A MEDIA MARKTBAN AZ ORSZÁG MINDEN TERÜLETÉN!](https://haszno.com/hu/allasok/kulso/639222) – Budapest · **67**
 
+## Dotroll Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/803236) – Budapest · **78** · 🆕
+
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **68**/100
@@ -194,11 +197,11 @@ Haszno Score: **72**/100
 
 ## EUTALENTS (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **78**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **78**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **71**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
 
 ## Fivess Kft. (1)
@@ -241,6 +244,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **73**
+
+## Furge Diak Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Budapest · **85** · 🆕
 
 ## Grafton Recruitment (2)
 
@@ -323,6 +332,12 @@ Haszno Score: **81**/100
 - [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **79**
 - [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **79**
 
+## Job Szemelyzeti Tanacsado Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Hungary · **75** · 🆕
+
 ## K H Bank Zrt. (1)
 
 Haszno Score: **80**/100
@@ -373,12 +388,6 @@ Haszno Score: **73**/100
 
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
-## Lpp Hungary Kft. (1)
-
-Haszno Score: **81**/100
-
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **81**
-
 ## Luxoya Paris Kft. (1)
 
 Haszno Score: **70**/100
@@ -411,9 +420,9 @@ Haszno Score: **66**/100
 
 ## MarketFully (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Freelance SEO Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/305323) – Hungary · remote · **68**
+- [Freelance SEO Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/305323) – Hungary · remote · **71**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -428,13 +437,11 @@ Haszno Score: **77**/100
 - [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **76**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
-## Mind-Diák Iskolaszövetkezet (6)
+## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
-- [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **78**
-- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **77**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **79**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Budapest XII. · **75**
@@ -459,9 +466,9 @@ Haszno Score: **81**/100
 
 ## Mokeropt Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **73**
+- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **78**
 
 ## MOL Group (2)
 
@@ -481,21 +488,15 @@ Haszno Score: **80**/100
 
 ## n8n (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Product Marketing (Remote Europe)](https://haszno.com/hu/allasok/kulso/703481) – Hungary · remote · **73**
+- [Head of Product Marketing (Remote Europe)](https://haszno.com/hu/allasok/kulso/703481) – Hungary · remote · **71**
 
 ## Nagy Faloda Kft. (1)
 
 Haszno Score: **75**/100
 
 - [Értékesítési marketing és üzletfejlesztési vezető](https://haszno.com/hu/allasok/kulso/324326) – Budapest · **75**
-
-## Naos Hungary Kft. (1)
-
-Haszno Score: **61**/100
-
-- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **61**
 
 ## Nemzeti Kommunikációs Hivatal (1)
 
@@ -575,9 +576,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **83**
+- [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **81**
 - [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **83**
 
 ## Rich Mind Universe Kft. (1)
@@ -588,9 +589,9 @@ Haszno Score: **78**/100
 
 ## Richter Gedeon Nyrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **88**/100
 
-- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **80**
+- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **88**
 
 ## Roche (1)
 
@@ -609,12 +610,6 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
-
-## Rossmann Magyarország Kft. (1)
-
-Haszno Score: **78**/100
-
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
 
 ## Ruby Labs (1)
 
@@ -641,12 +636,6 @@ Haszno Score: **78**/100
 
 - [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **78**
 
-## Szerencsejáték Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **76**
-
 ## Tattooed Budapest (1)
 
 Haszno Score: **69**/100
@@ -659,11 +648,12 @@ Haszno Score: **75**/100
 
 - [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budaörs · **75**
 
-## Tesco Global Zrt. (1)
+## Tesco Global Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **84**/100
 
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **76**
+- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Budaörs · **85** · 🆕
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
 
 ## TransPerfect (1)
 
@@ -694,12 +684,6 @@ Haszno Score: **82**/100
 Haszno Score: **68**/100
 
 - [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **68**
-
-## Wing Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Marketing és értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/349623) – Budapest · **70**
 
 ## WP Media (1)
 

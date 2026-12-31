@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-28 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,14 +88,13 @@ Haszno Score: **77**/100
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77**
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
 
-## Mindrift (4)
+## Mindrift (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Greece · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **70**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **70**
 
 ## Netcompany (3)
 
@@ -119,6 +118,6 @@ Haszno Score: **72**/100
 
 ## Μητροπολιτικό Κολλέγιο (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **65**
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **63**

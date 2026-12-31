@@ -1,8 +1,12 @@
 # Lithuania – Litvánia
 
-4 open jobs · 4 companies · Haszno Score 64/100
+5 open jobs · 5 companies · Haszno Score 65/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Frontend Engineer (Next.js \| Agentic AI)](https://haszno.com/hu/allasok/kulso/802616) – ScaleTech – Lithuania · **70** · 🆕
 
 ## Companial Companial (1)
 
@@ -21,6 +25,12 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Vilnius, Vilniaus, Lithuania · **66**
+
+## ScaleTech (1)
+
+Haszno Score: **70**/100
+
+- [Senior Frontend Engineer (Next.js \| Agentic AI)](https://haszno.com/hu/allasok/kulso/802616) – Lithuania · **70** · 🆕
 
 ## Welo Global (1)
 

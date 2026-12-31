@@ -1,12 +1,8 @@
 # Salgótarján · Hungary – Magyarország
 
-25 open jobs · 12 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+25 open jobs · 12 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Szakorvos](https://haszno.com/hu/allasok/kulso/794449) – Nograd Varmegyei Szent Lazar Kórház – Salgótarján · **83** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Szakorvos](https://haszno.com/hu/allasok/kulso/794449) – Salgótarján · **83** · 🆕
+- [Szakorvos](https://haszno.com/hu/allasok/kulso/794449) – Salgótarján · **83**
 - [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **83**
 - [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **83**
 - [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **83**

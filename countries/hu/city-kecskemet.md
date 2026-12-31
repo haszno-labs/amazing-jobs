@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-63 open jobs · 37 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+59 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,25 +23,18 @@ Haszno Score: **75**/100
 
 ## Bács-Kiskun Megyei Kormányhivatal (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **90**
-- [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **90**
+- [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **88**
+- [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **88**
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **83**
 
-## Bardi Auto Zrt. (1)
-
-Haszno Score: **75**/100
-
-- [Értékesítő(Kecskemét)](https://haszno.com/hu/allasok/kulso/254372) – Kecskemét · **75**
-
-## Cabtec Kft. (4)
+## Cabtec Kft. (3)
 
 Haszno Score: **77**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **78**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Kecskemét · **78**
-- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **76**
 - [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **76**
 
 ## D B Z Vill Kereskedelmi és Szolgáltató Kft. (1)
@@ -50,11 +43,10 @@ Haszno Score: **73**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **73**
 
-## Duvenbeck Immo Kft. (2)
+## Duvenbeck Immo Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **69**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
@@ -128,9 +120,9 @@ Haszno Score: **70**/100
 
 ## Kecskeméti Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **77**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **75**
 
 ## Lipoti Pekseg Kft. (1)
 
@@ -196,12 +188,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Stratégiai beszerző és beszállítói kapcsolattartó](https://haszno.com/hu/allasok/kulso/769773) – Kecskemét · **78**
-
-## Raiffeisen Bank Zrt. (1)
-
-Haszno Score: **74**/100
-
-- [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **74**
 
 ## Royal Traktor Zrt. (4)
 

@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-722 open jobs · 106 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+723 open jobs · 106 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Mindrift – Poland · **77** · 🆕
+- [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/802505) – TransPerfect – Poland · **80** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Mindrift – Poland · **77** · 🆕
 - [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Lux Med – Polonia · **74** · 🆕
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Lux Med – Polonia · **78** · 🆕
@@ -14,23 +16,13 @@
 - [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – CodiLime – Poland · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Sweat Pants Agency – Poland · **73** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Lingaro – Poland · **77** · 🆕
-- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Creatio – Poland · **70** · 🆕
+- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Creatio – Poland · **73** · 🆕
 - [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – IQVIA – Poland · **77** · 🆕
 - [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – U.S. Bank – Poland · **83** · 🆕
 - [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – GitLab – Poland · remote · **81** · 🆕
 - [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 - [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Sprout Social – Poland · **70** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – XTB – Poland · **70** · 🆕
-- [Customer Experience Agent (APAC)](https://haszno.com/hu/allasok/kulso/788507) – OANDA – Poland · **70** · 🆕
-- [Majster specjalności instalacyjnej na powierzchni](https://haszno.com/hu/allasok/kulso/784941) – KGHM Polska Miedz – Polonia · **76** · 🆕
-- [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – KGHM Polska Miedz – Polonia · **78** · 🆕
-- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Ledgebrook – Poland · **75** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784943) – PKO Bank Polski – Polonia · **86** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784944) – PKO Bank Polski – Polonia · **86** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784947) – PKO Bank Polski – Polonia · **86** · 🆕
-- [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Orbus Software – Poland · **70** · 🆕
-- [Dyrektor / Dyrektorka Niepublicznej Poradni…](https://haszno.com/hu/allasok/kulso/784962) – Lux Med – Polonia · **74** · 🆕
-- [Customer Success Manager - EMEA](https://haszno.com/hu/allasok/kulso/790099) – AppSamurai – Poland · remote · **76** · 🆕
 
 ## 360dialog (3)
 
@@ -54,17 +46,17 @@ Haszno Score: **70**/100
 
 ## Affirm (9)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Staff Machine Learning Engineer (Credit International ML)](https://haszno.com/hu/allasok/kulso/790114) – Poland · remote · **80**
-- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **82**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **82**
-- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **82**
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **80**
-- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **82**
-- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **78**
-- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **80**
-- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **82**
+- [Staff Machine Learning Engineer (Credit International ML)](https://haszno.com/hu/allasok/kulso/790114) – Poland · remote · **78**
+- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **80**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **80**
+- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **80**
+- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **78**
+- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **80**
+- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **76**
+- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **78**
+- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **80**
 
 ## Akamai Technologies (21)
 
@@ -104,9 +96,9 @@ Haszno Score: **74**/100
 
 - [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Polonia · **76**
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Polonia · **80**
-- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **76**
-- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **78**
-- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **80**
+- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74**
+- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76**
+- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **78**
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74**
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **76**
 - [Manager, Business Process Management](https://haszno.com/hu/allasok/kulso/622060) – Polonia · **71**
@@ -148,10 +140,10 @@ Haszno Score: **74**/100
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/555058) – Polonia · **72**
 - [Revenue &amp; Pricing Manager](https://haszno.com/hu/allasok/kulso/552603) – Polonia · **75**
 - [Senior Program Manager (Selection Management)](https://haszno.com/hu/allasok/kulso/549662) – Polonia · **73**
-- [Senior Value Proposition Specialist (Ecosystem Network)](https://haszno.com/hu/allasok/kulso/548696) – Polonia · **76**
-- [Talent Acquisition Specialist (Technology)](https://haszno.com/hu/allasok/kulso/548695) – Polonia · **74**
-- [Payments Specialist](https://haszno.com/hu/allasok/kulso/548694) – Polonia · **74**
-- [Vertical Performance Partner (Senior Performance Marketing…](https://haszno.com/hu/allasok/kulso/548691) – Polonia · **74**
+- [Senior Value Proposition Specialist (Ecosystem Network)](https://haszno.com/hu/allasok/kulso/548696) – Polonia · **73**
+- [Talent Acquisition Specialist (Technology)](https://haszno.com/hu/allasok/kulso/548695) – Polonia · **71**
+- [Payments Specialist](https://haszno.com/hu/allasok/kulso/548694) – Polonia · **71**
+- [Vertical Performance Partner (Senior Performance Marketing…](https://haszno.com/hu/allasok/kulso/548691) – Polonia · **71**
 - [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/544739) – Polonia · **78**
 - [Manager, Data (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/544737) – Polonia · **80**
 - [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **76**
@@ -169,7 +161,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Customer Success Manager - EMEA](https://haszno.com/hu/allasok/kulso/790099) – Poland · remote · **76** · 🆕
+- [Customer Success Manager - EMEA](https://haszno.com/hu/allasok/kulso/790099) – Poland · remote · **76**
 
 ## Appunite (2)
 
@@ -284,9 +276,9 @@ Haszno Score: **76**/100
 
 ## Creatio (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Poland · **70** · 🆕
+- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Poland · **73** · 🆕
 
 ## Description Ciklum (1)
 
@@ -425,12 +417,6 @@ Haszno Score: **72**/100
 - [Operator Magazynowy/Operatorka Magazynowa](https://haszno.com/hu/allasok/kulso/617303) – Polonia · **73**
 - [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **71**
 
-## Intuition Machines (1)
-
-Haszno Score: **65**/100
-
-- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **65**
-
 ## IQVIA (1)
 
 Haszno Score: **77**/100
@@ -453,11 +439,11 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – Polonia · **78** · 🆕
-- [Majster specjalności instalacyjnej na powierzchni](https://haszno.com/hu/allasok/kulso/784941) – Polonia · **76** · 🆕
+- [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – Polonia · **78**
+- [Majster specjalności instalacyjnej na powierzchni](https://haszno.com/hu/allasok/kulso/784941) – Polonia · **76**
 - [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – Polonia · **74**
 - [Specjalista Konstruktor Elektryk](https://haszno.com/hu/allasok/kulso/617629) – Polonia · **71**
-- [Ślusarz - mechanik pod ziemią](https://haszno.com/hu/allasok/kulso/612935) – Polonia · **76**
+- [Ślusarz - mechanik pod ziemią](https://haszno.com/hu/allasok/kulso/612935) – Polonia · **73**
 - [Sztygar zmianowy górniczy pod ziemią](https://haszno.com/hu/allasok/kulso/608915) – Polonia · **76**
 - [Konserwator urządzeń i instalacji grzewczych](https://haszno.com/hu/allasok/kulso/556274) – Polonia · **73**
 - [Referent ds. handlowych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/548928) – Polonia · **73**
@@ -485,7 +471,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75** · 🆕
+- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75**
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **68**
 
 ## Lenovo (1)
@@ -637,7 +623,7 @@ Haszno Score: **72**/100
 - [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Polonia · **78** · 🆕
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Polonia · **78** · 🆕
 - [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Polonia · **74** · 🆕
-- [Dyrektor / Dyrektorka Niepublicznej Poradni…](https://haszno.com/hu/allasok/kulso/784962) – Polonia · **74** · 🆕
+- [Dyrektor / Dyrektorka Niepublicznej Poradni…](https://haszno.com/hu/allasok/kulso/784962) – Polonia · **74**
 - [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Polonia · **78**
 - [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Polonia · **76**
 - [Lekarz / Lekarka Endokrynolog](https://haszno.com/hu/allasok/kulso/783399) – Polonia · **76**
@@ -749,9 +735,9 @@ Haszno Score: **72**/100
 - [Analityk / Analityczka Kampanii Marketingowych](https://haszno.com/hu/allasok/kulso/556295) – Polonia · **71**
 - [Ekspert / Ekspertka ds. Automatyzacji Marketingu i…](https://haszno.com/hu/allasok/kulso/556283) – Polonia · **71**
 - [Ekspert / Ekspertka ds. narzędzi analitycznych](https://haszno.com/hu/allasok/kulso/556280) – Polonia · **71**
-- [Asystent Medyczny / Asystentka Medyczna](https://haszno.com/hu/allasok/kulso/548301) – Polonia · **76**
-- [Menedżer / Menedżerka Projektów Inwestycyjnych](https://haszno.com/hu/allasok/kulso/548300) – Polonia · **74**
-- [Dyrektor / Dyrektorka Medyczna](https://haszno.com/hu/allasok/kulso/548297) – Polonia · **74**
+- [Asystent Medyczny / Asystentka Medyczna](https://haszno.com/hu/allasok/kulso/548301) – Polonia · **73**
+- [Menedżer / Menedżerka Projektów Inwestycyjnych](https://haszno.com/hu/allasok/kulso/548300) – Polonia · **71**
+- [Dyrektor / Dyrektorka Medyczna](https://haszno.com/hu/allasok/kulso/548297) – Polonia · **71**
 - [Lekarz/Lekarka do Poradni Osteoporozy i Wykonywania…](https://haszno.com/hu/allasok/kulso/544529) – Polonia · **76**
 - [Lekarz / Lekarka Ginekolog](https://haszno.com/hu/allasok/kulso/544528) – Polonia · **72**
 - [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544527) – Polonia · **72**
@@ -772,10 +758,11 @@ Haszno Score: **80**/100
 
 - [Data Engineer, AI &amp; Analytics (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776551) – Poland · remote · **80**
 
-## Mindrift (4)
+## Mindrift (5)
 
 Haszno Score: **77**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Poland · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Poland · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77**
@@ -834,7 +821,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Customer Experience Agent (APAC)](https://haszno.com/hu/allasok/kulso/788507) – Poland · **70** · 🆕
+- [Customer Experience Agent (APAC)](https://haszno.com/hu/allasok/kulso/788507) – Poland · **70**
 
 ## Okendo (1)
 
@@ -856,7 +843,7 @@ Haszno Score: **75**/100
 
 ## Orange Polska S.A. (14)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Service Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/620127) – Polonia · **66**
 - [Konsultant / Konsultantka Orange - salon firmowy…](https://haszno.com/hu/allasok/kulso/614216) – Polonia · **71**
@@ -867,17 +854,17 @@ Haszno Score: **72**/100
 - [Konsultant / Konsultantka Orange - salon firmowy w Zabrzu…](https://haszno.com/hu/allasok/kulso/557211) – Polonia · **71**
 - [Director of IT Architecture and Quality Engineering](https://haszno.com/hu/allasok/kulso/555649) – Polonia · **73**
 - [Senior Product Manager/Managerka](https://haszno.com/hu/allasok/kulso/553955) – Polonia · **66**
-- [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **76**
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/548508) – Polonia · **74**
-- [Starszy Specjalista / Starsza Specjalistka ds. uzgodnień…](https://haszno.com/hu/allasok/kulso/548507) – Polonia · **74**
-- [Specjalista / Specjalistka ds. Cyberbezpieczeństwa](https://haszno.com/hu/allasok/kulso/548506) – Polonia · **74**
-- [Kierownik / Kierowniczka Salonu Firmowego Orange w…](https://haszno.com/hu/allasok/kulso/548505) – Polonia · **74**
+- [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **73**
+- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/548508) – Polonia · **71**
+- [Starszy Specjalista / Starsza Specjalistka ds. uzgodnień…](https://haszno.com/hu/allasok/kulso/548507) – Polonia · **71**
+- [Specjalista / Specjalistka ds. Cyberbezpieczeństwa](https://haszno.com/hu/allasok/kulso/548506) – Polonia · **71**
+- [Kierownik / Kierowniczka Salonu Firmowego Orange w…](https://haszno.com/hu/allasok/kulso/548505) – Polonia · **71**
 
 ## Orbus Software (1)
 
 Haszno Score: **70**/100
 
-- [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Poland · **70** · 🆕
+- [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Poland · **70**
 
 ## ORLEN S.A. (1)
 
@@ -913,9 +900,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784947) – Polonia · **86** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784944) – Polonia · **86** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784943) – Polonia · **86** · 🆕
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784947) – Polonia · **86**
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784944) – Polonia · **86**
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784943) – Polonia · **86**
 - [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – Polonia · **84**
 - [Stażystka/Stażysta - platformy bankowości elektronicznej](https://haszno.com/hu/allasok/kulso/772352) – Polonia · **88**
 - [Doradczyni/Doradca ds. klientów strategicznych](https://haszno.com/hu/allasok/kulso/772351) – Polonia · **84**
@@ -1161,6 +1148,12 @@ Haszno Score: **81**/100
 Haszno Score: **68**/100
 
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **68**
+
+## TransPerfect (1)
+
+Haszno Score: **80**/100
+
+- [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/802505) – Poland · **80** · 🆕
 
 ## Tus Media Poland (74)
 

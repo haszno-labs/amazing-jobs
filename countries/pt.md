@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+71 open jobs · 45 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Crossjoin Solutions – Almada, Setúbal, Portugal · **74** · 🆕
-- [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – EverAI – Portugal · remote · **85** · 🆕
-- [Business Travel Consultant (English Speaking) - Out of Hours](https://haszno.com/hu/allasok/kulso/790098) – TripActions – Portugal · remote · **82** · 🆕
 
 ## Accenture (1)
 
@@ -24,12 +23,12 @@ Haszno Score: **73**/100
 
 ## Adentis Portugal (4)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **76**
-- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **76**
-- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **76**
-- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **78**
+- [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **69**
+- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **74**
+- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **74**
+- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **71**
 
 ## Air Apps (1)
 
@@ -39,9 +38,9 @@ Haszno Score: **75**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **78**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76**
 
 ## Binance (1)
 
@@ -120,7 +119,7 @@ Haszno Score: **66**/100
 
 ## EDP S.A. (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
@@ -128,7 +127,7 @@ Haszno Score: **74**/100
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
-- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **76**
+- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **73**
 
 ## Ergomed (1)
 
@@ -140,7 +139,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **85**/100
 
-- [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – Portugal · remote · **85** · 🆕
+- [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – Portugal · remote · **85**
 
 ## FARFETCH (1)
 
@@ -178,9 +177,9 @@ Haszno Score: **68**/100
 
 ## ICON (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **72**
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **70**
 
 ## Imaginary Cloud (1)
 
@@ -280,6 +279,12 @@ Haszno Score: **81**/100
 
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **81**
 
+## Teya (1)
+
+Haszno Score: **80**/100
+
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Portugal · **80** · 🆕
+
 ## TLG Global (1)
 
 Haszno Score: **65**/100
@@ -290,12 +295,12 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Business Travel Consultant (English Speaking) - Out of Hours](https://haszno.com/hu/allasok/kulso/790098) – Portugal · remote · **82** · 🆕
+- [Business Travel Consultant (English Speaking) - Out of Hours](https://haszno.com/hu/allasok/kulso/790098) – Portugal · remote · **82**
 - [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – Portugal · remote · **82**
 - [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – Portugal · remote · **82**
 
 ## Unit4 (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **70**
+- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **73**

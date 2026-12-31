@@ -1,11 +1,13 @@
 # Japan – Japán
 
-55 open jobs · 33 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+55 open jobs · 32 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
+- [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
 - [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Agilent Technologies – Japan · **77** · 🆕
 - [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Worldwide Clinical Trials – Japan · **77** · 🆕
@@ -25,10 +27,11 @@ Haszno Score: **71**/100
 
 - [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **71**
 
-## Agilent Technologies (1)
+## Agilent Technologies (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
+- [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Japan · **67** · 🆕
 - [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Japan · **77** · 🆕
 
 ## Agora (1)
@@ -110,6 +113,12 @@ Haszno Score: **82**/100
 
 - [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82**
 
+## Deccan AI (1)
+
+Haszno Score: **77**/100
+
+- [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Japan · **77** · 🆕
+
 ## Filigran (1)
 
 Haszno Score: **73**/100
@@ -160,23 +169,11 @@ Haszno Score: **85**/100
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85**
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85**
 
-## NVIDIA (1)
-
-Haszno Score: **70**/100
-
-- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **70**
-
 ## One World Global Services (1)
 
 Haszno Score: **70**/100
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **70**
-
-## Precision Medicine Group (1)
-
-Haszno Score: **76**/100
-
-- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **76**
 
 ## Rakuten (1)
 

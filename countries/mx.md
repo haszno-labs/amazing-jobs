@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-170 open jobs · 105 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
 - [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **83** · 🆕
 - [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – ALTEN – Mexico · **77** · 🆕
@@ -23,17 +24,6 @@
 - [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Aprende Institute – Mexico · **77** · 🆕
 - [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/788468) – Dropbox – Mexico · **77** · 🆕
 - [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Assessment Systems Corporation – Mexico · **70** · 🆕
-- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Improvado – Mexico · **75** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/788538) – NielsenIQ – Mexico · **77** · 🆕
-- [FBS HR Operations Specialist](https://haszno.com/hu/allasok/kulso/788559) – Capgemini Technology Services – Mexico · **73** · 🆕
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/790318) – Cloudbeds – Mexico · remote · **78** · 🆕
-- [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Improvado – Mexico · **75** · 🆕
-- [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Run away the Escapes – Mexico · **75** · 🆕
-- [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Run away the Escapes – Mexico · **75** · 🆕
-- [Intermediario de viajes hechos a la medida](https://haszno.com/hu/allasok/kulso/784117) – Run away the Escapes – Mexico · **75** · 🆕
-- [Desarrolla viajes y experiencias](https://haszno.com/hu/allasok/kulso/784126) – Run away the Escapes – Mexico · **75** · 🆕
-- [Especialista en Experiencias Vacacionales](https://haszno.com/hu/allasok/kulso/784135) – Run away the Escapes – Mexico · **75** · 🆕
-- [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Aprende Institute – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -47,12 +37,11 @@ Haszno Score: **76**/100
 
 - [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **76**
 
-## AlertMedia (2)
+## AlertMedia (1)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **71**
-- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **73**
 
 ## ALTEN (4)
 
@@ -76,7 +65,7 @@ Haszno Score: **77**/100
 - [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Mexico · **77** · 🆕
 - [Docente Instalaciones eléctricas virtual Jornada AM](https://haszno.com/hu/allasok/kulso/788449) – Mexico · **77** · 🆕
 - [Docente virtual de Organización de Eventos - Jornada AM](https://haszno.com/hu/allasok/kulso/788435) – Mexico · **77** · 🆕
-- [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Mexico · **77** · 🆕
+- [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Mexico · **77**
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Mexico · **77**
 
 ## Arrow Electronics, Inc. (1)
@@ -90,13 +79,6 @@ Haszno Score: **83**/100
 Haszno Score: **70**/100
 
 - [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Mexico · **70** · 🆕
-
-## Axion (2)
-
-Haszno Score: **72**/100
-
-- [AI Solutions Director - Mexico](https://haszno.com/hu/allasok/kulso/525147) – Mexico · remote · **73**
-- [AI Deployment Strategist - Mexico](https://haszno.com/hu/allasok/kulso/525141) – Mexico · remote · **71**
 
 ## Baufest (1)
 
@@ -133,7 +115,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [FBS HR Operations Specialist](https://haszno.com/hu/allasok/kulso/788559) – Mexico · **73** · 🆕
+- [FBS HR Operations Specialist](https://haszno.com/hu/allasok/kulso/788559) – Mexico · **73**
 
 ## CEO Lawyer Personal Injury Law Firm (1)
 
@@ -151,7 +133,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/790318) – Mexico · remote · **78** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/790318) – Mexico · remote · **78**
 
 ## Cloudflare, Inc. (1)
 
@@ -177,10 +159,11 @@ Haszno Score: **77**/100
 
 - [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – Mexico · **77**
 
-## Concentrix (1)
+## Concentrix (2)
 
 Haszno Score: **77**/100
 
+- [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Mexico · **77** · 🆕
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Mexico · **77**
 
 ## Consultec-TI (2)
@@ -233,15 +216,14 @@ Haszno Score: **78**/100
 
 - [Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/790414) – Mexico · remote · **78**
 
-## Dropbox (5)
+## Dropbox (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/790375) – Mexico · remote · **80**
 - [Senior Full Stack Product Software Engineer](https://haszno.com/hu/allasok/kulso/788468) – Mexico · **77** · 🆕
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80**
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
-- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **73**
 
 ## DYOPATH (1)
 
@@ -255,21 +237,15 @@ Haszno Score: **65**/100
 
 - [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **65**
 
-## Elevenlabs (1)
-
-Haszno Score: **75**/100
-
-- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **75**
-
 ## Evernest (5)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **70**
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **70**
-- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **70**
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **70**
-- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **70**
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **68**
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **68**
+- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **68**
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **68**
+- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **68**
 
 ## Five9 (1)
 
@@ -334,9 +310,9 @@ Haszno Score: **68**/100
 
 ## ICON (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **72**
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **70**
 
 ## Illumina (1)
 
@@ -349,8 +325,8 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/793591) – Mexico · **75** · 🆕
-- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Mexico · **75** · 🆕
-- [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **75** · 🆕
+- [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Mexico · **75**
+- [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **75**
 
 ## Infios (1)
 
@@ -468,7 +444,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/788538) – Mexico · **77** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/788538) – Mexico · **77**
 
 ## NTT DATA (1)
 
@@ -476,24 +452,17 @@ Haszno Score: **77**/100
 
 - [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **77**
 
-## Orb Group (1)
-
-Haszno Score: **65**/100
-
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
-
 ## Pactiv Evergreen (1)
 
 Haszno Score: **70**/100
 
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **70**
 
-## Palmstreet (2)
+## Palmstreet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **75**
-- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **71**
 
 ## Paylocity (1)
 
@@ -541,11 +510,11 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Especialista en Experiencias Vacacionales](https://haszno.com/hu/allasok/kulso/784135) – Mexico · **75** · 🆕
-- [Desarrolla viajes y experiencias](https://haszno.com/hu/allasok/kulso/784126) – Mexico · **75** · 🆕
-- [Intermediario de viajes hechos a la medida](https://haszno.com/hu/allasok/kulso/784117) – Mexico · **75** · 🆕
-- [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Mexico · **75** · 🆕
-- [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Mexico · **75** · 🆕
+- [Especialista en Experiencias Vacacionales](https://haszno.com/hu/allasok/kulso/784135) – Mexico · **75**
+- [Desarrolla viajes y experiencias](https://haszno.com/hu/allasok/kulso/784126) – Mexico · **75**
+- [Intermediario de viajes hechos a la medida](https://haszno.com/hu/allasok/kulso/784117) – Mexico · **75**
+- [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Mexico · **75**
+- [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Mexico · **75**
 
 ## Samsara (10)
 
@@ -667,10 +636,10 @@ Haszno Score: **65**/100
 
 ## Virtual Construction Assistants (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **68**
-- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **68**
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **66**
 
 ## Volga Partners (1)
 
@@ -714,9 +683,9 @@ Haszno Score: **65**/100
 
 ## Zulay Kitchen (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **68**
+- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70**
 
 ## Zurich Insurance (1)
 

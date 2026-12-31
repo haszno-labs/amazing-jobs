@@ -6,19 +6,13 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. – Szigetszentmiklós · **83** · 🆕
-
-## Backaldrin Hungaria Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **73**
+- [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Kfc – Szigetszentmiklós · **77** · 🆕
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
 Haszno Score: **83**/100
 
-- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – Szigetszentmiklós · **83** · 🆕
+- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – Szigetszentmiklós · **83**
 
 ## Eco Tech Vision Kft. (1)
 
@@ -50,6 +44,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **73**
+
+## Kfc (1)
+
+Haszno Score: **77**/100
+
+- [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Szigetszentmiklós · **77** · 🆕
 
 ## Mateco-Hungary Kft. (1)
 

@@ -1,17 +1,16 @@
 # China – Kína
 
-97 open jobs · 55 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+98 open jobs · 55 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
 - [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – Axalta – China · **73** · 🆕
-- [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – Databricks – China · remote · **80** · 🆕
-- [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – Kirin – China · **70** · 🆕
 
 ## ABB (2)
 
@@ -49,17 +48,18 @@ Haszno Score: **71**/100
 
 - [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **71**
 
-## Agilent Technologies (1)
+## Agilent Technologies (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – China · **77** · 🆕
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **70**
 
 ## Airbnb (2)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **76**
+- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **69**
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **71**
 
 ## Amgen (3)
@@ -196,7 +196,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – China · remote · **80** · 🆕
+- [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – China · remote · **80**
 
 ## Deloitte (3)
 
@@ -252,7 +252,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – China · **70** · 🆕
+- [VC Intern 风险投资实习生](https://haszno.com/hu/allasok/kulso/784251) – China · **70**
 
 ## PeopleScope (Asia) (1)
 
@@ -300,9 +300,9 @@ Haszno Score: **83**/100
 
 ## TCL.Online Services Incorporated (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **67**
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **65**
 
 ## TransPerfect (1)
 
@@ -381,6 +381,6 @@ Haszno Score: **67**/100
 
 ## 阿尔特 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **64**
+- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **62**

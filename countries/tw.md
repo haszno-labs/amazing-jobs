@@ -1,18 +1,14 @@
 # Taiwan – Tajvan
 
-8 open jobs · 7 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
+8 open jobs · 7 companies · Haszno Score 67/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HFT Trader/Market Maker (New York/Taipei/ Remote)](https://haszno.com/hu/allasok/kulso/788549) – Anti Capital – Taiwan · **70** · 🆕
 
 ## Anti Capital (1)
 
 Haszno Score: **70**/100
 
-- [HFT Trader/Market Maker (New York/Taipei/ Remote)](https://haszno.com/hu/allasok/kulso/788549) – Taiwan · **70** · 🆕
+- [HFT Trader/Market Maker (New York/Taipei/ Remote)](https://haszno.com/hu/allasok/kulso/788549) – Taiwan · **70**
 
 ## Fiserv (1)
 

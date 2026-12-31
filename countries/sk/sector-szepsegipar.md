@@ -43,6 +43,6 @@ Haszno Score: **62**/100
 
 ## TARGET Executive Search (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **72**
+- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **69**
