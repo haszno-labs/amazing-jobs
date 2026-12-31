@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-315 open jobs · 232 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+314 open jobs · 232 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **77** · 🆕
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Street Kitchen Kft. – Hungary · **75** · 🆕
 - [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **81** · 🆕
@@ -207,6 +208,12 @@ Haszno Score: **93**/100
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **95**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599185) – Budapest · **92**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **92**
+
+## Bosch Hungary (1)
+
+Haszno Score: **77**/100
+
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **77** · 🆕
 
 ## BT Group (1)
 
@@ -450,12 +457,6 @@ Haszno Score: **81**/100
 
 - [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **81**
 
-## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
-
-Haszno Score: **68**/100
-
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **68**
-
 ## Fiege (1)
 
 Haszno Score: **67**/100
@@ -491,12 +492,6 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/307963) – Budapest · **73**
-
-## Foxpost Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Budapest · **71**
 
 ## Fusion Consulting (1)
 
@@ -1231,12 +1226,11 @@ Haszno Score: **79**/100
 - [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Rabahidveg · **78**
 - [Német nyelvű ügyintéző](https://haszno.com/hu/allasok/kulso/392437) – Rabahidveg · **80**
 
-## Street Kitchen Kft. (2)
+## Street Kitchen Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Hungary · **75** · 🆕
-- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Hungary · **73**
 
 ## Sugo Food Kft. (1)
 
@@ -1434,11 +1428,17 @@ Haszno Score: **71**/100
 
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **71**
 
+## WHC Ltd (1)
+
+Haszno Score: **88**/100
+
+- [Team Assistant](https://haszno.com/hu/allasok/kulso/814934) – Veresegyház · **88**
+
 ## WHC Senior (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Irodai adminisztrátor-kismama (WHC071529)](https://haszno.com/hu/allasok/kulso/813111) – Zalaegerszeg · **73**
+- [Irodai adminisztrátor-kismama (WHC071529)](https://haszno.com/hu/allasok/kulso/813111) – Zalaegerszeg · **75**
 
 ## wherewework Jobs (1)
 

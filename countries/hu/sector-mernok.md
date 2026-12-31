@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-250 open jobs · 176 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+250 open jobs · 176 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
@@ -15,7 +15,6 @@
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – T-Mobile – Debrecen · **67** · 🆕
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Cembra Money Bank AG – Hungary · **73** · 🆕
-- [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -60,7 +59,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Budapest · remote · **76** · 🆕
+- [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Budapest · remote · **76**
 
 ## Assist Trend Kft. (1)
 

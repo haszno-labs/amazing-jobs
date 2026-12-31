@@ -65,9 +65,9 @@ Haszno Score: **69**/100
 
 ## Learntastic (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **68**
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **66**
 
 ## Logística S.A. (1)
 

@@ -1,11 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-194 open jobs · 114 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+197 open jobs · 115 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – WHC Senior – Győr · **80** · 🆕
+- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – WHC Diák Iskolaszövetkezet – Mosonmagyaróvár · **90** · 🆕
 - [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – WHC PERSONAL KFT. – Székesfehérvár · **90** · 🆕
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
@@ -747,19 +749,27 @@ Haszno Score: **78**/100
 
 - [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
 
-## WHC Diák Iskolaszövetkezet (1)
+## WHC Diák Iskolaszövetkezet (2)
 
 Haszno Score: **90**/100
 
+- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90** · 🆕
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
 
-## WHC PERSONAL KFT. (3)
+## WHC PERSONAL KFT. (4)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
+- [Címkéző (WHC014230)](https://haszno.com/hu/allasok/kulso/815037) – Szeged · **83**
 - [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90** · 🆕
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 - [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **88**
+
+## WHC Senior (1)
+
+Haszno Score: **80**/100
+
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80** · 🆕
 
 ## wherewework Jobs (2)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-432 open jobs · 255 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+433 open jobs · 255 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/813702) – Ibo Szivattyu Kft. – Hungary · **70** · 🆕
 - [HORECA területi értékesítő (fűszerek, fűszerkeverékek)](https://haszno.com/hu/allasok/kulso/813704) – Midl Fuszeruzem Zrt. – Hungary · **70** · 🆕
@@ -19,6 +19,10 @@
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Mountex Kft. – Hungary · **70** · 🆕
 - [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **83** · 🆕
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – WHC Senior – Szombathely · **82** · 🆕
+- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Lidl – Baja · **84** · 🆕
+- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Lidl – Baja · **84** · 🆕
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Tenengroup Ltd. – Hungary · **73** · 🆕
 - [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78** · 🆕
 - [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Reckitt – Budapest · **76** · 🆕
@@ -78,10 +82,11 @@ Haszno Score: **78**/100
 
 - [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
 
-## ALDI (5)
+## ALDI (6)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Bolti eladó (Dabas)](https://haszno.com/hu/allasok/kulso/815003) – Dabas · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/775564) – Szolnok · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **77**
@@ -99,12 +104,6 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **73**
-
-## Argento Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **64**
 
 ## Árukereső (1)
 
@@ -898,10 +897,12 @@ Haszno Score: **70**/100
 
 - [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Budapest · **70**
 
-## Lidl (29)
+## Lidl (31)
 
 Haszno Score: **80**/100
 
+- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Baja · **84** · 🆕
+- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Baja · **84** · 🆕
 - [Bolti dolgozó - Gödöllő, Ottó Ferenc utca 2-4. (8,6,4, órás munkaidő)](https://haszno.com/hu/allasok/kulso/796278) – Gödöllő · **84**
 - [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Veresegyház · **84**
 - [Bolti dolgozó-Érd, Diósdi u. (5,6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/796273) – Érd · **84**
@@ -1064,9 +1065,9 @@ Haszno Score: **77**/100
 
 ## Mobilredfox Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [E-commerce Growth Manager](https://haszno.com/hu/allasok/kulso/499290) – Budapest · **81**
+- [E-commerce Growth Manager](https://haszno.com/hu/allasok/kulso/499290) – Budapest · **78**
 
 ## Modivo Hungary Kft. (1)
 
@@ -1177,12 +1178,6 @@ Haszno Score: **85**/100
 Haszno Score: **81**/100
 
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **81**
-
-## Parizsi Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Ruházati eladó](https://haszno.com/hu/allasok/kulso/589072) – Budapest · **68**
 
 ## Peek &amp; Cloppenburg\* B.V. &amp; Co. KG, Düsseldorf (1)
 
@@ -1557,14 +1552,13 @@ Haszno Score: **76**/100
 - [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **78**
 - [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **73**
 
-## Trenkwalder (4)
+## Trenkwalder (3)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
 - [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **70**
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **64**
 - [Promóter - Budapest](https://haszno.com/hu/allasok/kulso/619724) – Budapest · **70**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Iharosbereny · **65**
 
 ## Tumlare Corporation Hungary Kft. (1)
 
@@ -1602,19 +1596,18 @@ Haszno Score: **75**/100
 
 - [Telefonos értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/475714) – Budapest · **75**
 
-## Unix Auto Kft. (3)
+## Unix Auto Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **81**
 - [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Szentes · **86**
-- [Áruházvezető - Zirc](https://haszno.com/hu/allasok/kulso/143178) – Zirc · **69**
 
 ## Usovsko Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/499291) – Hungary · **65**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/499291) – Hungary · **62**
 
 ## Varda Drink Zrt. (1)
 
@@ -1686,6 +1679,18 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Cvdb · **78** · 🆕
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **86**/100
+
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86** · 🆕
+
+## WHC Senior (1)
+
+Haszno Score: **82**/100
+
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82** · 🆕
 
 ## wherewework Jobs (1)
 

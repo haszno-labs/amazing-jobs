@@ -907,9 +907,9 @@ Haszno Score: **74**/100
 
 ## CommIT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – Romania · **70**
+- [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – Romania · **68**
 
 ## COMUNA CRISTIAN (1)
 

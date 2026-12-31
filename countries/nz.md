@@ -21,9 +21,9 @@ Haszno Score: **71**/100
 
 ## Everlab (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **65**
+- [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **63**
 
 ## Halter (8)
 

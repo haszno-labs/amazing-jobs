@@ -1,13 +1,14 @@
 # Estonia – Észtország
 
-1,068 open jobs · 351 companies · Haszno Score 58/100 · 🆕 33 new in 24 h
+1,069 open jobs · 351 companies · Haszno Score 58/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Mindrift – Estonia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
+- [IT administraator](https://haszno.com/hu/allasok/kulso/813833) – Kaitseressursside Amet – Estonia · **58** · 🆕
 - [Mechanic](https://haszno.com/hu/allasok/kulso/812122) – Bolt – Estonia · **58** · 🆕
 - [Senior UX Researcher, Usability &amp; UX Metrics](https://haszno.com/hu/allasok/kulso/810918) – Bolt – Estonia · **58** · 🆕
 - [Senior UX Research Program Manager, Usability &amp; AI Automation](https://haszno.com/hu/allasok/kulso/810917) – Bolt – Estonia · **58** · 🆕
@@ -933,10 +934,11 @@ Haszno Score: **55**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **53**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **53**
 
-## Kaitseressursside Amet (70)
+## Kaitseressursside Amet (71)
 
 Haszno Score: **55**/100
 
+- [IT administraator](https://haszno.com/hu/allasok/kulso/813833) – Estonia · **58** · 🆕
 - [Süsteemiadministraator](https://haszno.com/hu/allasok/kulso/807319) – Estonia · **58** · 🆕
 - [Tehisaru arendaja](https://haszno.com/hu/allasok/kulso/807318) – Estonia · **58** · 🆕
 - [Projektiinsener](https://haszno.com/hu/allasok/kulso/807312) – Estonia · **58** · 🆕
@@ -1831,7 +1833,7 @@ Haszno Score: **71**/100
 - [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **69**
 - [Juhataja asetäitja - Pääsküla Rimi Mini](https://haszno.com/hu/allasok/kulso/591621) – Estonia · **72**
 - [Teenindaja (osaline koormus) - Tuglase Rimi Mini](https://haszno.com/hu/allasok/kulso/591619) – Estonia · **72**
-- [Kaubapaigutaja - Pärnu Turu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591617) – Estonia · **67**
+- [Kaubapaigutaja - Pärnu Turu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591617) – Estonia · **62**
 - [Vahetuse vanem - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591616) – Estonia · **72**
 - [Teenindaja (värske osakond) - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591615) – Estonia · **72**
 - [Kaubapaigutaja - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591614) – Estonia · **72**

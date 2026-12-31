@@ -1,18 +1,23 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,018 open jobs · 1,596 companies · Haszno Score 73/100 · 🆕 86 new in 24 h
+5,021 open jobs · 1,596 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
+- [Senior Project Manager - Life Sciences](https://haszno.com/hu/allasok/kulso/814710) – Welo Global – Argentina, Mexico · remote · **83** · 🆕
 - [Senior Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/810191) – MeisterLabs Software GmbH – remote · **84** · 🆕
 - [Staff Platform Engineer](https://haszno.com/hu/allasok/kulso/812588) – Hupo – remote · **78** · 🆕
 - [Senior Full Stack Engineer - AI Products](https://haszno.com/hu/allasok/kulso/813389) – Hupo – remote · **80** · 🆕
+- [Senior Developer, Enterprise Tenants and Policies](https://haszno.com/hu/allasok/kulso/814737) – 1Password – Canada, United States · remote · **78** · 🆕
+- [Security Engineer, Threat Intelligence](https://haszno.com/hu/allasok/kulso/814740) – 1Password – Canada, United States · remote · **76** · 🆕
+- [Senior Manager, GTM Strategy &amp; Planning (15-Month Contract)](https://haszno.com/hu/allasok/kulso/814744) – 1Password – Canada, United States · remote · **76** · 🆕
 - [Software-Architect / System-Designer (100% Remote)](https://haszno.com/hu/allasok/kulso/810193) – Powerprozesse – remote · **82** · 🆕
 - [Senior Enterprise Sales Executive (EUR)](https://haszno.com/hu/allasok/kulso/808355) – Oriient – remote · **78** · 🆕
+- [Construction Schedule Analyst](https://haszno.com/hu/allasok/kulso/814757) – Doxel – remote · **74** · 🆕
 - [Business Development Manager, Analytics &amp; Design](https://haszno.com/hu/allasok/kulso/808356) – Scandiweb – remote · **81** · 🆕
 - [Senior Design Engineer](https://haszno.com/hu/allasok/kulso/809595) – Enode – remote · **78** · 🆕
 - [Golang Software Engineer, Commercial Systems](https://haszno.com/hu/allasok/kulso/809596) – Canonical – remote · **79** · 🆕
@@ -43,17 +48,15 @@
 - [Software Engineer- Agentic AI &amp; Integrations](https://haszno.com/hu/allasok/kulso/804248) – WIN Home Inspection – remote · **80** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/803890) – KnowBe4, Inc. – remote · **88** · 🆕
 - [Senior Accountant - US GAAP](https://haszno.com/hu/allasok/kulso/804253) – WIN Home Inspection – remote · **82** · 🆕
-- [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/800735) – Powerprozesse – remote · **82** · 🆕
-- [Managing Director, Virtual Models](https://haszno.com/hu/allasok/kulso/800736) – QIMA – remote · **76** · 🆕
-- [Senior Key Account Manager](https://haszno.com/hu/allasok/kulso/800737) – Scandiweb – remote · **85** · 🆕
-- [Senior Threat Research Engineer, Security Factory\: Threat Research](https://haszno.com/hu/allasok/kulso/804024) – GitLab – Israel, Poland, United Kingdom · remote · **81** · 🆕
-- [Engineering Manager, Architecture Engineering\: Async](https://haszno.com/hu/allasok/kulso/804027) – GitLab – Poland, United Kingdom · remote · **83** · 🆕
-- … 46 more, marked 🆕 in the company list (all parts)
+- … 44 more, marked 🆕 in the company list (all parts)
 
-## 1Password (10)
+## 1Password (13)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Manager, GTM Strategy &amp; Planning (15-Month Contract)](https://haszno.com/hu/allasok/kulso/814744) – Canada, United States · remote · **76** · 🆕
+- [Security Engineer, Threat Intelligence](https://haszno.com/hu/allasok/kulso/814740) – Canada, United States · remote · **76** · 🆕
+- [Senior Developer, Enterprise Tenants and Policies](https://haszno.com/hu/allasok/kulso/814737) – Canada, United States · remote · **78** · 🆕
 - [Director, Channel Operations](https://haszno.com/hu/allasok/kulso/795536) – Canada, United States · remote · **76**
 - [Senior Manager, AI Transformation (HR &amp; Operations)](https://haszno.com/hu/allasok/kulso/795532) – Canada, United States · remote · **76**
 - [Security Engineer, GRC](https://haszno.com/hu/allasok/kulso/790351) – Canada, United States · remote · **78**
@@ -450,9 +453,9 @@ Haszno Score: **74**/100
 
 ## Alan (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Revenue Ops](https://haszno.com/hu/allasok/kulso/790103) – Belgium, France, Spain · remote · **76**
+- [Senior Revenue Ops](https://haszno.com/hu/allasok/kulso/790103) – Belgium, France, Spain · remote · **74**
 
 ## Albatross AI (2)
 
@@ -1335,7 +1338,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Customer Service Representative ( French &amp; English)](https://haszno.com/hu/allasok/kulso/799674) – Portugal, Türkiye · remote · **84** · 🆕
+- [Customer Service Representative ( French &amp; English)](https://haszno.com/hu/allasok/kulso/799674) – Portugal, Türkiye · remote · **84**
 - [Binance Accelerator Program- Monitorship](https://haszno.com/hu/allasok/kulso/790353) – Hong Kong SAR China, Mexico, Singapore · remote · **82**
 - [OTC Sales Trader](https://haszno.com/hu/allasok/kulso/770690) – Hong Kong SAR China, United Arab Emirates · remote · **82**
 - [Regulatory Governance Manager](https://haszno.com/hu/allasok/kulso/770440) – remote · **82**
@@ -1482,11 +1485,11 @@ Haszno Score: **60**/100
 
 ## Bloomreach (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Machine Learning Engineer / Data Scientist](https://haszno.com/hu/allasok/kulso/794222) – remote · **80**
 - [Senior/Staff Software Engineer, Data Pipeline](https://haszno.com/hu/allasok/kulso/789962) – remote · **80**
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/516709) – Czechia, Slovakia · remote · **75**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/516709) – Czechia, Slovakia · remote · **70**
 - [Senior Software Engineer, Data Pipeline](https://haszno.com/hu/allasok/kulso/516588) – remote · **73**
 
 ## Bluecrux (1)
@@ -1757,10 +1760,10 @@ Haszno Score: **75**/100
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/742705) – remote · **72**
 - [Cloud Field Engineer](https://haszno.com/hu/allasok/kulso/742703) – remote · **76**
 - [Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/742698) – remote · **77**
-- [Software Engineer - Python - Cloud - graduate level](https://haszno.com/hu/allasok/kulso/706476) – remote · **83**
-- [Software Engineer (Python/Linux/Packaging)](https://haszno.com/hu/allasok/kulso/706463) – remote · **85**
-- [Software Engineer - Ubuntu Server Certification](https://haszno.com/hu/allasok/kulso/706462) – remote · **83**
-- [System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem](https://haszno.com/hu/allasok/kulso/706461) – remote · **81**
+- [Software Engineer - Python - Cloud - graduate level](https://haszno.com/hu/allasok/kulso/706476) – remote · **78**
+- [Software Engineer (Python/Linux/Packaging)](https://haszno.com/hu/allasok/kulso/706463) – remote · **80**
+- [Software Engineer - Ubuntu Server Certification](https://haszno.com/hu/allasok/kulso/706462) – remote · **78**
+- [System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem](https://haszno.com/hu/allasok/kulso/706461) – remote · **76**
 - [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/706120) – remote · **81**
 - [Alliances Field Engineer](https://haszno.com/hu/allasok/kulso/706119) – remote · **81**
 - [Cloud Engineering Manager](https://haszno.com/hu/allasok/kulso/706118) – remote · **83**
@@ -2760,9 +2763,9 @@ Haszno Score: **72**/100
 
 ## CSGORoll (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Head of Content and Partnership](https://haszno.com/hu/allasok/kulso/663103) – remote · **76**
+- [Head of Content and Partnership](https://haszno.com/hu/allasok/kulso/663103) – remote · **74**
 
 ## D-ploy (2)
 
@@ -3113,15 +3116,14 @@ Haszno Score: **72**/100
 - [Principal Product Engineer](https://haszno.com/hu/allasok/kulso/313982) – remote · **71**
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/305335) – remote · **71**
 
-## DoiT International (5)
+## DoiT International (4)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Don't see what you're looking for? (Go to Market)](https://haszno.com/hu/allasok/kulso/643988) – remote · **70**
 - [Don't see what you're looking for? (Technology)](https://haszno.com/hu/allasok/kulso/643987) – remote · **70**
 - [NetSuite Systems Administrator](https://haszno.com/hu/allasok/kulso/222769) – remote · **69**
 - [NetSuite Engineer -end-to-end ownership](https://haszno.com/hu/allasok/kulso/194997) – remote · **69**
-- [Financial Systems Engineer](https://haszno.com/hu/allasok/kulso/189066) – remote · **69**
 
 ## Dolead (1)
 
@@ -3177,11 +3179,12 @@ Haszno Score: **75**/100
 - [Product Growth Ops](https://haszno.com/hu/allasok/kulso/140981) – remote · **72**
 - [Expert(e) Tracking &amp; Attribution - Freelance](https://haszno.com/hu/allasok/kulso/132610) – remote · **70**
 
-## Doxel (1)
+## Doxel (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/778885) – remote · **75**
+- [Construction Schedule Analyst](https://haszno.com/hu/allasok/kulso/814757) – remote · **74** · 🆕
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/778885) – remote · **78**
 
 ## Dr. Rosenfeld Executive Search AG (2)
 
@@ -3241,9 +3244,9 @@ Haszno Score: **75**/100
 
 ## DuckDuckGo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior Product Partnerships Manager (Remote within USA or Canada)](https://haszno.com/hu/allasok/kulso/630850) – Canada, United States · remote · **68**
+- [Senior Product Partnerships Manager (Remote within USA or Canada)](https://haszno.com/hu/allasok/kulso/630850) – Canada, United States · remote · **71**
 
 ## Duelbits (1)
 
@@ -3837,7 +3840,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **69**/100
 
-- [Senior Corporate Counsel – Monavate](https://haszno.com/hu/allasok/kulso/798520) – remote · **69** · 🆕
+- [Senior Corporate Counsel – Monavate](https://haszno.com/hu/allasok/kulso/798520) – remote · **69**
 
 ## ExodusPoint (1)
 
@@ -4381,7 +4384,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Global Design Manager, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/664540) – remote · **80**
+- [Global Design Manager, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/664540) – remote · **78**
 - [Global Curriculum Designer, Digital Learning Solutions (12-month Fixed-term/Remo](https://haszno.com/hu/allasok/kulso/656025) – remote · **78**
 - [Global Marketing Operations Specialist (1-year Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/525766) – remote · **78**
 - [Global HR Services Lead (12 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511948) – remote · **75**
@@ -4557,9 +4560,9 @@ Haszno Score: **79**/100
 
 ## Growmodo GmbH (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662974) – remote · **86**
+- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662974) – remote · **84**
 
 ## Growthub Agency (6)
 
@@ -6294,7 +6297,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Claims Experience Advocate, French Market (Netherlands or France remote)](https://haszno.com/hu/allasok/kulso/799677) – France, Netherlands · remote · **78** · 🆕
+- [Claims Experience Advocate, French Market (Netherlands or France remote)](https://haszno.com/hu/allasok/kulso/799677) – France, Netherlands · remote · **78**
 
 ## Lenz montáže, s. r. o. (1)
 
@@ -6442,7 +6445,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **74**/100
 
-- [Senior Technical Artist](https://haszno.com/hu/allasok/kulso/802886) – remote · **74** · 🆕
+- [Senior Technical Artist](https://haszno.com/hu/allasok/kulso/802886) – remote · **74**
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/782107) – remote · **74**
 
 ## Litmus (2)
@@ -6877,7 +6880,7 @@ Haszno Score: **75**/100
 
 ## Mercor (422)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Access to Justice Expert - Remote \| Up to $170/hr](https://haszno.com/hu/allasok/kulso/778879) – remote · **68**
 - [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/764560) – remote · **64**
@@ -6911,7 +6914,7 @@ Haszno Score: **65**/100
 - [Corporate Speechwriter - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/499692) – remote · **66**
 - [Electrical Engineer - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/499678) – remote · **66**
 - [Education Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494052) – remote · **71**
-- [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **74**
+- [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **71**
 - [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **81**
 - [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/484456) – remote · **63**
 - [Business Consultant - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/484455) – remote · **63**
@@ -7119,9 +7122,9 @@ Haszno Score: **65**/100
 - [Audio Engineer - Fully Remote \| Upto $12/hr](https://haszno.com/hu/allasok/kulso/237462) – remote · **59**
 - [Audio Engineer - Fully Remote \| Up to $11/task](https://haszno.com/hu/allasok/kulso/237453) – remote · **59**
 - [Accounting Expert - CPA Certified](https://haszno.com/hu/allasok/kulso/237446) – remote · **74**
-- [AI Assessment Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237255) – remote · **58**
-- [Bioinformatics Expert - Genomics Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237252) – remote · **58**
-- [Enterprise AI Interface Specialist](https://haszno.com/hu/allasok/kulso/237250) – remote · **76**
+- [AI Assessment Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237255) – remote · **54**
+- [Bioinformatics Expert - Genomics Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237252) – remote · **54**
+- [Enterprise AI Interface Specialist](https://haszno.com/hu/allasok/kulso/237250) – remote · **72**
 - [Insurance Underwriter - Risk Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237249) – remote · **53**
 - [Hardware Engineer - RF Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237248) – remote · **53**
 - [Accounting Specialist - Workflow Analyst](https://haszno.com/hu/allasok/kulso/237124) – remote · **72**
@@ -7138,18 +7141,18 @@ Haszno Score: **65**/100
 - [AI Interaction Specialist - Evaluator](https://haszno.com/hu/allasok/kulso/236676) – remote · **72**
 - [Information Retrieval Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/236675) – remote · **54**
 - [CAD Design Engineer - AI Evaluation](https://haszno.com/hu/allasok/kulso/236674) – remote · **74**
-- [Audit Expert - CaseWare Specialist](https://haszno.com/hu/allasok/kulso/236673) – remote · **78**
-- [Arabic Finance Expert - MCQA Specialist](https://haszno.com/hu/allasok/kulso/236672) – remote · **76**
-- [Hindi Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/236671) – remote · **78**
-- [AI Safety Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236669) – remote · **53**
-- [Executive Communication Specialist - Fortune 500 - AI Trainer](https://haszno.com/hu/allasok/kulso/236667) – remote · **58**
-- [Data Analysis Expert](https://haszno.com/hu/allasok/kulso/236665) – remote · **78**
+- [Audit Expert - CaseWare Specialist](https://haszno.com/hu/allasok/kulso/236673) – remote · **74**
+- [Arabic Finance Expert - MCQA Specialist](https://haszno.com/hu/allasok/kulso/236672) – remote · **72**
+- [Hindi Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/236671) – remote · **74**
+- [AI Safety Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236669) – remote · **49**
+- [Executive Communication Specialist - Fortune 500 - AI Trainer](https://haszno.com/hu/allasok/kulso/236667) – remote · **54**
+- [Data Analysis Expert](https://haszno.com/hu/allasok/kulso/236665) – remote · **74**
 - [German Strategy Consultant - Expert](https://haszno.com/hu/allasok/kulso/236179) – remote · **72**
 - [AI Safety Specialist - Red Teaming](https://haszno.com/hu/allasok/kulso/236178) – remote · **69**
 - [Inventor Professional Expert - Mechanical](https://haszno.com/hu/allasok/kulso/236175) – remote · **72**
 - [Audiobook QA Specialist - German](https://haszno.com/hu/allasok/kulso/236103) – remote · **74**
 - [Audiobook Reviewer - Fully Remote \| Upto $20/hr](https://haszno.com/hu/allasok/kulso/236037) – remote · **59**
-- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **61**
+- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **56**
 - [Finance Professional - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234604) – remote · **57**
 - [Analytical Evaluator - AI Feedback - AI Trainer](https://haszno.com/hu/allasok/kulso/234566) – remote · **54**
 - [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/234488) – remote · **67**
@@ -7368,9 +7371,9 @@ Haszno Score: **74**/100
 - [Engineering Manager, AI Platforms](https://haszno.com/hu/allasok/kulso/510759) – remote · **83**
 - [Munitions and Ordnance SME](https://haszno.com/hu/allasok/kulso/494025) – remote · **66**
 - [Sensors, Electronics, and Communications SME](https://haszno.com/hu/allasok/kulso/494024) – remote · **66**
-- [Rocket, Directed Energy and Advanced Defense SME](https://haszno.com/hu/allasok/kulso/494021) – remote · **69**
-- [Aircraft and Naval Platform SME](https://haszno.com/hu/allasok/kulso/494020) – remote · **69**
-- [Firearms and Ammunition Specialist](https://haszno.com/hu/allasok/kulso/494019) – remote · **69**
+- [Rocket, Directed Energy and Advanced Defense SME](https://haszno.com/hu/allasok/kulso/494021) – remote · **66**
+- [Aircraft and Naval Platform SME](https://haszno.com/hu/allasok/kulso/494020) – remote · **66**
+- [Firearms and Ammunition Specialist](https://haszno.com/hu/allasok/kulso/494019) – remote · **66**
 - [Sr. GPU Programmer](https://haszno.com/hu/allasok/kulso/462137) – remote · **74**
 - [Astronomy/Astrophysics Expert](https://haszno.com/hu/allasok/kulso/462136) – remote · **78**
 - [Automotive Design Lead, Machined Parts and GD&amp;T](https://haszno.com/hu/allasok/kulso/454870) – remote · **76**
@@ -7656,10 +7659,10 @@ Haszno Score: **75**/100
 
 ## Model N (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/679221) – remote · **78**
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/660645) – remote · **76**
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/679221) – remote · **80**
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/660645) – remote · **78**
 
 ## Modena Allergy &amp; Asthma (1)
 
@@ -7696,13 +7699,3 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Affiliate Program Manager](https://haszno.com/hu/allasok/kulso/601010) – remote · **71**
-
-## MoneyHash (5)
-
-Haszno Score: **75**/100
-
-- [Integrations Support Engineer \[Remote \| EMEA\]](https://haszno.com/hu/allasok/kulso/779460) – remote · **80**
-- [Backend Software Engineer \[Senior\] \[Remote - EMEA\]](https://haszno.com/hu/allasok/kulso/292304) – remote · **73**
-- [Customer Success Lead \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276463) – remote · **73**
-- [Technical Support Engineer \| \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276461) – remote · **73**
-- [Solution Engineer \| \[Remote \| MENA\]](https://haszno.com/hu/allasok/kulso/276456) – remote · **75**

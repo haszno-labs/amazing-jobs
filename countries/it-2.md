@@ -1,17 +1,10 @@
 # Italy – Olaszország
 
-4,472 open jobs · 1,142 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,471 open jobs · 1,141 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Como - Lomazzo (2)
-
-Haszno Score: **62**/100
-
-- [ADDETTO/A CERNITA DI MAGAZZINO](https://haszno.com/hu/allasok/kulso/621376) – Novara (NO) · **62**
-- [ADDETTO/A ALLA SELEZIONE STAGE](https://haszno.com/hu/allasok/kulso/565900) – Lomazzo (CO) · **62**
 
 ## Orienta Filiale di Cuneo Permanent (1)
 

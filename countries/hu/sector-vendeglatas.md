@@ -1,15 +1,19 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-190 open jobs · 96 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+193 open jobs · 97 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/813790) – Elevenpark Kft. – Budapest · **83** · 🆕
 - [Recepciós / Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/813650) – Ban Ugyvedi Iroda – Budapest · **78** · 🆕
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
+- [Felszolgáló, ételkiadó nyugdíjas munka (WHC071336)](https://haszno.com/hu/allasok/kulso/814967) – WHC Senior – Lenti · **80** · 🆕
+- [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – WHC Diák Iskolaszövetkezet – Lenti · **88** · 🆕
+- [Felszolgáló, ételkiadó kismama munka (WHC071335)](https://haszno.com/hu/allasok/kulso/814962) – WHC Senior – Lenti · **80** · 🆕
+- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – WHC Senior – Győr · **82** · 🆕
 - [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Mákvirág Étterem – Budapest V. kerület · **71** · 🆕
 
 ## Abacus Medicine Group (1)
@@ -179,12 +183,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Hungary · **78**
-
-## Fit Vital Force Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Recepciós - értékesítő (fitnessterem)](https://haszno.com/hu/allasok/kulso/185789) – Budapest · **64**
 
 ## Fmmd Kft. (5)
 
@@ -501,15 +499,14 @@ Haszno Score: **73**/100
 
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **73**
 
-## Padthaiwokbar Kft. (7)
+## Padthaiwokbar Kft. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Asisstant Restaurant Manager](https://haszno.com/hu/allasok/kulso/750258) – Hungary · **77**
 - [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **78**
 - [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **78**
 - [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **78**
-- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **73**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **83**
 - [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **80**
 
@@ -675,6 +672,21 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Deputy Restaurant Leader - Industrial Catering](https://haszno.com/hu/allasok/kulso/794397) – Racalmas · **78**
+
+## WHC Diák Iskolaszövetkezet (2)
+
+Haszno Score: **87**/100
+
+- [Felszolgáló diákmunka (WHC024162)](https://haszno.com/hu/allasok/kulso/815033) – Sopron · **85**
+- [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – Lenti · **88** · 🆕
+
+## WHC Senior (3)
+
+Haszno Score: **81**/100
+
+- [Felszolgáló, ételkiadó nyugdíjas munka (WHC071336)](https://haszno.com/hu/allasok/kulso/814967) – Lenti · **80** · 🆕
+- [Felszolgáló, ételkiadó kismama munka (WHC071335)](https://haszno.com/hu/allasok/kulso/814962) – Lenti · **80** · 🆕
+- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – Győr · **82** · 🆕
 
 ## Yves Chantre Hungary Kft. (1)
 

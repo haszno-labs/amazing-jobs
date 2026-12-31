@@ -79,9 +79,9 @@ Haszno Score: **76**/100
 
 ## Arsys (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **65**
+- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **63**
 
 ## AXA (1)
 
@@ -448,9 +448,9 @@ Haszno Score: **70**/100
 
 ## Nombre (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **65**
+- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **63**
 
 ## OGA.ai (1)
 

@@ -1,8 +1,12 @@
 # Veresegyház · Hungary – Magyarország
 
-18 open jobs · 8 companies · Haszno Score 79/100
+20 open jobs · 10 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – WHC PERSONAL KFT. – Veresegyház · **90** · 🆕
 
 ## GE Vernova (1)
 
@@ -61,3 +65,15 @@ Haszno Score: **73**/100
 
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **71**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **75**
+
+## WHC Ltd (1)
+
+Haszno Score: **88**/100
+
+- [Team Assistant](https://haszno.com/hu/allasok/kulso/814934) – Veresegyház · **88**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **90**/100
+
+- [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90** · 🆕

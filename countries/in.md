@@ -1,11 +1,14 @@
 # India
 
-349 open jobs · 237 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
+352 open jobs · 238 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – ZUUZ – Hyderabad, Telangana, India · **73** · 🆕
+- [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
+- [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – BrowserStack – India · **73** · 🆕
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
 - [OCI DevOps Engineer](https://haszno.com/hu/allasok/kulso/812985) – Antares Tech – India · **70** · 🆕
@@ -352,10 +355,10 @@ Haszno Score: **72**/100
 
 ## CrucialLogics (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **68**
-- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **68**
+- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **66**
 
 ## Customertimes (1)
 
@@ -474,9 +477,9 @@ Haszno Score: **73**/100
 
 ## Eurofins (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **75**
+- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **73**
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **73**
 
 ## EvalLabs (1)
@@ -514,11 +517,11 @@ Haszno Score: **73**/100
 
 ## First Advantage (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Oracle EBS Integrations Consultant](https://haszno.com/hu/allasok/kulso/798380) – India · **73** · 🆕
 - [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – India · **68**
-- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **68**
+- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **66**
 
 ## firstsourc (1)
 
@@ -549,9 +552,9 @@ Haszno Score: **74**/100
 
 ## Fortrea (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **75**
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **73**
 
 ## Foundrings LLP (2)
 
@@ -698,11 +701,11 @@ Haszno Score: **65**/100
 
 ## Infosys (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/777992) – Bengaluru East, Karnataka, India · **72**
-- [Forward Deployment Engineer (FDE) / Automation Engineer](https://haszno.com/hu/allasok/kulso/683009) – Hyderabad, Telangana, India · **69**
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **65**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/777992) – Bengaluru East, Karnataka, India · **74**
+- [Forward Deployment Engineer (FDE) / Automation Engineer](https://haszno.com/hu/allasok/kulso/683009) – Hyderabad, Telangana, India · **71**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **67**
 
 ## InfraCloud (3)
 
@@ -814,9 +817,9 @@ Haszno Score: **68**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **70**
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **68**
 
 ## Mactores (2)
 
@@ -1220,9 +1223,9 @@ Haszno Score: **68**/100
 
 ## SCIKIQ (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **68**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **63**
 
 ## Seisiunanalytics (1)
 
@@ -1430,10 +1433,12 @@ Haszno Score: **68**/100
 
 - [Founding Full-Stack AI Engineer](https://haszno.com/hu/allasok/kulso/736475) – India · remote · **68**
 
-## UPS (1)
+## UPS (3)
 
 Haszno Score: **80**/100
 
+- [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – Chennai, Tamil Nadu, India · **80** · 🆕
+- [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/790520) – Chennai, Tamil Nadu, India · **80**
 
 ## UST (2)
@@ -1569,3 +1574,9 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Senior Corporate Lawyer\_Contractor](https://haszno.com/hu/allasok/kulso/798371) – India · **75** · 🆕
+
+## ZUUZ (1)
+
+Haszno Score: **73**/100
+
+- [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – Hyderabad, Telangana, India · **73** · 🆕

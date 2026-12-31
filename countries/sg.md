@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-90 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+91 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,6 +10,12 @@
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Remote People – Singapore · **75** · 🆕
 - [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Arize AI – Singapore · remote · **75** · 🆕
 - [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
+
+## A\*STAR - Agency for Science, Technology and Research (1)
+
+Haszno Score: **65**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/814941) – Singapore · **65**
 
 ## ABeam Consulting (1)
 
@@ -201,10 +207,10 @@ Haszno Score: **73**/100
 
 ## Nebius (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **85**
-- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **85**
+- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **80**
 
 ## Nethermind (1)
 
@@ -246,9 +252,9 @@ Haszno Score: **65**/100
 
 ## Quadmark (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **68**
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **66**
 
 ## Quantum Machines (1)
 

@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-570 open jobs · 142 companies · Haszno Score 79/100 · 🆕 23 new in 24 h
+577 open jobs · 142 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
 - [Pénzfeldolgozó - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813801) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -26,6 +26,13 @@
 - [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
+- [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – WHC Diák Iskolaszövetkezet – Eger · **90** · 🆕
+- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – WHC Diák Iskolaszövetkezet – Mosonmagyaróvár · **90** · 🆕
+- [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – WHC Diák Iskolaszövetkezet – Lenti · **88** · 🆕
+- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – WHC Diák Iskolaszövetkezet – Szombathely · **90** · 🆕
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
+- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Lidl – Baja · **84** · 🆕
+- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Lidl – Baja · **84** · 🆕
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
@@ -369,9 +376,9 @@ Haszno Score: **83**/100
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
 - [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **83**
 
-## Furge Diak Iskolaszövetkezet (8)
+## Furge Diak Iskolaszövetkezet (7)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Budapest · **85**
 - [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/803230) – Budapest · **85**
@@ -380,7 +387,6 @@ Haszno Score: **79**/100
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **78**
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Debrecen · **78**
-- [Beszerzési gyakornok (olasz nyelvtudással)](https://haszno.com/hu/allasok/kulso/589161) – Budapest · **73**
 
 ## Gondozási Központ Szentendre (1)
 
@@ -587,10 +593,12 @@ Haszno Score: **77**/100
 
 - [Pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/754802) – Budapest · **77**
 
-## Lidl (34)
+## Lidl (36)
 
 Haszno Score: **80**/100
 
+- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Baja · **84** · 🆕
+- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Baja · **84** · 🆕
 - [Bolti dolgozó - Gödöllő, Ottó Ferenc utca 2-4. (8,6,4, órás munkaidő)](https://haszno.com/hu/allasok/kulso/796278) – Gödöllő · **84**
 - [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Veresegyház · **84**
 - [Bolti dolgozó-Érd, Diósdi u. (5,6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/796273) – Érd · **84**
@@ -1290,10 +1298,16 @@ Haszno Score: **72**/100
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 
-## WHC Diák Iskolaszövetkezet (9)
+## WHC Diák Iskolaszövetkezet (15)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
+- [Felszolgáló diákmunka (WHC024162)](https://haszno.com/hu/allasok/kulso/815033) – Sopron · **85**
+- [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90** · 🆕
+- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90** · 🆕
+- [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – Lenti · **88** · 🆕
+- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90** · 🆕
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88** · 🆕
 - [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
 - [Pénztáros, árufeltöltő (WHC023971)](https://haszno.com/hu/allasok/kulso/811586) – Sopron · **85**
@@ -1306,6 +1320,6 @@ Haszno Score: **82**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **86**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **88**

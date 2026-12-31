@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ee.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T17:11:29.629Z</updated>
+  <updated>2026-12-31T19:11:26.862Z</updated>
   <entry>
     <title>Record POV Videos with Your Phone – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/808342</id>
@@ -21,6 +21,14 @@
     <published>2026-12-31T02:06:47.000Z</published>
     <updated>2026-12-31T02:06:47.000Z</updated>
     <summary>Estonia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>IT administraator – Kaitseressursside Amet</title>
+    <id>https://haszno.com/hu/allasok/kulso/813833</id>
+    <link href="https://haszno.com/hu/allasok/kulso/813833"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Haszno Score 58/100</summary>
   </entry>
   <entry>
     <title>Mechanic – Bolt</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T00:00:00.000Z</published>
     <updated>2026-12-30T00:00:00.000Z</updated>
     <summary>Jüri · remote · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Electrical Engineer OBE – ABB AS</title>
-    <id>https://haszno.com/hu/allasok/kulso/791193</id>
-    <link href="https://haszno.com/hu/allasok/kulso/791193"/>
-    <published>2026-12-30T00:00:00.000Z</published>
-    <updated>2026-12-30T00:00:00.000Z</updated>
-    <summary>Jüri alevik · remote · Haszno Score 74/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,472 open jobs · 1,142 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,471 open jobs · 1,141 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1938,12 +1938,6 @@ Haszno Score: **70**/100
 
 - [Operatore/trice CNC – settore legno](https://haszno.com/hu/allasok/kulso/547236) – San Giovanni al Natisone (UD) · **70**
 
-## Codice 1% (1)
-
-Haszno Score: **59**/100
-
-- [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **59**
-
 ## CPL &amp; Taylor by Synergos Srl (2)
 
 Haszno Score: **80**/100
@@ -2130,9 +2124,9 @@ Haszno Score: **75**/100
 
 ## Dedalus (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **70**
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **68**
 
 ## Deloitte (1)
 
@@ -4502,9 +4496,9 @@ Haszno Score: **69**/100
 
 ## It's Prodigy (1)
 
-Haszno Score: **55**/100
+Haszno Score: **53**/100
 
-- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **55**
+- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **53**
 
 ## Iziwork SpA (48)
 
@@ -6838,3 +6832,10 @@ Haszno Score: **60**/100
 Haszno Score: **59**/100
 
 - [MECCATRONICO/A](https://haszno.com/hu/allasok/kulso/557403) – Giave (SS) · **59**
+
+## Orienta Filiale di Como - Lomazzo (2)
+
+Haszno Score: **62**/100
+
+- [ADDETTO/A CERNITA DI MAGAZZINO](https://haszno.com/hu/allasok/kulso/621376) – Novara (NO) · **62**
+- [ADDETTO/A ALLA SELEZIONE STAGE](https://haszno.com/hu/allasok/kulso/565900) – Lomazzo (CO) · **62**

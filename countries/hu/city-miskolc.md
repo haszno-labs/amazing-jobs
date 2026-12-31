@@ -1,15 +1,16 @@
 # Miskolc · Hungary – Magyarország
 
-82 open jobs · 30 companies · Haszno Score 81/100 · 🆕 5 new in 24 h
+83 open jobs · 31 companies · Haszno Score 81/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Optesz Opus Zrt. – Miskolc · **85** · 🆕
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 
 ## Avalon Park Kft. (1)
@@ -208,9 +209,9 @@ Haszno Score: **80**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/811497) – Miskolc · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/811497) – Miskolc · **88**
 
 ## Sanofi (3)
 
@@ -231,6 +232,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **78**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **86**/100
+
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86** · 🆕
 
 ## wherewework Jobs (7)
 

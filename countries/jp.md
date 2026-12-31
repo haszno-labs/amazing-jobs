@@ -1,11 +1,12 @@
 # Japan – Japán
 
-46 open jobs · 32 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Welo Global – Japan · remote · **81** · 🆕
 - [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
@@ -175,9 +176,9 @@ Haszno Score: **70**/100
 
 ## Twilio (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **80**
+- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **75**
 
 ## UpGuard (1)
 
@@ -191,10 +192,11 @@ Haszno Score: **73**/100
 
 - [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **73**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **73**
 

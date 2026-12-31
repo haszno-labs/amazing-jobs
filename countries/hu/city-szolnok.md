@@ -1,8 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 22 companies · Haszno Score 78/100
+30 open jobs · 23 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pénztáros/Árufeltöltő Nyugdíjas munka (WHC071505)](https://haszno.com/hu/allasok/kulso/814958) – WHC Senior – Szolnok · **82** · 🆕
 
 ## ALDI (2)
 
@@ -130,6 +134,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [műszaki dolgozó - oktatástechnikai feladatok ellátására](https://haszno.com/hu/allasok/kulso/671719) – Szolnok · **73**
+
+## WHC Senior (1)
+
+Haszno Score: **82**/100
+
+- [Pénztáros/Árufeltöltő Nyugdíjas munka (WHC071505)](https://haszno.com/hu/allasok/kulso/814958) – Szolnok · **82** · 🆕
 
 ## World Express Freight Kft. (1)
 

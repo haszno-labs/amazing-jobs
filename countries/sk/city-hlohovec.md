@@ -163,9 +163,9 @@ Haszno Score: **69**/100
 
 ## SMARTSHOP 4ka (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **60**
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **55**
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 

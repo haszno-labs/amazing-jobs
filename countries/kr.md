@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-35 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+36 open jobs · 20 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – Welo Global – South Korea · remote · **61** · 🆕
 - [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
 - [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – GitLab – South Korea · remote · **81** · 🆕
@@ -138,10 +139,11 @@ Haszno Score: **72**/100
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Seoul, South Korea · **72**
 - [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **72**
 
-## Welo Global (3)
+## Welo Global (4)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81** · 🆕
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61** · 🆕
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **76**
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **73**

@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-711 open jobs · 215 companies · Haszno Score 61/100
+709 open jobs · 215 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -734,15 +734,14 @@ Haszno Score: **64**/100
 - [Eksperts](https://haszno.com/hu/allasok/kulso/792571) – Jēkabpils · **66**
 - [Pamatdarbības struktūrvienības vadītājs /direktors (kultūras jomā)](https://haszno.com/hu/allasok/kulso/589236) – Elkšņi · **64**
 
-## Reģ. Nr. 90000024332 (5)
+## Reģ. Nr. 90000024332 (4)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/614935) – Olaine · **64**
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/589872) – Olaine · **57**
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/589548) – Olaine · **61**
 - [Ceļu būvinženieris](https://haszno.com/hu/allasok/kulso/589345) – Olaine · **61**
-- [Apkopējs](https://haszno.com/hu/allasok/kulso/589289) – Olaine · **56**
 
 ## Reģ. Nr. 90000024455 (4)
 
@@ -1462,12 +1461,11 @@ Haszno Score: **56**/100
 
 - [Juridiskais PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589332) – Rīga · **56**
 
-## Reģ. Nr. 90002065000 (2)
+## Reģ. Nr. 90002065000 (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
 - [Fotogrammetrists](https://haszno.com/hu/allasok/kulso/781792) – Rīga · **64**
-- [Arhīvists](https://haszno.com/hu/allasok/kulso/589226) – Rīga · **57**
 
 ## Reģ. Nr. 90002124925 (1)
 

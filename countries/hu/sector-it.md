@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 226 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+376 open jobs · 226 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -601,12 +601,11 @@ Haszno Score: **73**/100
 
 - [Cloud DevOps &amp; Backend Engineer](https://haszno.com/hu/allasok/kulso/324370) – Alsónémedi · **73**
 
-## Grafton (2)
+## Grafton (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
 - [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Recruitment · **77**
-- [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Recruitment · **65**
 
 ## Greehill Europe Kft. (1)
 

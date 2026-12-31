@@ -139,6 +139,6 @@ Haszno Score: **77**/100
 
 ## webook.com (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **65**
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **63**

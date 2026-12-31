@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-75 open jobs · 47 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+74 open jobs · 46 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,12 +75,6 @@ Haszno Score: **72**/100
 
 - [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **72**
 
-## Connexall (1)
-
-Haszno Score: **65**/100
-
-- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **65**
-
 ## Critical Software (2)
 
 Haszno Score: **71**/100
@@ -151,9 +145,9 @@ Haszno Score: **66**/100
 
 ## Flosum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **72**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **70**
 
 ## Fusion Consulting (4)
 
@@ -179,9 +173,9 @@ Haszno Score: **71**/100
 
 ## Guesty (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **68**
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **66**
 
 ## ICON (1)
 

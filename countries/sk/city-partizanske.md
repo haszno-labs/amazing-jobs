@@ -55,10 +55,10 @@ Haszno Score: **70**/100
 
 ## Unilabs Slovensko, s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Partizánske · **78**
-- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **62**
+- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **57**
 
 ## VIPO a. s. (5)
 

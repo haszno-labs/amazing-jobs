@@ -1,11 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-76 open jobs · 54 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+77 open jobs · 55 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Raiffeisenlandesbank Niederösterreich-Wien AG – Und · **77** · 🆕
 - [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/803241) – Budapesti Gepeszeti Szc Magyar Hajozasi Technikum – Budapest · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
@@ -258,6 +259,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **75**
+
+## Raiffeisenlandesbank Niederösterreich-Wien AG (1)
+
+Haszno Score: **77**/100
+
+- [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Und · **77** · 🆕
 
 ## Reformatus Szeretetszolgalat (1)
 

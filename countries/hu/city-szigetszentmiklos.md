@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-20 open jobs · 16 companies · Haszno Score 77/100
+19 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,12 +34,6 @@ Haszno Score: **78**/100
 
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **78**
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
-
-## Huniroyal Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **68**
 
 ## Kfc (1)
 

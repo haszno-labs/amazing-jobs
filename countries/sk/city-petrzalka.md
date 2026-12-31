@@ -1,8 +1,12 @@
 # Petržalka · Slovakia – Szlovákia
 
-132 open jobs · 87 companies · Haszno Score 72/100
+133 open jobs · 88 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Projektový manažér - Elektrické inštalácie](https://haszno.com/hu/allasok/kulso/813831) – SPELIS FMS s.r.o. – Vyšehradská 4, Petržalka · **79** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -450,6 +454,12 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/590249) – Údernícka 7, Petržalka · **75**
+
+## SPELIS FMS s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Projektový manažér - Elektrické inštalácie](https://haszno.com/hu/allasok/kulso/813831) – Vyšehradská 4, Petržalka · **79** · 🆕
 
 ## SPIRIT s.r.o. (1)
 

@@ -28,9 +28,9 @@ Haszno Score: **84**/100
 
 ## BlackStone eIT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **70**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **68**
 
 ## Brain Co. (1)
 

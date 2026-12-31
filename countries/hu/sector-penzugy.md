@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-361 open jobs · 218 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+360 open jobs · 218 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Improper Payment Prevention Super User (French speaking)](https://haszno.com/hu/allasok/kulso/812679) – GE HealthCare – Budapest · **85** · 🆕
 - [Pénzfeldolgozó - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813801) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -16,7 +16,6 @@
 - [Pénzügyi tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/813664) – Mbh Bank Nyrt. – Hajdúböszörmény · **88** · 🆕
 - [Pénzügyi termékértékesítő](https://haszno.com/hu/allasok/kulso/813665) – Finance Sales Hungary Kft. – Hungary · **75** · 🆕
 - [Payroll &amp; HR Reporting Specialist](https://haszno.com/hu/allasok/kulso/813734) – Aldi Magyarország Élelmiszer Bt. – Biatorbágy · **78** · 🆕
-- [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – TAKKT Group – Budapest · **80** · 🆕
 
 ## ABBYY (15)
 
@@ -707,16 +706,15 @@ Haszno Score: **78**/100
 
 - [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/803276) – Mosonmagyaróvár · **78**
 
-## K H Bank Zrt. (6)
+## K H Bank Zrt. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – Eger · **85** · 🆕
 - [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **80**
 - [szenior banki tanácsadó (jelzáloghitel) - Budapest Belvárosi Hitelcentrum](https://haszno.com/hu/allasok/kulso/678547) – Budapest · **85**
 - [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – Budapest · **78**
 - [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **78**
-- [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **73**
 
 ## Kolmar Group AG (1)
 
@@ -1270,7 +1268,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **80** · 🆕
+- [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **80**
 
 ## teraleads (1)
 
@@ -1438,9 +1436,9 @@ Haszno Score: **73**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **86**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **88**
 
 ## wherewework Jobs (2)
 

@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 38 companies · Haszno Score 78/100
+46 open jobs · 38 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -184,9 +184,9 @@ Haszno Score: **83**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/808877) – Szeged · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/808877) – Szeged · **88**
 
 ## Securitas (1)
 
@@ -219,10 +219,12 @@ Haszno Score: **81**/100
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81**
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81**
 
-## WHC PERSONAL KFT. (2)
+## WHC PERSONAL KFT. (4)
 
 Haszno Score: **83**/100
 
+- [Takarítónőt keresünk Szegeden! (WHC014229)](https://haszno.com/hu/allasok/kulso/815038) – Szeged · **83**
+- [Címkéző (WHC014230)](https://haszno.com/hu/allasok/kulso/815037) – Szeged · **83**
 - [Villanyszerelő! (WHC014250)](https://haszno.com/hu/allasok/kulso/812113) – Szeged · **83**
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 

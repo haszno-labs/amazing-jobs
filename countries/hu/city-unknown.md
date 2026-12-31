@@ -221,9 +221,9 @@ Haszno Score: **70**/100
 
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Hungary · **70** · 🆕
 
-## Beck And Partners Kft. (11)
+## Beck And Partners Kft. (10)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/813739) – Hungary · **77** · 🆕
 - [Senior biztosítási és kárügyi szakértő](https://haszno.com/hu/allasok/kulso/760944) – Hungary · **77**
@@ -235,7 +235,6 @@ Haszno Score: **71**/100
 - [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **70**
 - [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **70**
 - [Védjegyelbíráló](https://haszno.com/hu/allasok/kulso/589090) – Hungary · **70**
-- [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Hungary · **65**
 
 ## Belotti General Kft. (1)
 
@@ -849,7 +848,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/813668) – Hungary · **77** · 🆕
+- [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/813668) – Hungary · **77**
 - [Hálózattámogatási specialista (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/507688) – Hungary · **75**
 - [Lakossági vagyon kárszakértő (Alkalmazott)-Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/261353) – Hungary · **72**
 
@@ -1143,14 +1142,13 @@ Haszno Score: **81**/100
 
 - [Accounting Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/82890) – Hungary · remote · **81**
 
-## KPMG (4)
+## KPMG (3)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
 - [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **64**
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **62**
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **62**
-- [Senior Manager / Director - Procurement Transformation](https://haszno.com/hu/allasok/kulso/589107) – Hungary · **57**
 
 ## Kpmg Hungaria Kft. (1)
 
@@ -1265,12 +1263,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **73**
-
-## Lime Kiraly Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Gépkocsivezető, kiszállító](https://haszno.com/hu/allasok/kulso/589071) – Hungary · **60**
 
 ## Lsm Empatia Kft. (1)
 
@@ -1991,13 +1983,12 @@ Haszno Score: **76**/100
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/243319) – Hungary · remote · **76**
 - [Senior Payroll Specialist (Hungarian Payroll)](https://haszno.com/hu/allasok/kulso/2111) – Hungary · remote · **76**
 
-## Street Kitchen Kft. (3)
+## Street Kitchen Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Hungary · **75** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Hungary · **75** · 🆕
-- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Hungary · **73**
 
 ## Stylers Group (1)
 
@@ -2206,9 +2197,9 @@ Haszno Score: **79**/100
 
 ## Usovsko Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/499291) – Hungary · **65**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/499291) – Hungary · **62**
 
 ## Utopia Design (1)
 
@@ -2294,12 +2285,6 @@ Haszno Score: **70**/100
 
 - [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
 
-## Voxov Logistics Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Spedíciós vezető](https://haszno.com/hu/allasok/kulso/589169) – Hungary · **60**
-
 ## Wallis Motor Pest Kft. (1)
 
 Haszno Score: **65**/100
@@ -2321,9 +2306,9 @@ Haszno Score: **70**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **71**
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **73**
 
 ## Wilhelm AG (1)
 

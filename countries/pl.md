@@ -1128,9 +1128,9 @@ Haszno Score: **81**/100
 
 ## tesa (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **68**
+- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **66**
 
 ## TransPerfect (1)
 

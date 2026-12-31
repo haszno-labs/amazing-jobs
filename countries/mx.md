@@ -266,16 +266,16 @@ Haszno Score: **65**/100
 
 ## GSB Solutions (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – Mexico · **73** · 🆕
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **68**
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **66**
 
 ## Guesty (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **68**
+- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **66**
 
 ## HomeLight (1)
 
@@ -524,7 +524,7 @@ Haszno Score: **74**/100
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Mexico · remote · **80**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **77**
 - [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **75**
-- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76**
+- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **71**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **71**
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **75**
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **73**
@@ -583,9 +583,9 @@ Haszno Score: **73**/100
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **70**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **68**
 
 ## Tala (2)
 
@@ -642,9 +642,9 @@ Haszno Score: **75**/100
 
 ## Veralto (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **65**
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **63**
 
 ## Virtual Construction Assistants (2)
 

@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-103 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+102 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -119,14 +119,13 @@ Haszno Score: **77**/100
 
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Australia · **77**
 
-## Datacom (4)
+## Datacom (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/794287) – Golden Grove, South Australia, Australia · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **68**
 
 ## Deccan AI (2)
 
@@ -237,10 +236,10 @@ Haszno Score: **71**/100
 
 ## Jamf (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **80**
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **80**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **75**
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
 ## Kinsta (1)
@@ -401,7 +400,7 @@ Haszno Score: **73**/100
 
 ## Zscaler (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **85**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **80**
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **80**

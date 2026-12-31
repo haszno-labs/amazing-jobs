@@ -338,11 +338,11 @@ Haszno Score: **73**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **70**
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **70**
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **70**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **68**
 
 ## TaskUs (1)
 
@@ -352,9 +352,9 @@ Haszno Score: **65**/100
 
 ## TeamTalent (1)
 
-Haszno Score: **55**/100
+Haszno Score: **53**/100
 
-- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **55**
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **53**
 
 ## teleperformance.com (2)
 
@@ -383,10 +383,10 @@ Haszno Score: **63**/100
 
 ## The Ward Law Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **68**
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **68**
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **66**
 
 ## TripleTen (1)
 

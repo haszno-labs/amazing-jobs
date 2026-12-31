@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,090 open jobs · 398 companies · Haszno Score 59/100 · 🆕 21 new in 24 h
+1,089 open jobs · 398 companies · Haszno Score 59/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3065,12 +3065,11 @@ Haszno Score: **59**/100
 
 - [Готвач за обедно меню – понеделник до петък](https://haszno.com/hu/allasok/kulso/774199) – София · **59**
 
-## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (2)
+## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
 - [Касиер-счетоводител и административно обслужване](https://haszno.com/hu/allasok/kulso/791176) – София · **64**
-- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **57**
 
 ## ЦСМП Бургас (5)
 

@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-85 open jobs · 56 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,12 +84,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Székesfehérvár · **70**
-
-## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
-
-Haszno Score: **68**/100
-
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **68**
 
 ## Futar Hr Kft. (1)
 

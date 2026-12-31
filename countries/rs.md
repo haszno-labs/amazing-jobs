@@ -2171,9 +2171,9 @@ Haszno Score: **59**/100
 
 ## Flosum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **72**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **70**
 
 ## Fondacija SOS Dečija sela Srbija (2)
 
@@ -6050,9 +6050,9 @@ Haszno Score: **59**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **83**
+- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **81**
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **81**
 
 ## Syntegra Pro d.o.o. (1)

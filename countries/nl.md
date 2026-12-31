@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-183 open jobs · 70 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+184 open jobs · 70 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – PSI CRO – Netherlands · **80** · 🆕
 - [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Wellspring – Netherlands · **73** · 🆕
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Mindrift – Netherlands · **77** · 🆕
@@ -45,10 +46,10 @@ Haszno Score: **65**/100
 
 ## Alfa1 Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **68**
-- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **68**
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **66**
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **66**
 
 ## Algolia (1)
 
@@ -179,9 +180,9 @@ Haszno Score: **73**/100
 
 ## Flosum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **72**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **70**
 
 ## Futurewhiz (1)
 
@@ -200,10 +201,11 @@ Haszno Score: **76**/100
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 
-## Grafana Labs (4)
+## Grafana Labs (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80** · 🆕
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **70**
@@ -292,9 +294,9 @@ Haszno Score: **68**/100
 
 ## Keolis Nederland B.V. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **65**
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **63**
 
 ## Kong Inc. (1)
 

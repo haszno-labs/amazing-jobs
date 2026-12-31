@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-109 open jobs · 75 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+108 open jobs · 74 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -247,12 +247,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
-
-## K H Bank Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **73**
 
 ## Keri Pharma Hungary Kft. (1)
 

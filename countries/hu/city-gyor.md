@@ -1,11 +1,15 @@
 # Győr · Hungary – Magyarország
 
-65 open jobs · 49 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+69 open jobs · 50 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – WHC Senior – Győr · **80** · 🆕
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
+- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – WHC Senior – Győr · **82** · 🆕
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – WHC Senior – Győr · **80** · 🆕
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 
 ## Arrabona Burger Kft. (1)
@@ -311,9 +315,18 @@ Haszno Score: **81**/100
 
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **81**
 
-## WHC Diák Iskolaszövetkezet (2)
+## WHC Diák Iskolaszövetkezet (3)
 
 Haszno Score: **87**/100
 
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88** · 🆕
 - [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
+
+## WHC Senior (3)
+
+Haszno Score: **81**/100
+
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80** · 🆕
+- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – Győr · **82** · 🆕
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80** · 🆕

@@ -1,12 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,111 open jobs · 558 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+1,112 open jobs · 559 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
+- [Projektový manažér - Elektrické inštalácie](https://haszno.com/hu/allasok/kulso/813831) – SPELIS FMS s.r.o. – Vyšehradská 4, Petržalka · **79** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/812152) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **88** · 🆕
 - [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/812145) – BILLA s.r.o. – Bratislava · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Bratislava - centrum mesta](https://haszno.com/hu/allasok/kulso/812144) – BILLA s.r.o. – Bratislava · **84** · 🆕
@@ -3176,10 +3177,10 @@ Haszno Score: **73**/100
 
 ## SMARTSHOP 4ka (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Špecialista/ka predaja pre predajňu Nitra (OC Galéria - Shopland)](https://haszno.com/hu/allasok/kulso/592621) – Nitra · **62**
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **60**
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **55**
 - [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **65**
 
 ## Smollan s. r. o. (1)
@@ -3227,6 +3228,12 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Robotnícka 4352, Považská Bystrica · **76**
+
+## SPELIS FMS s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Projektový manažér - Elektrické inštalácie](https://haszno.com/hu/allasok/kulso/813831) – Vyšehradská 4, Petržalka · **79** · 🆕
 
 ## Spin Master (1)
 

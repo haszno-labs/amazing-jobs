@@ -5421,10 +5421,11 @@ Haszno Score: **68**/100
 
 - [Lekár / pediater v detskej ambulancii \| Flexibilný pracovný čas \| Kiddocare Bratislava](https://haszno.com/hu/allasok/kulso/584466) – Saratovská 223/24, Bratislava · **68**
 
-## K.B. Innovation Group, s. r. o. (2)
+## K.B. Innovation Group, s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Procurement Specialist \| Globálny sourcing lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/813830) – Bratislava · **74** · 🆕
 - [Operátor/operátorka potravinárskej výroby - lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/582515) – Pri Šajbách, Bratislava · **69**
 - [Skladník/čka-VZV](https://haszno.com/hu/allasok/kulso/567032) – Pri Šajbách, Bratislava · **69**
 

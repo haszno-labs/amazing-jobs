@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-570 open jobs · 357 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+570 open jobs · 357 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Management Team Assistant](https://haszno.com/hu/allasok/kulso/814938) – VELUX – Fertöd · **80** · 🆕
+- [Loss Prevention Shift Leader](https://haszno.com/hu/allasok/kulso/814935) – W Hotels – Budapest · remote · **80** · 🆕
 - [AI Business Analyst](https://haszno.com/hu/allasok/kulso/813736) – Zenrock Labs Kft. – Budapest · **78** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – HSP Group – Hungary - Remote · **98** · 🆕
 - [Recruitment consultant](https://haszno.com/hu/allasok/kulso/813725) – Manpower Kft. – Budapest · **78** · 🆕
@@ -20,10 +22,6 @@
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 - [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Randstad Hungary – Budapest · **82** · 🆕
 - [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Randstad Hungary – Alsónémedi · **80** · 🆕
-- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Magyar Posta Zrt. – Dunakeszi · **80** · 🆕
-- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795735) – Magyar Posta Zrt. – Gárdony · **80** · 🆕
-- [Vice President, Capital &amp; Stress Testing Lead](https://haszno.com/hu/allasok/kulso/795734) – Morgan Stanley – Budapest · **78** · 🆕
-- [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/813668) – Groupama Biztosito Zrt. – Hungary · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -109,9 +107,9 @@ Haszno Score: **76**/100
 
 ## Amgen (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540869) – Budapest · **73**
+- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540869) – Budapest · **68**
 
 ## Amphenol Sincere Industrial Product Kft. (1)
 
@@ -457,12 +455,6 @@ Haszno Score: **74**/100
 Haszno Score: **86**/100
 
 - [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **86**
-
-## Dalmand Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Iránytű program gyakornok](https://haszno.com/hu/allasok/kulso/589113) – Dombovar · **68**
 
 ## DATAPAO (2)
 
@@ -814,7 +806,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/813668) – Hungary · **77** · 🆕
+- [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/813668) – Hungary · **77**
 - [Hálózattámogatási specialista (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/507688) – Hungary · **75**
 
 ## GRUNDFOS (1)
@@ -1099,9 +1091,9 @@ Haszno Score: **79**/100
 
 ## Keskeny és Tarsai Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Csomagolástervező csoportvezető](https://haszno.com/hu/allasok/kulso/499302) – Budapest · **76**
+- [Csomagolástervező csoportvezető](https://haszno.com/hu/allasok/kulso/499302) – Budapest · **73**
 
 ## KESZTHELY VÁROS ÖNKORMÁNYZATA (1)
 
@@ -1253,8 +1245,8 @@ Haszno Score: **76**/100
 Haszno Score: **80**/100
 
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/812671) – Egerszalók · **80**
-- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Dunakeszi · **80** · 🆕
-- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795735) – Gárdony · **80** · 🆕
+- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Dunakeszi · **80**
+- [Post Office Manager](https://haszno.com/hu/allasok/kulso/795735) – Gárdony · **80**
 - [Postavezető II.](https://haszno.com/hu/allasok/kulso/650875) – Mende · **78**
 - [Postavezető III.](https://haszno.com/hu/allasok/kulso/619787) – Gardony · **83**
 
@@ -1447,7 +1439,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Vice President, Capital &amp; Stress Testing Lead](https://haszno.com/hu/allasok/kulso/795734) – Budapest · **78** · 🆕
+- [Vice President, Capital &amp; Stress Testing Lead](https://haszno.com/hu/allasok/kulso/795734) – Budapest · **78**
 
 ## Msci Kft. (3)
 
@@ -2218,6 +2210,12 @@ Haszno Score: **78**/100
 - [Technology Consulting Intern](https://haszno.com/hu/allasok/kulso/244764) – Budapest · **80**
 - [Associate Technical Consultant](https://haszno.com/hu/allasok/kulso/225532) – Budapest · **72**
 
+## VELUX (1)
+
+Haszno Score: **80**/100
+
+- [Management Team Assistant](https://haszno.com/hu/allasok/kulso/814938) – Fertöd · **80** · 🆕
+
 ## Velux Magyarország Lkr Kft. (1)
 
 Haszno Score: **78**/100
@@ -2268,11 +2266,11 @@ Haszno Score: **71**/100
 
 - [Data Management Risk Lead](https://haszno.com/hu/allasok/kulso/655421) – Budapest · remote · **71**
 
-## Voxov Logistics Kft. (1)
+## W Hotels (1)
 
-Haszno Score: **60**/100
+Haszno Score: **80**/100
 
-- [Spedíciós vezető](https://haszno.com/hu/allasok/kulso/589169) – Hungary · **60**
+- [Loss Prevention Shift Leader](https://haszno.com/hu/allasok/kulso/814935) – Budapest · remote · **80** · 🆕
 
 ## Wb Tax Kft. (1)
 

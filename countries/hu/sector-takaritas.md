@@ -1,11 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-49 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+53 open jobs · 39 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
+- [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – WHC Senior – Baja · **82** · 🆕
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – WHC Senior – Győr · **80** · 🆕
 - [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Terminál Log KFT – Kecskemét · **83** · 🆕
 
 ## Accor (1)
@@ -14,12 +17,11 @@ Haszno Score: **90**/100
 
 - [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **90**
 
-## Amerikai Egyesult Allamok Nagykovetsege (2)
+## Amerikai Egyesult Allamok Nagykovetsege (1)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75**
-- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **63**
 
 ## B N Magyarország Kft. (2)
 
@@ -65,6 +67,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **73**
+
+## CIVIL Cégcsoport (1)
+
+Haszno Score: **75**/100
+
+- [Személy- és vagyonőr (változó munkavégzési hely)](https://haszno.com/hu/allasok/kulso/814932) – Budapest · **75**
 
 ## Civil Zrt. (4)
 
@@ -231,3 +239,22 @@ Haszno Score: **85**/100
 Haszno Score: **73**/100
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **73**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **88**/100
+
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88** · 🆕
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **83**/100
+
+- [Takarítónőt keresünk Szegeden! (WHC014229)](https://haszno.com/hu/allasok/kulso/815038) – Szeged · **83**
+
+## WHC Senior (2)
+
+Haszno Score: **81**/100
+
+- [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – Baja · **82** · 🆕
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80** · 🆕

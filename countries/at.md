@@ -96,9 +96,9 @@ Haszno Score: **65**/100
 
 ## Dedalus (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **70**
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **68**
 
 ## ecosio (1)
 

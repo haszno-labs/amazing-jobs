@@ -19,10 +19,10 @@ Haszno Score: **65**/100
 
 ## Action1 (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **73**
-- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **73**
+- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **71**
 
 ## AlertMedia (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **76**/100
 
 ## Tines (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **74**
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **76**
 
 ## Trolley (1)
 

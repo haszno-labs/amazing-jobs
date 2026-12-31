@@ -313,9 +313,9 @@ Haszno Score: **74**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **71**
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **73**
 
 ## Yadimen Consulting Limited (1)
 

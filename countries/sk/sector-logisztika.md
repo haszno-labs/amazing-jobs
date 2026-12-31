@@ -1,13 +1,14 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-150 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+151 open jobs · 110 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
 - [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – ZF Group – Levice · **75** · 🆕
+- [Procurement Specialist \| Globálny sourcing lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/813830) – K.B. Innovation Group, s. r. o. – Bratislava · **74** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -326,6 +327,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **75**
+
+## K.B. Innovation Group, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Procurement Specialist \| Globálny sourcing lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/813830) – Bratislava · **74** · 🆕
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 

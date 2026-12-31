@@ -1,11 +1,13 @@
 # Szombathely · Hungary – Magyarország
 
-28 open jobs · 20 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+30 open jobs · 22 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – WHC Diák Iskolaszövetkezet – Szombathely · **90** · 🆕
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – WHC Senior – Szombathely · **82** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
 ## Aladdin Medical Kft. (1)
@@ -73,9 +75,9 @@ Haszno Score: **81**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **88**
 
 ## Prodiák Iskolaszövetkezet (3)
 
@@ -129,6 +131,18 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **75**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **90**/100
+
+- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90** · 🆕
+
+## WHC Senior (1)
+
+Haszno Score: **82**/100
+
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82** · 🆕
 
 ## X Metal Sheet Kft. (1)
 

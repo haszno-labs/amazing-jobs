@@ -1,16 +1,17 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,592 open jobs · 996 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+2,593 open jobs · 996 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–Z** · [Z](city-bratislava-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
+- [Procurement Specialist \| Globálny sourcing lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/813830) – K.B. Innovation Group, s. r. o. – Bratislava · **74** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/812152) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **88** · 🆕
 - [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/812151) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
 - [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/812150) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
@@ -3312,10 +3313,11 @@ Haszno Score: **68**/100
 
 - [Lekár / pediater v detskej ambulancii \| Flexibilný pracovný čas \| Kiddocare Bratislava](https://haszno.com/hu/allasok/kulso/584466) – Saratovská 223/24, Bratislava · **68**
 
-## K.B. Innovation Group, s. r. o. (2)
+## K.B. Innovation Group, s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Procurement Specialist \| Globálny sourcing lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/813830) – Bratislava · **74** · 🆕
 - [Operátor/operátorka potravinárskej výroby - lyofilizovaného ovocia](https://haszno.com/hu/allasok/kulso/582515) – Pri Šajbách, Bratislava · **69**
 - [Skladník/čka-VZV](https://haszno.com/hu/allasok/kulso/567032) – Pri Šajbách, Bratislava · **69**
 

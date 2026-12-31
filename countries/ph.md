@@ -661,9 +661,9 @@ Haszno Score: **71**/100
 
 ## Staff Outsource Solutions (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **73**
+- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **71**
 
 ## Staffing for Doctors (5)
 

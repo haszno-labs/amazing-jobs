@@ -122,9 +122,9 @@ Haszno Score: **60**/100
 
 ## Canonical (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **83**
+- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **78**
 
 ## CAXA (4)
 
@@ -366,10 +366,10 @@ Haszno Score: **69**/100
 
 ## 立邦中国 (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **74**
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **67**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **62**
 
 ## 纬创软件有限公司 (1)
 

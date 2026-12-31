@@ -1,14 +1,8 @@
 # Törökbálint · Hungary – Magyarország
 
-22 open jobs · 11 companies · Haszno Score 73/100
+21 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Argento Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **64**
 
 ## Beck And Partners Kft. (1)
 

@@ -1,11 +1,13 @@
 # France – Franciaország
 
-746 open jobs · 83 companies · Haszno Score 75/100 · 🆕 47 new in 24 h
+746 open jobs · 82 companies · Haszno Score 75/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
+- [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
 - [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – Mozilla – France · remote · **82** · 🆕
 - [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -44,9 +46,7 @@
 - [Stage - Assistant Planning et Coordination Marketing 360](https://haszno.com/hu/allasok/kulso/805891) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805892) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) –…](https://haszno.com/hu/allasok/kulso/805895) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805896) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -155,12 +155,11 @@ Haszno Score: **65**/100
 
 - [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
 
-## BIOCODEX (2)
+## BIOCODEX (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **71**
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **64**
 
 ## BJAK (1)
 
@@ -179,12 +178,6 @@ Haszno Score: **76**/100
 Haszno Score: **67**/100
 
 - [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **67**
-
-## CODiLOG (1)
-
-Haszno Score: **59**/100
-
-- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **59**
 
 ## Coexya (1)
 
@@ -239,9 +232,9 @@ Haszno Score: **89**/100
 
 ## Eduneo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **65**
+- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **63**
 
 ## Elevenlabs (1)
 
@@ -255,10 +248,11 @@ Haszno Score: **65**/100
 
 - [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **65**
 
-## Filigran (5)
+## Filigran (6)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – France · remote · **80** · 🆕
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78**
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **71**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
@@ -363,10 +357,10 @@ Haszno Score: **63**/100
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
-- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
+- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **66**
+- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **66**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (244)
 
@@ -1189,10 +1183,11 @@ Haszno Score: **75**/100
 - [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **75**
 - [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **75**
 
-## Welo Global (3)
+## Welo Global (4)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81** · 🆕
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **74**

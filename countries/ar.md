@@ -209,9 +209,9 @@ Haszno Score: **68**/100
 
 ## R/GA Careers Page (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **65**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **63**
 
 ## RAB2B (1)
 
@@ -270,7 +270,7 @@ Haszno Score: **76**/100
 Haszno Score: **69**/100
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **70**
-- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **68**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **68**
 
 ## Syneos Health India Private Limited (2)

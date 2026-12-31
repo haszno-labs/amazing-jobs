@@ -1,12 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-57 open jobs · 41 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+60 open jobs · 42 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
+- [Anyagmozgató (WHC013857)](https://haszno.com/hu/allasok/kulso/814963) – WHC PERSONAL KFT. – Pécs · **88** · 🆕
 
 ## Anitaliamo Kft. (1)
 
@@ -44,10 +45,12 @@ Haszno Score: **73**/100
 
 - [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **73**
 
-## Concentrix (7)
+## Concentrix (9)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/814931) – Pécs · **84**
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/814930) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
@@ -269,3 +272,9 @@ Haszno Score: **78**/100
 Haszno Score: **88**/100
 
 - [Pénztáros diákmunka - Pécs (WHC022581)](https://haszno.com/hu/allasok/kulso/771826) – Pécs · **88**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **88**/100
+
+- [Anyagmozgató (WHC013857)](https://haszno.com/hu/allasok/kulso/814963) – Pécs · **88** · 🆕

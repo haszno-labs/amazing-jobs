@@ -1,33 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,750 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
+4,749 open jobs · 1,093 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## RecruitmentRevolution.com (6)
-
-Haszno Score: **77**/100
-
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621645) – Windsor · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621639) – West London · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621577) – Reading · **76**
-- [Junior Software Developer - Tech Powering Legal Sector](https://haszno.com/hu/allasok/kulso/619957) – Birmingham · **78**
-- [Senior Technical Support Lead (3rd Line Escalation)](https://haszno.com/hu/allasok/kulso/618845) – Birmingham · **78**
-- [B2B Marketing Coordinator - Analytics / Intelligence Software for Telecoms](https://haszno.com/hu/allasok/kulso/617138) – Uxbridge · **76**
-
-## RecruitmentService.uk (1)
-
-Haszno Score: **73**/100
-
-- [Automated Gate Engineer](https://haszno.com/hu/allasok/kulso/618470) – Woking · **73**
-
-## RecruitMyMom (1)
-
-Haszno Score: **65**/100
-
-- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**
 
 ## Red 5 People Ltd (11)
 
@@ -1041,9 +1018,9 @@ Haszno Score: **73**/100
 
 ## South Norfolk and Broadland Council (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Temporary Accommodation Housing Officer](https://haszno.com/hu/allasok/kulso/787274) – Norwich · **73**
+- [Temporary Accommodation Housing Officer](https://haszno.com/hu/allasok/kulso/787274) – Norwich · **70**
 
 ## South West Water (2)
 
@@ -1307,14 +1284,14 @@ Haszno Score: **68**/100
 
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **70**
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **70**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **70**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **70**
-- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
+- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **68**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **68**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **68**
 
 ## Swoogo (2)

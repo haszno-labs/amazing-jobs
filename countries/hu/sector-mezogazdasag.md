@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 76/100
+29 open jobs · 24 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **70**/100
 
 - [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Szovetseg · **70**
-
-## Amerikai Egyesult Allamok Nagykovetsege (1)
-
-Haszno Score: **63**/100
-
-- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **63**
 
 ## Axial Kft. (1)
 
