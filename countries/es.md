@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Mindrift – Spain · **77** · 🆕
@@ -22,7 +22,6 @@
 - [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – SCI Serviclients – Spain · **75** · 🆕
 - [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Marmon Holdings – Spain · **75** · 🆕
 - [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Welo Global – Spain · remote · **81** · 🆕
-- [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
 
 ## 011h (1)
 
@@ -356,7 +355,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – Spain · **75** · 🆕
+- [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – Spain · **75**
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **68**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **68**
 

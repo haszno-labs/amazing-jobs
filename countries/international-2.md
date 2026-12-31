@@ -1,16 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,035 open jobs · 1,598 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
+5,034 open jobs · 1,598 companies · Haszno Score 73/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## MONEGASQUE LLC (1)
-
-Haszno Score: **83**/100
-
-- [Social Media &amp; Content Manager](https://haszno.com/hu/allasok/kulso/497095) – remote · **83**
 
 ## Monetum Group AG (1)
 
@@ -178,7 +172,7 @@ Haszno Score: **76**/100
 - [Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/2324) – remote · **74**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
-## Nebius (81)
+## Nebius (80)
 
 Haszno Score: **79**/100
 
@@ -261,7 +255,6 @@ Haszno Score: **79**/100
 - [Senior Technical Project Manager (Base Infra)](https://haszno.com/hu/allasok/kulso/43450) – remote · **74**
 - [Senior Technical Project Manager - VPC](https://haszno.com/hu/allasok/kulso/37990) – remote · **74**
 - [Network Security Engineer](https://haszno.com/hu/allasok/kulso/28860) – remote · **76**
-- [Software Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/2327) – remote · **76**
 - [Site Reliability Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/2314) – remote · **76**
 
 ## NEKLO LLC (1)
@@ -1216,10 +1209,10 @@ Haszno Score: **77**/100
 
 ## PMO Strategies / Global Transformation Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Project Manager Consultant - EMEA](https://haszno.com/hu/allasok/kulso/470499) – remote · **78**
-- [PMO and Transformation Consultant - EMEA](https://haszno.com/hu/allasok/kulso/1309) – remote · **72**
+- [PMO and Transformation Consultant - EMEA](https://haszno.com/hu/allasok/kulso/1309) – remote · **69**
 
 ## Podero (1)
 
@@ -1307,6 +1300,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
+- [Software-Architect / System-Designer (100% Remote)](https://haszno.com/hu/allasok/kulso/810193) – remote · **82** · 🆕
 - [Opener im Vertrieb (m/w/d), 100% Remote](https://haszno.com/hu/allasok/kulso/808358) – remote · **78** · 🆕
 - [Senior DevOps Engineer / SRE (100% Remote)](https://haszno.com/hu/allasok/kulso/804459) – remote · **82** · 🆕
 - [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – D](https://haszno.com/hu/allasok/kulso/800740) – remote · **78** · 🆕
@@ -1319,7 +1313,6 @@ Haszno Score: **78**/100
 - [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/795757) – remote · **78** · 🆕
 - [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/483569) – remote · **73**
 - [Sales Development Representative (m/w/d)](https://haszno.com/hu/allasok/kulso/479989) – remote · **73**
-- [Software-Architect / System-Designer (100% Remote)](https://haszno.com/hu/allasok/kulso/479987) – remote · **77**
 - [Opener im Vertrieb (m/w/d), 100% Remote](https://haszno.com/hu/allasok/kulso/473162) – remote · **73**
 
 ## PPMI (3)
@@ -1780,11 +1773,11 @@ Haszno Score: **69**/100
 
 ## refurbed (12)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Head of Product - Trust &amp; Compliance (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/650389) – remote · **81**
 - [Senior Full-Stack Engineer (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/534409) – remote · **79**
-- [(Senior) Product Manager - Platform &amp; Risk (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/492584) – remote · **81**
+- [(Senior) Product Manager - Platform &amp; Risk (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/492584) – remote · **78**
 - [Key Account Manager (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/483141) – remote · **76**
 - [Senior Account Manager (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/479977) – remote · **76**
 - [Business Development Manager (Musical Equipment) (f/m/x) - remote](https://haszno.com/hu/allasok/kulso/442626) – remote · **74**
@@ -3836,7 +3829,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Enterprise Sales Executive, Healthcare and Life Sciences](https://haszno.com/hu/allasok/kulso/663905) – Anywhere · remote · **98**
+- [Enterprise Sales Executive, Healthcare and Life Sciences](https://haszno.com/hu/allasok/kulso/663905) – Anywhere · remote · **96**
 - [SMB Sales Development Representative](https://haszno.com/hu/allasok/kulso/648599) – Anywhere · remote · **87**
 - [Practice Director, Cloud Services](https://haszno.com/hu/allasok/kulso/648598) – Anywhere · remote · **87**
 - [General Manager, Communication, Media, Entertainment and Technology](https://haszno.com/hu/allasok/kulso/648597) – Anywhere · remote · **85**
@@ -4698,9 +4691,9 @@ Haszno Score: **63**/100
 
 ## water IT Security GmbH (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
+- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **81**
 - [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **81**
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**

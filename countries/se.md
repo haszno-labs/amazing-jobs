@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,570 open jobs · 2,770 companies · Haszno Score 76/100 · 🆕 529 new in 24 h
+12,570 open jobs · 2,770 companies · Haszno Score 76/100 · 🆕 449 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (529)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (449)
 
 - [Säljare och/eller Egenvårdsrådgivare till Kronans Apotek i Arvidsjaur](https://haszno.com/hu/allasok/kulso/809048) – Kronans Apotek AB – Arvidsjaur · **84** · 🆕
 - [Erfaren nanny med spädbarnskompetens till privat familj i Stockholm](https://haszno.com/hu/allasok/kulso/809047) – WELCOME 2 SWEDEN AB – Stockholm · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Säljare DVH sökes till Conaxess Trades Mejeri- &amp; Färskvarukår, distrikt Sto](https://haszno.com/hu/allasok/kulso/807889) – Conaxess Trade Sweden AB – Sundbyberg · **77** · 🆕
 - [Produktionsoperatör](https://haszno.com/hu/allasok/kulso/807888) – Hagmans Nordic AB – Jönköping · **77** · 🆕
 - [Skolkurator till Söderholmsskolan - en skola med hjärta](https://haszno.com/hu/allasok/kulso/807887) – Stockholms kommun – Stockholm · **76** · 🆕
-- … 489 more, marked 🆕 in the company list (all parts)
+- … 409 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -214,7 +214,7 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Key Account Manager till Mantum Special i Varberg](https://haszno.com/hu/allasok/kulso/792724) – Varberg · **84** · 🆕
-- [Kundservicemedarbetare till Euromaster i Varberg](https://haszno.com/hu/allasok/kulso/791405) – Varberg · **84** · 🆕
+- [Kundservicemedarbetare till Euromaster i Varberg](https://haszno.com/hu/allasok/kulso/791405) – Varberg · **84**
 - [Säljare till Vincents Husbil &amp; Husvagn i Varberg](https://haszno.com/hu/allasok/kulso/779873) – Varberg · **84**
 - [Chaufför till ICAs E-handel](https://haszno.com/hu/allasok/kulso/778215) – Göteborg · **84**
 - [Verksamhetschef inom Installation &amp; Entreprenad till kund i Västerås](https://haszno.com/hu/allasok/kulso/774481) – Västerås · **84**
@@ -356,8 +356,8 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [Vi söker lärare i bild och slöjd till Noblaskolan Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/805544) – Nacka · **84** · 🆕
-- [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Franska 50%](https://haszno.com/hu/allasok/kulso/791364) – Malmö · **84** · 🆕
-- [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Engelska 50%](https://haszno.com/hu/allasok/kulso/791358) – Malmö · **84** · 🆕
+- [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Franska 50%](https://haszno.com/hu/allasok/kulso/791364) – Malmö · **84**
+- [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Engelska 50%](https://haszno.com/hu/allasok/kulso/791358) – Malmö · **84**
 - [Vi söker lärare i spanska till Vittra Telefonplan](https://haszno.com/hu/allasok/kulso/789370) – Stockholm · **84**
 - [Vi söker barnskötare till Noblaskolan Rönninge (förskola/fritids)](https://haszno.com/hu/allasok/kulso/775727) – Salem · **84**
 - [Vi söker barnskötarvikarie till Noblaskolan Saltsjö-Boos förskola på 80%](https://haszno.com/hu/allasok/kulso/759707) – Nacka · **84**
@@ -651,7 +651,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **72**/100
 
-- [Senior kommunikatör till Bolagsverket](https://haszno.com/hu/allasok/kulso/791409) – Sundsvall · **76** · 🆕
+- [Senior kommunikatör till Bolagsverket](https://haszno.com/hu/allasok/kulso/791409) – Sundsvall · **76**
 - [Vi söker en HR-administratör till vår kund inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/789422) – Göteborg · **76**
 - [Kommunikatör med inriktning digital kommunikation till Bolagsverket](https://haszno.com/hu/allasok/kulso/789364) – Sundsvall · **76**
 - [HR Business Partner till internationellt industribolag i Helsingborg](https://haszno.com/hu/allasok/kulso/778159) – Helsingborg · **76**
@@ -837,7 +837,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Teknisk säljare](https://haszno.com/hu/allasok/kulso/791380) – Värnamo · **77** · 🆕
+- [Teknisk säljare](https://haszno.com/hu/allasok/kulso/791380) – Värnamo · **77**
 
 ## Agile Resources AB (95)
 
@@ -1298,8 +1298,8 @@ Haszno Score: **85**/100
 - [Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Kemi](https://haszno.com/hu/allasok/kulso/792660) – Uppsala · **86** · 🆕
 - [Allakando läxhjälp Årjäng, privatlärare 1-2 lektioner/vecka, Svenska](https://haszno.com/hu/allasok/kulso/792659) – Årjäng · **86** · 🆕
 - [Allakando läxhjälp Lund, privatlärare, Tyska](https://haszno.com/hu/allasok/kulso/792656) – Lund · **86** · 🆕
-- [Allakando läxhjälp Visby-Gotland, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/791265) – Gotland · **86** · 🆕
-- [Allakando läxhjälp Munsö, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/791262) – Ekerö · **86** · 🆕
+- [Allakando läxhjälp Visby-Gotland, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/791265) – Gotland · **86**
+- [Allakando läxhjälp Munsö, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/791262) – Ekerö · **86**
 - [Allakando läxhjälp Västra Frölunda, privatlärare, Svenska](https://haszno.com/hu/allasok/kulso/791259) – Göteborg · **86** · 🆕
 - [Allakando läxhjälp Tungelsta, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/789264) – Haninge · **86**
 - [Allakando läxhjälp Nynäshamn, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/775732) – Nynäshamn · **86**
@@ -1673,10 +1673,10 @@ Haszno Score: **75**/100
 
 ## AniCura Sweden AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Tf. Veterinär eller Leg. Veterinär till AniCura Värmdö Djurklinik](https://haszno.com/hu/allasok/kulso/701257) – Värmdö · **75**
-- [TF-veterinär till AniCura Animalen Södertälje – sommaren 2027](https://haszno.com/hu/allasok/kulso/700585) – Södertälje · **78**
+- [TF-veterinär till AniCura Animalen Södertälje – sommaren 2027](https://haszno.com/hu/allasok/kulso/700585) – Södertälje · **75**
 
 ## Animam AB (1)
 
@@ -1817,7 +1817,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Tandhygienist till Aqua Dental Östersund](https://haszno.com/hu/allasok/kulso/791361) – Östersund · **84** · 🆕
+- [Tandhygienist till Aqua Dental Östersund](https://haszno.com/hu/allasok/kulso/791361) – Östersund · **84**
 - [Tandhygienist till Aqua Dental Enköping](https://haszno.com/hu/allasok/kulso/633027) – Enköping · **77**
 - [Tandsköterska till Aqua Dental Östersund](https://haszno.com/hu/allasok/kulso/623103) – Östersund · **77**
 - [Specialisttandläkare och ämnesföreträdare i protetik till Aqua Dental Malmö](https://haszno.com/hu/allasok/kulso/615494) – Malmö · **77**
@@ -2142,7 +2142,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Timvikarier till kund I Lycksele](https://haszno.com/hu/allasok/kulso/791403) – Umeå · **78** · 🆕
+- [Timvikarier till kund I Lycksele](https://haszno.com/hu/allasok/kulso/791403) – Umeå · **78**
 - [Personliga assistenter till kund i Lycksele rad på 81%](https://haszno.com/hu/allasok/kulso/789294) – Umeå · **78**
 
 ## Asta Agency AB (5)
@@ -2284,7 +2284,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Arbeta som biltestare i Strängnäs](https://haszno.com/hu/allasok/kulso/791401) – Strängnäs · **82** · 🆕
+- [Arbeta som biltestare i Strängnäs](https://haszno.com/hu/allasok/kulso/791401) – Strängnäs · **82**
 - [Testchef inom fordonsbranschen – Strängnäs](https://haszno.com/hu/allasok/kulso/778268) – Strängnäs · **84**
 - [Servicerådgivare sökes till Din Bil Audi (Kista)](https://haszno.com/hu/allasok/kulso/772188) – Stockholm · **84**
 - [Verkstadschef till kund i Gävle](https://haszno.com/hu/allasok/kulso/606143) – Gävle · **77**
@@ -2700,7 +2700,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Kampanjkoordinator](https://haszno.com/hu/allasok/kulso/791378) – Stockholm · **76** · 🆕
+- [Kampanjkoordinator](https://haszno.com/hu/allasok/kulso/791378) – Stockholm · **76**
 - [Kassa/infomedarbetare](https://haszno.com/hu/allasok/kulso/787525) – Uppsala · **76**
 - [Säsongsmedarbetare Kassa/Info BAUHAUS](https://haszno.com/hu/allasok/kulso/700760) – Östersund · **71**
 - [Säsongsmedarbetare - Säljare BAUHAUS](https://haszno.com/hu/allasok/kulso/700759) – Östersund · **71**
@@ -4746,7 +4746,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Redovisningsekonom](https://haszno.com/hu/allasok/kulso/791367) – Leksand · **77** · 🆕
+- [Redovisningsekonom](https://haszno.com/hu/allasok/kulso/791367) – Leksand · **77**
 
 ## Dalasmaker AB (1)
 
@@ -4958,7 +4958,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Systemutvecklare med känsla för kund och verksamhet](https://haszno.com/hu/allasok/kulso/791366) – Göteborg · **77** · 🆕
+- [Systemutvecklare med känsla för kund och verksamhet](https://haszno.com/hu/allasok/kulso/791366) – Göteborg · **77**
 
 ## Digital Fans AB (1)
 
@@ -5179,8 +5179,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Tekniska testspecialister](https://haszno.com/hu/allasok/kulso/791348) – Stockholm · **76** · 🆕
-- [Tekniska testspecialister](https://haszno.com/hu/allasok/kulso/791343) – Kalmar · **76** · 🆕
+- [Tekniska testspecialister](https://haszno.com/hu/allasok/kulso/791348) – Stockholm · **76**
+- [Tekniska testspecialister](https://haszno.com/hu/allasok/kulso/791343) – Kalmar · **76**
 - [Terminolog](https://haszno.com/hu/allasok/kulso/774379) – Stockholm · **76**
 - [Terminolog](https://haszno.com/hu/allasok/kulso/774366) – Kalmar · **76**
 - [Samordnare med inriktning kommunikation](https://haszno.com/hu/allasok/kulso/639090) – Stockholm · **74**
@@ -6795,7 +6795,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Senior Analytics Consultant (Work from Home, Work from Home, SE)](https://haszno.com/hu/allasok/kulso/793657) – Sweden · **75** · 🆕
+- [Senior Analytics Consultant (Work from Home, Work from Home, SE)](https://haszno.com/hu/allasok/kulso/793657) – Sweden · **75**
 
 ## Four FM AB (1)
 

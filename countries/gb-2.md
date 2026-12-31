@@ -1,23 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,746 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 113 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Recruitee (1)
-
-Haszno Score: **72**/100
-
-- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **72**
-
-## Recruitment Helpline (2)
-
-Haszno Score: **72**/100
-
-- [CNC Miller Programmer](https://haszno.com/hu/allasok/kulso/556119) – Havant · **71**
-- [Welder Fabricator](https://haszno.com/hu/allasok/kulso/556099) – Droitwich · **73**
 
 ## Recruitment Solutions (North West) Ltd (4)
 
@@ -563,7 +550,7 @@ Haszno Score: **76**/100
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/790075) – United Kingdom · remote · **80**
 - [Field Marketing and Events Manager](https://haszno.com/hu/allasok/kulso/751000) – United Kingdom · remote · **78**
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **73**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **71**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **68**
 
 ## Ritz Recruitment Ltd (2)
 
@@ -775,7 +762,7 @@ Haszno Score: **77**/100
 
 ## Samsara (18)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
@@ -788,13 +775,13 @@ Haszno Score: **73**/100
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **70**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **70**
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **70**
-- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **73**
-- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **71**
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **71**
-- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **73**
-- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **71**
-- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **71**
-- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **69**
+- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **70**
+- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **68**
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **68**
+- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **70**
+- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **68**
+- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **68**
+- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **66**
 
 ## Sanderson (2)
 
@@ -2036,7 +2023,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **75** · 🆕
+- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **75**
 
 ## TSL Lighting (2)
 

@@ -1,17 +1,16 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-164 open jobs · 111 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+164 open jobs · 111 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
 - [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/803277) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – EPTA GROUP – Budapest · **80** · 🆕
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
-- [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – One Magyarország Zrt. – Hungary · **75** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -206,10 +205,10 @@ Haszno Score: **72**/100
 
 ## EPTA GROUP (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – Budapest · **80** · 🆕
-- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **76**
+- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **71**
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -494,7 +493,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – Hungary · **75** · 🆕
+- [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – Hungary · **75**
 - [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/254497) – Budapest · **73**
 
 ## Optesz Opus Zrt. (2)
@@ -514,7 +513,7 @@ Haszno Score: **83**/100
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **81**
 - [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **83**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **83**
-- [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **83**
+- [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **80**
 
 ## Percepta (1)
 
@@ -664,9 +663,9 @@ Haszno Score: **80**/100
 
 ## VELUX (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **77**
+- [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **75**
 - [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **75**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **73**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **73**

@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-557 open jobs · 266 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+556 open jobs · 266 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -440,12 +440,11 @@ Haszno Score: **78**/100
 - [Zmenový majster / Zmenová majsterka vo výrobe - Košice](https://haszno.com/hu/allasok/kulso/582550) – Košice · **79**
 - [Vodič sk. C+E - Košice ,Porážka živej hydiny](https://haszno.com/hu/allasok/kulso/576566) – Košice · **79**
 
-## Dopravný podnik mesta Košice, akciová spoločnosť (2)
+## Dopravný podnik mesta Košice, akciová spoločnosť (1)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
 - [Elektromechanik m/ž (údržba autobusov)](https://haszno.com/hu/allasok/kulso/582208) – Hornádska, Košice · **69**
-- [Automechanik m/ž](https://haszno.com/hu/allasok/kulso/582206) – Hornádska, Košice · **59**
 
 ## DORKA, n.o. (3)
 

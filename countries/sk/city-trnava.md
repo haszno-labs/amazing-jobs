@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-289 open jobs · 157 companies · Haszno Score 74/100
+288 open jobs · 157 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -944,12 +944,11 @@ Haszno Score: **57**/100
 
 - [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **57**
 
-## Trnavský samosprávny kraj (3)
+## Trnavský samosprávny kraj (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
 - [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76**
-- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **61**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **69**
 
 ## TTDENT s.r.o. (1)

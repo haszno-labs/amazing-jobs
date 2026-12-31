@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-279 open jobs · 170 companies · Haszno Score 73/100
+278 open jobs · 170 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -702,11 +702,10 @@ Haszno Score: **86**/100
 
 - [Brigádnik/brigádnička do Café Dias Aupark v Žiline – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/805410) – Aupark Žilina, Veľká Okružná, Žilina · **86**
 
-## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **51**
 - [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/564292) – Žilina · **56**
 - [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/554495) – Žilina · **56**
 

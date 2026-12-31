@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,846 open jobs · 2,230 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+4,837 open jobs · 2,229 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2193,12 +2193,6 @@ Haszno Score: **72**/100
 
 - [Brigádnik/čka v C&amp;A Galeria Central](https://haszno.com/hu/allasok/kulso/581810) – Metodova 6, Bratislava · **72**
 
-## Cacaofé s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **64**
-
 ## cafe de france s. r. o. (2)
 
 Haszno Score: **63**/100
@@ -2484,16 +2478,15 @@ Haszno Score: **69**/100
 - [Chyžná/ chyžný](https://haszno.com/hu/allasok/kulso/592048) – Smrekovec, Donovaly · **69**
 - [Prevádzkar/prevádzkarka ubytovacieho a stravovacieho zariadenia](https://haszno.com/hu/allasok/kulso/576638) – Smrekovec, Donovaly · **73**
 
-## Čerpacie stanice OMV Slovensko (10)
+## Čerpacie stanice OMV Slovensko (9)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
 - [Denné zmeny na čerpacej stanici OMV na Botanickej ulici v Bratislave](https://haszno.com/hu/allasok/kulso/785138) – Bratislava · **66**
 - [Obsluha ČS OMV Hlohovec](https://haszno.com/hu/allasok/kulso/772480) – Hlohovec · **66**
 - [Obsluha predaja čerpacej stanice OMV Lamačská cesta, Bratislava](https://haszno.com/hu/allasok/kulso/772401) – Bratislava · **66**
 - [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **64**
 - [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
-- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **51**
 - [Obsluha predaja čerpacej stanice OMV Košťany nad Turcom pridaj sa k nášmu tímu](https://haszno.com/hu/allasok/kulso/574917) – Košťany nad Turcom · **61**
 - [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **56**
 - [Obsuhla čerpacej stanice OMV Novozámocka 4 Nitra](https://haszno.com/hu/allasok/kulso/556930) – Nitra · **56**
@@ -3697,12 +3690,11 @@ Haszno Score: **62**/100
 - [Tlmočník/čka so znalosťou ruského jazyka - vhodné pre študenta/tku VŠ](https://haszno.com/hu/allasok/kulso/578314) – Bratislava · **67**
 - [Revízor/Revízorka v MHD](https://haszno.com/hu/allasok/kulso/566464) – Bratislava · **61**
 
-## Dopravný podnik mesta Košice, akciová spoločnosť (2)
+## Dopravný podnik mesta Košice, akciová spoločnosť (1)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
 - [Elektromechanik m/ž (údržba autobusov)](https://haszno.com/hu/allasok/kulso/582208) – Hornádska, Košice · **69**
-- [Automechanik m/ž](https://haszno.com/hu/allasok/kulso/582206) – Hornádska, Košice · **59**
 
 ## Dopravný podnik mesta Žiliny s.r.o. (1)
 
@@ -6067,11 +6059,10 @@ Haszno Score: **77**/100
 
 - [Parts Development Specialist (m/w)](https://haszno.com/hu/allasok/kulso/557513) – Žilina · **77**
 
-## I.D.C. Holding, a.s. (5)
+## I.D.C. Holding, a.s. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Technológ v čokoládovom svete, Valeo food factory v Cíferi.](https://haszno.com/hu/allasok/kulso/582563) – Cífer · **71**
 - [Vedúci/a Zákazníckeho servisu Sedita Sereď](https://haszno.com/hu/allasok/kulso/581893) – Sereď · **81**
 - [Mechanik/čka - údržbár, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576418) – Trnavská cesta, Sereď · **81**
 - [Elektronik/čka s §22, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576397) – Sereď · **81**
@@ -6265,9 +6256,9 @@ Haszno Score: **74**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **75**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **73**
 
-## INDEX NOSLUŠ s.r.o. (44)
+## INDEX NOSLUŠ s.r.o. (43)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – Most pri Bratislave · **80**
 - [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/792632) – Bratislava · **86**
@@ -6292,7 +6283,6 @@ Haszno Score: **78**/100
 - [Hľadáme šikovných skladníkov závodu v Nitre - 3 zmeny, víkendy voľné!](https://haszno.com/hu/allasok/kulso/608722) – Novozámocká 185A, Dolné Krškany, Nitra · **80**
 - [Pracuj v režime krátky/dlhý týždeň s platom 1 400 € – 2 200 € brutto - Vedúci výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/594889) – Veľký Meder · **72**
 - [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **72**
-- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **62**
 - [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/581838) – Bratislavský kraj, Trnavský kraj · **81**
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **70**
 - [TOP ponuka. Skladník s obsluhou VZV v BA. Mzda 1400€/mesiac](https://haszno.com/hu/allasok/kulso/578258) – Na Pántoch, Rača · **82**
@@ -8431,3 +8421,22 @@ Haszno Score: **75**/100
 - [Recepčná/Recepčný v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/590403) – Liptovský Mikuláš · **70**
 - [Kuchár/ka - vedúci/a zmeny v reštaurácii Bernard Pub](https://haszno.com/hu/allasok/kulso/582197) – Pri Zátoke 66/6, Liptovský Mikuláš · **77**
 - [Hlavný čašník/čašníčka - Vedúci/a zmeny v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/576640) – Pri Zátoke, Liptovský Mikuláš · **79**
+
+## MALKI s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **78**
+
+## Mallogistic s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **62**
+
+## MAML trade s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **75**
+- [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **79**

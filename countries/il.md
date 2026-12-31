@@ -1,19 +1,12 @@
 # Israel – Izrael
 
-14 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+12 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Machine Learning Researcher, Chip Design](https://haszno.com/hu/allasok/kulso/808291) – NVIDIA – Israel · **77** · 🆕
-
-## Akamai Technologies (2)
-
-Haszno Score: **70**/100
-
-- [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Israel · **70**
-- [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Israel · **70**
 
 ## Copyleaks (1)
 

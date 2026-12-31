@@ -1,10 +1,10 @@
 # Peru
 
-94 open jobs · 22 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+94 open jobs · 22 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c](https://haszno.com/hu/allasok/kulso/808222) – TRUSTCORP SAC – Peru · **81** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Mindrift – Peru · **77** · 🆕
@@ -16,8 +16,6 @@
 - [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – MDY – Peru · **75** · 🆕
 - [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Konecta Brasil – Peru · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Mindrift – Peru · **77** · 🆕
-- [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Atento – Peru · **77** · 🆕
-- [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -42,7 +40,7 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Peru · **77** · 🆕
-- [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Peru · **77** · 🆕
+- [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Peru · **77**
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **77**
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **77**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **77**
@@ -123,7 +121,7 @@ Haszno Score: **68**/100
 Haszno Score: **74**/100
 
 - [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – Peru · **75** · 🆕
-- [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – Peru · **75** · 🆕
+- [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – Peru · **75**
 - [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – Peru · **75** · 🆕
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – Peru · **75**
 - [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – Peru · **75**
@@ -141,12 +139,12 @@ Haszno Score: **74**/100
 
 ## Mindrift (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Peru · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Peru · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Peru · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77**
 

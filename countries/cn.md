@@ -1,15 +1,14 @@
 # China – Kína
 
-100 open jobs · 56 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+100 open jobs · 56 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
-- [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
 
 ## ABB (2)
 
@@ -22,7 +21,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77** · 🆕
+- [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77**
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 

@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-133 open jobs · 87 companies · Haszno Score 72/100
+132 open jobs · 87 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,12 +222,11 @@ Haszno Score: **66**/100
 
 - [Asistentka predaja na do butiku Coccinelle so značkovými módnymi doplnkami](https://haszno.com/hu/allasok/kulso/574592) – Aupark, Einsteinova, Petržalka · **66**
 
-## Insignia Lifestyle Services s. r. o. (6)
+## Insignia Lifestyle Services s. r. o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Junior Back Office Manager (mixed shifts - 15 shifts per month)](https://haszno.com/hu/allasok/kulso/609114) – Digital Park, Einsteinova, Petržalka · **80**
-- [Personal Assistant for UHNWI](https://haszno.com/hu/allasok/kulso/582266) – Digital Park, Einsteinova, Petržalka · **65**
 - [Relationship Manager - banking](https://haszno.com/hu/allasok/kulso/578878) – Digital Park, Einsteinova, Petržalka · **76**
 - [Senior Travel Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/578333) – Digital Park I, Petržalka · **82**
 - [Treasury Manager](https://haszno.com/hu/allasok/kulso/574842) – Digital Park, Einsteinova, Petržalka · **75**

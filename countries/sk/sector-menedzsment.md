@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,112 open jobs · 561 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+1,108 open jobs · 559 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -869,12 +869,6 @@ Haszno Score: **72**/100
 - [Senior skladový/á špecialista/ka – ranná zmena (skr. úväzok)](https://haszno.com/hu/allasok/kulso/576587) – Bratislava · **73**
 - [Operations Manažér/Manažérka](https://haszno.com/hu/allasok/kulso/547696) – Nitra · **76**
 
-## Direct Parcel Distribution SK s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **66**
-
 ## DITEC, a.s. (1)
 
 Haszno Score: **74**/100
@@ -1108,12 +1102,6 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/547697) – Gemerská Hôrka · **82**
-
-## Etops SK, s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Office Manager](https://haszno.com/hu/allasok/kulso/582408) – Tomášikova 64a, Bratislava · **66**
 
 ## EU Poultry s.r.o. (1)
 
@@ -2558,16 +2546,15 @@ Haszno Score: **81**/100
 
 - [Business / System Analyst (Junior - Medior)](https://haszno.com/hu/allasok/kulso/744322) – Bratislava · **81**
 
-## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (12)
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (11)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/633609) – Stará Ľubovňa · **64**
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Prešov (Novum)](https://haszno.com/hu/allasok/kulso/633608) – Prešov · **64**
 - [Špecialista / Špecialistka starostlivosti zákazníka - Partnerské Telekom centrum Zvolen](https://haszno.com/hu/allasok/kulso/608891) – Zvolen · **64**
 - [Špecialista/špecialistka starostlivosti o zákazníka - Partnerská Telekom centrum Rimavská Sobota](https://haszno.com/hu/allasok/kulso/585738) – Rimavská Sobota · **56**
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **61**
-- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **51**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC Laugaricio)](https://haszno.com/hu/allasok/kulso/579328) – Trenčín · **61**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Nitra (OC Galéria)](https://haszno.com/hu/allasok/kulso/579317) – Nitra · **56**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC MAX)](https://haszno.com/hu/allasok/kulso/579258) – Trenčín · **61**
@@ -2620,13 +2607,12 @@ Haszno Score: **82**/100
 
 - [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **82**
 
-## Persona Grata HR s.r.o. (3)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
 - [Senior strojný projektant/projektantka (M/Ž)](https://haszno.com/hu/allasok/kulso/747916) – Bratislava II · **86**
 - [Senior projektant/projektantka (M/Ž)](https://haszno.com/hu/allasok/kulso/747907) – Bratislava · **86**
-- [Elektroprojektant/ka MaR (M/Ž)](https://haszno.com/hu/allasok/kulso/582307) – Bratislava II · **71**
 
 ## Personal service, s.r.o. (1)
 

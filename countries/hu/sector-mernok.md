@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-245 open jobs · 173 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+245 open jobs · 173 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
@@ -13,9 +13,6 @@
 - [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
 - [Lead Murex Engineer](https://haszno.com/hu/allasok/kulso/794280) – IDBC Group – Budapest · **78** · 🆕
 - [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnoki Talajvedelmi Laboratorium Kft. – Szolnok · **78** · 🆕
-- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Zollner Kft. – Vác · **81** · 🆕
-- [Minőségirányító mérnök (Körmend)](https://haszno.com/hu/allasok/kulso/791046) – Egis Pharmaceuticals PLC – Körmend · **90** · 🆕
-- [Műszaki projektkoordinátor](https://haszno.com/hu/allasok/kulso/794471) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -289,7 +286,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **90**/100
 
-- [Minőségirányító mérnök (Körmend)](https://haszno.com/hu/allasok/kulso/791046) – Körmend · **90** · 🆕
+- [Minőségirányító mérnök (Körmend)](https://haszno.com/hu/allasok/kulso/791046) – Körmend · **90**
 
 ## Emerson Process Management Mo Kft. (1)
 
@@ -364,7 +361,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Műszaki projektkoordinátor](https://haszno.com/hu/allasok/kulso/794471) – Budapest · **78** · 🆕
+- [Műszaki projektkoordinátor](https://haszno.com/hu/allasok/kulso/794471) – Budapest · **78**
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
@@ -483,10 +480,10 @@ Haszno Score: **74**/100
 
 ## Hungarocontrol Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Erősáramú rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/276498) – Budapest · **80**
-- [Légiforgalmi rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/234187) – Budapest · **75**
+- [Légiforgalmi rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/234187) – Budapest · **71**
 
 ## Hydro Extrusion Hungary Kft. (1)
 
@@ -614,7 +611,7 @@ Haszno Score: **83**/100
 
 - [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/740959) – Budapest · **85**
 - [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Budapest · **85**
-- [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **85**
+- [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **83**
 - [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **78**
 
 ## Mav Szolgáltató Központ Zrt. (2)
@@ -828,9 +825,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Budapest · **85**
+- [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Budapest · **83**
 
 ## Reed Magyarország Kft. (1)
 
@@ -895,9 +892,9 @@ Haszno Score: **73**/100
 
 ## SEON (1)
 
-Haszno Score: **91**/100
+Haszno Score: **87**/100
 
-- [Anti-Money Laundering (AML) Data Researcher](https://haszno.com/hu/allasok/kulso/246664) – Budapest · remote · **91**
+- [Anti-Money Laundering (AML) Data Researcher](https://haszno.com/hu/allasok/kulso/246664) – Budapest · remote · **87**
 
 ## SGS (1)
 
@@ -1125,4 +1122,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Vác · **81** · 🆕
+- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Vác · **81**

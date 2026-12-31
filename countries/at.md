@@ -82,9 +82,9 @@ Haszno Score: **72**/100
 
 ## Blackshark.ai (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Austria · **73**
+- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Austria · **68**
 
 ## COSMO CONSULT (2)
 

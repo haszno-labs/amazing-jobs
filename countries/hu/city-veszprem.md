@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+41 open jobs · 31 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
-- [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Magnum Icc Hungary Supply Kft. – Veszprém · **81** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -116,7 +115,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Veszprém · **81** · 🆕
+- [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Veszprém · **81**
 - [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **81**
 
 ## Medicare Zrt. (1)

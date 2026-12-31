@@ -1,17 +1,16 @@
 # South Africa – Dél-afrikai Köztársaság
 
-39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – Verve – South Africa · **77** · 🆕
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Remote PPC Manager](https://haszno.com/hu/allasok/kulso/798444) – Huzzle – South Africa · **80** · 🆕
 - [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – Huzzle – South Africa · **80** · 🆕
 - [Penetration Tester - South Africa](https://haszno.com/hu/allasok/kulso/798460) – Cognisys – South Africa · **70** · 🆕
-- [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – ReWorks Solutions – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -143,7 +142,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75** · 🆕
-- [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75** · 🆕
+- [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **75**
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75**
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **70**

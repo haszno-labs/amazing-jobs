@@ -168,9 +168,9 @@ Haszno Score: **75**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **75**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **71**
 
 ## Diaverum Hungary Kft. (1)
 

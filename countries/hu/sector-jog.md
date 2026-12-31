@@ -148,9 +148,9 @@ Haszno Score: **67**/100
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
+- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **78**
 
 ## LG Electronics (1)
 

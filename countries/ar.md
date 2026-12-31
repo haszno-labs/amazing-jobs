@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
@@ -18,9 +18,6 @@
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **75** · 🆕
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **75** · 🆕
-- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **75** · 🆕
-- [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Banco Comafi – Argentina · **70** · 🆕
 
 ## Allata (1)
 
@@ -38,7 +35,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Argentina · **70** · 🆕
+- [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Argentina · **70**
 
 ## Baufest (1)
 
@@ -80,7 +77,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **75** · 🆕
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **75**
 
 ## Community Sports Partners (1)
 
@@ -334,5 +331,5 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **75** · 🆕
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **75**
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **75** · 🆕

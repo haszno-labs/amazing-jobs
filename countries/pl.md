@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-710 open jobs · 107 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+708 open jobs · 106 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
 - [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Vonage – Poland · remote · **77** · 🆕
@@ -25,7 +25,6 @@
 - [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – CodiLime – Poland · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Sweat Pants Agency – Poland · **73** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Lingaro – Poland · **77** · 🆕
-- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Creatio – Poland · **73** · 🆕
 
 ## 360dialog (3)
 
@@ -61,13 +60,12 @@ Haszno Score: **79**/100
 - [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **78**
 - [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **80**
 
-## Akamai Technologies (4)
+## Akamai Technologies (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Poland · **77**
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **72**
-- [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **70**
 - [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **70**
 
 ## Alimentiv (1)
@@ -270,7 +268,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Poland · **73** · 🆕
+- [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Poland · **73**
 
 ## Description Ciklum (1)
 
@@ -487,10 +485,10 @@ Haszno Score: **76**/100
 
 ## Logz.io (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **69**
-- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **69**
+- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **66**
+- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **66**
 
 ## LPP (110)
 
@@ -736,12 +734,6 @@ Haszno Score: **72**/100
 - [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **74**
 - [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **72**
 - [Specjalista / Specjalistka ds. Administracyjnych (LUX MED…](https://haszno.com/hu/allasok/kulso/543352) – Polonia · **74**
-
-## Manara (1)
-
-Haszno Score: **68**/100
-
-- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **68**
 
 ## Masabi (1)
 
@@ -1020,10 +1012,10 @@ Haszno Score: **70**/100
 
 ## Samsara (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Poland · **77**
-- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **71**
+- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **68**
 
 ## Schaeffler (1)
 

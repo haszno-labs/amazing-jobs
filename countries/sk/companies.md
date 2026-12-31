@@ -2721,12 +2721,6 @@ Haszno Score: **65**/100
 
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **65**
 
-## BAUHAUS odborné centrum pre dielňu, dom a záhradu k. s. (1)
-
-Haszno Score: **58**/100
-
-- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **58**
-
 ## Baumit, spol. s r.o. (3)
 
 Haszno Score: **68**/100
@@ -3979,12 +3973,6 @@ Haszno Score: **66**/100
 
 - [Operátor/ka montáže káblových zväzkov](https://haszno.com/hu/allasok/kulso/579218) – Dukelská 19, Giraltovce · **66**
 
-## Cacaofé s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **64**
-
 ## cafe de france s. r. o. (2)
 
 Haszno Score: **63**/100
@@ -4455,9 +4443,9 @@ Haszno Score: **68**/100
 - [Chyžná/ chyžný](https://haszno.com/hu/allasok/kulso/592048) – Smrekovec, Donovaly · **69**
 - [Prevádzkar/prevádzkarka ubytovacieho a stravovacieho zariadenia](https://haszno.com/hu/allasok/kulso/576638) – Smrekovec, Donovaly · **73**
 
-## Čerpacie stanice OMV Slovensko (12)
+## Čerpacie stanice OMV Slovensko (11)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
 - [Denné zmeny na čerpacej stanici OMV na Botanickej ulici v Bratislave](https://haszno.com/hu/allasok/kulso/785138) – Bratislava · **66**
 - [Obsluha ČS OMV Hlohovec](https://haszno.com/hu/allasok/kulso/772480) – Hlohovec · **66**
@@ -4465,7 +4453,6 @@ Haszno Score: **62**/100
 - [Obsluha čerpacej stanice Hrádok](https://haszno.com/hu/allasok/kulso/772318) – Hrádok · **66**
 - [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **64**
 - [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
-- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **51**
 - [Obsluha predaja čerpacej stanice OMV Košťany nad Turcom pridaj sa k nášmu tímu](https://haszno.com/hu/allasok/kulso/574917) – Košťany nad Turcom · **61**
 - [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **56**
 - [Obsuhla čerpacej stanice OMV Novozámocka 4 Nitra](https://haszno.com/hu/allasok/kulso/556930) – Nitra · **56**
@@ -4887,11 +4874,10 @@ Haszno Score: **72**/100
 - [QA Engineer - junior/medior m/f](https://haszno.com/hu/allasok/kulso/594482) – Kálov 356, Žilina · **68**
 - [QA Tester Brigádnik (študent/študentka / part-time)](https://haszno.com/hu/allasok/kulso/588116) – Kálov 356, Žilina · **75**
 
-## COFIDIS SA, pobočka zahraničnej banky (2)
+## COFIDIS SA, pobočka zahraničnej banky (1)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
-- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/582093) – Bratislava · **67**
 - [Brigádnik/Brigádnička na recepcii](https://haszno.com/hu/allasok/kulso/552584) – Bratislava · **79**
 
 ## COLAS Slovakia, a.s. (1)
@@ -6406,12 +6392,6 @@ Haszno Score: **73**/100
 - [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **73**
 - [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **79**
 
-## Direct Parcel Distribution SK s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **66**
-
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
 Haszno Score: **69**/100
@@ -6729,12 +6709,11 @@ Haszno Score: **61**/100
 - [Revízor/Revízorka v MHD](https://haszno.com/hu/allasok/kulso/566464) – Bratislava · **61**
 - [Elektromontér trakčného vedenia (m/ž) - s náborovým príspevkom 2 000 €!](https://haszno.com/hu/allasok/kulso/565783) – Bratislavský kraj · **61**
 
-## Dopravný podnik mesta Košice, akciová spoločnosť (2)
+## Dopravný podnik mesta Košice, akciová spoločnosť (1)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
 - [Elektromechanik m/ž (údržba autobusov)](https://haszno.com/hu/allasok/kulso/582208) – Hornádska, Košice · **69**
-- [Automechanik m/ž](https://haszno.com/hu/allasok/kulso/582206) – Hornádska, Košice · **59**
 
 ## Dopravný podnik mesta Žiliny s.r.o. (2)
 
@@ -7254,3 +7233,42 @@ Haszno Score: **78**/100
 - [Operátor/-ka výroby - zabezpečená doprava do/z práce v rámci Žiliny](https://haszno.com/hu/allasok/kulso/574867) – Žilinský kraj · **81**
 - [Spoľahlivý operátor kolesovej linky? Dopravíme vás z CA, LM, RK a ďalších](https://haszno.com/hu/allasok/kulso/574843) – Sv. Jána Nepomuckého, Teplička nad Váhom · **79**
 - [Špecialista/tka automatizovanej výrobnej linky s vyhláškou 21](https://haszno.com/hu/allasok/kulso/566124) – Horná Streda · **79**
+
+## EF Logistic Services s.r.o. (4)
+
+Haszno Score: **77**/100
+
+- [Hľadá sa skúsený vodič/čka VZV do jednozmennej prevádzky s voľnými víkendami!](https://haszno.com/hu/allasok/kulso/772304) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **84**
+- [Picker/ka v sklade - práca len na nočné zmeny!](https://haszno.com/hu/allasok/kulso/594981) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **75**
+- [Junior disponent/ka logistiky. Staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/587903) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **70**
+- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **79**
+
+## EFPROS services s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Upratovačka / Upratovač](https://haszno.com/hu/allasok/kulso/567214) – Bratislava · **74**
+
+## EGE GLOBAL s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [THRONE-GARD - Manažér/ka predaja a rozvoja obchodu pre Európu](https://haszno.com/hu/allasok/kulso/615959) – Slovakia · **63**
+
+## EGEM, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Projektant/ka - elektro](https://haszno.com/hu/allasok/kulso/595120) – Ružomberok · **64**
+
+## Egoé a.s. (1)
+
+Haszno Score: **76**/100
+
+- [Obchodní manažer](https://haszno.com/hu/allasok/kulso/574730) – Bílovice 519, Bílovice · **76**
+
+## eGroup Solutions, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – BBC 5, Plynárenská, Ružinov, Bratislava · **69**

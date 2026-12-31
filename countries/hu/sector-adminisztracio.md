@@ -1,15 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+305 open jobs · 226 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Talent Acquisition Business Partner (Maternity Cover)](https://haszno.com/hu/allasok/kulso/810192) – team.blue – Hungary · remote · **83** · 🆕
 - [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Belvaros Lipotvaros Egeszsegugyi – Szolgalat · **70** · 🆕
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
-- [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [EHS Asszisztens](https://haszno.com/hu/allasok/kulso/794470) – Melon Hr Technology Kft. – Budapest · **85** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -839,7 +838,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **84**/100
 
-- [EHS Asszisztens](https://haszno.com/hu/allasok/kulso/794470) – Budapest · **85** · 🆕
+- [EHS Asszisztens](https://haszno.com/hu/allasok/kulso/794470) – Budapest · **85**
 - [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Babolna · **83**
 
 ## Menton Jobs Kft. (1)
@@ -859,7 +858,7 @@ Haszno Score: **68**/100
 Haszno Score: **81**/100
 
 - [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Hungary · **77**
-- [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Hungary · **77** · 🆕
+- [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Hungary · **77**
 - [HR kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/789201) – Budapest VIII. · **86**
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/775641) – Budapest · **84**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/769694) – Békéscsaba · **85**
@@ -1043,9 +1042,9 @@ Haszno Score: **67**/100
 
 ## Orszagos Mentoszolgalat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/660562) – Budapest · **70**
+- [Titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/660562) – Budapest · **68**
 
 ## Papai Vizmu Zrt. (1)
 
@@ -1262,6 +1261,12 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **80**
+
+## team.blue (1)
+
+Haszno Score: **83**/100
+
+- [Talent Acquisition Business Partner (Maternity Cover)](https://haszno.com/hu/allasok/kulso/810192) – Hungary · remote · **83** · 🆕
 
 ## Tedi Arukereskedelmi Kft. (1)
 

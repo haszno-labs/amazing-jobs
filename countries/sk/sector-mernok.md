@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-738 open jobs · 380 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+736 open jobs · 380 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1174,12 +1174,11 @@ Haszno Score: **79**/100
 
 - [Elektrotechnik / Elektrotechnička](https://haszno.com/hu/allasok/kulso/772390) – Odborárska, Bratislava · **79**
 
-## Lear Corporation (2)
+## Lear Corporation (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/591857) – Trnava region · **71**
-- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Plavecký Štvrtok · **61**
 
 ## Leitech s. r. o. (1)
 
@@ -1299,13 +1298,12 @@ Haszno Score: **65**/100
 
 - [Prijímací technik](https://haszno.com/hu/allasok/kulso/579155) – M a H Opel Bratislava, Panónska cesta, Petržalka · **65**
 
-## Magna (10)
+## Magna (9)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **69**
 - [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **73**
-- [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **61**
 - [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **64**
 - [Procesný/á technik/technička (12-hodinové zmeny) - oddelenie údržby výrobných zariadení v spoločnosti Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574774) – Kechnec 265, Kechnec · **69**
 - [Technik/technička preventívnej údržby (denné zmeny) pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574773) – Kechnec · **69**

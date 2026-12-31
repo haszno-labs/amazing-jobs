@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-350 open jobs · 231 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+347 open jobs · 228 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Eladó - raktáros - Karcag](https://haszno.com/hu/allasok/kulso/810168) – JYSK – Hajdúszoboszló · **82** · 🆕
 - [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Iyuno – Budapest · **75** · 🆕
@@ -13,8 +13,6 @@
 - [Raktáros (XI.kerület)](https://haszno.com/hu/allasok/kulso/794333) – B N Magyarország Kft. – Hungary · **75** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/794334) – Melon Hr Technology Kft. – Kisber · **85** · 🆕
 - [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Tesco Global Zrt. – Budaörs · **85** · 🆕
-- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Unix Auto Kft. – Sopron · **88** · 🆕
-- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Bpw Hungaria Kft. – Szombathely · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -82,12 +80,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73**
-
-## Auchan Retail Magyarország (1)
-
-Haszno Score: **67**/100
-
-- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **67**
 
 ## autamarocchi (1)
 
@@ -205,7 +197,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Szombathely · **78** · 🆕
+- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Szombathely · **78**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -830,12 +822,6 @@ Haszno Score: **82**/100
 - [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **78**
 - [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Budapest · **83**
 
-## Mákvirág Étterem (1)
-
-Haszno Score: **70**/100
-
-- [Sofőr / Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526797) – Budapest · **70**
-
 ## Mao Direkt Import Kft. (1)
 
 Haszno Score: **68**/100
@@ -918,7 +904,7 @@ Haszno Score: **84**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/794334) – Kisber · **85** · 🆕
 - [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **83**
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **85**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **83**
 
 ## Menton Jobs Kft. (1)
 
@@ -1333,12 +1319,6 @@ Haszno Score: **80**/100
 
 - [IMPORT FUVARSZERVEZŐ / FREIGHT FORWARDER - LOGISTICS COORDINATOR (LV)](https://haszno.com/hu/allasok/kulso/475727) – Ózd · **80**
 
-## Tenneco (1)
-
-Haszno Score: **68**/100
-
-- [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Kunsziget · **68**
-
 ## Tesco Bst Zrt. (1)
 
 Haszno Score: **78**/100
@@ -1393,7 +1373,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **88**/100
 
-- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88** · 🆕
+- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88**
 
 ## UPS (1)
 

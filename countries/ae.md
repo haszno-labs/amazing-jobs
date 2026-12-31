@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – GEC – United Arab Emirates · **73** · 🆕
-- [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – BRD Holding – United Arab Emirates · **73** · 🆕
 
 ## AE Studio (1)
 
@@ -43,7 +42,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – United Arab Emirates · **73** · 🆕
+- [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – United Arab Emirates · **73**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **73**
 
 ## ByteDance (1)

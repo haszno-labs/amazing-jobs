@@ -93,10 +93,10 @@ Haszno Score: **75**/100
 
 ## EUTALENTS (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **78**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **73**
 
 ## Flexwork Hungary Kft. (1)
 
@@ -285,9 +285,9 @@ Haszno Score: **88**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **81**
+- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **78**
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-19 open jobs · 8 companies · Haszno Score 80/100
+19 open jobs · 8 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,9 +26,9 @@ Haszno Score: **81**/100
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **75**
 
 ## Mav Palyamukodtetesi Zrt. (2)
 

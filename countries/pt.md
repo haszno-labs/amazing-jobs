@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-74 open jobs · 46 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+75 open jobs · 47 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,6 +101,12 @@ Haszno Score: **74**/100
 Haszno Score: **66**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **66**
+
+## Deloitte (1)
+
+Haszno Score: **76**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/810710) – Porto, Portugal · **76**
 
 ## Devoteam (1)
 

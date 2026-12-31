@@ -1,13 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-59 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+58 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
-- [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Építő Simon Kft. – Kecskemét · **78** · 🆕
 
 ## ABB (1)
 
@@ -56,15 +55,15 @@ Haszno Score: **78**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **70**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **66**
 
 ## Építő Simon Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Kecskemét · **78** · 🆕
+- [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Kecskemét · **78**
 
 ## Euronics Vorosko Kft. (2)
 
@@ -142,13 +141,12 @@ Haszno Score: **78**/100
 
 - [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/660508) – Kecskemét · **78**
 
-## Mercedes-Benz Group (3)
+## Mercedes-Benz Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **73**
-- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **70**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 

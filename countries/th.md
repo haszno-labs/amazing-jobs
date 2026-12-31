@@ -1,12 +1,18 @@
 # Thailand – Thaiföld
 
-21 open jobs · 14 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Welo Global – Thailand · remote · **63** · 🆕
+
+## AIA Thailand (1)
+
+Haszno Score: **73**/100
+
+- [GenAI Engineer, Specialist](https://haszno.com/hu/allasok/kulso/810714) – Bangkok, Bangkok City, Thailand · **73**
 
 ## Binance (1)
 

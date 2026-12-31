@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-578 open jobs · 433 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+575 open jobs · 433 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1071,12 +1071,11 @@ Haszno Score: **65**/100
 
 - [Stážista / Stážistka – administratíva a poisťovníctvo](https://haszno.com/hu/allasok/kulso/594765) – Hálkova 392/1A, Bratislava · **65**
 
-## Insignia Lifestyle Services s. r. o. (2)
+## Insignia Lifestyle Services s. r. o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
 - [Junior Back Office Manager (mixed shifts - 15 shifts per month)](https://haszno.com/hu/allasok/kulso/609114) – Digital Park, Einsteinova, Petržalka · **80**
-- [Personal Assistant for UHNWI](https://haszno.com/hu/allasok/kulso/582266) – Digital Park, Einsteinova, Petržalka · **65**
 
 ## IZ - Dent s.r.o. (1)
 
@@ -2515,12 +2514,11 @@ Haszno Score: **82**/100
 
 - [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **82**
 
-## Trnavský samosprávny kraj (3)
+## Trnavský samosprávny kraj (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
 - [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76**
-- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **61**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **69**
 
 ## TTDENT s.r.o. (1)
@@ -2555,13 +2553,12 @@ Haszno Score: **72**/100
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **64**
 
-## UNIQA Group Services (6)
+## UNIQA Group Services (5)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – Prešov · **78** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **51**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **61**

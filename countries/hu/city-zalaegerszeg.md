@@ -1,13 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 16 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+29 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
-- [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 
 ## Anton Paar (1)
 
@@ -37,7 +36,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Zalaegerszeg · **85** · 🆕
+- [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Zalaegerszeg · **85**
 - [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **80**
 - [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **80**
 - [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **80**

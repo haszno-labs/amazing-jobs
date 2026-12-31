@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,484 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+3,483 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -843,9 +843,9 @@ Haszno Score: **72**/100
 
 ## water IT Security GmbH (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
+- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **81**
 - [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **81**
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**

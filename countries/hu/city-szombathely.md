@@ -1,13 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-28 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+28 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
-- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Bpw Hungaria Kft. – Szombathely · **78** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Szombathely · **78** · 🆕
+- [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Szombathely · **78**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 

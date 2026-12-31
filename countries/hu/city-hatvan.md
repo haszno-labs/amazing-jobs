@@ -45,9 +45,9 @@ Haszno Score: **84**/100
 
 ## Lkh Leoni Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **70**
+- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **66**
 
 ## Medical Egeszsegcentrum Kft. (8)
 

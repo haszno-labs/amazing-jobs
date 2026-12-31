@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-184 open jobs · 71 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+183 open jobs · 70 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,6 @@
 Haszno Score: **76**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **76**
-
-## Akamai Technologies (1)
-
-Haszno Score: **70**/100
-
-- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **70**
 
 ## Akodomus B.V. (4)
 
@@ -555,8 +549,8 @@ Haszno Score: **52**/100
 
 ## Zscaler (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81**
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85**
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **78**
+- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **75**

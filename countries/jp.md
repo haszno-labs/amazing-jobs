@@ -1,17 +1,15 @@
 # Japan – Japán
 
-47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+46 open jobs · 32 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
-- [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Agilent Technologies – Japan · **77** · 🆕
-- [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Worldwide Clinical Trials – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -30,7 +28,7 @@ Haszno Score: **71**/100
 Haszno Score: **72**/100
 
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Japan · **67** · 🆕
-- [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Japan · **77** · 🆕
+- [Schedule coordinator](https://haszno.com/hu/allasok/kulso/793628) – Japan · **77**
 
 ## Agora (1)
 
@@ -38,12 +36,11 @@ Haszno Score: **65**/100
 
 - [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **65**
 
-## Akamai Technologies (2)
+## Akamai Technologies (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **72**
-- [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **70**
 
 ## AsiaLocalize (1)
 
@@ -212,7 +209,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Japan · **77** · 🆕
+- [Senior Associate, Pharmacovigilance - Japan](https://haszno.com/hu/allasok/kulso/793705) – Japan · **77**
 
 ## 株式会社ギークリー（GEEKLY） (1)
 

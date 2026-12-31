@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,746 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 113 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
 
 - [Agency Partner Manager - Manchester, Remote](https://haszno.com/hu/allasok/kulso/808159) – Okendo – United Kingdom · **75** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/808182) – Cera Care – United Kingdom · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805459) – Elior UK – London · **76** · 🆕
 - [Casual Night Porter](https://haszno.com/hu/allasok/kulso/805457) – Elior UK – Isle of Benbecula · **78** · 🆕
 - [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805455) – Elior UK – New Milton · **76** · 🆕
-- … 73 more, marked 🆕 in the company list (all parts)
+- … 68 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -1768,7 +1768,7 @@ Haszno Score: **77**/100
 - [Senior Manager, Customer Success Management - EMEA/APJ](https://haszno.com/hu/allasok/kulso/642619) – United Kingdom · remote · **80**
 - [Senior Manager, Professional Services - EMEA](https://haszno.com/hu/allasok/kulso/642618) – United Kingdom · remote · **78**
 - [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **73**
-- [Public Sector Account Executive - UK](https://haszno.com/hu/allasok/kulso/491724) – United Kingdom · remote · **71**
+- [Public Sector Account Executive - UK](https://haszno.com/hu/allasok/kulso/491724) – United Kingdom · remote · **68**
 
 ## Chambers and Partners (2)
 
@@ -2442,7 +2442,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Senior Lawyer, Helix (Milton Keynes, GB)](https://haszno.com/hu/allasok/kulso/793689) – United Kingdom · **70** · 🆕
+- [Senior Lawyer, Helix (Milton Keynes, GB)](https://haszno.com/hu/allasok/kulso/793689) – United Kingdom · **70**
 
 ## Descrial (1)
 
@@ -2697,7 +2697,7 @@ Haszno Score: **74**/100
 - [L/S Industrials Equity Analyst - Selby Jennings](https://haszno.com/hu/allasok/kulso/607756) – London · **72**
 - [Systematic Trader - Commodities / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/607755) – London · **74**
 - [Financial Crime Project Manager - Name Screening - M&amp;G](https://haszno.com/hu/allasok/kulso/607754) – London · **80**
-- [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **69**
+- [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **66**
 - [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **69**
 - [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **69**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549308) – Birmingham · **73**
@@ -3295,12 +3295,6 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Director of Public Relations and Public Affairs](https://haszno.com/hu/allasok/kulso/684560) – United Kingdom · **65**
-
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Managing Director, Europe Middle East &amp; Africa](https://haszno.com/hu/allasok/kulso/573449) – United Kingdom · **70**
 
 ## Fortune Brands Innovations Inc (1)
 
@@ -4350,8 +4344,8 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [AI Technical Transformation Lead](https://haszno.com/hu/allasok/kulso/802496) – United Kingdom · **73** · 🆕
-- [Associate AI Service Engineer](https://haszno.com/hu/allasok/kulso/793685) – United Kingdom · **73** · 🆕
-- [AI Service Engineer](https://haszno.com/hu/allasok/kulso/793646) – United Kingdom · **73** · 🆕
+- [Associate AI Service Engineer](https://haszno.com/hu/allasok/kulso/793685) – United Kingdom · **73**
+- [AI Service Engineer](https://haszno.com/hu/allasok/kulso/793646) – United Kingdom · **73**
 
 ## IDEAL INDUSTRIES, INC. (1)
 
@@ -4462,9 +4456,9 @@ Haszno Score: **84**/100
 
 ## Instructure (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Marketing Manager (Maternity Cover)](https://haszno.com/hu/allasok/kulso/491710) – United Kingdom · remote · **78**
+- [Marketing Manager (Maternity Cover)](https://haszno.com/hu/allasok/kulso/491710) – United Kingdom · remote · **75**
 
 ## INTEC SELECT LIMITED (2)
 
@@ -4823,7 +4817,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Looking for Temporary work?](https://haszno.com/hu/allasok/kulso/805820) – London · **78** · 🆕
+- [Looking for Temporary work?](https://haszno.com/hu/allasok/kulso/805820) – London · **78**
 - [Finance &amp; Data Administrator – Temporary Role](https://haszno.com/hu/allasok/kulso/785864) – Solihull · **76**
 
 ## Kautec Recruitment Ltd (4)
@@ -5051,12 +5045,6 @@ Haszno Score: **76**/100
 - [Social Worker - Children with DIsabilities](https://haszno.com/hu/allasok/kulso/612888) – Bournemouth · **78**
 - [Team Manager - Family Help](https://haszno.com/hu/allasok/kulso/612886) – Gloucester · **74**
 - [Social Worker - Move to North Wales](https://haszno.com/hu/allasok/kulso/612804) – Ruthin · **80**
-
-## LegalAndGeneral (1)
-
-Haszno Score: **65**/100
-
-- [DC Client Projects Manager](https://haszno.com/hu/allasok/kulso/573465) – United Kingdom · **65**
 
 ## Lemonade (4)
 
@@ -7462,3 +7450,16 @@ Haszno Score: **75**/100
 
 - [HSE Coordinator](https://haszno.com/hu/allasok/kulso/614249) – Runcorn · **74**
 - [Quality Controller](https://haszno.com/hu/allasok/kulso/555991) – Bilston · **75**
+
+## Recruitee (1)
+
+Haszno Score: **72**/100
+
+- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **72**
+
+## Recruitment Helpline (2)
+
+Haszno Score: **72**/100
+
+- [CNC Miller Programmer](https://haszno.com/hu/allasok/kulso/556119) – Havant · **71**
+- [Welder Fabricator](https://haszno.com/hu/allasok/kulso/556099) – Droitwich · **73**

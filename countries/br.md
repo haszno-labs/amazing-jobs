@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-318 open jobs · 198 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
+318 open jobs · 198 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [Consultor(a) GRC/IRM](https://haszno.com/hu/allasok/kulso/808150) – AIR – Brazil · **77** · 🆕
 - [Analista de Suporte Júnior \| Noturno (14299)](https://haszno.com/hu/allasok/kulso/808167) – Sensedia – Brazil · **73** · 🆕
@@ -37,10 +37,6 @@
 - [Analista de Cibersegurança Junior — Defensive Cybersecurity](https://haszno.com/hu/allasok/kulso/793599) – ALTAS NETWORKS &amp; TELECOM LTDA – Brazil · **70** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Mindrift – Brazil · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Mindrift – Brazil · **77** · 🆕
-- [\[Job-33201\] Senior Data Scientist, Brazil](https://haszno.com/hu/allasok/kulso/793635) – CI&amp;T – Brazil · **77** · 🆕
-- [Sr. Principal Solution Consultant, GI - LATAM](https://haszno.com/hu/allasok/kulso/793662) – AspenTech – Brazil · **78** · 🆕
-- [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – MJV INNOVATION – Brazil · **73** · 🆕
-- [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – MJV INNOVATION – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -199,7 +195,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Sr. Principal Solution Consultant, GI - LATAM](https://haszno.com/hu/allasok/kulso/793662) – Brazil · **78** · 🆕
+- [Sr. Principal Solution Consultant, GI - LATAM](https://haszno.com/hu/allasok/kulso/793662) – Brazil · **78**
 
 ## Atento (1)
 
@@ -306,7 +302,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [\[Job-33201\] Senior Data Scientist, Brazil](https://haszno.com/hu/allasok/kulso/793635) – Brazil · **77** · 🆕
+- [\[Job-33201\] Senior Data Scientist, Brazil](https://haszno.com/hu/allasok/kulso/793635) – Brazil · **77**
 - [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – Brazil · **77** · 🆕
 - [\[Job - 32084\] FullStack .NET Tech Lead, Brazil](https://haszno.com/hu/allasok/kulso/788414) – Brazil · **77**
 - [\[Job-33186\] Software Developer — Orchestration Sênior, Brasil](https://haszno.com/hu/allasok/kulso/784220) – Brazil · **77**
@@ -848,8 +844,8 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – Brazil · **73** · 🆕
-- [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – Brazil · **73** · 🆕
-- [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – Brazil · **73** · 🆕
+- [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – Brazil · **73**
+- [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – Brazil · **73**
 - [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **68**
 
 ## Montreal \| Tecnologia e Inovação (2)

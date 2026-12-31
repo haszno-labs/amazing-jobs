@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 226 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+375 open jobs · 225 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
@@ -15,8 +15,6 @@
 - [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Grafton – Recruitment · **77** · 🆕
 - [IT support és rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/794341) – Beck And Partners Kft. – Budapest · **85** · 🆕
 - [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Raiffeisen Software GmbH Magyarországi Fióktelepe – Budapest · **78** · 🆕
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Zollner Kft. – Vác · **81** · 🆕
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/794469) – Bosch Group – Hungary · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -216,7 +214,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **73**/100
 
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/794469) – Hungary · **77** · 🆕
+- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/794469) – Hungary · **77**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **72**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **75**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/392328) – Hungary · **72**
@@ -386,9 +384,9 @@ Haszno Score: **70**/100
 
 ## Diatron Medicinai Instrumentumok Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Klinikai kémiai analizátor tesztelő](https://haszno.com/hu/allasok/kulso/234136) – Budapest · **70**
+- [Klinikai kémiai analizátor tesztelő](https://haszno.com/hu/allasok/kulso/234136) – Budapest · **66**
 
 ## Digital Service Group (1)
 
@@ -410,9 +408,9 @@ Haszno Score: **73**/100
 
 ## DXC Technology (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Junior SAP Logistics Consultant](https://haszno.com/hu/allasok/kulso/738162) – Budapest · **78**
+- [Junior SAP Logistics Consultant](https://haszno.com/hu/allasok/kulso/738162) – Budapest · **73**
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – Budapest · **79**
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – Budapest · **79**
 
@@ -733,19 +731,12 @@ Haszno Score: **72**/100
 
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **72**
 
-## KOSTAL Global Business Services Center (1)
+## KOSTAL Group (3)
 
-Haszno Score: **66**/100
-
-- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **66**
-
-## KOSTAL Group (4)
-
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **83**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/717670) – Budapest · remote · **85**
-- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **76**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
 ## KPMG Global Services Hungary (1)
@@ -762,11 +753,11 @@ Haszno Score: **74**/100
 
 ## Larkin Lane Films Budapest Kft. (5)
 
-Haszno Score: **93**/100
+Haszno Score: **92**/100
 
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95**
 - [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95**
-- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **88**
+- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **83**
 - [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **93**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **95**
 
@@ -797,9 +788,9 @@ Haszno Score: **75**/100
 
 ## Lkh Leoni Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **70**
+- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **66**
 
 ## Lupus Business Solutions Kft. (1)
 
@@ -1074,9 +1065,9 @@ Haszno Score: **75**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Budapest · **85**
+- [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Budapest · **83**
 
 ## Raiffeisen Software GmbH Magyarországi Fióktelepe (1)
 
@@ -1523,4 +1514,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Vác · **81** · 🆕
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Vác · **81**

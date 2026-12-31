@@ -1,12 +1,8 @@
 # Debrecen · Hungary – Magyarország
 
-106 open jobs · 74 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+106 open jobs · 74 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/794312) – Saubermacher Kristaly Kft. – Debrecen · **78** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -123,9 +119,9 @@ Haszno Score: **80**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **75**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **71**
 
 ## Derek Bt. (1)
 
@@ -314,9 +310,9 @@ Haszno Score: **83**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **85**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **83**
 
 ## Menton Jobs Kft. (1)
 
@@ -400,7 +396,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/794312) – Debrecen · **78** · 🆕
+- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/794312) – Debrecen · **78**
 
 ## Schaeffler (4)
 

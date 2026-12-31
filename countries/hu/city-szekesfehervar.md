@@ -67,16 +67,16 @@ Haszno Score: **75**/100
 
 ## Emerson Process Management Mo Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83**
+- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **81**
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
 
 ## EUTALENTS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **78**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **73**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -331,9 +331,9 @@ Haszno Score: **84**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **76**
+- [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **73**
 
 ## Trimetrik Kft. (3)
 

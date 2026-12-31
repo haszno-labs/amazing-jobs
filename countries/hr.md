@@ -54,6 +54,6 @@ Haszno Score: **56**/100
 
 ## Zscaler (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Technical Writer](https://haszno.com/hu/allasok/kulso/491718) – Croatia · remote · **76**
+- [Senior Technical Writer](https://haszno.com/hu/allasok/kulso/491718) – Croatia · remote · **73**

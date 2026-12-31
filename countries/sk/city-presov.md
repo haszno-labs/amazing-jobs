@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-201 open jobs · 115 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+200 open jobs · 114 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -725,12 +725,6 @@ Haszno Score: **69**/100
 Haszno Score: **65**/100
 
 - [Obchodný referent](https://haszno.com/hu/allasok/kulso/594901) – Prešov · **65**
-
-## TWF Consulting, s.r.o. (1)
-
-Haszno Score: **69**/100
-
-- [Údržba budovy - §21 nutný, Prešov](https://haszno.com/hu/allasok/kulso/582366) – Prešov · **69**
 
 ## UNIQA Group Services (3)
 

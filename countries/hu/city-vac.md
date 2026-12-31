@@ -1,14 +1,8 @@
 # Vác · Hungary – Magyarország
 
-18 open jobs · 8 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+18 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Zollner Kft. – Vác · **81** · 🆕
-- [Gyártási minőségbiztosítási megbízott](https://haszno.com/hu/allasok/kulso/794467) – Zollner Kft. – Vác · **81** · 🆕
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Zollner Kft. – Vác · **81** · 🆕
 
 ## Action Gérontologique (3)
 
@@ -64,6 +58,6 @@ Haszno Score: **58**/100
 
 Haszno Score: **81**/100
 
-- [Gyártási minőségbiztosítási megbízott](https://haszno.com/hu/allasok/kulso/794467) – Vác · **81** · 🆕
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Vác · **81** · 🆕
-- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Vác · **81** · 🆕
+- [Gyártási minőségbiztosítási megbízott](https://haszno.com/hu/allasok/kulso/794467) – Vác · **81**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Vác · **81**
+- [Vevői minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/794394) – Vác · **81**

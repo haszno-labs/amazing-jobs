@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-113 open jobs · 58 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+112 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,7 +81,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **75**
+- [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **70**
 - [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75**
 - [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75**
 - [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **75**
@@ -104,12 +104,6 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **65**
-
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **70**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -207,10 +201,10 @@ Haszno Score: **65**/100
 
 ## Mindrift (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Colombia · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **72**
@@ -232,7 +226,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **77**
+- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **72**
 - [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **77**
 - [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **77**
 - [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77**

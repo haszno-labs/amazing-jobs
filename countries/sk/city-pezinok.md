@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-53 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+52 open jobs · 37 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,12 +67,6 @@ Haszno Score: **61**/100
 Haszno Score: **79**/100
 
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/543298) – Pezinok · **79**
-
-## INDEX NOSLUŠ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **62**
 
 ## International Mobility Slovakia s. r. o. (1)
 

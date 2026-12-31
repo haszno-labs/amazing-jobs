@@ -1,85 +1,10 @@
 # United States – Egyesült Államok
 
-10,620 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 476 new in 24 h
+10,605 open jobs · 7,603 companies · Haszno Score 72/100 · 🆕 431 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Ro (3)
-
-Haszno Score: **77**/100
-
-- [Senior Legal Counsel, Advertising &amp; Claims](https://haszno.com/hu/allasok/kulso/751224) – United States · remote · **76**
-- [Manager, Regulatory Affairs - Advertising &amp; Promotion](https://haszno.com/hu/allasok/kulso/746626) – United States · remote · **78**
-- [Senior IT Engineer](https://haszno.com/hu/allasok/kulso/746624) – United States · remote · **76**
-
-## Roach Nursery Inc. (1)
-
-Haszno Score: **74**/100
-
-- [Farmworker](https://haszno.com/hu/allasok/kulso/704340) – Sterlington, LA · **74**
-
-## Roanoke-Chowan Agricultural Consulting &amp; Research (1)
-
-Haszno Score: **66**/100
-
-- [Tree Nursery Worker](https://haszno.com/hu/allasok/kulso/705370) – Jackson, NC · **66**
-
-## Roark Acres Honey Farms LLC (1)
-
-Haszno Score: **72**/100
-
-- [Farmworkers, Farm &amp; Ranch Animals](https://haszno.com/hu/allasok/kulso/702004) – Sapulpa, OK · **72**
-
-## Roark Landscaping Corporation (1)
-
-Haszno Score: **62**/100
-
-- [Laborer, Landscape](https://haszno.com/hu/allasok/kulso/703735) – Tulsa, OK · **62**
-
-## Rob and Court Farms (1)
-
-Haszno Score: **69**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/699969) – Tillar, AR · **69**
-
-## Rob Cronin, Inc. (2)
-
-Haszno Score: **78**/100
-
-- [Landscapers](https://haszno.com/hu/allasok/kulso/773821) – Imperial, PA · **76**
-- [Farmworker](https://haszno.com/hu/allasok/kulso/699839) – Imperial, PA · **80**
-
-## Roba's Tree Farm, Inc. (1)
-
-Haszno Score: **77**/100
-
-- [Nursery/ Farm Worker](https://haszno.com/hu/allasok/kulso/699006) – Scott Twp., PA · **77**
-
-## Robbeloth Concessions Inc. (1)
-
-Haszno Score: **70**/100
-
-- [Food Concessions - Driver Worker](https://haszno.com/hu/allasok/kulso/701229) – Riverview, FL · **70**
-
-## Robbi Myers (1)
-
-Haszno Score: **67**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/698972) – Borup, MN · **67**
-
-## Robbins Farms Management LLC (1)
-
-Haszno Score: **75**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/698957) – Hamill, SD · **75**
-
-## Robby's Lawn Service of Acadiana (1)
-
-Haszno Score: **68**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704943) – Jeanerette, LA · **68**
 
 ## Robert Circle R Fruit Farms Inc (1)
 
@@ -1290,15 +1215,15 @@ Haszno Score: **66**/100
 
 ## Samsara (9)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Associate Product Manager](https://haszno.com/hu/allasok/kulso/752359) – United States · **77**
 - [Account Executive, Mid Market (Northeast)](https://haszno.com/hu/allasok/kulso/747701) – United States · **77**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747599) – United States · **77**
 - [Specialist Seller - Enterprise Select AI Products](https://haszno.com/hu/allasok/kulso/738378) – United States · **77**
-- [Mid-Market Account Executive - Public Sector (Northeast)](https://haszno.com/hu/allasok/kulso/738371) – United States · **77**
+- [Mid-Market Account Executive - Public Sector (Northeast)](https://haszno.com/hu/allasok/kulso/738371) – United States · **72**
 - [Specialist Seller - Tracking Label - Select Enterprise](https://haszno.com/hu/allasok/kulso/738369) – United States · **77**
-- [Mid-Market Account Executive - Public Sector (Southeast)](https://haszno.com/hu/allasok/kulso/738368) – United States · **77**
+- [Mid-Market Account Executive - Public Sector (Southeast)](https://haszno.com/hu/allasok/kulso/738368) – United States · **72**
 - [Sr. Manager, Core Operations](https://haszno.com/hu/allasok/kulso/652684) – United States · **70**
 - [Specialist Seller, Smart Trailers (Enterprise Core)](https://haszno.com/hu/allasok/kulso/622443) – United States · **70**
 
@@ -2117,7 +2042,7 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Solutions Engineer, Federal](https://haszno.com/hu/allasok/kulso/799892) – United States · remote · **76** · 🆕
-- [Software Engineer, Agent Systems](https://haszno.com/hu/allasok/kulso/791076) – New York, NY · **76** · 🆕
+- [Software Engineer, Agent Systems](https://haszno.com/hu/allasok/kulso/791076) – New York, NY · **76**
 
 ## Servbank (1)
 
@@ -2180,7 +2105,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [ABA Program Administration Authorization and Billing Associate](https://haszno.com/hu/allasok/kulso/793699) – United States · **70** · 🆕
+- [ABA Program Administration Authorization and Billing Associate](https://haszno.com/hu/allasok/kulso/793699) – United States · **70**
 
 ## Seward Farms (1)
 
@@ -2210,7 +2135,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Aviation Safety Data Analyst](https://haszno.com/hu/allasok/kulso/793695) – United States · **77** · 🆕
+- [Aviation Safety Data Analyst](https://haszno.com/hu/allasok/kulso/793695) – United States · **77**
 - [Senior Product Manager IATF 16949](https://haszno.com/hu/allasok/kulso/662105) – United States · **72**
 - [Sr Director, Business Development, NAM Agri Trade Services](https://haszno.com/hu/allasok/kulso/626849) – United States · **70**
 - [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **70**
@@ -3011,8 +2936,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Sr. Software Engineer I, Agent Engineering (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795535) – United States · remote · **78** · 🆕
-- [Sr. Software Engineer II, AI Experience (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795531) – United States · remote · **76** · 🆕
+- [Sr. Software Engineer I, Agent Engineering (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795535) – United States · remote · **78**
+- [Sr. Software Engineer II, AI Experience (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795531) – United States · remote · **76**
 - [Senior Manager, Indirect Tax](https://haszno.com/hu/allasok/kulso/790384) – United States · remote · **82**
 - [Senior Product Manager I – Finance &amp; Procurement Systems (Remote Eligible)](https://haszno.com/hu/allasok/kulso/790378) – United States · remote · **78**
 - [Software Engineer II, AI Experience (Remote Eligible)](https://haszno.com/hu/allasok/kulso/790315) – United States · remote · **78**
@@ -4519,12 +4444,6 @@ Haszno Score: **75**/100
 - [Channel Development Manager](https://haszno.com/hu/allasok/kulso/752296) – United States · **75**
 - [Channel Sales Manager](https://haszno.com/hu/allasok/kulso/752292) – United States · **75**
 - [Global Head of Sales Engineering](https://haszno.com/hu/allasok/kulso/752290) – United States · **75**
-
-## Storyblocks (1)
-
-Haszno Score: **65**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573448) – United States · **65**
 
 ## Storyblok (3)
 
@@ -7564,9 +7483,9 @@ Haszno Score: **68**/100
 
 ## Tribal EM (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Recruiter](https://haszno.com/hu/allasok/kulso/738499) – United States · **70**
+- [Recruiter](https://haszno.com/hu/allasok/kulso/738499) – United States · **65**
 
 ## Trident Seafoods Corporation (1)
 
@@ -8932,7 +8851,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive, Breadth Accounts](https://haszno.com/hu/allasok/kulso/793641) – United States · **70** · 🆕
+- [Account Executive, Breadth Accounts](https://haszno.com/hu/allasok/kulso/793641) – United States · **70**
 
 ## Verisk (1)
 
@@ -8978,9 +8897,9 @@ Haszno Score: **65**/100
 
 ## Versaterm (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/738496) – United States · **70**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/738496) – United States · **65**
 
 ## Vertex Inc. (1)
 
@@ -9849,12 +9768,6 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Agricultural Worker](https://haszno.com/hu/allasok/kulso/700116) – Macedon, NY · **77**
-
-## We Are Rosie (1)
-
-Haszno Score: **65**/100
-
-- [B2B Content Writer, Growth Marketing](https://haszno.com/hu/allasok/kulso/573395) – United States · **65**
 
 ## we-do-IT, Inc. (1)
 
@@ -11510,7 +11423,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Legal Assistant - IPDAS](https://haszno.com/hu/allasok/kulso/793648) – United States · **70** · 🆕
+- [Legal Assistant - IPDAS](https://haszno.com/hu/allasok/kulso/793648) – United States · **70**
 
 ## Zocks (3)
 

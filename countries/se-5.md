@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,570 open jobs · 2,770 companies · Haszno Score 76/100 · 🆕 529 new in 24 h
+12,570 open jobs · 2,770 companies · Haszno Score 76/100 · 🆕 449 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -624,10 +624,10 @@ Haszno Score: **83**/100
 
 - [myNanny barnvakt Västra Frölunda, nanny / barnpassning 1-2 dagar/vecka](https://haszno.com/hu/allasok/kulso/792672) – Göteborg · **84** · 🆕
 - [myNanny barnvakt Bonässund, nanny/barnpassning 3 gånger/vecka](https://haszno.com/hu/allasok/kulso/792671) – Örnsköldsvik · **84** · 🆕
-- [myNanny barnvakt Angered, nanny / barnpassning, 1-2 gånger/månad](https://haszno.com/hu/allasok/kulso/791270) – Göteborg · **84** · 🆕
-- [myNanny barnvakt Lund, nanny / barnpassning, 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/791268) – Lund · **84** · 🆕
-- [myNanny barnvakt Nacka Strand, nanny/barnpassning Heltid/dagtid](https://haszno.com/hu/allasok/kulso/791266) – Nacka · **84** · 🆕
-- [myNanny barnvakt Uppsala, nanny / barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/791264) – Uppsala · **84** · 🆕
+- [myNanny barnvakt Angered, nanny / barnpassning, 1-2 gånger/månad](https://haszno.com/hu/allasok/kulso/791270) – Göteborg · **84**
+- [myNanny barnvakt Lund, nanny / barnpassning, 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/791268) – Lund · **84**
+- [myNanny barnvakt Nacka Strand, nanny/barnpassning Heltid/dagtid](https://haszno.com/hu/allasok/kulso/791266) – Nacka · **84**
+- [myNanny barnvakt Uppsala, nanny / barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/791264) – Uppsala · **84**
 - [myNanny barnvakt Hjärup, nanny/barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/791249) – Staffanstorp · **84** · 🆕
 - [myNanny barnvakt Fjugesta, barnpassning 1-2 gånger/veckan](https://haszno.com/hu/allasok/kulso/791232) – Örebro · **84** · 🆕
 - [myNanny barnvakt Lidingö, nanny/barnpassning 1 gång/vecka](https://haszno.com/hu/allasok/kulso/775718) – Härryda · **84**

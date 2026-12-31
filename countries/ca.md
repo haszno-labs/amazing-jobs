@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-395 open jobs · 240 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+394 open jobs · 239 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,9 +75,9 @@ Haszno Score: **73**/100
 
 ## ALFACONSEIL.CA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Developer / Développeur.euse IA senior](https://haszno.com/hu/allasok/kulso/681792) – Montreal, Quebec, Canada · **69**
+- [AI Developer / Développeur.euse IA senior](https://haszno.com/hu/allasok/kulso/681792) – Montreal, Quebec, Canada · **64**
 
 ## AlgoSec (1)
 
@@ -248,11 +248,11 @@ Haszno Score: **73**/100
 
 ## Canada Soccer (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada · **73** · 🆕
 - [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada · **73**
-- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **73**
+- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **68**
 
 ## Canadian Climate Institute (1)
 
@@ -560,12 +560,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Major Account Manager- Communications Service Providers](https://haszno.com/hu/allasok/kulso/777965) – Canada · **77**
-
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Facilities Consultant - Architectural (Canada) Fully Bilingual in French/English](https://haszno.com/hu/allasok/kulso/573440) – Canada · **70**
 
 ## Fortrea (1)
 
@@ -1401,7 +1395,7 @@ Haszno Score: **74**/100
 
 ## Thomson Reuters (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **73**
@@ -1410,7 +1404,7 @@ Haszno Score: **75**/100
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **77**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **73**
-- [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **73**
+- [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **68**
 
 ## Thumbtack (1)
 
@@ -1505,9 +1499,9 @@ Haszno Score: **77**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **85**
+- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **80**
 
 ## Vessi (1)
 

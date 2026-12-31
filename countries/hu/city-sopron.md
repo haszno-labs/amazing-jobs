@@ -1,13 +1,12 @@
 # Sopron · Hungary – Magyarország
 
-17 open jobs · 14 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+17 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Pék](https://haszno.com/hu/allasok/kulso/794335) – Med Praxis Kft. – Sopron · **78** · 🆕
-- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Unix Auto Kft. – Sopron · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -81,7 +80,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **88**/100
 
-- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88** · 🆕
+- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88**
 
 ## VELUX (1)
 

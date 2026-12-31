@@ -1,10 +1,10 @@
 # India
 
-347 open jobs · 235 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+343 open jobs · 232 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Netrix Global – Pune Division, Maharashtra, India · remote · **76** · 🆕
 - [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – Conduent – India · **77** · 🆕
@@ -32,8 +32,6 @@
 - [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Codknox – Mohali district, India · **71** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792457) – IOT Solutions World – Gurgaon, Haryana, India · **71** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792454) – Mad Men Marketing India – Delhi, India · **73** · 🆕
-- [Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I](https://haszno.com/hu/allasok/kulso/793632) – NetApp – India · **70** · 🆕
-- [Technical Operations Manager](https://haszno.com/hu/allasok/kulso/793672) – Tarantula.net India Private Limited – India · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -157,12 +155,6 @@ Haszno Score: **80**/100
 
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/784768) – Bhopal, Madhya Pradesh, India · remote · **80**
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80**
-
-## Bayard Vacations (1)
-
-Haszno Score: **59**/100
-
-- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/582132) – Bengaluru, Karnataka, India · **59**
 
 ## Bayer (2)
 
@@ -426,14 +418,13 @@ Haszno Score: **73**/100
 
 - [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **73**
 
-## Ecolab (4)
+## Ecolab (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **73**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
-- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **66**
 
 ## Eicore (1)
 
@@ -935,7 +926,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I](https://haszno.com/hu/allasok/kulso/793632) – India · **70** · 🆕
+- [Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I](https://haszno.com/hu/allasok/kulso/793632) – India · **70**
 
 ## Netrix Global (1)
 
@@ -1168,12 +1159,6 @@ Haszno Score: **70**/100
 
 - [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – India · **70**
 
-## Saaki Argus and Averil Consulting (1)
-
-Haszno Score: **55**/100
-
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/582135) – Bangalore Urban, Karnataka, India · **55**
-
 ## Sage (2)
 
 Haszno Score: **70**/100
@@ -1222,12 +1207,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [SAP Systems Analyst, Supply Planning](https://haszno.com/hu/allasok/kulso/680070) – India · **65**
-
-## Shuru (1)
-
-Haszno Score: **65**/100
-
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558386) – Greater Bengaluru Area · **65**
 
 ## Siemens EDA (Siemens Digital Industries Software) (1)
 
@@ -1353,7 +1332,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Technical Operations Manager](https://haszno.com/hu/allasok/kulso/793672) – India · **78** · 🆕
+- [Technical Operations Manager](https://haszno.com/hu/allasok/kulso/793672) – India · **78**
 
 ## Tarini Consulting (1)
 

@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-86 open jobs · 54 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+88 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,6 +173,12 @@ Haszno Score: **65**/100
 
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65**
 
+## Land Transport Authority (LTA) Singapore (1)
+
+Haszno Score: **51**/100
+
+- [\[LTA-TRO\] SENIOR/ EXECUTIVE/ AI SOFTWARE DEVELOPER - TRANSPORT AI PROGRAMME](https://haszno.com/hu/allasok/kulso/810715) – Singapore · **51**
+
 ## Michael Page (1)
 
 Haszno Score: **61**/100
@@ -266,10 +272,11 @@ Haszno Score: **75**/100
 
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Singapore · **75** · 🆕
 
-## SAP (3)
+## SAP (4)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
+- [Full Stack Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services](https://haszno.com/hu/allasok/kulso/810716) – Singapore · **70**
 - [Backend Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services](https://haszno.com/hu/allasok/kulso/791074) – Singapore · **68**
 - [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68**
 - [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **61**

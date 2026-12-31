@@ -1,12 +1,8 @@
 # Indonesia – Indonézia
 
-22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+21 open jobs · 16 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Write Edge – Indonesia · **75** · 🆕
 
 ## AccorHotel (1)
 
@@ -63,12 +59,6 @@ Haszno Score: **83**/100
 
 - [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **83**
 
-## PT.Bina Kompetisi Indonesia (1)
-
-Haszno Score: **65**/100
-
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **65**
-
 ## Rebootmonkey (1)
 
 Haszno Score: **70**/100
@@ -105,7 +95,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Indonesia · **75**
-- [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Indonesia · **75** · 🆕
+- [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Indonesia · **75**
 
 ## WRS Health (3)
 

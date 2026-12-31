@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-544 open jobs · 252 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+543 open jobs · 252 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -883,11 +883,10 @@ Haszno Score: **82**/100
 
 - [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – Bytčická, Žilina · **82**
 
-## Lear Corporation (2)
+## Lear Corporation (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
-- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **61**
 - [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Plavecký Štvrtok · **71**
 
 ## LEKOS - Internet a televízia (1)

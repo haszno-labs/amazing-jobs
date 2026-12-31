@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-90 open jobs · 62 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+89 open jobs · 62 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -178,11 +178,10 @@ Haszno Score: **73**/100
 
 - [Skladník na 1 zmenu - VZV](https://haszno.com/hu/allasok/kulso/556173) – Senec · **73**
 
-## KUEHNE + NAGEL, s. r. o. (2)
+## KUEHNE + NAGEL, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Skladový Manipulant/Skladová Manipulantka - práca v Senci](https://haszno.com/hu/allasok/kulso/582567) – Diaľničná cesta 24, Senec · **61**
 - [Skladník/Skladníčka VZV (2 zmenná prevádzka) - príspevok na dopravu do zamestnania 87,50 - 122,50 €](https://haszno.com/hu/allasok/kulso/579075) – Diaľničná cesta 10C, Senec · **66**
 
 ## LAMA SK a. s. (2)

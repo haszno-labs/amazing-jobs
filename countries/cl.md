@@ -1,13 +1,12 @@
 # Chile
 
-28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Mindrift – Chile · **77** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Cencosud – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
 
 ## BairesDev (1)
 
@@ -33,9 +32,9 @@ Haszno Score: **71**/100
 
 ## Cencosud (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Las Condes, Santiago Metropolitan Region, Chile · **69** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/791077) – Las Condes, Santiago Metropolitan Region, Chile · **72**
 
 ## Fundación de Beneficencia Hogar de Cristo (1)
 

@@ -7976,9 +7976,9 @@ Haszno Score: **64**/100
 
 ## NEXT VISION s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Medior/Senior PPC specialista (ultimátní markeťák) 🐎🐎](https://haszno.com/hu/allasok/kulso/544370) – Czechia · **70**
+- [Medior/Senior PPC specialista (ultimátní markeťák) 🐎🐎](https://haszno.com/hu/allasok/kulso/544370) – Czechia · **66**
 
 ## Nextedy Systems s.r.o. (2)
 

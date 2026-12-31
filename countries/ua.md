@@ -73,10 +73,10 @@ Haszno Score: **65**/100
 
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808180) – Ukraine · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **72**
 
 ## Nextiva (2)
 

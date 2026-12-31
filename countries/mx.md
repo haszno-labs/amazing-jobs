@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-165 open jobs · 103 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
@@ -14,8 +14,6 @@
 - [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – MindTech – Mexico · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Sweat Pants Agency – Mexico · **73** · 🆕
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/793591) – Improvado – Mexico · **75** · 🆕
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/793659) – Valtech – Mexico · **75** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mindrift – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -251,12 +249,6 @@ Haszno Score: **73**/100
 
 - [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **73**
 
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **70**
-
 ## Grupak (1)
 
 Haszno Score: **65**/100
@@ -408,7 +400,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mexico · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mexico · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **70**
@@ -624,7 +616,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/793659) – Mexico · **75** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/793659) – Mexico · **75**
 
 ## Veralto (1)
 
