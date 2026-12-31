@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-513 open jobs · 258 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+513 open jobs · 258 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
 - [Key Account Manager pre MultiSport](https://haszno.com/hu/allasok/kulso/807379) – Benefit Systems Slovakia s.r.o. – Bratislava · **84** · 🆕
@@ -20,7 +20,6 @@
 - [Zástupca vedúceho predajne (M/Ž) Terno Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/807363) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
 - [Zástupca vedúceho predajne Terno (M/Ž) Most pri Bratislave](https://haszno.com/hu/allasok/kulso/807362) – TERNO real estate s.r.o. – Most pri Bratislave · **86** · 🆕
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava (Vajnory - ul. Osloboditeľská)](https://haszno.com/hu/allasok/kulso/807361) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
-- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 
 ## 1.day s.r.o. (7)
 
@@ -1737,7 +1736,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80** · 🆕
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80**
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **71**
 
 ## VERY GOODIES SK s. r. o. (1)

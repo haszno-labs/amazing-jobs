@@ -1,13 +1,8 @@
 # Ružinov · Slovakia – Szlovákia
 
-101 open jobs · 82 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+101 open jobs · 82 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 
 ## 42 s. r. o. (1)
 
@@ -194,8 +189,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **66**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66**
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66**
 
 ## INTERSPORT SK s. r. o. (1)
 

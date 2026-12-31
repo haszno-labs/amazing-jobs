@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-16 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+15 open jobs · 8 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,12 +37,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Norway · remote · **75**
-
-## Posten Bring AS (1)
-
-Haszno Score: **67**/100
-
-- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **67**
 
 ## Sopra Steria (5)
 

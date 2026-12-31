@@ -1,12 +1,28 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,480 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 57 new in 24 h
+3,485 open jobs · 1,268 companies · Haszno Score 74/100 · 🆕 64 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Church of Jesus Christ of Latter-day Saints (2)
+
+Haszno Score: **66**/100
+
+- [Family History Support Supervisor \| Remote - Europe Central Area \| Temporary, 12](https://haszno.com/hu/allasok/kulso/311905) – remote · **68**
+- [In-Field Mentor Trainer \| Remote (Europe Central) \| Temporary, 12 Months (Part-T](https://haszno.com/hu/allasok/kulso/1937) – remote · **64**
+
+## The Emmes Company, LLC (4)
+
+Haszno Score: **81**/100
+
+- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **81**
+- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **81**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **81**
 
 ## The Flex (2)
 
@@ -574,9 +590,9 @@ Haszno Score: **80**/100
 
 ## Vega (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **73**
+- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **71**
 
 ## Velixo (1)
 
@@ -644,14 +660,14 @@ Haszno Score: **75**/100
 
 ## Veta Virtual (19)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
-- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
+- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **74**
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **72**
 - [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
 - [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **74**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **76**
@@ -668,10 +684,10 @@ Haszno Score: **74**/100
 
 ## Vetric (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **77** · 🆕
-- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/494017) – remote · **74**
+- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/808360) – remote · **83** · 🆕
+- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **79** · 🆕
 
 ## VGW (1)
 

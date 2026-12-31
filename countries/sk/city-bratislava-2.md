@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,609 open jobs · 1,006 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+2,609 open jobs · 1,006 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,10 +83,10 @@ Haszno Score: **62**/100
 
 ## Zurich Insurance (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82**
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **77**
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **75**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 

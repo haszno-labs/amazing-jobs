@@ -364,9 +364,9 @@ Haszno Score: **63**/100
 
 ## Essity (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **72**
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **67**
 
 ## Essity Slovakia, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 460 new in 24 h
+10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 452 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11341,11 +11341,11 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Associate Demand Generation Manager](https://haszno.com/hu/allasok/kulso/795550) – United States · remote · **78** · 🆕
-- [Head of Data Feeds](https://haszno.com/hu/allasok/kulso/795547) – United States · remote · **78** · 🆕
-- [Insights Associate - Retail](https://haszno.com/hu/allasok/kulso/795544) – United States · remote · **80** · 🆕
-- [Organic Growth Manager, SEO &amp; AEO](https://haszno.com/hu/allasok/kulso/795542) – United States · remote · **78** · 🆕
-- [Product Counsel](https://haszno.com/hu/allasok/kulso/795541) – United States · remote · **80** · 🆕
+- [Associate Demand Generation Manager](https://haszno.com/hu/allasok/kulso/795550) – United States · remote · **78**
+- [Head of Data Feeds](https://haszno.com/hu/allasok/kulso/795547) – United States · remote · **78**
+- [Insights Associate - Retail](https://haszno.com/hu/allasok/kulso/795544) – United States · remote · **80**
+- [Organic Growth Manager, SEO &amp; AEO](https://haszno.com/hu/allasok/kulso/795542) – United States · remote · **78**
+- [Product Counsel](https://haszno.com/hu/allasok/kulso/795541) – United States · remote · **80**
 - [Senior Sales Executive, Strategic Banking](https://haszno.com/hu/allasok/kulso/573000) – United States · remote · **73**
 - [Solutions Engineering Analyst](https://haszno.com/hu/allasok/kulso/572997) – United States · remote · **73**
 

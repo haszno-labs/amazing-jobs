@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-564 open jobs · 353 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+567 open jobs · 356 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – BookXchange – Hungary · **61** · 🆕
 - [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
@@ -26,8 +26,6 @@
 - [Medior Projektmenedzser](https://haszno.com/hu/allasok/kulso/794368) – Lvc Diamond Kft. – Budapest · **83** · 🆕
 - [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Avalon Park Kft. – Miskolc · **78** · 🆕
 - [Product Operations Coordinator](https://haszno.com/hu/allasok/kulso/794382) – Adecco Kft. – Budapest · **85** · 🆕
-- [Csoportvezető](https://haszno.com/hu/allasok/kulso/794384) – Trenkwalder – Jaszarokszallas · **77** · 🆕
-- [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Lpp Hungary Kft. – Fót · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -147,6 +145,12 @@ Haszno Score: **70**/100
 
 - [Termékengedélyeztetési koordinátor](https://haszno.com/hu/allasok/kulso/234074) – Budapest · **70**
 
+## Balassagyarmat Kistérség Többcélú Társulása (1)
+
+Haszno Score: **75**/100
+
+- [Intézményvezető](https://haszno.com/hu/allasok/kulso/808907) – Balassagyarmat · **75**
+
 ## Baptista Tevekeny Szeretet Misszio (1)
 
 Haszno Score: **75**/100
@@ -158,6 +162,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **78**
+
+## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
+
+Haszno Score: **88**/100
+
+- [Áruázvezető-helyettes – Budaörs](https://haszno.com/hu/allasok/kulso/808891) – Budaörs · **88**
 
 ## Bayer Hungaria Kft. (1)
 
@@ -890,6 +900,12 @@ Haszno Score: **76**/100
 
 - [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Gyula · **76**
 
+## Howmet-Köfém Kft. (1)
+
+Haszno Score: **84**/100
+
+- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/808910) – Székesfehérvár · **84**
+
 ## Hoya Vision Care (1)
 
 Haszno Score: **78**/100
@@ -1167,7 +1183,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Fót · **88** · 🆕
+- [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Fót · **88**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
 - [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **75**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **78**
@@ -1553,10 +1569,10 @@ Haszno Score: **65**/100
 
 ## Oms Retail Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Hungary · **71**
-- [Projektvezető gyakornok – vezetői utánpótlásprogram német nyelvtudással](https://haszno.com/hu/allasok/kulso/660521) – Hungary · **73**
+- [Projektvezető gyakornok – vezetői utánpótlásprogram német nyelvtudással](https://haszno.com/hu/allasok/kulso/660521) – Hungary · **71**
 
 ## Omterra (2)
 
@@ -1820,9 +1836,9 @@ Haszno Score: **70**/100
 
 ## Salio Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pácienskoordinátor](https://haszno.com/hu/allasok/kulso/660596) – Budapest · **73**
+- [Pácienskoordinátor](https://haszno.com/hu/allasok/kulso/660596) – Budapest · **71**
 
 ## Samsonite Hungaria Kft. (1)
 
@@ -2116,7 +2132,7 @@ Haszno Score: **81**/100
 Haszno Score: **71**/100
 
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/794484) – Hungary · **69**
-- [Csoportvezető](https://haszno.com/hu/allasok/kulso/794384) – Jaszarokszallas · **77** · 🆕
+- [Csoportvezető](https://haszno.com/hu/allasok/kulso/794384) – Jaszarokszallas · **77**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Pécs · **77**
 - [Cash and Bank Payment Supervisor](https://haszno.com/hu/allasok/kulso/769725) – Hungary · **69**
 - [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **64**
@@ -2191,9 +2207,9 @@ Haszno Score: **81**/100
 
 ## VAS MEGYEI KORMÁNYHIVATAL (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Vasvár · **80**
+- [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Vasvár · **75**
 
 ## Veeva Systems (3)
 

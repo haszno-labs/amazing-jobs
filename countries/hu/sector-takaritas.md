@@ -45,9 +45,9 @@ Haszno Score: **78**/100
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **88**
+- [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **90**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 

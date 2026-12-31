@@ -1,12 +1,11 @@
 # Marketing · Hungary – Magyarország
 
-160 open jobs · 108 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Senior Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/808280) – Meister – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **75** · 🆕
 - [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Job Szemelyzeti Tanacsado Kft. – Hungary · **75** · 🆕
 - [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Tesco Global Zrt. – Budaörs · **85** · 🆕
@@ -134,7 +133,7 @@ Haszno Score: **73**/100
 
 ## DEPT® (16)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82**
@@ -147,7 +146,7 @@ Haszno Score: **87**/100
 - [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **86**
 - [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/602989) – Budapest · **88**
 - [PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/602988) – Budapest · **88**
-- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/602987) – Budapest, Skopje · **91**
+- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/602987) – Budapest, Skopje · **88**
 - [Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602986) – Budapest · **86**
 - [Paid Social Advertising Trainee](https://haszno.com/hu/allasok/kulso/602985) – Budapest · **93**
 - [Mid/Senior Motion Designer](https://haszno.com/hu/allasok/kulso/602982) – Budapest · **88**
@@ -430,12 +429,6 @@ Haszno Score: **85**/100
 
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/750191) – Budapest · **85**
 
-## Meister (1)
-
-Haszno Score: **75**/100
-
-- [Senior Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/808280) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **75** · 🆕
-
 ## Meta Hungary Kft. (2)
 
 Haszno Score: **77**/100
@@ -486,7 +479,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **78**
+- [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **76**
 - [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – Budapest · **78**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **81**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **83**

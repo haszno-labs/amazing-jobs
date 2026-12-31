@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+24 open jobs · 22 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,12 +93,6 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **83**
-
-## Oppstar Berhad (1)
-
-Haszno Score: **63**/100
-
-- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **63**
 
 ## Parexel (1)
 

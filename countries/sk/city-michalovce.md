@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Convatec (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **69**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **64**
 
 ## ELEKTROCONNECT, s.r.o. (1)
 

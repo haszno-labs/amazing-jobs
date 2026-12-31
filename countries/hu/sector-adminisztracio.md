@@ -1,18 +1,15 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Belvaros Lipotvaros Egeszsegugyi – Szolgalat · **70** · 🆕
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
 - [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [EHS Asszisztens](https://haszno.com/hu/allasok/kulso/794470) – Melon Hr Technology Kft. – Budapest · **88** · 🆕
-- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
-- [Szenior értékpapír ügyintéző](https://haszno.com/hu/allasok/kulso/803274) – Richter Gedeon Nyrt. – Budapest · **88** · 🆕
-- [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -596,7 +593,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83** · 🆕
+- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83**
 
 ## IFF (1)
 
@@ -861,7 +858,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Hungary · **77** · 🆕
+- [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Hungary · **77**
 - [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Hungary · **77** · 🆕
 - [HR kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/789201) – Budapest VIII. · **86**
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/775641) – Budapest · **84**
@@ -1154,7 +1151,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **88**/100
 
-- [Szenior értékpapír ügyintéző](https://haszno.com/hu/allasok/kulso/803274) – Budapest · **88** · 🆕
+- [Szenior értékpapír ügyintéző](https://haszno.com/hu/allasok/kulso/803274) – Budapest · **88**
 
 ## Rohlik Group (1)
 

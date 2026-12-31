@@ -2445,12 +2445,12 @@ Haszno Score: **75**/100
 
 ## Vertiv (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **73**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **68**
 
 ## Vertiv Slovakia, a. s. (8)
 

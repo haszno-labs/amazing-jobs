@@ -6,9 +6,9 @@
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – Szigetszentmiklós · **83**
+- [Szakeladó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/796290) – Szigetszentmiklós · **86**
 
 ## Eco Tech Vision Kft. (1)
 

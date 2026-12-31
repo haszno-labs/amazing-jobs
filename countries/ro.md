@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,944 open jobs · 552 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+1,943 open jobs · 552 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Manipulant marfă Bucureşti Sun Plaza Mall](https://haszno.com/hu/allasok/kulso/806100) – dm – București · **74** · 🆕
 - [OPERATOR PRODUCȚIE \| Debitare și prelucrare profile din aluminiu](https://haszno.com/hu/allasok/kulso/805583) – TECH-CON INDUSTRY SRL – Ilfov · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Mindrift – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Mindrift – Romania · **77** · 🆕
 - [Global Sales Transformation Professional](https://haszno.com/hu/allasok/kulso/793571) – Freudenberg Group – Romania · **75** · 🆕
-- [Reprezentant Vânzări Soluții AI pentru Imagistică Medicală](https://haszno.com/hu/allasok/kulso/789222) – MEDICAL CORP SRL – București · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1094,9 +1093,9 @@ Haszno Score: **70**/100
 - [Dulgheri-constructii](https://haszno.com/hu/allasok/kulso/556437) – Brașov · **71**
 - [Operator MUSA (fabrica)](https://haszno.com/hu/allasok/kulso/548057) – Brașov · **71**
 - [Stivuitorist fabrica- Brasov](https://haszno.com/hu/allasok/kulso/547852) – Brașov · **69**
-- [Process Engineer – PUR Injection](https://haszno.com/hu/allasok/kulso/547851) – Brașov · **72**
-- [Operator CNC freza/strung-UNICATE](https://haszno.com/hu/allasok/kulso/547850) – Brașov · **74**
-- [Maseur intretinere si relaxare](https://haszno.com/hu/allasok/kulso/547843) – Miercurea Ciuc · **72**
+- [Process Engineer – PUR Injection](https://haszno.com/hu/allasok/kulso/547851) – Brașov · **69**
+- [Operator CNC freza/strung-UNICATE](https://haszno.com/hu/allasok/kulso/547850) – Brașov · **71**
+- [Maseur intretinere si relaxare](https://haszno.com/hu/allasok/kulso/547843) – Miercurea Ciuc · **69**
 
 ## Dala HR (5)
 
@@ -2025,9 +2024,9 @@ Haszno Score: **72**/100
 
 ## GSR GRUP SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Operator masina digitala de stantat etichete](https://haszno.com/hu/allasok/kulso/547842) – Cluj-Napoca · **77**
+- [Operator masina digitala de stantat etichete](https://haszno.com/hu/allasok/kulso/547842) – Cluj-Napoca · **74**
 
 ## HARTING (19)
 
@@ -2169,12 +2168,11 @@ Haszno Score: **77**/100
 
 - [Secretar Asistent Director](https://haszno.com/hu/allasok/kulso/607164) – Ghimbav · **77**
 
-## ICON plc (2)
+## ICON (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **70**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **74**
 
 ## ID INTELLIGENCE SRL (5)
 
@@ -2802,7 +2800,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **77**/100
 
-- [Reprezentant Vânzări Soluții AI pentru Imagistică Medicală](https://haszno.com/hu/allasok/kulso/789222) – București · **77** · 🆕
+- [Reprezentant Vânzări Soluții AI pentru Imagistică Medicală](https://haszno.com/hu/allasok/kulso/789222) – București · **77**
 
 ## MEDIST S.R.L. (1)
 
@@ -2849,9 +2847,9 @@ Haszno Score: **69**/100
 
 ## Mesopotamia (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Store/Crew Manager-Restaurant Mesopotamia Alba Iulia](https://haszno.com/hu/allasok/kulso/547844) – Alba Iulia · **69**
+- [Store/Crew Manager-Restaurant Mesopotamia Alba Iulia](https://haszno.com/hu/allasok/kulso/547844) – Alba Iulia · **66**
 
 ## MHP (7)
 
@@ -3083,9 +3081,9 @@ Haszno Score: **72**/100
 
 ## NOV (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Asistent Atelier (Workshop Assistant)](https://haszno.com/hu/allasok/kulso/547849) – Ploiești · **69**
+- [Asistent Atelier (Workshop Assistant)](https://haszno.com/hu/allasok/kulso/547849) – Ploiești · **66**
 
 ## NOVAPANE SRL (1)
 
@@ -3246,10 +3244,10 @@ Haszno Score: **69**/100
 
 ## PERRIGO ROMÂNIA S.R.L. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Key Account Manager -Bucuresti](https://haszno.com/hu/allasok/kulso/612552) – București · **74**
-- [Reprezentant Vanzari Farma- Dolj, Gorj, Mehedinti](https://haszno.com/hu/allasok/kulso/547848) – Craiova · **72**
+- [Reprezentant Vanzari Farma- Dolj, Gorj, Mehedinti](https://haszno.com/hu/allasok/kulso/547848) – Craiova · **69**
 
 ## PET PRODUCT SRL (2)
 
@@ -4350,16 +4348,16 @@ Haszno Score: **69**/100
 
 ## TP Romania (8)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Customer Support - French - Hybrid Brasov](https://haszno.com/hu/allasok/kulso/772337) – Romania · remote · **82**
 - [Customer Support - Italian - REMOTE](https://haszno.com/hu/allasok/kulso/772335) – Romania · remote · **80**
 - [Content Moderator - Italian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/621634) – Brașov · **73**
 - [Content Moderator - Hungarian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/608698) – Brașov · **78**
 - [Internal- Operations Manager with Mandarin &amp; English-Brașov or Bucharest, Romania \| Work from Office](https://haszno.com/hu/allasok/kulso/556420) – București · **73**
-- [FRENCH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547847) – Brașov · **78**
-- [SPANISH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547846) – Brașov · **78**
-- [Customer Support - German - Brasov - ON SITE](https://haszno.com/hu/allasok/kulso/547845) – Brașov · **78**
+- [FRENCH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547847) – Brașov · **75**
+- [SPANISH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547846) – Brașov · **75**
+- [Customer Support - German - Brasov - ON SITE](https://haszno.com/hu/allasok/kulso/547845) – Brașov · **75**
 
 ## TRANS GLOBAL CONECT S.R.L. (1)
 
@@ -4431,9 +4429,9 @@ Haszno Score: **68**/100
 
 ## UniCredit Bank (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [🎯 Relationship Manager Prime](https://haszno.com/hu/allasok/kulso/683140) – București · **82**
+- [🎯 Relationship Manager Prime](https://haszno.com/hu/allasok/kulso/683140) – București · **80**
 - [Key Accounts Sales Manager](https://haszno.com/hu/allasok/kulso/633422) – București · **80**
 
 ## UNIVERSAL ALLOY CORPORATION EUROPE SRL (1)

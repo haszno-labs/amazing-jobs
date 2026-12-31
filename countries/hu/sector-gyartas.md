@@ -835,10 +835,10 @@ Haszno Score: **78**/100
 
 ## Profession Services (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **72**
-- [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **75**
+- [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **72**
 
 ## Prohuman Zrt. (4)
 

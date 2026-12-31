@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 460 new in 24 h
+10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 452 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (460)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (452)
 
 - [QA Test Engineer](https://haszno.com/hu/allasok/kulso/808152) – VivSoft Technologies – United States · **77** · 🆕
 - [Senior Accessibility Specialist](https://haszno.com/hu/allasok/kulso/808151) – Miles Partnership – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Call Center Representative - Call Center](https://haszno.com/hu/allasok/kulso/808218) – Providence – United States · **73** · 🆕
 - [Senior Epic Applications Analyst-Virtual Health](https://haszno.com/hu/allasok/kulso/808217) – Northwell Health – United States · **70** · 🆕
 - [Senior Tax Accountant III](https://haszno.com/hu/allasok/kulso/808219) – Polston Tax Resolution &amp; Accounting – United States · **70** · 🆕
-- … 420 more, marked 🆕 in the company list (all parts)
+- … 412 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -4611,7 +4611,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Senior Security Operations Engineer](https://haszno.com/hu/allasok/kulso/795548) – United States · remote · **78** · 🆕
+- [Senior Security Operations Engineer](https://haszno.com/hu/allasok/kulso/795548) – United States · remote · **78**
 
 ## Betterway Plantation (1)
 
@@ -8440,9 +8440,9 @@ Haszno Score: **64**/100
 
 ## Charles Schwab (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior Software Engineer, AI Solutions Engineering - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/579977) – Austin, TX · **66**
+- [Senior Software Engineer, AI Solutions Engineering - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/579977) – Austin, TX · **61**
 
 ## Charlie and Sons Landscapes Inc (1)
 

@@ -1,17 +1,16 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 54 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+82 open jobs · 54 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
 - [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Rack Auto Kft. – Székesfehérvár · **78** · 🆕
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Grafton Recruitment – Székesfehérvár · **77** · 🆕
 - [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
-- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -138,10 +137,11 @@ Haszno Score: **78**/100
 
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78**
 
-## Howmet-Köfém Kft. (2)
+## Howmet-Köfém Kft. (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
+- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/808910) – Székesfehérvár · **84**
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/806008) – Székesfehérvár · remote · **86**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/806001) – Székesfehérvár · **88**
 
@@ -150,7 +150,7 @@ Haszno Score: **87**/100
 Haszno Score: **82**/100
 
 - [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Székesfehérvár · **83** · 🆕
-- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83** · 🆕
+- [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83**
 - [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
 
 ## Inovance Technology Hungary Kft. (1)

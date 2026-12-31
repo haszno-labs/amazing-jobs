@@ -93,9 +93,9 @@ Haszno Score: **83**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **86**
 
 ## Rheinmetall (8)
 

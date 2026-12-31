@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-394 open jobs · 240 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+394 open jobs · 240 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Walmart - Internal – Canada · **77** · 🆕
 - [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Chartwell Retirement Residences – Canada · **70** · 🆕
@@ -27,7 +27,6 @@
 - [Care Coach Bilingual - ASG (Remote, New Brunswick, CA)](https://haszno.com/hu/allasok/kulso/798426) – Foundever – Canada · **75** · 🆕
 - [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – One World Global Services – Canada · **77** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Improvado – Canada · **75** · 🆕
-- [Software Engineer, Automation and Integrations (Legal Technology)](https://haszno.com/hu/allasok/kulso/795545) – BetterUp – Canada · remote · **74** · 🆕
 
 ## 3Y Health (3)
 
@@ -192,9 +191,9 @@ Haszno Score: **75**/100
 
 ## AVIDA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **71**
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **69**
 
 ## Banyan Software (1)
 
@@ -206,13 +205,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Software Engineer, Automation and Integrations (Legal Technology)](https://haszno.com/hu/allasok/kulso/795545) – Canada · remote · **74** · 🆕
+- [Software Engineer, Automation and Integrations (Legal Technology)](https://haszno.com/hu/allasok/kulso/795545) – Canada · remote · **74**
 
 ## Bloomberg (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior Applied AI Engineer - Artificial Intelligence](https://haszno.com/hu/allasok/kulso/662695) – Toronto, Ontario, Canada · **69**
+- [Senior Applied AI Engineer - Artificial Intelligence](https://haszno.com/hu/allasok/kulso/662695) – Toronto, Ontario, Canada · **64**
 
 ## BlueTuskr (1)
 

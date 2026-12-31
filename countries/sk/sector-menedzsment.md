@@ -519,9 +519,9 @@ Haszno Score: **79**/100
 
 ## Bloomreach (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **60**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 
@@ -1266,9 +1266,9 @@ Haszno Score: **64**/100
 
 ## Frequentis (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **75**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (1)
 
@@ -3911,10 +3911,10 @@ Haszno Score: **79**/100
 
 ## Zurich Insurance (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82**
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **77**
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **75**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (7)
 

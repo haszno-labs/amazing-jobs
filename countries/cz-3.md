@@ -3245,10 +3245,10 @@ Haszno Score: **57**/100
 
 ## Sprinx Systems, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/544372) – Praha · **77**
-- [Manažer/ka marketingu divize Sprinx Pharma](https://haszno.com/hu/allasok/kulso/544371) – Praha · **77**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/544372) – Praha · **73**
+- [Manažer/ka marketingu divize Sprinx Pharma](https://haszno.com/hu/allasok/kulso/544371) – Praha · **73**
 
 ## SPUSTAV s.r.o. (1)
 

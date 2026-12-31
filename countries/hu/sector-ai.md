@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-52 open jobs · 35 companies · Haszno Score 77/100
+51 open jobs · 34 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,12 +194,6 @@ Haszno Score: **82**/100
 Haszno Score: **79**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/44101) – Budapest, Budapest, Hungary · **79**
-
-## Sogelink Group (1)
-
-Haszno Score: **61**/100
-
-- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **61**
 
 ## Telekom HU (1)
 

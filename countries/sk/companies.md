@@ -2142,9 +2142,9 @@ Haszno Score: **69**/100
 
 ## AUTO EXTRA (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71**
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **66**
 - [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **71**
 
 ## Auto Gábriel, s r.o. Košice (1)
@@ -3465,11 +3465,11 @@ Haszno Score: **68**/100
 
 ## Bloomreach (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **60**
 
 ## BMZ a.s. (1)
 
@@ -4067,10 +4067,10 @@ Haszno Score: **75**/100
 
 ## capco (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **73**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **71**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **68**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **66**
 
 ## CAPEXUS SK s.r.o. (2)
 
@@ -4700,10 +4700,10 @@ Haszno Score: **68**/100
 
 ## Cisco (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **73**
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **73**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **68**
 
 ## City Dental Clinic s.r.o. (2)
 
@@ -5050,9 +5050,9 @@ Haszno Score: **74**/100
 
 ## Convatec (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **69**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **64**
 
 ## CoolPeople s. r. o. (1)
 
@@ -5198,11 +5198,11 @@ Haszno Score: **79**/100
 
 ## Covestro (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78** · 🆕
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78** · 🆕
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **78**
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **73**
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **80**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
 
@@ -7102,10 +7102,10 @@ Haszno Score: **76**/100
 
 ## DXC Technology (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **75**
-- [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **80**
+- [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **75**
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **82**
 - [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **75**
 - [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **66**

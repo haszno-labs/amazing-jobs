@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-346 open jobs · 230 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+348 open jobs · 231 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Iyuno – Budapest · **75** · 🆕
 - [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. – Maglod · **78** · 🆕
@@ -15,7 +15,6 @@
 - [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Unix Auto Kft. – Sopron · **88** · 🆕
 - [Anyaggazdálkodó](https://haszno.com/hu/allasok/kulso/794432) – Bpw Hungaria Kft. – Szombathely · **78** · 🆕
 - [Fogyóeszköz beszerző](https://haszno.com/hu/allasok/kulso/794435) – Samsung Sdi Magyarország Zrt. – Göd · **83** · 🆕
-- [Homlokvillás Targoncavezető – Gyál – két műszak](https://haszno.com/hu/allasok/kulso/794436) – Hopi Hungaria Kft. – Gyál · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -213,6 +212,12 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [Közbeszerzési és beszerzési osztályvezető](https://haszno.com/hu/allasok/kulso/467543) – Budapest · **80**
+
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [ANYAGMOZGATÓ](https://haszno.com/hu/allasok/kulso/808901) – Budapest · **86**
 
 ## Burgonya és Mas Zrt. (1)
 
@@ -593,7 +598,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Homlokvillás Targoncavezető – Gyál – két műszak](https://haszno.com/hu/allasok/kulso/794436) – Gyál · **78** · 🆕
+- [Homlokvillás Targoncavezető – Gyál – két műszak](https://haszno.com/hu/allasok/kulso/794436) – Gyál · **78**
 
 ## HQ Magyarorszag (1)
 
@@ -1110,14 +1115,15 @@ Haszno Score: **65**/100
 
 - [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **65**
 
-## POSTAAUTÓ DUNA ZRT. (4)
+## POSTAAUTÓ DUNA ZRT. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **84**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **84**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **77**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/808877) – Szeged · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **86**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **79**
 
 ## Precipart SA (1)
 

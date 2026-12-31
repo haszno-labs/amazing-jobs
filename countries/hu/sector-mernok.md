@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-244 open jobs · 173 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+244 open jobs · 173 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
@@ -18,8 +18,6 @@
 - [Elektrotechnikus - Kutatási és Fejlesztési területre](https://haszno.com/hu/allasok/kulso/794473) – Unix Auto Kft. – Budapest · **88** · 🆕
 - [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/794400) – Vertikal Group Nyrt. – Dombovar · **78** · 🆕
 - [Preparatív/szintetikus laboratóriumi mérnök](https://haszno.com/hu/allasok/kulso/790511) – EUROAPI – Budapest · **84** · 🆕
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
-- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -185,8 +183,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85** · 🆕
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85** · 🆕
+- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **80**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
 
@@ -404,9 +402,9 @@ Haszno Score: **77**/100
 
 ## Grafton (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **72**
+- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **70**
 
 ## Green Support Kft. (1)
 
@@ -727,9 +725,9 @@ Haszno Score: **76**/100
 
 ## Nof Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **78**
+- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **76**
 
 ## Omterra (1)
 

@@ -6,13 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
-## VERY GOODIES SK s. r. o. (2)
-
-Haszno Score: **71**/100
-
-- [Pracovník zákazníckeho centra/ Fakturant](https://haszno.com/hu/allasok/kulso/651144) – Bratislava · **74**
-- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **67**
-
 ## Veselá veda Slovensko o.z. (5)
 
 Haszno Score: **72**/100
@@ -1772,10 +1765,10 @@ Haszno Score: **65**/100
 
 ## Zurich Insurance (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82**
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **77**
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **75**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 

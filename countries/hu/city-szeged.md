@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-41 open jobs · 36 companies · Haszno Score 78/100
+42 open jobs · 37 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -181,6 +181,12 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83**
+
+## POSTAAUTÓ DUNA ZRT. (1)
+
+Haszno Score: **86**/100
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/808877) – Szeged · **86**
 
 ## Securitas (1)
 

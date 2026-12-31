@@ -6016,11 +6016,11 @@ Haszno Score: **81**/100
 
 ## Pro Diagnostic Group, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Finančný/á kontrolór/ka](https://haszno.com/hu/allasok/kulso/585394) – Mlynské nivy, Bratislava · **79**
 - [Asistent/ka tímu prevádzkového oddelenia](https://haszno.com/hu/allasok/kulso/553746) – Mlynské nivy, Bratislava · **79**
-- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **66**
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **61**
 
 ## Pro Futuro Consulting (1)
 

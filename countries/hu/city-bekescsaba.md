@@ -69,9 +69,9 @@ Haszno Score: **88**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **72**
+- [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **70**
 
 ## Unicredit Bank Zrt. (1)
 

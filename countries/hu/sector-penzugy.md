@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-364 open jobs · 219 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+364 open jobs · 219 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76** · 🆕
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – TAKKT Group – Budapest · **80** · 🆕
@@ -20,9 +20,6 @@
 - [Kontroller](https://haszno.com/hu/allasok/kulso/803270) – Beck And Partners Kft. – Törökbálint · **85** · 🆕
 - [Irodavezető és pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/794409) – Melon Hr Technology Kft. – Dunaújváros · **88** · 🆕
 - [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
-- [Költségvetési-pénzügyi koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/803272) – Nyirbatori Polgarmesteri Hivatal – Nyirbator · **78** · 🆕
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/803273) – P S Pipes Kft. – Nagykanizsa · **78** · 🆕
-- [Senior Controller](https://haszno.com/hu/allasok/kulso/803275) – Adecco Kft. – Sirok · **85** · 🆕
 
 ## ABBYY (15)
 
@@ -61,7 +58,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **83**/100
 
-- [Senior Controller](https://haszno.com/hu/allasok/kulso/803275) – Sirok · **85** · 🆕
+- [Senior Controller](https://haszno.com/hu/allasok/kulso/803275) – Sirok · **85**
 - [Szenior könyvelő](https://haszno.com/hu/allasok/kulso/678693) – Budapest · **80**
 
 ## adm Group (1)
@@ -818,10 +815,10 @@ Haszno Score: **63**/100
 
 ## Lifelancer (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3308) – Hungary · remote · **76**
-- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3300) – Hungary · remote · **76**
+- [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3308) – Hungary · remote · **73**
+- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3300) – Hungary · remote · **73**
 
 ## Liszt Ferenc Zeneművészeti Egyetem (2)
 
@@ -1032,7 +1029,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Költségvetési-pénzügyi koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/803272) – Nyirbator · **78** · 🆕
+- [Költségvetési-pénzügyi koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/803272) – Nyirbator · **78**
 
 ## Nyirsegviz Zrt. (1)
 
@@ -1068,7 +1065,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/803273) – Nagykanizsa · **78** · 🆕
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/803273) – Nagykanizsa · **78**
 
 ## Pannonjob Kft. (1)
 

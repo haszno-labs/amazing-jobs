@@ -1,14 +1,8 @@
 # Komárom · Hungary – Magyarország
 
-19 open jobs · 8 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+19 open jobs · 8 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
-- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -20,9 +14,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85** · 🆕
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85** · 🆕
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Komárom · **85** · 🆕
+- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Komárom · **85**
 - [IT technikus](https://haszno.com/hu/allasok/kulso/781636) – Komárom · **85**
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **75**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **80**

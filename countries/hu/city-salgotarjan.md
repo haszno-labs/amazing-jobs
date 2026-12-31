@@ -72,9 +72,9 @@ Haszno Score: **62**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **84**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **86**
 
 ## Raiffeisen Bank Zrt. (1)
 

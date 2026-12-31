@@ -1,6 +1,6 @@
 # Vác · Hungary – Magyarország
 
-19 open jobs · 9 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+18 open jobs · 8 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,12 +59,6 @@ Haszno Score: **69**/100
 Haszno Score: **58**/100
 
 - [Chef du service télécommunication, systèmes et réseaux (H/F)](https://haszno.com/hu/allasok/kulso/710055) – Vác · **58**
-
-## Váci Tankerületi Központ (1)
-
-Haszno Score: **70**/100
-
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **70**
 
 ## Zollner Kft. (3)
 

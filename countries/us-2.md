@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 460 new in 24 h
+10,641 open jobs · 7,605 companies · Haszno Score 72/100 · 🆕 452 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2664,10 +2664,10 @@ Haszno Score: **76**/100
 
 ## ExtraHop (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Sales Engineer, Financial Services](https://haszno.com/hu/allasok/kulso/661501) – United States · remote · **75**
-- [Senior Software Engineer \| Framework](https://haszno.com/hu/allasok/kulso/661497) – United States · remote · **75**
+- [Senior Sales Engineer, Financial Services](https://haszno.com/hu/allasok/kulso/661501) – United States · remote · **73**
+- [Senior Software Engineer \| Framework](https://haszno.com/hu/allasok/kulso/661497) – United States · remote · **73**
 - [Principal Software Engineer \| MLI](https://haszno.com/hu/allasok/kulso/656867) – United States · remote · **75**
 - [Regional Sales Manager, Federal](https://haszno.com/hu/allasok/kulso/656862) – United States · remote · **75**
 
@@ -3490,8 +3490,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Director, New Vertical Sales - Auto Loans](https://haszno.com/hu/allasok/kulso/795549) – United States · remote · **81** · 🆕
-- [Senior Director, New Vertical Sales- Mortgage](https://haszno.com/hu/allasok/kulso/795546) – United States · remote · **81** · 🆕
+- [Director, New Vertical Sales - Auto Loans](https://haszno.com/hu/allasok/kulso/795549) – United States · remote · **81**
+- [Senior Director, New Vertical Sales- Mortgage](https://haszno.com/hu/allasok/kulso/795546) – United States · remote · **81**
 - [Senior Security Engineer, IT Security](https://haszno.com/hu/allasok/kulso/684007) – United States · remote · **82**
 
 ## Flight Centre Travel Group (12)
@@ -6496,10 +6496,10 @@ Haszno Score: **73**/100
 
 ## Grove Collaborative (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Lead, Owned Brands](https://haszno.com/hu/allasok/kulso/661503) – United States · remote · **69**
-- [Organic Content Manager](https://haszno.com/hu/allasok/kulso/661498) – United States · remote · **71**
+- [Lead, Owned Brands](https://haszno.com/hu/allasok/kulso/661503) – United States · remote · **67**
+- [Organic Content Manager](https://haszno.com/hu/allasok/kulso/661498) – United States · remote · **69**
 
 ## GROWMARK, Inc. (5)
 
@@ -12777,9 +12777,9 @@ Haszno Score: **64**/100
 
 ## Klaviyo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Principal Engineer, Enterprise Scalability](https://haszno.com/hu/allasok/kulso/661504) – United States · remote · **68**
+- [Principal Engineer, Enterprise Scalability](https://haszno.com/hu/allasok/kulso/661504) – United States · remote · **66**
 
 ## Klay Nowlin Farms (1)
 

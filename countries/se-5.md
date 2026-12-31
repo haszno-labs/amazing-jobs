@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,054 open jobs · 2,833 companies · Haszno Score 76/100 · 🆕 704 new in 24 h
+13,054 open jobs · 2,833 companies · Haszno Score 76/100 · 🆕 593 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,8 +15,8 @@ Haszno Score: **73**/100
 - [Museipedagog till Vitlycke museum](https://haszno.com/hu/allasok/kulso/791399) – Tanum · **76** · 🆕
 - [Barnhjärtcentrum söker dig som är Undersköterska](https://haszno.com/hu/allasok/kulso/791360) – Göteborg · **76** · 🆕
 - [Barnhjärtcentrum söker Specialistundersköterska](https://haszno.com/hu/allasok/kulso/791345) – Göteborg · **76** · 🆕
-- [Sjuksköterska välkomnas till hematologens öppenvård!](https://haszno.com/hu/allasok/kulso/789434) – Göteborg · **76** · 🆕
-- [Leda, inspirera och utveckla – bli sektionsledare på lungmedicin/medicin](https://haszno.com/hu/allasok/kulso/789398) – Skövde · **76** · 🆕
+- [Sjuksköterska välkomnas till hematologens öppenvård!](https://haszno.com/hu/allasok/kulso/789434) – Göteborg · **76**
+- [Leda, inspirera och utveckla – bli sektionsledare på lungmedicin/medicin](https://haszno.com/hu/allasok/kulso/789398) – Skövde · **76**
 - [Fysioterapeut/Sjukgymnast, Närhälsan Solgärde rehabmottagning](https://haszno.com/hu/allasok/kulso/789357) – Kungälv · **76** · 🆕
 - [Arbetsterapeut, Närhälsan Solgärde rehabmottagning](https://haszno.com/hu/allasok/kulso/789354) – Kungälv · **76** · 🆕
 - [Undersköterska? Välkommen till Barnhjärtcentrum, tjänsten gäller vikariat](https://haszno.com/hu/allasok/kulso/789331) – Göteborg · **76** · 🆕
@@ -368,7 +368,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **85**/100
 
-- [Program Manager – SAP S/4HANA Rollout and Business Transformation](https://haszno.com/hu/allasok/kulso/789432) – Finspång · **88** · 🆕
+- [Program Manager – SAP S/4HANA Rollout and Business Transformation](https://haszno.com/hu/allasok/kulso/789432) – Finspång · **88**
 - [Cybersecurity Expert – Industrial Security &amp; Regulatory Compliance](https://haszno.com/hu/allasok/kulso/787381) – Örebro · **90**
 - [Dental Care Expert – National Guidelines Revision](https://haszno.com/hu/allasok/kulso/784834) – Stockholm · **84**
 - [Senior IT Specialist – IT Lead, Microsoft Environment &amp; AI Adoption](https://haszno.com/hu/allasok/kulso/781825) – Uppsala · **86**
@@ -1046,7 +1046,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [Löneadministratör](https://haszno.com/hu/allasok/kulso/789367) – Östra Göinge · **84** · 🆕
+- [Löneadministratör](https://haszno.com/hu/allasok/kulso/789367) – Östra Göinge · **84**
 - [CFO](https://haszno.com/hu/allasok/kulso/787368) – Bromölla · **84**
 - [Gruvplanerare till Dragon Mining](https://haszno.com/hu/allasok/kulso/774428) – Lycksele · **84**
 - [Elkonstruktör](https://haszno.com/hu/allasok/kulso/755554) – Ängelholm · **84**

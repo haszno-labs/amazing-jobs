@@ -2489,11 +2489,10 @@ Haszno Score: **69**/100
 - [Účtovníčka / Účtovník](https://haszno.com/hu/allasok/kulso/556842) – Bratislava · **71**
 - [Personalistka / mzdová účtovníčka (personalista / mzdový účtovník)](https://haszno.com/hu/allasok/kulso/556697) – Bratislava · **67**
 
-## SLOVENSKÉ CUKROVARY, s.r.o. (2)
+## SLOVENSKÉ CUKROVARY, s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **69**
 - [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **72**
 
 ## Slovenské elektrárne, a.s. (53)
@@ -3456,7 +3455,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73** · 🆕
+- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73**
 
 ## STARS REALITY s. r. o. (1)
 
@@ -3821,12 +3820,11 @@ Haszno Score: **64**/100
 
 - [Kuchár/kuchárka na múčne jedlá](https://haszno.com/hu/allasok/kulso/579168) – Račianska 190, Bratislava - Nové Mesto · **64**
 
-## Stredná odborná škola vinársko - ovocinárska (2)
+## Stredná odborná škola vinársko - ovocinárska (1)
 
-Haszno Score: **61**/100
+Haszno Score: **65**/100
 
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **65**
-- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **57**
 
 ## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (3)
 
@@ -5121,9 +5119,9 @@ Haszno Score: **76**/100
 
 ## The British International School Bratislava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69**
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **64**
 
 ## The Candy Plus Sweet Factory, s.r.o. (1)
 
@@ -6666,10 +6664,10 @@ Haszno Score: **73**/100
 
 ## Vertiv (11)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Material Management Analyst](https://haszno.com/hu/allasok/kulso/792443) – Nové Mesto nad Váhom · **82**
-- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80** · 🆕
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/788583) – Nové Mesto nad Váhom · **80**
 - [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **78**
 - [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **73**
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **73**
@@ -6678,7 +6676,7 @@ Haszno Score: **76**/100
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **71**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **73**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **68**
 
 ## Vertiv Slovakia, a. s. (35)
 
@@ -6725,3 +6723,10 @@ Haszno Score: **73**/100
 Haszno Score: **66**/100
 
 - [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/590452) – Bratislava · **66**
+
+## VERY GOODIES SK s. r. o. (2)
+
+Haszno Score: **71**/100
+
+- [Pracovník zákazníckeho centra/ Fakturant](https://haszno.com/hu/allasok/kulso/651144) – Bratislava · **74**
+- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **67**

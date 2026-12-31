@@ -1,12 +1,12 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,609 open jobs · 1,006 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+2,609 open jobs · 1,006 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–Z** · [Z](city-bratislava-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
@@ -28,7 +28,6 @@
 - [Skladník\*čka v IKEA s praxou na VZV - 20-30 hodín/týždenne](https://haszno.com/hu/allasok/kulso/805392) – IKEA Bratislava, s.r.o. – Bratislava · **72** · 🆕
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **81** · 🆕
 - [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – IQVIA – Bratislava · **80** · 🆕
-- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1159,9 +1158,9 @@ Haszno Score: **75**/100
 
 ## capco (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **71**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **66**
 
 ## CAPEXUS SK s.r.o. (1)
 
@@ -1318,10 +1317,10 @@ Haszno Score: **75**/100
 
 ## Cisco (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **73**
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **73**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **68**
 
 ## City Dental Clinic s.r.o. (2)
 
@@ -1464,11 +1463,11 @@ Haszno Score: **79**/100
 
 ## Covestro (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78** · 🆕
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78** · 🆕
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **78**
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **73**
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **80**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
 
@@ -2127,9 +2126,9 @@ Haszno Score: **75**/100
 
 ## Energotel,a.s. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **71**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **77**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **81**
 - [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **81**
@@ -2341,11 +2340,11 @@ Haszno Score: **66**/100
 
 ## EY (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82**
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **77**
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **70**
 
 ## EY – Ernst &amp; Young (7)
 
@@ -2570,10 +2569,10 @@ Haszno Score: **68**/100
 
 ## Frequentis (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **78**
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **75**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (7)
 
@@ -5289,11 +5288,11 @@ Haszno Score: **82**/100
 
 ## Pro Diagnostic Group, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Finančný/á kontrolór/ka](https://haszno.com/hu/allasok/kulso/585394) – Mlynské nivy, Bratislava · **79**
 - [Asistent/ka tímu prevádzkového oddelenia](https://haszno.com/hu/allasok/kulso/553746) – Mlynské nivy, Bratislava · **79**
-- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **66**
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **61**
 
 ## Pro HR (38)
 
@@ -6430,7 +6429,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73** · 🆕
+- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73**
 
 ## startsro s.r.o (1)
 
@@ -6912,9 +6911,9 @@ Haszno Score: **76**/100
 
 ## The British International School Bratislava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69**
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **64**
 
 ## The Capital Markets Company Slovakia, s. r. o. (2)
 

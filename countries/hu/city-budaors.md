@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 32 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+52 open jobs · 33 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **72**
+
+## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
+
+Haszno Score: **88**/100
+
+- [Áruázvezető-helyettes – Budaörs](https://haszno.com/hu/allasok/kulso/808891) – Budaörs · **88**
 
 ## Bbox Solutions Kft. (1)
 

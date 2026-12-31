@@ -1,12 +1,12 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,853 open jobs · 2,232 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+4,851 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/807377) – B&amp;I Company s.r.o. – Slovakia · **76** · 🆕
 - [Skladník / skladníčka v e-shope KD GARDEN – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/807374) – I&amp;B TANDEM s.r.o. – Pri Jelšine 5361/1B, Nitra-Dražovce · **82** · 🆕
@@ -25,7 +25,6 @@
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – ČSOB Finančná skupina – Žilinský kraj · **76** · 🆕
 - [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805395) – ČSOB Finančná skupina – Nitriansky kraj · **76** · 🆕
 - [Skladník\*čka v IKEA s praxou na VZV - 20-30 hodín/týždenne](https://haszno.com/hu/allasok/kulso/805392) – IKEA Bratislava, s.r.o. – Bratislava · **72** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -1147,9 +1146,9 @@ Haszno Score: **69**/100
 
 ## AUTO EXTRA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71**
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **66**
 
 ## Auto Gábriel, s r.o. Košice (1)
 
@@ -5874,7 +5873,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **66**/100
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 
@@ -8426,3 +8425,9 @@ Haszno Score: **69**/100
 
 - [Rozpočtár](https://haszno.com/hu/allasok/kulso/595055) – Košice · **70**
 - [Logista/Logistka, skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594968) – Košice · **68**
+
+## Malacky Dent s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Hľadáme usmievavú osobu na recepciu do tímu novej kliniky](https://haszno.com/hu/allasok/kulso/759503) – Zámocká 8, Malacky · **80**

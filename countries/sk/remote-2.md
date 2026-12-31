@@ -1,12 +1,30 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,268 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+3,273 open jobs · 1,233 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Velsera (1)
+
+Haszno Score: **69**/100
+
+- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
+
+## Vencomatic Group (1)
+
+Haszno Score: **70**/100
+
+- [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **70**
+
+## Vendasta (1)
+
+Haszno Score: **76**/100
+
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 
@@ -50,14 +68,14 @@ Haszno Score: **75**/100
 
 ## Veta Virtual (19)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
-- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
+- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **74**
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **72**
 - [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
 - [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **74**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **76**
@@ -74,10 +92,10 @@ Haszno Score: **74**/100
 
 ## Vetric (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **77** · 🆕
-- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/494017) – remote · **74**
+- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/808360) – remote · **83** · 🆕
+- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **79** · 🆕
 
 ## VGW (1)
 

@@ -1,15 +1,14 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-579 open jobs · 434 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+579 open jobs · 434 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/806078) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **80** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
 - [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -992,7 +991,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **66**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66**
 
 ## Hornooravská nemocnica s poliklinikou Trstená (1)
 

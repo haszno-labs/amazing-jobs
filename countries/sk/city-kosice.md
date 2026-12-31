@@ -272,9 +272,9 @@ Haszno Score: **81**/100
 
 ## capco (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **73**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **68**
 
 ## Carmeuse Slovakia, s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-27 open jobs · 20 companies · Haszno Score 74/100
+27 open jobs · 20 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## AUTO EXTRA (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71**
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **66**
 - [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **71**
 
 ## B. Braun Medical s.r.o. (1)

@@ -131,9 +131,9 @@ Haszno Score: **74**/100
 
 ## The British International School Bratislava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69**
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **64**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 

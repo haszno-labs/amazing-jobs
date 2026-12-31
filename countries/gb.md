@@ -1719,9 +1719,9 @@ Haszno Score: **82**/100
 
 ## Central &amp; Cecil (C&amp;C) (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Casual Care Assistant](https://haszno.com/hu/allasok/kulso/787288) – North London · **69**
+- [Casual Care Assistant](https://haszno.com/hu/allasok/kulso/787288) – North London · **66**
 
 ## Centre People Appointments (2)
 
@@ -4174,9 +4174,9 @@ Haszno Score: **63**/100
 
 ## Hollis Personnel Ltd (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Temporary KYC Administrator (Starting Jan 4th for 1-2 months)](https://haszno.com/hu/allasok/kulso/774151) – London · **78**
+- [Temporary KYC Administrator (Starting Jan 4th for 1-2 months)](https://haszno.com/hu/allasok/kulso/774151) – London · **76**
 - [Temporary Customer Service Advisor (Start Jan 4th for 1-2 months)](https://haszno.com/hu/allasok/kulso/774150) – London · **75**
 
 ## Holroyd Howe (3)
@@ -5020,7 +5020,7 @@ Haszno Score: **77**/100
 
 - [Sales Development Representative (Graduate/Junior) - 4 Day Week + Remote](https://haszno.com/hu/allasok/kulso/696085) – United Kingdom · remote · **76**
 - [Senior Sales Development Representative - 4 Day Week + Remote](https://haszno.com/hu/allasok/kulso/696083) – United Kingdom · remote · **76**
-- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **80**
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **78**
 
 ## Lancaster University (5)
 
@@ -6180,12 +6180,12 @@ Haszno Score: **86**/100
 
 ## NG Bailey (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Mechanical Supervisor](https://haszno.com/hu/allasok/kulso/556668) – London · **71**
 - [Project Engineer - Electrical or Mechanical Building Services](https://haszno.com/hu/allasok/kulso/555343) – Sheffield · **75**
 - [Operations Director](https://haszno.com/hu/allasok/kulso/550109) – Bristol · **73**
-- [Principal Town Planner - Town Planning Infrastructure Planning](https://haszno.com/hu/allasok/kulso/550067) – Stowmarket · **76**
+- [Principal Town Planner - Town Planning Infrastructure Planning](https://haszno.com/hu/allasok/kulso/550067) – Stowmarket · **73**
 
 ## Niche Recruitment Ltd (2)
 

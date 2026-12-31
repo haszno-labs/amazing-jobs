@@ -1,14 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Agrargep – Szovetseg · **70** · 🆕
-- [Szőlészeti ültetvényfelelős](https://haszno.com/hu/allasok/kulso/794317) – Ungvar Pince Kft. – Olaszliszka · **81** · 🆕
-- [Szőlészeti vezető](https://haszno.com/hu/allasok/kulso/794318) – Ungvar Pince Kft. – Olaszliszka · **81** · 🆕
 
 ## Agrargep (1)
 
@@ -162,5 +160,5 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Szőlészeti vezető](https://haszno.com/hu/allasok/kulso/794318) – Olaszliszka · **81** · 🆕
-- [Szőlészeti ültetvényfelelős](https://haszno.com/hu/allasok/kulso/794317) – Olaszliszka · **81** · 🆕
+- [Szőlészeti vezető](https://haszno.com/hu/allasok/kulso/794318) – Olaszliszka · **81**
+- [Szőlészeti ültetvényfelelős](https://haszno.com/hu/allasok/kulso/794317) – Olaszliszka · **81**

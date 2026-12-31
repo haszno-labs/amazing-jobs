@@ -105,12 +105,6 @@ Haszno Score: **82**/100
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83**
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **81**
 
-## Egis Gyogyszergyar Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **73**
-
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
 Haszno Score: **81**/100
@@ -159,6 +153,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
+
+## LG Electronics (1)
+
+Haszno Score: **77**/100
+
+- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/808904) – Budapest · **77**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

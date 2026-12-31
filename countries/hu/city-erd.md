@@ -10,9 +10,9 @@
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **73**
+- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **71**
 
 ## Érdi Tankerületi Központ (3)
 

@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-710 open jobs · 107 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+709 open jobs · 106 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -858,12 +858,6 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Development Manager - Architecture &amp; DevOps](https://haszno.com/hu/allasok/kulso/784240) – Poland · **70**
-
-## ORLEN S.A. (1)
-
-Haszno Score: **59**/100
-
-- [AI Agents Expert (k/m)](https://haszno.com/hu/allasok/kulso/552207) – Warsaw, Mazowieckie, Poland · **59**
 
 ## Oversee (1)
 

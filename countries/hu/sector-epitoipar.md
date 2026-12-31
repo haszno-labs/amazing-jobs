@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-286 open jobs · 202 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+287 open jobs · 202 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Villamos Távvezetéki Tervezőmérnök](https://haszno.com/hu/allasok/kulso/807927) – MVM – Budapest · **84** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/803305) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
@@ -16,10 +16,6 @@
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Real Fem Bt. – Nyíregyháza · **78** · 🆕
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Grafton Recruitment – Székesfehérvár · **77** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/794300) – Novara Living Kft. – Budapest · **78** · 🆕
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794303) – Epulet Forma Kft. – Hungary · **70** · 🆕
-- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Trenkwalder – Jaszarokszallas · **77** · 🆕
-- [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Teva – Hungary · **67** · 🆕
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
 
 ## AFRY (1)
 
@@ -172,11 +168,12 @@ Haszno Score: **77**/100
 - [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Devavanya · **78**
 - [Autószerelő / Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/629872) – Devavanya · **76**
 
-## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+## Budapest Gyógyfürdői és Hévizei Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [FESTŐ](https://haszno.com/hu/allasok/kulso/806007) – Budapest · **84**
+- [TETŐFEDŐ-BÁDOGOS](https://haszno.com/hu/allasok/kulso/808898) – Budapest · **86**
+- [FESTŐ](https://haszno.com/hu/allasok/kulso/806007) – Budapest · **86**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
@@ -212,7 +209,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **85**/100
 
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Komárom · **85** · 🆕
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Komárom · **85**
 
 ## Cool Airconditional Nyrt. (1)
 
@@ -345,7 +342,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794303) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/794303) – Hungary · **70**
 
 ## Esg Holding Zrt. (1)
 
@@ -1191,7 +1188,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **67**/100
 
-- [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Hungary · **67** · 🆕
+- [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Hungary · **67**
 
 ## Top Estate Kft. (1)
 
@@ -1209,7 +1206,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Jaszarokszallas · **77** · 🆕
+- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Jaszarokszallas · **77**
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Debrecen · **77**
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **77**
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77**

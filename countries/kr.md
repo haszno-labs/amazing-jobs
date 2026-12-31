@@ -37,9 +37,9 @@ Haszno Score: **70**/100
 
 ## Cohere (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer, Agentic Platform (Korea)](https://haszno.com/hu/allasok/kulso/579982) – Seoul, South Korea · remote · **73**
+- [Forward Deployed Engineer, Agentic Platform (Korea)](https://haszno.com/hu/allasok/kulso/579982) – Seoul, South Korea · remote · **68**
 
 ## Crowdstrike (1)
 

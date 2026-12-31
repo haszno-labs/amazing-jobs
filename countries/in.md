@@ -491,9 +491,9 @@ Haszno Score: **73**/100
 
 ## EY (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **73**
+- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **68**
 
 ## Firework (1)
 
@@ -1030,9 +1030,9 @@ Haszno Score: **74**/100
 
 ## Pfizer (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **69**
+- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **64**
 
 ## phData (1)
 
@@ -1281,9 +1281,9 @@ Haszno Score: **68**/100
 
 ## Solytics Partners (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Pune Division, Maharashtra, India · **71**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Pune Division, Maharashtra, India · **66**
 
 ## Sopra Steria (5)
 
@@ -1421,9 +1421,9 @@ Haszno Score: **65**/100
 
 ## Uplers (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Founding Full-Stack AI Engineer](https://haszno.com/hu/allasok/kulso/736475) – India · remote · **73**
+- [Founding Full-Stack AI Engineer](https://haszno.com/hu/allasok/kulso/736475) – India · remote · **68**
 
 ## UPS (1)
 

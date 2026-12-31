@@ -161,7 +161,7 @@ Haszno Score: **76**/100
 - [Administrator- temp 6 weeks](https://haszno.com/hu/allasok/kulso/785811) – Tewkesbury · **76**
 - [Temporary Credit Controller needed ASAP!](https://haszno.com/hu/allasok/kulso/784775) – Wokingham · **73**
 - [Temporary Receptionist/Secretary](https://haszno.com/hu/allasok/kulso/774156) – Beverley · **78**
-- [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **80**
+- [Temporary Management Accountant needed ASAP!](https://haszno.com/hu/allasok/kulso/774152) – Hungerford · **78**
 - [School Data Officer - Part time temporary](https://haszno.com/hu/allasok/kulso/754162) – London · **73**
 - [Customer Services Temporary - 6 Months](https://haszno.com/hu/allasok/kulso/753938) – Crawley · **78**
 - [School Administrator Temporary](https://haszno.com/hu/allasok/kulso/753937) – Crawley · **74**

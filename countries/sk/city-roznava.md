@@ -37,9 +37,9 @@ Haszno Score: **82**/100
 
 ## Essity (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **72**
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **67**
 - [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **69**
 
 ## FMC - dialyzačné služby, s.r.o. (1)

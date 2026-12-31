@@ -1,16 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,853 open jobs · 2,232 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+4,851 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Malacky Dent s.r.o. (1)
-
-Haszno Score: **80**/100
-
-- [Hľadáme usmievavú osobu na recepciu do tímu novej kliniky](https://haszno.com/hu/allasok/kulso/759503) – Zámocká 8, Malacky · **80**
 
 ## Maladinovo s.r.o. (3)
 
@@ -2896,10 +2890,10 @@ Haszno Score: **80**/100
 
 ## Pro Diagnostic Group, a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Finančný/á kontrolór/ka](https://haszno.com/hu/allasok/kulso/585394) – Mlynské nivy, Bratislava · **79**
-- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **66**
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **61**
 
 ## Pro HR (6)
 
@@ -4408,12 +4402,6 @@ Haszno Score: **69**/100
 - [Účtovníčka / Účtovník](https://haszno.com/hu/allasok/kulso/556842) – Bratislava · **71**
 - [Personalistka / mzdová účtovníčka (personalista / mzdový účtovník)](https://haszno.com/hu/allasok/kulso/556697) – Bratislava · **67**
 
-## SLOVENSKÉ CUKROVARY, s.r.o. (1)
-
-Haszno Score: **69**/100
-
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **69**
-
 ## Slovenské elektrárne, a.s. (21)
 
 Haszno Score: **81**/100
@@ -5124,12 +5112,11 @@ Haszno Score: **64**/100
 
 - [Kuchár/kuchárka na múčne jedlá](https://haszno.com/hu/allasok/kulso/579168) – Račianska 190, Bratislava - Nové Mesto · **64**
 
-## Stredná odborná škola vinársko - ovocinárska (2)
+## Stredná odborná škola vinársko - ovocinárska (1)
 
-Haszno Score: **61**/100
+Haszno Score: **65**/100
 
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **65**
-- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **57**
 
 ## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (1)
 

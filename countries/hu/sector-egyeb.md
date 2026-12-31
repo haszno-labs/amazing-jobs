@@ -1,8 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-190 open jobs · 111 companies · Haszno Score 74/100
+192 open jobs · 113 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -132,6 +136,12 @@ Haszno Score: **71**/100
 Haszno Score: **83**/100
 
 - [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **83**
+
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [MEDENCEFELÜGYELŐ](https://haszno.com/hu/allasok/kulso/808903) – Budapest · **88**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
@@ -567,6 +577,12 @@ Haszno Score: **77**/100
 
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/585361) – Maďarsko · **77**
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/548209) – Maďarsko · **77**
+
+## Prodiák Iskolaszövetkezet (1)
+
+Haszno Score: **90**/100
+
+- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90** · 🆕
 
 ## Puppetworks Budapest Produkcios Kft. (2)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 227 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+379 open jobs · 227 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
@@ -17,7 +17,6 @@
 - [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Raiffeisen Software GmbH Magyarországi Fióktelepe – Budapest · **78** · 🆕
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/794395) – Zollner Kft. – Vác · **81** · 🆕
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/794469) – Bosch Group – Hungary · **77** · 🆕
-- [Avaloq Technical Developer](https://haszno.com/hu/allasok/kulso/794423) – Academic Work Switzerland SA – Hungary · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -29,7 +28,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **70**/100
 
-- [Avaloq Technical Developer](https://haszno.com/hu/allasok/kulso/794423) – Hungary · **70** · 🆕
+- [Avaloq Technical Developer](https://haszno.com/hu/allasok/kulso/794423) – Hungary · **70**
 
 ## Accenture Korlátolt Felelősségű Tarsasag (2)
 
@@ -811,11 +810,11 @@ Haszno Score: **73**/100
 
 ## Lupus Consulting Zrt. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **84**
-- [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **84**
-- [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **84**
+- [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **81**
+- [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **81**
+- [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **81**
 
 ## Luware AG (1)
 
@@ -847,12 +846,11 @@ Haszno Score: **66**/100
 
 - [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **66**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **72**
-- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **85**
+- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **80**
 
 ## Mav Szolgáltató Központ Zrt. (6)
 

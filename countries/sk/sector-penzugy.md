@@ -1,16 +1,15 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-294 open jobs · 132 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+294 open jobs · 132 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
 - [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **81** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
-- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Starr – Bratislava · **73** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -271,9 +270,9 @@ Haszno Score: **66**/100
 
 ## EY (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **70**
 
 ## EYKON s.r.o. (1)
 
@@ -779,7 +778,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73** · 🆕
+- [Junior Claims Handler](https://haszno.com/hu/allasok/kulso/788582) – Bratislava · **73**
 
 ## ŠVPS SR (1)
 

@@ -254,9 +254,9 @@ Haszno Score: **78**/100
 
 ## Kinsta (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **77**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **75**
 
 ## Language Trainers (1)
 
@@ -328,9 +328,9 @@ Haszno Score: **83**/100
 
 ## Scyne Advisory (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **71**
+- [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **66**
 
 ## Shura (1)
 

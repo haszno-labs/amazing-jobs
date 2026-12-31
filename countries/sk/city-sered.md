@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-57 open jobs · 27 companies · Haszno Score 73/100
+56 open jobs · 27 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -140,11 +140,10 @@ Haszno Score: **69**/100
 
 - [Konzultant/ka Sereď](https://haszno.com/hu/allasok/kulso/576770) – Sereď · **69**
 
-## SLOVENSKÉ CUKROVARY, s.r.o. (2)
+## SLOVENSKÉ CUKROVARY, s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **69**
 - [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **72**
 
 ## SOLID LIGAS s.r.o. (1)

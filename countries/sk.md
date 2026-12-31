@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,930 open jobs · 3,748 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
+10,928 open jobs · 3,748 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,268)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,273)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,609 | 21 |
+| [Bratislava](sk/city-bratislava.md) | 2,609 | 20 |
 | [Košice](sk/city-kosice.md) | 557 | 1 |
 | [Nitra](sk/city-nitra.md) | 380 | 2 |
 | [Trnava](sk/city-trnava.md) | 291 |  |
@@ -24,11 +24,11 @@
 | [Petržalka](sk/city-petrzalka.md) | 133 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 131 | 1 |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 121 | 1 |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 113 | 1 |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 113 |  |
 | [Zvolen](sk/city-zvolen.md) | 110 |  |
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Piešťany](sk/city-piestany.md) | 102 |  |
-| [Ružinov](sk/city-ruzinov.md) | 101 | 2 |
+| [Ružinov](sk/city-ruzinov.md) | 101 |  |
 | [Levice](sk/city-levice.md) | 99 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 95 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 92 |  |
@@ -42,7 +42,7 @@
 | [Žilinský kraj](sk/city-zilinsky-kraj.md) | 67 | 1 |
 | [Nové Zámky](sk/city-nove-zamky.md) | 61 |  |
 | [Prievidza](sk/city-prievidza.md) | 60 |  |
-| [Sereď](sk/city-sered.md) | 57 |  |
+| [Sereď](sk/city-sered.md) | 56 |  |
 | [Topoľčany](sk/city-topolcany.md) | 55 |  |
 | [Šaca](sk/city-saca.md) | 54 |  |
 | [Pezinok](sk/city-pezinok.md) | 53 | 1 |
@@ -105,7 +105,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 16 |  |
 | [Zavar](sk/city-zavar.md) | 16 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,729 | 8 |
+| [Other places – Többi település](sk/city-other.md) | 1,728 | 8 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 372 | 6 |
 
 ## By sector – Szakterület szerint
@@ -113,15 +113,15 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 387 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,853 | 18 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,851 | 17 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,112 | 5 |
 | [Marketing](sk/sector-marketing.md) | 896 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 740 | 1 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 579 | 4 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 579 | 3 |
 | [IT](sk/sector-it.md) | 548 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 513 | 15 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 513 | 14 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 479 |  |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 294 | 5 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 294 | 4 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 149 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 136 |  |
@@ -135,7 +135,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (59)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
@@ -177,4 +177,4 @@
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/805398) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805397) – ČSOB Finančná skupina – Košický kraj · **76** · 🆕
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – ČSOB Finančná skupina – Žilinský kraj · **76** · 🆕
-- … 19 more, marked 🆕 in [the company list](sk/companies.md)
+- … 15 more, marked 🆕 in [the company list](sk/companies.md)
