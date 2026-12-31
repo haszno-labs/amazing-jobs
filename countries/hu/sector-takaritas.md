@@ -1,11 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-53 open jobs · 39 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+57 open jobs · 39 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – WHC Senior – Szombathely · **80** · 🆕
+- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – WHC Senior – Csömör · **80** · 🆕
+- [Nyugdíjas takarító Budapesten (WHC071497)](https://haszno.com/hu/allasok/kulso/816816) – WHC Senior – Budapest · **82** · 🆕
 - [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
 - [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – WHC Senior – Baja · **82** · 🆕
 - [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – WHC Senior – Győr · **80** · 🆕
@@ -97,9 +100,9 @@ Haszno Score: **75**/100
 
 ## Dél-Pesti Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **72**
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **67**
 
 ## Dome Facility Services Kft. (1)
 
@@ -222,10 +225,11 @@ Haszno Score: **75**/100
 
 - [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Budapest XVIII. kerület · **75**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Takarító – megváltozott munkaképességű (Down Alapítvány, XI. ker.)](https://haszno.com/hu/allasok/kulso/816823) – Budapest · **72**
 - [Esti részmunkaidős takarító – 4 órás 18-22h (XI. kerület)](https://haszno.com/hu/allasok/kulso/796355) – Budapest · **75**
 
 ## Újmajori Szabadidőpark Kft. (1)
@@ -252,9 +256,12 @@ Haszno Score: **83**/100
 
 - [Takarítónőt keresünk Szegeden! (WHC014229)](https://haszno.com/hu/allasok/kulso/815038) – Szeged · **83**
 
-## WHC Senior (2)
+## WHC Senior (5)
 
 Haszno Score: **81**/100
 
+- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – Szombathely · **80** · 🆕
+- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – Csömör · **80** · 🆕
+- [Nyugdíjas takarító Budapesten (WHC071497)](https://haszno.com/hu/allasok/kulso/816816) – Budapest · **82** · 🆕
 - [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – Baja · **82** · 🆕
 - [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80** · 🆕

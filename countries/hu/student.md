@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-575 open jobs · 141 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
+574 open jobs · 140 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,12 +42,6 @@
 Haszno Score: **77**/100
 
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/749627) – Aba · **77**
-
-## Accent Hotel Solutions Kft. (1)
-
-Haszno Score: **75**/100
-
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **75**
 
 ## adm Group (1)
 
@@ -246,9 +240,9 @@ Haszno Score: **75**/100
 
 ## Dél-Pesti Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **72**
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **67**
 
 ## Diák-Navigátor Iskolaszövetkezet (1)
 

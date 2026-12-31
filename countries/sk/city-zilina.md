@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-281 open jobs · 172 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+280 open jobs · 171 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1047,12 +1047,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/590246) – Žilina · **71**
-
-## THYZONA s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **64**
 
 ## TME Slovakia, s. r. o. (1)
 

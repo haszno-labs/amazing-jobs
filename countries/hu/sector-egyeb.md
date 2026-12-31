@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-197 open jobs · 116 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+195 open jobs · 114 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -429,12 +429,6 @@ Haszno Score: **72**/100
 
 - [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **72**
 
-## KUMA - Kunstacademie Maldegem (1)
-
-Haszno Score: **59**/100
-
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **59**
-
 ## Lidl (3)
 
 Haszno Score: **77**/100
@@ -640,9 +634,9 @@ Haszno Score: **80**/100
 
 ## Schmitt + Meissner GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **78**
+- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **73**
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **75**
 
 ## SCHOTT (1)
@@ -723,12 +717,6 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Vízmérő leolvasó](https://haszno.com/hu/allasok/kulso/761035) – Püspökladány · **75**
-
-## TRIDELTA CAMPUS HERMSDORF (1)
-
-Haszno Score: **59**/100
-
-- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **59**
 
 ## TRIGO (1)
 

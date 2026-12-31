@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+245 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,14 +16,13 @@
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
 - [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – SBB CFF FFS – Elvetia · **76** · 🆕
 
-## ABB (21)
+## ABB (20)
 
 Haszno Score: **74**/100
 
 - [Logistikmitarbeiter\:in Warenausgang w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/670616) – Elvetia · **76**
 - [Global Engineering Process &amp; Traceability Management Lead…](https://haszno.com/hu/allasok/kulso/633526) – Elvetia · **80**
 - [Quality Technician (80-100%) f/m/d](https://haszno.com/hu/allasok/kulso/633525) – Elvetia · **76**
-- [(80 -100%) IS Application &amp; Tools Lead](https://haszno.com/hu/allasok/kulso/622084) – Elvetia · **71**
 - [Associate Mechanical Designer (f/m/d) 80-100%](https://haszno.com/hu/allasok/kulso/621320) – Elvetia · **73**
 - [Finance Data Scientist Specialist](https://haszno.com/hu/allasok/kulso/618023) – Elvetia · **75**
 - [Mitarbeiter\:in Produktionslogistik w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/617405) – Elvetia · **66**
@@ -152,9 +151,9 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (39)
+## Nestlé (35)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76** · 🆕
 - [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76** · 🆕
@@ -164,10 +163,6 @@ Haszno Score: **73**/100
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
-- [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **71**
-- [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **71**
-- [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **71**
-- [Digital &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/622072) – Elvetia · **66**
 - [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **73**
 - [Chef de Partie](https://haszno.com/hu/allasok/kulso/617465) – Elvetia · **71**
 - [Crew Leiter/-in Special Products](https://haszno.com/hu/allasok/kulso/617460) – Elvetia · **73**
@@ -214,7 +209,7 @@ Haszno Score: **80**/100
 
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – Switzerland · **80**
 
-## Roche (70)
+## Roche (68)
 
 Haszno Score: **73**/100
 
@@ -227,8 +222,6 @@ Haszno Score: **73**/100
 - [Congresses &amp; Events Manager](https://haszno.com/hu/allasok/kulso/633444) – Elvetia · **74**
 - [Global Strategic Insights Manager — Diagnostics Division](https://haszno.com/hu/allasok/kulso/633443) – Elvetia · **74**
 - [Internship in Organizational Capability &amp; Enablement…](https://haszno.com/hu/allasok/kulso/633425) – Elvetia · **74**
-- [Strategy and Portfolio Leader - Early Development](https://haszno.com/hu/allasok/kulso/622078) – Elvetia · **71**
-- [Global Marketing Leader](https://haszno.com/hu/allasok/kulso/622077) – Elvetia · **71**
 - [Lead Lab Manager – Infrastructure &amp; Operations - IHB](https://haszno.com/hu/allasok/kulso/621319) – Elvetia · **73**
 - [Senior Counsel, Patent Litigation, Global Legal Pharma](https://haszno.com/hu/allasok/kulso/621316) – Elvetia · **71**
 - [Head of TechOps GMP Compliance](https://haszno.com/hu/allasok/kulso/621313) – Elvetia · **73**
@@ -296,7 +289,7 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74**
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (53)
+## SBB CFF FFS (49)
 
 Haszno Score: **72**/100
 
@@ -306,10 +299,6 @@ Haszno Score: **72**/100
 - [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
 - [Teamleiter\:in Instandhaltung Anlagen](https://haszno.com/hu/allasok/kulso/633524) – Elvetia · **74**
 - [IAM Plattform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/633523) – Elvetia · **74**
-- [Lokführer\:in Rangier Kat. A40](https://haszno.com/hu/allasok/kulso/622082) – Elvetia · **71**
-- [Quereinsteiger\:in Lokführer\:in 100 %](https://haszno.com/hu/allasok/kulso/622081) – Elvetia · **71**
-- [Fachtechniker\:in Elektro und Telecom](https://haszno.com/hu/allasok/kulso/622080) – Elvetia · **66**
-- [Anlagenverantwortliche\:r Fahrbahn](https://haszno.com/hu/allasok/kulso/622079) – Elvetia · **71**
 - [Leiter\:in Angebotsmanagement 80% in Stansstad](https://haszno.com/hu/allasok/kulso/621318) – Elvetia · **66**
 - [Pilote de locomotive cat. B100 déjà formé·e (m/f/d)](https://haszno.com/hu/allasok/kulso/621317) – Elvetia · **71**
 - [Quereinstieg Lokführer\:in Personenverkehr 06/2027](https://haszno.com/hu/allasok/kulso/621315) – Elvetia · **71**
@@ -360,11 +349,10 @@ Haszno Score: **89**/100
 
 - [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **89**
 
-## Sika (5)
+## Sika (4)
 
 Haszno Score: **70**/100
 
-- [Business IT Supporter (inkl. VIP Support) (w/m/d)](https://haszno.com/hu/allasok/kulso/622067) – Elvetia · **71**
 - [Supply Chain Manager SSC](https://haszno.com/hu/allasok/kulso/620199) – Elvetia · **66**
 - [International Traineeship Program - Procurement &amp; SCM -…](https://haszno.com/hu/allasok/kulso/617685) – Elvetia · **68**
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **74**

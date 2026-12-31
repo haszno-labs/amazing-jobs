@@ -1,6 +1,6 @@
 # Bangladesh – Banglades
 
-4 open jobs · 4 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+4 open jobs · 4 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Bangladesh Software Solution (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558388) – Dhaka, Bangladesh · **68**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558388) – Dhaka, Bangladesh · **63**
 
 ## DataCrunch (1)
 
@@ -22,9 +22,9 @@ Haszno Score: **68**/100
 
 ## Keeal (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development &amp; Community Manager – Bangladesh](https://haszno.com/hu/allasok/kulso/666534) – Bangladesh · **65**
+- [Business Development &amp; Community Manager – Bangladesh](https://haszno.com/hu/allasok/kulso/666534) – Bangladesh · **63**
 
 ## Mindrift (1)
 

@@ -717,9 +717,9 @@ Haszno Score: **80**/100
 
 ## Wise (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Customer Support Specialist (English speaking)](https://haszno.com/hu/allasok/kulso/577461) – Budapest · **88**
+- [Customer Support Specialist (English speaking)](https://haszno.com/hu/allasok/kulso/577461) – Budapest · **83**
 
 ## X Metal Sheet Kft. (1)
 

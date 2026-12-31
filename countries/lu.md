@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+164 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,7 +121,7 @@ Haszno Score: **61**/100
 
 - [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **61**
 
-## Ferrero International S.A. (47)
+## Ferrero International S.A. (36)
 
 Haszno Score: **74**/100
 
@@ -130,17 +130,6 @@ Haszno Score: **74**/100
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
-- [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **75**
-- [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **75**
-- [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/622034) – Luxemburg · **73**
-- [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/622033) – Luxemburg · **75**
-- [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/622032) – Luxemburg · **68**
-- [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/622031) – Luxemburg · **73**
-- [KAM Travel Market](https://haszno.com/hu/allasok/kulso/622030) – Luxemburg · **68**
-- [Global Category Development Manager - Sweet Spreads](https://haszno.com/hu/allasok/kulso/622028) – Luxemburg · **68**
-- [FSQ System Processes Specialist](https://haszno.com/hu/allasok/kulso/622025) – Luxemburg · **75**
-- [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622024) – Luxemburg · **73**
-- [Luxembourg Entities Customs Manager](https://haszno.com/hu/allasok/kulso/622022) – Luxemburg · **70**
 - [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **68**
 - [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **75**
 - [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **68**
@@ -193,12 +182,11 @@ Haszno Score: **68**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **68**
 
-## Post Luxembourg (6)
+## Post Luxembourg (5)
 
 Haszno Score: **73**/100
 
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Luxemburg · **76**
-- [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/622088) – Luxemburg · **71**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
 - [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **66**
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **74**

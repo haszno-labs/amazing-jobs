@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-109 open jobs · 74 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+110 open jobs · 75 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,6 +135,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **70**
+
+## Deutsche Telekom IT Solutions HU (1)
+
+Haszno Score: **69**/100
+
+- [Network Operator](https://haszno.com/hu/allasok/kulso/816670) – Debrecen · **69**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 

@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-294 open jobs · 205 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+292 open jobs · 203 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -247,12 +247,6 @@ Haszno Score: **73**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **73**
 
-## Dauch (1)
-
-Haszno Score: **70**/100
-
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **70**
-
 ## Diamond Electric Kft. (1)
 
 Haszno Score: **73**/100
@@ -403,12 +397,6 @@ Haszno Score: **80**/100
 
 - [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Rackeve · **81**
 - [Építő- vagy építészmérnök](https://haszno.com/hu/allasok/kulso/375237) – Budapest · **78**
-
-## Fressnapf Deutschland (1)
-
-Haszno Score: **77**/100
-
-- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **77**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 

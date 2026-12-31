@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,580 open jobs · 994 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+2,579 open jobs · 994 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3333,14 +3333,13 @@ Haszno Score: **75**/100
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **75**
 - [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **75**
 
-## Kanadevia Inova Slovensko s.r.o. (14)
+## Kanadevia Inova Slovensko s.r.o. (13)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Bratislava · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594506) – Bratislava · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590461) – Bratislava · **77**
 - [UX/UI Designer &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/590443) – Bratislava · **79**

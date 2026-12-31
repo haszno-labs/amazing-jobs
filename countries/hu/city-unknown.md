@@ -1162,12 +1162,6 @@ Haszno Score: **70**/100
 
 - [Junior Manager/Manager – Payroll and Accounting Services](https://haszno.com/hu/allasok/kulso/760908) – Hungary · **70**
 
-## Kraken (1)
-
-Haszno Score: **60**/100
-
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **60**
-
 ## Kv Cad Kft. (1)
 
 Haszno Score: **65**/100
@@ -2232,12 +2226,13 @@ Haszno Score: **68**/100
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **68**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
 
-## Veeva Systems (14)
+## Veeva Systems (15)
 
 Haszno Score: **80**/100
 
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85** · 🆕
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
-- [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **87**
+- [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **82**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **78**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **78**
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **83**

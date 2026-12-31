@@ -177,13 +177,13 @@ Haszno Score: **85**/100
 
 ## Valeo (6)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **82**
-- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **75**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **77**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **75**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 
 ## Valeo Auto Electric Magyarország Kft. (2)

@@ -174,7 +174,7 @@ Haszno Score: **81**/100
 - [Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de](https://haszno.com/hu/allasok/kulso/747589) – Peru · **75**
 - [Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados](https://haszno.com/hu/allasok/kulso/742926) – Peru · **80**
 - [Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y](https://haszno.com/hu/allasok/kulso/738475) – Peru · **80**
-- [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **80**
+- [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **78**
 - [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **80**
 - [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **78**
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **78**

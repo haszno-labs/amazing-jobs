@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-250 open jobs · 176 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+249 open jobs · 175 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -723,9 +723,9 @@ Haszno Score: **69**/100
 
 ## Nilfisk (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **76**
+- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **71**
 
 ## Nof Nonprofit Kft. (1)
 
@@ -942,12 +942,6 @@ Haszno Score: **70**/100
 
 - [Szerviztechnikus – fotovoltaikus rendszerek](https://haszno.com/hu/allasok/kulso/710015) – Budapest · **70**
 
-## SOLARKIT (1)
-
-Haszno Score: **73**/100
-
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **73**
-
 ## Spektrum (1)
 
 Haszno Score: **83**/100
@@ -1074,9 +1068,9 @@ Haszno Score: **68**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **87**/100
+Haszno Score: **82**/100
 
-- [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **87**
+- [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **82**
 
 ## Veolia (5)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 147 new in 24 h
+11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1640,11 +1640,11 @@ Haszno Score: **67**/100
 
 Haszno Score: **85**/100
 
-- [Backend Software Developer / IoT (AWS &amp; TypeScript)](https://haszno.com/hu/allasok/kulso/805551) – Karlskrona · **86** · 🆕
-- [Senior Projektledare Tekniska projekt, produktutveckling &amp; PMO](https://haszno.com/hu/allasok/kulso/805550) – Jönköping · **82** · 🆕
-- [Strategic Purchaser Semiconductors &amp; Supply Chain Resilience-Automotive](https://haszno.com/hu/allasok/kulso/805549) – Stockholm · **84** · 🆕
-- [Certification Engineer Whole Vehicle Type Approval (WVTA) &amp; Homologation](https://haszno.com/hu/allasok/kulso/805547) – Stockholm · **86** · 🆕
-- [Technical Product Owner / Delivery Lead - Automotive](https://haszno.com/hu/allasok/kulso/805546) – Stockholm · **88** · 🆕
+- [Backend Software Developer / IoT (AWS &amp; TypeScript)](https://haszno.com/hu/allasok/kulso/805551) – Karlskrona · **86**
+- [Senior Projektledare Tekniska projekt, produktutveckling &amp; PMO](https://haszno.com/hu/allasok/kulso/805550) – Jönköping · **82**
+- [Strategic Purchaser Semiconductors &amp; Supply Chain Resilience-Automotive](https://haszno.com/hu/allasok/kulso/805549) – Stockholm · **84**
+- [Certification Engineer Whole Vehicle Type Approval (WVTA) &amp; Homologation](https://haszno.com/hu/allasok/kulso/805547) – Stockholm · **86**
+- [Technical Product Owner / Delivery Lead - Automotive](https://haszno.com/hu/allasok/kulso/805546) – Stockholm · **88**
 - [Mechanical Engineer (6 Positions) Production &amp; Precision Engineering](https://haszno.com/hu/allasok/kulso/789312) – Stockholm · **86**
 - [Electronics Design Engineer (6 Positions) Industrial Control Systems](https://haszno.com/hu/allasok/kulso/789301) – Stockholm · **84**
 - [Mechatronics Engineer(6 Positions) Industrial Automation, Motion Control](https://haszno.com/hu/allasok/kulso/789296) – Stockholm · **84**
@@ -1873,7 +1873,7 @@ Haszno Score: **82**/100
 - [Senior Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/759518) – Jönköping · **84**
 - [Junior Product Safety &amp; Compliance Specialist](https://haszno.com/hu/allasok/kulso/753948) – Jönköping · **86**
 - [Test &amp; Verification Engineer](https://haszno.com/hu/allasok/kulso/700326) – Jönköping · **72**
-- [Mechanical Engineer/Structural Engineer](https://haszno.com/hu/allasok/kulso/700325) – Lund · **77**
+- [Mechanical Engineer/Structural Engineer](https://haszno.com/hu/allasok/kulso/700325) – Lund · **74**
 - [Equipment Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/674254) – Skövde · **86**
 - [Junior Chemical Engineer](https://haszno.com/hu/allasok/kulso/639086) – Lund · **84**
 - [Italian speaking Supply Chain &amp; Procurement Support](https://haszno.com/hu/allasok/kulso/636278) – Lund · **80**
@@ -6183,9 +6183,9 @@ Haszno Score: **79**/100
 
 ## Muchows Gård AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Trädgårdsmästare - med möjlighet att bli lagbas](https://haszno.com/hu/allasok/kulso/700520) – Simrishamn · **75**
+- [Trädgårdsmästare - med möjlighet att bli lagbas](https://haszno.com/hu/allasok/kulso/700520) – Simrishamn · **72**
 
 ## Mullsjö kommun (1)
 

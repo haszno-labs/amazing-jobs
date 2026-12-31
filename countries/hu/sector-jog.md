@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+67 open jobs · 52 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -303,10 +303,11 @@ Haszno Score: **81**/100
 
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
 
-## VOIS (2)
+## VOIS (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Senior Legal Advisor (Contracting)](https://haszno.com/hu/allasok/kulso/816669) – Budapest · remote · **80**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
 
@@ -315,6 +316,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **73**
+
+## Xerox (1)
+
+Haszno Score: **80**/100
+
+- [Legal Operations Analyst](https://haszno.com/hu/allasok/kulso/816668) – Budapest · **80**
 
 ## Yadimen Consulting Limited (1)
 

@@ -5535,9 +5535,9 @@ Haszno Score: **75**/100
 - [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **75**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **75**
 
-## Kanadevia Inova Slovensko s.r.o. (29)
+## Kanadevia Inova Slovensko s.r.o. (27)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
@@ -5545,8 +5545,6 @@ Haszno Score: **79**/100
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Bratislava · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **74**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594506) – Bratislava · **74**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **69**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **74**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **77**

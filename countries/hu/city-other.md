@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-975 open jobs
+972 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -282,7 +282,7 @@
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **79**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77**
 
-## Budapest Metropolitan Area (10)
+## Budapest Metropolitan Area (9)
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76** · 🆕
@@ -293,7 +293,6 @@
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **73**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **72**
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **75**
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **69**
 
 ## Budapest V. (3)
 
@@ -446,8 +445,9 @@
 - [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánkai Polgármesteri Hivatal – Csobánka · **78**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/358132) – Csobánkai Polgármesteri Hivatal – Csobanka · **75**
 
-## Csomor (4)
+## Csomor (5)
 
+- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – WHC Senior – Csömör · **80** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **78**
 - [Belső biztonsági munkatárs](https://haszno.com/hu/allasok/kulso/601406) – Auchan Mh Magyarország Kft. – Csomor · **76**
 - [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör Nagyközség Önkormányzata – Csömör · **78**
@@ -524,16 +524,14 @@
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Veolia – Dorog · **86**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Richter Gedeon Nyrt. – Dorog · **83**
 
-## Dömös (8)
+## Dömös (6)
 
 - [Klinikseelsorger\:in im Klinikum Wels-Grieskirchen](https://haszno.com/hu/allasok/kulso/783360) – Katholische Kirche in Oberösterreich – Dömös · **74**
-- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78**
+- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **73**
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **75**
 - [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – DITEP Marx Dormoy – Dömös · **62**
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **64**
 - [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Fortes Education – Dömös · **66**
 - [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Energy, Ports &amp; Projects - Blue Water Shipping – Dömös · **64**
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **59**
 
 ## Dunaföldvár (4)
 
@@ -1364,7 +1362,7 @@
 ## Nagykanizsa District (3)
 
 - [Daily Purchasing Supervisor](https://haszno.com/hu/allasok/kulso/783420) – Nilfisk – Nagykanizsa District · **78**
-- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nilfisk – Nagykanizsa District · **76**
+- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nilfisk – Nagykanizsa District · **71**
 - [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655426) – KEYENCE CORPORATION – Nagykanizsa District · **73**
 
 ## Nagykoros (2)
@@ -1571,7 +1569,7 @@
 - [Targoncavezető raktári munkatárs / Polgár](https://haszno.com/hu/allasok/kulso/813797) – Gebruder Weiss Kft. – Polgar · **78** · 🆕
 - [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Volvo Hungaria Kft. – Polgar · **76**
 - [Szervíz tanácsadó / Munkafelvevő (Polgár)](https://haszno.com/hu/allasok/kulso/703542) – Volvo Hungaria Kft. – Polgar · **76**
-- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Levi Strauss &amp; Co. – Polgár · **69**
+- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Levi Strauss &amp; Co. – Polgár · **64**
 
 ## Pomáz (1)
 
@@ -1989,12 +1987,11 @@
 
 - [falugondnok](https://haszno.com/hu/allasok/kulso/754803) – Újpetre Község Önkormányzata – Újpetre · **83**
 
-## Und (4)
+## Und (3)
 
 - [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Raiffeisenlandesbank Niederösterreich-Wien AG – Und · **77** · 🆕
 - [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/812675) – HRS Reinigungsservice GmbH – Und · **78**
 - [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – AWO-Sozialdienst Rostock gGmbH – Und · **66**
-- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – TRIDELTA CAMPUS HERMSDORF – Und · **59**
 
 ## Vacratot (1)
 

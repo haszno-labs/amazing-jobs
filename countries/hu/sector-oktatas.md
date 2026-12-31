@@ -267,9 +267,9 @@ Haszno Score: **65**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **76**
+- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **71**
 
 ## Sárospataki Tankerületi Központ (2)
 

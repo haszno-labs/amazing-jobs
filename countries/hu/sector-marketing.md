@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-163 open jobs · 110 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+162 open jobs · 109 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -355,12 +355,6 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Hungary · **75**
-
-## Kraken (1)
-
-Haszno Score: **60**/100
-
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **60**
 
 ## Larkin Lane Films Budapest Kft. (1)
 

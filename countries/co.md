@@ -392,9 +392,9 @@ Haszno Score: **68**/100
 
 ## Twilio (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **72**
+- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **70**
 
 ## Ualá (1)
 

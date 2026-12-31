@@ -5032,12 +5032,6 @@ Haszno Score: **72**/100
 
 - [Sústružník/čka, Brusič/ka](https://haszno.com/hu/allasok/kulso/555728) – Robotnícka, Považská Bystrica · **72**
 
-## THYZONA s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **64**
-
 ## Tiger Stores Slovakia s.r.o. (1)
 
 Haszno Score: **76**/100

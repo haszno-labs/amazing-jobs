@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-383 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+370 open jobs · 53 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,13 +38,11 @@ Haszno Score: **72**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **72**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **72**
 
-## Andritz Group (17)
+## Andritz Group (15)
 
 Haszno Score: **72**/100
 
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **76**
-- [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/622019) – Austria · **71**
-- [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/622014) – Austria · **71**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **71**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **71**
 - [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **66**
@@ -108,7 +106,7 @@ Haszno Score: **66**/100
 
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **66**
 
-## Erste Group (40)
+## Erste Group (36)
 
 Haszno Score: **73**/100
 
@@ -117,10 +115,6 @@ Haszno Score: **73**/100
 - [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76**
 - [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Austria · **76**
 - [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **76**
-- [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/622029) – Austria · **71**
-- [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/622027) – Austria · **73**
-- [Technical Analyst/Solution Analyst for Enterprise Content…](https://haszno.com/hu/allasok/kulso/622026) – Austria · **75**
-- [Beratungsassistent\:in Private Banking](https://haszno.com/hu/allasok/kulso/622021) – Austria · **71**
 - [Serviceberater\:in in Ausbildung Alter Markt - Start April…](https://haszno.com/hu/allasok/kulso/621985) – Austria · **71**
 - [Serviceberater\:in in Ausbildung Josefiau - Start April 2027](https://haszno.com/hu/allasok/kulso/620040) – Austria · **71**
 - [Betreuer\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619004) – Austria · **71**
@@ -294,9 +288,9 @@ Haszno Score: **66**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **66**
 
-## ÖBB (39)
+## ÖBB (37)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76**
@@ -311,8 +305,6 @@ Haszno Score: **72**/100
 - [Bautechnische\:r Zeichner\:in (befristet bis 30.12.2028)](https://haszno.com/hu/allasok/kulso/683084) – Austria · **76**
 - [Service Owner\:in Fahrplansysteme](https://haszno.com/hu/allasok/kulso/683083) – Austria · **76**
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – Austria · **76**
-- [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **71**
-- [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **66**
 - [Zugvorbereiter\:in Quereinstieg, Oberösterreich (Voll- und…](https://haszno.com/hu/allasok/kulso/618933) – Austria · **66**
 - [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **71**
 - [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **66**
@@ -365,7 +357,7 @@ Haszno Score: **74**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **79**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **68**
 
-## Red Bull GmbH (34)
+## Red Bull GmbH (33)
 
 Haszno Score: **83**/100
 
@@ -385,7 +377,6 @@ Haszno Score: **83**/100
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **86**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
-- [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **76**
 - [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **81**
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **79**
 - [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **81**
@@ -448,10 +439,10 @@ Haszno Score: **74**/100
 - [Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683115) – Austria · **76**
 - [Abteilungsleitung Obst &amp; Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683114) – Austria · **76**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **78**
-- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **76**
-- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **76**
-- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **78**
-- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **78**
+- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
+- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**
+- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76**
+- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **76**
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **76**
 - [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **76**
 - [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – Austria · **74**
@@ -541,13 +532,13 @@ Haszno Score: **74**/100
 - [Mitarbeiter Frischdienst (m/w/d), 38,5 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546482) – Austria · **73**
 - [Mitarbeiter Wareneingang (m/w/d)](https://haszno.com/hu/allasok/kulso/546481) – Austria · **73**
 - [Mitarbeiter Rechnungswesen (m/w/d) 30 Std./Wo](https://haszno.com/hu/allasok/kulso/546480) – Austria · **71**
-- [Verkäufer Trockensortiment (m/w/d) 15 Std./Wo - 3580 Horn,…](https://haszno.com/hu/allasok/kulso/546478) – Austria · **76**
-- [Mitarbeiter Verkauf Getränkeabteilung (m/w/d) 30 Std.-…](https://haszno.com/hu/allasok/kulso/546477) – Austria · **74**
-- [Küchengehilfe (m/w/d), 40 Std./Woche, IM61G](https://haszno.com/hu/allasok/kulso/546476) – Austria · **76**
-- [Berufspraktikant Trainings- &amp; Travel Management (m/w/d) VZ…](https://haszno.com/hu/allasok/kulso/546475) – Austria · **74**
-- [Verkäufer Allrounder (m/w/d) 25-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/546474) – Austria · **76**
-- [Bäcker im Verkauf (m/w/d), 35 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546473) – Austria · **76**
-- [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d), 38,5…](https://haszno.com/hu/allasok/kulso/546472) – Austria · **74**
+- [Verkäufer Trockensortiment (m/w/d) 15 Std./Wo - 3580 Horn,…](https://haszno.com/hu/allasok/kulso/546478) – Austria · **73**
+- [Mitarbeiter Verkauf Getränkeabteilung (m/w/d) 30 Std.-…](https://haszno.com/hu/allasok/kulso/546477) – Austria · **71**
+- [Küchengehilfe (m/w/d), 40 Std./Woche, IM61G](https://haszno.com/hu/allasok/kulso/546476) – Austria · **73**
+- [Berufspraktikant Trainings- &amp; Travel Management (m/w/d) VZ…](https://haszno.com/hu/allasok/kulso/546475) – Austria · **71**
+- [Verkäufer Allrounder (m/w/d) 25-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/546474) – Austria · **73**
+- [Bäcker im Verkauf (m/w/d), 35 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546473) – Austria · **73**
+- [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d), 38,5…](https://haszno.com/hu/allasok/kulso/546472) – Austria · **71**
 - [Mitarbeiter Verkauf Lebensmittel (m/w/d) 30 Std.-38,5…](https://haszno.com/hu/allasok/kulso/546471) – Austria · **74**
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 15 bis 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/546470) – Austria · **74**
 - [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR Mattle,…](https://haszno.com/hu/allasok/kulso/546469) – Austria · **74**
@@ -616,17 +607,13 @@ Haszno Score: **67**/100
 
 - [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **67**
 
-## Voestalpine (23)
+## Voestalpine (19)
 
 Haszno Score: **73**/100
 
 - [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Austria · **76**
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Austria · **78**
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Austria · **78**
-- [Jira und Confluence Cloud Expert\:in](https://haszno.com/hu/allasok/kulso/622058) – Austria · **73**
-- [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/622056) – Austria · **71**
-- [Mitarbeiter\:in Inside Sales (Segment Industrials)](https://haszno.com/hu/allasok/kulso/622055) – Austria · **71**
-- [IT-Manager\:in Competence Unit Digital Track Solutions](https://haszno.com/hu/allasok/kulso/622054) – Austria · **71**
 - [Mitarbeiter\:in Forschung &amp; Entwicklung Lagertechnik](https://haszno.com/hu/allasok/kulso/620132) – Austria · **66**
 - [Study &amp; Work On-Site Support](https://haszno.com/hu/allasok/kulso/620130) – Austria · **71**
 - [SAP Authorization Expert (m/w/d)](https://haszno.com/hu/allasok/kulso/617944) – Austria · **73**

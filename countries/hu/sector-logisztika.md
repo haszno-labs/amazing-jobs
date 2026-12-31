@@ -1386,11 +1386,11 @@ Haszno Score: **86**/100
 
 ## Valeo (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **75**
 
 ## Varda Garden Kereskedelmi és Szolgáltató Kft. (1)
 

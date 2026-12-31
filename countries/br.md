@@ -727,9 +727,9 @@ Haszno Score: **68**/100
 
 ## Instituto Atlântico (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Pessoa Gerente de Contas - Óleo e Gás (ANP) - Pleno](https://haszno.com/hu/allasok/kulso/666512) – Brazil · **65**
+- [Pessoa Gerente de Contas - Óleo e Gás (ANP) - Pleno](https://haszno.com/hu/allasok/kulso/666512) – Brazil · **63**
 
 ## IOB (1)
 
@@ -746,9 +746,9 @@ Haszno Score: **78**/100
 
 ## Jusbrasil (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer - Fullstack Growth](https://haszno.com/hu/allasok/kulso/666530) – Brazil · **65**
+- [Senior Software Engineer - Fullstack Growth](https://haszno.com/hu/allasok/kulso/666530) – Brazil · **63**
 
 ## KnowBe4, Inc. (3)
 
@@ -876,9 +876,9 @@ Haszno Score: **72**/100
 
 ## Montreal \| Tecnologia e Inovação (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Cientista de Dados Sênior](https://haszno.com/hu/allasok/kulso/666484) – Brazil · **70**
+- [Cientista de Dados Sênior](https://haszno.com/hu/allasok/kulso/666484) – Brazil · **68**
 - [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Brazil · **68**
 
 ## Moura's Cleaning Service, Inc. (1)
@@ -1266,9 +1266,9 @@ Haszno Score: **68**/100
 
 ## VExpenses (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Implantação – Onboarding de Clientes - Jr. (Remoto)](https://haszno.com/hu/allasok/kulso/666482) – Brazil · **65**
+- [Analista de Implantação – Onboarding de Clientes - Jr. (Remoto)](https://haszno.com/hu/allasok/kulso/666482) – Brazil · **63**
 
 ## Viceri SEIDOR (1)
 

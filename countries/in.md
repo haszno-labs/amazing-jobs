@@ -1,6 +1,6 @@
 # India
 
-345 open jobs · 235 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+344 open jobs · 235 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -111,12 +111,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [SOC Analyst / Security Operations Engineer](https://haszno.com/hu/allasok/kulso/798429) – India · **70**
-
-## Archer (1)
-
-Haszno Score: **66**/100
-
-- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **66**
 
 ## Arista Networks (2)
 
@@ -643,9 +637,9 @@ Haszno Score: **73**/100
 
 ## HackerKernel (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – Bhopal, Madhya Pradesh, India · **71**
+- [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – Bhopal, Madhya Pradesh, India · **66**
 
 ## HighLevel (5)
 
@@ -785,9 +779,9 @@ Haszno Score: **70**/100
 
 ## Lingaro (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **72**
+- [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **70**
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **70**
 
 ## Litmus7 (3)
@@ -902,7 +896,7 @@ Haszno Score: **75**/100
 
 - [Product Manager, Performance Management](https://haszno.com/hu/allasok/kulso/783829) – India · **77**
 - [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **77**
-- [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **72**
+- [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **70**
 
 ## MoneyGram (1)
 
@@ -1069,6 +1063,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **68**
+
+## Plex (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/816688) – Bangalore Urban district, India · **71**
 
 ## PopSockets (PopSockets LLC) (1)
 
@@ -1303,12 +1303,11 @@ Haszno Score: **71**/100
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/657509) – India · **71**
 - [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **71**
 
-## SS&amp;C Technologies (2)
+## SS&amp;C Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
 - [Lead Software Engineer – Generative AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/680689) – Hyderabad, Telangana, India · **73**
-- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **62**
 
 ## Study.com (2)
 

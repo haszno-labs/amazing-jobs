@@ -1,11 +1,13 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-360 open jobs · 218 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
+360 open jobs · 218 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Chart Industries, Inc. – Budapest · **88** · 🆕
+- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – wherewework Jobs – Budapest · remote · **84** · 🆕
 - [Improper Payment Prevention Super User (French speaking)](https://haszno.com/hu/allasok/kulso/812679) – GE HealthCare – Budapest · **85** · 🆕
 - [Pénzfeldolgozó - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813801) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – K H Bank Zrt. – Eger · **85** · 🆕
@@ -227,11 +229,12 @@ Haszno Score: **81**/100
 - [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **76**
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **86**
 
-## Chart Industries, Inc. (1)
+## Chart Industries, Inc. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **87**/100
 
-- [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **83**
+- [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Budapest · **88** · 🆕
+- [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **86**
 
 ## Cib Bank Zrt. (3)
 
@@ -434,14 +437,13 @@ Haszno Score: **78**/100
 
 - [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78**
 
-## EY (4)
+## EY (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Senior Swiss Payroll Specialist](https://haszno.com/hu/allasok/kulso/760795) – Budapest · **84**
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **82**
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **77**
-- [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **77**
 
 ## Fgsz Foldgazszallito Zrt. (1)
 
@@ -1442,10 +1444,10 @@ Haszno Score: **88**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84** · 🆕
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**
-- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **77**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

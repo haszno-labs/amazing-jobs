@@ -1,20 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,483 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+3,483 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Studio (3)
-
-Haszno Score: **71**/100
-
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **74**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
-- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **65**
 
 ## Thomson Reuters (1)
 
@@ -632,7 +624,7 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/808360) – remote · **83** · 🆕
-- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **79** · 🆕
+- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **79**
 
 ## VGW (1)
 

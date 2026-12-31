@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-376 open jobs · 226 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+375 open jobs · 226 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,6 +134,12 @@ Haszno Score: **88**/100
 - [Data Engineer - Real-Time](https://haszno.com/hu/allasok/kulso/263994) – Budapest · **88**
 - [Backend QA Engineer](https://haszno.com/hu/allasok/kulso/253249) – Budapest · **84**
 
+## Betsson Group (1)
+
+Haszno Score: **75**/100
+
+- [Player Management - Backend Software Engineer](https://haszno.com/hu/allasok/kulso/816671) – Budapest · **75**
+
 ## Bkk Zrt. (2)
 
 Haszno Score: **69**/100
@@ -169,9 +175,9 @@ Haszno Score: **68**/100
 
 ## Bluprintx (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **82**
+- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **77**
 
 ## Bmd Rendszerhaz Kft. (1)
 
@@ -223,12 +229,6 @@ Haszno Score: **73**/100
 Haszno Score: **67**/100
 
 - [Szerver-üzemeltető](https://haszno.com/hu/allasok/kulso/475814) – Budapest · **67**
-
-## Camunda (1)
-
-Haszno Score: **69**/100
-
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **69**
 
 ## Canonical (3)
 
@@ -446,12 +446,11 @@ Haszno Score: **73**/100
 
 - [Senior Kiberbiztonsági Tanácsadó / Senior Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/678626) – Budapest · **73**
 
-## Ericsson (2)
+## Ericsson (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Senior Developer](https://haszno.com/hu/allasok/kulso/782095) – Budapest · **78**
-- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **67**
 
 ## Ernst Young Kft. (1)
 
@@ -1414,9 +1413,9 @@ Haszno Score: **85**/100
 
 ## Valeo (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **82**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **77**
 
 ## Veeva Systems (4)
 

@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-729 open jobs · 379 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+726 open jobs · 378 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1109,12 +1109,10 @@ Haszno Score: **75**/100
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **75**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **75**
 
-## Kanadevia Inova Slovensko s.r.o. (3)
+## Kanadevia Inova Slovensko s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **69**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **69**
 - [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **79**
 
 ## Kanal1 Group s. r. o. (1)
@@ -2286,12 +2284,6 @@ Haszno Score: **75**/100
 
 - [Prijímací technik/technička v autoservise osobných a užitkových vozidiel](https://haszno.com/hu/allasok/kulso/593893) – Bratislava · **72**
 - [Prijímací technik/ prijímacia technička pre vozidlá poľnohospodárskej, komunálnej a záhradníckej techniky](https://haszno.com/hu/allasok/kulso/592536) – JRD GROUP, Rakovec nad Ondavou · **77**
-
-## THYZONA s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **64**
 
 ## Todos s.r.o. (1)
 

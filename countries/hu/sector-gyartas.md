@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-291 open jobs · 175 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -271,6 +271,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Gyongyoshalasz · **78** · 🆕
+
+## Deutsche Telekom IT Solutions HU (1)
+
+Haszno Score: **69**/100
+
+- [Network Operator](https://haszno.com/hu/allasok/kulso/816670) – Debrecen · **69**
 
 ## Dometic Zrt. (1)
 

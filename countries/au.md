@@ -335,9 +335,9 @@ Haszno Score: **70**/100
 
 ## Spill (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **65**
+- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **63**
 
 ## St Trinity \| Liviti (1)
 

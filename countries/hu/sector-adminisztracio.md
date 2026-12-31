@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-314 open jobs · 232 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+313 open jobs · 231 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -682,12 +682,6 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/575270) – Karancskeszi · **78**
-
-## Katholische Kirche in Oberösterreich (1)
-
-Haszno Score: **64**/100
-
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **64**
 
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
@@ -1454,9 +1448,9 @@ Haszno Score: **70**/100
 
 ## Wise (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/577457) – Budapest · **88**
+- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/577457) – Budapest · **83**
 
 ## Wolt (1)
 

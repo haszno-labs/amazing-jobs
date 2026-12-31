@@ -4054,9 +4054,9 @@ Haszno Score: **66**/100
 
 ## Hays (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74**
+- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **72**
 
 ## Hofmann Services Bergamo (1)
 

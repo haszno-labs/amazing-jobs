@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 147 new in 24 h
+11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (138)
 
 - [Undersköterska inom gynekologi och kirurgi-privat mottagning i Malmö](https://haszno.com/hu/allasok/kulso/815594) – Kirurgicentrum Öresund Aktiebolag – Malmö · **69** · 🆕
 - [Implementation Lead \| Early Career Program](https://haszno.com/hu/allasok/kulso/813835) – Ericsson AB – Stockholm · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Intensivvårdssjuksköterska i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809039) – Ideal BM AB – Uppsala · **76** · 🆕
 - [Receptionist till Kvikkjokk Fjällstation vår - vinter 2027](https://haszno.com/hu/allasok/kulso/809038) – Kvikkjokk Fjällstation AB – Jokkmokk · **77** · 🆕
 - [Lokalvårdare](https://haszno.com/hu/allasok/kulso/809036) – Lokala Tjänster CAJP AB – Eskilstuna · **75** · 🆕
-- … 107 more, marked 🆕 in the company list (all parts)
+- … 98 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -182,7 +182,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Taxichaufför](https://haszno.com/hu/allasok/kulso/805552) – Stockholm · **73** · 🆕
+- [Taxichaufför](https://haszno.com/hu/allasok/kulso/805552) – Stockholm · **73**
 
 ## AB Borås Kristna Skola (1)
 
@@ -336,7 +336,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [Vi söker lärare i bild och slöjd till Noblaskolan Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/805544) – Nacka · **84** · 🆕
+- [Vi söker lärare i bild och slöjd till Noblaskolan Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/805544) – Nacka · **84**
 - [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Franska 50%](https://haszno.com/hu/allasok/kulso/791364) – Malmö · **84**
 - [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Engelska 50%](https://haszno.com/hu/allasok/kulso/791358) – Malmö · **84**
 - [Vi söker lärare i spanska till Vittra Telefonplan](https://haszno.com/hu/allasok/kulso/789370) – Stockholm · **84**

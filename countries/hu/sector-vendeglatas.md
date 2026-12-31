@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-192 open jobs · 96 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+191 open jobs · 95 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,22 +22,16 @@ Haszno Score: **80**/100
 
 - [Recepciós diák](https://haszno.com/hu/allasok/kulso/793332) – Budapest · **80**
 
-## Accent Hotel Solutions Kft. (1)
-
-Haszno Score: **75**/100
-
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **75**
-
 ## Accor (9)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/787129) – Budapest · **97**
 - [Szakács](https://haszno.com/hu/allasok/kulso/778048) – Budapest · **97**
 - [Szállodai londiner](https://haszno.com/hu/allasok/kulso/577472) – Budapest · **86**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577471) – Budapest · **84**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **86**
-- [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **88**
+- [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **83**
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **92**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
 - [Cukrász részlegvezető](https://haszno.com/hu/allasok/kulso/577465) – Budapest · **84**

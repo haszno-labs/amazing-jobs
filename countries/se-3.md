@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 147 new in 24 h
+11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1762,7 +1762,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **83**/100
 
-- [Lagermedarbetare med känsla för kvalitet sökes till Torsvik](https://haszno.com/hu/allasok/kulso/805548) – Jönköping · **84** · 🆕
+- [Lagermedarbetare med känsla för kvalitet sökes till Torsvik](https://haszno.com/hu/allasok/kulso/805548) – Jönköping · **84**
 - [Pokayoke söker duktiga truckförare till Enköping](https://haszno.com/hu/allasok/kulso/759672) – Stockholm · **84**
 - [Skickliga skjutstativförare sökes till Norrköping!](https://haszno.com/hu/allasok/kulso/755568) – Norrköping · **84**
 - [Extrajobb på lager i Kungsängen – dagtid](https://haszno.com/hu/allasok/kulso/695466) – Stockholm · **84**
@@ -2416,7 +2416,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **69**/100
 
-- [Skolkurator Rälsen åk 4-9 ca 30%](https://haszno.com/hu/allasok/kulso/805545) – Sollentuna · **69** · 🆕
+- [Skolkurator Rälsen åk 4-9 ca 30%](https://haszno.com/hu/allasok/kulso/805545) – Sollentuna · **69**
 
 ## Ramboll Sweden AB (8)
 
@@ -4280,9 +4280,9 @@ Haszno Score: **71**/100
 
 ## SBL Data AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **72**
+- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **67**
 
 ## SCA Forest Products Aktiebolag (3)
 

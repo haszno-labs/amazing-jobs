@@ -1,8 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-46 open jobs · 38 companies · Haszno Score 78/100
+47 open jobs · 39 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – MVM – Szeged · **82** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -151,6 +155,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **75**
+
+## MVM (1)
+
+Haszno Score: **82**/100
+
+- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – Szeged · **82** · 🆕
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-392 open jobs · 235 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+392 open jobs · 235 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
 - [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
@@ -27,8 +27,6 @@
 - [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Centrilogic – Canada · **75** · 🆕
 - [Head of Customer Success (US)](https://haszno.com/hu/allasok/kulso/802663) – TradeBeyond – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
 - [Financial Accountant – AI-First Finance Team](https://haszno.com/hu/allasok/kulso/802672) – High 5 Games – Canada · **77** · 🆕
-- [Director, Customer Success](https://haszno.com/hu/allasok/kulso/804295) – HighlightTA – Canada · remote · **74** · 🆕
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/804302) – HighlightTA – Canada · remote · **76** · 🆕
 
 ## 3Y Health (3)
 
@@ -429,9 +427,9 @@ Haszno Score: **72**/100
 
 ## Draganfly Innovations, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Canada · **73**
+- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Canada · **71**
 
 ## Dropbox (2)
 
@@ -680,8 +678,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/804302) – Canada · remote · **76** · 🆕
-- [Director, Customer Success](https://haszno.com/hu/allasok/kulso/804295) – Canada · remote · **74** · 🆕
+- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/804302) – Canada · remote · **76**
+- [Director, Customer Success](https://haszno.com/hu/allasok/kulso/804295) – Canada · remote · **74**
 
 ## Hopper (1)
 
@@ -987,9 +985,9 @@ Haszno Score: **73**/100
 
 ## National Bank of Canada (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **72**
+- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **67**
 
 ## National General Management Corp (1)
 
@@ -1181,9 +1179,9 @@ Haszno Score: **73**/100
 
 ## Revolution Medicines (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **68**
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **66**
 
 ## Ricoh (1)
 

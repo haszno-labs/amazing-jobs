@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,855 open jobs · 3,740 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
+10,852 open jobs · 3,739 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -11,11 +11,11 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,580 | 34 |
+| [Bratislava](sk/city-bratislava.md) | 2,579 | 34 |
 | [Košice](sk/city-kosice.md) | 551 | 2 |
 | [Nitra](sk/city-nitra.md) | 375 | 4 |
 | [Trnava](sk/city-trnava.md) | 287 |  |
-| [Žilina](sk/city-zilina.md) | 281 | 3 |
+| [Žilina](sk/city-zilina.md) | 280 | 3 |
 | [Prešov](sk/city-presov.md) | 200 | 4 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 197 | 1 |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 154 | 3 |
@@ -29,7 +29,7 @@
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Piešťany](sk/city-piestany.md) | 102 |  |
 | [Ružinov](sk/city-ruzinov.md) | 100 |  |
-| [Levice](sk/city-levice.md) | 99 | 1 |
+| [Levice](sk/city-levice.md) | 98 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 94 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 92 | 1 |
 | [Senec](sk/city-senec.md) | 90 | 3 |
@@ -116,7 +116,7 @@
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,821 | 23 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,107 | 15 |
 | [Marketing](sk/sector-marketing.md) | 886 | 6 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 729 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 726 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 571 | 6 |
 | [IT](sk/sector-it.md) | 542 | 3 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 512 | 20 |

@@ -1,6 +1,6 @@
 # Romania – Románia
 
-1,904 open jobs · 551 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+1,898 open jobs · 550 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -894,12 +894,10 @@ Haszno Score: **77**/100
 
 - [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **77**
 
-## Cognizant (4)
+## Cognizant (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Financial Accountant - German Speaking](https://haszno.com/hu/allasok/kulso/622100) – București · **73**
-- [Financial Accountant - French Speaking](https://haszno.com/hu/allasok/kulso/622099) – București · **77**
 - [Client Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/618097) – București · **79**
 - [Customer Support - German Speaker](https://haszno.com/hu/allasok/kulso/608767) – București · **80**
 
@@ -1789,11 +1787,10 @@ Haszno Score: **76**/100
 
 - [Manager Marketing](https://haszno.com/hu/allasok/kulso/613137) – Cluj-Napoca · **76**
 
-## FLANCO RETAIL SA (2)
+## FLANCO RETAIL SA (1)
 
 Haszno Score: **77**/100
 
-- [Director Magazin Flanco](https://haszno.com/hu/allasok/kulso/621986) – București · **77**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/616454) – București · **77**
 
 ## Flexibil SRL (3)
@@ -3415,12 +3412,6 @@ Haszno Score: **77**/100
 
 - [SEF SANTIER pentru lucrari de apa, canal](https://haszno.com/hu/allasok/kulso/574516) – București · **77**
 
-## RECONS SA (1)
-
-Haszno Score: **77**/100
-
-- [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **77**
-
 ## Recruitee (1)
 
 Haszno Score: **72**/100
@@ -3459,12 +3450,10 @@ Haszno Score: **70**/100
 
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **70**
 
-## Remote Labs SRL (20)
+## Remote Labs SRL (18)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [LLM Application Developer](https://haszno.com/hu/allasok/kulso/622093) – București · remote · **83**
-- [Fractional Head of Sales (DACH)](https://haszno.com/hu/allasok/kulso/622038) – București · remote · **83**
 - [Python Developer](https://haszno.com/hu/allasok/kulso/557592) – București · remote · **81**
 - [Trainee Developer (Career Changers Programme)](https://haszno.com/hu/allasok/kulso/557589) – București · **81**
 - [Fractional Flutter Developer](https://haszno.com/hu/allasok/kulso/557588) – București · remote · **83**

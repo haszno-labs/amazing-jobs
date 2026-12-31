@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-72 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+71 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,13 +222,12 @@ Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77**
 
-## NOS (3)
+## NOS (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74** · 🆕
 - [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74** · 🆕
-- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
 
 ## Okendo (1)
 

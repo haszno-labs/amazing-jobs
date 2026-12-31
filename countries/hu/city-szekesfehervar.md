@@ -326,9 +326,9 @@ Haszno Score: **73**/100
 
 ## Teya (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **76**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
 ## Teya Hungary Zrt. (1)

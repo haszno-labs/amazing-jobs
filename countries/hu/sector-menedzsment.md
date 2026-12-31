@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-572 open jobs · 359 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+572 open jobs · 359 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Diageo – Budapest · **80** · 🆕
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Veeva Systems – Hungary · remote · **85** · 🆕
 - [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – The Flex – Hungary · **68** · 🆕
 - [Management Team Assistant](https://haszno.com/hu/allasok/kulso/814938) – VELUX – Fertöd · **80** · 🆕
 - [Loss Prevention Shift Leader](https://haszno.com/hu/allasok/kulso/814935) – W Hotels – Budapest · remote · **80** · 🆕
@@ -239,9 +241,9 @@ Haszno Score: **79**/100
 
 ## Bluprintx (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **82**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **77**
 
 ## BookXchange (1)
 
@@ -249,12 +251,11 @@ Haszno Score: **61**/100
 
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – Hungary · **61** · 🆕
 
-## Borsodi Sorgyar Kft. (3)
+## Borsodi Sorgyar Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Bocs · **83**
-- [Communications &amp; Corporate Affairs Manager](https://haszno.com/hu/allasok/kulso/595366) – Budapest · **72**
 - [Recruitment Consultant (part-time, fixed term)](https://haszno.com/hu/allasok/kulso/507788) – Hungary · **73**
 
 ## Bosch (12)
@@ -523,10 +524,11 @@ Haszno Score: **78**/100
 - [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Szirmabesenyo · **78**
 - [Készletgazdálkodási és Operációs Lead](https://haszno.com/hu/allasok/kulso/276538) – Szirmabesenyo · **78**
 
-## Diageo (4)
+## Diageo (5)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Budapest · **80** · 🆕
 - [BI Manager – Technology, Data &amp; Insights](https://haszno.com/hu/allasok/kulso/774548) – Budapest · **78**
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **80**
 - [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **76**
@@ -2191,9 +2193,9 @@ Haszno Score: **81**/100
 
 ## Valeo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **75**
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 
@@ -2213,10 +2215,11 @@ Haszno Score: **81**/100
 
 - [Közbeszerzési menedzser](https://haszno.com/hu/allasok/kulso/760941) – Budapest · **81**
 
-## Veeva Systems (3)
+## Veeva Systems (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85** · 🆕
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **83**
 - [Technology Consulting Intern](https://haszno.com/hu/allasok/kulso/244764) – Budapest · **80**
 - [Associate Technical Consultant](https://haszno.com/hu/allasok/kulso/225532) – Budapest · **72**
@@ -2311,12 +2314,12 @@ Haszno Score: **77**/100
 
 ## Wise (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Senior Operations Solutions Specialist](https://haszno.com/hu/allasok/kulso/577460) – Budapest · **86**
 - [Payment Operations Team Lead (Global Processing)](https://haszno.com/hu/allasok/kulso/577459) – Budapest · **88**
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **78**
-- [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **81**
+- [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **76**
 - [Privacy Operations Specialist](https://haszno.com/hu/allasok/kulso/577450) – Budapest · **84**
 - [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/577449) – Budapest · **82**
 
@@ -2330,13 +2333,12 @@ Haszno Score: **73**/100
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Hungary · **70**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/484097) – Hungary · **72**
 
-## Wizz Air (4)
+## Wizz Air (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [AI Manager](https://haszno.com/hu/allasok/kulso/795732) – Budapest · **82**
 - [Talent Pool - Operations - Aviation Operations](https://haszno.com/hu/allasok/kulso/760793) – Budapest · **78**
-- [Ancillary Pricing Manager](https://haszno.com/hu/allasok/kulso/595365) – Budapest · **73**
 - [Contracts Oversight Manager](https://haszno.com/hu/allasok/kulso/587240) – Budapest · **75**
 
 ## Wk Hu Kft. (1)

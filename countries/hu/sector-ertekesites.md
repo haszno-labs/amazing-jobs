@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-431 open jobs · 255 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+433 open jobs · 257 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – iBanFirst – Budapest · **73** · 🆕
+- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – MVM – Szeged · **82** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Temu – Hungary · **61** · 🆕
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/813702) – Ibo Szivattyu Kft. – Hungary · **70** · 🆕
 - [HORECA területi értékesítő (fűszerek, fűszerkeverékek)](https://haszno.com/hu/allasok/kulso/813704) – Midl Fuszeruzem Zrt. – Hungary · **70** · 🆕
@@ -719,6 +721,12 @@ Haszno Score: **79**/100
 - [Remote Appointment Setter](https://haszno.com/hu/allasok/kulso/368748) – Hungary · remote · **80**
 - [Sales Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/228333) – Hungary · remote · **78**
 
+## iBanFirst (1)
+
+Haszno Score: **73**/100
+
+- [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – Budapest · **73** · 🆕
+
 ## Ibo Szivattyu Kft. (1)
 
 Haszno Score: **70**/100
@@ -885,9 +893,9 @@ Haszno Score: **68**/100
 
 ## Levi Strauss &amp; Co. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Polgár · **69**
+- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Polgár · **64**
 
 ## Libri (1)
 
@@ -1110,6 +1118,12 @@ Haszno Score: **81**/100
 Haszno Score: **81**/100
 
 - [Mérnök Értékesítő Gyakornok](https://haszno.com/hu/allasok/kulso/360403) – Budapest 9. ker. · **81**
+
+## MVM (1)
+
+Haszno Score: **82**/100
+
+- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – Szeged · **82** · 🆕
 
 ## Mvm Next Energiakereskedelmi Zrt. (1)
 
@@ -1538,10 +1552,10 @@ Haszno Score: **73**/100
 
 ## Teya (6)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Budapest · **81**
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **76**
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **96**
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **89**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
@@ -1722,9 +1736,9 @@ Haszno Score: **73**/100
 
 ## Xerox (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [E-Commerce Retention Strategist](https://haszno.com/hu/allasok/kulso/657111) – Budapest · **70**
+- [E-Commerce Retention Strategist](https://haszno.com/hu/allasok/kulso/657111) – Budapest · **73**
 
 ## Zalaco Zrt (1)
 

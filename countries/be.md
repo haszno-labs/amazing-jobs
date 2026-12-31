@@ -1,6 +1,6 @@
 # Belgium
 
-254 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+251 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,7 +76,7 @@ Haszno Score: **71**/100
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
-## Colruyt Group (32)
+## Colruyt Group (31)
 
 Haszno Score: **71**/100
 
@@ -85,7 +85,6 @@ Haszno Score: **71**/100
 - [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Belgia · **76** · 🆕
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Belgia · **76** · 🆕
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **76**
-- [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **71**
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **66**
 - [Menuisier/monteur](https://haszno.com/hu/allasok/kulso/618094) – Belgia · **69**
 - [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **71**
@@ -131,7 +130,7 @@ Haszno Score: **62**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **62**
 
-## Elia Group (18)
+## Elia Group (17)
 
 Haszno Score: **75**/100
 
@@ -141,7 +140,6 @@ Haszno Score: **75**/100
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **78**
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **78**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **78**
-- [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/622037) – Belgia · **71**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **75**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **71**
 - [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
@@ -406,14 +404,13 @@ Haszno Score: **66**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **66**
 
-## Umicore (27)
+## Umicore (26)
 
 Haszno Score: **73**/100
 
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Belgia · **76**
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76**
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**
-- [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **71**
 - [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **73**
 - [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **73**
 - [Werkvoorbereider onderhoud](https://haszno.com/hu/allasok/kulso/617937) – Belgia · **71**

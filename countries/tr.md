@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-25 open jobs · 18 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+26 open jobs · 19 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,3 +126,9 @@ Haszno Score: **80**/100
 Haszno Score: **58**/100
 
 - [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **58**
+
+## Yapı Kredi Teknoloji (1)
+
+Haszno Score: **77**/100
+
+- [Software Engineer 'Generative AI'](https://haszno.com/hu/allasok/kulso/816684) – Istanbul, Türkiye · **77**

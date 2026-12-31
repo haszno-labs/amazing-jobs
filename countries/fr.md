@@ -1,6 +1,6 @@
 # France – Franciaország
 
-745 open jobs · 81 companies · Haszno Score 75/100 · 🆕 44 new in 24 h
+730 open jobs · 81 companies · Haszno Score 75/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -362,7 +362,7 @@ Haszno Score: **66**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **66**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **66**
 
-## LVMH Moët Hennessy Louis Vuitton SE (244)
+## LVMH Moët Hennessy Louis Vuitton SE (242)
 
 Haszno Score: **82**/100
 
@@ -459,8 +459,6 @@ Haszno Score: **82**/100
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **88**
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **86**
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – Franta · **86**
-- [Comptable Général F/H - Samaritaine](https://haszno.com/hu/allasok/kulso/622101) – Franta · **81**
-- [Stage - Assistant(e) Merchandising Analyst (F/H/X)](https://haszno.com/hu/allasok/kulso/622098) – Franta · **74**
 - [Global retail Talent Development Manager (F/H)](https://haszno.com/hu/allasok/kulso/621463) – Franta · **81**
 - [Conseiller(e) de vente (F/H) - Clermont Ferrand Nacarat -…](https://haszno.com/hu/allasok/kulso/621412) – Franta · **79**
 - [CDI - DIRECTEUR/DIRECTRICE SECURITE &amp; SURETE - FRANCE, UK,…](https://haszno.com/hu/allasok/kulso/621411) – Franta · **79**
@@ -643,10 +641,10 @@ Haszno Score: **65**/100
 
 ## Mirakl (2)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **69**
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **69**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **64**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **64**
 
 ## Morgan McKinley (1)
 
@@ -692,7 +690,7 @@ Haszno Score: **65**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
 
-## Orange S.A. France (252)
+## Orange S.A. France (240)
 
 Haszno Score: **70**/100
 
@@ -793,18 +791,6 @@ Haszno Score: **70**/100
 - [Optimisation conjointe des déploiements réseau &amp; stratégies…](https://haszno.com/hu/allasok/kulso/651056) – Franta · **74**
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Franta · **74**
 - [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Franta · **74**
-- [Responsable de la Sécurité des Systèmes d'Information…](https://haszno.com/hu/allasok/kulso/622092) – Franta · **66**
-- [Manager &amp; Conseil en Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/622087) – Franta · **71**
-- [Security Manager F/H](https://haszno.com/hu/allasok/kulso/622062) – Franta · **71**
-- [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/622061) – Franta · **71**
-- [Expert réseau d'accès mobile F/H](https://haszno.com/hu/allasok/kulso/622059) – Franta · **66**
-- [Consultant.e Chef de projet réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/622057) – Franta · **66**
-- [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/622053) – Franta · **71**
-- [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/622051) – Franta · **71**
-- [Tech lead PHP/ Angular F/H](https://haszno.com/hu/allasok/kulso/622050) – Franta · **71**
-- [Technicien d'Intervention Réseau Boucle Locale - Secteur…](https://haszno.com/hu/allasok/kulso/622048) – Franta · **66**
-- [Senior Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/622047) – Franta · **71**
-- [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/622041) – Franta · **71**
 - [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/620184) – Franta · **66**
 - [Consultant confirmé Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/620133) – Franta · **66**
 - [Security Manager F/H](https://haszno.com/hu/allasok/kulso/620131) – Franta · **71**
@@ -979,12 +965,11 @@ Haszno Score: **84**/100
 
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **84**
 
-## RMT Labs (62)
+## RMT Labs (61)
 
 Haszno Score: **70**/100
 
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **74**
-- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/622097) – Franta · **73**
 - [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **69**
 - [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621550) – Franta · remote · **69**
 - [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621549) – Franta · remote · **69**

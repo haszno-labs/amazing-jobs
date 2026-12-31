@@ -2706,11 +2706,11 @@ Haszno Score: **74**/100
 
 ## Elevenlabs (4)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **90**
-- [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **85**
+- [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **80**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **90**
 
 ## Elior UK (48)
@@ -5858,9 +5858,9 @@ Haszno Score: **75**/100
 
 ## MRI Software (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **65**
+- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **63**
 
 ## MTrec Recruitment (4)
 
