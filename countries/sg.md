@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-91 open jobs · 56 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+89 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,14 +99,13 @@ Haszno Score: **58**/100
 
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **58**
 
-## Crowdstrike (4)
+## Crowdstrike (3)
 
 Haszno Score: **71**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **72**
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **72**
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **70**
-- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **70**
 
 ## Deepgram (1)
 
@@ -231,12 +230,6 @@ Haszno Score: **70**/100
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
 - [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **73**
 - [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **66**
-
-## Orca-AI (1)
-
-Haszno Score: **65**/100
-
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **65**
 
 ## Paddle (1)
 

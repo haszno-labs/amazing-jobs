@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Cactus – Luxemburg · **76** · 🆕
 - [AML Compliance Analyst with Portuguese Language, KYC](https://haszno.com/hu/allasok/kulso/805752) – Amazon – Luxemburg · **78** · 🆕
@@ -16,7 +16,6 @@
 - [Business Intel Engineer](https://haszno.com/hu/allasok/kulso/805763) – Amazon – Luxemburg · **78** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/805764) – Amazon – Luxemburg · **78** · 🆕
 - [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Ferrero International S.A. – Luxemburg · **78** · 🆕
-- [FO G7500 15/15 - Open Base](https://haszno.com/hu/allasok/kulso/798447) – Global Jet Luxembourg – Luxembourg · **70** · 🆕
 
 ## Amazon (33)
 
@@ -129,7 +128,7 @@ Haszno Score: **74**/100
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **78**
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76**
 - [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **75**
 - [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **75**
 - [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/622034) – Luxemburg · **73**
@@ -177,7 +176,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [FO G7500 15/15 - Open Base](https://haszno.com/hu/allasok/kulso/798447) – Luxembourg · **70** · 🆕
+- [FO G7500 15/15 - Open Base](https://haszno.com/hu/allasok/kulso/798447) – Luxembourg · **70**
 
 ## Hôpitaux Robert Schuman (3)
 

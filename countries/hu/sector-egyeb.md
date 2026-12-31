@@ -450,13 +450,13 @@ Haszno Score: **70**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
-- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (4)
 

@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-249 open jobs · 116 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
 - [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – START Center for Cancer Research – Spain · **75** · 🆕
@@ -21,9 +21,6 @@
 - [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Recavia Capital – Spain · **70** · 🆕
 - [Revenue Strategy &amp; Operations Senior Manager – Planning &amp; Analytics](https://haszno.com/hu/allasok/kulso/799670) – Dandy – Spain · remote · **76** · 🆕
 - [Docentes para el MU en Prevención e Intervención Psicológica en Problemas de Con](https://haszno.com/hu/allasok/kulso/798319) – Grupo Planeta – Spain · **70** · 🆕
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Plain Concepts – Spain · **70** · 🆕
-- [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – SCI Serviclients – Spain · **75** · 🆕
-- [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Marmon Holdings – Spain · **75** · 🆕
 
 ## 011h (1)
 
@@ -121,9 +118,9 @@ Haszno Score: **79**/100
 
 ## Checkmarx (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **73**
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **68**
 
 ## Claroty (1)
 
@@ -252,14 +249,13 @@ Haszno Score: **78**/100
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80**
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **75**
 
-## Fusion Consulting (4)
+## Fusion Consulting (3)
 
 Haszno Score: **70**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **70**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **70**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **70**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **70**
 
 ## GitLab (1)
 
@@ -294,9 +290,9 @@ Haszno Score: **60**/100
 
 ## Grupo Euroformac (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Spain · **73**
+- [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Spain · **68**
 - [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **68**
 
 ## Grupo NS (1)
@@ -421,24 +417,22 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Spain · **75** · 🆕
+- [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Spain · **75**
 
-## Mindrift (5)
+## Mindrift (4)
 
 Haszno Score: **75**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Spain · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Spain · **77** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **70**
 
-## Moniepoint (2)
+## Moniepoint (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **77**
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **70**
 
 ## Mozilla (1)
 
@@ -493,7 +487,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Spain · **70** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Spain · **70**
 
 ## plasp events (1)
 
@@ -594,7 +588,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – Spain · **75** · 🆕
+- [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – Spain · **75**
 - [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **68**
 
 ## SDG Group (1)
@@ -608,12 +602,6 @@ Haszno Score: **67**/100
 Haszno Score: **78**/100
 
 - [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **78**
-
-## Sika AG (1)
-
-Haszno Score: **76**/100
-
-- [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **76**
 
 ## Skillbourg (48)
 
@@ -712,9 +700,9 @@ Haszno Score: **70**/100
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **70**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **70**
 
-## TECDATA ENGINEERING (8)
+## TECDATA ENGINEERING (7)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Data Engineer - Palantir Foundry](https://haszno.com/hu/allasok/kulso/808344) – Spain · **80** · 🆕
 - [Consultor/a Natural Adabas](https://haszno.com/hu/allasok/kulso/808331) – Spain · **80** · 🆕
@@ -723,7 +711,6 @@ Haszno Score: **78**/100
 - [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – Spain · **80**
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – Spain · **80**
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **73**
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
 
 ## TIRESUR S.L. (1)
 

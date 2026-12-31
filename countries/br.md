@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-331 open jobs · 203 companies · Haszno Score 71/100 · 🆕 39 new in 24 h
+327 open jobs · 203 companies · Haszno Score 71/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Bemol – Brazil · **70** · 🆕
 - [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Stefanini – Brazil · **67** · 🆕
@@ -42,9 +42,6 @@
 - [Consultor de Ciência de Dados - Sênior](https://haszno.com/hu/allasok/kulso/798330) – UniSoma – Brazil · **70** · 🆕
 - [Tech Lead - 100% Remoto](https://haszno.com/hu/allasok/kulso/798349) – TotalPass – Brazil · **70** · 🆕
 - [Consultor SAP SD Retail - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/798368) – Iconit Nextgen Solutions – Brazil · **73** · 🆕
-- [Senior Quality Assurance Analyst/Automation](https://haszno.com/hu/allasok/kulso/798413) – Zallpy Software LTDA – Brazil · **75** · 🆕
-- [Software Engineer Backend (.Net/React)](https://haszno.com/hu/allasok/kulso/798439) – SoftDesign – Brazil · **70** · 🆕
-- [Sr. Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/798455) – RecargaPay – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -313,9 +310,9 @@ Haszno Score: **65**/100
 
 - [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – Brazil · **65**
 
-## CI&amp;T (9)
+## CI&amp;T (8)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [\[Job-33201\] Senior Data Scientist, Brazil](https://haszno.com/hu/allasok/kulso/793635) – Brazil · **77**
 - [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – Brazil · **77**
@@ -325,7 +322,6 @@ Haszno Score: **75**/100
 - [\[Job - 33034\] Senior iOS Mobile Developer, Brazil](https://haszno.com/hu/allasok/kulso/771726) – Brazil · **77**
 - [\[Job - 33172\] Senior SDET (Full Stack &amp; Salesforce), Brazil](https://haszno.com/hu/allasok/kulso/767324) – Brazil · **77**
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **70**
-- [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **70**
 
 ## Cibra (1)
 
@@ -524,9 +520,9 @@ Haszno Score: **65**/100
 
 ## Exadel (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Brazil · **73**
+- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Brazil · **68**
 - [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **68**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **66**
 
@@ -565,13 +561,12 @@ Haszno Score: **73**/100
 - [Growth Marketing Manager for Startup Accelerator](https://haszno.com/hu/allasok/kulso/602882) – Brazil · **73**
 - [Marketing Operations Manager for Startup Accelerator](https://haszno.com/hu/allasok/kulso/602879) – Brazil · **73**
 
-## FullStack (3)
+## FullStack (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **78**
-- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **78**
-- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **66**
+- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **73**
 
 ## GAUSSFLEET S.A. (1)
 
@@ -865,15 +860,14 @@ Haszno Score: **70**/100
 
 - [Analista de Atendimento (Retenção)](https://haszno.com/hu/allasok/kulso/802614) – Brazil · **70** · 🆕
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **70**
 
 ## MJV INNOVATION (4)
 
@@ -1054,7 +1048,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/798455) – Brazil · **70** · 🆕
+- [Sr. Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/798455) – Brazil · **70**
 
 ## Rentbrella (1)
 
@@ -1073,6 +1067,12 @@ Haszno Score: **66**/100
 Haszno Score: **65**/100
 
 - [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **65**
+
+## SAP (1)
+
+Haszno Score: **78**/100
+
+- [Platform Engineering Specialist](https://haszno.com/hu/allasok/kulso/815583) – São Leopoldo, Rio Grande do Sul, Brazil · **78**
 
 ## Sedona Digital (1)
 
@@ -1124,7 +1124,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Software Engineer Backend (.Net/React)](https://haszno.com/hu/allasok/kulso/798439) – Brazil · **70** · 🆕
+- [Software Engineer Backend (.Net/React)](https://haszno.com/hu/allasok/kulso/798439) – Brazil · **70**
 
 ## SoftExpert (1)
 
@@ -1174,9 +1174,9 @@ Haszno Score: **68**/100
 
 ## Tangem AG (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Brazil · **78**
+- [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Brazil · **73**
 
 ## The Faculty (2)
 
@@ -1261,12 +1261,6 @@ Haszno Score: **60**/100
 
 - [DATA ANALYST](https://haszno.com/hu/allasok/kulso/777946) – Brazil · **60**
 
-## Venon Solutions (1)
-
-Haszno Score: **65**/100
-
-- [\#1054 - Data Scientist (Real-World Data &amp; AI)](https://haszno.com/hu/allasok/kulso/573401) – Brazil · **65**
-
 ## Vetta Tecnologia (2)
 
 Haszno Score: **68**/100
@@ -1337,13 +1331,12 @@ Haszno Score: **77**/100
 - [Mid-level Backend Software Engineer \| Professional Services](https://haszno.com/hu/allasok/kulso/696323) – Brazil · remote · **75**
 - [Senior Backend Software Engineer \| Identity Foundations](https://haszno.com/hu/allasok/kulso/696322) – Brazil · remote · **71**
 
-## Welo Global (3)
+## Welo Global (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **76**
 - [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **78**
-- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **73**
 
 ## Wise (1)
 
@@ -1374,7 +1367,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)](https://haszno.com/hu/allasok/kulso/812921) – Brazil · **75** · 🆕
-- [Senior Quality Assurance Analyst/Automation](https://haszno.com/hu/allasok/kulso/798413) – Brazil · **75** · 🆕
+- [Senior Quality Assurance Analyst/Automation](https://haszno.com/hu/allasok/kulso/798413) – Brazil · **75**
 - [Pessoa Desenvolvedora Back-end Java Sênior](https://haszno.com/hu/allasok/kulso/784227) – Brazil · **75**
 - [SR FullStack Node.js/React](https://haszno.com/hu/allasok/kulso/771683) – Brazil · **75**
 - [Pessoa Especialista ServiceNow](https://haszno.com/hu/allasok/kulso/771674) – Brazil · **75**

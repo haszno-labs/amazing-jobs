@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 161 new in 24 h
+11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 155 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -282,7 +282,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Lunchservis sökes till restaurang Dolores](https://haszno.com/hu/allasok/kulso/796385) – Stockholm · **76** · 🆕
+- [Lunchservis sökes till restaurang Dolores](https://haszno.com/hu/allasok/kulso/796385) – Stockholm · **76**
 - [Erfaren lunchkock sökes-måndag till fredag](https://haszno.com/hu/allasok/kulso/779920) – Stockholm · **76**
 
 ## Storbutiken i Hyllie AB (2)

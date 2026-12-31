@@ -1,16 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+36 open jobs · 22 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – Verve – South Africa · **77** · 🆕
-- [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – ReWorks Solutions – South Africa · **75** · 🆕
-- [Remote PPC Manager](https://haszno.com/hu/allasok/kulso/798444) – Huzzle – South Africa · **80** · 🆕
-- [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – Huzzle – South Africa · **80** · 🆕
-- [Penetration Tester - South Africa](https://haszno.com/hu/allasok/kulso/798460) – Cognisys – South Africa · **70** · 🆕
 
 ## 1Nebula (1)
 
@@ -55,7 +51,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Penetration Tester - South Africa](https://haszno.com/hu/allasok/kulso/798460) – South Africa · **70** · 🆕
+- [Penetration Tester - South Africa](https://haszno.com/hu/allasok/kulso/798460) – South Africa · **70**
 
 ## Exclusively Remote (4)
 
@@ -76,8 +72,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Remote PPC Manager](https://haszno.com/hu/allasok/kulso/798444) – South Africa · **80** · 🆕
-- [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – South Africa · **80** · 🆕
+- [Remote PPC Manager](https://haszno.com/hu/allasok/kulso/798444) – South Africa · **80**
+- [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – South Africa · **80**
 
 ## INFUSE (1)
 
@@ -97,27 +93,19 @@ Haszno Score: **68**/100
 
 - [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **68**
 
-## JWC Distribution Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **76**
-
 ## Mediboost (1)
 
 Haszno Score: **70**/100
 
 - [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70**
 
-## Mindrift (5)
+## Mindrift (3)
 
 Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – South Africa · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **70**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **72**
 
 ## Motorola Solutions (1)
 
@@ -141,7 +129,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75** · 🆕
+- [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75**
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **75**
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75**

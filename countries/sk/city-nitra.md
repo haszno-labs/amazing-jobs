@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-379 open jobs · 197 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+378 open jobs · 196 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1182,12 +1182,6 @@ Haszno Score: **59**/100
 Haszno Score: **77**/100
 
 - [Špecialista/ka predaja – Nitra](https://haszno.com/hu/allasok/kulso/592393) – Nitra · **77**
-
-## STEELTEC s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Technický kalkulant – priemyselné regálové systémy (podmienka NJ alebo AJ)](https://haszno.com/hu/allasok/kulso/592501) – Nitra · **63**
 
 ## Študentský servis, s.r.o. (1)
 

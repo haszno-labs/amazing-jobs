@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 78/100
+18 open jobs · 14 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,12 +77,6 @@ Haszno Score: **70**/100
 Haszno Score: **88**/100
 
 - [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88**
-
-## VELUX (1)
-
-Haszno Score: **70**/100
-
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **70**
 
 ## Velux Magyarország Lkr Kft. (2)
 

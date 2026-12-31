@@ -1,10 +1,10 @@
 # Estonia – Észtország
 
-1,069 open jobs · 351 companies · Haszno Score 58/100 · 🆕 34 new in 24 h
+1,066 open jobs · 351 companies · Haszno Score 58/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Mindrift – Estonia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
@@ -38,8 +38,6 @@
 - [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/805419) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Senior Data Engineer (Risk Data Service) (m/f/d)](https://haszno.com/hu/allasok/kulso/805418) – Riverty – Estonia · remote · **66** · 🆕
 - [Senior Software Engineer (Risk Data Service team) (m/f/d)](https://haszno.com/hu/allasok/kulso/805417) – Riverty – Estonia · **58** · 🆕
-- [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – RWS Group – Estonia · **77** · 🆕
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – PSI CRO – Estonia · **80** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -1364,16 +1362,14 @@ Haszno Score: **62**/100
 
 - [Senior/Lead AI Engineer - Remote (Europe)](https://haszno.com/hu/allasok/kulso/674141) – Estonia · remote · **62**
 
-## Mindrift (6)
+## Mindrift (4)
 
 Haszno Score: **75**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Estonia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Estonia · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Estonia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **70**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Estonia · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **72**
 
 ## Morek IT OÜ (1)
 
@@ -1637,7 +1633,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – Estonia · **80** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798421) – Estonia · **80**
 
 ## PTT Recycling OÜ (1)
 
@@ -1776,7 +1772,7 @@ Haszno Score: **59**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **59**
 
-## Rimi Eesti Food AS (64)
+## Rimi Eesti Food AS (63)
 
 Haszno Score: **71**/100
 
@@ -1833,7 +1829,6 @@ Haszno Score: **71**/100
 - [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **69**
 - [Juhataja asetäitja - Pääsküla Rimi Mini](https://haszno.com/hu/allasok/kulso/591621) – Estonia · **72**
 - [Teenindaja (osaline koormus) - Tuglase Rimi Mini](https://haszno.com/hu/allasok/kulso/591619) – Estonia · **72**
-- [Kaubapaigutaja - Pärnu Turu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591617) – Estonia · **62**
 - [Vahetuse vanem - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591616) – Estonia · **72**
 - [Teenindaja (värske osakond) - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591615) – Estonia · **72**
 - [Kaubapaigutaja - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591614) – Estonia · **72**
@@ -1877,7 +1872,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – Estonia · **77** · 🆕
+- [AI Data Specialist - Estonian](https://haszno.com/hu/allasok/kulso/798379) – Estonia · **77**
 
 ## SA Viljandi Haigla (9)
 

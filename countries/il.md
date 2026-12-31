@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-12 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,3 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [VP of Engineering](https://haszno.com/hu/allasok/kulso/666473) – Israel · **75**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – Israel · **73**

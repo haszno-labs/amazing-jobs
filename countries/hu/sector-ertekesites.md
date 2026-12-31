@@ -1,17 +1,16 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-433 open jobs · 255 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+432 open jobs · 255 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/813702) – Ibo Szivattyu Kft. – Hungary · **70** · 🆕
 - [HORECA területi értékesítő (fűszerek, fűszerkeverékek)](https://haszno.com/hu/allasok/kulso/813704) – Midl Fuszeruzem Zrt. – Hungary · **70** · 🆕
 - [Regional Sales Manager SINSAY](https://haszno.com/hu/allasok/kulso/813705) – Lpp Hungary Kft. – Budapest · **85** · 🆕
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/813707) – Mercarius Kft. – Budapest · **81** · 🆕
 - [Területi értékesítő](https://haszno.com/hu/allasok/kulso/813708) – Makro Energy Kft. – Hungary · **70** · 🆕
-- [Sales Development Representative (m/w/d)](https://haszno.com/hu/allasok/kulso/812954) – Powerprozesse – Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Estonia, Germany, Hungary, Latvia, Lithuania, North Macedonia, Poland, Romania, Serbia, Slovakia, Slovenia · **77** · 🆕
 - [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Whc Holding Vagyonkezelo és Tanacsado Korlátolt Felelősségű Társaság – Cvdb · **78** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Bicske - Értékesítési operációs manager](https://haszno.com/hu/allasok/kulso/806628) – Spar Magyarország Kft. – Bicske · **77** · 🆕
@@ -66,9 +65,9 @@ Haszno Score: **78**/100
 
 ## Adverteyes (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **78**
+- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76**
 
 ## AetherCore (1)
 
@@ -340,11 +339,11 @@ Haszno Score: **75**/100
 
 ## Deichmann (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/659251) – Budapest · **71**
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **71**
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **69**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **64**
 
 ## DEKRA (1)
 
@@ -678,9 +677,9 @@ Haszno Score: **76**/100
 
 ## HR Energy Recruitment Agency (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **78**
+- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
 ## Huawei (1)
 
@@ -1252,11 +1251,10 @@ Haszno Score: **62**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/341208) – Hungary · **62**
 
-## Powerprozesse (3)
+## Powerprozesse (2)
 
 Haszno Score: **76**/100
 
-- [Sales Development Representative (m/w/d)](https://haszno.com/hu/allasok/kulso/812954) – Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Estonia, Germany, Hungary, Latvia, Lithuania, North Macedonia, Poland, Romania, Serbia, Slovakia, Slovenia · **77** · 🆕
 - [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771797) – Budapest · remote · **76**
 - [Vertriebsassistenz (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771796) – Budapest · remote · **76**
 
@@ -1656,9 +1654,9 @@ Haszno Score: **70**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **83**
+- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **78**
 
 ## Wast Bet Trans Kft. (1)
 

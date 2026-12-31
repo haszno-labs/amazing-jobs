@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-4 open jobs · 4 companies · Haszno Score 75/100
+3 open jobs · 3 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
-
-## Kempinski Hotels (1)
-
-Haszno Score: **59**/100
-
-- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **59**
 
 ## VICTUS&amp;T Kft (1)
 

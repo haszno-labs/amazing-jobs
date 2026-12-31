@@ -247,9 +247,9 @@ Haszno Score: **75**/100
 
 ## Adverteyes (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **78**
+- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76**
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **76**
 
 ## Aegon (1)
@@ -549,12 +549,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75**
-
-## Amgen (1)
-
-Haszno Score: **68**/100
-
-- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540869) – Budapest · **68**
 
 ## Amper Kft. (2)
 
@@ -1340,12 +1334,11 @@ Haszno Score: **65**/100
 - [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **68**
 - [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **61**
 
-## Bio-Rad Laboratories (2)
+## Bio-Rad Laboratories (1)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/730098) – Budapest · **80**
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **66**
 
 ## Biofilter Zrt. (1)
 
@@ -1543,9 +1536,9 @@ Haszno Score: **61**/100
 
 ## BorgWarner (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **70**
+- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **65**
 
 ## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (14)
 
@@ -2050,7 +2043,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81**
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **79**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **83**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **76**
@@ -2789,11 +2782,11 @@ Haszno Score: **78**/100
 
 ## Deichmann (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/659251) – Budapest · **71**
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **71**
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **69**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **64**
 
 ## DEKRA (1)
 
@@ -5326,9 +5319,9 @@ Haszno Score: **79**/100
 
 ## Hireload (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **71**
 
 ## Hirschmann Car Communication Kft. (1)
 
@@ -5431,9 +5424,9 @@ Haszno Score: **75**/100
 
 ## HR Energy Recruitment Agency (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **78**
+- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
 ## HRS Reinigungsservice GmbH (1)
 
@@ -6340,12 +6333,6 @@ Haszno Score: **70**/100
 Haszno Score: **79**/100
 
 - [Account Support Coordinator](https://haszno.com/hu/allasok/kulso/264039) – Hungary · remote · **79**
-
-## Kempinski Hotels (1)
-
-Haszno Score: **59**/100
-
-- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **59**
 
 ## Kenese Marina Port Zrt. (1)
 
@@ -7377,9 +7364,9 @@ Haszno Score: **78**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **78**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **73**
 
 ## Magyar Kereskedelmi és Iparkamara (1)
 
@@ -7659,7 +7646,7 @@ Haszno Score: **89**/100
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
-- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (28)
 

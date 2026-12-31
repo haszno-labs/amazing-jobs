@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-27 open jobs · 18 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+24 open jobs · 17 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,6 @@ Haszno Score: **75**/100
 
 - [AI Solutions Engineer – Applied AI &amp; Automation](https://haszno.com/hu/allasok/kulso/779465) – Manisa, Türkiye · **75**
 
-## Concentrix (1)
-
-Haszno Score: **70**/100
-
-- [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **70**
-
 ## Conduent (1)
 
 Haszno Score: **70**/100
@@ -45,9 +39,9 @@ Haszno Score: **70**/100
 
 ## DigiHyre (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **75**
+- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **70**
 
 ## Docplanner (1)
 
@@ -85,15 +79,13 @@ Haszno Score: **78**/100
 
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **78**
 
-## Mindrift (5)
+## Mindrift (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Turkey · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **70**
 
 ## Sezzle (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 161 new in 24 h
+11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 155 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1729,10 +1729,10 @@ Haszno Score: **77**/100
 
 ## Pincho Nation AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Bartenders till Pinchos Skellefteå](https://haszno.com/hu/allasok/kulso/736503) – Skellefteå · **80**
-- [Servispersonal till Pinchos Vetlanda!](https://haszno.com/hu/allasok/kulso/700328) – Vetlanda · **73**
+- [Servispersonal till Pinchos Vetlanda!](https://haszno.com/hu/allasok/kulso/700328) – Vetlanda · **70**
 
 ## Pingo AB (4)
 
@@ -2126,12 +2126,12 @@ Haszno Score: **72**/100
 
 ## ProActive Q Res. Nordic AB (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796376) – Gävle · **82** · 🆕
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796375) – Stockholm · **82** · 🆕
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796374) – Örebro · **82** · 🆕
-- [Delta i en intervju och hjälp oss göra vardagen lättare!](https://haszno.com/hu/allasok/kulso/700327) – Sweden · **65**
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796376) – Gävle · **82**
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796375) – Stockholm · **82**
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/796374) – Örebro · **82**
+- [Delta i en intervju och hjälp oss göra vardagen lättare!](https://haszno.com/hu/allasok/kulso/700327) – Sweden · **62**
 
 ## Processbemanning Svenska AB (3)
 
@@ -4327,11 +4327,11 @@ Haszno Score: **73**/100
 
 ## sandvikfood handelsbolag (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Servitris/Servitör till Sandviks Kvarn](https://haszno.com/hu/allasok/kulso/662711) – Borgholm · **67**
-- [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – Borgholm · **67**
-- [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – Borgholm · **74**
+- [Servitris/Servitör till Sandviks Kvarn](https://haszno.com/hu/allasok/kulso/662711) – Borgholm · **65**
+- [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – Borgholm · **65**
+- [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – Borgholm · **72**
 
 ## Sandviks Brygga restaurang AB (1)
 

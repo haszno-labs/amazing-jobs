@@ -1105,11 +1105,11 @@ Haszno Score: **59**/100
 
 ## EY (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82**
 - [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **77**
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **75**
 
 ## EY – Ernst &amp; Young (13)
 
@@ -5862,7 +5862,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77** · 🆕
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77**
 
 ## KK Group Cooling Slovakia s. r. o. (5)
 

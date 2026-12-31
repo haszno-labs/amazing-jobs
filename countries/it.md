@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,471 open jobs · 1,141 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,469 open jobs · 1,140 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3028,12 +3028,6 @@ Haszno Score: **78**/100
 
 - [ADDETTO/A ALLE PULIZIE PART TIME – BELGIOIOSO (PV)](https://haszno.com/hu/allasok/kulso/552697) – Belgioioso · **78**
 - [ADDETTA/O ALLE PULIZIE PART-TIME ALBA](https://haszno.com/hu/allasok/kulso/547819) – Alba · **78**
-
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **70**
 
 ## Gi Group - Hirevo Mechanical Toscana (1)
 
@@ -6154,15 +6148,14 @@ Haszno Score: **67**/100
 
 - [Addetto/Addetta alla produzione](https://haszno.com/hu/allasok/kulso/617170) – Sommacampagna (VR) · **67**
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Italy · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **70**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (17)
 
@@ -6839,3 +6832,9 @@ Haszno Score: **62**/100
 
 - [ADDETTO/A CERNITA DI MAGAZZINO](https://haszno.com/hu/allasok/kulso/621376) – Novara (NO) · **62**
 - [ADDETTO/A ALLA SELEZIONE STAGE](https://haszno.com/hu/allasok/kulso/565900) – Lomazzo (CO) · **62**
+
+## Orienta Filiale di Cuneo Permanent (1)
+
+Haszno Score: **59**/100
+
+- [TIROCINANTE AMMINISTRATIVO](https://haszno.com/hu/allasok/kulso/554687) – Cuneo Provincia · **59**

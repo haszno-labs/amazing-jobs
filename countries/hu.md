@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,450 open jobs · 1,806 companies · Haszno Score 77/100 · 🆕 161 new in 24 h
+4,443 open jobs · 1,804 companies · Haszno Score 77/100 · 🆕 159 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([#–O](hu/companies.md) · [O–Z](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,471)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,483)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,690 | 40 |
+| [Budapest](hu/city-budapest.md) | 1,685 | 39 |
 | [Debrecen](hu/city-debrecen.md) | 108 | 3 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 84 | 4 |
 | [Miskolc](hu/city-miskolc.md) | 83 | 6 |
@@ -36,9 +36,9 @@
 | [Oroszlány](hu/city-oroszlany.md) | 20 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 20 | 1 |
 | [Kaposvár](hu/city-kaposvar.md) | 19 |  |
-| [Sopron](hu/city-sopron.md) | 19 |  |
 | [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
 | [Eger](hu/city-eger.md) | 18 | 2 |
+| [Sopron](hu/city-sopron.md) | 18 |  |
 | [Vác](hu/city-vac.md) | 18 |  |
 | [Érd](hu/city-erd.md) | 16 | 1 |
 | [Békéscsaba](hu/city-bekescsaba.md) | 15 |  |
@@ -46,7 +46,7 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 | 1 |
 | [Szekszárd](hu/city-szekszard.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 976 | 41 |
+| [Other places – Többi település](hu/city-other.md) | 975 | 40 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 639 | 35 |
 
 ## By sector – Szakterület szerint
@@ -54,8 +54,8 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 577 | 30 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 570 | 16 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 433 | 20 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 569 | 16 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 432 | 19 |
 | [IT](hu/sector-it.md) | 376 | 5 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 360 | 10 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 353 | 19 |
@@ -65,18 +65,18 @@
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 250 | 9 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 197 | 5 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 193 | 9 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 168 | 7 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 166 | 1 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 164 | 7 |
 | [Marketing](hu/sector-marketing.md) | 163 | 7 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 77 | 2 |
-| [Legal – Jog](hu/sector-jog.md) | 65 | 2 |
+| [Legal – Jog](hu/sector-jog.md) | 65 | 1 |
 | [AI – MI](hu/sector-ai.md) | 53 | 2 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 53 | 4 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 42 | 3 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 29 |  |
-| [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 4 |  |
+| [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (161)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (159)
 
 - [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Raiffeisenlandesbank Niederösterreich-Wien AG – Und · **77** · 🆕
 - [Management Team Assistant](https://haszno.com/hu/allasok/kulso/814938) – VELUX – Fertöd · **80** · 🆕
@@ -118,4 +118,4 @@
 - [Asszisztens munkatárs](https://haszno.com/hu/allasok/kulso/813648) – Zoldhaz Építő Mernoki Iroda Kft. – Budapest · **78** · 🆕
 - [Senior OTC Product Manager](https://haszno.com/hu/allasok/kulso/813766) – Job Szemelyzeti Tanacsado Kft. – Hungary · **75** · 🆕
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
-- … 121 more, marked 🆕 in [the company list](hu/companies.md)
+- … 119 more, marked 🆕 in [the company list](hu/companies.md)

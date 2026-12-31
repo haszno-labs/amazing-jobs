@@ -221,9 +221,9 @@ Haszno Score: **76**/100
 
 ## Trolley (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **76**
+- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74**
 
 ## Twilio (2)
 

@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-36 open jobs · 20 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+36 open jobs · 21 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,6 +17,12 @@
 Haszno Score: **71**/100
 
 - [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **71**
+
+## AIA KOREA (1)
+
+Haszno Score: **69**/100
+
+- [Generative AI Systems Developer](https://haszno.com/hu/allasok/kulso/815579) – Seoul, South Korea · **69**
 
 ## BJAK (7)
 
@@ -139,11 +145,10 @@ Haszno Score: **72**/100
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Seoul, South Korea · **72**
 - [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **72**
 
-## Welo Global (4)
+## Welo Global (3)
 
 Haszno Score: **73**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81** · 🆕
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61** · 🆕
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **76**
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **73**

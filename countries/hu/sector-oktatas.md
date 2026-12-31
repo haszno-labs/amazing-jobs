@@ -244,9 +244,9 @@ Haszno Score: **78**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **78**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **73**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 

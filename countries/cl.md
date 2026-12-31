@@ -1,6 +1,6 @@
 # Chile
 
-29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+27 open jobs · 17 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,20 +71,18 @@ Haszno Score: **66**/100
 
 ## Logística S.A. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Chile · **70**
+- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Chile · **65**
 
-## Mindrift (6)
+## Mindrift (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Chile · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/788391) – Chile · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **70**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **70**
 
 ## Perform (1)
 
@@ -94,9 +92,9 @@ Haszno Score: **69**/100
 
 ## Pick Up Consultores SPA (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **73**
+- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **68**
 - [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **68**
 
 ## Rebootmonkey (1)

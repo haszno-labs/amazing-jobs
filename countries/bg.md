@@ -1,10 +1,10 @@
 # Bulgaria – Bulgária
 
-1,089 open jobs · 398 companies · Haszno Score 59/100 · 🆕 21 new in 24 h
+1,089 open jobs · 398 companies · Haszno Score 59/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Монтажник на вентилационни системи](https://haszno.com/hu/allasok/kulso/812132) – BV FRESH AIR VENTILATION – Bulgaria · **59** · 🆕
 - [Монтажници и помощник-монтажници на телекомуникационни мрежи (COAX) – Белгия](https://haszno.com/hu/allasok/kulso/812131) – ЕВРОКОНЕКТ СЪРВИС ООД – Bulgaria · **54** · 🆕
@@ -26,7 +26,6 @@
 - [Водач на автобус](https://haszno.com/hu/allasok/kulso/807304) – ЛИБЪРТИ АП ООД – София · **59** · 🆕
 - [ПРОДАВАЧ - КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/807303) – СПОРАТЕКС ООД – Бургас · **49** · 🆕
 - [Готвач](https://haszno.com/hu/allasok/kulso/807302) – САКИС 78 ЕООД – София · **59** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -291,11 +290,11 @@ Haszno Score: **68**/100
 
 ## Mindrift (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Bulgaria · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **72**
 

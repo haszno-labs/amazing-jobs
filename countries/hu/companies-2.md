@@ -542,11 +542,10 @@ Haszno Score: **62**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/341208) – Hungary · **62**
 
-## Powerprozesse (5)
+## Powerprozesse (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Sales Development Representative (m/w/d)](https://haszno.com/hu/allasok/kulso/812954) – Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Estonia, Germany, Hungary, Latvia, Lithuania, North Macedonia, Poland, Romania, Serbia, Slovakia, Slovenia · **77** · 🆕
 - [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Budapest · remote · **78**
 - [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771797) – Budapest · remote · **76**
 - [Vertriebsassistenz (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771796) – Budapest · remote · **76**
@@ -827,9 +826,9 @@ Haszno Score: **68**/100
 
 ## PULLMAN (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **72**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **67**
 
 ## Puppetworks Budapest Produkcios Kft. (11)
 
@@ -1610,7 +1609,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Budapest · **78** · 🆕
+- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Budapest · **78**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 
@@ -2796,9 +2795,9 @@ Haszno Score: **69**/100
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **65**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
-## Thermo Fisher Scientific (9)
+## Thermo Fisher Scientific (8)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Customer Service Representative (Order Management) – German Speaker](https://haszno.com/hu/allasok/kulso/806620) – Budapest · **82**
 - [Service Support Specialist - English Speaker](https://haszno.com/hu/allasok/kulso/708143) – Budapest · **82**
@@ -2808,7 +2807,6 @@ Haszno Score: **75**/100
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **69**
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **77**
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **75**
-- [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **68**
 
 ## Theseus Solutions (1)
 
@@ -2928,9 +2926,9 @@ Haszno Score: **79**/100
 
 ## Top Notch Consultancy (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **71**
+- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **68**
 
 ## Top Service Hungaria Kft. (1)
 
@@ -3491,15 +3489,13 @@ Haszno Score: **78**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/781632) – Tatabánya · **78**
 
-## VELUX (5)
+## VELUX (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Management Team Assistant](https://haszno.com/hu/allasok/kulso/814938) – Fertöd · **80** · 🆕
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **77**
 - [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **77**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **70**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **70**
 
 ## Velux Magyarország Lkr Kft. (3)
 
@@ -3736,10 +3732,10 @@ Haszno Score: **70**/100
 
 ## VÖRÖSKŐ Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**
-- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **83**
+- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **78**
 
 ## VT METAL KFT. (1)
 

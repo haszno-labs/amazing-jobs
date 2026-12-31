@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,719 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,718 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6504,16 +6504,15 @@ Haszno Score: **64**/100
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **57**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **71**
 
-## Mindrift (6)
+## Mindrift (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802646) – Czechia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Czechia · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **70**
 
 ## Mindwell (1)
 
@@ -10541,3 +10540,9 @@ Haszno Score: **64**/100
 
 - [Obsluha strojů v prádelnách a čistírnách](https://haszno.com/hu/allasok/kulso/561838) – Kosmonosy · **62**
 - [Mzdová účetní](https://haszno.com/hu/allasok/kulso/558738) – Kosmonosy · **65**
+
+## PTF financial s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Technik mobilních telefonů](https://haszno.com/hu/allasok/kulso/562968) – Brno · **63**

@@ -47,9 +47,9 @@ Haszno Score: **65**/100
 
 ## Freightos (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **73**
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **68**
 
 ## Lalamove (1)
 

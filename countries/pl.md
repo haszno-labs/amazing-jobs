@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-710 open jobs · 107 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+705 open jobs · 105 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **75** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Trimble – Poland · **77** · 🆕
@@ -20,12 +20,6 @@
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Mindrift – Poland · **77** · 🆕
 - [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/802505) – TransPerfect – Poland · **80** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Mindrift – Poland · **77** · 🆕
-- [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Lux Med – Polonia · **74** · 🆕
-- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Lux Med – Polonia · **78** · 🆕
-- [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Lux Med – Polonia · **78** · 🆕
-- [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Lux Med – Polonia · **76** · 🆕
-- [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – CodiLime – Poland · **70** · 🆕
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Sweat Pants Agency – Poland · **73** · 🆕
 
 ## 360dialog (3)
 
@@ -61,13 +55,12 @@ Haszno Score: **79**/100
 - [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **78**
 - [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **80**
 
-## Akamai Technologies (3)
+## Akamai Technologies (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/767443) – Poland · **77**
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **72**
-- [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **70**
 
 ## Alimentiv (1)
 
@@ -229,17 +222,11 @@ Haszno Score: **77**/100
 
 - [Software Verification Specialist](https://haszno.com/hu/allasok/kulso/767454) – Poland · **77**
 
-## Codest Ltd. Company No. 12590542, VAT number\: GB363431020 (1)
-
-Haszno Score: **73**/100
-
-- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Poland · **73**
-
 ## CodiLime (1)
 
 Haszno Score: **70**/100
 
-- [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – Poland · **70** · 🆕
+- [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – Poland · **70**
 
 ## CompatibL (1)
 
@@ -258,12 +245,6 @@ Haszno Score: **83**/100
 Haszno Score: **68**/100
 
 - [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **68**
-
-## Coupa Software, Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **76**
 
 ## Creatio (1)
 
@@ -355,13 +336,12 @@ Haszno Score: **72**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Poland · **72**
 
-## Fusion Consulting (3)
+## Fusion Consulting (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **70**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Poland · **70**
 
 ## GitLab (5)
 
@@ -610,10 +590,10 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Polonia · **76** · 🆕
-- [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Polonia · **78** · 🆕
-- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Polonia · **78** · 🆕
-- [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Polonia · **74** · 🆕
+- [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Polonia · **76**
+- [Asystent / Asystentka i Higienista / Higienistka…](https://haszno.com/hu/allasok/kulso/796397) – Polonia · **78**
+- [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/796396) – Polonia · **78**
+- [Logopeda/Logopedka- Harmonia Poznań](https://haszno.com/hu/allasok/kulso/796395) – Polonia · **74**
 - [Dyrektor / Dyrektorka Niepublicznej Poradni…](https://haszno.com/hu/allasok/kulso/784962) – Polonia · **74**
 - [Lekarz / Lekarka Reumatolog](https://haszno.com/hu/allasok/kulso/783401) – Polonia · **78**
 - [Lekarz / Lekarka Medycyna Rodzinna/Choroby wewnętrzne do…](https://haszno.com/hu/allasok/kulso/783400) – Polonia · **76**
@@ -744,14 +724,14 @@ Haszno Score: **80**/100
 
 ## Mindrift (6)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808213) – Poland · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802498) – Poland · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798342) – Poland · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **72**
 
 ## Mirek s.r.o. (1)
 
@@ -759,12 +739,11 @@ Haszno Score: **74**/100
 
 - [Vodíč dodávky do 3.5 t - Nábytok Mirek](https://haszno.com/hu/allasok/kulso/565024) – Poľsko · **74**
 
-## Moniepoint (2)
+## Moniepoint (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **77**
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Poland · **70**
 
 ## myPOS (1)
 
@@ -1118,7 +1097,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Poland · **73** · 🆕
+- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Poland · **73**
 
 ## Syneos Health India Private Limited (1)
 

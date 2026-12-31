@@ -1,39 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,749 open jobs · 1,093 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
+4,738 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Red 5 People Ltd (11)
-
-Haszno Score: **82**/100
-
-- [Family Support Team Manager](https://haszno.com/hu/allasok/kulso/633259) – London · **82**
-- [Night Support Worker - Young People](https://haszno.com/hu/allasok/kulso/618695) – Trowbridge · **84**
-- [Support Worker](https://haszno.com/hu/allasok/kulso/554966) – Portsmouth · **81**
-- [Psychology Graduates](https://haszno.com/hu/allasok/kulso/554965) – Portsmouth · **81**
-- [HR Advisor – Employee Relations](https://haszno.com/hu/allasok/kulso/553535) – London · **79**
-- [Employment Advisor](https://haszno.com/hu/allasok/kulso/544290) – London · **82**
-- [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **82**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **84**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **84**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
-- [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**
-
-## Red Hat (2)
-
-Haszno Score: **75**/100
-
-- [Financial Controller](https://haszno.com/hu/allasok/kulso/618679) – London · **74**
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/610990) – Chichester · **76**
-
-## Red King Resourcing (1)
-
-Haszno Score: **71**/100
-
-- [Document Controller - Infrastructure - Full time on-site](https://haszno.com/hu/allasok/kulso/613317) – London · **71**
 
 ## Reddit (1)
 
@@ -713,12 +684,6 @@ Haszno Score: **71**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/613087) – Aylesford · **71**
 
-## SailPoint (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **68**
-
 ## SalesCaptain (1)
 
 Haszno Score: **73**/100
@@ -823,12 +788,6 @@ Haszno Score: **76**/100
 
 - [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **76**
 - [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **76**
-
-## Sectigo (1)
-
-Haszno Score: **68**/100
-
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **68**
 
 ## Securys Limited (1)
 
@@ -1480,12 +1439,11 @@ Haszno Score: **77**/100
 
 - [Instrumentation, Control &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/549506) – Oxford · **77**
 
-## The Ardonagh Group (2)
+## The Ardonagh Group (1)
 
 Haszno Score: **68**/100
 
 - [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **68**
-- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **68**
 
 ## The Automobile Association (3)
 
@@ -2635,12 +2593,6 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **76**
-
-## Yell Ltd (1)
-
-Haszno Score: **58**/100
-
-- [Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus](https://haszno.com/hu/allasok/kulso/582802) – United Kingdom · **58**
 
 ## Yolk Recruitment Ltd (18)
 

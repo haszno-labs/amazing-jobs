@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,719 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,718 open jobs · 4,548 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## PTF financial s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Technik mobilních telefonů](https://haszno.com/hu/allasok/kulso/562968) – Brno · **63**
 
 ## Publicis Groupe (5)
 

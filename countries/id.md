@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-21 open jobs · 16 companies · Haszno Score 72/100
+20 open jobs · 15 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,6 @@ Haszno Score: **68**/100
 Haszno Score: **81**/100
 
 - [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Indonesia · **81**
-
-## Travelodge Hotels - Asia (1)
-
-Haszno Score: **68**/100
-
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **68**
 
 ## Write Edge (2)
 

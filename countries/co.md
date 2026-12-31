@@ -1,19 +1,16 @@
 # Colombia – Kolumbia
 
-112 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+111 open jobs · 57 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
 - [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – teleperformance.com – Colombia · **75** · 🆕
 - [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – NovoPayment – Colombia · **70** · 🆕
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Improvado – Colombia · **75** · 🆕
-- [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Hustler Marketing – Colombia · **75** · 🆕
-- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Sweat Pants Agency – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -30,9 +27,9 @@ Haszno Score: **70**/100
 
 ## Applaudo (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **77**
+- [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **72**
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
 
 ## Auxis (1)
@@ -43,9 +40,9 @@ Haszno Score: **66**/100
 
 ## Beneficiar Entidad Cooperativa (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Colombia · **70**
+- [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Colombia · **65**
 
 ## Check Point Software (1)
 
@@ -79,18 +76,18 @@ Haszno Score: **70**/100
 
 ## EMTELCO S.A. (17)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **70**
-- [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75**
-- [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75**
-- [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **75**
-- [Asesor de Soporte / Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738404) – Colombia · **75**
-- [Gestor Comercial // Teletrabajo](https://haszno.com/hu/allasok/kulso/738403) – Colombia · **75**
-- [Buscamos Asesores de Servicio al Cliente / Trabaja desde casa](https://haszno.com/hu/allasok/kulso/738402) – Colombia · **75**
-- [Buscamos Bachilleres con experiencia en Soporte Técnico // Teletrabajo - Bachill](https://haszno.com/hu/allasok/kulso/738366) – Colombia · **75**
-- [Ventas Call Center // Teletrabajo //Medellín](https://haszno.com/hu/allasok/kulso/738359) – Colombia · **75**
-- [Asesor Comercial // Medellín](https://haszno.com/hu/allasok/kulso/738357) – Colombia · **75**
+- [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **70**
+- [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **70**
+- [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **70**
+- [Asesor de Soporte / Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738404) – Colombia · **70**
+- [Gestor Comercial // Teletrabajo](https://haszno.com/hu/allasok/kulso/738403) – Colombia · **70**
+- [Buscamos Asesores de Servicio al Cliente / Trabaja desde casa](https://haszno.com/hu/allasok/kulso/738402) – Colombia · **70**
+- [Buscamos Bachilleres con experiencia en Soporte Técnico // Teletrabajo - Bachill](https://haszno.com/hu/allasok/kulso/738366) – Colombia · **70**
+- [Ventas Call Center // Teletrabajo //Medellín](https://haszno.com/hu/allasok/kulso/738359) – Colombia · **70**
+- [Asesor Comercial // Medellín](https://haszno.com/hu/allasok/kulso/738357) – Colombia · **70**
 - [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – Colombia · **70**
 - [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – Colombia · **70**
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – Colombia · **70**
@@ -107,9 +104,9 @@ Haszno Score: **65**/100
 
 ## Gesthion Organizacional S.A.S. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **78**
+- [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **73**
 
 ## GoFasti (1)
 
@@ -154,13 +151,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Colombia · **75** · 🆕
+- [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Colombia · **75**
 
 ## Improvado (1)
 
 Haszno Score: **75**/100
 
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Colombia · **75** · 🆕
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Colombia · **75**
 
 ## Indra (2)
 
@@ -199,16 +196,15 @@ Haszno Score: **65**/100
 
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
 
-## Mindrift (6)
+## Mindrift (5)
 
 Haszno Score: **73**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Colombia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **72**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **70**
 
 ## NetPartners International (1)
 
@@ -224,19 +220,19 @@ Haszno Score: **70**/100
 
 ## NTT DATA (13)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
 - [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **72**
-- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **77**
-- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **77**
-- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77**
-- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **77**
-- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **77**
-- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **77**
-- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **77**
-- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **77**
-- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **77**
-- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **77**
+- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **72**
+- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **72**
+- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **72**
+- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **72**
+- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **72**
+- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **72**
+- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **72**
+- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **72**
+- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **72**
+- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **72**
 - [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **72**
 - [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **72**
 
@@ -248,10 +244,10 @@ Haszno Score: **75**/100
 
 ## PAR Servicios Integrales (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Ingeniero de Desarrollo Senior](https://haszno.com/hu/allasok/kulso/738406) – Colombia · **73**
-- [Analista de Talento Humano](https://haszno.com/hu/allasok/kulso/738347) – Colombia · **73**
+- [Ingeniero de Desarrollo Senior](https://haszno.com/hu/allasok/kulso/738406) – Colombia · **68**
+- [Analista de Talento Humano](https://haszno.com/hu/allasok/kulso/738347) – Colombia · **68**
 
 ## Power Digital Marketing (1)
 
@@ -293,11 +289,11 @@ Haszno Score: **75**/100
 
 ## Siigo (4)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **73**
-- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **73**
-- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **73**
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **68**
+- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **68**
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **68**
 
 ## SnappyCX (1)
@@ -334,7 +330,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Colombia · **73** · 🆕
+- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Colombia · **73**
 
 ## Sweetcarolinatravels (3)
 
@@ -365,9 +361,9 @@ Haszno Score: **75**/100
 
 ## TGP (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [SDR Colombia](https://haszno.com/hu/allasok/kulso/738380) – Colombia · **70**
+- [SDR Colombia](https://haszno.com/hu/allasok/kulso/738380) – Colombia · **65**
 
 ## The Auctus Group (1)
 

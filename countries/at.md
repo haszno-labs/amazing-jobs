@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-385 open jobs · 54 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+384 open jobs · 54 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Nachhilfeunterricht – Austria · **77** · 🆕
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Nachhilfeunterricht – Austria · **77** · 🆕
@@ -13,10 +13,6 @@
 - [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/805845) – SPAR Österreich – Austria · **80** · 🆕
 - [Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR](https://haszno.com/hu/allasok/kulso/805855) – SPAR Österreich – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf Backstube 20-38,5 Wochenstunden](https://haszno.com/hu/allasok/kulso/805894) – SPAR Österreich – Austria · **78** · 🆕
-- [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Red Bull GmbH – Austria · **86** · 🆕
-- [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Red Bull GmbH – Austria · **86** · 🆕
-- [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Red Bull GmbH – Austria · **88** · 🆕
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Red Bull GmbH – Austria · **84** · 🆕
 
 ## A1 Telekom Austria (12)
 
@@ -379,10 +375,10 @@ Haszno Score: **74**/100
 
 Haszno Score: **83**/100
 
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Austria · **84** · 🆕
-- [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Austria · **88** · 🆕
-- [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Austria · **86** · 🆕
-- [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Austria · **86** · 🆕
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Austria · **84**
+- [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Austria · **88**
+- [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Austria · **86**
+- [Data Engineer – Data &amp; AI](https://haszno.com/hu/allasok/kulso/796391) – Austria · **86**
 - [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Austria · **86**
 - [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Austria · **86**
 - [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Austria · **88**
@@ -654,11 +650,10 @@ Haszno Score: **73**/100
 - [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
 - [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **52**/100
 
-- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **73**
 - [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **52**
 
 ## Wesconi s.r.o. (1)

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 161 new in 24 h
+11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 155 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6541,18 +6541,18 @@ Haszno Score: **71**/100
 
 ## NDP IT AB (10)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Kvalitetsingenjör – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763309) – Örebro · **82**
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/763308) – Stockholm · **82**
 - [Produktionsledare – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763307) – Örebro · **82**
 - [Delprojektledare – Integration och verifiering (I&amp;V)](https://haszno.com/hu/allasok/kulso/681913) – Göteborg · **82**
-- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **82**
-- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **82**
-- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **82**
-- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – Halmstad · **82**
-- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – Stockholm · **82**
-- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – Karlskrona · **82**
+- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **80**
+- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **80**
+- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **80**
+- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – Halmstad · **80**
+- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – Stockholm · **80**
+- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – Karlskrona · **80**
 
 ## NearYou Sverige AB (36)
 

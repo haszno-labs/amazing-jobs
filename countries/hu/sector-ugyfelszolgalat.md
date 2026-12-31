@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 112 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+164 open jobs · 111 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,12 +77,6 @@ Haszno Score: **75**/100
 Haszno Score: **85**/100
 
 - [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/794412) – Kistarcsa · **85**
-
-## Bio-Rad Laboratories (1)
-
-Haszno Score: **66**/100
-
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **66**
 
 ## Bosch (1)
 
@@ -598,13 +592,12 @@ Haszno Score: **70**/100
 
 - [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **70**
 
-## Thermo Fisher Scientific (3)
+## Thermo Fisher Scientific (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
 - [Customer Service Representative (Order Management) – German Speaker](https://haszno.com/hu/allasok/kulso/806620) – Budapest · **82**
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **75**
-- [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **68**
 
 ## Theseus Solutions (1)
 
@@ -672,14 +665,12 @@ Haszno Score: **80**/100
 
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
 
-## VELUX (4)
+## VELUX (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **77**
 - [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **77**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **70**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **70**
 
 ## Velux Magyarország Lkr Kft. (1)
 

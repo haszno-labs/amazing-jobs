@@ -1,10 +1,10 @@
 # France – Franciaország
 
-746 open jobs · 82 companies · Haszno Score 75/100 · 🆕 49 new in 24 h
+745 open jobs · 81 companies · Haszno Score 75/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
 - [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Stage - Assistant Planning et Coordination Marketing 360](https://haszno.com/hu/allasok/kulso/805891) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805892) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -344,9 +344,9 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Collaborateur Comptable Confirmé (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798424) – France · **73** · 🆕
-- [Conseiller Comptable &amp; Digital (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798419) – France · **73** · 🆕
-- [Gestionnaire de paie (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798404) – France · **73** · 🆕
+- [Collaborateur Comptable Confirmé (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798424) – France · **73**
+- [Conseiller Comptable &amp; Digital (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798419) – France · **73**
+- [Gestionnaire de paie (H/F) - 100 % télétravail](https://haszno.com/hu/allasok/kulso/798404) – France · **73**
 - [Gestionnaire de paie - 100% remote](https://haszno.com/hu/allasok/kulso/767421) – France · **73**
 
 ## Les Bijoux de Paloma (1)
@@ -949,12 +949,6 @@ Haszno Score: **70**/100
 - [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74**
 - [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**
 
-## Pentera (1)
-
-Haszno Score: **68**/100
-
-- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **68**
-
 ## Ping Identity (1)
 
 Haszno Score: **82**/100
@@ -1060,19 +1054,19 @@ Haszno Score: **78**/100
 
 ## Samsara (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80**
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77**
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **72**
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **72**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **68**
 
 ## SEIDOR (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – France · **77**
-- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77**
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **72**
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **72**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **72**
 
@@ -1156,8 +1150,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Systems Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798423) – France · **73** · 🆕
-- [Mechanical Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798420) – France · **73** · 🆕
+- [Systems Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798423) – France · **73**
+- [Mechanical Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798420) – France · **73**
 
 ## Tusclasesparticulares (1)
 

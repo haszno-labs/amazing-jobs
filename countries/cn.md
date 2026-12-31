@@ -1,14 +1,13 @@
 # China – Kína
 
-99 open jobs · 56 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+98 open jobs · 56 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
-- [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -28,7 +27,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77** · 🆕
+- [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77**
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
@@ -61,10 +60,10 @@ Haszno Score: **69**/100
 
 ## Amgen (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77**
-- [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
+- [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **72**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **70**
 
 ## Averna (1)
@@ -182,10 +181,10 @@ Haszno Score: **71**/100
 
 ## Danaher (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80**
-- [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
+- [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **75**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
 
@@ -364,12 +363,11 @@ Haszno Score: **69**/100
 
 - [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – Shanghai, China · **69** · 🆕
 
-## 立邦中国 (2)
+## 立邦中国 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **74**/100
 
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **74**
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **62**
 
 ## 纬创软件有限公司 (1)
 

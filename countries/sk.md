@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,892 open jobs · 3,742 companies · Haszno Score 73/100 · 🆕 88 new in 24 h
+10,889 open jobs · 3,742 companies · Haszno Score 73/100 · 🆕 86 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,260)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,271)
 
 ## By city – Települések szerint
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,593 | 34 |
 | [Košice](sk/city-kosice.md) | 555 | 2 |
-| [Nitra](sk/city-nitra.md) | 379 | 4 |
+| [Nitra](sk/city-nitra.md) | 378 | 4 |
 | [Trnava](sk/city-trnava.md) | 288 |  |
 | [Žilina](sk/city-zilina.md) | 281 | 3 |
 | [Prešov](sk/city-presov.md) | 202 | 4 |
@@ -50,7 +50,7 @@
 | [Galanta](sk/city-galanta.md) | 47 |  |
 | [Kechnec](sk/city-kechnec.md) | 47 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 47 |  |
-| [Hlohovec](sk/city-hlohovec.md) | 45 | 2 |
+| [Hlohovec](sk/city-hlohovec.md) | 44 | 2 |
 | [Komárno](sk/city-komarno.md) | 44 | 1 |
 | [Valaliky](sk/city-valaliky.md) | 43 |  |
 | [Dolný Kubín](sk/city-dolny-kubin.md) | 41 |  |
@@ -100,42 +100,42 @@
 | [Barca](sk/city-barca.md) | 18 |  |
 | [Bernolákovo](sk/city-bernolakovo.md) | 16 |  |
 | [Čadca](sk/city-cadca.md) | 16 |  |
-| [Partizánske](sk/city-partizanske.md) | 16 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 16 |  |
 | [Zavar](sk/city-zavar.md) | 16 |  |
 | [Brezno](sk/city-brezno.md) | 15 |  |
+| [Partizánske](sk/city-partizanske.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,721 | 9 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 372 | 6 |
+| [Other places – Többi település](sk/city-other.md) | 1,721 | 8 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 372 | 5 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 381 | 2 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,838 | 23 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,112 | 15 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,836 | 23 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,111 | 15 |
 | [Marketing](sk/sector-marketing.md) | 889 | 6 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 733 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 573 | 6 |
 | [IT](sk/sector-it.md) | 542 | 3 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 512 | 20 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 482 | 3 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 292 | 3 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 292 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 | 3 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 136 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 115 |  |
 | [AI – MI](sk/sector-ai.md) | 62 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 48 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 39 | 3 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 39 | 2 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 32 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 | 1 |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (88)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
 
 - [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
 - [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
@@ -177,4 +177,4 @@
 - [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – KOPPERT, s.r.o. – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 - [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – NAY a.s. – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Eurovea](https://haszno.com/hu/allasok/kulso/809003) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
-- … 48 more, marked 🆕 in [the company list](sk/companies.md)
+- … 46 more, marked 🆕 in [the company list](sk/companies.md)

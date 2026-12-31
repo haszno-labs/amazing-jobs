@@ -1,6 +1,6 @@
 # Partizánske · Slovakia – Szlovákia
 
-16 open jobs · 10 companies · Haszno Score 72/100
+15 open jobs · 10 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,12 +53,11 @@ Haszno Score: **70**/100
 
 - [Predavač/ka v obchode s oblečením Partizánske - 50% úväzok](https://haszno.com/hu/allasok/kulso/633596) – Partizánske · **70**
 
-## Unilabs Slovensko, s. r. o. (2)
+## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **78**/100
 
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Partizánske · **78**
-- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **57**
 
 ## VIPO a. s. (5)
 

@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-184 open jobs · 70 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+182 open jobs · 70 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – PSI CRO – Netherlands · **80** · 🆕
@@ -21,7 +21,6 @@
 - [Order picker ve skladu s oblečením](https://haszno.com/hu/allasok/kulso/808979) – COVEBO WORK OFFICE SP. Z O.O. – Nieuwveen, Nizozemsko · **86** · 🆕
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/808978) – COVEBO WORK OFFICE SP. Z O.O. – Deventer, Nizozemsko · **86** · 🆕
 - [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/808977) – Duijndam Works – Holandsko · **76** · 🆕
-- [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/798472) – Nerdio – Netherlands · **78** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -201,14 +200,13 @@ Haszno Score: **76**/100
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 
-## Grafana Labs (5)
+## Grafana Labs (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80** · 🆕
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **70**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **73**
 
 ## Heineken (1)
@@ -357,19 +355,18 @@ Haszno Score: **72**/100
 
 - [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **72**
 
-## Mozilla (3)
+## Mozilla (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **70**
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **70**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **73**
 
 ## Nerdio (1)
 
 Haszno Score: **78**/100
 
-- [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/798472) – Netherlands · **78** · 🆕
+- [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/798472) – Netherlands · **78**
 
 ## NewCold (1)
 

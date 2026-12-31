@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-168 open jobs · 105 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+164 open jobs · 105 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – GSB Solutions – Mexico · **73** · 🆕
 - [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **75** · 🆕
@@ -14,9 +14,6 @@
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
 - [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **85** · 🆕
-- [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – ALTEN – Mexico · **77** · 🆕
-- [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – MindTech – Mexico · **70** · 🆕
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Sweat Pants Agency – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -40,7 +37,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – Mexico · **77** · 🆕
+- [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – Mexico · **77**
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **72**
 - [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **70**
 - [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **70**
@@ -343,9 +340,9 @@ Haszno Score: **70**/100
 
 ## IT SCOUT (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73**
+- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **68**
 - [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **68**
 
 ## Ituran (1)
@@ -394,9 +391,9 @@ Haszno Score: **75**/100
 
 ## MaxiSend (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **73**
+- [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **68**
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **68**
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **68**
 
@@ -406,22 +403,18 @@ Haszno Score: **70**/100
 
 - [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **70**
 
-## Mindrift (6)
+## Mindrift (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mexico · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **72**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **70**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **70**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **70**
 
 ## MindTech (1)
 
 Haszno Score: **70**/100
 
-- [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – Mexico · **70** · 🆕
+- [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – Mexico · **70**
 
 ## Mission Inbox (1)
 
@@ -449,15 +442,15 @@ Haszno Score: **77**/100
 
 ## NTT DATA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **77**
+- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **72**
 
 ## Pactiv Evergreen (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **70**
+- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **65**
 
 ## Palmstreet (1)
 
@@ -579,7 +572,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Mexico · **73** · 🆕
+- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Mexico · **73**
 
 ## Sweetcarolinatravels (1)
 

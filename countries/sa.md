@@ -1,13 +1,12 @@
 # Saudi Arabia – Szaúd-Arábia
 
-11 open jobs · 9 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+11 open jobs · 9 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – dell – Saudi Arabia · **77** · 🆕
-- [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – ITCAN Digital Marketing &amp; Technology – Saudi Arabia · **78** · 🆕
 
 ## Cohere (1)
 
@@ -49,7 +48,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – Saudi Arabia · **78** · 🆕
+- [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – Saudi Arabia · **78**
 
 ## Jobgether (1)
 

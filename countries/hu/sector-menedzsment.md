@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-570 open jobs · 357 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+569 open jobs · 356 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,12 +104,6 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [Roncsolásmentes anyagvizsgálati vezető](https://haszno.com/hu/allasok/kulso/741105) – Matranovak · **76**
-
-## Amgen (1)
-
-Haszno Score: **68**/100
-
-- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540869) – Budapest · **68**
 
 ## Amphenol Sincere Industrial Product Kft. (1)
 
@@ -881,9 +875,9 @@ Haszno Score: **78**/100
 
 ## Hireload (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **71**
 
 ## Hiya (1)
 

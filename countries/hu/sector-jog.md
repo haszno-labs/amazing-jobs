@@ -1,13 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 51 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+65 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -259,7 +258,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Budapest · **78** · 🆕
+- [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Budapest · **78**
 
 ## SunTech (1)
 

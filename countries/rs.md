@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,761 open jobs · 1,044 companies · Haszno Score 61/100 · 🆕 6 new in 24 h
+1,758 open jobs · 1,043 companies · Haszno Score 61/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1321,12 +1321,6 @@ Haszno Score: **62**/100
 - [Senior Accountant (Fixed-term)](https://haszno.com/hu/allasok/kulso/633576) – Beograd · **62**
 - [Customer Care Advisor (French Speaking,...](https://haszno.com/hu/allasok/kulso/574300) – Beograd · **62**
 - [Associate Trademark Watch Analyst...](https://haszno.com/hu/allasok/kulso/544081) – Beograd · **62**
-
-## CloudLinux (1)
-
-Haszno Score: **65**/100
-
-- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **65**
 
 ## Coca-Cola HBC (4)
 
@@ -3840,16 +3834,14 @@ Haszno Score: **59**/100
 
 - [Saradnik za kvalitet i standardizaciju](https://haszno.com/hu/allasok/kulso/608824) – Beograd · **59**
 
-## Mindrift (6)
+## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Serbia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Serbia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793567) – Serbia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **70**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **70**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **72**
 
 ## Minox d.o.o. (1)
 

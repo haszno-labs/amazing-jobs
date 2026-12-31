@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,260 open jobs · 1,233 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+3,271 open jobs · 1,234 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Vesta Software Group (2)
-
-Haszno Score: **75**/100
-
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **78**
-- [Head of M&amp;A (Pallas)](https://haszno.com/hu/allasok/kulso/70) – remote · **72**
 
 ## Veta Virtual (19)
 
@@ -73,9 +66,9 @@ Haszno Score: **67**/100
 
 ## Vial (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/707113) – remote · **71**
+- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/707113) – remote · **69**
 
 ## Viatris (2)
 
@@ -92,9 +85,9 @@ Haszno Score: **74**/100
 
 ## Victoria Metrics Inc (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **88**
+- [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **86**
 - [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **91**
 - [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **84**
 - [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **80**
@@ -344,7 +337,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **79**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **81**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **79**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **79**
@@ -487,10 +480,10 @@ Haszno Score: **67**/100
 
 ## XION (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **72**
-- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **72**
+- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **70**
+- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **70**
 
 ## Xperteez Technology (5)
 
@@ -521,7 +514,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89**
+- [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **87**
 - [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **87**
 - [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **80**
 - [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **82**

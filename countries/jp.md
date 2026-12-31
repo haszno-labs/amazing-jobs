@@ -1,6 +1,6 @@
 # Japan – Japán
 
-47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+45 open jobs · 31 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,9 +114,9 @@ Haszno Score: **77**/100
 
 ## Freightos (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **73**
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **68**
 
 ## FunkyCorp (2)
 
@@ -168,12 +168,6 @@ Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71**
 
-## SAP (1)
-
-Haszno Score: **70**/100
-
-- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **70**
-
 ## Twilio (1)
 
 Haszno Score: **75**/100
@@ -192,13 +186,12 @@ Haszno Score: **73**/100
 
 - [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **73**
 
-## Welo Global (3)
+## Welo Global (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **73**
 
 ## Whistle (1)
 

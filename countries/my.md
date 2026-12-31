@@ -60,9 +60,9 @@ Haszno Score: **70**/100
 
 ## Elfab Limited (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **78**
+- [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **73**
 
 ## Elsa Talent Solutions Sdn. Bhd. (1)
 

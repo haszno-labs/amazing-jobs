@@ -16,9 +16,9 @@ Haszno Score: **75**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
 ## Binance (1)
 
@@ -164,9 +164,9 @@ Haszno Score: **83**/100
 
 ## Lloyds Ventures (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **60**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **55**
 
 ## myAlfred (1)
 

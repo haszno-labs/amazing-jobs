@@ -1,6 +1,6 @@
 # Hlohovec · Slovakia – Szlovákia
 
-45 open jobs · 25 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+44 open jobs · 24 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -160,12 +160,6 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Konzultant/konzultantka Hlohovec](https://haszno.com/hu/allasok/kulso/576755) – Hlohovec · **69**
-
-## SMARTSHOP 4ka (1)
-
-Haszno Score: **55**/100
-
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **55**
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 

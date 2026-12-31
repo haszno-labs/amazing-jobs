@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-102 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+101 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,9 +149,9 @@ Haszno Score: **70**/100
 
 ## Dropbox (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **75**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **73**
 
 ## Elevenlabs (1)
 
@@ -340,12 +340,11 @@ Haszno Score: **65**/100
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **65**
 
-## St Trinity \| Liviti (2)
+## St Trinity \| Liviti (1)
 
 Haszno Score: **68**/100
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
 
 ## StackAdapt (2)
 

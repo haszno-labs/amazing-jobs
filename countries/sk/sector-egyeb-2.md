@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,838 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+4,836 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4996,12 +4996,11 @@ Haszno Score: **77**/100
 - [Odborník/odborníčka na zváranie. Pridajte sa k nám a získajte stabilné zamestnanie a férové platové ohodnotenie.](https://haszno.com/hu/allasok/kulso/587971) – Veľká Ida · **77**
 - [Skladník / Skladníčka](https://haszno.com/hu/allasok/kulso/587879) – Veľká Ida · **77**
 
-## STEELTEC s.r.o. (2)
+## STEELTEC s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
 - [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **68**
-- [Technický kalkulant – priemyselné regálové systémy (podmienka NJ alebo AJ)](https://haszno.com/hu/allasok/kulso/592501) – Nitra · **63**
 
 ## Štefan Kudoláni s. r. o. (1)
 
@@ -6304,14 +6303,13 @@ Haszno Score: **65**/100
 
 - [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **65**
 
-## Unilabs Slovensko, s. r. o. (5)
+## Unilabs Slovensko, s. r. o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Bratislava · **76**
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Partizánske · **78**
 - [Laboratórny diagnostik - klinická biochémia a hematológia CL Stropkov](https://haszno.com/hu/allasok/kulso/608456) – Stropkov · **74**
-- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **57**
 - [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **71**
 
 ## Union poisťovňa, a. s. (1)

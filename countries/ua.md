@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+23 open jobs · 18 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,12 +64,6 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **69**
-
-## Kyivstar (1)
-
-Haszno Score: **65**/100
-
-- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
 
 ## Mindrift (2)
 

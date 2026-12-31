@@ -52,9 +52,9 @@ Haszno Score: **72**/100
 
 ## Adverteyes (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **78**
+- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76**
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **76**
 
 ## AetherCore (6)
@@ -377,7 +377,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81**
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **79**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **83**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **76**
@@ -910,15 +910,15 @@ Haszno Score: **71**/100
 
 ## Hireload (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **71**
 
 ## HR Energy Recruitment Agency (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **78**
+- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
 ## HSP Group (1)
 
@@ -2137,9 +2137,9 @@ Haszno Score: **67**/100
 
 ## Top Notch Consultancy (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **71**
+- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **68**
 
 ## TransPerfect (3)
 

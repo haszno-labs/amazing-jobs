@@ -1,14 +1,13 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-292 open jobs · 131 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+292 open jobs · 131 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
 - [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
-- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -408,7 +407,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77** · 🆕
+- [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – Čachtice · **77**
 
 ## KK Group Cooling Slovakia s. r. o. (1)
 
@@ -665,13 +664,13 @@ Haszno Score: **74**/100
 
 ## PwC Slovakia (5)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **75**
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **70**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
+- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **72**
 
 ## Ralliant (1)
 

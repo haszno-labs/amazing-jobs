@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 161 new in 24 h
+11,326 open jobs · 2,610 companies · Haszno Score 76/100 · 🆕 155 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (161)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (155)
 
 - [Implementation Lead \| Early Career Program](https://haszno.com/hu/allasok/kulso/813835) – Ericsson AB – Stockholm · **84** · 🆕
 - [Socialarbetare sökes till Mottag Barn och Unga](https://haszno.com/hu/allasok/kulso/813834) – Botkyrka kommun – Botkyrka · **76** · 🆕
@@ -48,7 +48,7 @@
 - [Receptionist till Kvikkjokk Fjällstation vår - vinter 2027](https://haszno.com/hu/allasok/kulso/809038) – Kvikkjokk Fjällstation AB – Jokkmokk · **77** · 🆕
 - [Lokalvårdare](https://haszno.com/hu/allasok/kulso/809036) – Lokala Tjänster CAJP AB – Eskilstuna · **75** · 🆕
 - [Florist](https://haszno.com/hu/allasok/kulso/809049) – Centralblomman i Malmö AB – Malmö · **73** · 🆕
-- … 121 more, marked 🆕 in the company list (all parts)
+- … 115 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -3710,9 +3710,9 @@ Haszno Score: **80**/100
 
 ## CAPPA i Stockholm AB (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – Stockholm · **73**
+- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – Stockholm · **71**
 
 ## Capus AB (3)
 
@@ -4904,7 +4904,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [Elektronikmontör med lödcertifikat och IPC klass 3](https://haszno.com/hu/allasok/kulso/796383) – Göteborg · **80** · 🆕
+- [Elektronikmontör med lödcertifikat och IPC klass 3](https://haszno.com/hu/allasok/kulso/796383) – Göteborg · **80**
 - [Ekonom med erfarenhet från myndighetsorganisation](https://haszno.com/hu/allasok/kulso/794614) – Göteborg · **80**
 
 ## Eda kommun (7)
@@ -5346,7 +5346,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Optikerassistent/säljare Specsavers Västerås - 80%](https://haszno.com/hu/allasok/kulso/796384) – Västerås · **77** · 🆕
+- [Optikerassistent/säljare Specsavers Västerås - 80%](https://haszno.com/hu/allasok/kulso/796384) – Västerås · **77**
 
 ## Erna Media AB (2)
 

@@ -1,12 +1,8 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 19 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+29 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Huzzle – Pakistan · **80** · 🆕
 
 ## AceCPAs (1)
 
@@ -66,13 +62,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Pakistan · **80** · 🆕
-
-## JWC Distribution Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **76**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Pakistan · **80**
 
 ## Lux Decor Collection (1)
 
@@ -108,11 +98,12 @@ Haszno Score: **74**/100
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **70**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **70**
 
-## Remington Pharma (1)
+## Remington Pharma (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/815580) – Lahore, Punjab, Pakistan · **76**
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **76**
 
 ## Taent Sphere 360 (1)
 

@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-71 open jobs · 49 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+69 open jobs · 48 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
@@ -17,7 +17,6 @@
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Improvado – Argentina · **75** · 🆕
 - [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
 - [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
 
 ## AgileEngine (1)
 
@@ -53,7 +52,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Argentina · **70** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Argentina · **70**
 
 ## Cashea (1)
 
@@ -124,18 +123,12 @@ Haszno Score: **73**/100
 
 - [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **73**
 
-## Grow UP HR (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
-
 ## Grupo Ceta (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73**
-- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **73**
+- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **68**
+- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **68**
 
 ## Halter (5)
 
@@ -172,15 +165,14 @@ Haszno Score: **75**/100
 
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – Argentina · **75** · 🆕
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Argentina · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Argentina · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **70**
 
 ## Mitto (1)
 
@@ -261,9 +253,9 @@ Haszno Score: **77**/100
 
 ## Superside (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **76**
+- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **74**
 
 ## Sweetcarolinatravels (3)
 
@@ -318,9 +310,9 @@ Haszno Score: **77**/100
 
 ## Viasano Salud (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
+- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **65**
 
 ## WRS Health (1)
 

@@ -543,9 +543,9 @@ Haszno Score: **78**/100
 
 ## PULLMAN (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **72**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **67**
 
 ## R Ing Kft. (3)
 

@@ -286,9 +286,9 @@ Haszno Score: **82**/100
 
 ## Plasmidsaurus (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **78**
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76**
 
 ## Proximus (4)
 

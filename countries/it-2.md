@@ -1,16 +1,10 @@
 # Italy – Olaszország
 
-4,471 open jobs · 1,141 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
+4,469 open jobs · 1,140 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Cuneo Permanent (1)
-
-Haszno Score: **59**/100
-
-- [TIROCINANTE AMMINISTRATIVO](https://haszno.com/hu/allasok/kulso/554687) – Cuneo Provincia · **59**
 
 ## Orienta Filiale di Ferrara (2)
 

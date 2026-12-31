@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-74 open jobs · 46 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+72 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -208,14 +208,13 @@ Haszno Score: **68**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **68**
 
-## Mindrift (4)
+## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **70**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **72**
 
 ## Moniepoint (1)
 
@@ -294,12 +293,6 @@ Haszno Score: **81**/100
 Haszno Score: **80**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Portugal · **80** · 🆕
-
-## TLG Global (1)
-
-Haszno Score: **65**/100
-
-- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
 
 ## TripActions (3)
 
