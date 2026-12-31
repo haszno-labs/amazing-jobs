@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-576 open jobs · 434 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+575 open jobs · 434 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -516,15 +516,14 @@ Haszno Score: **71**/100
 
 - [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **71**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (5)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/806078) – Košice · **80** · 🆕
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **77**
 - [HR Product Manager Performance (with German) - BA](https://haszno.com/hu/allasok/kulso/544834) – Bratislava · **81**
 - [HR Product Manager Performance (with German) - KE](https://haszno.com/hu/allasok/kulso/544833) – Košice · **81**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **65**
 
 ## DHL Group (1)
 
@@ -960,9 +959,9 @@ Haszno Score: **82**/100
 
 ## Hedin Automotive Slovakia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **66**
+- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **61**
 
 ## HELI COMPANY s.r.o. (1)
 
@@ -1133,13 +1132,13 @@ Haszno Score: **72**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **74**
-- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **78**
+- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **73**
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/565796) – Bratislava · **83**
 
 ## Kanal1 Group s. r. o. (1)

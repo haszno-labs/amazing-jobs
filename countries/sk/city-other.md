@@ -305,7 +305,7 @@
 - [Pekár / Pekárka v tradičnej pekárni v Bytči](https://haszno.com/hu/allasok/kulso/592341) – FAJP, s.r.o. – Bytča · **72**
 - [Kuchar -ka /pomocný kuchár Koliba na vršku](https://haszno.com/hu/allasok/kulso/581939) – KUPSI s.r.o. – Kolárovská 1630, Bytča - sever, Bytča · **68**
 - [Brigáda pre študentov - Bytča, OC Klokan](https://haszno.com/hu/allasok/kulso/595009) – Pepco Slovakia s.r.o. – Bytča · **72**
-- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/595281) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Bytča · **62**
+- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/595281) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Bytča · **67**
 - [Údržbár / Údržbárka – Elektromechanik ( §21 – 23) \| 3-zmenná prevádzka](https://haszno.com/hu/allasok/kulso/581960) – AR SHELVING, s.r.o. – Bytča · **70**
 
 ## Bytčianska (2)
@@ -662,6 +662,10 @@
 - [Predavačka - Dvory nad Žitavou](https://haszno.com/hu/allasok/kulso/565895) – Letmann, s.r.o. – Dvory nad Žitavou · **79**
 - [Zástupca vedúceho predajne Terno (M/Ž) Dvory nad Žitavou (plánujeme otvoriť 1Q 2027)](https://haszno.com/hu/allasok/kulso/567172) – TERNO real estate s.r.o. – Dvory nad Žitavou · **81**
 - [Predavač Pokladník (M/Ž) Terno Dvory nad Žitavou (plánujeme otvoriť 1Q 2027)](https://haszno.com/hu/allasok/kulso/567168) – TERNO real estate s.r.o. – Dvory nad Žitavou · **81**
+
+## Džungľa (1)
+
+- [Recepčná v novom fitness centre NAYTILUS FITNESS JUNGLE / Otvárame 03 2027](https://haszno.com/hu/allasok/kulso/812138) – NAYTILUS IDEA s.r.o. – Trolejbusová 6, Džungľa · **77** · 🆕
 
 ## Einsteinova (1)
 
@@ -3027,12 +3031,11 @@
 
 - [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/594255) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Trhová Hradská · **65**
 
-## Trnava Region (7)
+## Trnava Region (6)
 
 - [International Lab Manager](https://haszno.com/hu/allasok/kulso/812100) – HR Innovations, s. r. o. – Trnava Region · **81**
 - [General Manager (with strong focus on sales and new business development)](https://haszno.com/hu/allasok/kulso/772492) – Arthur Hunt s.r.o. – Trnava Region · **86**
 - [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Fronius Österreich – Trnava Region · **64**
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Inalfa Roof Systems Group – Trnava Region · **61**
 - [Field Service Technician for BESS](https://haszno.com/hu/allasok/kulso/585468) – InoBat Europe j.s.a. – Trnava region · **75**
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/591857) – Lear Corporation – Trnava region · **71**
 - [AME Manager - FMEA/DFA/DFM](https://haszno.com/hu/allasok/kulso/592770) – Lear Corporation – Trnava region · **64**

@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – dell – Norway · **75** · 🆕
+- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – dell – Norway · **77** · 🆕
 
 ## Accenture Nordics (1)
 
@@ -28,9 +28,9 @@ Haszno Score: **78**/100
 
 ## dell (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – Norway · **75** · 🆕
+- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – Norway · **77** · 🆕
 
 ## Horizon3.ai (1)
 

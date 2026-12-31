@@ -89,9 +89,9 @@ Haszno Score: **80**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – Szolnok · **80**
+- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – Szolnok · **78**
 
 ## Ozirisz Kft. (1)
 

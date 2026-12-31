@@ -1,12 +1,11 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 19 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+29 open jobs · 19 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Remington Pharma – Lahore, Punjab, Pakistan · **73** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Huzzle – Pakistan · **80** · 🆕
 
 ## AceCPAs (1)
@@ -77,9 +76,9 @@ Haszno Score: **76**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **68**
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **70**
 
 ## Mashreq (2)
 
@@ -113,7 +112,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **73** · 🆕
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **73**
 
 ## Taent Sphere 360 (1)
 

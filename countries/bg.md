@@ -1,11 +1,20 @@
 # Bulgaria – Bulgária
 
-1,081 open jobs · 396 companies · Haszno Score 59/100 · 🆕 12 new in 24 h
+1,090 open jobs · 398 companies · Haszno Score 59/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Монтажник на вентилационни системи](https://haszno.com/hu/allasok/kulso/812132) – BV FRESH AIR VENTILATION – Bulgaria · **59** · 🆕
+- [Монтажници и помощник-монтажници на телекомуникационни мрежи (COAX) – Белгия](https://haszno.com/hu/allasok/kulso/812131) – ЕВРОКОНЕКТ СЪРВИС ООД – Bulgaria · **54** · 🆕
+- [Търговски представител на ел. материали](https://haszno.com/hu/allasok/kulso/812130) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **66** · 🆕
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/812129) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **66** · 🆕
+- [БАГЕРИСТ – КОМБИНИРАН И ВЕРИЖЕН БАГЕР](https://haszno.com/hu/allasok/kulso/812128) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **56** · 🆕
+- [Шофьор четириос самосвал](https://haszno.com/hu/allasok/kulso/812127) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **66** · 🆕
+- [Юрисконсулт](https://haszno.com/hu/allasok/kulso/812126) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **66** · 🆕
+- [Специалисти и работници за хоризонтална пътна маркировка – Белгия](https://haszno.com/hu/allasok/kulso/812125) – ЕВРОКОНЕКТ СЪРВИС ООД – Bulgaria · **54** · 🆕
+- [Player Support for Games Account with Polish / English](https://haszno.com/hu/allasok/kulso/812124) – Personalbüro U. Herrmann – София · **66** · 🆕
 - [МАШИНЕН ОПЕРАТОР](https://haszno.com/hu/allasok/kulso/810932) – НЮ СТАРТ ЕЙЧ АР СЪРВИСЕС ЕООД – Пловдив · **52** · 🆕
 - [СКЛАДОВ СЛУЖИТЕЛ](https://haszno.com/hu/allasok/kulso/810931) – НЮ СТАРТ ЕЙЧ АР СЪРВИСЕС ЕООД – Пловдив · **52** · 🆕
 - [Продавач консултант, зареждащ зала, обслужващ кулинарен щанд](https://haszno.com/hu/allasok/kulso/810930) – Фреш Маркет 2007 ООД – Казичене · **59** · 🆕
@@ -103,6 +112,12 @@ Haszno Score: **59**/100
 - [Azure AI Platform Engineer](https://haszno.com/hu/allasok/kulso/543411) – София · **63**
 - [LEAD ACCOUNTANT - AI, AUTOMATION &amp; PROCESS EXCELLENCE](https://haszno.com/hu/allasok/kulso/543178) – Пловдив · **56**
 - [СТАРШИ СЧЕТОВОДИТЕЛ - AI, АВТОМАТИЗАЦИЯ И ОПТИМИЗАЦИЯ НА СЧЕТОВОДНИ ПРОЦЕСИ](https://haszno.com/hu/allasok/kulso/541879) – София · **54**
+
+## BV FRESH AIR VENTILATION (1)
+
+Haszno Score: **59**/100
+
+- [Монтажник на вентилационни системи](https://haszno.com/hu/allasok/kulso/812132) – Bulgaria · **59** · 🆕
 
 ## Car King Ltd (1)
 
@@ -311,14 +326,15 @@ Haszno Score: **55**/100
 
 - [MIG/MAG Welder (Estonia) \| Relocation Support](https://haszno.com/hu/allasok/kulso/543822) – Bulgaria · **55**
 
-## Personalbüro U. Herrmann (4)
+## Personalbüro U. Herrmann (5)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [German-Speaking Customer Support Advisor \| Telecommunications (m,f)](https://haszno.com/hu/allasok/kulso/554565) – Аязмото · **63**
-- [Customer Support Agent – Gaming Industry German](https://haszno.com/hu/allasok/kulso/546137) – Аязмото · **65**
-- [French-speaking Digital Trust &amp; Safety specialist\: welcome bonus](https://haszno.com/hu/allasok/kulso/543195) – София · **65**
-- [Arabic Digital Trust &amp; Safety specialists](https://haszno.com/hu/allasok/kulso/543194) – София · **63**
+- [Player Support for Games Account with Polish / English](https://haszno.com/hu/allasok/kulso/812124) – София · **66** · 🆕
+- [German-Speaking Customer Support Advisor \| Telecommunications (m,f)](https://haszno.com/hu/allasok/kulso/554565) – Аязмото · **65**
+- [Customer Support Agent – Gaming Industry German](https://haszno.com/hu/allasok/kulso/546137) – Аязмото · **67**
+- [French-speaking Digital Trust &amp; Safety specialist\: welcome bonus](https://haszno.com/hu/allasok/kulso/543195) – София · **67**
+- [Arabic Digital Trust &amp; Safety specialists](https://haszno.com/hu/allasok/kulso/543194) – София · **65**
 
 ## Roso OG (1)
 
@@ -1364,6 +1380,13 @@ Haszno Score: **59**/100
 - [Багерист](https://haszno.com/hu/allasok/kulso/547142) – София · **59**
 - [Оператор мотокар](https://haszno.com/hu/allasok/kulso/547136) – София · **59**
 
+## ЕВРОКОНЕКТ СЪРВИС ООД (2)
+
+Haszno Score: **54**/100
+
+- [Монтажници и помощник-монтажници на телекомуникационни мрежи (COAX) – Белгия](https://haszno.com/hu/allasok/kulso/812131) – Bulgaria · **54** · 🆕
+- [Специалисти и работници за хоризонтална пътна маркировка – Белгия](https://haszno.com/hu/allasok/kulso/812125) – Bulgaria · **54** · 🆕
+
 ## Евротранс 1 ЕООД (1)
 
 Haszno Score: **56**/100
@@ -1389,10 +1412,15 @@ Haszno Score: **59**/100
 - [Педиатър](https://haszno.com/hu/allasok/kulso/545316) – Пловдив · **59**
 - [Педиатър](https://haszno.com/hu/allasok/kulso/545315) – София · **59**
 
-## ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД (19)
+## ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД (24)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
+- [Търговски представител на ел. материали](https://haszno.com/hu/allasok/kulso/812130) – София · **66** · 🆕
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/812129) – София · **66** · 🆕
+- [БАГЕРИСТ – КОМБИНИРАН И ВЕРИЖЕН БАГЕР](https://haszno.com/hu/allasok/kulso/812128) – София · **56** · 🆕
+- [Шофьор четириос самосвал](https://haszno.com/hu/allasok/kulso/812127) – София · **66** · 🆕
+- [Юрисконсулт](https://haszno.com/hu/allasok/kulso/812126) – София · **66** · 🆕
 - [Специалист оферти – електроинсталации](https://haszno.com/hu/allasok/kulso/774197) – Пловдив · **66**
 - [Аранжор на студена витрина](https://haszno.com/hu/allasok/kulso/606171) – София · **64**
 - [Складов работник](https://haszno.com/hu/allasok/kulso/546488) – Кривина · **61**

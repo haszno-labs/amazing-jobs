@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-92 open jobs · 50 companies · Haszno Score 75/100
+92 open jobs · 50 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – BILLA s.r.o. – Dunajská Streda · **84** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -31,10 +35,10 @@ Haszno Score: **70**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – Dunajská Streda · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640584) – Dunajská Streda · **82**
-- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640583) – Dunajská Streda · **82**
 - [Brigádnik (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/595207) – Dunajská Streda · **70**
 
 ## c2i s.r.o. (4)

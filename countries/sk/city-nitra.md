@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-378 open jobs · 197 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+379 open jobs · 197 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/812141) – TRANSFER \| Personálna agentúra – Čab, Nitra · **76** · 🆕
 - [Zubný asistent/ recepčná](https://haszno.com/hu/allasok/kulso/810923) – Dentika s. r. o. – Nitra · **71** · 🆕
 - [Klientsky/-a poradca/-kyňa - Nitra](https://haszno.com/hu/allasok/kulso/807355) – Union poisťovňa, a. s. – Nitra · **69** · 🆕
 - [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **82** · 🆕
@@ -1228,10 +1229,11 @@ Haszno Score: **70**/100
 - [Verejný zdravotník PZS - Nitra](https://haszno.com/hu/allasok/kulso/579060) – Nitra · **73**
 - [Verejný zdravotník PZS - Trnava](https://haszno.com/hu/allasok/kulso/579059) – Nitra · **73**
 
-## TRANSFER \| Personálna agentúra (13)
+## TRANSFER \| Personálna agentúra (14)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/812141) – Čab, Nitra · **76** · 🆕
 - [Срочно! Оператор на производство пластиковых деталей в Нитре с зарплатой до 1320 евро/месяц, жилье и развозка обеспечены!](https://haszno.com/hu/allasok/kulso/594972) – Nitra · **64**
 - [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie!](https://haszno.com/hu/allasok/kulso/594956) – Nitra · **62**
 - [Оператор/ка виробництва, співбесіди та наступи кожень тиждень. Проживання та довіз надаємо !](https://haszno.com/hu/allasok/kulso/588411) – Nitra · **69**

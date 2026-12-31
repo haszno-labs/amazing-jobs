@@ -1,13 +1,19 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
+4,750 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812695) – Kaluza – Bristol, England, UK · **76** · 🆕
+- [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812693) – Kaluza – Edinburgh, Scotland, UK · **76** · 🆕
+- [Counsel, HR Products](https://haszno.com/hu/allasok/kulso/812973) – Rippling – United Kingdom · **73** · 🆕
+- [Senior Solutions Engineer - EMEA](https://haszno.com/hu/allasok/kulso/812981) – Obsidian Security – United Kingdom · **75** · 🆕
+- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – TryHackMe – United Kingdom · **77** · 🆕
+- [Penetration Tester / Red Team Operator (Remote, up to $80/hr)](https://haszno.com/hu/allasok/kulso/813013) – EvalLabs – United Kingdom · **60** · 🆕
 - [Agency Partner Manager - Manchester, Remote](https://haszno.com/hu/allasok/kulso/808159) – Okendo – United Kingdom · **75** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/808182) – Cera Care – United Kingdom · **73** · 🆕
 - [AI Engineer - CFO](https://haszno.com/hu/allasok/kulso/805616) – National Grid – Warwick, England, UK · **73** · 🆕
@@ -34,8 +40,6 @@
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/799676) – Lemonade – United Kingdom · remote · **76** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/799678) – Lemonade – United Kingdom · remote · **78** · 🆕
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/799679) – Lemonade – United Kingdom · remote · **78** · 🆕
-- [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/805444) – eFinancialCareers – London · **78** · 🆕
-- [HR Administrator - Ongoing Temp](https://haszno.com/hu/allasok/kulso/805445) – eFinancialCareers – London · **76** · 🆕
 
 ## 1Password (1)
 
@@ -1709,9 +1713,9 @@ Haszno Score: **76**/100
 
 ## CenturyLink (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – United Kingdom · **58**
+- [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – United Kingdom · **60**
 
 ## cer Financial Ltd (2)
 
@@ -2214,9 +2218,9 @@ Haszno Score: **75**/100
 
 ## COVENT GARDEN RECRUITMENT (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Project Support Temp](https://haszno.com/hu/allasok/kulso/787278) – London · **67**
+- [Project Support Temp](https://haszno.com/hu/allasok/kulso/787278) – London · **64**
 
 ## CPC Consulting (4)
 
@@ -2295,10 +2299,10 @@ Haszno Score: **78**/100
 
 ## Cummins Mellor Recruitment (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Temporary Management Accountant](https://haszno.com/hu/allasok/kulso/805912) – Runcorn · **67**
-- [Temp Contract Administrator](https://haszno.com/hu/allasok/kulso/787281) – Blackburn · **72**
+- [Temp Contract Administrator](https://haszno.com/hu/allasok/kulso/787281) – Blackburn · **69**
 
 ## Curley &amp; Haines Group (1)
 
@@ -2612,8 +2616,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **74**/100
 
-- [HR Administrator - Ongoing Temp](https://haszno.com/hu/allasok/kulso/805445) – London · **76** · 🆕
-- [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/805444) – London · **78** · 🆕
+- [HR Administrator - Ongoing Temp](https://haszno.com/hu/allasok/kulso/805445) – London · **76**
+- [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/805444) – London · **78**
 - [PM Major Projects Programmes - TEKsystems](https://haszno.com/hu/allasok/kulso/671846) – Harrogate · **80**
 - [Technical Security Architect - TEKsystems](https://haszno.com/hu/allasok/kulso/671844) – Farnborough · **78**
 - [ODD Associate - Universities Superannuation Scheme Limited](https://haszno.com/hu/allasok/kulso/671843) – London · **76**
@@ -2984,6 +2988,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [General Building Engineer](https://haszno.com/hu/allasok/kulso/555133) – Liverpool · **64**
+
+## EvalLabs (1)
+
+Haszno Score: **60**/100
+
+- [Penetration Tester / Red Team Operator (Remote, up to $80/hr)](https://haszno.com/hu/allasok/kulso/813013) – United Kingdom · **60** · 🆕
 
 ## Everflame Heating Ltd (1)
 
@@ -3798,9 +3808,9 @@ Haszno Score: **81**/100
 
 ## HAWK BROWN RECRUITMENT LTD (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Temporary Administrator](https://haszno.com/hu/allasok/kulso/787277) – Colnbrook · **75**
+- [Temporary Administrator](https://haszno.com/hu/allasok/kulso/787277) – Colnbrook · **72**
 
 ## Hawk-Eye Innovations (2)
 
@@ -4785,6 +4795,13 @@ Haszno Score: **71**/100
 - [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **70**
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **70**
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **70**
+
+## Kaluza (2)
+
+Haszno Score: **76**/100
+
+- [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812695) – Bristol, England, UK · **76** · 🆕
+- [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812693) – Edinburgh, Scotland, UK · **76** · 🆕
 
 ## Kate+Co (3)
 
@@ -6273,6 +6290,12 @@ Haszno Score: **75**/100
 - [Audit Semi Senior](https://haszno.com/hu/allasok/kulso/555347) – Norwich · **71**
 - [Accounts Manager](https://haszno.com/hu/allasok/kulso/554980) – Diss · **71**
 
+## Obsidian Security (1)
+
+Haszno Score: **75**/100
+
+- [Senior Solutions Engineer - EMEA](https://haszno.com/hu/allasok/kulso/812981) – United Kingdom · **75** · 🆕
+
 ## Octavius Infrastructure Ltd (17)
 
 Haszno Score: **85**/100
@@ -7459,26 +7482,3 @@ Haszno Score: **82**/100
 - [Business Development Executive](https://haszno.com/hu/allasok/kulso/621759) – Yeovil · **80**
 - [Inside Sales Advisor](https://haszno.com/hu/allasok/kulso/565349) – Oldham · **81**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/557679) – Bury · **81**
-
-## RecruitmentRevolution.com (6)
-
-Haszno Score: **77**/100
-
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621645) – Windsor · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621639) – West London · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621577) – Reading · **76**
-- [Junior Software Developer - Tech Powering Legal Sector](https://haszno.com/hu/allasok/kulso/619957) – Birmingham · **78**
-- [Senior Technical Support Lead (3rd Line Escalation)](https://haszno.com/hu/allasok/kulso/618845) – Birmingham · **78**
-- [B2B Marketing Coordinator - Analytics / Intelligence Software for Telecoms](https://haszno.com/hu/allasok/kulso/617138) – Uxbridge · **76**
-
-## RecruitmentService.uk (1)
-
-Haszno Score: **73**/100
-
-- [Automated Gate Engineer](https://haszno.com/hu/allasok/kulso/618470) – Woking · **73**
-
-## RecruitMyMom (1)
-
-Haszno Score: **65**/100
-
-- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**

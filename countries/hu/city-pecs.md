@@ -123,9 +123,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **80**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **78**
 
 ## Magyar Allamkincstar (1)
 
@@ -199,9 +199,9 @@ Haszno Score: **81**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **80**
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **78**
 
 ## Seiren Hungary Kft. (1)
 

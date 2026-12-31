@@ -1,11 +1,13 @@
 # Žilina · Slovakia – Szlovákia
 
-279 open jobs · 171 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+281 open jobs · 172 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Vedúci predajne/vedúca predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812140) – Action Slovakia s.r.o. – Žilina · **74** · 🆕
+- [Zástupca, zástupkyňa vedúceho predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812139) – Action Slovakia s.r.o. – Žilina · **74** · 🆕
 - [Asistent predaja (m/ž) \| RESERVED \| MIRAGE \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/810919) – LPP Slovakia, s.r.o. – Žilina · **86** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
@@ -15,6 +17,13 @@ Haszno Score: **76**/100
 - [Projektový manažér/Projektová manažérka stavby](https://haszno.com/hu/allasok/kulso/592557) – Žilina · **75**
 - [Asistent/asistentka stavby/stavebný technik/stavebná technička](https://haszno.com/hu/allasok/kulso/592556) – Žilina · **75**
 - [Koordinátor/koordinátorka projektovej dokumentácie a inžinieringu (Design &amp; Engineering)](https://haszno.com/hu/allasok/kulso/585773) – Žilina · **79**
+
+## Action Slovakia s.r.o. (2)
+
+Haszno Score: **74**/100
+
+- [Vedúci predajne/vedúca predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812140) – Žilina · **74** · 🆕
+- [Zástupca, zástupkyňa vedúceho predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812139) – Žilina · **74** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 

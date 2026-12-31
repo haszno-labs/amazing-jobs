@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-556 open jobs · 142 companies · Haszno Score 79/100 · 🆕 9 new in 24 h
+557 open jobs · 142 companies · Haszno Score 79/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Talent Acquisition Business Partner (Maternity Cover)](https://haszno.com/hu/allasok/kulso/810192) – team.blue – Hungary · remote · **83** · 🆕
 - [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
@@ -13,6 +13,7 @@
 - [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
@@ -669,7 +670,7 @@ Haszno Score: **77**/100
 
 - [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (10)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (9)
 
 Haszno Score: **89**/100
 
@@ -682,7 +683,6 @@ Haszno Score: **89**/100
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
-- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **85**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 
@@ -894,8 +894,8 @@ Haszno Score: **84**/100
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **78**
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **78**
 - [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – Budapest · **78**
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **80**
-- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **80**
+- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **78**
+- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **78**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **78**
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **78**
@@ -1264,10 +1264,12 @@ Haszno Score: **72**/100
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 
-## WHC Diák Iskolaszövetkezet (7)
+## WHC Diák Iskolaszövetkezet (9)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
 - [Pénztáros, árufeltöltő (WHC023971)](https://haszno.com/hu/allasok/kulso/811586) – Sopron · **85**
 - [Bolti kisegítő diákmunka- Oroszlány (WHC024172)](https://haszno.com/hu/allasok/kulso/811584) – Oroszlány · **86**
 - [Marketing gyakornok (WHC024173)](https://haszno.com/hu/allasok/kulso/771849) – Budapest · **82**

@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-88 open jobs · 55 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+90 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – GovTech Singapore – Singapore · **66** · 🆕
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Remote People – Singapore · **75** · 🆕
 - [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Arize AI – Singapore · remote · **75** · 🆕
 - [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
@@ -79,10 +80,11 @@ Haszno Score: **58**/100
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **58**
 
-## Cloudera (1)
+## Cloudera (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **76**
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **71**
 
 ## Codex Solutions (1)
@@ -147,10 +149,11 @@ Haszno Score: **79**/100
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **76**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **76**
 
-## GovTech Singapore (2)
+## GovTech Singapore (3)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
+- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **66** · 🆕
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **59**
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **63**
 

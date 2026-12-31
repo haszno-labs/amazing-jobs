@@ -1,16 +1,17 @@
 # Italy – Olaszország
 
-4,472 open jobs · 1,141 companies · Haszno Score 67/100 · 🆕 116 new in 24 h
+4,472 open jobs · 1,142 companies · Haszno Score 67/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (116)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Mindrift – Italy · **77** · 🆕
 - [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Syneos Health India Private Limited – Italy · **88** · 🆕
 - [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Belka – Italy · **70** · 🆕
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/812123) – Gi Group SpA Filiale di Gemona del Friuli (UD) – provincia di Udine · **59** · 🆕
 - [Impiegato/a amministrativo - contabile](https://haszno.com/hu/allasok/kulso/809079) – Openjobmetis Filiale di Jesi – Italia · **72** · 🆕
 - [OPERATORE e OPERATRICE CONVERTING](https://haszno.com/hu/allasok/kulso/809078) – Lavoropiù SpA Filiale di Pisa – Villa Basilica · **72** · 🆕
 - [ADDETTO e ADDETTA ALLA MANUTENZIONE MECCANICA](https://haszno.com/hu/allasok/kulso/809077) – Lavoropiù SpA Filiale di Pisa – Lucca · **72** · 🆕
@@ -47,8 +48,7 @@
 - [Magazziniere/a carrellista](https://haszno.com/hu/allasok/kulso/809027) – Openjobmetis Filiale di Jesi – Italia · **72** · 🆕
 - [Addetto/a pulizie](https://haszno.com/hu/allasok/kulso/809026) – Staff S.p.A. Filiale di Genova – Genova (GE) · **74** · 🆕
 - [BARISTA](https://haszno.com/hu/allasok/kulso/809025) – Staff S.p.A. Filiale di Bologna – Bologna (BO) · **67** · 🆕
-- [IMPIEGATO/A ADD. SEGRETERIA](https://haszno.com/hu/allasok/kulso/809024) – Areajob Filiale di Mantova – Porto Mantovano (MN) · **64** · 🆕
-- … 76 more, marked 🆕 in the company list (all parts)
+- … 77 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -3331,6 +3331,12 @@ Haszno Score: **70**/100
 - [ADDETTO/A GASTRONOMIA](https://haszno.com/hu/allasok/kulso/547258) – provincia di Firenze · **64**
 - [Tecnico TLC di campo – Reti radio e ponti radio](https://haszno.com/hu/allasok/kulso/544755) – provincia di Firenze · **74**
 
+## Gi Group SpA Filiale di Gemona del Friuli (UD) (1)
+
+Haszno Score: **59**/100
+
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/812123) – provincia di Udine · **59** · 🆕
+
 ## Gi Group SpA Filiale di Genova Savonarola (8)
 
 Haszno Score: **71**/100
@@ -4073,12 +4079,11 @@ Haszno Score: **66**/100
 - [CONSULENTE COMMERCIALE - PERUGIA](https://haszno.com/hu/allasok/kulso/545625) – provincia di Perugia · **62**
 - [CONSULENTE COMMERCIALE - FOLIGNO](https://haszno.com/hu/allasok/kulso/545624) – Foligno (PG) · **62**
 
-## Hays (2)
+## Hays (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74**
-- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **67**
 
 ## Hofmann Services Bergamo (1)
 

@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-193 open jobs · 113 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+193 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -331,12 +332,11 @@ Haszno Score: **70**/100
 
 - [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **70**
 
-## Grafton Recruitment (2)
+## Grafton Recruitment (1)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **71**
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **73**
 
 ## Groupama (1)
 
@@ -376,16 +376,16 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **82**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
 ## HRS Reinigungsservice GmbH (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/749102) – Und · **75**
+- [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/812675) – Und · **78**
 
 ## Humán Centrum Kft. (3)
 
@@ -746,12 +746,18 @@ Haszno Score: **78**/100
 
 - [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
 
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **90**/100
+
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
+
 ## WHC PERSONAL KFT. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **81**
-- [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **86**
+- [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
+- [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **88**
 
 ## wherewework Jobs (2)
 

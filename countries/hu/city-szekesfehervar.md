@@ -1,13 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-82 open jobs · 54 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
-- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -107,6 +108,12 @@ Haszno Score: **77**/100
 
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Székesfehérvár · **77**
 
+## GRUNDFOS (1)
+
+Haszno Score: **78**/100
+
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78** · 🆕
+
 ## Grundfos Pumps (1)
 
 Haszno Score: **78**/100
@@ -120,13 +127,14 @@ Haszno Score: **76**/100
 - [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **73**
 - [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **78**
 
-## Howmet Aerospace (3)
+## Howmet Aerospace (4)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **82**
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **70**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
@@ -202,7 +210,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **80** · 🆕
+- [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **80**
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **75**
 
 ## Mav Palyamukodtetesi Zrt. (1)
@@ -238,12 +246,12 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **77**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
-- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
+- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **69**
 
 ## Oerlikon Eldim Hu Kft. (1)
 

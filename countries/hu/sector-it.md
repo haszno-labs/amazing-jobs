@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-374 open jobs · 224 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+375 open jobs · 225 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
@@ -12,7 +12,6 @@
 - [Group DS Business Compliance Data Analyst Intern](https://haszno.com/hu/allasok/kulso/794281) – MOL Group – Budapest · **82** · 🆕
 - [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/794279) – IDBC Group – Budapest · **78** · 🆕
 - [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/794278) – Scania Magyarország – Biatorbágy · remote · **76** · 🆕
-- [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Grafton – Recruitment · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -65,12 +64,12 @@ Haszno Score: **67**/100
 
 ## Arista Networks (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Hungary · remote · **81**
 - [Senior Software Engineer - C++ - Platform - Hungary](https://haszno.com/hu/allasok/kulso/694400) – Budapest · **76**
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **78**
-- [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
+- [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **74**
 
 ## Arm Hungary Kft. (1)
 
@@ -461,6 +460,12 @@ Haszno Score: **66**/100
 
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **66**
 
+## Erste Magyarország (1)
+
+Haszno Score: **73**/100
+
+- [Network Engineer (Cisco)](https://haszno.com/hu/allasok/kulso/812676) – Budapest · **73**
+
 ## ESAB Corporation (1)
 
 Haszno Score: **73**/100
@@ -594,7 +599,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Recruitment · **77** · 🆕
+- [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Recruitment · **77**
 - [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Recruitment · **70**
 
 ## Greehill Europe Kft. (1)

@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-201 open jobs · 115 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+202 open jobs · 115 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Vodič dodávky – rozvoz a zásobovanie (pekáreň KROMKA)](https://haszno.com/hu/allasok/kulso/812153) – KAVEJO s.r.o. – Masarykova, Prešov · **82** · 🆕
 - [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group – Prešov · **84** · 🆕
 - [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – TRANSFER \| Personálna agentúra – Prešov · **78** · 🆕
 - [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/807373) – ECONOMIC´S s.r.o. – Budovateľská 63A, Prešov · **79** · 🆕
@@ -324,11 +325,12 @@ Haszno Score: **74**/100
 
 - [Pracovníčka odbytu](https://haszno.com/hu/allasok/kulso/566014) – Prešov · **74**
 
-## KAVEJO s.r.o. (1)
+## KAVEJO s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
-- [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **72**
+- [Vodič dodávky – rozvoz a zásobovanie (pekáreň KROMKA)](https://haszno.com/hu/allasok/kulso/812153) – Masarykova, Prešov · **82** · 🆕
+- [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **75**
 
 ## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
 

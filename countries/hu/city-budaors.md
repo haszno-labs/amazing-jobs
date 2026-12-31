@@ -119,10 +119,10 @@ Haszno Score: **82**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Budaörs · **85**
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **80**
 
 ## Metro Kereskedelmi Kft. (1)
 

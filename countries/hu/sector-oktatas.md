@@ -292,9 +292,9 @@ Haszno Score: **78**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **78**
 
 ## Szederinda Óvoda és Konyha (1)
 

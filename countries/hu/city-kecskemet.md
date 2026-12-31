@@ -172,9 +172,9 @@ Haszno Score: **82**/100
 
 ## Mobis Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **70**
+- [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **66**
 
 ## Padthaiwokbar Kft. (1)
 
@@ -205,9 +205,9 @@ Haszno Score: **65**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **78**
 
 ## Terminál Log KFT (1)
 

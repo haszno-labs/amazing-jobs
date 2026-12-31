@@ -1,12 +1,8 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-166 open jobs · 97 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+166 open jobs · 97 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – PSI CRO – Hungary · remote · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -494,7 +490,7 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808906) – Budapest · **85**
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – Hungary · remote · **83** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – Hungary · remote · **83**
 - [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/778870) – Hungary · remote · **79**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
@@ -642,10 +638,10 @@ Haszno Score: **67**/100
 
 ## Vision Recruitment Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
-- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **67**
+- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **63**
 
 ## W Hotels (1)
 

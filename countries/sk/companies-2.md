@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## eGroup Solutions, a. s. (1)
-
-Haszno Score: **69**/100
-
-- [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – BBC 5, Plynárenská, Ružinov, Bratislava · **69**
-
 ## EHOSS s. r. o. (4)
 
 Haszno Score: **67**/100
@@ -3333,9 +3327,9 @@ Haszno Score: **67**/100
 
 ## Hedin Automotive Slovakia s. r. o. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **66**
+- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **61**
 - [Predajca / predajkyňa vozidiel KIA](https://haszno.com/hu/allasok/kulso/575412) – Bratislava · **73**
 - [Údržbár/ka v umývacom centre Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575399) – Bratislava · **73**
 - [Produktový expert/ka Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575171) – Bratislava · **73**
@@ -3399,12 +3393,6 @@ Haszno Score: **79**/100
 - [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **70**
 - [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **70**
 - [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **83**
-
-## Henkel (1)
-
-Haszno Score: **68**/100
-
-- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **68**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (31)
 
@@ -4325,12 +4313,6 @@ Haszno Score: **75**/100
 
 - [Laborant/ka - špecialista/tka kontroly kvality (mikrobiológ)](https://haszno.com/hu/allasok/kulso/592731) – Jarková, Šarišské Michaľany · **70**
 - [Farmaceutický/á asistent/tka, laborant/ka, farmaceut/ka](https://haszno.com/hu/allasok/kulso/582407) – Pelhřimov · **79**
-
-## Inalfa Roof Systems Group (1)
-
-Haszno Score: **61**/100
-
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **61**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (9)
 
@@ -5565,7 +5547,7 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (30)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
@@ -5585,7 +5567,7 @@ Haszno Score: **80**/100
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **79**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588013) – Bratislava · **79**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **79**
-- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **78**
+- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **73**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582186) – Bratislava · **83**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **83**
 - [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582037) – Bratislava · **79**
@@ -5730,11 +5712,12 @@ Haszno Score: **72**/100
 
 - [Barista - čašník / baristka - čašníčka](https://haszno.com/hu/allasok/kulso/585157) – Krajná 1722, Dedinka pri Dunaji, Nová Dedinka · **72**
 
-## KAVEJO s.r.o. (1)
+## KAVEJO s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
-- [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **72**
+- [Vodič dodávky – rozvoz a zásobovanie (pekáreň KROMKA)](https://haszno.com/hu/allasok/kulso/812153) – Masarykova, Prešov · **82** · 🆕
+- [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **75**
 
 ## KAZAČOK, s.r.o. (1)
 

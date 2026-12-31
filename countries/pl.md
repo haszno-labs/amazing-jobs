@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-708 open jobs · 106 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
+710 open jobs · 107 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **75** · 🆕
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Trimble – Poland · **77** · 🆕
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
 - [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Vonage – Poland · remote · **77** · 🆕
 - [HR &amp; Payroll Specialist (Polish Payroll)](https://haszno.com/hu/allasok/kulso/808189) – Strada – Poland · **80** · 🆕
@@ -855,10 +857,11 @@ Haszno Score: **70**/100
 
 - [Senior Analytics Engineer (Remote from Poland)](https://haszno.com/hu/allasok/kulso/783737) – Poland · **70**
 
-## OX Security (1)
+## OX Security (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – Poland · **75** · 🆕
 - [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **70**
 
 ## Össur (1)
@@ -1134,6 +1137,12 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/802505) – Poland · **80** · 🆕
+
+## Trimble (1)
+
+Haszno Score: **77**/100
+
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Poland · **77** · 🆕
 
 ## Tus Media Poland (74)
 

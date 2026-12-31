@@ -123,9 +123,9 @@ Haszno Score: **68**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **77**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (9)
 
@@ -1310,13 +1310,15 @@ Haszno Score: **76**/100
 - [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **75**
 - [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **77**
 
-## Zebra Technologies Slovakia s.r.o. (3)
+## Zebra Technologies Slovakia s.r.o. (5)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
-- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **62**
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **74** · 🆕
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74** · 🆕
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **72**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **72**
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **64**
 
 ## Železiarne Podbrezová a.s. (2)
 
@@ -1513,12 +1515,6 @@ Haszno Score: **81**/100
 - [Hľadá sa Obchodník do Tímu](https://haszno.com/hu/allasok/kulso/579311) – Slovakia · remote · **81**
 - [Obchodný zástupca - zástupkyňa](https://haszno.com/hu/allasok/kulso/579077) – Nivy Tower, Mlynské nivy, Ružinov, Bratislava · **81**
 
-## ZKW (1)
-
-Haszno Score: **59**/100
-
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**
-
 ## ZKW Slovakia s.r.o. (4)
 
 Haszno Score: **81**/100
@@ -1632,17 +1628,18 @@ Haszno Score: **76**/100
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **77**
 - [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **75**
 
-## Zurich Insurance Company Ltd, organizačná zložka (13)
+## Zurich Insurance Company Ltd, organizačná zložka (14)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/812152) – Bratislava · **88** · 🆕
+- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/812151) – Bratislava · **86** · 🆕
+- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/812150) – Bratislava · **86** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/812137) – Bratislava · **90** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/792635) – Bratislava · **86**
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Bratislava · **88**
 - [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84**
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84**
-- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **77**
-- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **77**
-- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/545403) – Bratislava · **81**
 - [Data Engineer with Python](https://haszno.com/hu/allasok/kulso/545216) – Bratislava · **83**
 - [Junior Pricing Analyst with R](https://haszno.com/hu/allasok/kulso/545069) – Bratislava · **81**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544829) – Bratislava · **83**

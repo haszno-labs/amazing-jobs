@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-61 open jobs · 49 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+64 open jobs · 50 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,11 +134,12 @@ Haszno Score: **86**/100
 
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/806008) – Székesfehérvár · remote · **86**
 
-## HSP Group (1)
+## HSP Group (2)
 
 Haszno Score: **81**/100
 
-- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **81**
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **83**
 
 ## Indotek Group (1)
 
@@ -152,11 +153,18 @@ Haszno Score: **78**/100
 
 - [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **78**
 
-## LG Electronics (1)
+## LG Electronics (2)
+
+Haszno Score: **80**/100
+
+- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/812673) – Budapest · **80**
+- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/808904) – Budapest · **80**
+
+## LG Electronics CEE (1)
 
 Haszno Score: **77**/100
 
-- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/808904) – Budapest · **77**
+- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/812672) – Budapest · **77**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

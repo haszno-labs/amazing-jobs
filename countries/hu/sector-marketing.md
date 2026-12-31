@@ -278,9 +278,9 @@ Haszno Score: **78**/100
 
 ## High 5 Games (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Senior Slot Game Designer](https://haszno.com/hu/allasok/kulso/243345) – Hungary · remote · **75**
+- [Senior Slot Game Designer](https://haszno.com/hu/allasok/kulso/243345) – Hungary · remote · **71**
 
 ## Horvath Jozsef (1)
 

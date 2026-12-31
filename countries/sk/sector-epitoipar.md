@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-116 open jobs · 91 companies · Haszno Score 74/100
+115 open jobs · 90 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,12 +157,6 @@ Haszno Score: **81**/100
 Haszno Score: **87**/100
 
 - [ServiceNow Architect - Bratislava](https://haszno.com/hu/allasok/kulso/785766) – Bratislava · **87**
-
-## Diebold Nixdorf (1)
-
-Haszno Score: **61**/100
-
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **61**
 
 ## DS Machines s. r. o. (1)
 

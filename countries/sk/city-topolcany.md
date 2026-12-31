@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-55 open jobs · 29 companies · Haszno Score 73/100
+54 open jobs · 28 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -197,9 +197,3 @@ Haszno Score: **78**/100
 Haszno Score: **66**/100
 
 - [Masér/ Masérka (Nitriansky kraj)](https://haszno.com/hu/allasok/kulso/576772) – Topoľčany · **66**
-
-## ZKW (1)
-
-Haszno Score: **59**/100
-
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**

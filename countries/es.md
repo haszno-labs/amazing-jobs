@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-246 open jobs · 114 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+249 open jobs · 116 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
+- [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – START Center for Cancer Research – Spain · **75** · 🆕
+- [Teleoperador/a comercial B2B](https://haszno.com/hu/allasok/kulso/813063) – plasp events – Spain · **70** · 🆕
 - [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Mindrift – Spain · **77** · 🆕
 - [Docentes Acreditados Especialistas en Neuropsicología y Educación](https://haszno.com/hu/allasok/kulso/808285) – International University of La Rioja – Spain · **70** · 🆕
@@ -493,6 +496,12 @@ Haszno Score: **70**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Spain · **70** · 🆕
 
+## plasp events (1)
+
+Haszno Score: **70**/100
+
+- [Teleoperador/a comercial B2B](https://haszno.com/hu/allasok/kulso/813063) – Spain · **70** · 🆕
+
 ## Precision Medicine Group (2)
 
 Haszno Score: **84**/100
@@ -684,6 +693,12 @@ Haszno Score: **70**/100
 
 - [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **70**
 
+## START Center for Cancer Research (1)
+
+Haszno Score: **75**/100
+
+- [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – Spain · **75** · 🆕
+
 ## Stellenangebote (1)
 
 Haszno Score: **70**/100
@@ -753,10 +768,11 @@ Haszno Score: **82**/100
 
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Spain · remote · **82**
 
-## Twtspain (2)
+## Twtspain (3)
 
 Haszno Score: **77**/100
 
+- [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Spain · **77** · 🆕
 - [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Spain · **77** · 🆕
 - [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
 

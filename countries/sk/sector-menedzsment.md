@@ -1,12 +1,18 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,110 open jobs · 559 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+1,111 open jobs · 558 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/812152) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **88** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/812145) – BILLA s.r.o. – Bratislava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava - centrum mesta](https://haszno.com/hu/allasok/kulso/812144) – BILLA s.r.o. – Bratislava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava](https://haszno.com/hu/allasok/kulso/812143) – BILLA s.r.o. – Bratislava · **84** · 🆕
+- [Core Delivery Manager](https://haszno.com/hu/allasok/kulso/812142) – ManpowerGroup Slovensko s.r.o. – Bratislava · **88** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/812137) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **90** · 🆕
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – BILLA s.r.o. – Myjava · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – BILLA s.r.o. – Senica · **84** · 🆕
 - [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – KOPPERT, s.r.o. – Nové Zámky · **82** · 🆕
@@ -463,6 +469,9 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
+- [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/812145) – Bratislava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava - centrum mesta](https://haszno.com/hu/allasok/kulso/812144) – Bratislava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava](https://haszno.com/hu/allasok/kulso/812143) – Bratislava · **84** · 🆕
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – Myjava · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – Senica · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – Zvolen · **84**
@@ -473,7 +482,6 @@ Haszno Score: **79**/100
 - [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640584) – Dunajská Streda · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Staré Mesto](https://haszno.com/hu/allasok/kulso/640580) – Bratislava · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Karadžičova ul.](https://haszno.com/hu/allasok/kulso/640579) – Bratislava · **82**
-- [Špecialista oddelenia (ž/m) - Bratislava](https://haszno.com/hu/allasok/kulso/640578) – Bratislava · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/640577) – Bratislava · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Mýtna ul.](https://haszno.com/hu/allasok/kulso/640576) – Bratislava · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Muchovo námestie](https://haszno.com/hu/allasok/kulso/640575) – Bratislava · **82**
@@ -488,7 +496,6 @@ Haszno Score: **79**/100
 - [Private Label Coordinator (ž/m)](https://haszno.com/hu/allasok/kulso/594466) – Bratislava · **70**
 - [Špecialista oddelenia (ž/m) - Veľké Kostoľany](https://haszno.com/hu/allasok/kulso/592796) – Veľké Kostoľany · **70**
 - [Špecialista oddelenia (ž/m) - Novootváraná predajňa Kolárovo](https://haszno.com/hu/allasok/kulso/592154) – Kolárovo · **75**
-- [Špecialista oddelenia (ž/m) - Bratislava - centrum mesta](https://haszno.com/hu/allasok/kulso/592119) – Bratislava · **75**
 - [Špecialista oddelenia (ž/m) - Banská Bystrica](https://haszno.com/hu/allasok/kulso/588108) – Banská Bystrica · **75**
 - [Špecialista oddelenia (ž/m) - Krupina](https://haszno.com/hu/allasok/kulso/585603) – Krupina · **79**
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **79**
@@ -500,7 +507,6 @@ Haszno Score: **79**/100
 - [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **79**
 - [Špecialista oddelenia (ž/m) - Bratislava, Segnerova ul.](https://haszno.com/hu/allasok/kulso/566185) – Bratislava · **79**
 - [Špecialista oddelenia (ž/m) - Bratislava, Petržalka, Jantárova ul.](https://haszno.com/hu/allasok/kulso/546931) – Bratislava · **82**
-- [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/546926) – Bratislava · **82**
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
@@ -1453,12 +1459,6 @@ Haszno Score: **86**/100
 
 - [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **86**
 
-## Henkel (1)
-
-Haszno Score: **68**/100
-
-- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **68**
-
 ## HENKEL SLOVENSKO, spol. s r.o. (3)
 
 Haszno Score: **74**/100
@@ -2040,10 +2040,11 @@ Haszno Score: **64**/100
 - [Specialista/tka péče o dárce a angažovanosti (Donors Care and Engagement Officer)](https://haszno.com/hu/allasok/kulso/588057) – Kolmá 8, Praha 9-Vysočany · **65**
 - [Foundation Relations Manager](https://haszno.com/hu/allasok/kulso/588044) – Europe · **62**
 
-## ManpowerGroup Slovensko s.r.o. (17)
+## ManpowerGroup Slovensko s.r.o. (18)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Core Delivery Manager](https://haszno.com/hu/allasok/kulso/812142) – Bratislava · **88** · 🆕
 - [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – Malacky · **86**
 - [Špecialista/Špecialistka pre fakturáciu a finančnú kontrolu v logistike](https://haszno.com/hu/allasok/kulso/595330) – Bratislava · **72**
 - [Industrial &amp; Tech Supervisor](https://haszno.com/hu/allasok/kulso/594916) – Prešovský kraj · **72**
@@ -3902,13 +3903,14 @@ Haszno Score: **76**/100
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **77**
 - [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **75**
 
-## Zurich Insurance Company Ltd, organizačná zložka (7)
+## Zurich Insurance Company Ltd, organizačná zložka (8)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/812152) – Bratislava · **88** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/812137) – Bratislava · **90** · 🆕
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Bratislava · **88**
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84**
-- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/545403) – Bratislava · **81**
 - [Junior Pricing Analyst with R](https://haszno.com/hu/allasok/kulso/545069) – Bratislava · **81**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544829) – Bratislava · **83**
 - [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/544823) – Bratislava · **88**

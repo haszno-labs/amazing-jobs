@@ -862,7 +862,7 @@ Haszno Score: **78**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/800836) – Slovakia · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/799136) – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/795856) – Slovakia · remote · **78**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Slovakia · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/795855) – Slovakia · remote · **78**
 
 ## Miraceli s.r.o. (1)
 
@@ -1475,9 +1475,9 @@ Haszno Score: **68**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **79**
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **77**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 

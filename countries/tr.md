@@ -1,12 +1,14 @@
 # Türkiye – Törökország
 
-25 open jobs · 18 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+27 open jobs · 18 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Simplyright GmbH – Turkey · **85** · 🆕
 - [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Kurmay Yayın Grubu – Ankara, Türkiye · **69** · 🆕
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Simplyright GmbH – Turkey · **85** · 🆕
 - [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – AZURREO – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Mindrift – Turkey · **77** · 🆕
 
@@ -99,18 +101,20 @@ Haszno Score: **75**/100
 
 - [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Turkey · **75**
 
-## Simplyright GmbH (2)
+## Simplyright GmbH (4)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Turkey · **85** · 🆕
+- [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Turkey · **85** · 🆕
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **78**
 
 ## SOTI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – Turkey · **70**
+- [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – Turkey · **73**
 
 ## Viatris (2)
 

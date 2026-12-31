@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-176 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+176 open jobs · 18 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -251,26 +251,26 @@ Haszno Score: **76**/100
 
 ## Skillbourg (18)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Junior Sales Representative – Luxembourg](https://haszno.com/hu/allasok/kulso/547638) – Luxemburg · **80**
-- [Account Executive – Luxembourg](https://haszno.com/hu/allasok/kulso/547637) – Luxemburg · **82**
-- [Senior Enterprise Sales Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547636) – Luxemburg · **82**
-- [Marketing Coordinator – Luxembourg](https://haszno.com/hu/allasok/kulso/547635) – Luxemburg · **80**
-- [Growth Marketing Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547634) – Luxemburg · **82**
-- [Senior Product Marketing Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547482) – Luxemburg · **82**
-- [Talent Acquisition Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/547481) – Luxemburg · **82**
-- [Senior Technical Recruiter – Luxembourg](https://haszno.com/hu/allasok/kulso/547480) – Luxemburg · **80**
-- [Junior Recruiter – Luxembourg](https://haszno.com/hu/allasok/kulso/547479) – Luxemburg · **82**
-- [Customer Onboarding Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/547478) – Luxemburg · **82**
-- [Junior Financial Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547477) – Luxemburg · **82**
-- [Senior Onboarding &amp; Implementation Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547476) – Luxemburg · **82**
-- [Finance Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547475) – Luxemburg · **82**
-- [Business Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547474) – Luxemburg · **82**
-- [Junior Data Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547473) – Luxemburg · **80**
-- [Senior AI Data Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547472) – Luxemburg · **82**
-- [Customer Success Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547471) – Luxemburg · **82**
-- [Business Development Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547470) – Luxemburg · **82**
+- [Junior Sales Representative – Luxembourg](https://haszno.com/hu/allasok/kulso/547638) – Luxemburg · **77**
+- [Account Executive – Luxembourg](https://haszno.com/hu/allasok/kulso/547637) – Luxemburg · **79**
+- [Senior Enterprise Sales Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547636) – Luxemburg · **79**
+- [Marketing Coordinator – Luxembourg](https://haszno.com/hu/allasok/kulso/547635) – Luxemburg · **77**
+- [Growth Marketing Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547634) – Luxemburg · **79**
+- [Senior Product Marketing Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547482) – Luxemburg · **79**
+- [Talent Acquisition Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/547481) – Luxemburg · **79**
+- [Senior Technical Recruiter – Luxembourg](https://haszno.com/hu/allasok/kulso/547480) – Luxemburg · **77**
+- [Junior Recruiter – Luxembourg](https://haszno.com/hu/allasok/kulso/547479) – Luxemburg · **79**
+- [Customer Onboarding Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/547478) – Luxemburg · **79**
+- [Junior Financial Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547477) – Luxemburg · **79**
+- [Senior Onboarding &amp; Implementation Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547476) – Luxemburg · **79**
+- [Finance Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547475) – Luxemburg · **79**
+- [Business Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547474) – Luxemburg · **79**
+- [Junior Data Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547473) – Luxemburg · **77**
+- [Senior AI Data Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547472) – Luxemburg · **79**
+- [Customer Success Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547471) – Luxemburg · **79**
+- [Business Development Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547470) – Luxemburg · **79**
 
 ## Talent Quanta (7)
 

@@ -1,11 +1,13 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-480 open jobs · 280 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+482 open jobs · 281 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Vodič dodávky – rozvoz a zásobovanie (pekáreň KROMKA)](https://haszno.com/hu/allasok/kulso/812153) – KAVEJO s.r.o. – Masarykova, Prešov · **82** · 🆕
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/812141) – TRANSFER \| Personálna agentúra – Čab, Nitra · **76** · 🆕
 - [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – KOPPERT, s.r.o. – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
@@ -755,6 +757,12 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/566294) – Robotnícka, Považská Bystrica · **72**
+
+## KAVEJO s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Vodič dodávky – rozvoz a zásobovanie (pekáreň KROMKA)](https://haszno.com/hu/allasok/kulso/812153) – Masarykova, Prešov · **82** · 🆕
 
 ## KFTS s.r.o. (2)
 
@@ -1701,10 +1709,11 @@ Haszno Score: **73**/100
 
 - [Pridajte sa k nášmu tímu ako CNC operátor ohraňovacieho lisu (m/ž)](https://haszno.com/hu/allasok/kulso/565009) – Družstevná 491, Horné Srnie · **73**
 
-## TRANSFER \| Personálna agentúra (17)
+## TRANSFER \| Personálna agentúra (18)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/812141) – Čab, Nitra · **76** · 🆕
 - [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
 - [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie!](https://haszno.com/hu/allasok/kulso/594956) – Nitra · **62**
 - [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **62**

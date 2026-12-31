@@ -1,8 +1,12 @@
 # Martin · Slovakia – Szlovákia
 
-79 open jobs · 63 companies · Haszno Score 72/100
+80 open jobs · 63 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
 
 ## Atrade24 s. r. o. (1)
 
@@ -260,10 +264,11 @@ Haszno Score: **77**/100
 
 - [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **77**
 
-## PROPLUSCO spol. s r. o. (3)
+## PROPLUSCO spol. s r. o. (4)
 
 Haszno Score: **75**/100
 
+- [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – Martin · **76** · 🆕
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**

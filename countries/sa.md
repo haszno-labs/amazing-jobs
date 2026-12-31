@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – dell – Saudi Arabia · **75** · 🆕
+- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – dell – Saudi Arabia · **77** · 🆕
 - [Part-time Payments Officer (Accounts Payable)](https://haszno.com/hu/allasok/kulso/798395) – ITCAN Digital Marketing &amp; Technology – Saudi Arabia · **78** · 🆕
 
 ## Cohere (1)
@@ -35,9 +35,9 @@ Haszno Score: **70**/100
 
 ## dell (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – Saudi Arabia · **75** · 🆕
+- [AI Architect](https://haszno.com/hu/allasok/kulso/798329) – Saudi Arabia · **77** · 🆕
 
 ## HCLTech (1)
 

@@ -16,9 +16,9 @@ Haszno Score: **64**/100
 
 ## Bakonykarszt Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **73**
+- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **71**
 
 ## Balluff Elektronika Kft. (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **73**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **78**
+- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **76**
 
 ## Gast Kft. (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **78**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **75**
 
 ## Magnum Icc Hungary Supply Kft. (2)
 

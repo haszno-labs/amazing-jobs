@@ -1,8 +1,12 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-25 open jobs · 17 companies · Haszno Score 76/100
+26 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Facility Manager – správa a prevádzka rezidenčných nehnuteľností m/ž](https://haszno.com/hu/allasok/kulso/812136) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
 
 ## ALPHA Slovakia s. r. o. (1)
 
@@ -70,6 +74,12 @@ Haszno Score: **75**/100
 
 - [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **72**
 - [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **77**
+
+## Manuvia, a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Facility Manager – správa a prevádzka rezidenčných nehnuteľností m/ž](https://haszno.com/hu/allasok/kulso/812136) – Bratislavský kraj · **76** · 🆕
 
 ## PERSONALITY, s.r.o. (1)
 

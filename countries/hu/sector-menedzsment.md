@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-560 open jobs · 351 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+562 open jobs · 352 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – HSP Group – Hungary - Remote · **98** · 🆕
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – BookXchange – Hungary · **61** · 🆕
 - [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Timar Vaskereskedelmi Kft. – Érd · **78** · 🆕
@@ -203,9 +204,9 @@ Haszno Score: **71**/100
 
 ## Biggeorge Property Nyrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **65**
+- [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **61**
 
 ## BioTech Usa Kft (2)
 
@@ -262,7 +263,7 @@ Haszno Score: **76**/100
 Haszno Score: **89**/100
 
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **90**
-- [Analízis Gyakornok](https://haszno.com/hu/allasok/kulso/599241) – Budapest · **93**
+- [Analízis Gyakornok](https://haszno.com/hu/allasok/kulso/599241) – Budapest · **90**
 - [Projektmenedzsment gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599219) – Miskolc · **86**
 - [NPI Projekt vezető \| NPI Project Leader](https://haszno.com/hu/allasok/kulso/599217) – Hatvan · **86**
 - [Projektmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599215) – Maklár · **84**
@@ -698,9 +699,9 @@ Haszno Score: **73**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **78**
+- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **76**
 
 ## Flextronics International Kft. (1)
 
@@ -900,6 +901,12 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **78**
+
+## HSP Group (1)
+
+Haszno Score: **98**/100
+
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – Hungary - Remote · **98** · 🆕
 
 ## Humanfield Kft. (2)
 
@@ -1220,10 +1227,11 @@ Haszno Score: **81**/100
 
 - [Vezető készpénzpolitikai szakértő](https://haszno.com/hu/allasok/kulso/589145) – Budapest · **81**
 
-## Magyar Posta Zrt. (4)
+## Magyar Posta Zrt. (5)
 
 Haszno Score: **80**/100
 
+- [Post Office Manager](https://haszno.com/hu/allasok/kulso/812671) – Egerszalók · **80**
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795738) – Dunakeszi · **80** · 🆕
 - [Post Office Manager](https://haszno.com/hu/allasok/kulso/795735) – Gárdony · **80** · 🆕
 - [Postavezető II.](https://haszno.com/hu/allasok/kulso/650875) – Mende · **78**
@@ -1942,9 +1950,9 @@ Haszno Score: **65**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Projektasszisztens munkatárs](https://haszno.com/hu/allasok/kulso/499230) – Budapest · **76**
+- [Projektasszisztens munkatárs](https://haszno.com/hu/allasok/kulso/499230) – Budapest · **73**
 
 ## Spar Magyarország Kft. (2)
 

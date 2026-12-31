@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -140,11 +140,11 @@ Haszno Score: **63**/100
 
 ## Publicis Groupe (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **64**
 - [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **67**
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **71**
+- [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **67**
 - [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **74**
 - [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **74**
 

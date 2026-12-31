@@ -1,8 +1,12 @@
 # Győr · Hungary – Magyarország
 
-63 open jobs · 48 companies · Haszno Score 77/100
+65 open jobs · 49 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 
 ## Arrabona Burger Kft. (1)
 
@@ -259,9 +263,9 @@ Haszno Score: **81**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **83**
+- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **80**
 
 ## Prodiák Iskolaszövetkezet (1)
 
@@ -306,3 +310,10 @@ Haszno Score: **86**/100
 Haszno Score: **81**/100
 
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **81**
+
+## WHC Diák Iskolaszövetkezet (2)
+
+Haszno Score: **87**/100
+
+- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕

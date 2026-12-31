@@ -119,10 +119,10 @@ Haszno Score: **81**/100
 
 ## Alan (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **71**
-- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
+- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **66**
+- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **66**
 
 ## Algolia (3)
 
@@ -140,9 +140,9 @@ Haszno Score: **78**/100
 
 ## Arrow Electronics, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – France · **83**
+- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – France · **85**
 
 ## B.T.D., s.r.o. (1)
 
@@ -673,7 +673,7 @@ Haszno Score: **77**/100
 
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82** · 🆕
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
-- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
+- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **76**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
 
 ## Nabla (6)

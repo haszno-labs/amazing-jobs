@@ -1,15 +1,19 @@
 # Mexico – Mexikó
 
-164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+168 open jobs · 105 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – GSB Solutions – Mexico · **73** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **75** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Trimble – Mexico · **77** · 🆕
+- [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – SOTI – Mexico · **73** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
-- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **83** · 🆕
+- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **85** · 🆕
 - [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – ALTEN – Mexico · **77** · 🆕
 - [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – MindTech – Mexico · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Sweat Pants Agency – Mexico · **73** · 🆕
@@ -59,9 +63,9 @@ Haszno Score: **80**/100
 
 ## Arrow Electronics, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Mexico · **83** · 🆕
+- [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Mexico · **85** · 🆕
 
 ## Assessment Systems Corporation (1)
 
@@ -260,11 +264,12 @@ Haszno Score: **65**/100
 
 - [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **65**
 
-## GSB Solutions (1)
+## GSB Solutions (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **65**
+- [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – Mexico · **73** · 🆕
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **68**
 
 ## Guesty (1)
 
@@ -380,6 +385,12 @@ Haszno Score: **75**/100
 - [Change Manager](https://haszno.com/hu/allasok/kulso/790413) – Mexico · remote · **78**
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **71**
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **75**
+
+## Lux Decor Collection (1)
+
+Haszno Score: **75**/100
+
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Mexico · **75** · 🆕
 
 ## MaxiSend (3)
 
@@ -551,6 +562,12 @@ Haszno Score: **65**/100
 
 - [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **65**
 
+## SOTI (1)
+
+Haszno Score: **73**/100
+
+- [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – Mexico · **73** · 🆕
+
 ## SupportYourApp (2)
 
 Haszno Score: **73**/100
@@ -588,6 +605,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **68**
+
+## Trimble (1)
+
+Haszno Score: **77**/100
+
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Mexico · **77** · 🆕
 
 ## Truelogic (5)
 

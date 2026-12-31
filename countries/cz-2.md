@@ -1,17 +1,10 @@
 # Czechia – Csehország
 
-7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Hotel Ondrášův dvůr, s.r.o. (2)
-
-Haszno Score: **67**/100
-
-- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
-- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**
 
 ## Hotel Pod Kapličkou s.r.o. (1)
 
@@ -6773,7 +6766,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Praha · **77** · 🆕
+- [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Praha · **77**
 
 ## MK CCF s.r.o. (1)
 

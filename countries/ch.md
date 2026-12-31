@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
 - [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – baseVISION – Switzerland · **70** · 🆕
@@ -15,7 +15,6 @@
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Nestlé – Elvetia · **76** · 🆕
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
 - [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – SBB CFF FFS – Elvetia · **76** · 🆕
-- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **82** · 🆕
 
 ## ABB (21)
 
@@ -53,7 +52,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **82** · 🆕
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **82**
 - [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **82**
 - [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **82**
 

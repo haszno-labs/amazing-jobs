@@ -1,27 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,268 open jobs · 1,234 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
+3,265 open jobs · 1,233 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## VendueTech (3)
-
-Haszno Score: **75**/100
-
-- [Lead Data Analyst - Remote, Europe, Part Time](https://haszno.com/hu/allasok/kulso/802159) – remote · **79** · 🆕
-- [Founding Head of Sales - Remote, Europe](https://haszno.com/hu/allasok/kulso/334895) – remote · **76**
-- [Growth Marketer - Europe, Part Time](https://haszno.com/hu/allasok/kulso/170535) – remote · **70**
-
-## Verbio (2)
-
-Haszno Score: **70**/100
-
-- [C++/Python Software Engineer (C++ required)](https://haszno.com/hu/allasok/kulso/369443) – remote · **69**
-- [Backend Software Engineer - Remote](https://haszno.com/hu/allasok/kulso/361938) – remote · **71**
 
 ## Versus Trade (1)
 
@@ -130,7 +115,7 @@ Haszno Score: **84**/100
 - [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **88**
 - [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **91**
 - [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **84**
-- [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **84**
+- [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **80**
 - [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **78**
 - [Senior Enterprise Account Executive (Remote, EMEA)](https://haszno.com/hu/allasok/kulso/2286) – remote · **80**
 
@@ -281,10 +266,10 @@ Haszno Score: **67**/100
 
 ## Webio (2)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/243417) – remote · **75**
-- [Data Scientist - Full Time\_](https://haszno.com/hu/allasok/kulso/243370) – remote · **75**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/243417) – remote · **71**
+- [Data Scientist - Full Time\_](https://haszno.com/hu/allasok/kulso/243370) – remote · **71**
 
 ## WebPros (1)
 
@@ -351,12 +336,12 @@ Haszno Score: **71**/100
 
 ## WhiteTech (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **85**
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **83**
 - [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **78**
-- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **78**
+- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **74**
 - [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **76**
 
 ## Wide and Wise (1)

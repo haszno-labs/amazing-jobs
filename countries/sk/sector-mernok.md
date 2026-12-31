@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-736 open jobs · 380 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+733 open jobs · 379 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -452,13 +452,12 @@ Haszno Score: **72**/100
 - [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **71**
 - [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **73**
 
-## Danfoss (3)
+## Danfoss (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **70**
 
 ## Danfoss Power Solutions a.s. (4)
 
@@ -2435,13 +2434,12 @@ Haszno Score: **75**/100
 - [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76**
 - [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **73**
 
-## Vertiv (3)
+## Vertiv (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **68**
 
 ## Vertiv Slovakia, a. s. (8)
 
@@ -2621,12 +2619,6 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Laboratory Technician](https://haszno.com/hu/allasok/kulso/579019) – Nový majer 5116, Sereď-Nový majer · **71**
-
-## ZKW (1)
-
-Haszno Score: **59**/100
-
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**
 
 ## ZKW Slovakia s.r.o. (4)
 

@@ -1,8 +1,12 @@
 # AI – MI · Slovakia – Szlovákia
 
-61 open jobs · 40 companies · Haszno Score 73/100
+62 open jobs · 41 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Zebra Technologies Slovakia s.r.o. – Bratislava · **74** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -258,6 +262,12 @@ Haszno Score: **71**/100
 Haszno Score: **79**/100
 
 - [AI Platform Engineer (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/574740) – Bratislava · **79**
+
+## Zebra Technologies Slovakia s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74** · 🆕
 
 ## Zurich Insurance Company Ltd, organizačná zložka (1)
 

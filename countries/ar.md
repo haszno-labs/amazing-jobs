@@ -1,14 +1,16 @@
 # Argentina – Argentína
 
-70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+72 open jobs · 50 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
+- [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **73** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
 - [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
@@ -16,6 +18,12 @@
 - [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
 - [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
+
+## AgileEngine (1)
+
+Haszno Score: **77**/100
+
+- [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 
 ## Allata (1)
 
@@ -154,9 +162,9 @@ Haszno Score: **75**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **73** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **75** · 🆕
 
 ## MarketFully (1)
 
@@ -180,11 +188,12 @@ Haszno Score: **68**/100
 
 - [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **68**
 
-## Mize (1)
+## Mize (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
+- [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Argentina · **75** · 🆕
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **68**
 
 ## Pomelo (1)
 
@@ -246,9 +255,9 @@ Haszno Score: **78**/100
 
 ## Stefanini (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **75**
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77**
 
 ## Superside (1)
 

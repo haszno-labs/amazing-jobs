@@ -1,14 +1,15 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-347 open jobs · 227 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+349 open jobs · 228 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Eladó - raktáros - Karcag](https://haszno.com/hu/allasok/kulso/810168) – JYSK – Hajdúszoboszló · **82** · 🆕
 - [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Iyuno – Budapest · **75** · 🆕
 - [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. – Maglod · **78** · 🆕
+- [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – NCD s.r.o. – Maďarsko · **77** · 🆕
 - [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Polczi Logisztika Kft. – Hungary · **70** · 🆕
 
 ## A Credit Kft. (1)
@@ -104,9 +105,9 @@ Haszno Score: **76**/100
 
 ## Axiom Technologies (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [IT Desktop Support(Dispatch/On demand)](https://haszno.com/hu/allasok/kulso/686377) – Gyöngyös · remote · **76**
+- [IT Desktop Support(Dispatch/On demand)](https://haszno.com/hu/allasok/kulso/686377) – Gyöngyös · remote · **71**
 
 ## B N Magyarország Kft. (1)
 
@@ -826,9 +827,9 @@ Haszno Score: **73**/100
 
 ## Marosport Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/234237) – Budapest · **70**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/234237) – Budapest · **66**
 
 ## Maslen Kft. (1)
 
@@ -982,6 +983,12 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Visonta · **78**
+
+## NCD s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – Maďarsko · **77** · 🆕
 
 ## Nilfisk (1)
 
@@ -1430,10 +1437,11 @@ Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **73**
 
-## WHC Diák Iskolaszövetkezet (2)
+## WHC Diák Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
 - [Pénztáros, árufeltöltő (WHC023971)](https://haszno.com/hu/allasok/kulso/811586) – Sopron · **85**
 - [Adminisztrációs logisztikai gyakornok (WHC023966)](https://haszno.com/hu/allasok/kulso/686436) – Budapest · **75**
 

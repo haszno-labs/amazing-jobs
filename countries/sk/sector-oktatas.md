@@ -64,9 +64,9 @@ Haszno Score: **69**/100
 
 ## Mestská časť Bratislava-Petržalka (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **62**
+- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **67**
 
 ## MIDESTA s.r.o. (1)
 

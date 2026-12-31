@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-556 open jobs · 266 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+555 open jobs · 266 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1128,12 +1128,11 @@ Haszno Score: **66**/100
 
 - [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **66**
 
-## Medirex Group (2)
+## Medirex Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Lekár bez špecializácie - oddelenie klinickej biochémie, Košice (m/ž) - zástup za MD/RD](https://haszno.com/hu/allasok/kulso/594487) – Košice · **64**
-- [Samostatný účtovník, Košice](https://haszno.com/hu/allasok/kulso/587146) – Košice · **68**
 
 ## MERKURY SHOP s.r.o. (3)
 

@@ -126,9 +126,9 @@ Haszno Score: **68**/100
 
 ## Growth Acceleration Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/622408) – Colombia · **70**
+- [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/622408) – Colombia · **73**
 
 ## Happy Agencies (2)
 
@@ -314,9 +314,9 @@ Haszno Score: **70**/100
 
 ## Stefanini (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **68**
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **70**
 
 ## Structured Agency (1)
 

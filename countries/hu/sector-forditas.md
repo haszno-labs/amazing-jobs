@@ -159,10 +159,10 @@ Haszno Score: **76**/100
 
 ## TSMG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **74**
-- [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
+- [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **76**
 
 ## Volga Partners (2)
 

@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-107 open jobs · 75 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+107 open jobs · 75 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **78**/100
 
 ## Auchan Mh Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Debrecen · **83**
+- [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Debrecen · **81**
 
 ## Avand Invest Kft. (1)
 
@@ -48,9 +48,9 @@ Haszno Score: **70**/100
 
 ## Bds Sport Hu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Eladó - JD Sports (Debrecen Fórum)](https://haszno.com/hu/allasok/kulso/490899) – Debrecen · **73**
+- [Eladó - JD Sports (Debrecen Fórum)](https://haszno.com/hu/allasok/kulso/490899) – Debrecen · **70**
 
 ## Beck And Partners Kft. (1)
 
@@ -469,7 +469,7 @@ Haszno Score: **75**/100
 
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Debrecen · **77**
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Debrecen · **77**
-- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **72**
+- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **70**
 
 ## University of Debrecen (2)
 

@@ -1,16 +1,17 @@
 # Philippines – Fülöp-szigetek
 
-214 open jobs · 116 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+215 open jobs · 116 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Peak Support – Philippines · **73** · 🆕
 - [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – One Behavioral – Philippines · **70** · 🆕
 - [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/808184) – Pemo – Philippines · **70** · 🆕
 - [Remote Patient Monitoring (RPM) Specialists](https://haszno.com/hu/allasok/kulso/808241) – iScale Solutions – Philippines · **70** · 🆕
 - [Amazon PPC Specialist](https://haszno.com/hu/allasok/kulso/808250) – PlanetArt – Philippines · **70** · 🆕
-- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Peak Support – Philippines · **70** · 🆕
+- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Peak Support – Philippines · **73** · 🆕
 - [Property Management &amp; Leasing Specialist (Buildium)](https://haszno.com/hu/allasok/kulso/808333) – SmartScale360 – Philippines · **70** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/809991) – LevelUp – Philippines · remote · **84** · 🆕
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Binance – Philippines · remote · **84** · 🆕
@@ -473,11 +474,12 @@ Haszno Score: **75**/100
 
 - [Digital Marketing Fulfillment Specialist](https://haszno.com/hu/allasok/kulso/798441) – Philippines · **75** · 🆕
 
-## Peak Support (1)
+## Peak Support (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Philippines · **70** · 🆕
+- [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Philippines · **73** · 🆕
+- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Philippines · **73** · 🆕
 
 ## Pemo (1)
 

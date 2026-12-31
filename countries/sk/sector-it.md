@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-543 open jobs · 252 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+542 open jobs · 250 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Zebra Technologies Slovakia s.r.o. – Bratislava · **74** · 🆕
 - [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – VOLKSWAGEN GROUP SERVICES, s.r.o. – Slovakia · remote · **84** · 🆕
 - [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – ESET, spol. s r.o. – Bratislava · **66** · 🆕
 
@@ -1341,12 +1342,6 @@ Haszno Score: **61**/100
 
 - [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **61**
 
-## SAP (1)
-
-Haszno Score: **70**/100
-
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **70**
-
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (2)
 
 Haszno Score: **67**/100
@@ -1675,12 +1670,6 @@ Haszno Score: **68**/100
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**
 
-## Unique People Košice (1)
-
-Haszno Score: **63**/100
-
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **63**
-
 ## Unlimit Recruitment, s.r.o. (3)
 
 Haszno Score: **78**/100
@@ -1769,13 +1758,14 @@ Haszno Score: **58**/100
 
 - [IT Integračný analytik/ Integračná analytička](https://haszno.com/hu/allasok/kulso/594602) – Bratislava · **58**
 
-## Zebra Technologies Slovakia s.r.o. (3)
+## Zebra Technologies Slovakia s.r.o. (4)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
-- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **62**
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **74** · 🆕
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **72**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **72**
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **64**
 
 ## Železnice Slovenskej republiky (2)
 

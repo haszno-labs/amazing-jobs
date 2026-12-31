@@ -1,11 +1,14 @@
 # Marketing · Slovakia – Szlovákia
 
-888 open jobs · 518 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+889 open jobs · 518 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/812151) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
+- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/812150) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **86** · 🆕
+- [Právnik / Legal Counsel – rezidenčné nehnuteľnosti m/ž](https://haszno.com/hu/allasok/kulso/812135) – Manuvia, a. s. – Bratislavský kraj · **78** · 🆕
 - [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – TRANSFER \| Personálna agentúra – Prešov · **78** · 🆕
 - [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86** · 🆕
 - [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/806079) – Manuvia, a. s. – Bratislava · **78** · 🆕
@@ -1742,10 +1745,11 @@ Haszno Score: **78**/100
 - [Operátor výroby/ Kontrolór kvality (m/ž) - Práca na víkendy alebo 3 zmeny](https://haszno.com/hu/allasok/kulso/549140) – Trnava · **81**
 - [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
 
-## Manuvia, a. s. (12)
+## Manuvia, a. s. (13)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Právnik / Legal Counsel – rezidenčné nehnuteľnosti m/ž](https://haszno.com/hu/allasok/kulso/812135) – Bratislavský kraj · **78** · 🆕
 - [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/806079) – Bratislava · **78** · 🆕
 - [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **71**
 - [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Hlohovec · **76**
@@ -3477,10 +3481,10 @@ Haszno Score: **75**/100
 
 ## Zurich Insurance Company Ltd, organizačná zložka (2)
 
-Haszno Score: **77**/100
+Haszno Score: **86**/100
 
-- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **77**
-- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **77**
+- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/812151) – Bratislava · **86** · 🆕
+- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/812150) – Bratislava · **86** · 🆕
 
 ## Zvolenská mliekareň s.r.o. (1)
 

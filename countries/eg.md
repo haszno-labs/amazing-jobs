@@ -1,14 +1,21 @@
 # Egypt – Egyiptom
 
-26 open jobs · 20 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+27 open jobs · 21 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Abbott – Egypt · **77** · 🆕
 - [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – GamaLearn – Egypt · **70** · 🆕
 - [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
 - [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **73** · 🆕
+
+## Abbott (1)
+
+Haszno Score: **77**/100
+
+- [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Egypt · **77** · 🆕
 
 ## Borders &amp; Gates (1)
 

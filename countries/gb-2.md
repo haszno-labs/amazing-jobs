@@ -1,10 +1,33 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
+4,750 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
+
+## RecruitmentRevolution.com (6)
+
+Haszno Score: **77**/100
+
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621645) – Windsor · **76**
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621639) – West London · **76**
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621577) – Reading · **76**
+- [Junior Software Developer - Tech Powering Legal Sector](https://haszno.com/hu/allasok/kulso/619957) – Birmingham · **78**
+- [Senior Technical Support Lead (3rd Line Escalation)](https://haszno.com/hu/allasok/kulso/618845) – Birmingham · **78**
+- [B2B Marketing Coordinator - Analytics / Intelligence Software for Telecoms](https://haszno.com/hu/allasok/kulso/617138) – Uxbridge · **76**
+
+## RecruitmentService.uk (1)
+
+Haszno Score: **73**/100
+
+- [Automated Gate Engineer](https://haszno.com/hu/allasok/kulso/618470) – Woking · **73**
+
+## RecruitMyMom (1)
+
+Haszno Score: **65**/100
+
+- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**
 
 ## Red 5 People Ltd (11)
 
@@ -57,7 +80,7 @@ Haszno Score: **76**/100
 - [Warehouse Operative – Andover (Temp-to-Perm)](https://haszno.com/hu/allasok/kulso/787606) – Andover · **71**
 - [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/787289) – Bath · **73**
 - [Casual Driver (Passenger Fleet)](https://haszno.com/hu/allasok/kulso/787284) – Leicester · **77**
-- [HR Administrator - Temporary](https://haszno.com/hu/allasok/kulso/787279) – Croydon · **76**
+- [HR Administrator - Temporary](https://haszno.com/hu/allasok/kulso/787279) – Croydon · **73**
 - [Immediately Available Accounts Payable Assistant \| Temporary](https://haszno.com/hu/allasok/kulso/787276) – Oxford · **74**
 - [Retail Media Manager (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785825) – Plymouth · **80**
 - [New Business Lead (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785824) – Plymouth · **78**
@@ -468,6 +491,12 @@ Haszno Score: **76**/100
 - [Airfreight Operator](https://haszno.com/hu/allasok/kulso/612984) – West Drayton · **74**
 - [Air Import Operator](https://haszno.com/hu/allasok/kulso/610993) – Feltham · **76**
 - [Time Critical Export Operator](https://haszno.com/hu/allasok/kulso/610979) – West Drayton · **76**
+
+## Rippling (1)
+
+Haszno Score: **73**/100
+
+- [Counsel, HR Products](https://haszno.com/hu/allasok/kulso/812973) – United Kingdom · **73** · 🆕
 
 ## Rise Technical Recruitment Limited (36)
 
@@ -1987,11 +2016,12 @@ Haszno Score: **83**/100
 - [Repairs Administrator](https://haszno.com/hu/allasok/kulso/606240) – Bristol · remote · **82**
 - [Health &amp; Safety Advisor](https://haszno.com/hu/allasok/kulso/606237) – Bristol · remote · **84**
 
-## TryHackMe (1)
+## TryHackMe (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **75**
+- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – United Kingdom · **77** · 🆕
+- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **77**
 
 ## TSL Lighting (2)
 

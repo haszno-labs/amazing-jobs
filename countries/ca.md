@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-393 open jobs · 239 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+391 open jobs · 237 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
 - [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Walmart - Internal – Canada · **77** · 🆕
 - [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Chartwell Retirement Residences – Canada · **70** · 🆕
 - [Senior Financial Analyst - Canada Remote](https://haszno.com/hu/allasok/kulso/808236) – PerfectServe – Canada · **77** · 🆕
@@ -92,9 +93,9 @@ Haszno Score: **76**/100
 
 ## AltaGas Ltd. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **74**
+- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **69**
 
 ## Alteryx (1)
 
@@ -257,12 +258,6 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Directrice ou directeur, Communications](https://haszno.com/hu/allasok/kulso/670981) – Canada · **65**
-
-## capco (1)
-
-Haszno Score: **71**/100
-
-- [AI Engineer – Corporate Actions &amp; Asset Servicing](https://haszno.com/hu/allasok/kulso/586386) – Toronto, Ontario, Canada · **71**
 
 ## Carbon60 (1)
 
@@ -718,12 +713,6 @@ Haszno Score: **75**/100
 
 - [Automation &amp; AI Specialist](https://haszno.com/hu/allasok/kulso/805608) – Toronto, Ontario, Canada · **75**
 
-## IG Wealth Management (1)
-
-Haszno Score: **66**/100
-
-- [Spécialiste principal ou principale, Développement de l'IA et de l'automatisation](https://haszno.com/hu/allasok/kulso/586388) – Quebec, Canada · **66**
-
 ## IMAX (1)
 
 Haszno Score: **65**/100
@@ -1120,12 +1109,6 @@ Haszno Score: **74**/100
 
 - [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **74**
 
-## OS4 Techno - Services TI (1)
-
-Haszno Score: **64**/100
-
-- [Développeur(se) junior IA](https://haszno.com/hu/allasok/kulso/586387) – Montreal, Quebec, Canada · **64**
-
 ## OurRitual (1)
 
 Haszno Score: **65**/100
@@ -1212,6 +1195,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **68**
+
+## Ricoh (1)
+
+Haszno Score: **70**/100
+
+- [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Canada · **70** · 🆕
 
 ## Rush Street Interactive (1)
 

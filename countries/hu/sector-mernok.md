@@ -1,11 +1,13 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-246 open jobs · 174 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+248 open jobs · 176 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
@@ -341,9 +343,9 @@ Haszno Score: **78**/100
 
 ## Ford Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **80**
+- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **75**
 
 ## Formlabs (1)
 
@@ -402,6 +404,12 @@ Haszno Score: **76**/100
 
 - [Környezetvédelmi technikus](https://haszno.com/hu/allasok/kulso/660471) – Budapest · **76**
 
+## GRUNDFOS (1)
+
+Haszno Score: **78**/100
+
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78** · 🆕
+
 ## Grundfos Pumps (1)
 
 Haszno Score: **78**/100
@@ -444,6 +452,12 @@ Haszno Score: **78**/100
 
 - [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/261297) – Budapest · **78**
 
+## Howmet Aerospace (1)
+
+Haszno Score: **80**/100
+
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
+
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
 Haszno Score: **78**/100
@@ -460,10 +474,10 @@ Haszno Score: **82**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [NPI Mérnök](https://haszno.com/hu/allasok/kulso/276507) – Hungary · **75**
-- [MES mérnök](https://haszno.com/hu/allasok/kulso/234158) – Hungary · **70**
+- [MES mérnök](https://haszno.com/hu/allasok/kulso/234158) – Hungary · **66**
 
 ## Hun Ren Magyar Kutatasi Halozat (2)
 
@@ -924,9 +938,9 @@ Haszno Score: **65**/100
 
 ## Solar Service Professionals (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Szerviztechnikus – fotovoltaikus rendszerek](https://haszno.com/hu/allasok/kulso/710015) – Budapest · **75**
+- [Szerviztechnikus – fotovoltaikus rendszerek](https://haszno.com/hu/allasok/kulso/710015) – Budapest · **70**
 
 ## SOLARKIT (1)
 

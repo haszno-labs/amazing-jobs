@@ -1,12 +1,8 @@
 # Oroszlány · Hungary – Magyarország
 
-20 open jobs · 8 companies · Haszno Score 86/100 · 🆕 1 new in 24 h
+20 open jobs · 8 companies · Haszno Score 86/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/794453) – Magyar Posta Zrt. – Oroszlány · **81** · 🆕
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -31,7 +27,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **81**/100
 
-- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/794453) – Oroszlány · **81** · 🆕
+- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/794453) – Oroszlány · **81**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

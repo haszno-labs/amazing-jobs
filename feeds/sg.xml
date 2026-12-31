@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T14:11:30.533Z</updated>
+  <updated>2026-12-31T17:11:29.629Z</updated>
+  <entry>
+    <title>Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team – GovTech Singapore</title>
+    <id>https://haszno.com/hu/allasok/kulso/812692</id>
+    <link href="https://haszno.com/hu/allasok/kulso/812692"/>
+    <published>2026-12-31T16:42:55.091Z</published>
+    <updated>2026-12-31T16:42:55.091Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
   <entry>
     <title>Senior Algorithm Application Engineer – Remote People</title>
     <id>https://haszno.com/hu/allasok/kulso/810181</id>
@@ -125,6 +133,14 @@
     <published>2026-12-29T07:41:14.000Z</published>
     <updated>2026-12-29T07:41:14.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Forward Deployed AI Engineer, Singapore – Cloudera</title>
+    <id>https://haszno.com/hu/allasok/kulso/812691</id>
+    <link href="https://haszno.com/hu/allasok/kulso/812691"/>
+    <published>2026-12-29T00:00:00.000Z</published>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Full Stack Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services – SAP</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T15:54:10.000Z</published>
     <updated>2026-12-29T20:11:26.903Z</updated>
     <summary>Singapore · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>Strategic Advisory Services Senior Consultant (Remote, SGP) – Crowdstrike</title>
-    <id>https://haszno.com/hu/allasok/kulso/675574</id>
-    <link href="https://haszno.com/hu/allasok/kulso/675574"/>
-    <published>2026-12-25T12:51:45.000Z</published>
-    <updated>2026-12-29T13:56:01.446Z</updated>
-    <summary>Singapore · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Threat Emulation &amp; Exposure Consultant – Crowdstrike</title>
-    <id>https://haszno.com/hu/allasok/kulso/675641</id>
-    <link href="https://haszno.com/hu/allasok/kulso/675641"/>
-    <published>2026-12-25T11:41:47.000Z</published>
-    <updated>2026-12-29T13:56:01.446Z</updated>
-    <summary>Singapore · Haszno Score 72/100</summary>
   </entry>
 </feed>

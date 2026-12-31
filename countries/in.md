@@ -1,12 +1,17 @@
 # India
 
-344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+349 open jobs · 237 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – BrowserStack – India · **73** · 🆕
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
+- [OCI DevOps Engineer](https://haszno.com/hu/allasok/kulso/812985) – Antares Tech – India · **70** · 🆕
+- [Learning Coordinator](https://haszno.com/hu/allasok/kulso/812999) – GP Strategies Corporation – India · **70** · 🆕
+- [\[Remote\] Bioinformatics/Computational Biology Expert - Up to USD $80/hr](https://haszno.com/hu/allasok/kulso/813022) – EvalLabs – India · **75** · 🆕
+- [Member Care Specialist- Hindi (f/m/x)](https://haszno.com/hu/allasok/kulso/813040) – Progyny – India · **70** · 🆕
 - [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Netrix Global – Pune Division, Maharashtra, India · remote · **76** · 🆕
 - [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – Conduent – India · **77** · 🆕
 - [Senior UX Designer](https://haszno.com/hu/allasok/kulso/808166) – Precision AQ – India · **75** · 🆕
@@ -97,6 +102,12 @@ Haszno Score: **65**/100
 
 - [Remote IT Service Desk Analyst - India (6 month contract)](https://haszno.com/hu/allasok/kulso/598543) – India · **65**
 
+## Antares Tech (1)
+
+Haszno Score: **70**/100
+
+- [OCI DevOps Engineer](https://haszno.com/hu/allasok/kulso/812985) – India · **70** · 🆕
+
 ## Apex IT (1)
 
 Haszno Score: **70**/100
@@ -180,10 +191,11 @@ Haszno Score: **75**/100
 
 - [Senior Sigma Consultant](https://haszno.com/hu/allasok/kulso/752314) – India · **75**
 
-## BrowserStack (3)
+## BrowserStack (4)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **73** · 🆕
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **73**
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **68**
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **68**
@@ -386,9 +398,9 @@ Haszno Score: **72**/100
 
 ## dell (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **73**
+- [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **75**
 
 ## Deloitte (2)
 
@@ -467,6 +479,12 @@ Haszno Score: **74**/100
 
 - [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **75**
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **73**
+
+## EvalLabs (1)
+
+Haszno Score: **75**/100
+
+- [\[Remote\] Bioinformatics/Computational Biology Expert - Up to USD $80/hr](https://haszno.com/hu/allasok/kulso/813022) – India · **75** · 🆕
 
 ## Excelya (1)
 
@@ -601,6 +619,12 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Implementation Lead](https://haszno.com/hu/allasok/kulso/609515) – India · **65**
+
+## GP Strategies Corporation (1)
+
+Haszno Score: **70**/100
+
+- [Learning Coordinator](https://haszno.com/hu/allasok/kulso/812999) – India · **70** · 🆕
 
 ## group.one (1)
 
@@ -791,9 +815,9 @@ Haszno Score: **68**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **68**
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **70**
 
 ## Mactores (2)
 
@@ -1081,6 +1105,12 @@ Haszno Score: **70**/100
 
 - [Punjabi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602960) – India · **70**
 - [Chhattisgarhi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602938) – India · **70**
+
+## Progyny (1)
+
+Haszno Score: **70**/100
+
+- [Member Care Specialist- Hindi (f/m/x)](https://haszno.com/hu/allasok/kulso/813040) – India · **70** · 🆕
 
 ## Proof of Skill (3)
 

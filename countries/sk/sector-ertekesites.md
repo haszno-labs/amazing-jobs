@@ -1,13 +1,17 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-511 open jobs · 258 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+512 open jobs · 257 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
 - [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/812147) – BILLA s.r.o. – Bratislava · **84** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – BILLA s.r.o. – Dunajská Streda · **84** · 🆕
+- [Vedúci predajne/vedúca predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812140) – Action Slovakia s.r.o. – Žilina · **74** · 🆕
+- [Zástupca, zástupkyňa vedúceho predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812139) – Action Slovakia s.r.o. – Žilina · **74** · 🆕
 - [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Lidl Slovenská republika, s.r.o. – Hlohovec · **74** · 🆕
 - [Key Account Manager pre MultiSport](https://haszno.com/hu/allasok/kulso/807379) – Benefit Systems Slovakia s.r.o. – Bratislava · **84** · 🆕
 - [Manažér predajne (m/ž) - Férová odmena od 2100 EUR mesačne](https://haszno.com/hu/allasok/kulso/807376) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Nemšová · **76** · 🆕
@@ -47,10 +51,12 @@ Haszno Score: **69**/100
 
 - [Zamestnanec predajne](https://haszno.com/hu/allasok/kulso/788576) – Košice · **69**
 
-## Action Slovakia s.r.o. (6)
+## Action Slovakia s.r.o. (8)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Vedúci predajne/vedúca predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812140) – Žilina · **74** · 🆕
+- [Zástupca, zástupkyňa vedúceho predajne Action Žilina](https://haszno.com/hu/allasok/kulso/812139) – Žilina · **74** · 🆕
 - [Zástupca/-kyňa vedúceho predajne - Action Komárno](https://haszno.com/hu/allasok/kulso/578946) – Komárno · **69**
 - [Zástupca/-kyňa vedúceho predajne - Action Bánovce nad Bebravou](https://haszno.com/hu/allasok/kulso/578945) – Bánovce nad Bebravou · **69**
 - [Zástupca/-kyňa vedúceho predajne - Action Partizánske](https://haszno.com/hu/allasok/kulso/575253) – Partizánske · **69**
@@ -236,11 +242,11 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (10)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/812147) – Bratislava · **84** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – Dunajská Streda · **84** · 🆕
 - [Zástupca vedúceho predajne senior (ž/m)- Prešov](https://haszno.com/hu/allasok/kulso/755472) – Prešov · **84**
-- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640583) – Dunajská Streda · **82**
-- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/640567) – Bratislava · **82**
 - [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82**
 - [Zástupca vedúceho predajne senior (ž/m)- Piešťany](https://haszno.com/hu/allasok/kulso/595167) – Piešťany · **70**
 - [Zástupca vedúceho predajne senior (ž/m)- Bratislava, Ružinov, Nové Mesto](https://haszno.com/hu/allasok/kulso/594579) – Bratislava · **70**
@@ -747,12 +753,6 @@ Haszno Score: **84**/100
 Haszno Score: **67**/100
 
 - [Sales manager - obchodný zástupca](https://haszno.com/hu/allasok/kulso/594582) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **67**
-
-## Inalfa Roof Systems Group (1)
-
-Haszno Score: **61**/100
-
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **61**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (1)
 

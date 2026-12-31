@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+30 open jobs · 17 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,6 +109,12 @@ Haszno Score: **74**/100
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **75**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **72**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+
+## WHC Senior (1)
+
+Haszno Score: **73**/100
+
+- [Irodai adminisztrátor-kismama (WHC071529)](https://haszno.com/hu/allasok/kulso/813111) – Zalaegerszeg · **73**
 
 ## wherewework Jobs (2)
 

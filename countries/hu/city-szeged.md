@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 38 companies · Haszno Score 78/100
+44 open jobs · 38 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -219,11 +219,12 @@ Haszno Score: **81**/100
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81**
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81**
 
-## WHC PERSONAL KFT. (1)
+## WHC PERSONAL KFT. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **81**
+- [Villanyszerelő! (WHC014250)](https://haszno.com/hu/allasok/kulso/812113) – Szeged · **83**
+- [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 
 ## Xeronext Kft. (1)
 

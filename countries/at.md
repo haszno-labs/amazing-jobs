@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-384 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+385 open jobs · 54 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Nachhilfeunterricht – Austria · **77** · 🆕
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Nachhilfeunterricht – Austria · **77** · 🆕
 - [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – ÖBB – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf (m/w/d) 30 Std./Wo - 1010 Wien,…](https://haszno.com/hu/allasok/kulso/805842) – SPAR Österreich – Austria · **78** · 🆕
@@ -289,10 +290,11 @@ Haszno Score: **69**/100
 
 - [Chyžná/ý v hoteli vo Viedni](https://haszno.com/hu/allasok/kulso/574574) – Viedeň, Rakúsko · **69**
 
-## Nachhilfeunterricht (2)
+## Nachhilfeunterricht (3)
 
 Haszno Score: **75**/100
 
+- [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Austria · **77** · 🆕
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Austria · **77** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Austria · **72**
 

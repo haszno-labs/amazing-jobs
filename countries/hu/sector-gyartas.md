@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-279 open jobs · 171 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+280 open jobs · 172 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -169,6 +169,12 @@ Haszno Score: **74**/100
 Haszno Score: **85**/100
 
 - [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/741017) – Budapest · **85**
+
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [SZIKVÍZ TÖLTŐ-GÉPKEZELŐ](https://haszno.com/hu/allasok/kulso/812110) – Budapest · **86**
 
 ## Budapesti Corvinus (1)
 
@@ -1002,7 +1008,7 @@ Haszno Score: **69**/100
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **72**
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **72**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **64**
-- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **72**
+- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **70**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Hungary · **62**
 - [Senior Folyamatmérnök](https://haszno.com/hu/allasok/kulso/641841) – Balassagyarmat · **70**
 - [Gyártástámogató Mérnök](https://haszno.com/hu/allasok/kulso/641840) – Balassagyarmat · **70**
@@ -1111,10 +1117,10 @@ Haszno Score: **83**/100
 
 ## WHC PERSONAL KFT. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Összeszerelő operátor (WHC01605)](https://haszno.com/hu/allasok/kulso/811588) – Mór · **81**
-- [Termelési operátor (WHC014029)](https://haszno.com/hu/allasok/kulso/811585) – Mór · **81**
+- [Összeszerelő operátor (WHC01605)](https://haszno.com/hu/allasok/kulso/811588) – Mór · **83**
+- [Termelési operátor (WHC014029)](https://haszno.com/hu/allasok/kulso/811585) – Mór · **83**
 
 ## WHC Reloc (1)
 

@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – CliqSales – Czechia · remote · **69** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Harbor Compliance – Czechia · **70** · 🆕
@@ -22,7 +22,6 @@
 - [️Mechanik / mechanička \| 1 směna \| nástupní bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805383) – HOFMANN WIZARD s.r.o. – Kuřim · **86** · 🆕
 - [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805382) – HOFMANN WIZARD s.r.o. – Kuřim · **86** · 🆕
 - [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805381) – HOFMANN WIZARD s.r.o. – Hulín · **86** · 🆕
-- [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Mixit s.r.o. – Praha · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -904,9 +903,9 @@ Haszno Score: **70**/100
 
 ## AIM (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/544142) – Praha · **68**
+- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/544142) – Praha · **64**
 
 ## Air Dispatch (CLC) s.r.o. (1)
 
@@ -10637,3 +10636,10 @@ Haszno Score: **67**/100
 Haszno Score: **74**/100
 
 - [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **74**
+
+## Hotel Ondrášův dvůr, s.r.o. (2)
+
+Haszno Score: **67**/100
+
+- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
+- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**

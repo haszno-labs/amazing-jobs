@@ -1,15 +1,13 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-187 open jobs · 95 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+187 open jobs · 95 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Mákvirág Étterem – Budapest V. kerület · **71** · 🆕
-- [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Hartai Edvard – Balatonkenese · **70** · 🆕
-- [Cukrász](https://haszno.com/hu/allasok/kulso/794328) – Premium Desszert Kft. – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -245,7 +243,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Balatonkenese · **70** · 🆕
+- [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Balatonkenese · **70**
 
 ## Homoky Hotels Tiliana Hotel Kft. (1)
 
@@ -521,7 +519,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/794328) – Budapest · **78** · 🆕
+- [Cukrász](https://haszno.com/hu/allasok/kulso/794328) – Budapest · **78**
 
 ## Prizma Fm Services Kft. (1)
 
