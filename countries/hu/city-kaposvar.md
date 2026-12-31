@@ -98,9 +98,9 @@ Haszno Score: **72**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **88**
+- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **83**
 
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
 

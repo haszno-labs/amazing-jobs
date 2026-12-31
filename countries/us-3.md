@@ -1,26 +1,10 @@
 # United States – Egyesült Államok
 
-10,723 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 519 new in 24 h
+10,721 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 507 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## Kimbrell Agency (11)
-
-Haszno Score: **75**/100
-
-- [Work-From-Home Life Insurance Agent \| Glendale](https://haszno.com/hu/allasok/kulso/808287) – United States · **77** · 🆕
-- [Remote Life Insurance Agent \| Chattanooga](https://haszno.com/hu/allasok/kulso/782946) – United States · **77**
-- [Work From Home Life Insurance Agent - Fort Lauderdale](https://haszno.com/hu/allasok/kulso/767319) – United States · **77**
-- [Work-From-Home Life Insurance Agent \| Overland Park](https://haszno.com/hu/allasok/kulso/742925) – United States · **77**
-- [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77**
-- [Work-From-Home Life Insurance Agent \| Providence](https://haszno.com/hu/allasok/kulso/738431) – United States · **77**
-- [Life Insurance Agent - Remote \| Montgomery](https://haszno.com/hu/allasok/kulso/738430) – United States · **77**
-- [Remote Life Insurance Agent \| Mobile](https://haszno.com/hu/allasok/kulso/738322) – United States · **77**
-- [Remote Life Insurance Agent \| Little Rock](https://haszno.com/hu/allasok/kulso/675750) – United States · **72**
-- [Work-From-Home Life Insurance Agent \| Tallahassee](https://haszno.com/hu/allasok/kulso/666496) – United States · **72**
-- [Work-From-Home Life Insurance Agent \| Sioux Falls](https://haszno.com/hu/allasok/kulso/626855) – United States · **70**
 
 ## Kin Insurance (2)
 
@@ -12147,3 +12131,52 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://haszno.com/hu/allasok/kulso/701124) – Hopkinsville, KY · **74**
+
+## Ricky D. Tweeten (1)
+
+Haszno Score: **64**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/704266) – Washburn, ND · **64**
+
+## Ricky Dale Roberts (1)
+
+Haszno Score: **66**/100
+
+- [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://haszno.com/hu/allasok/kulso/701003) – Nebo, KY · **66**
+
+## Rico Landscape Hardscape, LLC (1)
+
+Haszno Score: **76**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704485) – Warsaw, IN · **76**
+
+## Ridgeline (2)
+
+Haszno Score: **73**/100
+
+- [Senior Consultant, Back Office](https://haszno.com/hu/allasok/kulso/771635) – United States · **73**
+- [Senior Project Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/771634) – United States · **73**
+
+## Ridgely Farm Vineyards, LLC (1)
+
+Haszno Score: **79**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/755412) – Greenwood, VA · **79**
+
+## Ridgely Farms Inc (1)
+
+Haszno Score: **81**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/784711) – Parkersburg, IL · **81**
+
+## Ridgeview Orchards, LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farmworker/Laborer](https://haszno.com/hu/allasok/kulso/699746) – Conklin, MI · **77**
+
+## Ries Farms, LLC (1)
+
+Haszno Score: **77**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/784607) – Hastings, MN · **77**

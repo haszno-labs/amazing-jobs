@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-575 open jobs · 434 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+573 open jobs · 433 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -957,12 +957,6 @@ Haszno Score: **82**/100
 - [Senior Recruiter / Headhunter (International recruitment and executive search)](https://haszno.com/hu/allasok/kulso/582548) – Bratislava · **83**
 - [Asistent stavbyvedúceho pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/574906) – Košice · **81**
 
-## Hedin Automotive Slovakia s. r. o. (1)
-
-Haszno Score: **61**/100
-
-- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **61**
-
 ## HELI COMPANY s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -1130,15 +1124,14 @@ Haszno Score: **72**/100
 
 - [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **72**
 
-## Kanadevia Inova Slovensko s.r.o. (6)
+## Kanadevia Inova Slovensko s.r.o. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **74**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **74**
-- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **73**
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/565796) – Bratislava · **83**
 
 ## Kanal1 Group s. r. o. (1)

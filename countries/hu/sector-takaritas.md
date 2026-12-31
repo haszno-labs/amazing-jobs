@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-49 open jobs · 35 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+49 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **90**/100
 
 ## Amerikai Egyesult Allamok Nagykovetsege (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75**
-- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **68**
+- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **63**
 
 ## B N Magyarország Kft. (2)
 
@@ -43,9 +43,9 @@ Haszno Score: **78**/100
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **78**
+- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **73**
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (2)
 
@@ -132,9 +132,9 @@ Haszno Score: **74**/100
 
 ## Langved Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **73**
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

@@ -28,9 +28,9 @@ Haszno Score: **78**/100
 
 ## Bat Pecsi Dohanygyar Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **78**
+- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **73**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **77**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **75**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **70**
 
 ## EUTALENTS (1)
 
@@ -104,16 +104,16 @@ Haszno Score: **78**/100
 
 ## Harman Professional Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **70**
+- [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **75**
 
 ## Hc Linear Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **73**
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **73**
+- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **78**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **78**
 
 ## Körber Campus Pécs (1)
 
@@ -157,7 +157,7 @@ Haszno Score: **69**/100
 
 - [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **69**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **71**/100
 
@@ -193,9 +193,9 @@ Haszno Score: **85**/100
 
 ## Raben Trans European Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **81**
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **76**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -217,9 +217,9 @@ Haszno Score: **78**/100
 
 ## Strauss Metal Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/332809) – Pécs · **70**
+- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/332809) – Pécs · **75**
 
 ## Szabo Nandor Belane (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **77**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **88**
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **83**
 
 ## Veolia (1)
 

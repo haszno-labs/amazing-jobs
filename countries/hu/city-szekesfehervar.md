@@ -1,13 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+85 open jobs · 56 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
+- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – WHC PERSONAL KFT. – Székesfehérvár · **90** · 🆕
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 
 ## A Credit Kft. (1)
@@ -86,9 +87,9 @@ Haszno Score: **70**/100
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **73**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **68**
 
 ## Futar Hr Kft. (1)
 
@@ -124,8 +125,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **73**
-- [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **78**
+- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **78**
+- [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **73**
 
 ## Howmet Aerospace (4)
 
@@ -172,9 +173,9 @@ Haszno Score: **76**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **83**
+- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **78**
 
 ## Kfc (1)
 
@@ -208,10 +209,10 @@ Haszno Score: **77**/100
 
 ## Magyar Posta Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **80**
-- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **75**
+- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **80**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -259,7 +260,7 @@ Haszno Score: **78**/100
 
 - [Karbantartó munkatárs](https://haszno.com/hu/allasok/kulso/781565) – Székesfehérvár · **78**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **85**/100
 
@@ -269,8 +270,8 @@ Haszno Score: **85**/100
 
 Haszno Score: **76**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **78**
-- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **73**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83**
+- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **69**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -313,9 +314,9 @@ Haszno Score: **78**/100
 
 ## Smart Grid Solutions Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **73**
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
 
 ## Spektrum (1)
 
@@ -361,6 +362,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **75**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **90**/100
+
+- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90** · 🆕
 
 ## Wk Hu Kft. (2)
 

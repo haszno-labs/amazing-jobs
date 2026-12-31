@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-103 open jobs · 58 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+103 open jobs · 58 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,12 +121,12 @@ Haszno Score: **77**/100
 
 ## Datacom (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/794287) – Golden Grove, South Australia, Australia · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **71**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **68**
 
 ## Deccan AI (2)
 

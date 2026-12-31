@@ -170,9 +170,9 @@ Haszno Score: **76**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **73**
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **78**
 
 ## Kfc (1)
 
@@ -295,9 +295,9 @@ Haszno Score: **78**/100
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **78**
+- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **73**
 
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
 

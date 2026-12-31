@@ -6,9 +6,9 @@
 
 ## Argento Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **69**
+- [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **64**
 
 ## Beck And Partners Kft. (1)
 

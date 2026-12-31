@@ -1,8 +1,13 @@
 # AI – MI · Hungary – Magyarország
 
-51 open jobs · 33 companies · Haszno Score 77/100
+53 open jobs · 35 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/813740) – Ujhaz – Budapest · **70** · 🆕
 
 ## Axelera AI (1)
 
@@ -195,6 +200,18 @@ Haszno Score: **79**/100
 Haszno Score: **64**/100
 
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **64**
+
+## Tudatos Diak Iskolaszövetkezet (1)
+
+Haszno Score: **77**/100
+
+- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77** · 🆕
+
+## Ujhaz (1)
+
+Haszno Score: **70**/100
+
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/813740) – Budapest · **70** · 🆕
 
 ## Veeva Systems (1)
 

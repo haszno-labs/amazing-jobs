@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-249 open jobs · 116 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+249 open jobs · 116 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
 - [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – START Center for Cancer Research – Spain · **75** · 🆕
@@ -24,7 +24,6 @@
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/798427) – Plain Concepts – Spain · **70** · 🆕
 - [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – SCI Serviclients – Spain · **75** · 🆕
 - [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Marmon Holdings – Spain · **75** · 🆕
-- [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Welo Global – Spain · remote · **81** · 🆕
 
 ## 011h (1)
 
@@ -822,7 +821,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Spain · remote · **81** · 🆕
+- [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Spain · remote · **81**
 - [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Spain · remote · **63**
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81**
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Spain · **73**

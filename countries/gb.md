@@ -2015,9 +2015,9 @@ Haszno Score: **79**/100
 
 ## CODA Technology Services (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **62**
+- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **57**
 
 ## Codan Limited (1)
 

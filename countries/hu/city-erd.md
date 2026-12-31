@@ -62,9 +62,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88**
+- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **83**
 
 ## Timar Vaskereskedelmi Kft. (1)
 

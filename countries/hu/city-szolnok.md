@@ -87,7 +87,7 @@ Haszno Score: **80**/100
 
 - [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **80**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **78**/100
 
@@ -115,9 +115,9 @@ Haszno Score: **78**/100
 
 ## Szollak Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **70**
+- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **75**
 
 ## Szolnoki Talajvedelmi Laboratorium Kft. (1)
 
@@ -133,9 +133,9 @@ Haszno Score: **73**/100
 
 ## World Express Freight Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – Szolnok · **78**
+- [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – Szolnok · **73**
 
 ## Zold Mix Trade Kft. (1)
 

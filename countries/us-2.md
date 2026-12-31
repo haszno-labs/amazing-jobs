@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,723 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 519 new in 24 h
+10,721 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 507 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
-
-## DeSantis Landscapes Inc\_Salem (1)
-
-Haszno Score: **63**/100
-
-- [Crew Member](https://haszno.com/hu/allasok/kulso/699138) – Salem, OR · **63**
 
 ## DeSantis Landscapes Inc\_Sherwood (1)
 
@@ -3481,8 +3475,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **74**/100
 
-- [Lead Technical Instructor](https://haszno.com/hu/allasok/kulso/799904) – United States · remote · **80** · 🆕
-- [Manager, Technical Enablement](https://haszno.com/hu/allasok/kulso/799899) – United States · remote · **78** · 🆕
+- [Lead Technical Instructor](https://haszno.com/hu/allasok/kulso/799904) – United States · remote · **80**
+- [Manager, Technical Enablement](https://haszno.com/hu/allasok/kulso/799899) – United States · remote · **78**
 - [Manager, Cloud Onboarding Architects](https://haszno.com/hu/allasok/kulso/652106) – United States · remote · **71**
 - [Manager, Sales Engineering Specialists](https://haszno.com/hu/allasok/kulso/652099) – United States · remote · **71**
 - [Developer Experience Program Manager](https://haszno.com/hu/allasok/kulso/647418) – United States · remote · **71**
@@ -9467,10 +9461,10 @@ Haszno Score: **70**/100
 
 ## Inspira Education (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Enrollment Manager](https://haszno.com/hu/allasok/kulso/776770) – United States · remote · **76**
-- [Senior Academic Advisor](https://haszno.com/hu/allasok/kulso/665901) – United States · remote · **71**
+- [Senior Academic Advisor](https://haszno.com/hu/allasok/kulso/665901) – United States · remote · **69**
 
 ## Inspiren (1)
 
@@ -12727,3 +12721,19 @@ Haszno Score: **65**/100
 Haszno Score: **74**/100
 
 - [Beekeeper](https://haszno.com/hu/allasok/kulso/701782) – Vidalia, LA · **74**
+
+## Kimbrell Agency (11)
+
+Haszno Score: **75**/100
+
+- [Work-From-Home Life Insurance Agent \| Glendale](https://haszno.com/hu/allasok/kulso/808287) – United States · **77** · 🆕
+- [Remote Life Insurance Agent \| Chattanooga](https://haszno.com/hu/allasok/kulso/782946) – United States · **77**
+- [Work From Home Life Insurance Agent - Fort Lauderdale](https://haszno.com/hu/allasok/kulso/767319) – United States · **77**
+- [Work-From-Home Life Insurance Agent \| Overland Park](https://haszno.com/hu/allasok/kulso/742925) – United States · **77**
+- [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77**
+- [Work-From-Home Life Insurance Agent \| Providence](https://haszno.com/hu/allasok/kulso/738431) – United States · **77**
+- [Life Insurance Agent - Remote \| Montgomery](https://haszno.com/hu/allasok/kulso/738430) – United States · **77**
+- [Remote Life Insurance Agent \| Mobile](https://haszno.com/hu/allasok/kulso/738322) – United States · **77**
+- [Remote Life Insurance Agent \| Little Rock](https://haszno.com/hu/allasok/kulso/675750) – United States · **72**
+- [Work-From-Home Life Insurance Agent \| Tallahassee](https://haszno.com/hu/allasok/kulso/666496) – United States · **72**
+- [Work-From-Home Life Insurance Agent \| Sioux Falls](https://haszno.com/hu/allasok/kulso/626855) – United States · **70**

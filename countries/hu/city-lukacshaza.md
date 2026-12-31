@@ -1,6 +1,6 @@
 # Lukacshaza · Hungary – Magyarország
 
-15 open jobs · 3 companies · Haszno Score 81/100
+15 open jobs · 3 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,16 +15,16 @@ Haszno Score: **79**/100
 
 ## Schott Hungary Kft. (10)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781716) – Lukacshaza · **85**
 - [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **85**
 - [Gépmester (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760992) – Lukacshaza · **85**
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760855) – Lukacshaza · **85**
-- [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Lukacshaza · **83**
-- [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Lukacshaza · **83**
-- [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Lukacshaza · **83**
-- [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **83**
+- [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Lukacshaza · **78**
+- [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Lukacshaza · **78**
+- [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Lukacshaza · **78**
+- [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **78**
 - [Metrológiai mérnök (m/f/d)\*](https://haszno.com/hu/allasok/kulso/546303) – Lukacshaza · **78**
 - [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **80**
 

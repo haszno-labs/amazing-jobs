@@ -1307,12 +1307,12 @@ Haszno Score: **70**/100
 
 ## VTEX (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **75**
-- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **77**
-- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **73**
-- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **77**
+- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **75**
+- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **71**
+- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **75**
 - [Analytics Engineer - Campaign Intelligence](https://haszno.com/hu/allasok/kulso/602370) – Brazil · remote · **73**
 
 ## Way2 Technology (2)

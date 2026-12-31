@@ -1,11 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+42 open jobs · 32 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
 
 ## AmRest Holdings SE (1)
@@ -52,15 +53,15 @@ Haszno Score: **76**/100
 
 ## Euronics Vorosko Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **83**
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **78**
 
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **73**
+- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -113,10 +114,10 @@ Haszno Score: **75**/100
 
 ## Magnum Icc Hungary Supply Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Veszprém · **81**
-- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **81**
+- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **76**
 
 ## Medicare Zrt. (1)
 
@@ -167,6 +168,12 @@ Haszno Score: **60**/100
 Haszno Score: **76**/100
 
 - [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **76**
+
+## Tudatos Diak Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85** · 🆕
 
 ## Valeo (6)
 

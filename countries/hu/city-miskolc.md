@@ -1,11 +1,15 @@
 # Miskolc · Hungary – Magyarország
 
-78 open jobs · 29 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+82 open jobs · 30 companies · Haszno Score 81/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
+- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
+- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
+- [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Optesz Opus Zrt. – Miskolc · **85** · 🆕
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 
 ## Avalon Park Kft. (1)
@@ -163,10 +167,13 @@ Haszno Score: **77**/100
 
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77**
 
-## Mind-Diák Iskolaszövetkezet (7)
+## Mind-Diák Iskolaszövetkezet (10)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85** · 🆕
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85** · 🆕
+- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85** · 🆕
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **75**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **79**
 - [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **72**
@@ -187,6 +194,12 @@ Haszno Score: **86**/100
 
 - [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
 
+## Optesz Opus Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85** · 🆕
+
 ## Pepco Hungary Kft. (1)
 
 Haszno Score: **80**/100
@@ -201,10 +214,10 @@ Haszno Score: **86**/100
 
 ## Sanofi (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **80**
-- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **80**
+- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **75**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **72**
 
 ## Ten Pao Electronics Hungary Kft. (1)
@@ -215,9 +228,9 @@ Haszno Score: **73**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **76**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **78**
 
 ## wherewework Jobs (7)
 

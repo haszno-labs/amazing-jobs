@@ -3325,11 +3325,10 @@ Haszno Score: **67**/100
 - [Predajný technik/technička záhradnej techniky novej predajne HECHT - Bratislava; priemerná mzda zamestnanca na tejto pozícií je 1800€ brutto](https://haszno.com/hu/allasok/kulso/594844) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **62**
 - [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **71**
 
-## Hedin Automotive Slovakia s. r. o. (6)
+## Hedin Automotive Slovakia s. r. o. (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **61**
 - [Predajca / predajkyňa vozidiel KIA](https://haszno.com/hu/allasok/kulso/575412) – Bratislava · **73**
 - [Údržbár/ka v umývacom centre Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575399) – Bratislava · **73**
 - [Produktový expert/ka Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575171) – Bratislava · **73**
@@ -5545,9 +5544,9 @@ Haszno Score: **75**/100
 - [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **75**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **75**
 
-## Kanadevia Inova Slovensko s.r.o. (30)
+## Kanadevia Inova Slovensko s.r.o. (29)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
@@ -5567,7 +5566,6 @@ Haszno Score: **79**/100
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **79**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588013) – Bratislava · **79**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **79**
-- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **73**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582186) – Bratislava · **83**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **83**
 - [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582037) – Bratislava · **79**

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,723 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 519 new in 24 h
+10,721 open jobs · 7,648 companies · Haszno Score 72/100 · 🆕 507 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (519)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (507)
 
 - [Senior Substation Engineer](https://haszno.com/hu/allasok/kulso/812909) – WSP Africa – United States · **73** · 🆕
 - [Senior Technical Account Manager](https://haszno.com/hu/allasok/kulso/812911) – Cortico-X LLC – United States · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Regional General Adj-Inside](https://haszno.com/hu/allasok/kulso/812969) – Crawford &amp; Company – United States · **70** · 🆕
 - [Sr. Manager, CRM Product Management](https://haszno.com/hu/allasok/kulso/812970) – AmerisourceBergen – United States · **77** · 🆕
 - [Audit Project Manager](https://haszno.com/hu/allasok/kulso/812972) – GeBBS – United States · **77** · 🆕
-- … 479 more, marked 🆕 in the company list (all parts)
+- … 467 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -523,8 +523,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Senior Inside Sales Advisor (Remote/Pacific Time)](https://haszno.com/hu/allasok/kulso/799905) – United States · remote · **82** · 🆕
-- [Senior Inside Sales Advisor (Remote/Mountain Time)](https://haszno.com/hu/allasok/kulso/799900) – United States · remote · **82** · 🆕
+- [Senior Inside Sales Advisor (Remote/Pacific Time)](https://haszno.com/hu/allasok/kulso/799905) – United States · remote · **82**
+- [Senior Inside Sales Advisor (Remote/Mountain Time)](https://haszno.com/hu/allasok/kulso/799900) – United States · remote · **82**
 - [Staff Software Engineer – Web](https://haszno.com/hu/allasok/kulso/770665) – United States · remote · **78**
 - [Staff Product Designer, Family Experience](https://haszno.com/hu/allasok/kulso/770661) – United States · remote · **80**
 - [Customer Acquisition Manager](https://haszno.com/hu/allasok/kulso/770657) – United States · remote · **82**
@@ -8798,7 +8798,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Production Support Engineering Lead (OpenText)](https://haszno.com/hu/allasok/kulso/794293) – Chicago, IL · remote · **73** · 🆕
+- [Production Support Engineering Lead (OpenText)](https://haszno.com/hu/allasok/kulso/794293) – Chicago, IL · remote · **73**
 
 ## Cider Hill Farm LLC (1)
 
@@ -11972,9 +11972,9 @@ Haszno Score: **71**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/805196) – Itta Bena, MS · **71**
 
-## Deloitte (10)
+## Deloitte (8)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740340) – San Francisco, CA · **73**
@@ -11984,8 +11984,6 @@ Haszno Score: **72**/100
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **73**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **73**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **66**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **66**
 
 ## Delta City Planting Co. (1)
 
@@ -12163,3 +12161,9 @@ Haszno Score: **79**/100
 Haszno Score: **81**/100
 
 - [Agricultural Equipment Operator and Farmworker and Laborer](https://haszno.com/hu/allasok/kulso/698920) – Marsing, ID · **81**
+
+## DeSantis Landscapes Inc\_Salem (1)
+
+Haszno Score: **63**/100
+
+- [Crew Member](https://haszno.com/hu/allasok/kulso/699138) – Salem, OR · **63**

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,427 open jobs · 2,624 companies · Haszno Score 76/100 · 🆕 229 new in 24 h
+11,427 open jobs · 2,624 companies · Haszno Score 76/100 · 🆕 168 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (229)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (168)
 
 - [Drift och jour av Linuxsystem (SRE/DevOps)](https://haszno.com/hu/allasok/kulso/812160) – Scalability AB – Stockholm · **78** · 🆕
 - [SRE/DevOps\: Drift av Linuxsystem (heltid, Stockholm)](https://haszno.com/hu/allasok/kulso/812159) – Scalability AB – Stockholm · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Sockervax söker skönhetsbehandlare på heltid i Vällingby](https://haszno.com/hu/allasok/kulso/809050) – Sockervax Sweden AB – Stockholm · **77** · 🆕
 - [Arbetsterapeut till Tryggheten i Solna](https://haszno.com/hu/allasok/kulso/809051) – Forenede Care AB – Solna · **84** · 🆕
 - [Förskollärare för 1-3 år](https://haszno.com/hu/allasok/kulso/809052) – Uppsala Montessori Aktiebolag – Uppsala · **70** · 🆕
-- … 189 more, marked 🆕 in the company list (all parts)
+- … 128 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -963,7 +963,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Möbelsnickare](https://haszno.com/hu/allasok/kulso/794632) – Järfälla · **75** · 🆕
+- [Möbelsnickare](https://haszno.com/hu/allasok/kulso/794632) – Järfälla · **75**
 
 ## Aktiebolag Lindex (1)
 
@@ -2222,7 +2222,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Junior Account Manager (English and Spanish speaking) to Linköping](https://haszno.com/hu/allasok/kulso/794647) – Linköping · **77** · 🆕
+- [Junior Account Manager (English and Spanish speaking) to Linköping](https://haszno.com/hu/allasok/kulso/794647) – Linköping · **77**
 
 ## Avesta kommun (3)
 
@@ -3681,7 +3681,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **82**/100
 
-- [CALZEDONIA söker butikssäljare till Mall of Scandinavia!](https://haszno.com/hu/allasok/kulso/794652) – Solna · **84** · 🆕
+- [CALZEDONIA söker butikssäljare till Mall of Scandinavia!](https://haszno.com/hu/allasok/kulso/794652) – Solna · **84**
 - [CALZEDONIA söker butikssäljare till Sturegallerian!](https://haszno.com/hu/allasok/kulso/775857) – Stockholm · **84**
 - [CALZEDONIA söker butikssäljare till Väla Centrum i Helsingborg!](https://haszno.com/hu/allasok/kulso/640479) – Helsingborg · **82**
 - [CALZEDONIA söker butikssäljare till Nordstan!](https://haszno.com/hu/allasok/kulso/640381) – Göteborg · **82**
@@ -4960,7 +4960,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Idrottslärare gymnasiet](https://haszno.com/hu/allasok/kulso/794616) – Skellefteå · **84** · 🆕
+- [Idrottslärare gymnasiet](https://haszno.com/hu/allasok/kulso/794616) – Skellefteå · **84**
 - [Gymnasielärare i svenska och retorik](https://haszno.com/hu/allasok/kulso/774451) – Gävle · **84**
 - [Studie och Yrkesvägledare 20-40%](https://haszno.com/hu/allasok/kulso/754085) – Malmö · **84**
 - [Specialpedagog](https://haszno.com/hu/allasok/kulso/754041) – Ljungby · **84**

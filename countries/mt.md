@@ -1,12 +1,8 @@
 # Malta – Málta
 
-16 open jobs · 5 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+16 open jobs · 5 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Head of MTF Compliance](https://haszno.com/hu/allasok/kulso/794289) – OKX – Sliema, Malta · **81** · 🆕
 
 ## APS Bank plc (3)
 
@@ -20,7 +16,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [Head of MTF Compliance](https://haszno.com/hu/allasok/kulso/794289) – Sliema, Malta · **81** · 🆕
+- [Head of MTF Compliance](https://haszno.com/hu/allasok/kulso/794289) – Sliema, Malta · **81**
 
 ## PlayersBest (10)
 

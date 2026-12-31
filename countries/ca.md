@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-391 open jobs · 237 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+390 open jobs · 236 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,12 +90,6 @@ Haszno Score: **76**/100
 
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/630776) – Canada · remote · **76**
 - [Senior Project Manager, IT](https://haszno.com/hu/allasok/kulso/630773) – Canada · remote · **76**
-
-## AltaGas Ltd. (1)
-
-Haszno Score: **69**/100
-
-- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **69**
 
 ## Alteryx (1)
 
@@ -336,10 +330,10 @@ Haszno Score: **65**/100
 
 ## Cogeco Connexion (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **78**
-- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **72**
+- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **67**
 
 ## Commvault (1)
 

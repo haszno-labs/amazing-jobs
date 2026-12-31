@@ -1,8 +1,12 @@
 # Eger · Hungary – Magyarország
 
-16 open jobs · 11 companies · Haszno Score 78/100
+17 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – K H Bank Zrt. – Eger · **85** · 🆕
 
 ## Decathlon (2)
 
@@ -31,6 +35,12 @@ Haszno Score: **83**/100
 - [HR Gyakornok](https://haszno.com/hu/allasok/kulso/559973) – Eger · **79**
 - [HR Gyakornok (Eger)](https://haszno.com/hu/allasok/kulso/405078) – Eger · **87**
 
+## K H Bank Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – Eger · **85** · 🆕
+
 ## Lidl (1)
 
 Haszno Score: **84**/100
@@ -58,9 +68,9 @@ Haszno Score: **78**/100
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **81**
+- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **76**
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **69**
 
 ## Rossmann HU (1)

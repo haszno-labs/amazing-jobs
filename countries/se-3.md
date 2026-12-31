@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,427 open jobs · 2,624 companies · Haszno Score 76/100 · 🆕 229 new in 24 h
+11,427 open jobs · 2,624 companies · Haszno Score 76/100 · 🆕 168 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -721,7 +721,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Tandhygienist sökes till kombinerad roll i centrala Göteborg](https://haszno.com/hu/allasok/kulso/794641) – Göteborg · **84** · 🆕
+- [Tandhygienist sökes till kombinerad roll i centrala Göteborg](https://haszno.com/hu/allasok/kulso/794641) – Göteborg · **84**
 - [Tandsköterska med kirurgisk erfarenhet till Södertandläkarna](https://haszno.com/hu/allasok/kulso/638778) – Stockholm · **82**
 - [Tandsköterska till Tandläkarna Novalund - Skåne, Lund](https://haszno.com/hu/allasok/kulso/615453) – Lund · **77**
 - [Tandhygienist till söder om Stockholm - Västerhaninge Tandvården](https://haszno.com/hu/allasok/kulso/615421) – Haninge · **77**
@@ -1764,52 +1764,52 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [Danslärare på Dansstjärnan i Haninge centrum](https://haszno.com/hu/allasok/kulso/794684) – Haninge · **80** · 🆕
-- [Danslärare på Dansstjärnan i Huddinge](https://haszno.com/hu/allasok/kulso/794683) – Huddinge · **80** · 🆕
-- [Danslärare på Dansstjärnan i Järfälla](https://haszno.com/hu/allasok/kulso/794681) – Järfälla · **80** · 🆕
-- [Danslärare på Dansstjärnan i Kungsholmen](https://haszno.com/hu/allasok/kulso/794680) – Stockholm · **80** · 🆕
-- [Danslärare på Dansstjärnan i Nacka](https://haszno.com/hu/allasok/kulso/794679) – Nacka · **80** · 🆕
-- [Danslärare på Dansstjärnan i Sundbyberg](https://haszno.com/hu/allasok/kulso/794678) – Sundbyberg · **80** · 🆕
-- [Danslärare på Dansstjärnan i Södermalm](https://haszno.com/hu/allasok/kulso/794677) – Stockholm · **80** · 🆕
-- [Danslärare på Dansstjärnan i Täby](https://haszno.com/hu/allasok/kulso/794676) – Täby · **80** · 🆕
-- [Danslärare på Dansstjärnan i Upplands Väsby](https://haszno.com/hu/allasok/kulso/794675) – Upplands Väsby · **80** · 🆕
-- [Danslärare på Dansstjärnan i Vasastan](https://haszno.com/hu/allasok/kulso/794674) – Stockholm · **80** · 🆕
-- [Danslärare på Dansstjärnan i Årsta](https://haszno.com/hu/allasok/kulso/794673) – Stockholm · **80** · 🆕
-- [Danslärare på Dansstjärnan i Östermalm](https://haszno.com/hu/allasok/kulso/794672) – Stockholm · **80** · 🆕
-- [Danslärare på Dansstjärnan i Lund](https://haszno.com/hu/allasok/kulso/794671) – Lund · **80** · 🆕
-- [Danslärare på Dansstjärnan i Malmö Limhamn](https://haszno.com/hu/allasok/kulso/794670) – Malmö · **80** · 🆕
-- [Danslärare på Dansstjärnan i Malmö Hyllie](https://haszno.com/hu/allasok/kulso/794669) – Malmö · **80** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Göteborg](https://haszno.com/hu/allasok/kulso/794668) – Göteborg · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Härlanda](https://haszno.com/hu/allasok/kulso/794667) – Göteborg · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Kungsbacka](https://haszno.com/hu/allasok/kulso/794666) – Kungsbacka · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Mölndal](https://haszno.com/hu/allasok/kulso/794665) – Mölndal · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Västra Frölunda](https://haszno.com/hu/allasok/kulso/794664) – Göteborg · **82** · 🆕
-- [Tränare för Lilla Gympastjärnan 2-6 år på Kungsholmen](https://haszno.com/hu/allasok/kulso/794663) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Bromma](https://haszno.com/hu/allasok/kulso/794661) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Åkersberga](https://haszno.com/hu/allasok/kulso/794659) – Österåker · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Danderyd](https://haszno.com/hu/allasok/kulso/794658) – Danderyd · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Huddinge](https://haszno.com/hu/allasok/kulso/794657) – Huddinge · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/794656) – Nacka · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Hägersten](https://haszno.com/hu/allasok/kulso/794655) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Johanneshov](https://haszno.com/hu/allasok/kulso/794654) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Solna](https://haszno.com/hu/allasok/kulso/794653) – Solna · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Sollentuna](https://haszno.com/hu/allasok/kulso/794651) – Sollentuna · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Täby](https://haszno.com/hu/allasok/kulso/794650) – Täby · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år på Östermalm](https://haszno.com/hu/allasok/kulso/794649) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Hyllie](https://haszno.com/hu/allasok/kulso/794648) – Malmö · **82** · 🆕
-- [Tränare på Lilla Gympastjärnan 2-6 år i Lund](https://haszno.com/hu/allasok/kulso/794646) – Lund · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Kungsbacka](https://haszno.com/hu/allasok/kulso/794645) – Kungsbacka · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Majorna](https://haszno.com/hu/allasok/kulso/794644) – Göteborg · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Mölndal](https://haszno.com/hu/allasok/kulso/794643) – Mölndal · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Örgryte](https://haszno.com/hu/allasok/kulso/794642) – Göteborg · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Nacka](https://haszno.com/hu/allasok/kulso/794640) – Nacka · **82** · 🆕
-- [Tränare för Lilla Fotbollsklubben 2-6 år på Kungsholmen](https://haszno.com/hu/allasok/kulso/794639) – Stockholm · **82** · 🆕
-- [Tränare för Lilla Fotbollsklubben 2-6 år på Östermalm](https://haszno.com/hu/allasok/kulso/794638) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Solna](https://haszno.com/hu/allasok/kulso/794637) – Solna · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Sundbyberg](https://haszno.com/hu/allasok/kulso/794636) – Stockholm · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Täby](https://haszno.com/hu/allasok/kulso/794635) – Täby · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Huddinge](https://haszno.com/hu/allasok/kulso/794634) – Huddinge · **82** · 🆕
-- [Tränare på Lilla Fotbollsklubben 2-6 år i Malmö](https://haszno.com/hu/allasok/kulso/794633) – Malmö · **82** · 🆕
+- [Danslärare på Dansstjärnan i Haninge centrum](https://haszno.com/hu/allasok/kulso/794684) – Haninge · **80**
+- [Danslärare på Dansstjärnan i Huddinge](https://haszno.com/hu/allasok/kulso/794683) – Huddinge · **80**
+- [Danslärare på Dansstjärnan i Järfälla](https://haszno.com/hu/allasok/kulso/794681) – Järfälla · **80**
+- [Danslärare på Dansstjärnan i Kungsholmen](https://haszno.com/hu/allasok/kulso/794680) – Stockholm · **80**
+- [Danslärare på Dansstjärnan i Nacka](https://haszno.com/hu/allasok/kulso/794679) – Nacka · **80**
+- [Danslärare på Dansstjärnan i Sundbyberg](https://haszno.com/hu/allasok/kulso/794678) – Sundbyberg · **80**
+- [Danslärare på Dansstjärnan i Södermalm](https://haszno.com/hu/allasok/kulso/794677) – Stockholm · **80**
+- [Danslärare på Dansstjärnan i Täby](https://haszno.com/hu/allasok/kulso/794676) – Täby · **80**
+- [Danslärare på Dansstjärnan i Upplands Väsby](https://haszno.com/hu/allasok/kulso/794675) – Upplands Väsby · **80**
+- [Danslärare på Dansstjärnan i Vasastan](https://haszno.com/hu/allasok/kulso/794674) – Stockholm · **80**
+- [Danslärare på Dansstjärnan i Årsta](https://haszno.com/hu/allasok/kulso/794673) – Stockholm · **80**
+- [Danslärare på Dansstjärnan i Östermalm](https://haszno.com/hu/allasok/kulso/794672) – Stockholm · **80**
+- [Danslärare på Dansstjärnan i Lund](https://haszno.com/hu/allasok/kulso/794671) – Lund · **80**
+- [Danslärare på Dansstjärnan i Malmö Limhamn](https://haszno.com/hu/allasok/kulso/794670) – Malmö · **80**
+- [Danslärare på Dansstjärnan i Malmö Hyllie](https://haszno.com/hu/allasok/kulso/794669) – Malmö · **80**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Göteborg](https://haszno.com/hu/allasok/kulso/794668) – Göteborg · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Härlanda](https://haszno.com/hu/allasok/kulso/794667) – Göteborg · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Kungsbacka](https://haszno.com/hu/allasok/kulso/794666) – Kungsbacka · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Mölndal](https://haszno.com/hu/allasok/kulso/794665) – Mölndal · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Västra Frölunda](https://haszno.com/hu/allasok/kulso/794664) – Göteborg · **82**
+- [Tränare för Lilla Gympastjärnan 2-6 år på Kungsholmen](https://haszno.com/hu/allasok/kulso/794663) – Stockholm · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Bromma](https://haszno.com/hu/allasok/kulso/794661) – Stockholm · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Åkersberga](https://haszno.com/hu/allasok/kulso/794659) – Österåker · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Danderyd](https://haszno.com/hu/allasok/kulso/794658) – Danderyd · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Huddinge](https://haszno.com/hu/allasok/kulso/794657) – Huddinge · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/794656) – Nacka · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Hägersten](https://haszno.com/hu/allasok/kulso/794655) – Stockholm · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Johanneshov](https://haszno.com/hu/allasok/kulso/794654) – Stockholm · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Solna](https://haszno.com/hu/allasok/kulso/794653) – Solna · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Sollentuna](https://haszno.com/hu/allasok/kulso/794651) – Sollentuna · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Täby](https://haszno.com/hu/allasok/kulso/794650) – Täby · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år på Östermalm](https://haszno.com/hu/allasok/kulso/794649) – Stockholm · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Hyllie](https://haszno.com/hu/allasok/kulso/794648) – Malmö · **82**
+- [Tränare på Lilla Gympastjärnan 2-6 år i Lund](https://haszno.com/hu/allasok/kulso/794646) – Lund · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Kungsbacka](https://haszno.com/hu/allasok/kulso/794645) – Kungsbacka · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Majorna](https://haszno.com/hu/allasok/kulso/794644) – Göteborg · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Mölndal](https://haszno.com/hu/allasok/kulso/794643) – Mölndal · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Örgryte](https://haszno.com/hu/allasok/kulso/794642) – Göteborg · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Nacka](https://haszno.com/hu/allasok/kulso/794640) – Nacka · **82**
+- [Tränare för Lilla Fotbollsklubben 2-6 år på Kungsholmen](https://haszno.com/hu/allasok/kulso/794639) – Stockholm · **82**
+- [Tränare för Lilla Fotbollsklubben 2-6 år på Östermalm](https://haszno.com/hu/allasok/kulso/794638) – Stockholm · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Solna](https://haszno.com/hu/allasok/kulso/794637) – Solna · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Sundbyberg](https://haszno.com/hu/allasok/kulso/794636) – Stockholm · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Täby](https://haszno.com/hu/allasok/kulso/794635) – Täby · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Huddinge](https://haszno.com/hu/allasok/kulso/794634) – Huddinge · **82**
+- [Tränare på Lilla Fotbollsklubben 2-6 år i Malmö](https://haszno.com/hu/allasok/kulso/794633) – Malmö · **82**
 - [Danslärare på Dansstjärnan i Göteborg](https://haszno.com/hu/allasok/kulso/792695) – Göteborg · **80**
 - [Danslärare på Dansstjärnan i Hovås](https://haszno.com/hu/allasok/kulso/792693) – Göteborg · **80**
 - [Danslärare på Dansstjärnan i Härlanda](https://haszno.com/hu/allasok/kulso/792692) – Göteborg · **80**
@@ -2729,7 +2729,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [C/CE-chaufför](https://haszno.com/hu/allasok/kulso/794660) – Sandviken · **84** · 🆕
+- [C/CE-chaufför](https://haszno.com/hu/allasok/kulso/794660) – Sandviken · **84**
 - [Processoperatör](https://haszno.com/hu/allasok/kulso/791394) – Uppsala · **84**
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/781812) – Jönköping · **84**
 - [QC Laboratorieingenjör](https://haszno.com/hu/allasok/kulso/775849) – Uppsala · **84**
@@ -2813,7 +2813,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Helpdesk](https://haszno.com/hu/allasok/kulso/794630) – Sundsvall · **84** · 🆕
+- [Helpdesk](https://haszno.com/hu/allasok/kulso/794630) – Sundsvall · **84**
 - [Kundtjänst till Transvoice!](https://haszno.com/hu/allasok/kulso/792717) – Stockholm · **84**
 - [Teamledare](https://haszno.com/hu/allasok/kulso/792711) – Stockholm · **84**
 - [Säljare inom VVS](https://haszno.com/hu/allasok/kulso/778394) – Stockholm · **84**
@@ -4576,7 +4576,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Bli min fantastiska assistent!](https://haszno.com/hu/allasok/kulso/794631) – Kungsbacka · **78** · 🆕
+- [Bli min fantastiska assistent!](https://haszno.com/hu/allasok/kulso/794631) – Kungsbacka · **78**
 - [Kvinnlig personlig assistent till kund i Rinkeby - timvikarie](https://haszno.com/hu/allasok/kulso/785871) – Sundbyberg · **76**
 - [Trädgårdsintresserad assistent med körkort sökes till man utanför uppsala.](https://haszno.com/hu/allasok/kulso/774372) – Uppsala · **76**
 - [Man i Osby söker fler assistenter](https://haszno.com/hu/allasok/kulso/758156) – Osby · **76**
@@ -5120,9 +5120,9 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Läkare](https://haszno.com/hu/allasok/kulso/794619) – Dals-Ed · **84** · 🆕
-- [Läkare](https://haszno.com/hu/allasok/kulso/794618) – Herrljunga · **84** · 🆕
-- [Specialistläkare i obstetrik och gynekologi](https://haszno.com/hu/allasok/kulso/794617) – Borås · **84** · 🆕
+- [Läkare](https://haszno.com/hu/allasok/kulso/794619) – Dals-Ed · **84**
+- [Läkare](https://haszno.com/hu/allasok/kulso/794618) – Herrljunga · **84**
+- [Specialistläkare i obstetrik och gynekologi](https://haszno.com/hu/allasok/kulso/794617) – Borås · **84**
 - [Läkare](https://haszno.com/hu/allasok/kulso/792682) – Munkedal · **84**
 - [Läkare](https://haszno.com/hu/allasok/kulso/792657) – Uddevalla · **84**
 - [Läkare](https://haszno.com/hu/allasok/kulso/792652) – Mark · **84**
@@ -5652,8 +5652,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Digitaliseringsledare för inköp AI och Microsoft 365 (Karlskoga)](https://haszno.com/hu/allasok/kulso/794629) – Stockholm · **84** · 🆕
-- [Projektcontroller för större kontrakt inom flygtjänster (Linköping)](https://haszno.com/hu/allasok/kulso/794628) – Linköping · **84** · 🆕
+- [Digitaliseringsledare för inköp AI och Microsoft 365 (Karlskoga)](https://haszno.com/hu/allasok/kulso/794629) – Stockholm · **84**
+- [Projektcontroller för större kontrakt inom flygtjänster (Linköping)](https://haszno.com/hu/allasok/kulso/794628) – Linköping · **84**
 - [Prognos- och efterfrågeplanerare inom industri (Jonsered)](https://haszno.com/hu/allasok/kulso/794626) – Partille · **84** · 🆕
 - [Agil teamledare för utveckling av intranät (Stockholm)](https://haszno.com/hu/allasok/kulso/792793) – Stockholm · **84**
 - [Senior plattformsingenjör Azure och Kubernetes (Stockholm)](https://haszno.com/hu/allasok/kulso/792730) – Stockholm · **84**

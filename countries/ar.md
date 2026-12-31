@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-72 open jobs · 50 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+71 open jobs · 49 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -321,12 +321,6 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
-
-## Welocalize (1)
-
-Haszno Score: **56**/100
-
-- [Ads Quality Rater - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/79671) – Argentina · remote · **56**
 
 ## WRS Health (1)
 

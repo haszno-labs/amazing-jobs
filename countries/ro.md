@@ -4028,7 +4028,7 @@ Haszno Score: **69**/100
 
 ## Skillbourg (20)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Python Developer](https://haszno.com/hu/allasok/kulso/621473) – Cluj-Napoca · remote · **75**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/621466) – București · remote · **75**
@@ -4038,18 +4038,18 @@ Haszno Score: **80**/100
 - [Growth Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547466) – București · **79**
 - [Senior Enterprise Sales Manager – Romania](https://haszno.com/hu/allasok/kulso/547465) – București · **79**
 - [Senior Product Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547464) – București · **79**
-- [Junior Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547463) – București · **82**
-- [Customer Onboarding Specialist – Romania](https://haszno.com/hu/allasok/kulso/547462) – București · **82**
-- [Senior Technical Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547461) – București · **82**
-- [Talent Acquisition Specialist – Romania](https://haszno.com/hu/allasok/kulso/547460) – București · **82**
-- [Senior Onboarding &amp; Implementation Manager – Romania](https://haszno.com/hu/allasok/kulso/547459) – București · **82**
-- [Junior Financial Analyst – Romania](https://haszno.com/hu/allasok/kulso/547458) – București · **82**
-- [Finance Manager – Romania](https://haszno.com/hu/allasok/kulso/547283) – București · **80**
-- [Business Analyst – Romania](https://haszno.com/hu/allasok/kulso/547282) – București · **82**
-- [Junior Data Analyst – Romania](https://haszno.com/hu/allasok/kulso/547281) – București · **82**
-- [Senior AI Data Analyst – Romania](https://haszno.com/hu/allasok/kulso/547280) – București · **82**
-- [Business Development Manager – Romania](https://haszno.com/hu/allasok/kulso/547279) – București · **82**
-- [Customer Success Manager – Romania](https://haszno.com/hu/allasok/kulso/547278) – București · **82**
+- [Junior Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547463) – București · **79**
+- [Customer Onboarding Specialist – Romania](https://haszno.com/hu/allasok/kulso/547462) – București · **79**
+- [Senior Technical Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547461) – București · **79**
+- [Talent Acquisition Specialist – Romania](https://haszno.com/hu/allasok/kulso/547460) – București · **79**
+- [Senior Onboarding &amp; Implementation Manager – Romania](https://haszno.com/hu/allasok/kulso/547459) – București · **79**
+- [Junior Financial Analyst – Romania](https://haszno.com/hu/allasok/kulso/547458) – București · **79**
+- [Finance Manager – Romania](https://haszno.com/hu/allasok/kulso/547283) – București · **77**
+- [Business Analyst – Romania](https://haszno.com/hu/allasok/kulso/547282) – București · **79**
+- [Junior Data Analyst – Romania](https://haszno.com/hu/allasok/kulso/547281) – București · **79**
+- [Senior AI Data Analyst – Romania](https://haszno.com/hu/allasok/kulso/547280) – București · **79**
+- [Business Development Manager – Romania](https://haszno.com/hu/allasok/kulso/547279) – București · **79**
+- [Customer Success Manager – Romania](https://haszno.com/hu/allasok/kulso/547278) – București · **79**
 
 ## Skilld by eJobs (6)
 

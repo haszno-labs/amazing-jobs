@@ -81,7 +81,7 @@ Haszno Score: **76**/100
 - [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/787289) – Bath · **73**
 - [Casual Driver (Passenger Fleet)](https://haszno.com/hu/allasok/kulso/787284) – Leicester · **77**
 - [HR Administrator - Temporary](https://haszno.com/hu/allasok/kulso/787279) – Croydon · **73**
-- [Immediately Available Accounts Payable Assistant \| Temporary](https://haszno.com/hu/allasok/kulso/787276) – Oxford · **74**
+- [Immediately Available Accounts Payable Assistant \| Temporary](https://haszno.com/hu/allasok/kulso/787276) – Oxford · **71**
 - [Retail Media Manager (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785825) – Plymouth · **80**
 - [New Business Lead (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785824) – Plymouth · **78**
 - [Compliance Executive (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785823) – Plymouth · **78**
@@ -1319,9 +1319,9 @@ Haszno Score: **70**/100
 
 ## Swoogo (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **78**
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
 
 ## Syneos Health India Private Limited (1)

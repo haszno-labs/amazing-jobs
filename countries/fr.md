@@ -1,6 +1,6 @@
 # France – Franciaország
 
-749 open jobs · 85 companies · Haszno Score 75/100 · 🆕 47 new in 24 h
+746 open jobs · 83 companies · Haszno Score 75/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,13 +117,6 @@ Haszno Score: **81**/100
 - [KA and Business Development Leader](https://haszno.com/hu/allasok/kulso/776547) – France · remote · **80**
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82**
 
-## Alan (2)
-
-Haszno Score: **66**/100
-
-- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **66**
-- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **66**
-
 ## Algolia (3)
 
 Haszno Score: **77**/100
@@ -164,10 +157,10 @@ Haszno Score: **65**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **76**
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **69**
+- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **71**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **64**
 
 ## BJAK (1)
 
@@ -189,9 +182,9 @@ Haszno Score: **67**/100
 
 ## CODiLOG (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **59**
 
 ## Coexya (1)
 
@@ -1203,12 +1196,6 @@ Haszno Score: **70**/100
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **74**
-
-## Welocalize (1)
-
-Haszno Score: **54**/100
-
-- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/79762) – France · remote · **54**
 
 ## Y Strategie (1)
 

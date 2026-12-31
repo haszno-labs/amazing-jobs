@@ -22,9 +22,9 @@ Haszno Score: **73**/100
 
 ## Elastic Packaging Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Zalaegerszeg · **73**
+- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Zalaegerszeg · **78**
 
 ## Euroleasing Zrt. (1)
 
@@ -85,7 +85,7 @@ Haszno Score: **81**/100
 
 - [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Zalaegerszeg · **81**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **83**/100
 

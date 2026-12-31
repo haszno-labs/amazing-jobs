@@ -25,9 +25,9 @@ Haszno Score: **68**/100
 
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **70**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **75**
 
 ## Lidl (1)
 

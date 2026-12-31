@@ -105,9 +105,9 @@ Haszno Score: **88**/100
 
 ## Debreceni Nemzetkozi Iskola (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **70**
+- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **75**
 
 ## Dél-Budai Tankerületi Központ (2)
 

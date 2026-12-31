@@ -1,10 +1,10 @@
 # India
 
-349 open jobs · 237 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
+349 open jobs · 237 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – BrowserStack – India · **73** · 🆕
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
@@ -35,7 +35,6 @@
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/798486) – Valocity – India · **70** · 🆕
 - [Senior SDET (Manual + Playwright Automation)](https://haszno.com/hu/allasok/kulso/798485) – Deque Systems – India · **70** · 🆕
 - [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – Fortive – India · **77** · 🆕
-- [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Codknox – Mohali district, India · **71** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -295,7 +294,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **71**/100
 
-- [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Mohali district, India · **71** · 🆕
+- [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Mohali district, India · **71**
 
 ## Cognisol (1)
 

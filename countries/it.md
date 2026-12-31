@@ -1940,9 +1940,9 @@ Haszno Score: **70**/100
 
 ## Codice 1% (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **64**
+- [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **59**
 
 ## CPL &amp; Taylor by Synergos Srl (2)
 

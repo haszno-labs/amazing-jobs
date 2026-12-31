@@ -1,6 +1,6 @@
 # China – Kína
 
-100 open jobs · 56 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+99 open jobs · 56 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,11 @@
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 
-## ABB (2)
+## ABB (1)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77**
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **68**
 
 ## Abbott (3)
 
@@ -129,12 +128,12 @@ Haszno Score: **83**/100
 
 ## CAXA (4)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **72**
-- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70**
-- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70**
-- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70**
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **65**
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **65**
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **65**
 
 ## CENTRIC SOFTWARE INC (1)
 
@@ -158,9 +157,9 @@ Haszno Score: **58**/100
 
 ## Coherent Corp. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Program Manager Shanghai Office](https://haszno.com/hu/allasok/kulso/740943) – Shanghai, China · **81**
+- [Program Manager Shanghai Office](https://haszno.com/hu/allasok/kulso/740943) – Shanghai, China · **76**
 
 ## ContactLink Solutions (1)
 

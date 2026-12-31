@@ -86,9 +86,9 @@ Haszno Score: **72**/100
 
 ## Helo Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **78**
+- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **73**
 
 ## Home And People Kft. (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **73**/100
 
 ## Ingyen Energia Haz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **78**
+- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **73**
 
 ## Kovacs Autoalkatresz Kft. (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **83**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **75**
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
 
 ## Metrans Szeged Kft. (1)
 

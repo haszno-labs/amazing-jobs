@@ -1,15 +1,14 @@
 # Finland – Finnország
 
-5 open jobs · 4 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+5 open jobs · 4 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/810182) – Norrin – Espoo, Uusimaa, Finland · remote · **69** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/809733) – Mozilla – Finland · remote · **84** · 🆕
 - [Finnish Translation Quality Rater](https://haszno.com/hu/allasok/kulso/802620) – Welocalize – Finland · **80** · 🆕
-- [Alpheratz - Finnish (Finland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/799683) – Welo Global – Finland · remote · **79** · 🆕
 
 ## Mozilla (2)
 
@@ -28,7 +27,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Alpheratz - Finnish (Finland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/799683) – Finland · remote · **79** · 🆕
+- [Alpheratz - Finnish (Finland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/799683) – Finland · remote · **79**
 
 ## Welocalize (1)
 

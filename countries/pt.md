@@ -1,16 +1,15 @@
 # Portugal – Portugália
 
-75 open jobs · 47 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+75 open jobs · 47 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – SIXT – Portugal · **70** · 🆕
 - [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – NOS – Portugalia · **74** · 🆕
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Crossjoin Solutions – Almada, Setúbal, Portugal · **74** · 🆕
 
 ## act digital (1)
 
@@ -78,9 +77,9 @@ Haszno Score: **72**/100
 
 ## Connexall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **70**
+- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **65**
 
 ## Critical Software (2)
 
@@ -93,7 +92,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Almada, Setúbal, Portugal · **74** · 🆕
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Almada, Setúbal, Portugal · **74**
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/760806) – Aveiro, Portugal · **74**
 
 ## Decskill (1)

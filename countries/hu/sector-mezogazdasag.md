@@ -1,24 +1,20 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Agrargep – Szovetseg · **70** · 🆕
 
 ## Agrargep (1)
 
 Haszno Score: **70**/100
 
-- [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Szovetseg · **70** · 🆕
+- [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Szovetseg · **70**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **68**
+- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **63**
 
 ## Axial Kft. (1)
 
@@ -88,9 +84,9 @@ Haszno Score: **70**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **80**
+- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **75**
 - [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
 - [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **80**
 
@@ -128,9 +124,9 @@ Haszno Score: **85**/100
 
 ## Szoza Plusz Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **67**
+- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **62**
 
 ## Tettye Forrásház Zrt. (1)
 

@@ -1,15 +1,14 @@
 # Japan – Japán
 
-46 open jobs · 32 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+46 open jobs · 32 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
-- [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -65,7 +64,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Tokyo, Japan · **80** · 🆕
+- [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Tokyo, Japan · **80**
 - [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76**
 - [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **80**
 

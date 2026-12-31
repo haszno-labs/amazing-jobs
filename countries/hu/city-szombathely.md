@@ -107,10 +107,10 @@ Haszno Score: **78**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **76**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **78**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **73**
 
 ## Trenkwalder (1)
 

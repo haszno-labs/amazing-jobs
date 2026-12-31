@@ -1,11 +1,15 @@
 # Kecskemét · Hungary – Magyarország
 
-56 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+60 open jobs · 38 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Élhajlító](https://haszno.com/hu/allasok/kulso/813793) – Autoflex Knott Kft. – Kecskemét · **78** · 🆕
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
+- [Áruforgalmi műszakvezető](https://haszno.com/hu/allasok/kulso/813677) – Greenfarm Kft. – Kecskemét · **78** · 🆕
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Terminál Log KFT – Kecskemét · **83** · 🆕
 
@@ -20,6 +24,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **75**
+
+## Autoflex Knott Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Élhajlító](https://haszno.com/hu/allasok/kulso/813793) – Kecskemét · **78** · 🆕
 
 ## Bács-Kiskun Megyei Kormányhivatal (2)
 
@@ -68,10 +78,10 @@ Haszno Score: **78**/100
 
 ## Euronics Vorosko Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **81**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **81**
 
 ## FORNETTI GROUP (1)
 
@@ -105,6 +115,12 @@ Haszno Score: **78**/100
 
 - [Szerszámkarbantartó (szerszámélező)](https://haszno.com/hu/allasok/kulso/769761) – Kecskemét · **78**
 
+## Greenfarm Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Áruforgalmi műszakvezető](https://haszno.com/hu/allasok/kulso/813677) – Kecskemét · **78** · 🆕
+
 ## Hovany Csoport (2)
 
 Haszno Score: **72**/100
@@ -117,6 +133,13 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **75**
+
+## Leadec Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81** · 🆕
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81** · 🆕
 
 ## Lipoti Pekseg Kft. (1)
 

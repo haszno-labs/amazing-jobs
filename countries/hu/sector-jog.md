@@ -1,11 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 50 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+65 open jobs · 51 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (2)
@@ -45,6 +46,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
+
+## Beck And Partners Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Debrecen · **85** · 🆕
 
 ## Bkk Zrt. (2)
 
@@ -232,9 +239,9 @@ Haszno Score: **80**/100
 
 ## Predl Ugyvedi Iroda (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **70**
+- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **75**
 
 ## Rheinmetall (1)
 
@@ -299,10 +306,10 @@ Haszno Score: **81**/100
 
 ## VOIS (2)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **67**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
 
 ## WHC Ltd (1)
 
