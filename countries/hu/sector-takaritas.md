@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-57 open jobs · 39 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+56 open jobs · 38 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,12 +97,6 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
-
-## Dél-Pesti Tankerületi Központ (1)
-
-Haszno Score: **67**/100
-
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **67**
 
 ## Dome Facility Services Kft. (1)
 

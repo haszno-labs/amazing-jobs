@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 203 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+292 open jobs · 203 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
@@ -14,7 +14,6 @@
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/803305) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Építőipari szakmunkás és segédmunkás](https://haszno.com/hu/allasok/kulso/803257) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – WHC PERSONAL KFT. – Komárom · **88** · 🆕
-- [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 
 ## AFRY (1)
 
@@ -110,9 +109,9 @@ Haszno Score: **74**/100
 
 ## Belotti General Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **75**
+- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73**
 
 ## Bkk Zrt. (3)
 
@@ -765,7 +764,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Székesfehérvár · **83** · 🆕
+- [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Székesfehérvár · **83**
 
 ## Menton Jobs Kft. (1)
 

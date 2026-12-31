@@ -1,11 +1,13 @@
 # Thailand – Thaiföld
 
-20 open jobs · 14 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Welo Global – Thailand · **80** · 🆕
+- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **73** · 🆕
 - [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Welo Global – Thailand · remote · **63** · 🆕
 
 ## AIA Thailand (1)
@@ -80,6 +82,12 @@ Haszno Score: **78**/100
 
 - [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Thailand · **78**
 
+## SiTime (1)
+
+Haszno Score: **73**/100
+
+- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – Thailand · **73** · 🆕
+
 ## Strada Inc. (1)
 
 Haszno Score: **73**/100
@@ -88,12 +96,13 @@ Haszno Score: **73**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **68**
+- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **66**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
+- [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Thailand · **80** · 🆕
 - [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Thailand · remote · **63** · 🆕

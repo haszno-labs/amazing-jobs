@@ -1,12 +1,16 @@
 # Poland – Lengyelország
 
-692 open jobs · 105 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+696 open jobs · 105 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Reserved /…](https://haszno.com/hu/allasok/kulso/816841) – LPP – Polonia · **76** · 🆕
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Mohito / Promenada /…](https://haszno.com/hu/allasok/kulso/816842) – LPP – Polonia · **76** · 🆕
+- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/816843) – LPP – Polonia · **76** · 🆕
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/815595) – Lux Med – Polonia · **78** · 🆕
+- [Product Manager (Smart Invest)](https://haszno.com/hu/allasok/kulso/817718) – XTB – Poland · **73** · 🆕
 - [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **75** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Trimble – Poland · **77** · 🆕
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
@@ -470,10 +474,13 @@ Haszno Score: **66**/100
 - [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **66**
 - [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **66**
 
-## LPP (110)
+## LPP (113)
 
 Haszno Score: **71**/100
 
+- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/816843) – Polonia · **76** · 🆕
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Mohito / Promenada /…](https://haszno.com/hu/allasok/kulso/816842) – Polonia · **76** · 🆕
+- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Reserved /…](https://haszno.com/hu/allasok/kulso/816841) – Polonia · **76** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **74**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74**
 - [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **74**
@@ -739,9 +746,9 @@ Haszno Score: **77**/100
 
 ## myPOS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – Poland · **65**
+- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – Poland · **63**
 
 ## n8n (1)
 
@@ -1232,8 +1239,9 @@ Haszno Score: **68**/100
 
 - [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **68**
 
-## XTB (1)
+## XTB (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – Poland · **70**
+- [Product Manager (Smart Invest)](https://haszno.com/hu/allasok/kulso/817718) – Poland · **73** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – Poland · **73**

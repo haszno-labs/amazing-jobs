@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-27 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+28 open jobs · 22 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Future Group – Egypt · **78** · 🆕
 - [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Abbott – Egypt · **77** · 🆕
 - [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – GamaLearn – Egypt · **70** · 🆕
 - [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
@@ -67,6 +68,12 @@ Haszno Score: **68**/100
 Haszno Score: **69**/100
 
 - [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **69**
+
+## Future Group (1)
+
+Haszno Score: **78**/100
+
+- [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Egypt · **78** · 🆕
 
 ## GamaLearn (1)
 

@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+42 open jobs · 32 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -190,7 +189,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Veszprém · **83** · 🆕
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Veszprém · **83**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **76**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)

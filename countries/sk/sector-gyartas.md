@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-479 open jobs · 281 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+478 open jobs · 280 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1477,12 +1477,6 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
-
-## Schindler Dunajská Streda a. s. (1)
-
-Haszno Score: **62**/100
-
-- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **62**
 
 ## SECURITON Servis, spol. s r.o. (1)
 

@@ -229,12 +229,12 @@ Haszno Score: **73**/100
 
 ## Budapest Fovaros Kormanyhivatala (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Műemlékfelügyelő](https://haszno.com/hu/allasok/kulso/750308) – Budapest · **85**
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **83**
 - [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **78**
-- [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **83**
+- [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **80**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **75**
 
 ## Budapest Főváros XIII. kerületi Polgármesteri Hivatal (1)
@@ -715,10 +715,10 @@ Haszno Score: **78**/100
 
 ## Közbeszerzési és Ellátási Főigazgatóság (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/686372) – Budapest · **80**
-- [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Budapest · **70**
+- [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Budapest · **68**
 
 ## Közép-Pesti Tankerületi Központ (1)
 
@@ -1185,9 +1185,9 @@ Haszno Score: **78**/100
 
 ## Sanofi (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **80**
+- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **75**
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 

@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-433 open jobs · 257 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+434 open jobs · 258 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
 - [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – iBanFirst – Budapest · **73** · 🆕
 - [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – MVM – Szeged · **82** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Temu – Hungary · **61** · 🆕
@@ -26,7 +27,6 @@
 - [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Lidl – Baja · **84** · 🆕
 - [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Tenengroup Ltd. – Hungary · **73** · 🆕
-- [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -618,7 +618,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Gödöllő · **78** · 🆕
+- [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Gödöllő · **78**
 
 ## Gr Ka Financial Kft. (2)
 
@@ -1300,9 +1300,9 @@ Haszno Score: **82**/100
 
 ## Pro Coffee Gear (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **74**
+- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **77**
 
 ## Pro Futuro Consulting (1)
 
@@ -1363,6 +1363,12 @@ Haszno Score: **78**/100
 - [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **78**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **78**
 - [PROJEKTFINANSZÍROZÁSI ÜZLETKÖTŐ](https://haszno.com/hu/allasok/kulso/499253) – Budapest · **75**
+
+## Randstad Hungary (1)
+
+Haszno Score: **80**/100
+
+- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Mórahalom · **80** · 🆕
 
 ## Reckitt (1)
 

@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-512 open jobs · 257 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+511 open jobs · 256 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,12 +131,6 @@ Haszno Score: **62**/100
 Haszno Score: **80**/100
 
 - [Store Manager/ka – ALO Diamonds](https://haszno.com/hu/allasok/kulso/616053) – Bratislava · **80**
-
-## ANJ Nutrition Group s. r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **64**
 
 ## Arthur Hunt s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,821 open jobs · 2,229 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+4,814 open jobs · 2,224 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -712,12 +712,6 @@ Haszno Score: **66**/100
 - [Kuchár v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/595351) – Slnečné jazerá - juh, Senec · **62**
 - [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **69**
 
-## Alzheimercentrum Piešťany, n.o. (1)
-
-Haszno Score: **64**/100
-
-- [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **64**
-
 ## AMG Security s.r.o. (1)
 
 Haszno Score: **73**/100
@@ -775,9 +769,9 @@ Haszno Score: **76**/100
 
 - [Robotník do výroby – stáčanie, manipulácia s čistiacimi prostriedkami(Trnava)](https://haszno.com/hu/allasok/kulso/576412) – Trnava · **76**
 
-## ANJ Nutrition Group s. r. o. (8)
+## ANJ Nutrition Group s. r. o. (7)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - Severné Slovensko](https://haszno.com/hu/allasok/kulso/747990) – Žilinský kraj · **78**
 - [Šaľa - Hľadáme šikovného údržbára/ku a elektrikára/ku potravinárskej výroby - Pracujte v dynamickej a modernizovanej fabrike!](https://haszno.com/hu/allasok/kulso/747989) – Šaľa · **78**
@@ -786,7 +780,6 @@ Haszno Score: **75**/100
 - [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
 - [Sečovce - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633377) – Sečovce · **76**
 - [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - stredné Slovensko](https://haszno.com/hu/allasok/kulso/633298) – Banskobystrický kraj · **76**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **64**
 
 ## ANRICO, s.r.o. (1)
 
@@ -6514,12 +6507,6 @@ Haszno Score: **82**/100
 - [Skladník/Skladníčka pre distribučné stredisko v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/785103) – Zelená 21, Nové Zámky-Dolná kapsa · **82**
 - [Vodič skupiny C pre Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/772485) – Banskobystrický kraj · **82**
 
-## Ivan Pikulík (1)
-
-Haszno Score: **57**/100
-
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **57**
-
 ## IXPERIA s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -7274,12 +7261,6 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Nákupca senior (m/ž)](https://haszno.com/hu/allasok/kulso/575258) – Bratislava · **77**
-
-## KOPEMI s. r. o. (1)
-
-Haszno Score: **51**/100
-
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **51**
 
 ## Koruna, s. r. o. (2)
 
@@ -8427,3 +8408,10 @@ Haszno Score: **77**/100
 
 - [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **75**
 - [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **79**
+
+## MAN Components s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **73**
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**

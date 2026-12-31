@@ -1,10 +1,28 @@
 # Czechia – Csehország
 
-7,700 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,701 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Purkyňovo gymnázium, Strážnice, Masarykova 379, příspěvková organizace (1)
+
+Haszno Score: **56**/100
+
+- [učitel/učitelka všeobecně vzdělávacích předmětů- matematika, fyzika](https://haszno.com/hu/allasok/kulso/560716) – Strážnice · **56**
+
+## Puzzle Park, s.r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Manažer provozovny](https://haszno.com/hu/allasok/kulso/562766) – Praha · **66**
+
+## PVK Company s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [manipulační dělník/skladník (m/ž)](https://haszno.com/hu/allasok/kulso/558429) – Teplice · **70**
 
 ## PWO Czech Republic a.s. (2)
 
@@ -6345,9 +6363,9 @@ Haszno Score: **59**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Czechia · remote · **82**
+- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Czechia · remote · **80**
 
 ## VEED STAV s.r.o. (1)
 

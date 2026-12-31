@@ -1483,9 +1483,9 @@ Haszno Score: **71**/100
 
 ## Hewlett Packard Enterprise (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **75**
+- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **77**
 
 ## Hilti Slovakia spol. s r.o. (2)
 

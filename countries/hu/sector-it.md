@@ -50,9 +50,9 @@ Haszno Score: **71**/100
 
 ## Alt Cash Pro Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [IT support munkatárs](https://haszno.com/hu/allasok/kulso/241761) – Budapest · **70**
+- [IT support munkatárs](https://haszno.com/hu/allasok/kulso/241761) – Budapest · **66**
 
 ## Amplifon Group (1)
 
@@ -181,9 +181,9 @@ Haszno Score: **77**/100
 
 ## Bmd Rendszerhaz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Budapest · **78**
+- [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Budapest · **76**
 
 ## Bonto Kft. (1)
 
@@ -981,9 +981,9 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **77**
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80**
 
 ## Nufarm Hungaria Kft. (1)
 
@@ -1281,10 +1281,10 @@ Haszno Score: **63**/100
 
 ## TAKKT Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **82**
-- [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **82**
+- [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **84**
+- [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **84**
 
 ## Talan (1)
 

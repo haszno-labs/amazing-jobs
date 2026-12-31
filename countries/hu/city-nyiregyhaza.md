@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 22 companies · Haszno Score 78/100
+34 open jobs · 22 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,10 +104,10 @@ Haszno Score: **68**/100
 
 ## Nyirsegviz Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
-- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **81**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **79**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **79**
 
 ## Opus Titasz Zrt. (2)
 

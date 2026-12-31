@@ -1,11 +1,12 @@
 # China – Kína
 
-98 open jobs · 56 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+99 open jobs · 57 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – AsiaLocalize – China · **77** · 🆕
 - [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 
@@ -65,6 +66,12 @@ Haszno Score: **73**/100
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77**
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **72**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **70**
+
+## AsiaLocalize (1)
+
+Haszno Score: **77**/100
+
+- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – China · **77** · 🆕
 
 ## Averna (1)
 
@@ -223,9 +230,9 @@ Haszno Score: **70**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **75**
+- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **73**
 
 ## GE Vernova (1)
 

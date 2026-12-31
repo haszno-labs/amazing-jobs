@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T21:11:25.845Z</updated>
+  <updated>2026-12-31T23:11:26.973Z</updated>
+  <entry>
+    <title>Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Reserved /… – LPP</title>
+    <id>https://haszno.com/hu/allasok/kulso/816841</id>
+    <link href="https://haszno.com/hu/allasok/kulso/816841"/>
+    <published>2026-12-31T21:30:41.000Z</published>
+    <updated>2026-12-31T21:30:41.000Z</updated>
+    <summary>Polonia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Sprzedawca – Sprzedawczyni 0,5 etatu / Mohito / Promenada /… – LPP</title>
+    <id>https://haszno.com/hu/allasok/kulso/816842</id>
+    <link href="https://haszno.com/hu/allasok/kulso/816842"/>
+    <published>2026-12-31T21:30:28.000Z</published>
+    <updated>2026-12-31T21:30:28.000Z</updated>
+    <summary>Polonia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Retail… – LPP</title>
+    <id>https://haszno.com/hu/allasok/kulso/816843</id>
+    <link href="https://haszno.com/hu/allasok/kulso/816843"/>
+    <published>2026-12-31T21:30:13.000Z</published>
+    <updated>2026-12-31T21:30:13.000Z</updated>
+    <summary>Polonia · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Higienista / Higienistka Stomatologiczna – Lux Med</title>
     <id>https://haszno.com/hu/allasok/kulso/815595</id>
@@ -13,6 +37,14 @@
     <published>2026-12-31T20:05:26.000Z</published>
     <updated>2026-12-31T20:05:26.000Z</updated>
     <summary>Polonia · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Product Manager (Smart Invest) – XTB</title>
+    <id>https://haszno.com/hu/allasok/kulso/817718</id>
+    <link href="https://haszno.com/hu/allasok/kulso/817718"/>
+    <published>2026-12-31T19:35:38.000Z</published>
+    <updated>2026-12-31T19:35:38.000Z</updated>
+    <summary>Poland · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Senior Backend engineer - OX Code – OX Security</title>
@@ -235,8 +267,8 @@
     <id>https://haszno.com/hu/allasok/kulso/788462</id>
     <link href="https://haszno.com/hu/allasok/kulso/788462"/>
     <published>2026-12-30T08:17:11.000Z</published>
-    <updated>2026-12-30T08:17:11.000Z</updated>
-    <summary>Poland · Haszno Score 70/100</summary>
+    <updated>2026-12-31T23:11:26.973Z</updated>
+    <summary>Poland · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Customer Experience Agent (APAC) – OANDA</title>
@@ -373,37 +405,5 @@
     <published>2026-12-29T19:58:56.000Z</published>
     <updated>2026-12-29T19:58:56.000Z</updated>
     <summary>Polonia · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Lekarz / Lekarka Reumatolog – Lux Med</title>
-    <id>https://haszno.com/hu/allasok/kulso/783401</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783401"/>
-    <published>2026-12-29T19:58:43.000Z</published>
-    <updated>2026-12-29T19:58:43.000Z</updated>
-    <summary>Polonia · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Principal Software Architect – Acclaro</title>
-    <id>https://haszno.com/hu/allasok/kulso/783802</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783802"/>
-    <published>2026-12-29T19:53:17.000Z</published>
-    <updated>2026-12-29T19:53:17.000Z</updated>
-    <summary>Poland · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Account Manager - Retail – NCR Corporation</title>
-    <id>https://haszno.com/hu/allasok/kulso/783817</id>
-    <link href="https://haszno.com/hu/allasok/kulso/783817"/>
-    <published>2026-12-29T19:36:06.000Z</published>
-    <updated>2026-12-29T19:36:06.000Z</updated>
-    <summary>Poland · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Fullstack Python Developer - freelance – Lingaro</title>
-    <id>https://haszno.com/hu/allasok/kulso/790104</id>
-    <link href="https://haszno.com/hu/allasok/kulso/790104"/>
-    <published>2026-12-29T18:12:30.000Z</published>
-    <updated>2026-12-29T18:12:30.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
   </entry>
 </feed>

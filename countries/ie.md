@@ -239,9 +239,9 @@ Haszno Score: **77**/100
 
 ## Workday (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **73**
+- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **68**
 
 ## Wrike (1)
 

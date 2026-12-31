@@ -38,11 +38,11 @@ Haszno Score: **70**/100
 
 ## ABBYY (10)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Manager, Billings](https://haszno.com/hu/allasok/kulso/708146) – Budapest · remote · **72**
 - [Director, Planning &amp; Forecasting](https://haszno.com/hu/allasok/kulso/682439) – Budapest · remote · **76**
-- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **76**
+- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **74**
 - [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – Budapest · remote · **74**
 - [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/664471) – Budapest · remote · **72**
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – Budapest · remote · **76**
@@ -426,9 +426,9 @@ Haszno Score: **75**/100
 
 ## Cushman Wakefield Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Lease Abstraction Senior Analyst (1 day per week in the office](https://haszno.com/hu/allasok/kulso/708142) – Budapest · **82**
+- [Lease Abstraction Senior Analyst (1 day per week in the office](https://haszno.com/hu/allasok/kulso/708142) – Budapest · **77**
 - [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Budapest · **82**
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **68**
 
@@ -906,9 +906,9 @@ Haszno Score: **84**/100
 
 ## Hoya Vision Care (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **78**
+- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **73**
 
 ## HSP Group (1)
 
@@ -1134,12 +1134,12 @@ Haszno Score: **83**/100
 
 ## Közbeszerzési és Ellátási Főigazgatóság (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [szakértő (közbeszerzési)](https://haszno.com/hu/allasok/kulso/710022) – Budapest · **80**
 - [szakértő (költségellenőrzési)](https://haszno.com/hu/allasok/kulso/710016) – Budapest · **80**
-- [Gazdasági igazgató (gazdasági vezető)](https://haszno.com/hu/allasok/kulso/669423) – Budapest · **70**
-- [Költségellenőrzési szakértő](https://haszno.com/hu/allasok/kulso/669409) – Budapest · **70**
+- [Gazdasági igazgató (gazdasági vezető)](https://haszno.com/hu/allasok/kulso/669423) – Budapest · **68**
+- [Költségellenőrzési szakértő](https://haszno.com/hu/allasok/kulso/669409) – Budapest · **68**
 
 ## KPMG (1)
 
@@ -1587,9 +1587,9 @@ Haszno Score: **71**/100
 
 ## Omterra (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Budapest · **84**
+- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Budapest · **79**
 
 ## OnTarget Communications (1)
 
@@ -1889,9 +1889,9 @@ Haszno Score: **65**/100
 
 ## Scania Magyarország (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Service Advisor specialised for the crash repair](https://haszno.com/hu/allasok/kulso/744886) – Budapest · **80**
+- [Service Advisor specialised for the crash repair](https://haszno.com/hu/allasok/kulso/744886) – Budapest · **75**
 - [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Budapest · **80**
 
 ## SCHOTT (1)

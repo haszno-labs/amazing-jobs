@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-972 open jobs
+974 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -748,7 +748,7 @@
 ## Gödöllő (13)
 
 - [Planning Supervisor](https://haszno.com/hu/allasok/kulso/813683) – Glaxosmithkline Biologicals Kft. – Gödöllő · **78** · 🆕
-- [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78** · 🆕
+- [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78**
 - [Eladó-pénztáros drogéria részlegen (Gödöllő)](https://haszno.com/hu/allasok/kulso/794329) – Muller Drogeria Magyarország Bt. – Gödöllő · **81**
 - [Bolti dolgozó - Gödöllő, Ottó Ferenc utca 2-4. (8,6,4, órás munkaidő)](https://haszno.com/hu/allasok/kulso/796278) – Lidl – Gödöllő · **84**
 - [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Kfc – Gödöllő · **77**
@@ -791,7 +791,7 @@
 
 ## Gyongyoshalasz (1)
 
-- [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Delego Szemelyzeti Szolgáltató Kft. – Gyongyoshalasz · **78** · 🆕
+- [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Delego Szemelyzeti Szolgáltató Kft. – Gyongyoshalasz · **78**
 
 ## Gyömrő (1)
 
@@ -995,6 +995,10 @@
 ## JN (1)
 
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/791933) – Claas Hungária Kft. – JN · **83**
+
+## Jobaháza (1)
+
+- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – WHC PERSONAL KFT. – Jobaháza · **88** · 🆕
 
 ## Kallo (3)
 
@@ -1305,8 +1309,9 @@
 - [Összeszerelő operátor (WHC01131)](https://haszno.com/hu/allasok/kulso/813829) – WHC PERSONAL KFT. – Mór · **83**
 - [Összeszerelő operátor (WHC01605)](https://haszno.com/hu/allasok/kulso/811588) – WHC PERSONAL KFT. – Mór · **83**
 
-## Morahalom (1)
+## Mórahalom (2)
 
+- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
 - [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Trenkwalder – Morahalom · **77**
 
 ## Mosonmagyaróvár (13)
@@ -1378,7 +1383,7 @@
 ## Nagytarcsa (2)
 
 - [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
-- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **73**
+- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **71**
 
 ## Nemesvamos (1)
 
@@ -1767,7 +1772,7 @@
 
 ## Szentes (5)
 
-- [Operatív vezető – raktározás és értékesítés](https://haszno.com/hu/allasok/kulso/687704) – Gold Dekor Kft. – Szentes · **73**
+- [Operatív vezető – raktározás és értékesítés](https://haszno.com/hu/allasok/kulso/687704) – Gold Dekor Kft. – Szentes · **71**
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **71**
 - [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Unix Auto Kft. – Szentes · **86**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – ALDI – Szentes · **77**

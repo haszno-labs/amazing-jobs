@@ -66,9 +66,9 @@ Haszno Score: **80**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **70**
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **72**
 
 ## Mashreq (2)
 
@@ -85,9 +85,9 @@ Haszno Score: **72**/100
 
 ## Mohsyn (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **65**
+- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **63**
 
 ## Motive (4)
 

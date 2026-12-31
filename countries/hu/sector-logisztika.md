@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-354 open jobs · 226 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
+355 open jobs · 226 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
 - [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Street Kitchen Kft. – Hungary · **75** · 🆕
@@ -23,7 +24,6 @@
 - [Anyagmozgató (WHC013857)](https://haszno.com/hu/allasok/kulso/814963) – WHC PERSONAL KFT. – Pécs · **88** · 🆕
 - [Pénztáros/Árufeltöltő Nyugdíjas munka (WHC071505)](https://haszno.com/hu/allasok/kulso/814958) – WHC Senior – Szolnok · **82** · 🆕
 - [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – NCD s.r.o. – Maďarsko · **77** · 🆕
-- [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Polczi Logisztika Kft. – Hungary · **70** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -258,9 +258,9 @@ Haszno Score: **78**/100
 
 ## Conductive Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Nagytarcsa · **73**
+- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Nagytarcsa · **71**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (4)
 
@@ -515,9 +515,9 @@ Haszno Score: **76**/100
 
 ## Gold Dekor Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Operatív vezető – raktározás és értékesítés](https://haszno.com/hu/allasok/kulso/687704) – Szentes · **73**
+- [Operatív vezető – raktározás és értékesítés](https://haszno.com/hu/allasok/kulso/687704) – Szentes · **71**
 
 ## Grafton (1)
 
@@ -725,11 +725,11 @@ Haszno Score: **78**/100
 
 ## Közbeszerzési és Ellátási Főigazgatóság (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [szállítási (előadó)](https://haszno.com/hu/allasok/kulso/710018) – Budapest · **80**
 - [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
-- [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **70**
+- [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **68**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 
@@ -990,9 +990,9 @@ Haszno Score: **73**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **85**
 
 ## Nova Human Resources Kft. (1)
 
@@ -1008,9 +1008,9 @@ Haszno Score: **69**/100
 
 ## Novotransz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **71**
 
 ## Off Highway Hungary Kft. (1)
 
@@ -1066,7 +1066,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Hungary · **70** · 🆕
+- [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Hungary · **70**
 
 ## Poliext Kft. (1)
 
@@ -1279,11 +1279,12 @@ Haszno Score: **78**/100
 
 - [Raktározás, értékesítés – Kisvárda](https://haszno.com/hu/allasok/kulso/803289) – Kisvarda · **78**
 
-## TAKKT Group (1)
+## TAKKT Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
+- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82** · 🆕
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **80**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 

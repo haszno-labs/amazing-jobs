@@ -325,9 +325,9 @@ Haszno Score: **70**/100
 
 ## Inetum (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **68**
+- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **70**
 
 ## Initium Software (1)
 

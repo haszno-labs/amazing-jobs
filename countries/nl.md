@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-182 open jobs · 70 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+183 open jobs · 71 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **66**/100
 Haszno Score: **76**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76**
+
+## ANVA (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/817385) – Amersfoort, Utrecht, Netherlands · **73**
 
 ## Arkipel (1)
 

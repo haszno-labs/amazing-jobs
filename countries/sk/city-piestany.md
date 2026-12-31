@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-102 open jobs · 46 companies · Haszno Score 72/100
+101 open jobs · 46 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,11 +25,10 @@ Haszno Score: **64**/100
 
 - [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **64**
 
-## Alzheimercentrum Piešťany, n.o. (3)
+## Alzheimercentrum Piešťany, n.o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
-- [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **64**
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **66**
 - [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **66**
 

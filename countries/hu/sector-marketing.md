@@ -104,9 +104,9 @@ Haszno Score: **86**/100
 
 ## Chicago House Athletic Club (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **68**
+- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **66**
 
 ## Cib Bank Zrt. (1)
 

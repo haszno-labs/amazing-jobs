@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-33 open jobs · 29 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – Talents Tide – United Arab Emirates · **70** · 🆕
 - [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – GEC – United Arab Emirates · **73** · 🆕
 
 ## AE Studio (1)
@@ -80,9 +81,9 @@ Haszno Score: **71**/100
 
 ## Dalil Information Technology \| UAE (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **64**
 
 ## Databricks (1)
 
@@ -167,6 +168,12 @@ Haszno Score: **83**/100
 Haszno Score: **68**/100
 
 - [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **68**
+
+## Talents Tide (1)
+
+Haszno Score: **70**/100
+
+- [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – United Arab Emirates · **70** · 🆕
 
 ## techcarrot (1)
 

@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/813792) – Musashi Hungary Fuzesabony Kft. – Fuzesabony · **78** · 🆕
@@ -21,8 +21,6 @@
 - [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – WHC PERSONAL KFT. – Zalaegerszeg · **88** · 🆕
 - [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – WHC PERSONAL KFT. – Vecsés · **90** · 🆕
 - [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – WHC PERSONAL KFT. – Vecsés · **88** · 🆕
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
-- [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Delego Szemelyzeti Szolgáltató Kft. – Gyongyoshalasz · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -270,7 +268,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Gyongyoshalasz · **78** · 🆕
+- [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Gyongyoshalasz · **78**
 
 ## Deutsche Telekom IT Solutions HU (1)
 
@@ -775,10 +773,10 @@ Haszno Score: **79**/100
 
 ## Norsk Hydro (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **77**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **80**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
 
 ## Omterra (3)
 
@@ -1096,7 +1094,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Veszprém · **83** · 🆕
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Veszprém · **83**
 
 ## Vasalat Depo Kft. (1)
 

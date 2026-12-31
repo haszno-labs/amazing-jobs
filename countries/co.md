@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-111 open jobs · 57 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
+112 open jobs · 58 companies · Haszno Score 70/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Getaway Travel Agency – Colombia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
@@ -107,6 +108,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **73**
+
+## Getaway Travel Agency (1)
+
+Haszno Score: **77**/100
+
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Colombia · **77** · 🆕
 
 ## GoFasti (1)
 
@@ -294,7 +301,7 @@ Haszno Score: **69**/100
 - [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **73**
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **68**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **68**
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **68**
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **66**
 
 ## SnappyCX (1)
 
@@ -334,10 +341,10 @@ Haszno Score: **73**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **70**
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **70**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **68**
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **68**
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **68**
 
 ## TaskUs (1)

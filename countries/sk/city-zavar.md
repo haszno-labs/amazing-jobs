@@ -1,6 +1,6 @@
 # Zavar · Slovakia – Szlovákia
 
-16 open jobs · 6 companies · Haszno Score 75/100
+15 open jobs · 6 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,11 +35,10 @@ Haszno Score: **76**/100
 - [Pracuj ako teamleader pri výmene foriem v Zavare so skvelou mzdou 1750€.](https://haszno.com/hu/allasok/kulso/574996) – Zavar · **70**
 - [Stabilná práca a skvelá mzda až 1960€, pre elektrotechnika §21 alebo §22, Zavar pri Trnave.](https://haszno.com/hu/allasok/kulso/574694) – Zavar · **75**
 
-## Martur Slovakia Automotive Seating and Interiors s. r. o. (2)
+## Martur Slovakia Automotive Seating and Interiors s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **68**
 - [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **71**
 
 ## Stellantis (Trnavská automobilka) (3)

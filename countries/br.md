@@ -1,11 +1,14 @@
 # Brazil – Brazília
 
-327 open jobs · 203 companies · Haszno Score 71/100 · 🆕 32 new in 24 h
+331 open jobs · 205 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **75** · 🆕
+- [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Hello Sunshine Travels – Brazil · **73** · 🆕
 - [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Bemol – Brazil · **70** · 🆕
 - [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Stefanini – Brazil · **67** · 🆕
 - [Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)](https://haszno.com/hu/allasok/kulso/812921) – Zallpy Software LTDA – Brazil · **75** · 🆕
@@ -22,7 +25,7 @@
 - [Consultor(a) GRC/IRM](https://haszno.com/hu/allasok/kulso/808150) – AIR – Brazil · **77** · 🆕
 - [Analista de Suporte Júnior \| Noturno (14299)](https://haszno.com/hu/allasok/kulso/808167) – Sensedia – Brazil · **73** · 🆕
 - [Arquiteto de Software .NET (Principal Engineer) - Bilíngue](https://haszno.com/hu/allasok/kulso/808183) – Icaro Tech – Brazil · **70** · 🆕
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808225) – Lux Decor Collection – Brazil · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808225) – Lux Decor Collection – Brazil · **77** · 🆕
 - [Java Developer \| Pleno (14294)](https://haszno.com/hu/allasok/kulso/808271) – Sensedia – Brazil · **73** · 🆕
 - [Analista de Suporte Técnico Pré-Vendas](https://haszno.com/hu/allasok/kulso/808276) – Datacom – Brazil · **77** · 🆕
 - [Analista de Segurança Ofensiva (Pentester) Sênior](https://haszno.com/hu/allasok/kulso/808281) – Stefanini Cyber – Brazil · **73** · 🆕
@@ -32,7 +35,7 @@
 - [Technical Consultant PL/SR - SD](https://haszno.com/hu/allasok/kulso/802537) – EPI-USE – Brazil · **70** · 🆕
 - [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/802558) – Zulay Kitchen – Brazil · **75** · 🆕
 - [DESENVOLVEDOR JR](https://haszno.com/hu/allasok/kulso/802577) – Direcional Engenharia (Trainee Direcional 2026) – Brazil · **60** · 🆕
-- [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – MJV INNOVATION – Brazil · **73** · 🆕
+- [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – MJV INNOVATION – Brazil · **75** · 🆕
 - [Analista de Atendimento (Retenção)](https://haszno.com/hu/allasok/kulso/802614) – Mercos – Brazil · **70** · 🆕
 - [UI/UX Designer](https://haszno.com/hu/allasok/kulso/802622) – Conetic Group – Brazil · **70** · 🆕
 - [Engenheiro(a) de Soluções Sênior \| Backend &amp; Platform Engineer](https://haszno.com/hu/allasok/kulso/802627) – BRQ – Brazil · **73** · 🆕
@@ -155,9 +158,9 @@ Haszno Score: **65**/100
 
 ## AMcom (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **65**
+- [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **63**
 
 ## Amplitude (2)
 
@@ -593,10 +596,10 @@ Haszno Score: **73**/100
 
 ## Grupo Boticário (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **68**
-- [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **68**
+- [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **66**
 
 ## Grupo H&amp;W Publishing (2)
 
@@ -650,6 +653,12 @@ Haszno Score: **75**/100
 
 - [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **75**
 
+## Hello Sunshine Travels (1)
+
+Haszno Score: **73**/100
+
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Brazil · **73** · 🆕
+
 ## Helppi (1)
 
 Haszno Score: **70**/100
@@ -665,15 +674,15 @@ Haszno Score: **73**/100
 
 ## Hopper (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **73**
+- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **71**
 
 ## HRin Gestão de Pessoas (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – Brazil · **65**
+- [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – Brazil · **63**
 
 ## Hudl (1)
 
@@ -721,9 +730,9 @@ Haszno Score: **63**/100
 
 ## Inetum (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Brazil · **68**
+- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Brazil · **70**
 
 ## Instituto Atlântico (1)
 
@@ -786,11 +795,12 @@ Haszno Score: **71**/100
 - [Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679570) – Brazil · remote · **73**
 - [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Brazil · **68**
 
-## Lux Decor Collection (1)
+## Lux Decor Collection (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808225) – Brazil · **75** · 🆕
+- [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Brazil · **77** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808225) – Brazil · **77** · 🆕
 
 ## Luxury Presence (1)
 
@@ -865,14 +875,15 @@ Haszno Score: **75**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **72**
 
-## MJV INNOVATION (4)
+## MJV INNOVATION (5)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – Brazil · **73** · 🆕
-- [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – Brazil · **73**
-- [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – Brazil · **73**
-- [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **68**
+- [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – Brazil · **75** · 🆕
+- [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – Brazil · **75** · 🆕
+- [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – Brazil · **75**
+- [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – Brazil · **75**
+- [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **70**
 
 ## Montreal \| Tecnologia e Inovação (2)
 
@@ -937,9 +948,9 @@ Haszno Score: **72**/100
 
 ## Nuvemshop (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **65**
+- [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **63**
 
 ## Oowlish Technology (5)
 
@@ -1025,7 +1036,7 @@ Haszno Score: **63**/100
 - [AGILISTA](https://haszno.com/hu/allasok/kulso/788433) – Brazil · **73**
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Brazil · **63**
 - [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **58**
-- [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **58**
+- [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **56**
 
 ## Quartile (1)
 
@@ -1317,6 +1328,12 @@ Haszno Score: **73**/100
 Haszno Score: **66**/100
 
 - [TikTok Shop &amp; E-Commerce Growth Lead](https://haszno.com/hu/allasok/kulso/657454) – Brazil · **66**
+
+## Webmotors (1)
+
+Haszno Score: **69**/100
+
+- [Engenheiro de Dados Pleno - IA Generativa](https://haszno.com/hu/allasok/kulso/817384) – São Paulo, Brazil · **69**
 
 ## Wellhub (4)
 

@@ -1,13 +1,20 @@
 # India
 
-344 open jobs · 235 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+351 open jobs · 239 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – dell – India · **77** · 🆕
+- [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – Databricks – India · **77** · 🆕
+- [Customer Service Officer\_R\_WBG OPERATIONS (OPS)\_0469\_\_1094085](https://haszno.com/hu/allasok/kulso/817634) – Kotak – India · **70** · 🆕
 - [AI Engineer - AI, Data &amp; Platforms - Assistant Vice President/Vice President](https://haszno.com/hu/allasok/kulso/815588) – KKR – Gurugram, Haryana, India · **71** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/815585) – BNP Paribas – Bengaluru, Karnataka, India · **75** · 🆕
+- [Adobe Data SME](https://haszno.com/hu/allasok/kulso/817776) – ConnexR Solutions – India · **73** · 🆕
+- [Adobe Journey Optimizer](https://haszno.com/hu/allasok/kulso/817771) – ConnexR Solutions – India · **73** · 🆕
+- [Power BI Developer / BI Engineer](https://haszno.com/hu/allasok/kulso/817792) – DMI – India · **75** · 🆕
+- [Payroll Administrator](https://haszno.com/hu/allasok/kulso/817795) – DMI – India · **75** · 🆕
 - [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – ZUUZ – Hyderabad, Telangana, India · **73** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
@@ -331,6 +338,13 @@ Haszno Score: **71**/100
 
 - [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Bengaluru, Karnataka, India · **71**
 
+## ConnexR Solutions (2)
+
+Haszno Score: **73**/100
+
+- [Adobe Data SME](https://haszno.com/hu/allasok/kulso/817776) – India · **73** · 🆕
+- [Adobe Journey Optimizer](https://haszno.com/hu/allasok/kulso/817771) – India · **73** · 🆕
+
 ## Copeland (1)
 
 Haszno Score: **73**/100
@@ -375,6 +389,12 @@ Haszno Score: **73**/100
 - [Compliance Auditing &amp; Monitoring Analyst](https://haszno.com/hu/allasok/kulso/657548) – India · **73**
 - [Strategic Account Manager, India, Ahmedabad/Mumbai](https://haszno.com/hu/allasok/kulso/626930) – India · **73**
 
+## Databricks (1)
+
+Haszno Score: **77**/100
+
+- [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – India · **77** · 🆕
+
 ## Datacolor (1)
 
 Haszno Score: **71**/100
@@ -394,10 +414,11 @@ Haszno Score: **72**/100
 - [Contractor -Oracle Eloqua Implementation Consultant](https://haszno.com/hu/allasok/kulso/757701) – India · **75**
 - [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **68**
 
-## dell (1)
+## dell (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – India · **77** · 🆕
 - [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **75**
 
 ## Deloitte (2)
@@ -418,6 +439,13 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Senior SDET (Manual + Playwright Automation)](https://haszno.com/hu/allasok/kulso/798485) – India · **70**
+
+## DMI (2)
+
+Haszno Score: **75**/100
+
+- [Payroll Administrator](https://haszno.com/hu/allasok/kulso/817795) – India · **75** · 🆕
+- [Power BI Developer / BI Engineer](https://haszno.com/hu/allasok/kulso/817792) – India · **75** · 🆕
 
 ## DripWorks, Inc (3)
 
@@ -752,6 +780,12 @@ Haszno Score: **73**/100
 
 - [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **73**
 
+## Kotak (1)
+
+Haszno Score: **70**/100
+
+- [Customer Service Officer\_R\_WBG OPERATIONS (OPS)\_0469\_\_1094085](https://haszno.com/hu/allasok/kulso/817634) – India · **70** · 🆕
+
 ## KPMG India (2)
 
 Haszno Score: **66**/100
@@ -773,9 +807,9 @@ Haszno Score: **68**/100
 
 ## LINC Education (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – India · **70**
+- [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – India · **68**
 
 ## Lingaro (2)
 
@@ -800,9 +834,9 @@ Haszno Score: **68**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **68**
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **70**
 
 ## Mactores (2)
 
@@ -985,9 +1019,9 @@ Haszno Score: **70**/100
 
 ## Oportun (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **68**
+- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **66**
 
 ## OSOME (1)
 
@@ -1264,9 +1298,9 @@ Haszno Score: **75**/100
 
 ## Solvative (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **68**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **66**
 
 ## Solytics Partners (1)
 
@@ -1465,9 +1499,9 @@ Haszno Score: **73**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – India · **72**
+- [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – India · **70**
 
 ## Wadhwani AI (2)
 

@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-542 open jobs · 250 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+541 open jobs · 249 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -761,12 +761,6 @@ Haszno Score: **81**/100
 Haszno Score: **67**/100
 
 - [IT Technik - 20 hodín/týždenne](https://haszno.com/hu/allasok/kulso/580660) – Bratislava · **67**
-
-## Inalfa Roof Systems Slovakia, s.r.o. (1)
-
-Haszno Score: **82**/100
-
-- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **82**
 
 ## Indra Avitech, s. r. o. (3)
 

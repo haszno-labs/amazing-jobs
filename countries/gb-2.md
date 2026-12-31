@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,674 open jobs · 1,085 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+4,684 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -582,6 +582,12 @@ Haszno Score: **81**/100
 
 - [Marketing Content Specialist - Manufacturing](https://haszno.com/hu/allasok/kulso/618450) – Rugby · **81**
 
+## Rotork (1)
+
+Haszno Score: **70**/100
+
+- [Onboarding Manager](https://haszno.com/hu/allasok/kulso/817735) – United Kingdom · **70** · 🆕
+
 ## Roundhouse Recruitment Ltd (3)
 
 Haszno Score: **80**/100
@@ -643,9 +649,9 @@ Haszno Score: **76**/100
 
 ## Runware (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **68**
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **66**
 
 ## Rutherford Briant (2)
 
@@ -1956,14 +1962,14 @@ Haszno Score: **74**/100
 
 ## Turning Point (8)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
+- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **69**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **71**
-- [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
+- [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **73**
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **70**
-- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **71**
-- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **73**
+- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **68**
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **70**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **73**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **75**
 
@@ -2327,10 +2333,11 @@ Haszno Score: **76**/100
 - [Trainee or Qualified Pharmacy Assistant](https://haszno.com/hu/allasok/kulso/549317) – Guisborough · **76**
 - [Trainee or Qualified Pharmacy Assistant](https://haszno.com/hu/allasok/kulso/549316) – Treharris · **76**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Hydrus - Session Director - English (British) - V2](https://haszno.com/hu/allasok/kulso/817721) – United Kingdom · **80** · 🆕
 - [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **74**
 - [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **74**
 
@@ -2670,6 +2677,16 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Optical Practice Manager](https://haszno.com/hu/allasok/kulso/556117) – Cambridge · **70**
+
+## Zinier (5)
+
+Haszno Score: **75**/100
+
+- [Channel Sales, UK](https://haszno.com/hu/allasok/kulso/817678) – United Kingdom · **75** · 🆕
+- [Client Partner, Professional Services, UK](https://haszno.com/hu/allasok/kulso/817677) – United Kingdom · **75** · 🆕
+- [Customer Success Consultant, UK](https://haszno.com/hu/allasok/kulso/817670) – United Kingdom · **75** · 🆕
+- [Solution Architect, UK](https://haszno.com/hu/allasok/kulso/817669) – United Kingdom · **75** · 🆕
+- [Presales Solution Consultant, UK](https://haszno.com/hu/allasok/kulso/817667) – United Kingdom · **75** · 🆕
 
 ## Zipline (1)
 

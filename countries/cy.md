@@ -1,8 +1,12 @@
 # Cyprus – Ciprus
 
-13 open jobs · 8 companies · Haszno Score 76/100
+14 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Lead PHP Engineer](https://haszno.com/hu/allasok/kulso/817659) – SIGL\:IO – Cyprus · **70** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -50,6 +54,12 @@ Haszno Score: **81**/100
 - [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **81**
 - [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **81**
 - [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **81**
+
+## SIGL\:IO (1)
+
+Haszno Score: **70**/100
+
+- [Lead PHP Engineer](https://haszno.com/hu/allasok/kulso/817659) – Cyprus · **70** · 🆕
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

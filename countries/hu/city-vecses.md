@@ -94,9 +94,9 @@ Haszno Score: **87**/100
 
 ## Novotransz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **71**
 
 ## Prohuman Zrt. (1)
 

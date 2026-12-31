@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-287 open jobs · 156 companies · Haszno Score 74/100
+285 open jobs · 155 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,12 +81,6 @@ Haszno Score: **74**/100
 - [Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/565536) – Trnava · **73**
 - [SENIOR Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/557504) – Trnava · **75**
 - [SENIOR Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/557503) – Trnava · **75**
-
-## ASSET FACTORY s. r. o. (1)
-
-Haszno Score: **59**/100
-
-- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **59**
 
 ## ATALIAN SK s. r. o. (2)
 
@@ -434,12 +428,11 @@ Haszno Score: **74**/100
 
 - [Elektrikár/ka - údržbár/ka liniek - nástupný bonus 1 000 €](https://haszno.com/hu/allasok/kulso/549860) – Trnava · **74**
 
-## Inalfa Roof Systems Slovakia, s.r.o. (7)
+## Inalfa Roof Systems Slovakia, s.r.o. (6)
 
 Haszno Score: **79**/100
 
 - [Expert Global AME](https://haszno.com/hu/allasok/kulso/576831) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **78**
-- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **82**
 - [CAD Engineer](https://haszno.com/hu/allasok/kulso/576487) – Trnava · **83**
 - [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **72**
 - [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **74**

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
+11,256 open jobs · 2,588 companies · Haszno Score 76/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -442,12 +442,6 @@ Haszno Score: **69**/100
 - [Folkbildningsutvecklare Natur](https://haszno.com/hu/allasok/kulso/606658) – Sandviken · **69**
 - [Folkbildningsutvecklare Natur](https://haszno.com/hu/allasok/kulso/606416) – Örebro · **69**
 
-## Studio Abrovink AB (1)
-
-Haszno Score: **70**/100
-
-- [Medarbetare sökes till snickeri och eventproduktion](https://haszno.com/hu/allasok/kulso/595995) – Haninge · **70**
-
 ## Subcom Sweden AB (1)
 
 Haszno Score: **77**/100
@@ -825,9 +819,9 @@ Haszno Score: **81**/100
 
 ## SvHL Norr Kommanditbolag (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Distributör Vilhelmina](https://haszno.com/hu/allasok/kulso/700323) – Vilhelmina · **62**
+- [Distributör Vilhelmina](https://haszno.com/hu/allasok/kulso/700323) – Vilhelmina · **59**
 
 ## SVW Sverige AB (2)
 
@@ -2369,14 +2363,11 @@ Haszno Score: **72**/100
 - [Undersköterska med teamombudsansvar till Linnés vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/606034) – Uppsala · **69**
 - [Undersköterskor till Linné vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/606032) – Uppsala · **69**
 
-## Uppsala Montessori Aktiebolag (4)
+## Uppsala Montessori Aktiebolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **70**/100
 
 - [Förskollärare för 1-3 år](https://haszno.com/hu/allasok/kulso/809052) – Uppsala · **70** · 🆕
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **63**
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **63**
-- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **60**
 
 ## Uppsala Universitet (10)
 
@@ -3284,12 +3275,6 @@ Haszno Score: **67**/100
 - [VD](https://haszno.com/hu/allasok/kulso/633010) – Alvesta · **67**
 - [Industrielektriker](https://haszno.com/hu/allasok/kulso/608615) – Borås · **67**
 
-## Vikbolands Taxi 160 000 Aktiebolag (1)
-
-Haszno Score: **60**/100
-
-- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **60**
-
 ## Vilhelmina kommun (1)
 
 Haszno Score: **64**/100
@@ -3701,10 +3686,11 @@ Haszno Score: **77**/100
 - [Controller](https://haszno.com/hu/allasok/kulso/615902) – Mölndal · **79**
 - [Market Access &amp; Tender Strategy Manager](https://haszno.com/hu/allasok/kulso/608179) – Mölndal · **75**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Generative AI Analyst \| Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/817716) – Sweden · **80** · 🆕
 - [Alpheratz Project - Swedish (Sweden) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/602138) – Sweden · remote · **74**
 - [English to Swedish Multimedia Content Reviewer (Apps &amp; Games SME)](https://haszno.com/hu/allasok/kulso/591138) – Sweden · remote · **78**
 

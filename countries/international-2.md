@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,032 open jobs · 1,596 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+5,032 open jobs · 1,596 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1290,7 +1290,7 @@ Haszno Score: **78**/100
 - [Senior DevOps Engineer / SRE (100% Remote)](https://haszno.com/hu/allasok/kulso/804459) – remote · **82** · 🆕
 - [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – D](https://haszno.com/hu/allasok/kulso/800740) – remote · **78** · 🆕
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/800735) – remote · **82** · 🆕
-- [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/799135) – remote · **78** · 🆕
+- [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/799135) – remote · **78**
 - [Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)](https://haszno.com/hu/allasok/kulso/798519) – remote · **80**
 - [🇩🇪 Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/798517) – remote · **80**
 - [🇩🇪 Product Engineer / Entwickler (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/798514) – remote · **78**
@@ -3081,7 +3081,7 @@ Haszno Score: **70**/100
 
 - [Appraisal Subcontractors](https://haszno.com/hu/allasok/kulso/379595) – remote · **70**
 
-## Supabase (36)
+## Supabase (35)
 
 Haszno Score: **80**/100
 
@@ -3109,7 +3109,6 @@ Haszno Score: **80**/100
 - [Product Manager - Administration &amp; Governance](https://haszno.com/hu/allasok/kulso/569849) – Remote, Global · **76**
 - [Software Engineer - AI Tooling Infrastructure](https://haszno.com/hu/allasok/kulso/569848) – Remote, Global · **74**
 - [Engineering Productivity Engineer](https://haszno.com/hu/allasok/kulso/569847) – Remote, Global · **82**
-- [Legal Operations Specialist](https://haszno.com/hu/allasok/kulso/569846) – Remote, Global · **76**
 - [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/569845) – Remote, Global · **86**
 - [Data API Engineer](https://haszno.com/hu/allasok/kulso/569844) – Remote, Global · **74**
 - [Engineering Manager - Realtime](https://haszno.com/hu/allasok/kulso/569843) – Remote, Global · **82**
@@ -3144,10 +3143,11 @@ Haszno Score: **75**/100
 
 - [Data Scientist - Remote](https://haszno.com/hu/allasok/kulso/276465) – remote · **75**
 
-## Support Tech LLC (1)
+## Support Tech LLC (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Technical Project Manager- Low Voltage, CCTV and Access Control](https://haszno.com/hu/allasok/kulso/817769) – Remote (worldwide) · **86** · 🆕
 - [Project &amp; Service Team Member](https://haszno.com/hu/allasok/kulso/1863) – remote · **80**
 
 ## SupportYourApp (1)
@@ -3172,9 +3172,9 @@ Haszno Score: **75**/100
 
 ## Swish Analytics (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Soccer Data Scientist - Europe](https://haszno.com/hu/allasok/kulso/420266) – remote · **70**
+- [Soccer Data Scientist - Europe](https://haszno.com/hu/allasok/kulso/420266) – remote · **73**
 
 ## SwissBorg (2)
 
@@ -3768,9 +3768,9 @@ Haszno Score: **70**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **74**
 
 ## Timeleft (1)
 
@@ -5342,7 +5342,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Student Onboarding Specialist](https://haszno.com/hu/allasok/kulso/799132) – remote · **71** · 🆕
+- [Student Onboarding Specialist](https://haszno.com/hu/allasok/kulso/799132) – remote · **71**
 
 ## Zip (1)
 

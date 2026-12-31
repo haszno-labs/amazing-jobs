@@ -1,11 +1,12 @@
 # Israel – Izrael
 
-11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+12 open jobs · 11 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Houzz – Israel · **73** · 🆕
 - [Machine Learning Researcher, Chip Design](https://haszno.com/hu/allasok/kulso/808291) – NVIDIA – Israel · **77** · 🆕
 
 ## Copyleaks (1)
@@ -25,6 +26,12 @@ Haszno Score: **80**/100
 Haszno Score: **66**/100
 
 - [Junior AI Full Stack Developer](https://haszno.com/hu/allasok/kulso/677990) – Herzliya, Tel Aviv District, Israel · **66**
+
+## Houzz (1)
+
+Haszno Score: **73**/100
+
+- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Israel · **73** · 🆕
 
 ## LightForce (1)
 
@@ -58,13 +65,13 @@ Haszno Score: **75**/100
 
 ## Sweetcarolinatravels (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **70**
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **70**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **68**
 
 ## team.blue (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [VP of Engineering](https://haszno.com/hu/allasok/kulso/666473) – Israel · **75**
+- [VP of Engineering](https://haszno.com/hu/allasok/kulso/666473) – Israel · **73**

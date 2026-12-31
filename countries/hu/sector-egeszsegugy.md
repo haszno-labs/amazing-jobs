@@ -1,12 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-166 open jobs · 97 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+169 open jobs · 98 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Diaverum Hungary Kft. – Budapest · **82** · 🆕
+- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – WHC PERSONAL KFT. – Jobaháza · **88** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -601,10 +602,12 @@ Haszno Score: **77**/100
 
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **77**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (4)
 
 Haszno Score: **78**/100
 
+- [Szociális ápoló és gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/817808) – Budapest · **78**
+- [Szociális gondozó-ápoló (X. ker., Lakóotthon)](https://haszno.com/hu/allasok/kulso/817807) – Budapest · **78**
 - [Szociális gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/806074) – Budapest · **78**
 - [Szociális Gondozó és ápoló- foglalkoztatás segítő (X. ker.)](https://haszno.com/hu/allasok/kulso/806071) – Budapest · **78**
 
@@ -652,6 +655,12 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Massage Therapist](https://haszno.com/hu/allasok/kulso/777565) – Budapest · remote · **80**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **88**/100
+
+- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – Jobaháza · **88** · 🆕
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)
 

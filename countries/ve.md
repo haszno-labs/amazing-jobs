@@ -1,11 +1,12 @@
 # Venezuela
 
-12 open jobs · 7 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+13 open jobs · 8 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Customer Success - Remote/Worldwide](https://haszno.com/hu/allasok/kulso/817738) – Pro Coffee Gear – Venezuela · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808215) – Mindrift – Venezuela · **77** · 🆕
 - [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/808305) – Community Sports Partners – Venezuela · **73** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808324) – Mindrift – Venezuela · **77** · 🆕
@@ -51,6 +52,12 @@ Haszno Score: **75**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808324) – Venezuela · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808215) – Venezuela · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738485) – Venezuela · **72**
+
+## Pro Coffee Gear (1)
+
+Haszno Score: **75**/100
+
+- [Customer Success - Remote/Worldwide](https://haszno.com/hu/allasok/kulso/817738) – Venezuela · **75** · 🆕
 
 ## Zulay Kitchen (1)
 

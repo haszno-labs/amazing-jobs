@@ -1,8 +1,12 @@
 # Indonesia – Indonézia
 
-20 open jobs · 15 companies · Haszno Score 72/100
+21 open jobs · 16 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Lux Decor Collection – Indonesia · **77** · 🆕
 
 ## AccorHotel (1)
 
@@ -47,11 +51,17 @@ Haszno Score: **70**/100
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **70**
 
+## Lux Decor Collection (1)
+
+Haszno Score: **77**/100
+
+- [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Indonesia · **77** · 🆕
+
 ## Maker Lab (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **68**
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **66**
 
 ## NOUS AI, Inc. (1)
 

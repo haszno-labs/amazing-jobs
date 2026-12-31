@@ -38,11 +38,11 @@ Haszno Score: **59**/100
 
 ## Altia (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73**
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
-- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **68**
+- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **66**
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **66**
 
 ## ARHS (1)

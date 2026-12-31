@@ -1,16 +1,19 @@
 # Argentina – Argentína
 
-69 open jobs · 48 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
+- [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
 - [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
 - [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
@@ -143,6 +146,18 @@ Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
+## Hello Sunshine Travels (1)
+
+Haszno Score: **73**/100
+
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Argentina · **73** · 🆕
+
+## HIGHSCALE (1)
+
+Haszno Score: **73**/100
+
+- [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – Argentina · **73** · 🆕
+
 ## Improvado (2)
 
 Haszno Score: **75**/100
@@ -152,9 +167,9 @@ Haszno Score: **75**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **77** · 🆕
 
 ## MarketFully (1)
 
@@ -222,10 +237,10 @@ Haszno Score: **75**/100
 
 ## Softtek (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77**
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **72**
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
@@ -238,9 +253,9 @@ Haszno Score: **68**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **78**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **76**
 
 ## Stefanini (1)
 
@@ -280,6 +295,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **65**
+
+## Toplent (1)
+
+Haszno Score: **73**/100
+
+- [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Argentina · **73** · 🆕
 
 ## Tort Experts (1)
 

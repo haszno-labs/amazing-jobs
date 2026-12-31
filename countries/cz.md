@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,700 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,701 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Forward-Deployed Engineer pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/816825) – Granotic – Czechia · remote · **74** · 🆕
 - [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – CliqSales – Czechia · remote · **69** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Harbor Compliance – Czechia · **70** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Mindrift – Czechia · **77** · 🆕
@@ -169,9 +170,9 @@ Haszno Score: **56**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **83**
+- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **81**
 
 ## A Alternativ, s.r.o. (1)
 
@@ -9410,11 +9411,12 @@ Haszno Score: **63**/100
 
 - [Montážní dělníci ostatních výrobků](https://haszno.com/hu/allasok/kulso/564064) – Chlumčany · **63**
 
-## Granotic (1)
+## Granotic (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Sales Manager pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/542149) – Czechia · remote · **66**
+- [Forward-Deployed Engineer pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/816825) – Czechia · remote · **74** · 🆕
+- [Sales Manager pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/542149) – Czechia · remote · **69**
 
 ## GRANSON s.r.o. (5)
 
@@ -9980,10 +9982,10 @@ Haszno Score: **56**/100
 
 ## Hewlett Packard Enterprise (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **75**
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **75**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **77**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **77**
 
 ## HFJ s.r.o. (1)
 
@@ -10687,16 +10689,3 @@ Haszno Score: **63**/100
 Haszno Score: **56**/100
 
 - [dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560408) – Praha · **56**
-
-## Hroch resorts, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [MARKETINGOVÝ/á MANAŽER/ka](https://haszno.com/hu/allasok/kulso/563556) – Sobotín · **70**
-
-## HS LINE, s.r.o. (2)
-
-Haszno Score: **70**/100
-
-- [Mechanik/čka a opravář/ka průmyslových strojů](https://haszno.com/hu/allasok/kulso/558416) – Cheb · **70**
-- [Dělník/ce v textilní výrobě](https://haszno.com/hu/allasok/kulso/558414) – Cheb · **70**

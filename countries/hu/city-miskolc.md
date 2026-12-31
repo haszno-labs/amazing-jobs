@@ -214,9 +214,9 @@ Haszno Score: **88**/100
 
 ## Sanofi (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **80**
+- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **75**
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **75**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **72**
 

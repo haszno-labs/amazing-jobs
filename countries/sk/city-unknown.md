@@ -698,12 +698,6 @@ Haszno Score: **63**/100
 
 - [Obchodný zástupca / Obchodná zástupkyňa - okuliarové rámy Moloka](https://haszno.com/hu/allasok/kulso/585853) – Slovakia · **63**
 
-## KOPEMI s. r. o. (1)
-
-Haszno Score: **51**/100
-
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **51**
-
 ## KOVOBEL, a.s. (1)
 
 Haszno Score: **65**/100

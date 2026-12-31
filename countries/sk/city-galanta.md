@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-47 open jobs · 38 companies · Haszno Score 72/100
+46 open jobs · 37 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,12 +100,6 @@ Haszno Score: **83**/100
 Haszno Score: **77**/100
 
 - [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **77**
-
-## Ivan Pikulík (1)
-
-Haszno Score: **57**/100
-
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **57**
 
 ## KL Logistic Service spol. s r.o. (1)
 

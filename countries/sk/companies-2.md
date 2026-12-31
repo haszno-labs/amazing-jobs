@@ -6,15 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## EHOSS s. r. o. (4)
-
-Haszno Score: **67**/100
-
-- [Менеджер із закупівель / Nákupca pre výrobu (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/593885) – Gogoľova 18, Petržalka · **60**
-- [Програміст 1С\:Підприємство (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587909) – Gogoľova 18, Petržalka · **71**
-- [Комірник виробничого складу / Skladník vo výrobe (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587890) – Gogoľova 18, Petržalka · **69**
-- [Інженер-конструктор промислового обладнання SolidWorks / Konštruktér strojov a zariadení / Mechanical Design Engineer (EHOSS, Братислава)](https://haszno.com/hu/allasok/kulso/587884) – Gogoľova 18, Petržalka · **69**
-
 ## Eissmann Automotive Slovensko s. r. o. (6)
 
 Haszno Score: **69**/100
@@ -3486,9 +3477,9 @@ Haszno Score: **67**/100
 
 ## Hewlett Packard Enterprise (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **75**
+- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **77**
 
 ## HeyPay s.r.o. (1)
 
@@ -4306,12 +4297,11 @@ Haszno Score: **75**/100
 - [Laborant/ka - špecialista/tka kontroly kvality (mikrobiológ)](https://haszno.com/hu/allasok/kulso/592731) – Jarková, Šarišské Michaľany · **70**
 - [Farmaceutický/á asistent/tka, laborant/ka, farmaceut/ka](https://haszno.com/hu/allasok/kulso/582407) – Pelhřimov · **79**
 
-## Inalfa Roof Systems Slovakia, s.r.o. (9)
+## Inalfa Roof Systems Slovakia, s.r.o. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Expert Global AME](https://haszno.com/hu/allasok/kulso/576831) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **78**
-- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **82**
 - [CAD Engineer](https://haszno.com/hu/allasok/kulso/576487) – Trnava · **83**
 - [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **72**
 - [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **74**
@@ -4912,12 +4902,6 @@ Haszno Score: **82**/100
 Haszno Score: **68**/100
 
 - [Marketingový Špecialista / Špecialistka](https://haszno.com/hu/allasok/kulso/553572) – Svätoplukova, Bratislava · **68**
-
-## Ivan Pikulík (1)
-
-Haszno Score: **57**/100
-
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **57**
 
 ## IVAR SK, spol. s r.o. (1)
 
@@ -6228,12 +6212,6 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Špecialista Back Office, Middle Office a Reportingu (M/Ž)](https://haszno.com/hu/allasok/kulso/650968) – Mlynské nivy, Bratislava · **79**
-
-## KOPEMI s. r. o. (1)
-
-Haszno Score: **51**/100
-
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **51**
 
 ## KOPEX TRANS s.r.o. (1)
 

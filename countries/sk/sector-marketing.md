@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-886 open jobs · 517 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+885 open jobs · 516 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -186,12 +186,6 @@ Haszno Score: **67**/100
 Haszno Score: **84**/100
 
 - [Vedúci právneho oddelenia](https://haszno.com/hu/allasok/kulso/608871) – Bratislava · **84**
-
-## ASSET FACTORY s. r. o. (1)
-
-Haszno Score: **59**/100
-
-- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **59**
 
 ## ATENA (1)
 

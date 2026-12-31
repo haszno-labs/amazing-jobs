@@ -86,9 +86,9 @@ Haszno Score: **78**/100
 
 ## Nyirsegviz Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **79**
 
 ## Pest Megyei Kormányhivatal (2)
 

@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-26 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Welo Global – Greece · **80** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Mindrift – Greece · **77** · 🆕
 
 ## 3Y Health (1)
@@ -107,6 +108,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **72**
+
+## Welo Global (1)
+
+Haszno Score: **80**/100
+
+- [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Greece · **80** · 🆕
 
 ## Μητροπολιτικό Κολλέγιο (1)
 

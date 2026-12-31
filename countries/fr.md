@@ -1,11 +1,14 @@
 # France – Franciaország
 
-730 open jobs · 81 companies · Haszno Score 75/100 · 🆕 44 new in 24 h
+731 open jobs · 83 companies · Haszno Score 75/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – Hello Sunshine Travels – France · **73** · 🆕
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
+- [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
 - [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
 - [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
@@ -43,10 +46,7 @@
 - [STAGE – ASSISTANT.E DÉVELOPPEMENT READY TO WEAR JERSEY…](https://haszno.com/hu/allasok/kulso/805888) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant Digital Media](https://haszno.com/hu/allasok/kulso/805889) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Stage - Assistant Juriste Droit des Affaires / Droit de la…](https://haszno.com/hu/allasok/kulso/805890) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
-- [Stage - Assistant Planning et Coordination Marketing 360](https://haszno.com/hu/allasok/kulso/805891) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
-- [STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805892) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -73,6 +73,12 @@ Haszno Score: **87**/100
 - [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **88**
 - [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **89**
 - [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **83**
+
+## Aeris Communications Inc (1)
+
+Haszno Score: **78**/100
+
+- [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – France · **78** · 🆕
 
 ## AI Design Render (30)
 
@@ -277,6 +283,12 @@ Haszno Score: **68**/100
 
 - [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **68**
 
+## Getaway Travel Agency (1)
+
+Haszno Score: **77**/100
+
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – France · **77** · 🆕
+
 ## Golden Hire (1)
 
 Haszno Score: **65**/100
@@ -308,6 +320,12 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **68**
+
+## Hello Sunshine Travels (1)
+
+Haszno Score: **73**/100
+
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – France · **73** · 🆕
 
 ## Hubency (1)
 
@@ -617,9 +635,9 @@ Haszno Score: **62**/100
 
 ## Medisup Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Ingénieur IA appliquée - Médisup PARIS, H/F](https://haszno.com/hu/allasok/kulso/744902) – Paris, Île-de-France, France · **71**
+- [Ingénieur IA appliquée - Médisup PARIS, H/F](https://haszno.com/hu/allasok/kulso/744902) – Paris, Île-de-France, France · **66**
 
 ## MEDvidi (1)
 
@@ -638,13 +656,6 @@ Haszno Score: **66**/100
 Haszno Score: **65**/100
 
 - [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **65**
-
-## Mirakl (2)
-
-Haszno Score: **64**/100
-
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **64**
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **64**
 
 ## Morgan McKinley (1)
 

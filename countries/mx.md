@@ -1,13 +1,17 @@
 # Mexico – Mexikó
 
-164 open jobs · 105 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+168 open jobs · 107 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Samsara – Mexico · **77** · 🆕
+- [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Samsara – Mexico · **77** · 🆕
+- [CX Enterprise Sales Account Manager \| Mexico (Virtual, MX)](https://haszno.com/hu/allasok/kulso/817646) – Avaya – Mexico · **73** · 🆕
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Toplent – Mexico · **73** · 🆕
 - [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – GSB Solutions – Mexico · **73** · 🆕
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **77** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Trimble – Mexico · **77** · 🆕
 - [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – SOTI – Mexico · **73** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
@@ -67,6 +71,12 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Exam Developer / Desarrollador de exámenes](https://haszno.com/hu/allasok/kulso/788477) – Mexico · **70**
+
+## Avaya (1)
+
+Haszno Score: **73**/100
+
+- [CX Enterprise Sales Account Manager \| Mexico (Virtual, MX)](https://haszno.com/hu/allasok/kulso/817646) – Mexico · **73** · 🆕
 
 ## Baufest (1)
 
@@ -383,9 +393,9 @@ Haszno Score: **75**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Mexico · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Mexico · **77** · 🆕
 
 ## MaxiSend (3)
 
@@ -508,10 +518,12 @@ Haszno Score: **75**/100
 - [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Mexico · **75**
 - [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Mexico · **75**
 
-## Samsara (10)
+## Samsara (12)
 
 Haszno Score: **74**/100
 
+- [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Mexico · **77** · 🆕
+- [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Mexico · **77** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Mexico · remote · **80**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **77**
 - [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **75**
@@ -591,6 +603,12 @@ Haszno Score: **65**/100
 
 - [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **65**
 
+## Toplent (1)
+
+Haszno Score: **73**/100
+
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Mexico · **73** · 🆕
+
 ## Trend Micro (1)
 
 Haszno Score: **68**/100
@@ -646,9 +664,9 @@ Haszno Score: **69**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **72**
+- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **70**
 
 ## We Clone You (2)
 

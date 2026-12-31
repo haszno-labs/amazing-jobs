@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-36 open jobs · 21 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+37 open jobs · 22 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **73** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – Welo Global – South Korea · remote · **61** · 🆕
 - [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
@@ -137,6 +138,12 @@ Haszno Score: **76**/100
 
 - [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **76**
 - [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **76**
+
+## SiTime (1)
+
+Haszno Score: **73**/100
+
+- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – South Korea · **73** · 🆕
 
 ## Toss (2)
 

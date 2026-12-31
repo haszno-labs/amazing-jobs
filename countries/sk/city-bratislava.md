@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,579 open jobs · 994 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+2,580 open jobs · 994 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2860,9 +2860,9 @@ Haszno Score: **72**/100
 
 ## Hewlett Packard Enterprise (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **75**
+- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **77**
 
 ## Highgate Management s. r. o. (1)
 
@@ -6647,10 +6647,11 @@ Haszno Score: **71**/100
 - [Privátny bankár/privátna bankárka - Manažér/manažérka privátnych investorov](https://haszno.com/hu/allasok/kulso/609079) – Bratislava · **72**
 - [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **69**
 
-## Tatra banka, a.s. (21)
+## Tatra banka, a.s. (22)
 
 Haszno Score: **79**/100
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817383) – Bratislava · **79**
 - [Collections Strategy &amp; Process Analyst (M/Ž)](https://haszno.com/hu/allasok/kulso/805394) – Bratislava · **84** · 🆕
 - [Custody produktový špecialista (M/Ž)](https://haszno.com/hu/allasok/kulso/784802) – Bratislava · **84**
 - [Application &amp; DevOps Specialist pre Tatra Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/784801) – Bratislava · **84**

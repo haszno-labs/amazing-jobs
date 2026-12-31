@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-71 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+72 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -189,12 +189,13 @@ Haszno Score: **70**/100
 
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **70**
 
-## Inetum (2)
+## Inetum (3)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **80**
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817380) – Lisbon, Portugal · **82**
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **82**
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **70**
 
 ## Kairos Labs (1)
 

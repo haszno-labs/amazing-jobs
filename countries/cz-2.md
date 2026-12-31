@@ -1,10 +1,23 @@
 # Czechia – Csehország
 
-7,700 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,701 open jobs · 4,545 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Hroch resorts, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [MARKETINGOVÝ/á MANAŽER/ka](https://haszno.com/hu/allasok/kulso/563556) – Sobotín · **70**
+
+## HS LINE, s.r.o. (2)
+
+Haszno Score: **70**/100
+
+- [Mechanik/čka a opravář/ka průmyslových strojů](https://haszno.com/hu/allasok/kulso/558416) – Cheb · **70**
+- [Dělník/ce v textilní výrobě](https://haszno.com/hu/allasok/kulso/558414) – Cheb · **70**
 
 ## HSD Reality, s.r.o. (5)
 
@@ -10529,21 +10542,3 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [prodejce "back office" M/Ž](https://haszno.com/hu/allasok/kulso/562898) – Hodonín · **68**
-
-## Purkyňovo gymnázium, Strážnice, Masarykova 379, příspěvková organizace (1)
-
-Haszno Score: **56**/100
-
-- [učitel/učitelka všeobecně vzdělávacích předmětů- matematika, fyzika](https://haszno.com/hu/allasok/kulso/560716) – Strážnice · **56**
-
-## Puzzle Park, s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Manažer provozovny](https://haszno.com/hu/allasok/kulso/562766) – Praha · **66**
-
-## PVK Company s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [manipulační dělník/skladník (m/ž)](https://haszno.com/hu/allasok/kulso/558429) – Teplice · **70**

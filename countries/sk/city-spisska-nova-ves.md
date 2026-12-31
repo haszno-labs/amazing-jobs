@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-53 open jobs · 31 companies · Haszno Score 74/100
+52 open jobs · 30 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,12 +193,6 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **69**
-
-## VanDrack SK s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **65**
 
 ## VMD Consulting s.r.o. (1)
 

@@ -1,11 +1,21 @@
 # Canada – Kanada
 
-392 open jobs · 235 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+401 open jobs · 240 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
+- [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Arctic Wolf – Canada · **75** · 🆕
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/817744) – Gradle – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
+- [Senior Human Environment Consultant](https://haszno.com/hu/allasok/kulso/817743) – Wood – Canada · **75** · 🆕
+- [Principal Consultant – TCFD and ESG](https://haszno.com/hu/allasok/kulso/817742) – Wood – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **75** · 🆕
+- [Senior Consultant - Transmission Planning](https://haszno.com/hu/allasok/kulso/817754) – Qualus – Canada · **70** · 🆕
+- [Discipline Lead, Human Environment (British Columbia) - Work from Anywhere in Ca](https://haszno.com/hu/allasok/kulso/817761) – Wood – Canada · **75** · 🆕
+- [Contracts Administrator](https://haszno.com/hu/allasok/kulso/817756) – Wood – Canada · **75** · 🆕
+- [Community Engagement Specialist (British Columbia) - Work from Anywhere in Canad](https://haszno.com/hu/allasok/kulso/817764) – Wood – Canada · **75** · 🆕
+- [Canadian Commercial Manager](https://haszno.com/hu/allasok/kulso/817778) – Sipcam Agro USA – Canada · **70** · 🆕
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
 - [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/814726) – Samsara – Canada · remote · **78** · 🆕
@@ -98,9 +108,9 @@ Haszno Score: **65**/100
 
 ## Altra (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **65**
+- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **63**
 
 ## AmerisourceBergen (3)
 
@@ -159,6 +169,12 @@ Haszno Score: **71**/100
 - [Lead Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/642848) – Canada · remote · **71**
 - [Lead Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/642842) – Canada · remote · **73**
 
+## Arctic Wolf (1)
+
+Haszno Score: **75**/100
+
+- [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Canada · **75** · 🆕
+
 ## Arcturus Consulting Services (1)
 
 Haszno Score: **65**/100
@@ -215,9 +231,9 @@ Haszno Score: **63**/100
 
 ## BMO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **65**
+- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **68**
 
 ## Brafton (2)
 
@@ -257,6 +273,12 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Principal Architect](https://haszno.com/hu/allasok/kulso/626862) – Canada · **65**
+
+## Cardata (1)
+
+Haszno Score: **70**/100
+
+- [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Canada · **70** · 🆕
 
 ## CBI Home Health (1)
 
@@ -374,9 +396,9 @@ Haszno Score: **73**/100
 
 ## Cyera (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **68**
+- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **70**
 
 ## D2L (3)
 
@@ -608,6 +630,12 @@ Haszno Score: **73**/100
 - [Senior Software Development Engineer](https://haszno.com/hu/allasok/kulso/630847) – Canada · remote · **73**
 - [Software Development Engineer](https://haszno.com/hu/allasok/kulso/630836) – Canada · remote · **73**
 - [Staff Software Development Engineer](https://haszno.com/hu/allasok/kulso/630829) – Canada · remote · **73**
+
+## Gradle (1)
+
+Haszno Score: **70**/100
+
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/817744) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
 
 ## Grafana Labs (1)
 
@@ -983,12 +1011,6 @@ Haszno Score: **73**/100
 
 - [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Canada · **73**
 
-## National Bank of Canada (1)
-
-Haszno Score: **67**/100
-
-- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **67**
-
 ## National General Management Corp (1)
 
 Haszno Score: **73**/100
@@ -1165,6 +1187,12 @@ Haszno Score: **73**/100
 
 - [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **73**
 
+## Qualus (1)
+
+Haszno Score: **70**/100
+
+- [Senior Consultant - Transmission Planning](https://haszno.com/hu/allasok/kulso/817754) – Canada · **70** · 🆕
+
 ## Quince (1)
 
 Haszno Score: **84**/100
@@ -1179,9 +1207,9 @@ Haszno Score: **73**/100
 
 ## Revolution Medicines (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **66**
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **68**
 
 ## Ricoh (1)
 
@@ -1239,6 +1267,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Senior Data Engineer, Embedded](https://haszno.com/hu/allasok/kulso/752333) – Canada · **73**
+
+## Sipcam Agro USA (1)
+
+Haszno Score: **70**/100
+
+- [Canadian Commercial Manager](https://haszno.com/hu/allasok/kulso/817778) – Canada · **70** · 🆕
 
 ## Sky High ERP (1)
 
@@ -1389,9 +1423,9 @@ Haszno Score: **71**/100
 
 ## Tiger Analytics (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Canada · **65**
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Canada · **63**
 
 ## Torc Robotics (1)
 
@@ -1532,6 +1566,16 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Sales Channel/Affiliate Manager (Microsoft Dynamics Partner &amp; Alliance Manager)](https://haszno.com/hu/allasok/kulso/802565) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
+
+## Wood (5)
+
+Haszno Score: **75**/100
+
+- [Community Engagement Specialist (British Columbia) - Work from Anywhere in Canad](https://haszno.com/hu/allasok/kulso/817764) – Canada · **75** · 🆕
+- [Discipline Lead, Human Environment (British Columbia) - Work from Anywhere in Ca](https://haszno.com/hu/allasok/kulso/817761) – Canada · **75** · 🆕
+- [Contracts Administrator](https://haszno.com/hu/allasok/kulso/817756) – Canada · **75** · 🆕
+- [Senior Human Environment Consultant](https://haszno.com/hu/allasok/kulso/817743) – Canada · **75** · 🆕
+- [Principal Consultant – TCFD and ESG](https://haszno.com/hu/allasok/kulso/817742) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **75** · 🆕
 
 ## Workleap (3)
 

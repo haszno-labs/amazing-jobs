@@ -1,11 +1,14 @@
 # Australia – Ausztrália
 
-101 open jobs · 58 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+104 open jobs · 61 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – HB Travels – Australia · **73** · 🆕
+- [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Getaway Travel Agency – Australia · **77** · 🆕
+- [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – PowerData Group Consulting – Australia · **70** · 🆕
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
 - [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – LeoLabs – Australia · **70** · 🆕
@@ -170,6 +173,12 @@ Haszno Score: **73**/100
 
 - [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **73**
 
+## Getaway Travel Agency (1)
+
+Haszno Score: **77**/100
+
+- [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Australia · **77** · 🆕
+
 ## GitLab (2)
 
 Haszno Score: **81**/100
@@ -207,6 +216,12 @@ Haszno Score: **72**/100
 
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **72**
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **72**
+
+## HB Travels (1)
+
+Haszno Score: **73**/100
+
+- [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – Australia · **73** · 🆕
 
 ## Humanforce (1)
 
@@ -308,6 +323,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **73**
+
+## PowerData Group Consulting (1)
+
+Haszno Score: **70**/100
+
+- [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – Australia · **70** · 🆕
 
 ## Precision Medicine Group (1)
 

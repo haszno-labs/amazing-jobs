@@ -1,17 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,821 open jobs · 2,229 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+4,814 open jobs · 2,224 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## MAN Components s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **73**
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**
 
 ## MAN Truck &amp; Bus Slovakia s.r.o. (6)
 
@@ -191,11 +184,10 @@ Haszno Score: **72**/100
 - [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/582331) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **71**
 - [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **74**
 
-## Martur Slovakia Automotive Seating and Interiors s. r. o. (2)
+## Martur Slovakia Automotive Seating and Interiors s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **68**
 - [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **71**
 
 ## MAS express s.r.o. (2)
@@ -989,12 +981,6 @@ Haszno Score: **69**/100
 Haszno Score: **76**/100
 
 - [Krupiérka/Krupiér , Barmanka/Barman](https://haszno.com/hu/allasok/kulso/555877) – RIO CLUB MALANTA, Malanta, Nitrianske Hrnčiarovce · **76**
-
-## MOTI s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **65**
 
 ## MOTOKOM SLOVAKIA s. r. o. (5)
 
@@ -6435,12 +6421,6 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Skladník / skladníčka](https://haszno.com/hu/allasok/kulso/580681) – Lieskovec · **69**
-
-## VanDrack SK s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **65**
 
 ## Varexpres s.r.o. (1)
 

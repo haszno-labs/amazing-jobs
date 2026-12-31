@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-212 open jobs · 113 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+214 open jobs · 115 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Social Media Virtual Assistant](https://haszno.com/hu/allasok/kulso/817653) – Toplent – Philippines · **73** · 🆕
+- [Strike Credentialing Specialist](https://haszno.com/hu/allasok/kulso/817664) – The People Avenue – Philippines · **70** · 🆕
 - [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Peak Support – Philippines · **73** · 🆕
 - [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – One Behavioral – Philippines · **70** · 🆕
 - [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/808184) – Pemo – Philippines · **70** · 🆕
@@ -306,9 +308,9 @@ Haszno Score: **65**/100
 
 ## Hireframe (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **65**
+- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **63**
 
 ## Horizon Advisors (1)
 
@@ -348,9 +350,9 @@ Haszno Score: **64**/100
 
 ## Keystone Bookkeepers (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **65**
+- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **63**
 
 ## Kinsta (2)
 
@@ -365,7 +367,7 @@ Haszno Score: **71**/100
 
 - [Full-time Sales Consultant](https://haszno.com/hu/allasok/kulso/798448) – Philippines · **73**
 - [Executive Assistant to the CEO](https://haszno.com/hu/allasok/kulso/747729) – Philippines · **73**
-- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **68**
+- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **66**
 
 ## Level 9 Virtual (1)
 
@@ -599,9 +601,9 @@ Haszno Score: **70**/100
 
 ## Simplex Health (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **65**
+- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **63**
 
 ## SmartScale360 (1)
 
@@ -714,12 +716,24 @@ Haszno Score: **65**/100
 
 - [CRO &amp; Google Analytics Specialist](https://haszno.com/hu/allasok/kulso/647945) – Philippines · **65**
 
+## The People Avenue (1)
+
+Haszno Score: **70**/100
+
+- [Strike Credentialing Specialist](https://haszno.com/hu/allasok/kulso/817664) – Philippines · **70** · 🆕
+
 ## Thumbtack (2)
 
 Haszno Score: **83**/100
 
 - [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **84**
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82**
+
+## Toplent (1)
+
+Haszno Score: **73**/100
+
+- [Social Media Virtual Assistant](https://haszno.com/hu/allasok/kulso/817653) – Philippines · **73** · 🆕
 
 ## TTEC Digital (1)
 

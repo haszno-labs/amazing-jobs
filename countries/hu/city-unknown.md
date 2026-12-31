@@ -238,9 +238,9 @@ Haszno Score: **72**/100
 
 ## Belotti General Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **75**
+- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73**
 
 ## Bepatech Kft. (1)
 
@@ -1663,7 +1663,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Hungary · **70** · 🆕
+- [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Hungary · **70**
 
 ## Pont Systems Zrt. (2)
 
@@ -1714,9 +1714,9 @@ Haszno Score: **71**/100
 
 ## Pro Coffee Gear (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **74**
+- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **77**
 
 ## Pro Futuro Consulting (1)
 

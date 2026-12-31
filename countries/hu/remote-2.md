@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,483 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+3,483 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Thomson Reuters (1)
-
-Haszno Score: **71**/100
-
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **71**
 
 ## ThreatDown (1)
 
@@ -40,9 +34,9 @@ Haszno Score: **70**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **74**
 
 ## Timeleft (1)
 

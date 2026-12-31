@@ -1,8 +1,13 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 70/100
+22 open jobs · 12 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – Getaway Travel Agency – New Zealand · **77** · 🆕
+- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – medpace – New Zealand · **70** · 🆕
 
 ## Bring On Monday (1)
 
@@ -24,6 +29,12 @@ Haszno Score: **71**/100
 Haszno Score: **63**/100
 
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **63**
+
+## Getaway Travel Agency (1)
+
+Haszno Score: **77**/100
+
+- [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – New Zealand · **77** · 🆕
 
 ## Halter (8)
 
@@ -49,6 +60,12 @@ Haszno Score: **69**/100
 Haszno Score: **65**/100
 
 - [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **65**
+
+## medpace (1)
+
+Haszno Score: **70**/100
+
+- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **70** · 🆕
 
 ## Productive Playhouse (1)
 

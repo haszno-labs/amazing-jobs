@@ -1,22 +1,10 @@
 # Sweden – Svédország
 
-11,263 open jobs · 2,595 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
+11,256 open jobs · 2,588 companies · Haszno Score 76/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
-
-## God Assistans i Mitt AB (7)
-
-Haszno Score: **82**/100
-
-- [Personlig assistent sökes till tonårskille på Kungsholmen](https://haszno.com/hu/allasok/kulso/779636) – Stockholm · **84**
-- [Personliga assistenter sökes till ung kille i Kista 25%](https://haszno.com/hu/allasok/kulso/638944) – Stockholm · **82**
-- [Deltidstjänst som personlig assistent norr om Åkersberga/Vallentuna](https://haszno.com/hu/allasok/kulso/608286) – Vallentuna · **82**
-- [Personlig assistent till 21 årig tjej i Solna/Sundbyberg på deltid](https://haszno.com/hu/allasok/kulso/577811) – Solna · **82**
-- [Personlig Assistent sökes till man i centrala Nyköping](https://haszno.com/hu/allasok/kulso/541407) – Nyköping · **82**
-- [Assistent sökes till man i Hägersten - Extra jobb](https://haszno.com/hu/allasok/kulso/541292) – Stockholm · **82**
-- [Personlig assistent sökes till aktiv kille i Nacka](https://haszno.com/hu/allasok/kulso/541265) – Nacka · **82**
 
 ## God Assistans i Norr AB (6)
 
@@ -1721,12 +1709,26 @@ Haszno Score: **75**/100
 - [Grillpersona](https://haszno.com/hu/allasok/kulso/654841) – Upplands Väsby · **73**
 - [Kassapersonal](https://haszno.com/hu/allasok/kulso/654837) – Upplands Väsby · **76**
 
-## Ideal BM AB (2)
+## Ideal BM AB (16)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Sjuksköterska till barnakutmottagning i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809041) – Uppsala · **76** · 🆕
-- [Intensivvårdssjuksköterska i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809039) – Uppsala · **76** · 🆕
+- [Resande socionom - Barn &amp; unga – Upptäck Sverige och utvecklas som konsult!](https://haszno.com/hu/allasok/kulso/816839) – Stockholm · **80** · 🆕
+- [Resande sjuksköterska – Upptäck Sverige, utvecklas med hög ersättning](https://haszno.com/hu/allasok/kulso/816838) – Stockholm · **82** · 🆕
+- [Sjuksköterska inom hematologi och njurmedicin i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/816837) – Örnsköldsvik · **80** · 🆕
+- [Specialistläkare inom radiologi i Göteborg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816836) – Göteborg · **80** · 🆕
+- [Specialistläkare i allmänmedicin i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816835) – Sundsvall · **78** · 🆕
+- [Sjuksköterska inom onkologisk vård i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816834) – Sundsvall · **80** · 🆕
+- [Intensivvårdssjuksköterska i Växjö konsultuppdrag](https://haszno.com/hu/allasok/kulso/816833) – Växjö · **78** · 🆕
+- [Sjuksköterska till ortopedi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816832) – Gotland · **80** · 🆕
+- [Anestesisjuksköterska i Ljungby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816831) – Ljungby · **78** · 🆕
+- [Sjuksköterska inom kirurgi och urologi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816830) – Gotland · **78** · 🆕
+- [Sjuksköterska inom medicinsk akutvård i Halmstad konsultuppdrag](https://haszno.com/hu/allasok/kulso/816829) – Halmstad · **78** · 🆕
+- [Sjuksköterska till akutmottagning i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816828) – Varberg · **80** · 🆕
+- [Specialistläkare inom ögonsjukdomar i Örebro konsultuppdrag](https://haszno.com/hu/allasok/kulso/816827) – Örebro · **78** · 🆕
+- [Sjuksköterska inom kirurgisk vård i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816826) – Varberg · **80** · 🆕
+- [Sjuksköterska till barnakutmottagning i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809041) – Uppsala · **78** · 🆕
+- [Intensivvårdssjuksköterska i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809039) – Uppsala · **78** · 🆕
 
 ## Ideella fören LOs folkhögskola Runö med firmaRun (2)
 
@@ -3060,7 +3062,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **67**/100
 
-- [Personliga assistenter Storhaga](https://haszno.com/hu/allasok/kulso/805524) – Ljusdal · **67** · 🆕
+- [Personliga assistenter Storhaga](https://haszno.com/hu/allasok/kulso/805524) – Ljusdal · **67**
 
 ## Keemchi AB (1)
 
@@ -6962,24 +6964,3 @@ Haszno Score: **83**/100
 Haszno Score: **69**/100
 
 - [Nordiska Folkhögskolan söker kreativ och erfaren kökschef](https://haszno.com/hu/allasok/kulso/676388) – Kungälv · **69**
-
-## Nordkalk Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Operatör till Kalkproduktion Storugns AB](https://haszno.com/hu/allasok/kulso/610589) – Gotland · **64**
-
-## Nordmalings kommun (2)
-
-Haszno Score: **71**/100
-
-- [Boendehandledare till Hantverkargatans gruppbostad LSS](https://haszno.com/hu/allasok/kulso/754150) – Nordmaling · **74**
-- [HR strateg, inriktning kompetensförsörjning](https://haszno.com/hu/allasok/kulso/615503) – Nordmaling · **67**
-
-## Nordrest Holding AB (3)
-
-Haszno Score: **81**/100
-
-- [Självständig superkock med oslagbart driv? Vi måste snacka!](https://haszno.com/hu/allasok/kulso/791299) – Jönköping · **82**
-- [Restaurangbiträde](https://haszno.com/hu/allasok/kulso/787349) – Ödeshög · **80**
-- [Sprudlande glatt restaurangbiträde med oslagbart kundfokus?](https://haszno.com/hu/allasok/kulso/577514) – Linköping · **80**

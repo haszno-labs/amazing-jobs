@@ -3327,9 +3327,9 @@ Haszno Score: **62**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/670074) – Italy · remote · **80**
+- [Senior Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/670074) – Italy · remote · **78**
 
 ## Welo Global (1)
 
