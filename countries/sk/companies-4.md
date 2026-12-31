@@ -2748,13 +2748,12 @@ Haszno Score: **76**/100
 
 - [Procesný inžinier kvality](https://haszno.com/hu/allasok/kulso/565547) – Pražská 33, Mlynárce, Nitra · **76**
 
-## Smart Dental Clinic s.r.o. (3)
+## Smart Dental Clinic s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Čeľustný ortopéd- spolupráca s podielovým modelom](https://haszno.com/hu/allasok/kulso/805571) – Údernícka, Petržalka, Bratislava · **84**
 - [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/590249) – Údernícka 7, Petržalka · **75**
-- [Čeľustný ortopéd- spolupráca s podielovým modelom](https://haszno.com/hu/allasok/kulso/588237) – Údernícka, Petržalka, Bratislava · **65**
 
 ## Smart Lines s. r. o. (1)
 
@@ -3145,12 +3144,11 @@ Haszno Score: **74**/100
 
 - [Zoraďovač/ka - nastavovač/ka strojov](https://haszno.com/hu/allasok/kulso/585579) – Levice, Levice · **74**
 
-## Spin Master (2)
+## Spin Master (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **71**
-- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **64**
 
 ## Spin Master International B.V. (3)
 
@@ -5418,15 +5416,14 @@ Haszno Score: **79**/100
 - [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **79**
 - [Garančný technik pre značku Toyota (M/Ž)](https://haszno.com/hu/allasok/kulso/582280) – Lamačská cesta, Bratislava · **79**
 
-## TOMARK, s.r.o. (13)
+## TOMARK, s.r.o. (12)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Plánovač výroby v leteckej divízii](https://haszno.com/hu/allasok/kulso/805409) – Prešov-Priemyselný obvod Nižná Šebastová · **86**
 - [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/805407) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **84**
 - [Obchodný manažér (m/ž)](https://haszno.com/hu/allasok/kulso/796368) – Strojnícka 5, Šarišské Lúky, Ľubotice · **86**
 - [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
-- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Zvárač CO2 (m/ž)](https://haszno.com/hu/allasok/kulso/584444) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **79**
 - [Sústružník- strojársky pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/582591) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **79**
@@ -6444,15 +6441,14 @@ Haszno Score: **78**/100
 - [Správca budov a majetku](https://haszno.com/hu/allasok/kulso/585626) – Žilina · **79**
 - [Stavbyvedúci - vodohospodárske a líniové stavby](https://haszno.com/hu/allasok/kulso/574709) – Žilinský kraj · **79**
 
-## VAILLANT GROUP Heat Pump Production s.r.o. (6)
+## VAILLANT GROUP Heat Pump Production s.r.o. (5)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – Senica · **86** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **81**
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **81**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
-- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **77**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**
 
 ## Vaillant Industrial Slovakia s.r.o. (4)

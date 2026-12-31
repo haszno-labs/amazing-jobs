@@ -1,23 +1,10 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 424 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Rocket Money (2)
-
-Haszno Score: **70**/100
-
-- [Senior Producer](https://haszno.com/hu/allasok/kulso/670322) – United States · remote · **71**
-- [Team Leader, Engineering - Financial Connections](https://haszno.com/hu/allasok/kulso/670314) – United States · remote · **69**
-
-## Rockin B Farms (1)
-
-Haszno Score: **66**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/702397) – Edna, TX · **66**
 
 ## Rockin H Farm &amp; Ranch LLC (1)
 
@@ -4235,11 +4222,11 @@ Haszno Score: **65**/100
 
 ## Storyblok (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Account Executive - USA (California)](https://haszno.com/hu/allasok/kulso/656858) – United States · remote · **78**
-- [Account Executive - USA (Chicago)](https://haszno.com/hu/allasok/kulso/656857) – United States · remote · **78**
-- [Senior Global Partner Specialist - USA](https://haszno.com/hu/allasok/kulso/656856) – United States · remote · **76**
+- [Account Executive - USA (California)](https://haszno.com/hu/allasok/kulso/656858) – United States · remote · **76**
+- [Account Executive - USA (Chicago)](https://haszno.com/hu/allasok/kulso/656857) – United States · remote · **76**
+- [Senior Global Partner Specialist - USA](https://haszno.com/hu/allasok/kulso/656856) – United States · remote · **74**
 
 ## Stracener Farming Company (1)
 
@@ -5419,7 +5406,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Network Platform Engineer](https://haszno.com/hu/allasok/kulso/788451) – United States · **73** · 🆕
+- [Network Platform Engineer](https://haszno.com/hu/allasok/kulso/788451) – United States · **73**
 
 ## TELUS (1)
 
@@ -5476,7 +5463,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/788447) – United States · **70** · 🆕
+- [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/788447) – United States · **70**
 
 ## Tennessee Wholesale Nursery LLC (1)
 
@@ -8697,7 +8684,7 @@ Haszno Score: **81**/100
 
 - [Senior VDC Engineer, M&amp;P](https://haszno.com/hu/allasok/kulso/802642) – United States · **83** · 🆕
 - [BIM Detailer, M&amp;P](https://haszno.com/hu/allasok/kulso/802634) – United States · **83** · 🆕
-- [VDC Project Manager, M&amp;P](https://haszno.com/hu/allasok/kulso/788417) – United States · **83** · 🆕
+- [VDC Project Manager, M&amp;P](https://haszno.com/hu/allasok/kulso/788417) – United States · **83**
 - [VDC Director](https://haszno.com/hu/allasok/kulso/747734) – United States · **83**
 - [Enterprise Account Executive, Owners Vertical](https://haszno.com/hu/allasok/kulso/666427) – United States · **78**
 - [Senior VDC Engineer, Electrical](https://haszno.com/hu/allasok/kulso/662111) – United States · **78**
@@ -9526,7 +9513,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Regional Vice President, New Client Development](https://haszno.com/hu/allasok/kulso/788457) – United States · **75** · 🆕
+- [Regional Vice President, New Client Development](https://haszno.com/hu/allasok/kulso/788457) – United States · **75**
 - [Sr Content Manager](https://haszno.com/hu/allasok/kulso/666358) – United States · **70**
 - [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **68**
 
@@ -10919,9 +10906,9 @@ Haszno Score: **77**/100
 
 ## YNAB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Relentlessly Curious Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/504773) – USA · **65**
+- [Relentlessly Curious Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/504773) – USA · **62**
 
 ## Yoder Family Farms (1)
 

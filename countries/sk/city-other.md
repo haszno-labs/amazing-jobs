@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,730 open jobs
+1,728 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1387,7 +1387,7 @@
 
 - [Hľadáš prácu od pondelka do piatku? \| Výpomoc na hraničnom priechode Brodské](https://haszno.com/hu/allasok/kulso/584257) – PROPLUSCO spol. s r. o. – Kúty · **76**
 - [Výpravca / Výpravkyňa pre obvod NŽST Kúty](https://haszno.com/hu/allasok/kulso/576528) – Železnice Slovenskej republiky – Kúty · **73**
-- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – PROPLUSCO spol. s r. o. – Kúty · **68**
+- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – PROPLUSCO spol. s r. o. – Kúty · **63**
 
 ## Kvačany (1)
 
@@ -2116,10 +2116,9 @@
 - [Agronóm/agronómka pre zavlažované plochy](https://haszno.com/hu/allasok/kulso/582002) – EXATA GROUP, a.s. – Orechová Potôň · **81**
 - [Technik / montér klimatizácií a tepelných čerpadiel](https://haszno.com/hu/allasok/kulso/594914) – Masterklima trade s.r.o. – Orechová Potôň · **67**
 
-## Oščadnica (2)
+## Oščadnica (1)
 
 - [Kuchár/rka](https://haszno.com/hu/allasok/kulso/805689) – CHRYZOPAS, s.r.o. – Oščadnica · **84**
-- [Kuchár/rka](https://haszno.com/hu/allasok/kulso/592335) – CHRYZOPAS, s.r.o. – Oščadnica · **75**
 
 ## Osrblie (2)
 
@@ -2328,7 +2327,7 @@
 
 - [Nočný skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585345) – Hossa family, s. r. o. – Družstevná 38, Prešov-Nižná Šebastová · **69**
 
-## Prešov-Priemyselný obvod Nižná Šebastová (13)
+## Prešov-Priemyselný obvod Nižná Šebastová (12)
 
 - [Plánovač výroby v leteckej divízii](https://haszno.com/hu/allasok/kulso/805409) – TOMARK, s.r.o. – Prešov-Priemyselný obvod Nižná Šebastová · **86**
 - [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/805407) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **84**
@@ -2341,7 +2340,6 @@
 - [Zváranie TIG (letecká výroba)](https://haszno.com/hu/allasok/kulso/582585) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **79**
 - [Vodič a skladník v sklade sladkostí](https://haszno.com/hu/allasok/kulso/567015) – AKORD distribučná s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **76**
 - [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
-- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – TOMARK, s.r.o. – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 
 ## Prešov-Šarišské Lúky (1)

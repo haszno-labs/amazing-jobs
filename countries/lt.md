@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-5 open jobs · 5 companies · Haszno Score 64/100 · 🆕 1 new in 24 h
+4 open jobs · 4 companies · Haszno Score 64/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **65**/100
 
 - [Partner Technology Strategist – AI &amp; Azure (junior)](https://haszno.com/hu/allasok/kulso/662015) – Lithuania · **65**
-
-## PHOENIX Business Services (1)
-
-Haszno Score: **65**/100
-
-- [Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/574937) – Vilnius, Vilniaus, Lithuania · **65**
 
 ## Saige Consulting - Europe (1)
 

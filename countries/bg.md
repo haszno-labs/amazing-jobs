@@ -1,14 +1,13 @@
 # Bulgaria – Bulgária
 
-1,073 open jobs · 392 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+1,073 open jobs · 392 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Mindrift – Bulgaria · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Mindrift – Bulgaria · **77** · 🆕
-- [Ads Quality Rater - Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/790064) – Welo Global – Bulgaria · remote · **63** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -429,7 +428,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **63**/100
 
-- [Ads Quality Rater - Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/790064) – Bulgaria · remote · **63** · 🆕
+- [Ads Quality Rater - Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/790064) – Bulgaria · remote · **63**
 
 ## А.П.Бюти компани ЕООД (1)
 

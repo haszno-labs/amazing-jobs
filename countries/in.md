@@ -1,10 +1,10 @@
 # India
 
-341 open jobs · 229 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+340 open jobs · 228 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – Embrace Software Inc – India · **78** · 🆕
 - [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – Fortive – India · **77** · 🆕
@@ -29,9 +29,6 @@
 - [Young Minds](https://haszno.com/hu/allasok/kulso/793758) – OBEROI LAW CHAMBERS – India · **70** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/790520) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – Unilever – India · **77** · 🆕
-- [PPC Manager](https://haszno.com/hu/allasok/kulso/788427) – Maker Lab – India · **73** · 🆕
-- [SDE III - Backend](https://haszno.com/hu/allasok/kulso/788430) – Sun King – India · **73** · 🆕
-- [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Deloitte – Pune Division, Maharashtra, India · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -371,7 +368,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Pune Division, Maharashtra, India · **78** · 🆕
+- [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/786535) – Pune Division, Maharashtra, India · **78**
 - [AM&amp;C-Gen AI, Software Engineer III](https://haszno.com/hu/allasok/kulso/777995) – Chennai, Tamil Nadu, India · **78**
 
 ## Delta Exchange (1)
@@ -538,12 +535,6 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Sales Recruiter](https://haszno.com/hu/allasok/kulso/602830) – India · **70**
-
-## Galaxigo (1)
-
-Haszno Score: **63**/100
-
-- [AI Chatbot &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/574931) – New Delhi, Delhi, India · **63**
 
 ## GE HealthCare (1)
 
@@ -775,9 +766,9 @@ Haszno Score: **71**/100
 
 ## LiveRamp (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **73**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **68**
 
 ## Lux Decor Collection (1)
 
@@ -802,7 +793,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [PPC Manager](https://haszno.com/hu/allasok/kulso/788427) – India · **73** · 🆕
+- [PPC Manager](https://haszno.com/hu/allasok/kulso/788427) – India · **73**
 
 ## Marriott International (1)
 
@@ -1298,7 +1289,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [SDE III - Backend](https://haszno.com/hu/allasok/kulso/788430) – India · **73** · 🆕
+- [SDE III - Backend](https://haszno.com/hu/allasok/kulso/788430) – India · **73**
 - [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – India · **73**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – India · **73**
 

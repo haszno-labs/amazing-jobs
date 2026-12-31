@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-132 open jobs · 89 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+131 open jobs · 89 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,13 +83,12 @@ Haszno Score: **68**/100
 
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **68**
 
-## ČSOB Finančná skupina (5)
+## ČSOB Finančná skupina (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805397) – Košický kraj · **76** · 🆕
 - [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – Prešovský kraj, Košický kraj · **76**
-- [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **67**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **71**
 - [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **71**
 

@@ -1,17 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,865 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+4,856 open jobs · 2,230 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## MAN Components s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **73**
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**
 
 ## MAN Truck &amp; Bus Slovakia s.r.o. (6)
 
@@ -64,8 +57,9 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (39)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Hlohovec · **78** · 🆕
 - [Brigáda pre mladých, starších, pracujúcich aj študentov (m/ž) - Letisko - skúšanie autosedačiek](https://haszno.com/hu/allasok/kulso/774127) – Košice · **76**
 - [Strojný mechanik / zámočník (M/Ž)](https://haszno.com/hu/allasok/kulso/756909) – Zvolen · **73**
 - [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/756877) – Topoľčany, okres Topolčany · **76**
@@ -90,7 +84,6 @@ Haszno Score: **72**/100
 - [Balič/ka v Malackách! Doprava zo smerov - Skalica, Holíč, Senica, Gbely, Vysoká pri Morave...! Ref.č.\: (8763\*5.001)](https://haszno.com/hu/allasok/kulso/585284) – Malacky · **69**
 - [Zamestnaj sa ako balič/ka v Malackách so zabezpečenou dopravou zo smerov Skalica, Holíč!Plat do 1200 eur!](https://haszno.com/hu/allasok/kulso/576350) – Bratislavský kraj · **69**
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/546512) – Čadca · **57**
-- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/545786) – Hlohovec · **69**
 - [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Krompachy, Košický kraj · **64**
 - [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **62**
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/545401) – Čadca · **57**
@@ -2926,7 +2919,7 @@ Haszno Score: **74**/100
 
 ## PROPLUSCO spol. s r. o. (31)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Jednodňová brigáda v Trnave \| Skenovanie štítkov na oblečení \| 8. 1. 2027](https://haszno.com/hu/allasok/kulso/787249) – Trnava · **74**
 - [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74**
@@ -2946,8 +2939,8 @@ Haszno Score: **72**/100
 - [Zvárač/Zváračka - Zámočník/Zámočníčka s nástupným bonusom 500 EUR - s ubytovaním pri Nitre](https://haszno.com/hu/allasok/kulso/585584) – Čab · **73**
 - [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **74**
 - [Vodič/ka VZV/retraku v Malackách s platom aj 1600 EUR s nástupom ihneď a možnosťou dopravy.](https://haszno.com/hu/allasok/kulso/582284) – Malacky · **73**
-- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **68**
-- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – Kúty · **68**
+- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **63**
+- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – Kúty · **63**
 - [Elektrikár/ka, elektro-údržba, obsluha technologických zariadení](https://haszno.com/hu/allasok/kulso/575173) – Šuja · **73**
 - [Máš VZV preukaz? Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/575099) – Bratislava · **69**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
@@ -4493,12 +4486,11 @@ Haszno Score: **67**/100
 
 - [Masér/masérka](https://haszno.com/hu/allasok/kulso/609104) – Kúpeľná 107/1, Dudince · **67**
 
-## Smart Dental Clinic s.r.o. (2)
+## Smart Dental Clinic s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **84**/100
 
 - [Čeľustný ortopéd- spolupráca s podielovým modelom](https://haszno.com/hu/allasok/kulso/805571) – Údernícka, Petržalka, Bratislava · **84**
-- [Čeľustný ortopéd- spolupráca s podielovým modelom](https://haszno.com/hu/allasok/kulso/588237) – Údernícka, Petržalka, Bratislava · **65**
 
 ## Smart SK, s. r. o. (3)
 
@@ -5867,15 +5859,14 @@ Haszno Score: **80**/100
 - [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **82**
 - [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **77**
 
-## TOMARK, s.r.o. (11)
+## TOMARK, s.r.o. (10)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Plánovač výroby v leteckej divízii](https://haszno.com/hu/allasok/kulso/805409) – Prešov-Priemyselný obvod Nižná Šebastová · **86**
 - [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/805407) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **84**
 - [Obchodný manažér (m/ž)](https://haszno.com/hu/allasok/kulso/796368) – Strojnícka 5, Šarišské Lúky, Ľubotice · **86**
 - [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
-- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **70**
 - [Zvárač CO2 (m/ž)](https://haszno.com/hu/allasok/kulso/584444) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **79**
 - [Sústružník- strojársky pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/582591) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **79**

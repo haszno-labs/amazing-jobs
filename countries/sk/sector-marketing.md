@@ -1,8 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-897 open jobs · 521 companies · Haszno Score 73/100
+897 open jobs · 521 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/806079) – Manuvia, a. s. – Bratislava · **78** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1753,8 +1757,9 @@ Haszno Score: **78**/100
 
 ## Manuvia, a. s. (13)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/806079) – Bratislava · **78** · 🆕
 - [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **71**
 - [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Hlohovec · **76**
 - [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **71**
@@ -1763,7 +1768,6 @@ Haszno Score: **70**/100
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **71**
 - [Práca pri Prešove - Župčany- operátor/ka výroby elektrických zariadení (349\*5.002) stredná škola podmienkou!!!vlastná doprava !!!](https://haszno.com/hu/allasok/kulso/574680) – Prešov · **61**
 - [Pracovník/čka výroby na vstrekolisy – stabilná práca v trojzmennom režime v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/567186) – Považská Bystrica · **66**
-- [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/545785) – Bratislava · **69**
 - [Prémiový bankový poradca (m/ž) – až 12 platov navyše na odmenách!](https://haszno.com/hu/allasok/kulso/545783) – Žilina · **73**
 - [Produkčný a marketingový koordinátor pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545597) – Bratislava · **62**
 - [Nákupca pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545404) – Bratislava · **69**

@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-163 open jobs · 102 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+164 open jobs · 103 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
@@ -17,11 +17,6 @@
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mindrift – Mexico · **77** · 🆕
 - [Senior Data Engineer (TypeScript) - Real Estate - Mexico](https://haszno.com/hu/allasok/kulso/795539) – Truelogic – Mexico · remote · **84** · 🆕
 - [Senior Engineer Software - International](https://haszno.com/hu/allasok/kulso/787080) – Paylocity – Guadalajara, Jalisco, Mexico · **75** · 🆕
-- [Docente virtual de Organización de Eventos - Jornada AM](https://haszno.com/hu/allasok/kulso/788435) – Aprende Institute – Mexico · **77** · 🆕
-- [Bilingual Interpreter (Italian / English)](https://haszno.com/hu/allasok/kulso/788440) – Datamark, Inc. – Mexico · **81** · 🆕
-- [Docente Instalaciones eléctricas virtual Jornada AM](https://haszno.com/hu/allasok/kulso/788449) – Aprende Institute – Mexico · **77** · 🆕
-- [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Welo Global – Mexico · remote · **83** · 🆕
-- [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Aprende Institute – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -60,9 +55,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Mexico · **77** · 🆕
-- [Docente Instalaciones eléctricas virtual Jornada AM](https://haszno.com/hu/allasok/kulso/788449) – Mexico · **77** · 🆕
-- [Docente virtual de Organización de Eventos - Jornada AM](https://haszno.com/hu/allasok/kulso/788435) – Mexico · **77** · 🆕
+- [Docente Cosmetología virtual](https://haszno.com/hu/allasok/kulso/788461) – Mexico · **77**
+- [Docente Instalaciones eléctricas virtual Jornada AM](https://haszno.com/hu/allasok/kulso/788449) – Mexico · **77**
+- [Docente virtual de Organización de Eventos - Jornada AM](https://haszno.com/hu/allasok/kulso/788435) – Mexico · **77**
 - [Docente Virtual de Mecánica Automotriz](https://haszno.com/hu/allasok/kulso/784244) – Mexico · **77**
 - [Experto en Marketing Digital Remoto](https://haszno.com/hu/allasok/kulso/783656) – Mexico · **77**
 
@@ -200,7 +195,13 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Bilingual Interpreter (Italian / English)](https://haszno.com/hu/allasok/kulso/788440) – Mexico · **81** · 🆕
+- [Bilingual Interpreter (Italian / English)](https://haszno.com/hu/allasok/kulso/788440) – Mexico · **81**
+
+## Deloitte (1)
+
+Haszno Score: **76**/100
+
+- [Lider Técnico (IA)](https://haszno.com/hu/allasok/kulso/806640) – México, Mexico · **76**
 
 ## DIDI Global (1)
 
@@ -655,7 +656,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Mexico · remote · **83** · 🆕
+- [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Mexico · remote · **83**
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80**
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **78**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **74**

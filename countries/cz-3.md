@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,789 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,781 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Projekce Guňka s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Inženýr/Inženýrka projektant/projektantka inženýrských děl](https://haszno.com/hu/allasok/kulso/564946) – Ostrava · **70**
-
-## Proks Plastic, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [obslužný personál](https://haszno.com/hu/allasok/kulso/558748) – Obříství · **67**
 
 ## Propagační podnik Hradec Králové s.r.o. (9)
 
@@ -6051,10 +6039,10 @@ Haszno Score: **64**/100
 
 ## uLékaře.cz s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **70**
-- [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **80**
+- [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **77**
 
 ## ULLMANNA (1)
 

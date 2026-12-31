@@ -1,8 +1,12 @@
 # Senica · Slovakia – Szlovákia
 
-42 open jobs · 23 companies · Haszno Score 75/100
+41 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **86** · 🆕
 
 ## 1.day s.r.o. (1)
 
@@ -144,15 +148,14 @@ Haszno Score: **74**/100
 
 - [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **74**
 
-## VAILLANT GROUP Heat Pump Production s.r.o. (6)
+## VAILLANT GROUP Heat Pump Production s.r.o. (5)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – Senica · **86** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **81**
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **81**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
-- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **77**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)

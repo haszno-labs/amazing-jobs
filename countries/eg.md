@@ -1,14 +1,13 @@
 # Egypt – Egyiptom
 
-25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
 - [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **73** · 🆕
-- [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – HYPR Service – Egypt · **77** · 🆕
 
 ## Borders &amp; Gates (1)
 
@@ -37,10 +36,10 @@ Haszno Score: **65**/100
 
 ## Deloitte (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80**
-- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **78**
+- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **73**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
 
 ## DigiHyre (1)
@@ -66,7 +65,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – Egypt · **77** · 🆕
+- [Full-Time Cold Caller — Egypt](https://haszno.com/hu/allasok/kulso/788424) – Egypt · **77**
 
 ## Lamdax (1)
 

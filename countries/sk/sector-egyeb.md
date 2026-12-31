@@ -1,13 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,865 open jobs · 2,231 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+4,856 open jobs · 2,230 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **79** · 🆕
+- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Manuvia, a. s. – Hlohovec · **78** · 🆕
 - [Obsluha dámskeho e-shopu Wearmee v rodinnom a priateľskom kolektíve !](https://haszno.com/hu/allasok/kulso/805399) – WEARMEE s. r. o. – Bratislava · **69** · 🆕
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805397) – ČSOB Finančná skupina – Košický kraj · **76** · 🆕
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – ČSOB Finančná skupina – Žilinský kraj · **76** · 🆕
@@ -1672,7 +1674,7 @@ Haszno Score: **70**/100
 
 - [Hľadáme technicko-prevádzkovú posilu do tímu](https://haszno.com/hu/allasok/kulso/578335) – Bytča · **70**
 
-## BENU / PHOENIX (28)
+## BENU / PHOENIX (27)
 
 Haszno Score: **73**/100
 
@@ -1684,7 +1686,6 @@ Haszno Score: **73**/100
 - [Farmaceut / farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/585647) – Nitra · **73**
 - [Farmaceutický laborant/Farmaceutická laborantka (M/Ž) - Liptovský Mikuláš (nová lekáreň)](https://haszno.com/hu/allasok/kulso/584499) – Liptovský Mikuláš · **73**
 - [Farmaceut/Farmaceutka (M/Ž) - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/582370) – Žiar nad Hronom · **73**
-- [Pracovník s VZV GI IV (m/ž)](https://haszno.com/hu/allasok/kulso/575179) – Bratislava · **63**
 - [Farmaceut / farmaceutka - BENU Galanta](https://haszno.com/hu/allasok/kulso/575142) – Galanta · **73**
 - [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **73**
 - [Farmaceut / farmaceutka - OC PONTE Most pri Bratislave](https://haszno.com/hu/allasok/kulso/575138) – Bratislava · **73**
@@ -2244,12 +2245,6 @@ Haszno Score: **77**/100
 
 - [Stály dohľad - recepčná v prestížnom Casino Victory Trnava](https://haszno.com/hu/allasok/kulso/582510) – Casino Victory Trnava, Nová, Trnava · **77**
 
-## cargo-partner (1)
-
-Haszno Score: **61**/100
-
-- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **61**
-
 ## Carmeuse Slovakia, s.r.o. (4)
 
 Haszno Score: **78**/100
@@ -2560,12 +2555,11 @@ Haszno Score: **76**/100
 - [Horizotkár/ka NC](https://haszno.com/hu/allasok/kulso/609068) – Detva · **76**
 - [Kvalitár/ka, kontrolór/ka v strojárskej výrobe - Junior](https://haszno.com/hu/allasok/kulso/584393) – Detva · **76**
 
-## CHRYZOPAS, s.r.o. (2)
+## CHRYZOPAS, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [Kuchár/rka](https://haszno.com/hu/allasok/kulso/805689) – Oščadnica · **84**
-- [Kuchár/rka](https://haszno.com/hu/allasok/kulso/592335) – Oščadnica · **75**
 
 ## Chytrá organizace s.r.o. (1)
 
@@ -2926,9 +2920,9 @@ Haszno Score: **70**/100
 
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **70**
 
-## ČSOB Finančná skupina (40)
+## ČSOB Finančná skupina (37)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805397) – Košický kraj · **76** · 🆕
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – Žilinský kraj · **76** · 🆕
@@ -2955,9 +2949,6 @@ Haszno Score: **74**/100
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
 - [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **71**
 - [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **74**
-- [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **67**
-- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588232) – Žilinský kraj · **67**
-- [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588231) – Nitriansky kraj · **67**
 - [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/587765) – Bratislava · **73**
 - [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **71**
 - [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **71**
@@ -6078,6 +6069,12 @@ Haszno Score: **62**/100
 
 - [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **62**
 
+## I&amp;B TANDEM s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – Nitra · **79** · 🆕
+
 ## I&amp;C Energo a. s. organizačná zložka (1)
 
 Haszno Score: **71**/100
@@ -6479,12 +6476,6 @@ Haszno Score: **79**/100
 
 - [Pomocná sila vo výrobe prevádzka Trebatice/zástup upratovania](https://haszno.com/hu/allasok/kulso/556184) – Trebatice · **79**
 - [Tlačiar/výroba etikiet - prevádzka Trebatice](https://haszno.com/hu/allasok/kulso/556045) – Trebatice · **79**
-
-## IQVIA (1)
-
-Haszno Score: **70**/100
-
-- [Site Activation Specialist](https://haszno.com/hu/allasok/kulso/574521) – Bratislava · **70**
 
 ## IRDistribution, a. s. (1)
 
@@ -7938,12 +7929,11 @@ Haszno Score: **82**/100
 
 - [Regionálny predajca/kyňa manipulačnej techniky, Nitriansky kraj](https://haszno.com/hu/allasok/kulso/578345) – Nitriansky kraj · **82**
 
-## Lindström, s.r.o. (3)
+## Lindström, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/805560) – Trnava · **86**
-- [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/588326) – Trnava · **77**
 - [Pre technikov údržby hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554772) – Trnava · **79**
 
 ## Lindt &amp; Sprüngli (CEE) s.r.o. (1)
@@ -8452,3 +8442,10 @@ Haszno Score: **77**/100
 
 - [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **75**
 - [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **79**
+
+## MAN Components s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **73**
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**

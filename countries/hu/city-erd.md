@@ -1,6 +1,6 @@
 # Érd · Hungary – Magyarország
 
-17 open jobs · 12 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+16 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,6 @@ Haszno Score: **78**/100
 Haszno Score: **88**/100
 
 - [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88**
-
-## SZOCIÁLIS GONDOZÓ KÖZPONT (1)
-
-Haszno Score: **67**/100
-
-- [szervezeti egységvezető](https://haszno.com/hu/allasok/kulso/575288) – Érd · **67**
 
 ## Timar Vaskereskedelmi Kft. (1)
 

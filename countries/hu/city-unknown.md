@@ -116,7 +116,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Hungary · **70**
 
 ## Arista Networks (3)
 
@@ -493,7 +493,7 @@ Haszno Score: **74**/100
 - [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/750231) – Hungary · **75**
 - [HoReCa Értékesítési Képviselő - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/641899) – Hungary · **73**
 
-## Cushman &amp; Wakefield (2)
+## Cushman Wakefield Kft. (2)
 
 Haszno Score: **68**/100
 
@@ -508,11 +508,11 @@ Haszno Score: **70**/100
 
 ## CS Outsource (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Plumbing Operations Virtual Assistant](https://haszno.com/hu/allasok/kulso/793335) – Hungary · remote · **82**
 - [Lead Manager](https://haszno.com/hu/allasok/kulso/743667) – Hungary · **74**
-- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **80**
+- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **75**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **82**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **67**
 
@@ -1740,7 +1740,7 @@ Haszno Score: **73**/100
 - [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **70**
 - [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Hungary · **75**
 - [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **75**
-- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **70**
+- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **67**
 - [Elektronikai technikus](https://haszno.com/hu/allasok/kulso/276583) – Hungary · **72**
 
 ## Progastro Kft. (1)
@@ -1943,9 +1943,9 @@ Haszno Score: **73**/100
 
 ## Sportserve (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **68**
+- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **63**
 
 ## St Trinity Property Group (2)
 
@@ -2046,7 +2046,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Hungary · **70**
 
 ## Tbl Solutions GmbH (1)
 

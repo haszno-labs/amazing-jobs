@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T08:11:28.606Z</updated>
+  <updated>2026-12-31T09:11:38.562Z</updated>
   <entry>
     <title>Fractional Head of Marketing – Belka</title>
     <id>https://haszno.com/hu/allasok/kulso/802580</id>
@@ -13,6 +13,22 @@
     <published>2026-12-31T02:02:42.000Z</published>
     <updated>2026-12-31T02:02:42.000Z</updated>
     <summary>Italy · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>OSS Verona (VR) – Lavoropiù SpA Divisione Sanipiù Padova</title>
+    <id>https://haszno.com/hu/allasok/kulso/806090</id>
+    <link href="https://haszno.com/hu/allasok/kulso/806090"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>in Provincia di Verona,Verona · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>OSS Mezzane di Sotto (VR) – Lavoropiù SpA Divisione Sanipiù Padova</title>
+    <id>https://haszno.com/hu/allasok/kulso/806089</id>
+    <link href="https://haszno.com/hu/allasok/kulso/806089"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Mezzane di Sotto,in Provincia di Verona,Colognola ai Colli,San Martino Buon Albergo · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Addetti/e alla lucidatura e verniciatura – Adecco Talent Attraction</title>
@@ -66,14 +82,6 @@
     <title>VICE CAPO REPARTO GENERI VARI / OROTFRUTTA – Gi Group SpA Filiale di Monza</title>
     <id>https://haszno.com/hu/allasok/kulso/805716</id>
     <link href="https://haszno.com/hu/allasok/kulso/805716"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>provincia di Monza e della Brianza · Haszno Score 66/100</summary>
-  </entry>
-  <entry>
-    <title>VICE CAPO REPARTO GENERI VARI / OROTFRUTTA – Gi Group SpA Filiale di Monza</title>
-    <id>https://haszno.com/hu/allasok/kulso/805715</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805715"/>
     <published>2026-12-31T00:00:00.000Z</published>
     <updated>2026-12-31T00:00:00.000Z</updated>
     <summary>provincia di Monza e della Brianza · Haszno Score 66/100</summary>
@@ -397,13 +405,5 @@
     <published>2026-12-31T00:00:00.000Z</published>
     <updated>2026-12-31T00:00:00.000Z</updated>
     <summary>Haszno Score 52/100</summary>
-  </entry>
-  <entry>
-    <title>OPERAIO/A PRODUZIONE ADDETTO AL TAGLIO – AXL S.p.A. Firenze Business Unit</title>
-    <id>https://haszno.com/hu/allasok/kulso/805505</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805505"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>provincia di Firenze · Haszno Score 64/100</summary>
   </entry>
 </feed>

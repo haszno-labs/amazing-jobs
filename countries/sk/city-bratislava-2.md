@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,622 open jobs · 1,007 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+2,615 open jobs · 1,006 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

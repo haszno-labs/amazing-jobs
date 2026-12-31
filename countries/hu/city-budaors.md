@@ -199,9 +199,9 @@ Haszno Score: **66**/100
 
 ## UPS (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **75**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **70**
 
 ## Veolia (5)
 

@@ -416,9 +416,9 @@ Haszno Score: **68**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **64**
+- [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **59**
 - [Vedúci/a predajne Bratislava Polus](https://haszno.com/hu/allasok/kulso/574659) – Bratislava · **69**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (5)

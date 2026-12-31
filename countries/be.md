@@ -1,6 +1,6 @@
 # Belgium
 
-257 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+255 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,7 +76,7 @@ Haszno Score: **71**/100
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
-## Colruyt Group (34)
+## Colruyt Group (32)
 
 Haszno Score: **71**/100
 
@@ -92,7 +92,6 @@ Haszno Score: **71**/100
 - [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **71**
 - [Boucher Lokeren](https://haszno.com/hu/allasok/kulso/556133) – Belgia · **71**
 - [Treasury &amp; Working Capital Analyst](https://haszno.com/hu/allasok/kulso/556132) – Belgia · **71**
-- [Head of Marketing](https://haszno.com/hu/allasok/kulso/555637) – Belgia · **71**
 - [Boucher Sint-Niklaas](https://haszno.com/hu/allasok/kulso/555045) – Belgia · **71**
 - [Boucher Temse](https://haszno.com/hu/allasok/kulso/555044) – Belgia · **71**
 - [Chef d'équipe](https://haszno.com/hu/allasok/kulso/552768) – Belgia · **64**
@@ -103,7 +102,6 @@ Haszno Score: **71**/100
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **71**
 - [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **66**
 - [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **66**
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **66**
 - [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **66**
 - [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **66**
 - [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **71**

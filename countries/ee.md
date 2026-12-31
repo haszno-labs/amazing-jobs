@@ -1,12 +1,15 @@
 # Estonia – Észtország
 
-1,043 open jobs · 347 companies · Haszno Score 58/100 · 🆕 8 new in 24 h
+1,046 open jobs · 348 companies · Haszno Score 58/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
+- [Supplier Quality and Development Engineer](https://haszno.com/hu/allasok/kulso/806084) – ABB AS – Jüri · **74** · 🆕
+- [Nõunik (turunduse projektijuht)](https://haszno.com/hu/allasok/kulso/806083) – Regionaal- ja Põllumajandusministeerium – Estonia · **56** · 🆕
+- [Ühiskonnaõpetuse ja ajaloo õpetaja](https://haszno.com/hu/allasok/kulso/806082) – Tallinna Tehnikagümnaasium – Estonia · **51** · 🆕
 - [Kaubapaigutaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805421) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805420) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/805419) – Rimi Eesti Food AS – Estonia · **74** · 🆕
@@ -33,10 +36,11 @@ Haszno Score: **59**/100
 
 - [Riskihindaja](https://haszno.com/hu/allasok/kulso/789219) – Estonia · remote · **59**
 
-## ABB AS (5)
+## ABB AS (6)
 
 Haszno Score: **73**/100
 
+- [Supplier Quality and Development Engineer](https://haszno.com/hu/allasok/kulso/806084) – Jüri · **74** · 🆕
 - [Senior Electrical Engineer OBE](https://haszno.com/hu/allasok/kulso/791194) – Jüri · remote · **74**
 - [Electrical Engineer OBE](https://haszno.com/hu/allasok/kulso/791193) – Jüri alevik · remote · **74**
 - [Junior Electrical Engineer OBE](https://haszno.com/hu/allasok/kulso/789217) – Jüri · **74**
@@ -1658,10 +1662,11 @@ Haszno Score: **70**/100
 - [Internal Projects Lead](https://haszno.com/hu/allasok/kulso/662128) – Estonia · **70**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/662123) – Estonia · **70**
 
-## Regionaal- ja Põllumajandusministeerium (3)
+## Regionaal- ja Põllumajandusministeerium (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
+- [Nõunik (turunduse projektijuht)](https://haszno.com/hu/allasok/kulso/806083) – Estonia · **56** · 🆕
 - [Kohalike omavalitsuste nõunik](https://haszno.com/hu/allasok/kulso/774096) – Tallinn · remote · **64**
 - [Õigusosakonna peaspetsialist](https://haszno.com/hu/allasok/kulso/615971) – Tallinn · remote · **62**
 - [Toiduosakonna turukorralduse valdkonna nõunik](https://haszno.com/hu/allasok/kulso/611211) – Estonia · remote · **59**
@@ -2575,6 +2580,12 @@ Haszno Score: **54**/100
 
 - [Tallinna Tammetõru Lasteaia õpetaja](https://haszno.com/hu/allasok/kulso/591575) – Estonia · **54**
 - [Tallinna Tammetõru Lasteaia õpetaja](https://haszno.com/hu/allasok/kulso/591572) – Estonia · **54**
+
+## Tallinna Tehnikagümnaasium (1)
+
+Haszno Score: **51**/100
+
+- [Ühiskonnaõpetuse ja ajaloo õpetaja](https://haszno.com/hu/allasok/kulso/806082) – Estonia · **51** · 🆕
 
 ## Tallinna Tõnismäe Reaalkool (2)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 20 new in 24 h
+389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
@@ -24,8 +24,6 @@
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Improvado – Canada · **75** · 🆕
 - [Software Engineer, Automation and Integrations (Legal Technology)](https://haszno.com/hu/allasok/kulso/795545) – BetterUp – Canada · remote · **74** · 🆕
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/788390) – Mindrift – Canada · **77** · 🆕
-- [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – CAA Club Group – Vaughan, Ontario, Canada · **73** · 🆕
-- [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada Soccer – Canada · **73** · 🆕
 
 ## 3Y Health (3)
 
@@ -241,14 +239,14 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – Vaughan, Ontario, Canada · **73** · 🆕
+- [AI Developer](https://haszno.com/hu/allasok/kulso/786532) – Vaughan, Ontario, Canada · **73**
 
 ## Canada Soccer (3)
 
 Haszno Score: **73**/100
 
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada · **73** · 🆕
-- [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada · **73** · 🆕
+- [Football – Responsable de la performance mentale (Unité de performance)](https://haszno.com/hu/allasok/kulso/788442) – Canada · **73**
 - [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **73**
 
 ## Canadian Climate Institute (1)

@@ -1,13 +1,8 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+20 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – Halter – New Zealand · remote · **76** · 🆕
-- [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – Halter – New Zealand · remote · **76** · 🆕
 
 ## Bring On Monday (1)
 
@@ -34,8 +29,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – New Zealand · remote · **76** · 🆕
-- [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – New Zealand · remote · **76** · 🆕
+- [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – New Zealand · remote · **76**
+- [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – New Zealand · remote · **76**
 - [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76**
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**

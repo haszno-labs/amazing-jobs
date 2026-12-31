@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,659 open jobs · 683 companies · Haszno Score 74/100 · 🆕 86 new in 24 h
+1,660 open jobs · 683 companies · Haszno Score 74/100 · 🆕 82 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
 
 - [Senior Software Engineer m/w/d](https://haszno.com/hu/allasok/kulso/802284) – proalphagroup – Freiburg im Breisgau, Baden-Württemberg · **73** · 🆕
 - [Senior CRM Lifecycle + Journeys Manager](https://haszno.com/hu/allasok/kulso/802283) – Quince · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798403) – Mindrift – Jamaica · **77** · 🆕
 - [Freelance Norwegian Teacher - Remote](https://haszno.com/hu/allasok/kulso/798411) – Busuu – Australia, Bahrain, Brazil, Canada, India, Mexico, Philippines, Romania, South Korea, Spain · **73** · 🆕
 - [Docente de Repostería](https://haszno.com/hu/allasok/kulso/798425) – Aprende Institute – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **77** · 🆕
-- … 46 more, marked 🆕 in the company list (all parts)
+- … 42 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -193,6 +193,12 @@ Haszno Score: **62**/100
 Haszno Score: **64**/100
 
 - [Senior Artificial Intelligence Software Engineer](https://haszno.com/hu/allasok/kulso/652416) – SeaTac, WA · **64**
+
+## AlayaCare (1)
+
+Haszno Score: **59**/100
+
+- [Développeur(se) fullstack (Python)](https://haszno.com/hu/allasok/kulso/806636) – Greater Montreal Metropolitan Area · **59**
 
 ## Alegra (1)
 
@@ -511,7 +517,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Senior Devops Engineer](https://haszno.com/hu/allasok/kulso/788444) – Canada, United States · **78** · 🆕
+- [Senior Devops Engineer](https://haszno.com/hu/allasok/kulso/788444) – Canada, United States · **78**
 
 ## Axon (1)
 
@@ -887,12 +893,6 @@ Haszno Score: **73**/100
 - [Data Services Manager](https://haszno.com/hu/allasok/kulso/672946) – Appleton, WI · **69**
 - [Software &amp; Regulatory Lead (SaMD)](https://haszno.com/hu/allasok/kulso/660441) – Madison, WI · **71**
 
-## CARIAN (1)
-
-Haszno Score: **63**/100
-
-- [Lead AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522969) – Somerset, NJ · **63**
-
 ## Carl Stratz GmbH &amp; Co. KG (1)
 
 Haszno Score: **72**/100
@@ -919,9 +919,9 @@ Haszno Score: **73**/100
 
 ## Catawiki (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Expert Wine](https://haszno.com/hu/allasok/kulso/604041) – Remote - Europe · **88**
+- [Expert Wine](https://haszno.com/hu/allasok/kulso/604041) – Remote - Europe · **86**
 
 ## Censys (2)
 
@@ -1339,10 +1339,11 @@ Haszno Score: **69**/100
 
 - [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **69**
 
-## Deloitte (96)
+## Deloitte (97)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/806634) – Colorado Springs, CO · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793351) – Salt Lake City Metropolitan Area · **78** · 🆕
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793350) – Tempe, AZ · **78** · 🆕
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793348) – Tulsa, OK · **78** · 🆕
@@ -1375,11 +1376,11 @@ Haszno Score: **75**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740341) – Fort Worth, TX · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740339) – San Antonio, TX · **78**
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/740338) – Miami, FL · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734653) – Colorado Springs, CO · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734652) – Washington, DC · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734653) – Colorado Springs, CO · **73**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734652) – Washington, DC · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702969) – Jacksonville, FL · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702965) – Westlake, TX · **71**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702963) – Inglewood, CA · **76**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702963) – Inglewood, CA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702962) – Bellevue, WA · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702961) – Dallas, TX · **73**
 - [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Greater Sacramento · **73**
@@ -1395,14 +1396,14 @@ Haszno Score: **75**/100
 - [Junior Full Stack AI Developer \@Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684182) – Thessaloniki Metropolitan Area · **75**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/680690) – Greater St. John's Metropolitan Area · **73**
 - [AI Engineer II](https://haszno.com/hu/allasok/kulso/676915) – Washington, DC · **73**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/672399) – Houston, TX · **76**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/672398) – Williamsville, NY · **76**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/672399) – Houston, TX · **71**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/672398) – Williamsville, NY · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/672396) – Kansas City, MO · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/672395) – Des Moines, IA · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/672394) – Jacksonville, FL · **73**
 - [AI Software Engineer II](https://haszno.com/hu/allasok/kulso/672393) – Honolulu, HI · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/672392) – Tempe, AZ · **73**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/659874) – Tampa, FL · **76**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/659874) – Tampa, FL · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659872) – Gilbert, AZ · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659871) – Salt Lake City Metropolitan Area · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659870) – Tulsa, OK · **73**
@@ -1410,14 +1411,14 @@ Haszno Score: **75**/100
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659868) – Williamsville, NY · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659867) – Jericho, NY · **73**
 - [AI Developer](https://haszno.com/hu/allasok/kulso/657150) – Honolulu, HI · **71**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654136) – Huntsville, AL · **75**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654136) – Huntsville, AL · **73**
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/654135) – Tallahassee, FL · **71**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654134) – El Segundo, CA · **75**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654133) – Fresno, CA · **75**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654132) – Davenport, IA · **75**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654131) – Stamford, CT · **75**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Houston, TX · **75**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – San Antonio, TX · **75**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654134) – El Segundo, CA · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654133) – Fresno, CA · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654132) – Davenport, IA · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654131) – Stamford, CT · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Houston, TX · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – San Antonio, TX · **73**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/654127) – Arlington, VA · **73**
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Honolulu, HI · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Louisville, KY · **73**
@@ -1435,9 +1436,9 @@ Haszno Score: **75**/100
 - [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **71**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **71**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **71**
-- [Consultant(e) Expérimenté(e) en Technologie – Développement de solutions SaaS](https://haszno.com/hu/allasok/kulso/576626) – Tunis, Tunisia · **69**
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576621) – Tallahassee, FL · **71**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/576619) – Denver, CO · **71**
+- [Consultant(e) Expérimenté(e) en Technologie – Développement de solutions SaaS](https://haszno.com/hu/allasok/kulso/576626) – Tunis, Tunisia · **64**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576621) – Tallahassee, FL · **66**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/576619) – Denver, CO · **66**
 - [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **71**
 
 ## Dev.Pro (1)
@@ -2011,12 +2012,11 @@ Haszno Score: **70**/100
 
 - [Account Manager](https://haszno.com/hu/allasok/kulso/638015) – Canada, United States · **70**
 
-## Hays (2)
+## Hays (1)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
 - [AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/796937) – Lisbon Metropolitan Area · **78**
-- [AI Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/522975) – Lisbon Metropolitan Area · **66**
 
 ## Heineken (4)
 
@@ -3022,7 +3022,7 @@ Haszno Score: **76**/100
 - [Senior AI Infrastructure Systems Engineer (R&amp;D / GPU / AI)](https://haszno.com/hu/allasok/kulso/594714) – Remote - Europe · **69**
 - [Regional Operational Excellence Manager EMEA](https://haszno.com/hu/allasok/kulso/594713) – Remote - Europe · **77**
 - [Process Automation Specialist](https://haszno.com/hu/allasok/kulso/594712) – Amsterdam, Netherlands; Remote - Europe · **80**
-- [Head of Mechanical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594711) – Remote - Europe · **80**
+- [Head of Mechanical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594711) – Remote - Europe · **77**
 - [Head of Electrical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594710) – Remote - Europe · **77**
 - [Head of DC Facility Operations North Europe](https://haszno.com/hu/allasok/kulso/594709) – Remote - Europe · **77**
 - [Enterprise Applications Engineer](https://haszno.com/hu/allasok/kulso/594708) – Amsterdam, Netherlands; Remote - Europe · **77**
@@ -3101,7 +3101,7 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [(1652) Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/802639) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
-- [(1651) Senior QA Engineer](https://haszno.com/hu/allasok/kulso/788466) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
+- [(1651) Senior QA Engineer](https://haszno.com/hu/allasok/kulso/788466) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 
 ## NOVAPAC Verpackungsmaschinen GmbH (1)
 
@@ -3364,9 +3364,9 @@ Haszno Score: **63**/100
 
 ## Peraton (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Chantilly, VA · **71**
+- [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Chantilly, VA · **66**
 
 ## Pergolux (7)
 
@@ -3928,15 +3928,14 @@ Haszno Score: **71**/100
 - [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **70**
 - [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **72**
 
-## SAP (5)
+## SAP (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Principal AI Developer, Industry AI](https://haszno.com/hu/allasok/kulso/750148) – Palo Alto, CA · remote · **82**
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – Newport Beach, CA · **80**
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/637764) – Palo Alto, CA · **71**
 - [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **71**
-- [AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/509788) – Greater São Paulo Area · **66**
 
 ## Scalify (2)
 
@@ -4521,8 +4520,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **80**/100
 
-- [IT Governance, Risk, and Compliance (GRC) Analyst](https://haszno.com/hu/allasok/kulso/788420) – Canada, United States · **80** · 🆕
-- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/788419) – Canada, United States · **80** · 🆕
+- [IT Governance, Risk, and Compliance (GRC) Analyst](https://haszno.com/hu/allasok/kulso/788420) – Canada, United States · **80**
+- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/788419) – Canada, United States · **80**
 - [Staff Applied AI Engineer, Operations](https://haszno.com/hu/allasok/kulso/777982) – Canada, United States · **80**
 
 ## TEVEO GmbH (2)
@@ -4568,10 +4567,12 @@ Haszno Score: **70**/100
 
 - [Paid Acquisition Manager](https://haszno.com/hu/allasok/kulso/662064) – Angola, Argentina, Bolivia, Bosnia and Herzegovina, Brazil, Chile, Colombia, Croatia, Ecuador, El Salvador, Estonia, Guatemala, Honduras, Malta, Mexico, Netherlands, Nigeria, Peru, Philippines, Poland · **70**
 
-## Theodo (4)
+## Theodo (6)
 
 Haszno Score: **76**/100
 
+- [Software Engineer Fullstack - CDI Paris - Theodo](https://haszno.com/hu/allasok/kulso/806641) – Greater Paris Metropolitan Region · **76**
+- [Software Engineer Fullstack - CDI Paris - Theodo](https://haszno.com/hu/allasok/kulso/806637) – Greater Paris Metropolitan Region · **76**
 - [AI-Native Software Engineer - CDI Paris - Theodo](https://haszno.com/hu/allasok/kulso/786530) – Greater Paris Metropolitan Region · **76**
 - [AI-Native Software Engineer - CDI Paris - Theodo Healthtech](https://haszno.com/hu/allasok/kulso/760271) – Greater Paris Metropolitan Region · **76**
 - [Développeur/se Fullstack - CDI Paris - Theodo GovTech](https://haszno.com/hu/allasok/kulso/760269) – Greater Paris Metropolitan Region · **78**
@@ -4661,9 +4662,9 @@ Haszno Score: **68**/100
 
 ## TRIGO (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [AI Automation Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/689860) – Tangier, Tanger-Tetouan-Al Hoceima, Morocco · **74**
+- [AI Automation Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/689860) – Tangier, Tanger-Tetouan-Al Hoceima, Morocco · **69**
 
 ## Tripledot Studios (2)
 

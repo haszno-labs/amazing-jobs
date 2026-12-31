@@ -1,8 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-378 open jobs · 194 companies · Haszno Score 73/100
+379 open jobs · 195 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **79** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -483,6 +487,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Farmaceut/Farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/639172) – Nitra · **77**
+
+## I&amp;B TANDEM s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – Nitra · **79** · 🆕
 
 ## IMPA Bratislava, a.s. (1)
 

@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 38 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+41 open jobs · 36 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,17 +14,11 @@ Haszno Score: **75**/100
 
 - [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **75**
 
-## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
-
-Haszno Score: **68**/100
-
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **68**
-
 ## Antikvárium.hu Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **77**
+- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **72**
 
 ## Bafu Kft. (1)
 
@@ -147,12 +141,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **73**
-
-## METRO Magyarország (1)
-
-Haszno Score: **68**/100
-
-- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **68**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

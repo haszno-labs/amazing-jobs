@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,018 open jobs · 553 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+2,016 open jobs · 552 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Manipulant marfă Bucureşti Sun Plaza Mall](https://haszno.com/hu/allasok/kulso/806100) – dm – București · **74** · 🆕
 - [OPERATOR PRODUCȚIE \| Debitare și prelucrare profile din aluminiu](https://haszno.com/hu/allasok/kulso/805583) – TECH-CON INDUSTRY SRL – Ilfov · **77** · 🆕
 - [CAM Programmer](https://haszno.com/hu/allasok/kulso/805584) – UNIVERSAL ALLOY CORPORATION EUROPE SRL – Baia Mare · **79** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802492) – Mindrift – Romania · **77** · 🆕
@@ -162,7 +163,7 @@ Haszno Score: **75**/100
 - [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/745745) – Romania · **73**
 - [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/683071) – Romania · **76**
 
-## Airbus (41)
+## Airbus (40)
 
 Haszno Score: **73**/100
 
@@ -205,7 +206,6 @@ Haszno Score: **73**/100
 - [Logistician-Iesire-Marfa](https://haszno.com/hu/allasok/kulso/547077) – Brașov · **69**
 - [Montator Subasansamble Spante](https://haszno.com/hu/allasok/kulso/547074) – Brașov · **65**
 - [Montator subansamble - Process Line](https://haszno.com/hu/allasok/kulso/547070) – Brașov · **72**
-- [Stivuitorist](https://haszno.com/hu/allasok/kulso/547068) – Brașov · **64**
 - [PTC Windchill Specialist](https://haszno.com/hu/allasok/kulso/544520) – Brașov · **74**
 
 ## Ais Clinic (1)
@@ -1221,10 +1221,11 @@ Haszno Score: **68**/100
 
 - [Experienced Sales Directors](https://haszno.com/hu/allasok/kulso/618551) – București · **68**
 
-## dm (3)
+## dm (4)
 
 Haszno Score: **73**/100
 
+- [Manipulant marfă Bucureşti Sun Plaza Mall](https://haszno.com/hu/allasok/kulso/806100) – București · **74** · 🆕
 - [Responsabil Magazin Adjunct Suceava Iulius Mall](https://haszno.com/hu/allasok/kulso/683139) – Suceava · **74**
 - [Achizitor Manager Expansiune](https://haszno.com/hu/allasok/kulso/612656) – Timișoara · **72**
 - [Manager Logistică](https://haszno.com/hu/allasok/kulso/548061) – Timișoara · **72**
@@ -2269,9 +2270,9 @@ Haszno Score: **68**/100
 
 ## IMOBILIARE NAPO CASA REAL ESTATE SRL (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **79**
+- [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **76**
 
 ## Inditex (2)
 
@@ -2634,7 +2635,7 @@ Haszno Score: **75**/100
 
 - [Specialist HR si Administrativ](https://haszno.com/hu/allasok/kulso/607177) – Prejmer · **75**
 
-## LSEG (35)
+## LSEG (34)
 
 Haszno Score: **76**/100
 
@@ -2671,7 +2672,6 @@ Haszno Score: **76**/100
 - [Quantitative Support Engineer](https://haszno.com/hu/allasok/kulso/553616) – București · **75**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/553437) – București · **71**
 - [Senior-Quality-Assurance-Engineer](https://haszno.com/hu/allasok/kulso/546873) – București · **71**
-- [Advisor - Employee Services](https://haszno.com/hu/allasok/kulso/546870) – București · **68**
 - [AI-Senior-Risk-Manager](https://haszno.com/hu/allasok/kulso/544241) – București · **76**
 
 ## LUCRARI DRUMURI SI PODURI DAMBOVITA SA (2)
@@ -3023,9 +3023,9 @@ Haszno Score: **71**/100
 
 ## MR. D.I.Y. ROMANIA S.R.L. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [CONSILIER VANZARI \| GRAND ARENA + 4 ORASE \| MR.DIY](https://haszno.com/hu/allasok/kulso/612934) – București · **55**
+- [CONSILIER VANZARI \| GRAND ARENA + 4 ORASE \| MR.DIY](https://haszno.com/hu/allasok/kulso/612934) – București · **52**
 - [Asistent Store Manager \| COLOSSEUM \| MR.DIY](https://haszno.com/hu/allasok/kulso/608073) – București · **65**
 
 ## MR. INSTALATOR S.R.L. (1)
@@ -3928,12 +3928,6 @@ Haszno Score: **71**/100
 - [Responsabil de tură Dumbrăvița (f/m)](https://haszno.com/hu/allasok/kulso/613136) – Timișoara · **71**
 - [Vânzător Chișineu Criș (f/m)](https://haszno.com/hu/allasok/kulso/613054) – Chișineu-Criș · **71**
 
-## Sediul Regional Roman (1)
-
-Haszno Score: **61**/100
-
-- [Personal de Serviciu Adjud (f/m)](https://haszno.com/hu/allasok/kulso/544533) – Aleșd · **61**
-
 ## Selgros (22)
 
 Haszno Score: **72**/100
@@ -4221,10 +4215,10 @@ Haszno Score: **67**/100
 
 ## Superbet (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Reprezentant Vanzari (Casier) – Job National](https://haszno.com/hu/allasok/kulso/610959) – Roman · **72**
-- [Customer Support Agent - Shift Work](https://haszno.com/hu/allasok/kulso/548071) – București · **74**
+- [Customer Support Agent - Shift Work](https://haszno.com/hu/allasok/kulso/548071) – București · **71**
 
 ## SUPERCOM SA (1)
 
@@ -4771,7 +4765,7 @@ Haszno Score: **74**/100
 - [Inginer Structurist / Structural Engineer - (12 000 RON NET)](https://haszno.com/hu/allasok/kulso/613037) – București · **74**
 - [Avocat Definitiv Contract Colaborare (2700 Euro BRUT)](https://haszno.com/hu/allasok/kulso/613036) – București · **74**
 - [Interior Designer (6000 RON NET)](https://haszno.com/hu/allasok/kulso/612931) – București · **74**
-- [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **74**
+- [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **71**
 
 ## Zentiva (21)
 

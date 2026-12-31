@@ -200,7 +200,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80** · 🆕
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
 

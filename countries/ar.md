@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-67 open jobs · 47 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+67 open jobs · 47 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
 - [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
@@ -17,7 +17,6 @@
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
 - [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **75** · 🆕
 - [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Banco Comafi – Argentina · **70** · 🆕
-- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Community Sports Partners – Argentina · **73** · 🆕
 
 ## Allata (1)
 
@@ -83,7 +82,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Argentina · **73** · 🆕
+- [Recruiter](https://haszno.com/hu/allasok/kulso/788448) – Argentina · **73**
 
 ## Consultec-TI (1)
 
@@ -223,9 +222,9 @@ Haszno Score: **72**/100
 
 ## Sovos (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **73**
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **68**
 
 ## Spyrosoft Ltd (1)
 

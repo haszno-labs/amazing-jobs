@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-293 open jobs · 158 companies · Haszno Score 74/100
+292 open jobs · 158 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -522,13 +522,12 @@ Haszno Score: **72**/100
 - [Zodpovedný/á farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582049) – Trnava · **73**
 - [Farmaceutický/á laborant/ka - Trnava](https://haszno.com/hu/allasok/kulso/552564) – Trnava · **71**
 
-## Lindström, s.r.o. (5)
+## Lindström, s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Pracovník (pracovníčka) rohožovej práčovne - pridaj sa k nášmu tímu a získaj stabilnú prácu! Práca s vecnými bremenami!](https://haszno.com/hu/allasok/kulso/805568) – Trnava · **86**
 - [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/805560) – Trnava · **86**
-- [Máš nemčinu v malíčku? Pridaj sa k nášmu zákazníckemu servisu!](https://haszno.com/hu/allasok/kulso/588326) – Trnava · **77**
 - [Pre technikov údržby hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554772) – Trnava · **79**
 - [Pre pracovníkov rohožovej práčovne hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554770) – Trnava · **76**
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-370 open jobs · 223 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+365 open jobs · 220 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,12 +176,6 @@ Haszno Score: **68**/100
 - [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://haszno.com/hu/allasok/kulso/601397) – Hungary · **68**
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Hungary · **68**
 
-## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
-
-Haszno Score: **63**/100
-
-- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **63**
-
 ## Bro Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -194,30 +188,18 @@ Haszno Score: **78**/100
 
 - [Pénzügyi-számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/660505) – Budapest · **78**
 
-## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (1)
-
-Haszno Score: **75**/100
-
-- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **75**
-
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
 Haszno Score: **75**/100
 
 - [Csoportszintű Gazdasági Igazgató (CFO) - BME Leányvállalatok](https://haszno.com/hu/allasok/kulso/484066) – Budapest · **75**
 
-## BUDAPESTI SZENT MARGIT KÓRHÁZ (1)
-
-Haszno Score: **73**/100
-
-- [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **73**
-
 ## Bunge Zrt. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **69**
-- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **73**
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **71**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **78**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **78**
 - [Junior trader](https://haszno.com/hu/allasok/kulso/332762) – Budapest · **75**
@@ -359,11 +341,10 @@ Haszno Score: **69**/100
 
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **69**
 
-## Duna Aszfalt Zrt. (2)
+## Duna Aszfalt Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **70**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Paks · **81**
 
 ## Eaton (3)
@@ -570,12 +551,11 @@ Haszno Score: **70**/100
 
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Recruitment · **70**
 
-## Grant Thornton (2)
+## Grant Thornton (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/663950) – Budapest · **75**
-- [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **70**
 
 ## Grawe Eletbiztosito Zrt. (1)
 
@@ -609,9 +589,9 @@ Haszno Score: **88**/100
 
 ## HEINEKEN Hungária (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – Budapest · **77**
+- [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – Budapest · **72**
 
 ## Helpers Finance Kft. (1)
 
@@ -969,12 +949,12 @@ Haszno Score: **83**/100
 
 ## MOL Group (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **82**
 - [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **84**
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **80**
-- [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **82**
+- [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **77**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **75**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **75**
 
@@ -1481,9 +1461,9 @@ Haszno Score: **75**/100
 
 ## Wipro (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Treasury Operations Senior Analyst with Portuguese (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/576393) – Budapest · **77**
+- [Treasury Operations Senior Analyst with Portuguese (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/576393) – Budapest · **72**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

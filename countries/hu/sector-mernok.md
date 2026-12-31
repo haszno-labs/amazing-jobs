@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-246 open jobs · 173 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+245 open jobs · 173 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **80**/100
 
 ## Alphavet Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Labormérnök](https://haszno.com/hu/allasok/kulso/660599) – Babolna · **73**
+- [Labormérnök](https://haszno.com/hu/allasok/kulso/660599) – Babolna · **71**
 
 ## Amphenol Sincere Industrial Product Kft. (1)
 
@@ -117,7 +117,7 @@ Haszno Score: **83**/100
 
 ## Bosch (12)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **80**
 - [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **85**
@@ -125,7 +125,7 @@ Haszno Score: **88**/100
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
 - [Value Stream Engineer /McP - kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599216) – Miskolc · **88**
 - [Hardver labor gyakornok](https://haszno.com/hu/allasok/kulso/599214) – Budapest · **86**
-- [eAxle System Validation Trainee](https://haszno.com/hu/allasok/kulso/599200) – Budapest · **85**
+- [eAxle System Validation Trainee](https://haszno.com/hu/allasok/kulso/599200) – Budapest · **81**
 - [Mechanical project leader for Steering ECU development](https://haszno.com/hu/allasok/kulso/599191) – Budapest · **92**
 - [Fejlesztőmérnök gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599188) – Miskolc · **90**
 - [Mechanical Designer at Power Electronics Engineering](https://haszno.com/hu/allasok/kulso/599182) – Budapest · **90**
@@ -370,11 +370,10 @@ Haszno Score: **78**/100
 
 - [Műszaki projektkoordinátor](https://haszno.com/hu/allasok/kulso/794471) – Budapest · **78** · 🆕
 
-## Fovarosi Vizmuvek Zrt. (3)
+## Fovarosi Vizmuvek Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **67**
 - [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **81**
 - [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **78**
 

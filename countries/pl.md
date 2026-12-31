@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-710 open jobs · 106 companies · Haszno Score 74/100 · 🆕 22 new in 24 h
+709 open jobs · 106 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Kierownik/ Kierowniczka Sekcji Danych AML](https://haszno.com/hu/allasok/kulso/805585) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Analityczka biznesowa/Analityk biznesowy ds. klientów…](https://haszno.com/hu/allasok/kulso/805587) – PKO Bank Polski – Polonia · **82** · 🆕
@@ -26,8 +26,6 @@
 - [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – U.S. Bank – Poland · **83** · 🆕
 - [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – GitLab – Poland · remote · **81** · 🆕
 - [Principal .NET Engineer (Product Owner)](https://haszno.com/hu/allasok/kulso/787082) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
-- [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Sprout Social – Poland · **70** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – XTB – Poland · **70** · 🆕
 
 ## 360dialog (3)
 
@@ -883,7 +881,7 @@ Haszno Score: **73**/100
 
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **73**
 
-## PKO Bank Polski (85)
+## PKO Bank Polski (84)
 
 Haszno Score: **81**/100
 
@@ -892,7 +890,6 @@ Haszno Score: **81**/100
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/805588) – Polonia · **86** · 🆕
 - [Analityczka biznesowa/Analityk biznesowy ds. klientów…](https://haszno.com/hu/allasok/kulso/805587) – Polonia · **82** · 🆕
 - [Kierownik/ Kierowniczka Sekcji Danych AML](https://haszno.com/hu/allasok/kulso/805585) – Polonia · **84** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784947) – Polonia · **86**
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784944) – Polonia · **86**
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/784943) – Polonia · **86**
 - [Menedżerka/Menedżer ds. projektów cyfrowych](https://haszno.com/hu/allasok/kulso/772353) – Polonia · **84**
@@ -1092,7 +1089,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Poland · **70** · 🆕
+- [Senior Software Engineer, Web](https://haszno.com/hu/allasok/kulso/788453) – Poland · **70**
 
 ## Spyrosoft Ltd (4)
 
@@ -1267,4 +1264,4 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – Poland · **70** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/788462) – Poland · **70**

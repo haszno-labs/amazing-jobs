@@ -1,13 +1,17 @@
 # Slovenia – Szlovénia
 
-1,046 open jobs · 140 companies · Haszno Score 62/100 · 🆕 5 new in 24 h
+1,050 open jobs · 140 companies · Haszno Score 62/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
-- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **64** · 🆕
-- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **64** · 🆕
+- [Čistilec/ka (m/ž) - Domžale Mercator](https://haszno.com/hu/allasok/kulso/806088) – EES sistemi d.o.o. – Domžale, Mercator · **66** · 🆕
+- [Administrator logistike (m/ž)](https://haszno.com/hu/allasok/kulso/806087) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **66** · 🆕
+- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/806086) – Kariera d.o.o. – Osrednjeslovenska · **66** · 🆕
+- [Operater strojev m/ž/d](https://haszno.com/hu/allasok/kulso/806085) – Kariera d.o.o. – Osrednjeslovenska · **66** · 🆕
+- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **66** · 🆕
+- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **66** · 🆕
 - [Področni podsekretar - DM 9501 v Oddelku za projekte (m/ž)](https://haszno.com/hu/allasok/kulso/805555) – JŠRIPS RS – Ljubljana · **59** · 🆕
 - [Vodja okoljske skladnosti (m/ž)](https://haszno.com/hu/allasok/kulso/805554) – Reciklarna d.o.o. – Brežice · **66** · 🆕
 - [Svetovalec za pravne zadeve (m/ž)](https://haszno.com/hu/allasok/kulso/805553) – Reciklarna d.o.o. – Brežice · **66** · 🆕
@@ -191,10 +195,11 @@ Haszno Score: **62**/100
 - [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – Rakek · **64**
 - [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **59**
 
-## EES sistemi d.o.o. (8)
+## EES sistemi d.o.o. (9)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Čistilec/ka (m/ž) - Domžale Mercator](https://haszno.com/hu/allasok/kulso/806088) – Domžale, Mercator · **66** · 🆕
 - [Čistilec/ka (m/ž) - Škofja Loka - Avtobusna postaja](https://haszno.com/hu/allasok/kulso/584390) – Škofja Loka, Avtobusna postaja · **64**
 - [Čistilec/ka (m/ž) - Steklarna Hrastnik](https://haszno.com/hu/allasok/kulso/578277) – Steklarna Hrastnik · **64**
 - [Poslovni sekretar (m/ž)](https://haszno.com/hu/allasok/kulso/575460) – Ljubljana · **64**
@@ -524,10 +529,12 @@ Haszno Score: **57**/100
 
 - [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **57**
 
-## Kariera d.o.o. (89)
+## Kariera d.o.o. (91)
 
 Haszno Score: **62**/100
 
+- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/806086) – Osrednjeslovenska · **66** · 🆕
+- [Operater strojev m/ž/d](https://haszno.com/hu/allasok/kulso/806085) – Osrednjeslovenska · **66** · 🆕
 - [Tehnik v farmacevtskem podjetju na oddelku tehtanja surovin m/ž/d](https://haszno.com/hu/allasok/kulso/787236) – Osrednjeslovenska · **66**
 - [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/772009) – Gorenjska · **66**
 - [Sestavljalec komponent m/ž/d](https://haszno.com/hu/allasok/kulso/759484) – Savinjska · **66**
@@ -663,12 +670,13 @@ Haszno Score: **63**/100
 - [SAMOSTOJNI STROKOVNI SODELAVEC v Kakovosti v obratu Ljutomer, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/552726) – Ljutomer · **57**
 - [SAMOSTOJNI STROKOVNI SODELAVEC v Oddelku za pakiranje, Pogodbena proizvodnja (m/ž)](https://haszno.com/hu/allasok/kulso/543697) – Novo mesto · **61**
 
-## Kuehne+Nagel d.o.o. (2)
+## Kuehne+Nagel d.o.o. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Zgornji Brnik · **64** · 🆕
-- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Zgornji Brnik · **64** · 🆕
+- [Administrator logistike (m/ž)](https://haszno.com/hu/allasok/kulso/806087) – Zgornji Brnik · **66** · 🆕
+- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805557) – Zgornji Brnik · **66** · 🆕
+- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/805556) – Zgornji Brnik · **66** · 🆕
 
 ## Lagardère Travel Retail Slovenia d.o.o. (2)
 

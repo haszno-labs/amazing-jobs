@@ -1,42 +1,10 @@
 # Czechia – Csehország
 
-7,789 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,781 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Hotel Liberec s.r.o. (2)
-
-Haszno Score: **72**/100
-
-- [KUCHAŘ/KA](https://haszno.com/hu/allasok/kulso/783211) – Liberec · **75**
-- [ČÍŠNÍK/SERVÍRKA](https://haszno.com/hu/allasok/kulso/563276) – Liberec · **69**
-
-## Hotel Lucia, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Recepční v hotelích a dalších ubytovacích zařízeních](https://haszno.com/hu/allasok/kulso/560856) – Veselí nad Lužnicí · **67**
-
-## HOTEL OBEREGGEN (1)
-
-Haszno Score: **72**/100
-
-- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **72**
-
-## Hotel Ondrášův dvůr, s.r.o. (2)
-
-Haszno Score: **67**/100
-
-- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
-- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**
-
-## Hotel Pod Kapličkou s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Šéfkuchař](https://haszno.com/hu/allasok/kulso/564043) – Malá Morávka · **60**
 
 ## Hotel Říčky s.r.o. (2)
 
@@ -4916,7 +4884,7 @@ Haszno Score: **60**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **60**
 
-## ManpowerGroup s.r.o. (304)
+## ManpowerGroup s.r.o. (303)
 
 Haszno Score: **79**/100
 
@@ -4964,7 +4932,6 @@ Haszno Score: **79**/100
 - [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – Pardubický kraj · **82**
 - [Operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/563797) – Mošnov · **70**
 - [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **72**
-- [Mistr výroby (montáže), Praha](https://haszno.com/hu/allasok/kulso/545358) – Praha · **70**
 - [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **81**
 - [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **79**
 - [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **72**
@@ -8767,9 +8734,9 @@ Haszno Score: **74**/100
 
 ## Optimum Cars (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Obchodník (m/ž) pro mezinárodní prodej luxusních vozů](https://haszno.com/hu/allasok/kulso/544375) – Praha · **66**
+- [Obchodník (m/ž) pro mezinárodní prodej luxusních vozů](https://haszno.com/hu/allasok/kulso/544375) – Praha · **62**
 
 ## OR CEDEK s.r.o. (1)
 
@@ -10561,3 +10528,15 @@ Haszno Score: **67**/100
 Haszno Score: **60**/100
 
 - [strojírenský kovodělník/kovodělnice](https://haszno.com/hu/allasok/kulso/563485) – Dolní Benešov · **60**
+
+## Projekce Guňka s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Inženýr/Inženýrka projektant/projektantka inženýrských děl](https://haszno.com/hu/allasok/kulso/564946) – Ostrava · **70**
+
+## Proks Plastic, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [obslužný personál](https://haszno.com/hu/allasok/kulso/558748) – Obříství · **67**

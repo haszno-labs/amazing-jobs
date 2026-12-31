@@ -1,21 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-170 open jobs · 101 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+165 open jobs · 97 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – PSI CRO – Hungary · remote · **83** · 🆕
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Caninus Bt. – Vecsés · **78** · 🆕
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Phoenix Pharma Zrt. – Szeged · **83** · 🆕
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Medicare Zrt. – Paks · **84** · 🆕
-
-## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
-
-Haszno Score: **65**/100
-
-- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **65**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -249,12 +242,6 @@ Haszno Score: **58**/100
 
 - [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **58**
 
-## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
-
-Haszno Score: **65**/100
-
-- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **65**
-
 ## Haema Plasma Kft. (2)
 
 Haszno Score: **76**/100
@@ -347,12 +334,6 @@ Haszno Score: **64**/100
 
 - [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **64**
 
-## Magyar Máltai Szeretetszolgálat – ÉAR (1)
-
-Haszno Score: **67**/100
-
-- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **67**
-
 ## Márta Mária Otthon (1)
 
 Haszno Score: **77**/100
@@ -373,7 +354,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Paks · **84** · 🆕
+- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Paks · **84**
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **83**
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Budapest · **83**
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **86**
@@ -456,12 +437,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Orvos igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/769712) – Orosháza · **78**
-
-## Országos Gyermekvédelmi Szakszolgálat (1)
-
-Haszno Score: **68**/100
-
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -558,13 +533,12 @@ Haszno Score: **73**/100
 
 - [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **73**
 
-## Semmelweis University (3)
+## Semmelweis University (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **77**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **77**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **72**
 
 ## Skin + Me (1)
 

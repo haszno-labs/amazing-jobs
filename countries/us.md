@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 424 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (424)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (392)
 
 - [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/805617) – Roku – Boston, MA · remote · **78** · 🆕
 - [Staff, Internal Audit](https://haszno.com/hu/allasok/kulso/802494) – SoFi – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Manager Underwriting Operations](https://haszno.com/hu/allasok/kulso/802566) – Mutual Of Omaha – United States · **75** · 🆕
 - [SB-041 Chuukese Interpreter - Waianae, HI](https://haszno.com/hu/allasok/kulso/802567) – Hanna Interpreting Services LLC – United States · **83** · 🆕
 - [Remote Account Advisor](https://haszno.com/hu/allasok/kulso/802568) – Nuvant Consulting Group – United States · **73** · 🆕
-- … 384 more, marked 🆕 in the company list (all parts)
+- … 352 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1633,7 +1633,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Clinical Trial Coordinator II](https://haszno.com/hu/allasok/kulso/788454) – United States · **75** · 🆕
+- [Clinical Trial Coordinator II](https://haszno.com/hu/allasok/kulso/788454) – United States · **75**
 
 ## Alkami Technology, Inc. (4)
 
@@ -1937,7 +1937,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Freelance Graphic Designer](https://haszno.com/hu/allasok/kulso/788410) – United States · **70** · 🆕
+- [Freelance Graphic Designer](https://haszno.com/hu/allasok/kulso/788410) – United States · **70**
 
 ## Aman Cattle Co Inc. (1)
 
@@ -7878,14 +7878,14 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Software Engineer](https://haszno.com/hu/allasok/kulso/788411) – United States · **70** · 🆕
+- [Sr. Software Engineer](https://haszno.com/hu/allasok/kulso/788411) – United States · **70**
 
 ## CDW (7)
 
 Haszno Score: **75**/100
 
 - [Commissions Analyst](https://haszno.com/hu/allasok/kulso/802633) – United States · **77** · 🆕
-- [Microsoft Fabric Consulting Data Architect](https://haszno.com/hu/allasok/kulso/788412) – United States · **77** · 🆕
+- [Microsoft Fabric Consulting Data Architect](https://haszno.com/hu/allasok/kulso/788412) – United States · **77**
 - [Cisco Drop Ship Specialist](https://haszno.com/hu/allasok/kulso/747738) – United States · **77**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/747726) – United States · **77**
 - [Principal Solutions Engineer, Amazon Connect](https://haszno.com/hu/allasok/kulso/747725) – United States · **77**
@@ -9358,7 +9358,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Underwriting Technician, Private Non Profit](https://haszno.com/hu/allasok/kulso/788409) – United States · **73** · 🆕
+- [Underwriting Technician, Private Non Profit](https://haszno.com/hu/allasok/kulso/788409) – United States · **73**
 - [Underwriting Consultant - Private/Non-Profit Underwriting Center](https://haszno.com/hu/allasok/kulso/788402) – United States · **73** · 🆕
 
 ## CNBNC Inc. (1)
@@ -10215,7 +10215,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Director, Business Development](https://haszno.com/hu/allasok/kulso/788423) – United States · **73** · 🆕
+- [Director, Business Development](https://haszno.com/hu/allasok/kulso/788423) – United States · **73**
 - [Client Analyst](https://haszno.com/hu/allasok/kulso/777877) – United States · **73**
 - [Vice President, Management Consulting](https://haszno.com/hu/allasok/kulso/767432) – United States · **73**
 - [ROI Medical Records Specialist - Remote](https://haszno.com/hu/allasok/kulso/671105) – United States · **68**
@@ -11848,7 +11848,7 @@ Haszno Score: **74**/100
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740340) – San Francisco, CA · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **73**

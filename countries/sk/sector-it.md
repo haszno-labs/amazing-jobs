@@ -1,13 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Bloomreach – Slovakia · remote · **80** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -185,7 +184,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80** · 🆕
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 
 ## Bolder Slovakia s. r. o. (2)
 
@@ -910,9 +909,9 @@ Haszno Score: **66**/100
 
 ## Lenovo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76**
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **71**
 
 ## Lenovo (Slovakia) s.r.o. (1)
 

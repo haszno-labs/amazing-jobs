@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,789 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,781 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Mindrift – Czechia · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/802619) – MarketFully – Czechia · **75** · 🆕
@@ -22,7 +22,6 @@
 - [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805381) – HOFMANN WIZARD s.r.o. – Hulín · **86** · 🆕
 - [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Mixit s.r.o. – Praha · **77** · 🆕
 - [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Donio – Praha · **69** · 🆕
-- [Staff DevOps Engineer](https://haszno.com/hu/allasok/kulso/790065) – Bloomreach – Czechia · remote · **80** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -1417,9 +1416,9 @@ Haszno Score: **72**/100
 
 ## AMPOWER (1)
 
-Haszno Score: **58**/100
+Haszno Score: **54**/100
 
-- [Shortterm Trader Elektřiny - AMPOWER (Karlín, Praha)](https://haszno.com/hu/allasok/kulso/544374) – Praha · **58**
+- [Shortterm Trader Elektřiny - AMPOWER (Karlín, Praha)](https://haszno.com/hu/allasok/kulso/544374) – Praha · **54**
 
 ## AmRest s.r.o. (3)
 
@@ -3021,7 +3020,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **80**/100
 
-- [Staff DevOps Engineer](https://haszno.com/hu/allasok/kulso/790065) – Czechia · remote · **80** · 🆕
+- [Staff DevOps Engineer](https://haszno.com/hu/allasok/kulso/790065) – Czechia · remote · **80**
 
 ## Bludspeed s.r.o. (1)
 
@@ -7450,9 +7449,9 @@ Haszno Score: **57**/100
 
 ## Ententee s.r.o (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Senior Full-stack .NET + React Developer \| Remote, 1× měsíčně v Praze](https://haszno.com/hu/allasok/kulso/544373) – Praha · **69**
+- [Senior Full-stack .NET + React Developer \| Remote, 1× měsíčně v Praze](https://haszno.com/hu/allasok/kulso/544373) – Praha · **65**
 
 ## ENVIRMINE-ENERGO, a.s. (1)
 
@@ -10123,7 +10122,7 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (249)
+## HOFMANN WIZARD s.r.o. (242)
 
 Haszno Score: **79**/100
 
@@ -10228,14 +10227,7 @@ Haszno Score: **79**/100
 - [Specialista výroby skelných vláken](https://haszno.com/hu/allasok/kulso/546691) – Litomyšl · **75**
 - [PLC Specialista - Výroba bezpečnostních pásů (m/ž)](https://haszno.com/hu/allasok/kulso/546690) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **77**
 - [Mechanik/čka údržby \| 1 směna \| 13. mzda + náborák 50 000 Kč](https://haszno.com/hu/allasok/kulso/546689) – Přerov · **77**
-- [Mechanik údržby (M/Ž) \| 13. mzda \| Nástupní bonus 50 000 KČ](https://haszno.com/hu/allasok/kulso/546688) – Přerov · **77**
-- [AUTOMECHANIK BRNO (m/ž) \| 50 000 Kč NÁSTUPNÍ BONUS](https://haszno.com/hu/allasok/kulso/546687) – Brno · **77**
-- [️ Soustružník CNC (m/ž) \| 2 směny \| 50 000 Kč Bonus za nástup](https://haszno.com/hu/allasok/kulso/546686) – Přerov · **77**
-- [️Mechanik / Mechanička \| 1 směna \| nástupní bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/546685) – Kuřim · **77**
 - [️ Montážní mechanik CNC strojů (m/ž) \| 1 směna \| Bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/546684) – Kroměříž · **77**
-- [️ Montážní mechanik CNC strojů (m/ž) \| 1 směna \| Bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/546533) – Kuřim · **77**
-- [Laser, Měření, PTI A LID – Hledáme Technika do Týmu (M/Ž)](https://haszno.com/hu/allasok/kulso/546532) – Přerov · **77**
-- [Mechanik Opto-Elektron. přístrojů (M/Ž) \| 2 směny \| 50 000 KČ Nástup](https://haszno.com/hu/allasok/kulso/546531) – Přerov · **77**
 - [Projektový manažer (M/Ž)](https://haszno.com/hu/allasok/kulso/546530) – Hradec Králové, Královéhradecký kraj · **77**
 - [Elektromechanik (m/ž) – dvousměnný provoz, příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546529) – Přerov · **75**
 - [Brusič (m/ž) \| 1 směna \| 40 000 Kč za nástup](https://haszno.com/hu/allasok/kulso/546528) – Hulín · **77**
@@ -10613,3 +10605,35 @@ Haszno Score: **74**/100
 Haszno Score: **64**/100
 
 - [VEDOUCÍ PROVOZU V UBYTOVÁNÍ, STRAVOVÁNÍ A POHOSTINSTVÍ M/Ž](https://haszno.com/hu/allasok/kulso/559720) – Kurdějov · **64**
+
+## Hotel Liberec s.r.o. (2)
+
+Haszno Score: **72**/100
+
+- [KUCHAŘ/KA](https://haszno.com/hu/allasok/kulso/783211) – Liberec · **75**
+- [ČÍŠNÍK/SERVÍRKA](https://haszno.com/hu/allasok/kulso/563276) – Liberec · **69**
+
+## Hotel Lucia, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Recepční v hotelích a dalších ubytovacích zařízeních](https://haszno.com/hu/allasok/kulso/560856) – Veselí nad Lužnicí · **67**
+
+## HOTEL OBEREGGEN (1)
+
+Haszno Score: **72**/100
+
+- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **72**
+
+## Hotel Ondrášův dvůr, s.r.o. (2)
+
+Haszno Score: **67**/100
+
+- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
+- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**
+
+## Hotel Pod Kapličkou s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Šéfkuchař](https://haszno.com/hu/allasok/kulso/564043) – Malá Morávka · **60**

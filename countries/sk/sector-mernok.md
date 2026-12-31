@@ -1,8 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-740 open jobs · 381 companies · Haszno Score 74/100
+740 open jobs · 381 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **86** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -2400,10 +2404,10 @@ Haszno Score: **79**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
+- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – Senica · **86** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **81**
-- [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **77**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)

@@ -1,12 +1,8 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-20 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+20 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Kfc – Szigetszentmiklós · **77** · 🆕
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
@@ -49,7 +45,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Szigetszentmiklós · **77** · 🆕
+- [Éttermi munkatárs - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/803299) – Szigetszentmiklós · **77**
 
 ## Mateco-Hungary Kft. (1)
 
@@ -104,6 +100,6 @@ Haszno Score: **70**/100
 
 ## WHC Reloc (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **68**
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **73**

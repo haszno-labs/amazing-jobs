@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-177 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+176 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,7 +18,7 @@
 - [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [FO G7500 15/15 - Open Base](https://haszno.com/hu/allasok/kulso/798447) – Global Jet Luxembourg – Luxembourg · **70** · 🆕
 
-## Amazon (34)
+## Amazon (33)
 
 Haszno Score: **75**/100
 
@@ -54,7 +54,6 @@ Haszno Score: **75**/100
 - [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **75**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **76**
 - [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **69**
-- [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **76**
 - [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **71**
 
 ## ArcelorMittal (5)

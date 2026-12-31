@@ -960,12 +960,11 @@ Haszno Score: **76**/100
 
 - [Administratívny pracovník e-shopu - znížená pracovná schopnosť min. 21%](https://haszno.com/hu/allasok/kulso/585273) – Žilina · **76**
 
-## Wolt (2)
+## Wolt (1)
 
-Haszno Score: **76**/100
+Haszno Score: **85**/100
 
 - [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/762799) – Košice · remote · **85**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **67**
 
 ## Wolt Slovensko s. r. o. (6)
 

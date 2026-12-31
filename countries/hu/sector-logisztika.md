@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-352 open jobs · 229 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+350 open jobs · 230 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Iyuno – Budapest · **75** · 🆕
 - [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. – Maglod · **78** · 🆕
 - [Futár ételfutár](https://haszno.com/hu/allasok/kulso/803335) – Polczi Logisztika Kft. – Hungary · **70** · 🆕
 - [Raktáros (XI.kerület)](https://haszno.com/hu/allasok/kulso/794333) – B N Magyarország Kft. – Hungary · **75** · 🆕
@@ -685,6 +686,12 @@ Haszno Score: **68**/100
 
 - [Digital Procurement Project Manager](https://haszno.com/hu/allasok/kulso/589118) – Hungary · **68**
 
+## Iyuno (1)
+
+Haszno Score: **75**/100
+
+- [Media Shipping Technician](https://haszno.com/hu/allasok/kulso/806627) – Budapest · **75** · 🆕
+
 ## Junula Rapido Kft. (1)
 
 Haszno Score: **70**/100
@@ -763,15 +770,12 @@ Haszno Score: **78**/100
 
 - [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Nyíregyháza · **78**
 
-## Lidl (5)
+## Lidl (2)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
 - [Raktári munkatárs hulladékkezelés területen - Ecser (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/794487) – Ecser · **84**
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **77**
-- [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **70**
-- [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **72**
-- [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **72**
 
 ## Lidl Magyarország (1)
 
@@ -1242,10 +1246,10 @@ Haszno Score: **78**/100
 
 ## Soroksári Buci Pékség (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **80**
-- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **80**
+- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **75**
+- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **75**
 
 ## Spar Magyarország Kft. (5)
 
@@ -1388,10 +1392,10 @@ Haszno Score: **88**/100
 
 ## UPS (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **77**
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **75**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **70**
 
 ## Vajda Papír Kft. (2)
 

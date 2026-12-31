@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-65 open jobs · 50 companies · Haszno Score 77/100
+63 open jobs · 48 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -164,12 +164,6 @@ Haszno Score: **74**/100
 - [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **74**
 - [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **74**
 
-## Hilti Group (1)
-
-Haszno Score: **63**/100
-
-- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **63**
-
 ## Intersnack Magyarország Kft. (1)
 
 Haszno Score: **73**/100
@@ -249,12 +243,6 @@ Haszno Score: **88**/100
 Haszno Score: **76**/100
 
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **76**
-
-## Országos Gyermekvédelmi Szakszolgálat (1)
-
-Haszno Score: **68**/100
-
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
 
 ## Otp Ingatlanpont Kft. (1)
 

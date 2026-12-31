@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-19 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+19 open jobs · 17 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **75**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 

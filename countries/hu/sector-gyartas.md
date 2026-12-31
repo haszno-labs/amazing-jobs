@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-279 open jobs · 172 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+277 open jobs · 171 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -215,11 +215,11 @@ Haszno Score: **73**/100
 
 ## CEVA SANTE ANIMALE (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **75**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **77**
-- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **77**
+- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **72**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
@@ -344,12 +344,6 @@ Haszno Score: **78**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/750218) – Ercsi · **81**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Ercsi · **74**
 
-## Faerch Group (1)
-
-Haszno Score: **70**/100
-
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **70**
-
 ## Faerch Hungary Kft. (2)
 
 Haszno Score: **78**/100
@@ -406,11 +400,10 @@ Haszno Score: **76**/100
 
 - [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **76**
 
-## FrieslandCampina (2)
+## FrieslandCampina (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **70**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **75**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
@@ -454,12 +447,6 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **78**
-
-## HAJDU Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **73**
 
 ## Harman Professional Kft. (1)
 
@@ -948,11 +935,11 @@ Haszno Score: **68**/100
 
 ## Soroksári Buci Pékség (3)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Pék](https://haszno.com/hu/allasok/kulso/716739) – Budapest · **74**
-- [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **74**
-- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **74**
+- [Pék](https://haszno.com/hu/allasok/kulso/716739) – Budapest · **69**
+- [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **69**
+- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **69**
 
 ## Spar Magyarország Kft. (1)
 
@@ -1132,6 +1119,12 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/794472) – Celldomolk · **83** · 🆕
+
+## WHC Reloc (1)
+
+Haszno Score: **80**/100
+
+- [Termelési munkatárs/Csomagoló](https://haszno.com/hu/allasok/kulso/806621) – Celldömölk · **80**
 
 ## wherewework Jobs (2)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-379 open jobs · 226 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
+380 open jobs · 227 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
 - [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – TAKKT Group – Budapest · **82** · 🆕
@@ -20,7 +20,6 @@
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Trenkwalder – Debrecen · **77** · 🆕
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – TAKKT Group – Budapest · **64** · 🆕
 - [Hybrid Cloud &amp; Infrastructure Enterprise Architect](https://haszno.com/hu/allasok/kulso/787064) – Stefanini EMEA – Hungary · remote · **73** · 🆕
-- [IT support munkatárs](https://haszno.com/hu/allasok/kulso/794347) – Recruit Kft. – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -215,7 +214,7 @@ Haszno Score: **88**/100
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **90**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **92**
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **88**
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
+- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **90**
 
 ## Bosch Group (7)
 
@@ -522,9 +521,9 @@ Haszno Score: **75**/100
 
 ## EY (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **79**
+- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **77**
 
 ## Fachhochschule Nordwestschweiz (1)
 
@@ -1063,9 +1062,9 @@ Haszno Score: **89**/100
 
 ## Profession Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **70**
+- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **67**
 
 ## Prozenda Hungary Kft. (1)
 
@@ -1114,7 +1113,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [IT support munkatárs](https://haszno.com/hu/allasok/kulso/794347) – Budapest · **78** · 🆕
+- [IT support munkatárs](https://haszno.com/hu/allasok/kulso/794347) – Budapest · **78**
+
+## REGENT (1)
+
+Haszno Score: **73**/100
+
+- [Senior Server Operations Admin](https://haszno.com/hu/allasok/kulso/806623) – Budapest · **73**
 
 ## Richter Gedeon Nyrt. (1)
 

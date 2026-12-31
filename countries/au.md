@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-105 open jobs · 59 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+106 open jobs · 59 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
@@ -14,8 +14,6 @@
 - [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Twilio – Australia · remote · **80** · 🆕
-- [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Welo Global – Australia · remote · **81** · 🆕
-- [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Halter – Australia · remote · **76** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -145,10 +143,11 @@ Haszno Score: **75**/100
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Australia · **77** · 🆕
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Senior Engineer \| AI Assurance \| Multiple Locations](https://haszno.com/hu/allasok/kulso/806639) – Brisbane, Queensland, Australia · **80**
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76**
 
 ## Dragos (1)
@@ -204,7 +203,7 @@ Haszno Score: **76**/100
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Australia · remote · **76** · 🆕
 - [Field Operations Specialist (Queensland)](https://haszno.com/hu/allasok/kulso/790466) – Australia · remote · **78**
 - [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
-- [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76** · 🆕
+- [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76**
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **76**
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78**
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78**
@@ -401,7 +400,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **79**/100
 
-- [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Australia · remote · **81** · 🆕
+- [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Australia · remote · **81**
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **76**
 
 ## Zone &amp;\#038; Co (1)

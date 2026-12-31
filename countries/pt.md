@@ -13,9 +13,9 @@
 
 ## Accenture (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **75**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **70**
 
 ## act digital (1)
 
@@ -25,11 +25,11 @@ Haszno Score: **73**/100
 
 ## Adentis Portugal (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **69**
 - [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **74**
-- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **74**
+- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **69**
 - [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **71**
 
 ## Air Apps (1)

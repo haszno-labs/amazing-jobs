@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-48 open jobs · 35 companies · Haszno Score 78/100
+47 open jobs · 34 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **90**/100
 
 - [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **90**
-
-## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
-
-Haszno Score: **68**/100
-
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **68**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (2)
 
@@ -43,7 +37,7 @@ Haszno Score: **78**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **78**
 
-## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (1)
+## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
 Haszno Score: **78**/100
 

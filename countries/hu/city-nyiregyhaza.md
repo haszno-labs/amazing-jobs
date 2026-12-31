@@ -136,9 +136,9 @@ Haszno Score: **82**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **75**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **70**
 
 ## Real Fem Bt. (1)
 

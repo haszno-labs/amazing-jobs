@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/798373) – Improvado – Colombia · **75** · 🆕
 - [Amazon Operations Manager - This is Unicorn](https://haszno.com/hu/allasok/kulso/798466) – Hustler Marketing – Colombia · **75** · 🆕
 - [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Sweat Pants Agency – Colombia · **73** · 🆕
-- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – teleperformance.com – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -366,7 +365,7 @@ Haszno Score: **55**/100
 Haszno Score: **75**/100
 
 - [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **75** · 🆕
-- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75** · 🆕
+- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75**
 
 ## TGP (1)
 

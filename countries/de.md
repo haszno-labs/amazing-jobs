@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,418 open jobs · 898 companies · Haszno Score 75/100 · 🆕 150 new in 24 h
+2,418 open jobs · 898 companies · Haszno Score 75/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
 
 - [Senior AI &amp; Automation Engineer (m/f/x) \| München](https://haszno.com/hu/allasok/kulso/805615) – fleetster – Munich, Bavaria, Germany · **75** · 🆕
 - [Regional Sales Director - Public Sector](https://haszno.com/hu/allasok/kulso/802285) – Illumio – Germany · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Werkstudent Technical Account Management (m\|w\|d)](https://haszno.com/hu/allasok/kulso/798095) – idealo internet GmbH – Berlin, Berlin, Deutschland · **80** · 🆕
 - [Senior Product Manager (m\|w\|d) Search &amp; Recommendation](https://haszno.com/hu/allasok/kulso/798094) – idealo internet GmbH – Berlin, Berlin, Deutschland · **86** · 🆕
 - [Senior Data Scientist (m/w/d)](https://haszno.com/hu/allasok/kulso/798096) – Machine Learning Reply – Munich, Bayern, Germany · **76** · 🆕
-- … 110 more, marked 🆕 in the company list (all parts)
+- … 107 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -1347,7 +1347,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **69**/100
 
-- [Minijob\: Business Development &amp; Institutional Outreach (m/w/d)](https://haszno.com/hu/allasok/kulso/788192) – Berlin, Remote · **69** · 🆕
+- [Minijob\: Business Development &amp; Institutional Outreach (m/w/d)](https://haszno.com/hu/allasok/kulso/788192) – Berlin, Remote · **69**
 
 ## Clipbook (1)
 
@@ -1616,12 +1616,12 @@ Haszno Score: **70**/100
 
 ## Deloitte (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Consultant AI Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/618211) – Berlin, Germany · remote · **71**
 - [Consultant AI Engineering (m/w/d) in Frankfurt (Main)](https://haszno.com/hu/allasok/kulso/618209) – Frankfurt, Hesse, Germany · remote · **71**
 - [Consultant AI Engineering (m/w/d) in Hamburg](https://haszno.com/hu/allasok/kulso/588153) – Hamburg, Germany · remote · **71**
-- [Consultant AI Engineering (m/w/d) in Hannover](https://haszno.com/hu/allasok/kulso/576620) – Hannover, Lower Saxony, Germany · remote · **71**
+- [Consultant AI Engineering (m/w/d) in Hannover](https://haszno.com/hu/allasok/kulso/576620) – Hannover, Lower Saxony, Germany · remote · **66**
 
 ## DemoUp Cliplister (1)
 
@@ -3476,7 +3476,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Street Promotion Manager\*in &amp; Produktionsassistenz (m/w/d)](https://haszno.com/hu/allasok/kulso/788190) – Hamburg · **69** · 🆕
+- [Street Promotion Manager\*in &amp; Produktionsassistenz (m/w/d)](https://haszno.com/hu/allasok/kulso/788190) – Hamburg · **69**
 
 ## Lalamove (1)
 
@@ -3786,14 +3786,14 @@ Haszno Score: **78**/100
 
 ## Makersite GmbH (6)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Senior Python Backend Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/793372) – Remote job, Remote · **84** · 🆕
 - [Enterprise Account Executive - UKI/Nordics (m/f/x)](https://haszno.com/hu/allasok/kulso/793371) – Remote job, Remote · **86** · 🆕
 - [Enterprise Account Executive - FR/BNL/SE (m/f/x)](https://haszno.com/hu/allasok/kulso/793370) – Remote job, Remote · **86** · 🆕
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/771403) – Remote job, Remote · **88**
 - [Senior Data Scientist - Research EU/UK (m/f/x)](https://haszno.com/hu/allasok/kulso/731948) – Remote job, Remote · **86**
-- [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/657213) – Germany · **83**
+- [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/657213) – Germany · **81**
 
 ## Makleristo GmbH &amp; Co. KG (1)
 
@@ -4150,7 +4150,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **69**/100
 
-- [Führungspersönlichkeit für das Controlling-Team (m/w/d) (2224)](https://haszno.com/hu/allasok/kulso/788191) – Heidelberg · **69** · 🆕
+- [Führungspersönlichkeit für das Controlling-Team (m/w/d) (2224)](https://haszno.com/hu/allasok/kulso/788191) – Heidelberg · **69**
 
 ## MY Humancapital GmbH (33)
 

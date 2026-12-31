@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 424 new in 24 h
+10,540 open jobs · 7,555 companies · Haszno Score 72/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -726,9 +726,9 @@ Haszno Score: **72**/100
 
 ## Dreem Health (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patient Experience Coordinator](https://haszno.com/hu/allasok/kulso/656859) – United States · remote · **70**
+- [Patient Experience Coordinator](https://haszno.com/hu/allasok/kulso/656859) – United States · remote · **68**
 
 ## Dreher Farm Labor Association (1)
 
@@ -1435,11 +1435,11 @@ Haszno Score: **75**/100
 - [Senior Estate Strategist- Private Wealth](https://haszno.com/hu/allasok/kulso/788478) – United States · **75**
 - [Home Office Intern- Marketing](https://haszno.com/hu/allasok/kulso/788469) – United States · **75**
 - [Technical Architect – Privileged Access Mgmt. &amp; Non-Human Identity](https://haszno.com/hu/allasok/kulso/788467) – United States · **75**
-- [Experienced Financial Advisor -- Nationwide](https://haszno.com/hu/allasok/kulso/788446) – United States · **75** · 🆕
-- [Senior Director-High Net Worth Trust Segment](https://haszno.com/hu/allasok/kulso/788443) – United States · **75** · 🆕
-- [Senior Product Strategy Analyst – Products](https://haszno.com/hu/allasok/kulso/788441) – United States · **75** · 🆕
-- [Senior Tax Strategist- Private Wealth](https://haszno.com/hu/allasok/kulso/788439) – United States · **75** · 🆕
-- [Senior Wealth Strategist- Private Wealth Consulting](https://haszno.com/hu/allasok/kulso/788434) – United States · **75** · 🆕
+- [Experienced Financial Advisor -- Nationwide](https://haszno.com/hu/allasok/kulso/788446) – United States · **75**
+- [Senior Director-High Net Worth Trust Segment](https://haszno.com/hu/allasok/kulso/788443) – United States · **75**
+- [Senior Product Strategy Analyst – Products](https://haszno.com/hu/allasok/kulso/788441) – United States · **75**
+- [Senior Tax Strategist- Private Wealth](https://haszno.com/hu/allasok/kulso/788439) – United States · **75**
+- [Senior Wealth Strategist- Private Wealth Consulting](https://haszno.com/hu/allasok/kulso/788434) – United States · **75**
 
 ## Edward Potucek (1)
 
@@ -2106,7 +2106,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Client Services Manager (US)](https://haszno.com/hu/allasok/kulso/788463) – United States · **70** · 🆕
+- [Client Services Manager (US)](https://haszno.com/hu/allasok/kulso/788463) – United States · **70**
 
 ## Era Farm LLC (1)
 
@@ -2253,7 +2253,7 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [DevOps Engineer Team Lead](https://haszno.com/hu/allasok/kulso/788552) – United States · **73**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/788416) – United States · **73** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/788416) – United States · **73**
 
 ## ESource Corp (1)
 
@@ -4119,9 +4119,9 @@ Haszno Score: **64**/100
 
 ## Freestar (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://haszno.com/hu/allasok/kulso/656854) – United States · remote · **71**
+- [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://haszno.com/hu/allasok/kulso/656854) – United States · remote · **69**
 
 ## French Construction Inc. (1)
 
@@ -4930,7 +4930,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Integration Developer - Mid](https://haszno.com/hu/allasok/kulso/788413) – United States · **77** · 🆕
+- [Integration Developer - Mid](https://haszno.com/hu/allasok/kulso/788413) – United States · **77**
 - [Business Process Analyst Senior](https://haszno.com/hu/allasok/kulso/783022) – United States · **77**
 - [Business Operations Administrator](https://haszno.com/hu/allasok/kulso/771742) – United States · **77**
 - [Data Managment Software Engineer](https://haszno.com/hu/allasok/kulso/742928) – United States · **77**
@@ -5874,7 +5874,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Senior Casualty Claims Representative/Casualty Claims Specialist - Specialty Hum](https://haszno.com/hu/allasok/kulso/788431) – United States · **73** · 🆕
+- [Senior Casualty Claims Representative/Casualty Claims Specialist - Specialty Hum](https://haszno.com/hu/allasok/kulso/788431) – United States · **73**
 - [Financial Analyst](https://haszno.com/hu/allasok/kulso/680165) – United States · **68**
 
 ## Great American Media Services (1)
@@ -6941,8 +6941,8 @@ Haszno Score: **80**/100
 
 - [SB-041 Chuukese Interpreter - Waianae, HI](https://haszno.com/hu/allasok/kulso/802567) – United States · **83** · 🆕
 - [DD-061 Lithuanian Interpreter - Milpitas, CA](https://haszno.com/hu/allasok/kulso/788502) – United States · **83**
-- [AP-029 Polish Interpreter - San Francisco, CA](https://haszno.com/hu/allasok/kulso/788455) – United States · **83** · 🆕
-- [DD-060 Burmese Interpreter - Elk Grove](https://haszno.com/hu/allasok/kulso/788432) – United States · **83** · 🆕
+- [AP-029 Polish Interpreter - San Francisco, CA](https://haszno.com/hu/allasok/kulso/788455) – United States · **83**
+- [DD-060 Burmese Interpreter - Elk Grove](https://haszno.com/hu/allasok/kulso/788432) – United States · **83**
 - [SB-039 Spanish Interpreter - Ontario, CA](https://haszno.com/hu/allasok/kulso/788374) – United States · **83** · 🆕
 - [JB-006 Farsi Interpreter - Remote (SHD)](https://haszno.com/hu/allasok/kulso/671130) – United States · **78**
 - [AP-001 Spanish Interpreter - Philadelphia, PA](https://haszno.com/hu/allasok/kulso/671041) – United States · **78**
@@ -7701,7 +7701,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Revenue Operations – Provider Due Diligence Specialist](https://haszno.com/hu/allasok/kulso/788459) – United States · **73** · 🆕
+- [Revenue Operations – Provider Due Diligence Specialist](https://haszno.com/hu/allasok/kulso/788459) – United States · **73**
 - [Revenue Operations Associate](https://haszno.com/hu/allasok/kulso/777869) – United States · **73**
 
 ## HH Farms (1)
@@ -8956,7 +8956,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Compliance Manager](https://haszno.com/hu/allasok/kulso/788418) – United States · **73** · 🆕
+- [Compliance Manager](https://haszno.com/hu/allasok/kulso/788418) – United States · **73**
 - [Bilingual Supplemental Security Income (SSI) Specialist](https://haszno.com/hu/allasok/kulso/670985) – United States · **68**
 
 ## Imagine360 (1)
@@ -12816,3 +12816,10 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/784516) – Cimarron, KS · **69**
+
+## Koppert Biological Systems, Inc. (2)
+
+Haszno Score: **82**/100
+
+- [Beekeeper](https://haszno.com/hu/allasok/kulso/699929) – Howell, MI · **82**
+- [Beekeeper](https://haszno.com/hu/allasok/kulso/699038) – Howell, MI · **82**

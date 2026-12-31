@@ -1,14 +1,16 @@
 # Italy – Olaszország
 
-4,453 open jobs · 1,132 companies · Haszno Score 67/100 · 🆕 61 new in 24 h
+4,454 open jobs · 1,132 companies · Haszno Score 67/100 · 🆕 62 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
 
 - [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Belka – Italy · **70** · 🆕
+- [OSS Verona (VR)](https://haszno.com/hu/allasok/kulso/806090) – Lavoropiù SpA Divisione Sanipiù Padova – in Provincia di Verona,Verona · **76** · 🆕
+- [OSS Mezzane di Sotto (VR)](https://haszno.com/hu/allasok/kulso/806089) – Lavoropiù SpA Divisione Sanipiù Padova – Mezzane di Sotto,in Provincia di Verona,Colognola ai Colli,San Martino Buon Albergo · **76** · 🆕
 - [Addetti/e alla lucidatura e verniciatura](https://haszno.com/hu/allasok/kulso/805722) – Adecco Talent Attraction – provincia di Bologna · **76** · 🆕
 - [Direttore di Punto Vendita GDO Ipermercato](https://haszno.com/hu/allasok/kulso/805721) – Gi Group SpA Filiale di Castiglione delle Stiviere – provincia di Mantova · **69** · 🆕
 - [Direttore Punto Vendita GDO](https://haszno.com/hu/allasok/kulso/805720) – Gi Group SpA Filiale di Como – provincia di Como · **74** · 🆕
@@ -16,7 +18,6 @@
 - [Capo Settore Commercio \_ GDS](https://haszno.com/hu/allasok/kulso/805718) – Gi Group SpA Filiale di Savona – provincia di Savona · **74** · 🆕
 - [Vice Capo Negozio\_Udine](https://haszno.com/hu/allasok/kulso/805717) – Gi Group SpA Filiale di Udine – provincia di Udine · **74** · 🆕
 - [VICE CAPO REPARTO GENERI VARI / OROTFRUTTA](https://haszno.com/hu/allasok/kulso/805716) – Gi Group SpA Filiale di Monza – provincia di Monza e della Brianza · **66** · 🆕
-- [VICE CAPO REPARTO GENERI VARI / OROTFRUTTA](https://haszno.com/hu/allasok/kulso/805715) – Gi Group SpA Filiale di Monza – provincia di Monza e della Brianza · **66** · 🆕
 - [ASSISTANT STORE MANAGER PREMIUM BRAND SPORTIVO \_ FRANCIACORTA OUTLET](https://haszno.com/hu/allasok/kulso/805714) – Gi Group SpA Filiale di Bergamo Cefalonia – provincia di Brescia · **66** · 🆕
 - [STORE MANAGER PREMIUM BRAND SPORTIVO \_ FRANCIACORTA OUTLET](https://haszno.com/hu/allasok/kulso/805713) – Gi Group SpA Filiale di Bergamo Cefalonia – provincia di Brescia · **66** · 🆕
 - [Vice Direttore Punto Vendita GDO \_ Ipermercato](https://haszno.com/hu/allasok/kulso/805712) – Gi Group SpA Filiale di Brescia – provincia di Brescia · **76** · 🆕
@@ -47,8 +48,7 @@
 - [OTTICO/A CON ABILITAZIONE](https://haszno.com/hu/allasok/kulso/805662) – Gi Group SpA Filiale di Legnago – provincia di Verona · **64** · 🆕
 - [Store Manager GDO \_ Modena](https://haszno.com/hu/allasok/kulso/805517) – Gi Group SpA Filiale di Bologna Masini – provincia di Modena · **76** · 🆕
 - [Assistant Store Manager GDO](https://haszno.com/hu/allasok/kulso/805516) – Gi Group SpA Filiale di Bologna Masini – provincia di Bologna · **76** · 🆕
-- [CAPO REPARTO ORTOFRUTTA](https://haszno.com/hu/allasok/kulso/805515) – Gi Group SpA Filiale di Bologna Masini – provincia di Bologna · **66** · 🆕
-- … 21 more, marked 🆕 in the company list (all parts)
+- … 22 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -3595,12 +3595,11 @@ Haszno Score: **62**/100
 - [MANUTENTORE ELETTROMECCANICO](https://haszno.com/hu/allasok/kulso/612674) – provincia di Arezzo · **62**
 - [SALDATORE A TIG](https://haszno.com/hu/allasok/kulso/547245) – provincia di Firenze · **62**
 
-## Gi Group SpA Filiale di Monza (6)
+## Gi Group SpA Filiale di Monza (5)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [VICE CAPO REPARTO GENERI VARI / OROTFRUTTA](https://haszno.com/hu/allasok/kulso/805716) – provincia di Monza e della Brianza · **66** · 🆕
-- [VICE CAPO REPARTO GENERI VARI / OROTFRUTTA](https://haszno.com/hu/allasok/kulso/805715) – provincia di Monza e della Brianza · **66** · 🆕
 - [Vice Capo Reparto Gastronomia](https://haszno.com/hu/allasok/kulso/548038) – provincia di Como · **74**
 - [Vice Capo Reparto Gastronomia](https://haszno.com/hu/allasok/kulso/548037) – provincia di Monza e della Brianza · **74**
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/546409) – provincia di Milano · **74**
@@ -4839,10 +4838,12 @@ Haszno Score: **67**/100
 - [Magazziniere/a CATEGORIA PROTETTA L.68/99](https://haszno.com/hu/allasok/kulso/556643) – San Giuliano Milanese · **72**
 - [CATEGORIA PROTETTA L.68/99\: ADD. VENDITE PART-TIME](https://haszno.com/hu/allasok/kulso/555583) – Varese · **62**
 
-## Lavoropiù SpA Divisione Sanipiù Padova (8)
+## Lavoropiù SpA Divisione Sanipiù Padova (10)
 
 Haszno Score: **74**/100
 
+- [OSS Verona (VR)](https://haszno.com/hu/allasok/kulso/806090) – in Provincia di Verona,Verona · **76** · 🆕
+- [OSS Mezzane di Sotto (VR)](https://haszno.com/hu/allasok/kulso/806089) – Mezzane di Sotto,in Provincia di Verona,Colognola ai Colli,San Martino Buon Albergo · **76** · 🆕
 - [OSS Padova (PD)](https://haszno.com/hu/allasok/kulso/549415) – in Provincia di Padova,Padova,Noventa Padovana,Vigodarzere,Rubano · **74**
 - [OSS comunità alloggio Vicenza (VI)](https://haszno.com/hu/allasok/kulso/549408) – in Provincia di Vicenza,Vicenza · **74**
 - [OSS part-time Mira (VE)](https://haszno.com/hu/allasok/kulso/549405) – Mira,Dolo,Mirano,in Provincia di Venezia,Venezia · **74**

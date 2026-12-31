@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-29 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,13 +54,6 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **71**
-
-## Expeditors (2)
-
-Haszno Score: **68**/100
-
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **68**
-- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **68**
 
 ## Fresh Corner Restaurants Kft. (2)
 

@@ -3330,10 +3330,10 @@ Haszno Score: **59**/100
 
 ## Kuehne+Nagel d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [General Ledger &amp; Reporting Team Leader](https://haszno.com/hu/allasok/kulso/670729) – Beograd · **62**
-- [General Ledger &amp; Reporting Senior...](https://haszno.com/hu/allasok/kulso/650977) – Beograd · **62**
+- [General Ledger &amp; Reporting Team Leader](https://haszno.com/hu/allasok/kulso/670729) – Beograd · **64**
+- [General Ledger &amp; Reporting Senior...](https://haszno.com/hu/allasok/kulso/650977) – Beograd · **64**
 
 ## Kvadratura plus d.o.o. (2)
 
@@ -4095,9 +4095,9 @@ Haszno Score: **57**/100
 
 ## NCR Voyix (3)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Hyperautomation Engineer III](https://haszno.com/hu/allasok/kulso/689864) – Belgrade, Serbia · **76**
+- [Hyperautomation Engineer III](https://haszno.com/hu/allasok/kulso/689864) – Belgrade, Serbia · **71**
 - [Customer Support Agent - German speaker](https://haszno.com/hu/allasok/kulso/549006) – Beograd · **59**
 - [Field Service Coordinator](https://haszno.com/hu/allasok/kulso/547398) – Beograd · **59**
 

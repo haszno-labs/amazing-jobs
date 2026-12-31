@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-288 open jobs · 203 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+286 open jobs · 202 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/803305) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Építőipari szakmunkás és segédmunkás](https://haszno.com/hu/allasok/kulso/803257) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
@@ -19,8 +19,6 @@
 - [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [Klímagépész - épületgépész üzemeltető technikus](https://haszno.com/hu/allasok/kulso/794305) – Teva – Hungary · **67** · 🆕
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/794343) – Cloud Network Technology Kft. – Komárom · **85** · 🆕
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Aqua General Kft. – Hungary · **70** · 🆕
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Tam Bau Kft. – Hungary · **70** · 🆕
 
 ## AFRY (1)
 
@@ -75,7 +73,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/794308) – Hungary · **70**
 
 ## ASSA ABLOY Group (1)
 
@@ -288,11 +286,10 @@ Haszno Score: **75**/100
 
 - [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Marcali · **75**
 
-## Duna Aszfalt Zrt. (2)
+## Duna Aszfalt Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **70**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Paks · **81**
 
 ## E On Del Dunantuli Aramhalozati Zrt. (1)
@@ -354,12 +351,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **75**
-
-## Exact Systems (1)
-
-Haszno Score: **67**/100
-
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **67**
 
 ## Facility Concept Kft. (1)
 
@@ -978,9 +969,9 @@ Haszno Score: **78**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **75**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **70**
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1052,9 +1043,9 @@ Haszno Score: **72**/100
 
 ## SCADA GROUP (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [IRÁNYÍTÁSTECHNIKAI MŰSZERÉSZ](https://haszno.com/hu/allasok/kulso/727281) – Nagyhegyes · **70**
+- [IRÁNYÍTÁSTECHNIKAI MŰSZERÉSZ](https://haszno.com/hu/allasok/kulso/727281) – Nagyhegyes · **65**
 
 ## Scania Hungaria Kft. (1)
 
@@ -1163,7 +1154,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/794309) – Hungary · **70**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 

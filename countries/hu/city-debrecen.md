@@ -1,14 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-108 open jobs · 75 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+107 open jobs · 74 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/794312) – Saubermacher Kristaly Kft. – Debrecen · **78** · 🆕
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Trenkwalder – Debrecen · **77** · 🆕
-- [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -17,12 +16,6 @@ Haszno Score: **80**/100
 - [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **80**
 - [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **80**
 - [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **80**
-
-## ALDI (1)
-
-Haszno Score: **72**/100
-
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **72**
 
 ## ALDI International IT Services (Hungary) (1)
 
@@ -64,7 +57,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Debrecen · **85** · 🆕
+- [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Debrecen · **85**
 
 ## BMW Group (1)
 
@@ -149,11 +142,11 @@ Haszno Score: **73**/100
 
 ## DP World (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **75**
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **72**
 
 ## Dp World Logistics Hungary Kft. (2)
 

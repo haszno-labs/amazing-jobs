@@ -1,10 +1,22 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,010 open jobs · 1,590 companies · Haszno Score 73/100 · 🆕 97 new in 24 h
+5,015 open jobs · 1,592 companies · Haszno Score 73/100 · 🆕 96 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
+
+## MoonPay (1)
+
+Haszno Score: **66**/100
+
+- [Privacy Counsel](https://haszno.com/hu/allasok/kulso/372653) – remote · **66**
+
+## Morrow Dynamics (1)
+
+Haszno Score: **59**/100
+
+- [Telefonverkäufer (m/w/d) B2B für Sicherheitsrobotik](https://haszno.com/hu/allasok/kulso/419882) – remote · **59**
 
 ## Motorola Solutions (2)
 
@@ -241,6 +253,12 @@ Haszno Score: **64**/100
 Haszno Score: **80**/100
 
 - [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://haszno.com/hu/allasok/kulso/770683) – remote · **80**
+
+## Neuroscale AI (1)
+
+Haszno Score: **73**/100
+
+- [Founding Software Engineer](https://haszno.com/hu/allasok/kulso/806646) – remote · **73**
 
 ## New Generation Group (1)
 
@@ -674,9 +692,9 @@ Haszno Score: **75**/100
 
 ## Opensignal (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Senior Mobile Engineering Manager (iOS &amp; Android SDK)](https://haszno.com/hu/allasok/kulso/225559) – remote · **66**
+- [Senior Mobile Engineering Manager (iOS &amp; Android SDK)](https://haszno.com/hu/allasok/kulso/225559) – remote · **69**
 
 ## Opinov8 (1)
 
@@ -2026,9 +2044,9 @@ Haszno Score: **74**/100
 
 ## Robbins Research International (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Results Coach](https://haszno.com/hu/allasok/kulso/221440) – remote · **68**
+- [Results Coach](https://haszno.com/hu/allasok/kulso/221440) – remote · **71**
 
 ## Roboflow (1)
 
@@ -3132,10 +3150,10 @@ Haszno Score: **75**/100
 
 ## Sword Health (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – remote · **74**
-- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **69**
+- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **65**
 
 ## Sybilla Technologies (1)
 
@@ -3334,9 +3352,9 @@ Haszno Score: **60**/100
 
 ## talixo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77**
+- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **75**
 
 ## Talogy (2)
 
@@ -3356,7 +3374,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **79**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **77**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **81**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
 - [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **70**
@@ -4707,10 +4725,10 @@ Haszno Score: **78**/100
 - [Senior German Patent Linguist](https://haszno.com/hu/allasok/kulso/799681) – remote · **83** · 🆕
 - [Sterrennacht Catalan - Audio Transcription Generalist](https://haszno.com/hu/allasok/kulso/799671) – France, Italy, Spain · remote · **83** · 🆕
 - [English to Uzbek (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/792369) – remote · **81**
-- [Partner Lead Experience](https://haszno.com/hu/allasok/kulso/790301) – Argentina, Mexico · remote · **83** · 🆕
+- [Partner Lead Experience](https://haszno.com/hu/allasok/kulso/790301) – Argentina, Mexico · remote · **83**
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789959) – remote · **81**
-- [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77** · 🆕
+- [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
 - [Project Beid - Korean E-commerce Product Matching Annotation Reviewer](https://haszno.com/hu/allasok/kulso/696338) – remote · **83**
@@ -5275,10 +5293,11 @@ Haszno Score: **74**/100
 
 - [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/565017) – Nemecko, Rakúsko, Francúzsko · **74**
 
-## Zscaler (4)
+## Zscaler (5)
 
 Haszno Score: **81**/100
 
+- [Sales Engineering Director - Emerging Markets](https://haszno.com/hu/allasok/kulso/806644) – EMEA · remote · **81**
 - [Transformation Architect - Northern Europe](https://haszno.com/hu/allasok/kulso/790108) – remote · **85**
 - [Regional Sales Director, Data Security - EMEA &amp; APJ](https://haszno.com/hu/allasok/kulso/679337) – Netherlands, United Kingdom · remote · **83**
 - [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/630409) – remote · **79**

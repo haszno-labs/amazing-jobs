@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/802497) – PSI CRO – Spain · **80** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Mindrift – Spain · **77** · 🆕
@@ -19,8 +19,6 @@
 - [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Twilio – Spain · remote · **82** · 🆕
 - [Field Application Specialist – Laboratory Automation](https://haszno.com/hu/allasok/kulso/788401) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Spain · **88** · 🆕
-- [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Airalo – Spain · **80** · 🆕
-- [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Welo Global – Spain · remote · **63** · 🆕
 
 ## 011h (1)
 
@@ -59,7 +57,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80** · 🆕
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80**
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **73**
 
 ## Aitana (1)
@@ -70,10 +68,10 @@ Haszno Score: **65**/100
 
 ## Alan (2)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **69**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **69**
+- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **64**
+- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **64**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -210,10 +208,10 @@ Haszno Score: **77**/100
 
 ## Domingo Alonso Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **74**
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **67**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **62**
 
 ## Ecolab Inc. (1)
 
@@ -566,9 +564,9 @@ Haszno Score: **66**/100
 
 ## RIB Software (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **71**
+- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **66**
 
 ## Runmake Business (1)
 
@@ -791,7 +789,7 @@ Haszno Score: **69**/100
 Haszno Score: **74**/100
 
 - [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Spain · remote · **81** · 🆕
-- [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Spain · remote · **63** · 🆕
+- [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Spain · remote · **63**
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81**
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Spain · **73**
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **74**

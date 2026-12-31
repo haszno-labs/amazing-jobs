@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T08:11:28.606Z</updated>
+  <updated>2026-12-31T09:11:38.562Z</updated>
   <entry>
     <title>Kierownik/ Kierowniczka Sekcji Danych AML – PKO Bank Polski</title>
     <id>https://haszno.com/hu/allasok/kulso/805585</id>
@@ -231,14 +231,6 @@
     <summary>Polonia · Haszno Score 86/100</summary>
   </entry>
   <entry>
-    <title>Doradczyni/Doradca klientów indywidualnych – PKO Bank Polski</title>
-    <id>https://haszno.com/hu/allasok/kulso/784947</id>
-    <link href="https://haszno.com/hu/allasok/kulso/784947"/>
-    <published>2026-12-30T03:50:47.000Z</published>
-    <updated>2026-12-30T03:50:47.000Z</updated>
-    <summary>Polonia · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
     <title>Development Manager - Architecture &amp; DevOps – Orbus Software</title>
     <id>https://haszno.com/hu/allasok/kulso/784240</id>
     <link href="https://haszno.com/hu/allasok/kulso/784240"/>
@@ -405,5 +397,13 @@
     <published>2026-12-29T14:25:30.000Z</published>
     <updated>2026-12-31T07:15:41.418Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Platform Security Engineer (100% Remote within Poland) – Docplanner</title>
+    <id>https://haszno.com/hu/allasok/kulso/790116</id>
+    <link href="https://haszno.com/hu/allasok/kulso/790116"/>
+    <published>2026-12-29T14:13:04.000Z</published>
+    <updated>2026-12-29T14:13:04.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
 </feed>

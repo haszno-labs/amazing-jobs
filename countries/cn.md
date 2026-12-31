@@ -1,15 +1,15 @@
 # China – Kína
 
-98 open jobs · 55 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+100 open jobs · 56 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – AbbVie – China · **77** · 🆕
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – Abbott – China · **77** · 🆕
-- [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – Danaher – China · **80** · 🆕
 
 ## ABB (2)
 
@@ -186,7 +186,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80** · 🆕
+- [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80**
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
@@ -197,10 +197,11 @@ Haszno Score: **80**/100
 
 - [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – China · remote · **80**
 
-## Deloitte (3)
+## Deloitte (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Delivery Analyst / Consultant （GRC） - Cyber - Global Delivery Center - Chongqing](https://haszno.com/hu/allasok/kulso/806635) – Chongqing, China · **78**
 - [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **80**
 - [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **78**
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **71**
@@ -358,6 +359,12 @@ Haszno Score: **69**/100
 Haszno Score: **59**/100
 
 - [AI 应用开发工程师-校招](https://haszno.com/hu/allasok/kulso/751461) – Beijing, China · **59**
+
+## 福州呈元网络技术有限公司 (1)
+
+Haszno Score: **69**/100
+
+- [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – Shanghai, China · **69** · 🆕
 
 ## 立邦中国 (2)
 
