@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-708 open jobs · 106 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+708 open jobs · 106 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
 - [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Vonage – Poland · remote · **77** · 🆕
@@ -24,7 +24,6 @@
 - [Architekt / Architektka Rozwiązań IT (Ubezpieczenia)](https://haszno.com/hu/allasok/kulso/796398) – Lux Med – Polonia · **76** · 🆕
 - [Mid/Senior SASE Automation Engineer](https://haszno.com/hu/allasok/kulso/798457) – CodiLime – Poland · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Sweat Pants Agency – Poland · **73** · 🆕
-- [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Lingaro – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -474,7 +473,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77** · 🆕
+- [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77**
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/790104) – Poland · remote · **78**
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77**

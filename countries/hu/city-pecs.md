@@ -159,9 +159,9 @@ Haszno Score: **69**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **75**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **71**
 
 ## Padthaiwokbar Kft. (2)
 

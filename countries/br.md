@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-318 open jobs · 198 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
+318 open jobs · 198 companies · Haszno Score 71/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Consultor(a) GRC/IRM](https://haszno.com/hu/allasok/kulso/808150) – AIR – Brazil · **77** · 🆕
 - [Analista de Suporte Júnior \| Noturno (14299)](https://haszno.com/hu/allasok/kulso/808167) – Sensedia – Brazil · **73** · 🆕
@@ -32,11 +32,6 @@
 - [Senior Quality Assurance Analyst/Automation](https://haszno.com/hu/allasok/kulso/798413) – Zallpy Software LTDA – Brazil · **75** · 🆕
 - [Software Engineer Backend (.Net/React)](https://haszno.com/hu/allasok/kulso/798439) – SoftDesign – Brazil · **70** · 🆕
 - [Sr. Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/798455) – RecargaPay – Brazil · **70** · 🆕
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/793575) – Nagro Crédito Agro – Brazil · **70** · 🆕
-- [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – CI&amp;T – Brazil · **77** · 🆕
-- [Analista de Cibersegurança Junior — Defensive Cybersecurity](https://haszno.com/hu/allasok/kulso/793599) – ALTAS NETWORKS &amp; TELECOM LTDA – Brazil · **70** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Mindrift – Brazil · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Mindrift – Brazil · **77** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -144,7 +139,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Cibersegurança Junior — Defensive Cybersecurity](https://haszno.com/hu/allasok/kulso/793599) – Brazil · **70** · 🆕
+- [Analista de Cibersegurança Junior — Defensive Cybersecurity](https://haszno.com/hu/allasok/kulso/793599) – Brazil · **70**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -303,7 +298,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [\[Job-33201\] Senior Data Scientist, Brazil](https://haszno.com/hu/allasok/kulso/793635) – Brazil · **77**
-- [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – Brazil · **77** · 🆕
+- [\[Job - 31491\] Specialist (Tech Lead), .NET Developer, Brasil](https://haszno.com/hu/allasok/kulso/793595) – Brazil · **77**
 - [\[Job - 32084\] FullStack .NET Tech Lead, Brazil](https://haszno.com/hu/allasok/kulso/788414) – Brazil · **77**
 - [\[Job-33186\] Software Developer — Orchestration Sênior, Brasil](https://haszno.com/hu/allasok/kulso/784220) – Brazil · **77**
 - [\[Job-33153\] Master Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/782903) – Brazil · **77**
@@ -833,8 +828,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Brazil · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Brazil · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Brazil · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **70**
@@ -872,7 +867,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/793575) – Brazil · **70** · 🆕
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/793575) – Brazil · **70**
 
 ## Neoway (2)
 

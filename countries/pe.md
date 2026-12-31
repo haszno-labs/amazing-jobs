@@ -1,10 +1,10 @@
 # Peru
 
-94 open jobs · 22 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+94 open jobs · 22 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c](https://haszno.com/hu/allasok/kulso/808222) – TRUSTCORP SAC – Peru · **81** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Mindrift – Peru · **77** · 🆕
@@ -12,10 +12,6 @@
 - [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Atento – Peru · **77** · 🆕
 - [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – MDY – Peru · **75** · 🆕
 - [¡Buscamos Asesores Y Teleoperadores Para Claro! ¡Elige Tu Horario De 6 U 8 Horas](https://haszno.com/hu/allasok/kulso/798431) – Partner Service SAC – Peru · **85** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Mindrift – Peru · **77** · 🆕
-- [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – MDY – Peru · **75** · 🆕
-- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Konecta Brasil – Peru · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Mindrift – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -103,7 +99,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Peru · **77** · 🆕
-- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77** · 🆕
+- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77**
 - [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Peru · **77**
 - [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **67**
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **62**
@@ -122,7 +118,7 @@ Haszno Score: **74**/100
 
 - [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – Peru · **75** · 🆕
 - [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – Peru · **75**
-- [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – Peru · **75** · 🆕
+- [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – Peru · **75**
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – Peru · **75**
 - [Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/782968) – Peru · **75**
 - [Trabajo desde Casa / A.T.C](https://haszno.com/hu/allasok/kulso/771750) – Peru · **75**
@@ -142,8 +138,8 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Peru · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Peru · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Peru · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Peru · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Peru · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77**

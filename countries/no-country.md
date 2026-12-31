@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,661 open jobs · 682 companies · Haszno Score 74/100 · 🆕 85 new in 24 h
+1,659 open jobs · 682 companies · Haszno Score 74/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/811487) – Moviri – Greater Milan Metropolitan Area · **77** · 🆕
 - [SDE III, WW Speed &amp; AI Tech, Same Day Delivery - LLM &amp; Agentic workflows](https://haszno.com/hu/allasok/kulso/810718) – Amazon – Bellevue, WA · **80** · 🆕
 - [Social Media Manager &amp; Videograf (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/807940) – EKIN IMMOBILIEN – Schwerte · **69** · 🆕
 - [(Senior) Consultant\* – Securities &amp; Custody Operations](https://haszno.com/hu/allasok/kulso/807942) – capco · **72** · 🆕
@@ -45,8 +46,7 @@
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802514) – Mindrift – Kiribati · **77** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/802548) – Upsun (formerly Platform.sh) – France, Germany, Spain, United Kingdom · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802550) – Mindrift – Fiji · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802554) – Mindrift – Costa Rica · **77** · 🆕
-- … 45 more, marked 🆕 in the company list (all parts)
+- … 41 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -76,7 +76,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Partner Manager - Managed Services](https://haszno.com/hu/allasok/kulso/793586) – Kenya, South Africa · **70** · 🆕
+- [Partner Manager - Managed Services](https://haszno.com/hu/allasok/kulso/793586) – Kenya, South Africa · **70**
 
 ## Abstra (1)
 
@@ -289,7 +289,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [IT System Lead – Application Operations (100% Remote)](https://haszno.com/hu/allasok/kulso/793616) – Portugal, Spain · **70** · 🆕
+- [IT System Lead – Application Operations (100% Remote)](https://haszno.com/hu/allasok/kulso/793616) – Portugal, Spain · **70**
 
 ## American Airlines (2)
 
@@ -710,11 +710,11 @@ Haszno Score: **88**/100
 
 ## Boosta (33)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Product Manager (Payments Infrastructure) \| FlintN](https://haszno.com/hu/allasok/kulso/787626) – Remote, Europe; Remote, Ukraine · **92**
 - [Senior Security Specialist \| Head Office](https://haszno.com/hu/allasok/kulso/774535) – Remote, Global · **94**
-- [User Acquisition Team Lead (Google Ads) \| Traffic7](https://haszno.com/hu/allasok/kulso/673079) – Remote, Global; Remote, Ukraine · **98**
+- [User Acquisition Team Lead (Google Ads) \| Traffic7](https://haszno.com/hu/allasok/kulso/673079) – Remote, Global; Remote, Ukraine · **96**
 - [Ad Accounts Team Lead \| Partner Company](https://haszno.com/hu/allasok/kulso/673052) – Remote, Europe; Remote, Ukraine · **94**
 - [SEO Consultant (Freelance) \| Maranello](https://haszno.com/hu/allasok/kulso/654889) – Remote, Global · **92**
 - [Media Buyer Team Lead (FB) \| Partner Company](https://haszno.com/hu/allasok/kulso/654876) – Remote, Europe; Remote, Ukraine · **94**
@@ -746,13 +746,12 @@ Haszno Score: **89**/100
 - [Affiliate Manager](https://haszno.com/hu/allasok/kulso/604697) – Remote, Europe · **81**
 - [Ad Accounts Specialist (Freelance) \| Partner Company](https://haszno.com/hu/allasok/kulso/604696) – Remote, Europe; Remote, Ukraine · **76**
 
-## Booz Allen Hamilton (3)
+## Booz Allen Hamilton (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Agentic Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/762280) – Arlington, VA · remote · **76**
 - [Platform and AI Engineer](https://haszno.com/hu/allasok/kulso/664511) – Honolulu, HI · remote · **71**
-- [AI Software Engineer, Senior](https://haszno.com/hu/allasok/kulso/527325) – Honolulu, HI · remote · **66**
 
 ## BOTIMMO AG (1)
 
@@ -1009,12 +1008,6 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Software Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/637758) – New York City Metropolitan Area · **72**
-
-## Clearwater Analytics (1)
-
-Haszno Score: **67**/100
-
-- [Software Development Engineer I](https://haszno.com/hu/allasok/kulso/583524) – Boise, ID · remote · **67**
 
 ## Clera (2)
 
@@ -1432,7 +1425,7 @@ Haszno Score: **74**/100
 - [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **71**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **71**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **71**
-- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **71**
+- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **66**
 
 ## Dev.Pro (1)
 
@@ -2896,6 +2889,12 @@ Haszno Score: **73**/100
 
 - [Principal Software Engineer (AI Platform) - Parametric](https://haszno.com/hu/allasok/kulso/623728) – Minneapolis, MN · remote · **73**
 
+## Moviri (1)
+
+Haszno Score: **77**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/811487) – Greater Milan Metropolitan Area · **77** · 🆕
+
 ## Mozilla (3)
 
 Haszno Score: **67**/100
@@ -3241,8 +3240,8 @@ Haszno Score: **62**/100
 
 Haszno Score: **75**/100
 
-- [Sr. AI/ML Engineer - Digital Experience - Remote](https://haszno.com/hu/allasok/kulso/791929) – Eden Prairie, MN · remote · **76** · 🆕
-- [AI/ML Engineer- Digital Experience - Remote](https://haszno.com/hu/allasok/kulso/791928) – Eden Prairie, MN · remote · **76** · 🆕
+- [Sr. AI/ML Engineer - Digital Experience - Remote](https://haszno.com/hu/allasok/kulso/791929) – Eden Prairie, MN · remote · **76**
+- [AI/ML Engineer- Digital Experience - Remote](https://haszno.com/hu/allasok/kulso/791928) – Eden Prairie, MN · remote · **76**
 - [Lead AI/ML Engineer - Remote](https://haszno.com/hu/allasok/kulso/775542) – Eden Prairie, MN · remote · **78**
 - [Lead Software Engineer - Remote](https://haszno.com/hu/allasok/kulso/677999) – Eden Prairie, MN · remote · **71**
 
@@ -3927,14 +3926,13 @@ Haszno Score: **69**/100
 - [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **65**
 - [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **72**
 
-## SAP (4)
+## SAP (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Principal AI Developer, Industry AI](https://haszno.com/hu/allasok/kulso/750148) – Palo Alto, CA · remote · **82**
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – Newport Beach, CA · **80**
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/637764) – Palo Alto, CA · **71**
-- [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **66**
 
 ## Scalify (2)
 
@@ -4708,7 +4706,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Senior Entwicklungsingenieur\*in im Bereich Embedded Software/ Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/793402) – Wedel · **69** · 🆕
+- [Senior Entwicklungsingenieur\*in im Bereich Embedded Software/ Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/793402) – Wedel · **69**
 
 ## U9 (1)
 

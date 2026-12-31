@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-375 open jobs · 225 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+375 open jobs · 225 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – wherewework Jobs – Maklár · remote · **82** · 🆕
 - [Senior SAP Consultant (SAP Basis)](https://haszno.com/hu/allasok/kulso/803204) – Bechtle Direct Kft. – Hungary · **70** · 🆕
@@ -13,8 +13,6 @@
 - [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/794279) – IDBC Group – Budapest · **78** · 🆕
 - [IS/IT LAN Administrator HU](https://haszno.com/hu/allasok/kulso/794278) – Scania Magyarország – Biatorbágy · remote · **76** · 🆕
 - [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/794339) – Grafton – Recruitment · **77** · 🆕
-- [IT support és rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/794341) – Beck And Partners Kft. – Budapest · **85** · 🆕
-- [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Raiffeisen Software GmbH Magyarországi Fióktelepe – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -126,7 +124,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [IT support és rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/794341) – Budapest · **85** · 🆕
+- [IT support és rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/794341) – Budapest · **85**
 - [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **70**
 - [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **70**
 
@@ -244,10 +242,10 @@ Haszno Score: **73**/100
 
 ## Capgemini Magyarország Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/234184) – Budapest · **73**
-- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/234183) – Budapest · **73**
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/234184) – Budapest · **69**
+- [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/234183) – Budapest · **69**
 
 ## CapsLock (1)
 
@@ -607,9 +605,9 @@ Haszno Score: **68**/100
 
 ## Groupama (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **75**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **70**
 
 ## Groupama Biztosito Zrt. (1)
 
@@ -703,9 +701,9 @@ Haszno Score: **75**/100
 
 ## JLR (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **75**
+- [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **70**
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
@@ -751,13 +749,12 @@ Haszno Score: **74**/100
 
 - [Senior IT rendszerszervező -Arksys és/vagy IBM (AS/400)](https://haszno.com/hu/allasok/kulso/663799) – Budapest · **74**
 
-## Larkin Lane Films Budapest Kft. (5)
+## Larkin Lane Films Budapest Kft. (4)
 
-Haszno Score: **92**/100
+Haszno Score: **95**/100
 
 - [Senior IT Specialist](https://haszno.com/hu/allasok/kulso/778058) – Budapest, Hungary · **95**
 - [Senior Cloud DevOps Engineer](https://haszno.com/hu/allasok/kulso/778057) – Budapest, Hungary · **95**
-- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **83**
 - [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **93**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **95**
 
@@ -1073,7 +1070,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Budapest · **78** · 🆕
+- [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Budapest · **78**
 
 ## Randstad Hungary (2)
 
@@ -1112,10 +1109,11 @@ Haszno Score: **75**/100
 
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **75**
 
-## Rossmann HU (2)
+## Rossmann HU (3)
 
 Haszno Score: **84**/100
 
+- [Senior IT üzemeltetési szakértő, Informatika](https://haszno.com/hu/allasok/kulso/811581) – Üllő · **84**
 - [Senior IT transzformációs szakértő, Informatika](https://haszno.com/hu/allasok/kulso/783152) – Üllő · **84**
 - [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84**
 
@@ -1234,9 +1232,9 @@ Haszno Score: **76**/100
 
 ## Stadler Szolnok Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **81**
+- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **78**
 
 ## Stefanini EMEA (1)
 
@@ -1345,10 +1343,10 @@ Haszno Score: **89**/100
 
 ## Thyssenkrupp Components Technology Hungary Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/760826) – Hungary · **77**
-- [SAP Application Support MM](https://haszno.com/hu/allasok/kulso/241766) – Jászfényszaru · **75**
+- [SAP Application Support MM](https://haszno.com/hu/allasok/kulso/241766) – Jászfényszaru · **71**
 
 ## TopTalents (3)
 
@@ -1486,10 +1484,10 @@ Haszno Score: **80**/100
 
 ## x1F (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78**
-- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **78**
+- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **73**
 
 ## Yettel Hungary (1)
 

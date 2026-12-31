@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-200 open jobs · 114 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+201 open jobs · 115 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group – Prešov · **84** · 🆕
 - [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – TRANSFER \| Personálna agentúra – Prešov · **78** · 🆕
 - [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/807373) – ECONOMIC´S s.r.o. – Budovateľská 63A, Prešov · **79** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
@@ -329,6 +330,12 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **72**
+
+## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
+
+Haszno Score: **84**/100
+
+- [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – Prešov · **84** · 🆕
 
 ## Kono group s. r. o. (2)
 

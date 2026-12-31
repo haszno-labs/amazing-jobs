@@ -1967,7 +1967,7 @@ Haszno Score: **60**/100
 - [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **52**
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/594816) – Nitra · **52**
 - [Obchodný zástupca pre maloobchodných zákazníkov - Košice a okolie (m/ž)](https://haszno.com/hu/allasok/kulso/588007) – Košice · **57**
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **56**
+- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **51**
 - [Vychystávač tovaru - suché oddelenie (m/ž)](https://haszno.com/hu/allasok/kulso/585560) – Nitra · **61**
 - [Vychystávač tovaru - práca v chlade (m/ž)](https://haszno.com/hu/allasok/kulso/585556) – Nitra · **61**
 - [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **61**
@@ -3742,6 +3742,12 @@ Haszno Score: **65**/100
 
 - [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **65**
 
+## NOVOTNY.IS s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
+
 ## NP PATISSERIE s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -4087,11 +4093,11 @@ Haszno Score: **66**/100
 
 ## OMEGA Lekáreň (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Farmaceutický laborant/ka BA, 1300€ (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/616064) – Rača, Bratislava · **76**
 - [Farmaceut/ka BA, 1900€ (po-pia 8 hod zmeny), 2000 € nástupný bonus](https://haszno.com/hu/allasok/kulso/610871) – Rača, Bratislava · **76**
-- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **64**
+- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **69**
 - [Farmaceut/ka BB (Sásová), 1.850 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/582081) – Okres Banská Bystrica · **73**
 - [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **73**
 - [Farmaceut/ka SV, 1.700 € (po-pia 8 hod zmeny), 2000 EUR nástupný bonus](https://haszno.com/hu/allasok/kulso/578898) – Okres Snina · **76**

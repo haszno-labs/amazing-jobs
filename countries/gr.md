@@ -69,9 +69,9 @@ Haszno Score: **68**/100
 
 ## IQVIA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **73**
+- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **68**
 
 ## Keyvoto (3)
 

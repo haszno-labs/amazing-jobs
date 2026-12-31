@@ -58,10 +58,10 @@ Haszno Score: **78**/100
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **81**
-- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **73**
+- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **69**
 
 ## Rossmann HU (1)
 

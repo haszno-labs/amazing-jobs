@@ -1,11 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,108 open jobs · 559 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+1,108 open jobs · 559 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – BILLA s.r.o. – Myjava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – BILLA s.r.o. – Senica · **84** · 🆕
 - [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – KOPPERT, s.r.o. – Nové Zámky · **82** · 🆕
 - [Process and Quality Manager for Lean Presentment](https://haszno.com/hu/allasok/kulso/809000) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **86** · 🆕
 - [Špecialista/tka skladu a výdaja pre NAY (Bratislava, OC Avion)](https://haszno.com/hu/allasok/kulso/807359) – NAY a.s. – Bratislava · **86** · 🆕
@@ -462,10 +464,10 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – Myjava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – Senica · **84** · 🆕
 - [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – Zvolen · **84**
 - [Špecialista oddelenia (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792627) – Lučenec · **84**
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82**
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82**
 - [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/640588) – Štúrovo · **82**
 - [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/640587) – Komjatice · **82**
 - [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82**

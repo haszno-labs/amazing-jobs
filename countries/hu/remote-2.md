@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,483 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+3,482 open jobs · 1,268 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 

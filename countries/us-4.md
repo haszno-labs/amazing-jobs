@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,605 open jobs · 7,603 companies · Haszno Score 72/100 · 🆕 431 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Robert Circle R Fruit Farms Inc (1)
-
-Haszno Score: **77**/100
-
-- [farmworker and laborer crop](https://haszno.com/hu/allasok/kulso/784358) – Waterport, NY · **77**
 
 ## ROBERT CLARK CLINE (1)
 
@@ -2961,7 +2955,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Director of Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/793597) – United States · **70** · 🆕
+- [Director of Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/793597) – United States · **70**
 
 ## Smith Family Farms IL LLC (1)
 
@@ -6259,7 +6253,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [HDD Account Manager](https://haszno.com/hu/allasok/kulso/793622) – United States · **70** · 🆕
+- [HDD Account Manager](https://haszno.com/hu/allasok/kulso/793622) – United States · **70**
 
 ## The Pattie Group, Inc. (1)
 
@@ -7220,7 +7214,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Regional Vice President -- Annuities (S Indiana/Kentucky)](https://haszno.com/hu/allasok/kulso/793600) – United States · **75** · 🆕
+- [Regional Vice President -- Annuities (S Indiana/Kentucky)](https://haszno.com/hu/allasok/kulso/793600) – United States · **75**
 - [Senior Manager, Fund Administration - Transamerica AM](https://haszno.com/hu/allasok/kulso/767382) – United States · **75**
 - [Associate Principal, Digital Forensics &amp; Incident Response](https://haszno.com/hu/allasok/kulso/622462) – United States · **68**
 
@@ -8764,7 +8758,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Procurement Administrator, Trailer Parts - Remote USA](https://haszno.com/hu/allasok/kulso/793604) – United States · **70** · 🆕
+- [Procurement Administrator, Trailer Parts - Remote USA](https://haszno.com/hu/allasok/kulso/793604) – United States · **70**
 
 ## Velsera (1)
 
@@ -9098,7 +9092,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [CMMC Consultant](https://haszno.com/hu/allasok/kulso/793589) – United States · **70** · 🆕
+- [CMMC Consultant](https://haszno.com/hu/allasok/kulso/793589) – United States · **70**
 
 ## Visual Comfort &amp; Co. (1)
 
@@ -9907,7 +9901,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/793617) – United States · **70** · 🆕
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/793617) – United States · **70**
 
 ## Wells Farms South LLC (1)
 
@@ -10634,7 +10628,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Lead Developer - IT](https://haszno.com/hu/allasok/kulso/793612) – United States · **73** · 🆕
+- [Lead Developer - IT](https://haszno.com/hu/allasok/kulso/793612) – United States · **73**
 
 ## WOEHLER LANDSCAPE DESIGN &amp; GARDEN CENTER (1)
 

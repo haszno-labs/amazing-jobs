@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
 - [Agency Partner Manager - Manchester, Remote](https://haszno.com/hu/allasok/kulso/808159) – Okendo – United Kingdom · **75** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/808182) – Cera Care – United Kingdom · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805459) – Elior UK – London · **76** · 🆕
 - [Casual Night Porter](https://haszno.com/hu/allasok/kulso/805457) – Elior UK – Isle of Benbecula · **78** · 🆕
 - [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805455) – Elior UK – New Milton · **76** · 🆕
-- … 68 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -911,7 +911,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Lead Software Developer (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/793590) – United Kingdom · **77** · 🆕
+- [Lead Software Developer (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/793590) – United Kingdom · **77**
 - [Senior Developer (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/602799) – United Kingdom · **70**
 
 ## Australasian Recruitment Company (5)
@@ -1738,7 +1738,7 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/808182) – United Kingdom · **73** · 🆕
-- [Senior Product Engineer (Data)](https://haszno.com/hu/allasok/kulso/793587) – United Kingdom · **73** · 🆕
+- [Senior Product Engineer (Data)](https://haszno.com/hu/allasok/kulso/793587) – United Kingdom · **73**
 
 ## Certain Advantage (2)
 
@@ -2698,8 +2698,8 @@ Haszno Score: **74**/100
 - [Systematic Trader - Commodities / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/607755) – London · **74**
 - [Financial Crime Project Manager - Name Screening - M&amp;G](https://haszno.com/hu/allasok/kulso/607754) – London · **80**
 - [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **66**
-- [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **69**
-- [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **69**
+- [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **66**
+- [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **66**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549308) – Birmingham · **73**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549307) – London · **73**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549306) – Edinburgh · **73**
@@ -4749,10 +4749,10 @@ Haszno Score: **73**/100
 
 ## JPMorganChase (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **80**
-- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **80**
+- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **75**
 
 ## Jubilee Hospitality (2)
 
@@ -6339,8 +6339,8 @@ Haszno Score: **76**/100
 - [Temporary Receptionist/Administrator](https://haszno.com/hu/allasok/kulso/805906) – Aberdeen · **75**
 - [Temp to Perm Administrator \| Meopham \| Start ASAP](https://haszno.com/hu/allasok/kulso/805825) – Kent · **75**
 - [Temporary Finance Assistant](https://haszno.com/hu/allasok/kulso/787590) – Chelmsford · **76**
-- [Temporary Office Manager](https://haszno.com/hu/allasok/kulso/787286) – London · **78**
-- [Temporary Receptionist - Ipswich](https://haszno.com/hu/allasok/kulso/787282) – Ipswich · **80**
+- [Temporary Office Manager](https://haszno.com/hu/allasok/kulso/787286) – London · **75**
+- [Temporary Receptionist - Ipswich](https://haszno.com/hu/allasok/kulso/787282) – Ipswich · **77**
 - [Temporary Talent Acquisition/Recruitment Consultant](https://haszno.com/hu/allasok/kulso/787275) – Manchester · **76**
 - [Italian Speaking Telesales Position - TEMP](https://haszno.com/hu/allasok/kulso/787272) – Twickenham · **78**
 - [Temporary Supply Coordinator / Planner](https://haszno.com/hu/allasok/kulso/784772) – London · **75**

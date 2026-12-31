@@ -1,18 +1,15 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-187 open jobs · 95 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+187 open jobs · 95 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
-- [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Mákvirág Étterem – Budapest V. kerület · **76** · 🆕
+- [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Mákvirág Étterem – Budapest V. kerület · **71** · 🆕
 - [Főszakács](https://haszno.com/hu/allasok/kulso/794326) – Hartai Edvard – Balatonkenese · **70** · 🆕
 - [Cukrász](https://haszno.com/hu/allasok/kulso/794328) – Premium Desszert Kft. – Budapest · **78** · 🆕
-- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Old Eye Kft. – Buk · **78** · 🆕
-- [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Mega Logistic Zrt. – Kaposvár · **83** · 🆕
-- [Wine Estate General Manager (Hospitality &amp; Guest Operations)](https://haszno.com/hu/allasok/kulso/794367) – Memoar Estate Kft. – Csopak · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -373,9 +370,9 @@ Haszno Score: **79**/100
 
 ## Mákvirág Étterem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Budapest V. kerület · **76** · 🆕
+- [Mosogató](https://haszno.com/hu/allasok/kulso/808875) – Budapest V. kerület · **71** · 🆕
 
 ## Malom Hotel és Étterem Kft. (1)
 
@@ -405,7 +402,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **80**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Kaposvár · **83** · 🆕
+- [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Kaposvár · **83**
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **76**
 
 ## Meininger Hotels (1)
@@ -418,7 +415,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Wine Estate General Manager (Hospitality &amp; Guest Operations)](https://haszno.com/hu/allasok/kulso/794367) – Csopak · **78** · 🆕
+- [Wine Estate General Manager (Hospitality &amp; Guest Operations)](https://haszno.com/hu/allasok/kulso/794367) – Csopak · **78**
 
 ## Menton Jobs Kft. (1)
 
@@ -488,7 +485,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Buk · **78** · 🆕
+- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Buk · **78**
 
 ## Onobar Kft. (1)
 

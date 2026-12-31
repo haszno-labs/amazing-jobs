@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,370 open jobs · 883 companies · Haszno Score 75/100 · 🆕 114 new in 24 h
+2,370 open jobs · 883 companies · Haszno Score 75/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
 
 - [Werkstudent (m/w/d) - Human Resources](https://haszno.com/hu/allasok/kulso/807945) – Gusti Leder GmbH – Rostock, Mecklenburg-Vorpommern, Deutschland · **86** · 🆕
 - [Senior Data Scientist - Research EU/UK (m/f/x)](https://haszno.com/hu/allasok/kulso/807944) – Makersite GmbH – Remote job, Remote · **86** · 🆕
@@ -46,7 +46,7 @@
 - [Strategic Account Executive - Germany](https://haszno.com/hu/allasok/kulso/807978) – Zip – Remote - Germany · **82** · 🆕
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/808321) – Mindrift – Germany · **77** · 🆕
 - [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/807981) – Amperecloud GmbH – Berlin , Berlin, Germany · **82** · 🆕
-- … 74 more, marked 🆕 in the company list (all parts)
+- … 68 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -1615,7 +1615,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Traineeship (w/d/m)\: Projektkoordination "Investment Biodiversität"](https://haszno.com/hu/allasok/kulso/793363) – Frankfurt am Main · **69** · 🆕
+- [Traineeship (w/d/m)\: Projektkoordination "Investment Biodiversität"](https://haszno.com/hu/allasok/kulso/793363) – Frankfurt am Main · **69**
 
 ## Deutsche Extrakt Kaffee GmbH (1)
 
@@ -4620,7 +4620,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Werkstudent\:in / Pflichtpraktikum (m/w/d) Social Media, Marketing, Operations, Rezeption](https://haszno.com/hu/allasok/kulso/793362) – Munich · **71** · 🆕
+- [Werkstudent\:in / Pflichtpraktikum (m/w/d) Social Media, Marketing, Operations, Rezeption](https://haszno.com/hu/allasok/kulso/793362) – Munich · **71**
 
 ## Patronus (2)
 
@@ -5228,7 +5228,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/793593) – Germany · **75** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/793593) – Germany · **75**
 
 ## Salesforce (1)
 
@@ -5480,9 +5480,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/793570) – Germany · **85** · 🆕
-- [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/793565) – Germany · **85** · 🆕
-- [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/793564) – Germany · **85** · 🆕
+- [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/793570) – Germany · **85**
+- [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/793565) – Germany · **85**
+- [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/793564) – Germany · **85**
 - [Tele Sales Manager B2B (m/w/d) \| 100 % Remote](https://haszno.com/hu/allasok/kulso/763117) – Germany · **85**
 - [Sales Consultant (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/738427) – Germany · **85**
 - [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/680150) – Germany · **80**

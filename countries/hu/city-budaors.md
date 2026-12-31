@@ -1,14 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 32 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+50 open jobs · 32 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Pénzügyi-számviteli asszisztens](https://haszno.com/hu/allasok/kulso/803266) – As Hungaria Kft. – Budaörs · **78** · 🆕
-- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Tesco Global Zrt. – Budaörs · **85** · 🆕
-- [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Tesco Global Zrt. – Budaörs · **85** · 🆕
 
 ## Adok Kft. (1)
 
@@ -178,8 +176,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Budaörs · **85** · 🆕
-- [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Budaörs · **85** · 🆕
+- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Budaörs · **85**
+- [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Budaörs · **85**
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **78**
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**

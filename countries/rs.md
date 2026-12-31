@@ -1,10 +1,10 @@
 # Serbia – Szerbia
 
-1,761 open jobs · 1,044 companies · Haszno Score 61/100 · 🆕 7 new in 24 h
+1,761 open jobs · 1,044 companies · Haszno Score 61/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Mindrift – Serbia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Mindrift – Serbia · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Stomatološka sestra/Tehničar](https://haszno.com/hu/allasok/kulso/805978) – Brilliant Smile – Beograd · **59** · 🆕
 - [Operater na uplatnom mestu](https://haszno.com/hu/allasok/kulso/805971) – AdmiralBet – Ada · **59** · 🆕
 - [Project Engineer RND CPD](https://haszno.com/hu/allasok/kulso/805970) – ZG Lighting SRB d.o.o. - Zumtobel Group – Niš · **64** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793567) – Mindrift – Serbia · **77** · 🆕
 
 ## 3M STR (1)
 
@@ -3847,7 +3846,7 @@ Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Serbia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Serbia · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793567) – Serbia · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793567) – Serbia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **70**

@@ -1345,7 +1345,7 @@ Haszno Score: **59**/100
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **52**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **52**
 - [Power Platform / Copilot Studio Platform Architect](https://haszno.com/hu/allasok/kulso/592693) – Bratislava · **52**
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **56**
+- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **51**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **61**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **61**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **61**

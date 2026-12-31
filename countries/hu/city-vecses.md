@@ -1,13 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Caninus Bt. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -32,7 +31,7 @@ Haszno Score: **94**/100
 
 Haszno Score: **78**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Vecsés · **78** · 🆕
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Vecsés · **78**
 
 ## CEVA Logistics (4)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,7 +88,7 @@ Haszno Score: **76**/100
 - [Customer Service- temp](https://haszno.com/hu/allasok/kulso/805829) – Cheltenham · **73**
 - [Warehouse Operative – Andover (Temp-to-Perm)](https://haszno.com/hu/allasok/kulso/787606) – Andover · **71**
 - [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/787289) – Bath · **73**
-- [Casual Driver (Passenger Fleet)](https://haszno.com/hu/allasok/kulso/787284) – Leicester · **80**
+- [Casual Driver (Passenger Fleet)](https://haszno.com/hu/allasok/kulso/787284) – Leicester · **77**
 - [HR Administrator - Temporary](https://haszno.com/hu/allasok/kulso/787279) – Croydon · **76**
 - [Immediately Available Accounts Payable Assistant \| Temporary](https://haszno.com/hu/allasok/kulso/787276) – Oxford · **74**
 - [Retail Media Manager (Temp-Perm)](https://haszno.com/hu/allasok/kulso/785825) – Plymouth · **80**
@@ -1664,9 +1664,9 @@ Haszno Score: **86**/100
 
 ## The One Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [HR Coordinator - temp or FTC part time or full time](https://haszno.com/hu/allasok/kulso/787283) – Hoddesdon · **69**
+- [HR Coordinator - temp or FTC part time or full time](https://haszno.com/hu/allasok/kulso/787283) – Hoddesdon · **66**
 
 ## The Portfolio Group (9)
 
@@ -2093,9 +2093,9 @@ Haszno Score: **73**/100
 
 ## University College Birmingham (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Student Support Officer (Financial Support)](https://haszno.com/hu/allasok/kulso/787285) – Birmingham · **76**
+- [Student Support Officer (Financial Support)](https://haszno.com/hu/allasok/kulso/787285) – Birmingham · **73**
 - [Administrator](https://haszno.com/hu/allasok/kulso/557019) – Birmingham · **75**
 - [Lecturer - Healthcare Apprenticeships (Paramedic Science)](https://haszno.com/hu/allasok/kulso/556652) – Birmingham · **69**
 - [Lecturer - Health Care Apprenticeships](https://haszno.com/hu/allasok/kulso/556408) – Birmingham · **71**

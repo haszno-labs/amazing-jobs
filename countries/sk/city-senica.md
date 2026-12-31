@@ -1,11 +1,12 @@
 # Senica · Slovakia – Szlovákia
 
-41 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+41 open jobs · 23 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – BILLA s.r.o. – Senica · **84** · 🆕
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **86** · 🆕
 
 ## 1.day s.r.o. (1)
@@ -22,9 +23,9 @@ Haszno Score: **74**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82**
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – Senica · **84** · 🆕
 
 ## BYTSERVIS 2M s.r.o. (1)
 

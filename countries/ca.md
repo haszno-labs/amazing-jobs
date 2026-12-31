@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-394 open jobs · 239 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+393 open jobs · 239 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Walmart - Internal – Canada · **77** · 🆕
 - [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Chartwell Retirement Residences – Canada · **70** · 🆕
@@ -27,8 +27,6 @@
 - [Technical Advisor – Airframe &amp; Engine](https://haszno.com/hu/allasok/kulso/799889) – Jet Support Services, Inc. – Canada · remote · **84** · 🆕
 - [Engine Technical Advisor](https://haszno.com/hu/allasok/kulso/799895) – Jet Support Services, Inc. – Canada · remote · **88** · 🆕
 - [Care Coach Bilingual - ASG (Remote, New Brunswick, CA)](https://haszno.com/hu/allasok/kulso/798426) – Foundever – Canada · **75** · 🆕
-- [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – One World Global Services – Canada · **77** · 🆕
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Improvado – Canada · **75** · 🆕
 
 ## 3Y Health (3)
 
@@ -736,7 +734,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Canada · **75** · 🆕
+- [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Canada · **75**
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Canada · **75**
 
 ## Indegene Private limited (1)
@@ -1096,7 +1094,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – Canada · **77** · 🆕
+- [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – Canada · **77**
 
 ## Onlea (1)
 
@@ -1393,9 +1391,9 @@ Haszno Score: **74**/100
 - [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Canada · remote · **74**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Canada · remote · **74**
 
-## Thomson Reuters (8)
+## Thomson Reuters (7)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **73**
@@ -1404,7 +1402,6 @@ Haszno Score: **74**/100
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **77**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **73**
-- [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **68**
 
 ## Thumbtack (1)
 

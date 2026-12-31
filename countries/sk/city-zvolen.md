@@ -207,9 +207,9 @@ Haszno Score: **70**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (3)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **56**
+- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **51**
 - [Konsolidátor (m/ž)](https://haszno.com/hu/allasok/kulso/582362) – Zvolen · **61**
 - [Obchodný zástupca pre maloobchodných zákazníkov -BB, Horehronie (m/ž)](https://haszno.com/hu/allasok/kulso/582146) – Zvolen · **61**
 

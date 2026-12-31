@@ -1,6 +1,6 @@
 # Oroszlány · Hungary – Magyarország
 
-19 open jobs · 7 companies · Haszno Score 86/100 · 🆕 1 new in 24 h
+20 open jobs · 8 companies · Haszno Score 86/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,3 +61,9 @@ Haszno Score: **79**/100
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **86**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **72**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **86**/100
+
+- [Bolti kisegítő diákmunka- Oroszlány (WHC024172)](https://haszno.com/hu/allasok/kulso/811584) – Oroszlány · **86**

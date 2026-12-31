@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-103 open jobs · 58 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+103 open jobs · 58 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
@@ -12,7 +12,6 @@
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – ClickUp – Australia · remote · **78** · 🆕
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Deccan AI – Australia · **77** · 🆕
 - [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
-- [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -118,7 +117,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Australia · **77** · 🆕
+- [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Australia · **77**
 
 ## Datacom (4)
 
@@ -138,10 +137,10 @@ Haszno Score: **75**/100
 
 ## Deloitte (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Engineer \| AI Assurance \| Multiple Locations](https://haszno.com/hu/allasok/kulso/806639) – Brisbane, Queensland, Australia · **80**
-- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76**
+- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **71**
 
 ## Dragos (1)
 
@@ -225,10 +224,10 @@ Haszno Score: **70**/100
 
 ## IAG (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **71**
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **73**
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **71**
 
 ## infisical (1)
 

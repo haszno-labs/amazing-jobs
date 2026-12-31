@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## eGroup Solutions, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – BBC 5, Plynárenská, Ružinov, Bratislava · **69**
+
 ## EHOSS s. r. o. (4)
 
 Haszno Score: **67**/100
@@ -6141,10 +6147,11 @@ Haszno Score: **73**/100
 - [Operátor/ka výroby - Rezač - ranná zmena](https://haszno.com/hu/allasok/kulso/590407) – Dopravná 3A, Topoľčany · **73**
 - [Operátor/ka výroby - Brúsič - ranná zmena](https://haszno.com/hu/allasok/kulso/590405) – Topoľčany · **73**
 
-## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (3)
+## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – Prešov · **84** · 🆕
 - [Produktový manažér/manažérka pre poistenie osôb](https://haszno.com/hu/allasok/kulso/574638) – Bratislava · **79**
 - [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **79**
 - [Regionálny obchodný zástupca/zástupkyňa pre Bratislavu pre nové predajné miesto v Twin City](https://haszno.com/hu/allasok/kulso/547133) – Bratislava · **80**
@@ -7480,10 +7487,11 @@ Haszno Score: **54**/100
 
 - [Vodič vnútroštátnej kontajnerovej prepravy / C+E / denná dochádzka od 1600 € netto](https://haszno.com/hu/allasok/kulso/565279) – Slovakia · **54**
 
-## LPP Slovakia, s.r.o. (22)
+## LPP Slovakia, s.r.o. (23)
 
 Haszno Score: **80**/100
 
+- [Asistent predaja (m/ž) \| RESERVED \| MIRAGE \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/810919) – Žilina · **86** · 🆕
 - [Vedúci Zmeny (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/756880) – Trnava · **86**
 - [Vedúci Zmeny (m/ž) \| SINSAY \| EUROVEA \| TPP](https://haszno.com/hu/allasok/kulso/610863) – Bratislava · **84**
 - [Študentská Brigáda \| SINSAY \| OC GELNICA](https://haszno.com/hu/allasok/kulso/588484) – Gelnica · **77**

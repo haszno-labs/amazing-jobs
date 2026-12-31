@@ -1,14 +1,15 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-245 open jobs · 173 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+247 open jobs · 175 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
+- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – T-Mobile – Debrecen · **67** · 🆕
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Cembra Money Bank AG – Hungary · **73** · 🆕
 - [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
 - [Lead Murex Engineer](https://haszno.com/hu/allasok/kulso/794280) – IDBC Group – Budapest · **78** · 🆕
@@ -157,9 +158,9 @@ Haszno Score: **71**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **75**
+- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **70**
 
 ## Cembra Money Bank AG (1)
 
@@ -487,9 +488,9 @@ Haszno Score: **76**/100
 
 ## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
+- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **78**
 
 ## IDBC Group (1)
 
@@ -709,9 +710,9 @@ Haszno Score: **84**/100
 
 ## Mvm Emasz Aramhalozati Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **73**
+- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **69**
 
 ## Nilfisk (1)
 
@@ -760,6 +761,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **73**
+
+## Pepperstone (1)
+
+Haszno Score: **69**/100
+
+- [General Manager - Product Engineering](https://haszno.com/hu/allasok/kulso/810950) – Budapest · remote · **69**
 
 ## Perfect Nails Kft. (1)
 
@@ -988,6 +995,12 @@ Haszno Score: **73**/100
 
 - [műszaki dolgozó - oktatástechnikai feladatok ellátására](https://haszno.com/hu/allasok/kulso/671719) – Szolnok · **73**
 
+## T-Mobile (1)
+
+Haszno Score: **67**/100
+
+- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – Debrecen · **67** · 🆕
+
 ## Ten Pao Electronics Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -996,9 +1009,9 @@ Haszno Score: **73**/100
 
 ## Tipographic Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **70**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **67**
 
 ## Top Notch Consultancy (1)
 

@@ -54,9 +54,9 @@ Haszno Score: **71**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **86**
+- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **83**
 
 ## Menton Jobs Kft. (1)
 

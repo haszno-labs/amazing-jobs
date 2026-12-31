@@ -3203,6 +3203,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – Myjava · **84** · 🆕
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/810920) – Senica · **84** · 🆕
 - [Obchodný pracovník (ž/m) - Kežmarok](https://haszno.com/hu/allasok/kulso/794603) – Kežmarok · **84**
 - [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84**
 - [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/792628) – Zvolen · **84**
@@ -3210,8 +3212,6 @@ Haszno Score: **77**/100
 - [Obchodný pracovník (ž/m) - Lučenec](https://haszno.com/hu/allasok/kulso/792626) – Lučenec · **84**
 - [Obchodný pracovník (ž/m) - Zvolen / Sokolská ul.](https://haszno.com/hu/allasok/kulso/792625) – Zvolen · **84**
 - [Zástupca vedúceho predajne senior (ž/m)- Prešov](https://haszno.com/hu/allasok/kulso/755472) – Prešov · **84**
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82**
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82**
 - [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/640588) – Štúrovo · **82**
 - [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/640587) – Komjatice · **82**
 - [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82**
@@ -4742,7 +4742,7 @@ Haszno Score: **59**/100
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **52**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **52**
 - [Power Platform / Copilot Studio Platform Architect](https://haszno.com/hu/allasok/kulso/592693) – Bratislava · **52**
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **56**
+- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **51**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **61**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **61**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **61**
@@ -6065,6 +6065,12 @@ Haszno Score: **64**/100
 
 - [Zubný asistent / sestra](https://haszno.com/hu/allasok/kulso/566297) – Poliklinika Mýtna, Mýtna, Bratislava · **64**
 
+## Dentika s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zubný asistent/ recepčná](https://haszno.com/hu/allasok/kulso/810923) – Nitra · **71** · 🆕
+
 ## DenTintin s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -7266,9 +7272,3 @@ Haszno Score: **64**/100
 Haszno Score: **76**/100
 
 - [Obchodní manažer](https://haszno.com/hu/allasok/kulso/574730) – Bílovice 519, Bílovice · **76**
-
-## eGroup Solutions, a. s. (1)
-
-Haszno Score: **69**/100
-
-- [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – BBC 5, Plynárenská, Ružinov, Bratislava · **69**

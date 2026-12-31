@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-47 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+48 open jobs · 37 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -124,6 +124,12 @@ Haszno Score: **73**/100
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **77**
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **71**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **71**
+
+## ICON Strategic Solutions (1)
+
+Haszno Score: **75**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/811482) – Dublin, County Dublin, Ireland · **75**
 
 ## Mindrift (1)
 

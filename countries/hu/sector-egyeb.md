@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-192 open jobs · 113 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+194 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -260,9 +260,9 @@ Haszno Score: **62**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **67**
 
 ## DP World (1)
 
@@ -748,9 +748,16 @@ Haszno Score: **78**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **83**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **78**
+
+## WHC PERSONAL KFT. (2)
+
+Haszno Score: **84**/100
+
+- [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **81**
+- [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **86**
 
 ## wherewework Jobs (2)
 

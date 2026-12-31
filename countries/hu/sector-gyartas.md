@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-278 open jobs · 171 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+280 open jobs · 172 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **83** · 🆕
@@ -12,8 +12,6 @@
 - [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/803262) – Valeo Auto Electric Magyarország Kft. – Veszprém · **83** · 🆕
 - [Betanított gyártósori gépkezelő](https://haszno.com/hu/allasok/kulso/803263) – Delego Szemelyzeti Szolgáltató Kft. – Gyongyoshalasz · **78** · 🆕
-- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Med Praxis Kft. – Sopron · **78** · 🆕
-- [Ipari minőségügyi vezető](https://haszno.com/hu/allasok/kulso/794464) – Alstom Hungary Kft. – Matranovak · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -67,7 +65,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Ipari minőségügyi vezető](https://haszno.com/hu/allasok/kulso/794464) – Matranovak · **81** · 🆕
+- [Ipari minőségügyi vezető](https://haszno.com/hu/allasok/kulso/794464) – Matranovak · **81**
 
 ## Alteo Nyrt. (1)
 
@@ -134,9 +132,9 @@ Haszno Score: **77**/100
 
 ## Bluebird International Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **78**
+- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **73**
 
 ## BorgWarner (1)
 
@@ -610,9 +608,9 @@ Haszno Score: **81**/100
 
 ## Magyar Kozut Nonprofit Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Díjellenőrzési koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/499406) – Budapest · **76**
+- [Díjellenőrzési koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/499406) – Budapest · **73**
 
 ## Magyar Vagon Vasuti Kft. (1)
 
@@ -630,7 +628,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Sopron · **78** · 🆕
+- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Sopron · **78**
 
 ## Medi Radiopharma Kft. (2)
 
@@ -754,12 +752,12 @@ Haszno Score: **79**/100
 
 ## Opus Titasz Zrt. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/641795) – Berettyoujfalu · **83**
 - [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **80**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **83**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Balmazujvaros · **83**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **80**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Balmazujvaros · **80**
 
 ## Ozirisz Kft. (1)
 
@@ -1116,6 +1114,13 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/794472) – Celldomolk · **83**
+
+## WHC PERSONAL KFT. (2)
+
+Haszno Score: **81**/100
+
+- [Összeszerelő operátor (WHC01605)](https://haszno.com/hu/allasok/kulso/811588) – Mór · **81**
+- [Termelési operátor (WHC014029)](https://haszno.com/hu/allasok/kulso/811585) – Mór · **81**
 
 ## WHC Reloc (1)
 

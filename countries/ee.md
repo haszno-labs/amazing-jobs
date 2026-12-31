@@ -1,13 +1,15 @@
 # Estonia – Észtország
 
-1,065 open jobs · 351 companies · Haszno Score 58/100 · 🆕 30 new in 24 h
+1,067 open jobs · 351 companies · Haszno Score 58/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Mindrift – Estonia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
+- [Senior UX Researcher, Usability &amp; UX Metrics](https://haszno.com/hu/allasok/kulso/810918) – Bolt – Estonia · **58** · 🆕
+- [Senior UX Research Program Manager, Usability &amp; AI Automation](https://haszno.com/hu/allasok/kulso/810917) – Bolt – Estonia · **58** · 🆕
 - [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808988) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808987) – Rimi Eesti Food AS – Estonia · **74** · 🆕
 - [Õde õendusabi osakonda](https://haszno.com/hu/allasok/kulso/808986) – Narva Haigla SA\* – Narva · **74** · 🆕
@@ -218,10 +220,12 @@ Haszno Score: **56**/100
 
 - [Business Development Manager (Estonia Only)](https://haszno.com/hu/allasok/kulso/612040) – Estonia · remote · **56**
 
-## Bolt (56)
+## Bolt (58)
 
 Haszno Score: **57**/100
 
+- [Senior UX Researcher, Usability &amp; UX Metrics](https://haszno.com/hu/allasok/kulso/810918) – Estonia · **58** · 🆕
+- [Senior UX Research Program Manager, Usability &amp; AI Automation](https://haszno.com/hu/allasok/kulso/810917) – Estonia · **58** · 🆕
 - [Category Sourcing Manager](https://haszno.com/hu/allasok/kulso/791195) – Estonia · remote · **66**
 - [Senior Transformation and Process Manager](https://haszno.com/hu/allasok/kulso/791189) – Estonia · **58**
 - [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/616042) – Estonia · **53**

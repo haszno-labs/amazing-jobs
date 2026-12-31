@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-377 open jobs · 196 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+378 open jobs · 197 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Zubný asistent/ recepčná](https://haszno.com/hu/allasok/kulso/810923) – Dentika s. r. o. – Nitra · **71** · 🆕
 - [Klientsky/-a poradca/-kyňa - Nitra](https://haszno.com/hu/allasok/kulso/807355) – Union poisťovňa, a. s. – Nitra · **69** · 🆕
 - [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **82** · 🆕
 
@@ -228,6 +229,12 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Decathlon Nitra\: Športová poradkyňa / Športový poradca RYBOLOV](https://haszno.com/hu/allasok/kulso/557167) – Decathlon, Štefánikova trieda, Nitra · **71**
+
+## Dentika s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zubný asistent/ recepčná](https://haszno.com/hu/allasok/kulso/810923) – Nitra · **71** · 🆕
 
 ## DHL Group (3)
 

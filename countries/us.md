@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,605 open jobs · 7,603 companies · Haszno Score 72/100 · 🆕 431 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (431)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (410)
 
 - [QA Test Engineer](https://haszno.com/hu/allasok/kulso/808152) – VivSoft Technologies – United States · **77** · 🆕
 - [Senior Accessibility Specialist](https://haszno.com/hu/allasok/kulso/808151) – Miles Partnership – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Utilization Management RN FML](https://haszno.com/hu/allasok/kulso/808206) – Franciscan Missionaries of Our Lady Health System – United States · **70** · 🆕
 - [Mobile App Engineer](https://haszno.com/hu/allasok/kulso/808208) – Eventeny – United States · **70** · 🆕
 - [Director, Customer Onboarding &amp; Professional Services](https://haszno.com/hu/allasok/kulso/808209) – Boulevard – United States · **75** · 🆕
-- … 391 more, marked 🆕 in the company list (all parts)
+- … 370 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -4575,7 +4575,7 @@ Haszno Score: **65**/100
 
 ## BetterHelp (13)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/790403) – United States · remote · **76**
 - [Licensed Clinical Professional Counselor](https://haszno.com/hu/allasok/kulso/790340) – United States · remote · **82**
@@ -4583,9 +4583,9 @@ Haszno Score: **75**/100
 - [Licensed Independent Clinical Social Worker](https://haszno.com/hu/allasok/kulso/790333) – United States · remote · **82**
 - [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/675107) – United States · remote · **71**
 - [Head of Security Engineering](https://haszno.com/hu/allasok/kulso/661487) – United States · remote · **71**
-- [Principal Product Manager, Network Economics](https://haszno.com/hu/allasok/kulso/661483) – United States · remote · **73**
-- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/661480) – United States · remote · **71**
-- [Senior DevOps Engineering Manager](https://haszno.com/hu/allasok/kulso/661478) – United States · remote · **75**
+- [Principal Product Manager, Network Economics](https://haszno.com/hu/allasok/kulso/661483) – United States · remote · **71**
+- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/661480) – United States · remote · **69**
+- [Senior DevOps Engineering Manager](https://haszno.com/hu/allasok/kulso/661478) – United States · remote · **73**
 - [Staff ML/AI Platform Engineer](https://haszno.com/hu/allasok/kulso/602389) – United States · remote · **71**
 - [Licensed Clinical Mental Health Counselor](https://haszno.com/hu/allasok/kulso/573051) – United States · remote · **75**
 - [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/573034) – United States · remote · **71**
@@ -8610,10 +8610,10 @@ Haszno Score: **70**/100
 
 ## Chomps (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Learner, Media](https://haszno.com/hu/allasok/kulso/661484) – United States · remote · **67**
-- [Senior Manager, AR Accounting](https://haszno.com/hu/allasok/kulso/661481) – United States · remote · **69**
+- [Senior Manager, AR Accounting](https://haszno.com/hu/allasok/kulso/661481) – United States · remote · **67**
 
 ## Chooch AI (4)
 
@@ -9237,10 +9237,10 @@ Haszno Score: **78**/100
 
 ## ClickUp (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Staff Backend Engineer, Hierarchy](https://haszno.com/hu/allasok/kulso/661473) – United States · remote · **77**
-- [Engineering Manager (Frontend)](https://haszno.com/hu/allasok/kulso/661468) – United States · remote · **73**
+- [Staff Backend Engineer, Hierarchy](https://haszno.com/hu/allasok/kulso/661473) – United States · remote · **75**
+- [Engineering Manager (Frontend)](https://haszno.com/hu/allasok/kulso/661468) – United States · remote · **71**
 
 ## Cliff and Dorinda Harkey Farms JV (1)
 
@@ -10403,7 +10403,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [IT Support Services II-Rapid Response](https://haszno.com/hu/allasok/kulso/793611) – United States · **70** · 🆕
+- [IT Support Services II-Rapid Response](https://haszno.com/hu/allasok/kulso/793611) – United States · **70**
 
 ## Courtney Family Farms, LLC (1)
 

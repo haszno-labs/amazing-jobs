@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,943 open jobs · 552 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+1,943 open jobs · 552 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Manipulant marfă Bucureşti Sun Plaza Mall](https://haszno.com/hu/allasok/kulso/806100) – dm – București · **74** · 🆕
 - [OPERATOR PRODUCȚIE \| Debitare și prelucrare profile din aluminiu](https://haszno.com/hu/allasok/kulso/805583) – TECH-CON INDUSTRY SRL – Ilfov · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Customer Support Representative with French (Romania, full remote) (Bucharest-WS](https://haszno.com/hu/allasok/kulso/798313) – Wipro – Romania · **81** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798323) – Mindrift – Romania · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/798415) – Mindrift – Romania · **77** · 🆕
-- [Global Sales Transformation Professional](https://haszno.com/hu/allasok/kulso/793571) – Freudenberg Group – Romania · **75** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -680,9 +679,9 @@ Haszno Score: **71**/100
 
 ## BRIDGENG CONSTRUCTION S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – Oradea · **69**
+- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – Oradea · **67**
 
 ## BRITISH AMERICAN TOBACCO (ROMANIA) TRADING SRL (2)
 
@@ -961,7 +960,7 @@ Haszno Score: **77**/100
 Haszno Score: **58**/100
 
 - [Responsabil ambalare comenzi online](https://haszno.com/hu/allasok/kulso/616234) – București · **61**
-- [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **68**
+- [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **65**
 - [Instructor de Inot &amp; Salvamar – 40% din fiecare abonament](https://haszno.com/hu/allasok/kulso/616072) – București · **47**
 - [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **61**
 - [ASISTENT MANAGER](https://haszno.com/hu/allasok/kulso/613265) – Oradea · **49**
@@ -1846,7 +1845,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Global Sales Transformation Professional](https://haszno.com/hu/allasok/kulso/793571) – Romania · **75** · 🆕
+- [Global Sales Transformation Professional](https://haszno.com/hu/allasok/kulso/793571) – Romania · **75**
 
 ## FROO ROMANIA RETAIL S.R.L (1)
 
@@ -2611,11 +2610,11 @@ Haszno Score: **73**/100
 
 ## Lugera (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Specialist Administrare Asigurari](https://haszno.com/hu/allasok/kulso/612442) – București · **72**
 - [Team Leader – Productie Cablaje](https://haszno.com/hu/allasok/kulso/608074) – Brașov · **72**
-- [Controlor Calitate Depozit FMCG - Stefanestii de Jos](https://haszno.com/hu/allasok/kulso/547642) – București · **72**
+- [Controlor Calitate Depozit FMCG - Stefanestii de Jos](https://haszno.com/hu/allasok/kulso/547642) – București · **69**
 
 ## LUGERA &amp; MAKLER SRL (10)
 
@@ -3038,9 +3037,9 @@ Haszno Score: **82**/100
 
 ## NN Asigurari (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Ofițer Calitatea Printării și distribuție](https://haszno.com/hu/allasok/kulso/612933) – București · **69**
+- [Ofițer Calitatea Printării și distribuție](https://haszno.com/hu/allasok/kulso/612933) – București · **66**
 
 ## NN Romania (1)
 

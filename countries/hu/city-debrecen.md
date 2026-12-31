@@ -1,8 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-106 open jobs · 74 companies · Haszno Score 77/100
+107 open jobs · 75 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – T-Mobile – Debrecen · **67** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -351,9 +355,9 @@ Haszno Score: **73**/100
 
 ## Opus Titasz Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **83**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **80**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -445,6 +449,12 @@ Haszno Score: **76**/100
 
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **76**
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **76**
+
+## T-Mobile (1)
+
+Haszno Score: **67**/100
+
+- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – Debrecen · **67** · 🆕
 
 ## Tranzit Ker Zrt. (2)
 

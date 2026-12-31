@@ -1,8 +1,12 @@
 # Myjava · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 72/100
+26 open jobs · 18 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – BILLA s.r.o. – Myjava · **84** · 🆕
 
 ## B. Braun Medical s.r.o. (1)
 
@@ -18,9 +22,9 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82**
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/810921) – Myjava · **84** · 🆕
 - [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **70**
 
 ## Bytový podnik Myjava spol. s r.o. (1)

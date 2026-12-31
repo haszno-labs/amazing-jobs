@@ -1,13 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,837 open jobs · 2,229 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+4,839 open jobs · 2,230 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – NOVOTNY.IS s. r. o. – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
+- [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group – Prešov · **84** · 🆕
 - [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – NAY a.s. – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 - [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/807377) – B&amp;I Company s.r.o. – Slovakia · **76** · 🆕
 - [Skladník / skladníčka v e-shope KD GARDEN – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/807374) – I&amp;B TANDEM s.r.o. – Pri Jelšine 5361/1B, Nitra-Dražovce · **82** · 🆕
@@ -7217,10 +7219,11 @@ Haszno Score: **66**/100
 - [Vedúci/vedúca výroby](https://haszno.com/hu/allasok/kulso/588443) – Liptovský Mikuláš · **65**
 - [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585640) – Liptovský Mikuláš · **67**
 
-## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (2)
+## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Klientsky poradca/poradkyňa (Prešov/Košice/Humenné/Bardejov/Michalovce) – naštartuj svoju kariéru s nami !](https://haszno.com/hu/allasok/kulso/810922) – Prešov · **84** · 🆕
 - [Produktový manažér/manažérka pre poistenie osôb](https://haszno.com/hu/allasok/kulso/574638) – Bratislava · **79**
 - [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **79**
 
@@ -8427,16 +8430,3 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **78**
-
-## Mallogistic s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **62**
-
-## MAML trade s.r.o. (2)
-
-Haszno Score: **77**/100
-
-- [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **75**
-- [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **79**

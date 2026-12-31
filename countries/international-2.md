@@ -1,10 +1,16 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,034 open jobs · 1,598 companies · Haszno Score 73/100 · 🆕 101 new in 24 h
+5,033 open jobs · 1,599 companies · Haszno Score 73/100 · 🆕 98 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
+
+## MONEGASQUE LLC (1)
+
+Haszno Score: **83**/100
+
+- [Social Media &amp; Content Manager](https://haszno.com/hu/allasok/kulso/497095) – remote · **83**
 
 ## Monetum Group AG (1)
 
@@ -152,7 +158,7 @@ Haszno Score: **71**/100
 - [CRM Manager\*in (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/456416) – remote · **69**
 - [Senior PPC Manager (m/w/d) - Remote](https://haszno.com/hu/allasok/kulso/264911) – remote · **69**
 
-## Natuvion (15)
+## Natuvion (14)
 
 Haszno Score: **76**/100
 
@@ -169,7 +175,6 @@ Haszno Score: **76**/100
 - [SAP Finance oder Sales (FI/CO/SD) Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/163431) – remote · **74**
 - [Migration Architekt SAP S/4HANA Utilities / IS-U (m/w/d)](https://haszno.com/hu/allasok/kulso/159990) – remote · **74**
 - [Senior Account Executive Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/150617) – remote · **72**
-- [Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/2324) – remote · **74**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
 ## Nebius (80)
@@ -1179,9 +1184,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/795311) – remote · **78** · 🆕
-- [Senior Data Engineer (Growth Intelligence)](https://haszno.com/hu/allasok/kulso/795310) – remote · **78** · 🆕
-- [Senior Fullstack Data Analyst (Growth Intelligence)](https://haszno.com/hu/allasok/kulso/795309) – remote · **76** · 🆕
+- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/795311) – remote · **78**
+- [Senior Data Engineer (Growth Intelligence)](https://haszno.com/hu/allasok/kulso/795310) – remote · **78**
+- [Senior Fullstack Data Analyst (Growth Intelligence)](https://haszno.com/hu/allasok/kulso/795309) – remote · **76**
 - [Business Application Specialist (Customer Success &amp; Support)](https://haszno.com/hu/allasok/kulso/591160) – Portugal, Spain · remote · **71**
 - [Digital Onboarding Specialist I - Lisbon / Madrid](https://haszno.com/hu/allasok/kulso/516712) – Portugal, Spain · remote · **73**
 
@@ -1460,9 +1465,9 @@ Haszno Score: **78**/100
 
 ## Proton (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **76**
+- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **74**
 - [Senior Data Engineer (AI-Native) — Data Layer](https://haszno.com/hu/allasok/kulso/603644) – remote · **76**
 
 ## ProudZone (1)
@@ -1663,9 +1668,9 @@ Haszno Score: **66**/100
 
 ## Raydar (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Senior Data Engineer (AI &amp; Data Products)](https://haszno.com/hu/allasok/kulso/234305) – remote · **72**
+- [Senior Data Engineer (AI &amp; Data Products)](https://haszno.com/hu/allasok/kulso/234305) – remote · **68**
 
 ## RDT (1)
 
@@ -2392,11 +2397,11 @@ Haszno Score: **70**/100
 
 ## SEIDOR (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Enterprise Architect l European Commission - Remote in EU](https://haszno.com/hu/allasok/kulso/567841) – remote · **78**
 - [Service Delivery Manager – European Institutions \| Remote (EU)](https://haszno.com/hu/allasok/kulso/551693) – remote · **80**
-- [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **71**
+- [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **68**
 - [Lead test automation specialist - Near site - Brussels / Luxembourg - European C](https://haszno.com/hu/allasok/kulso/483582) – remote · **68**
 - [IS tester - Far site - Brussels (Remote work allowed anywhere in EU territory)](https://haszno.com/hu/allasok/kulso/279977) – remote · **73**
 
@@ -3205,10 +3210,10 @@ Haszno Score: **75**/100
 
 ## Sword Health (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – remote · **74**
-- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **65**
+- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – remote · **77**
+- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **68**
 
 ## Sybilla Technologies (1)
 
@@ -3218,9 +3223,9 @@ Haszno Score: **73**/100
 
 ## Syneos Health (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Principal Biostatistician - Biomarker - Anywhere in Europe](https://haszno.com/hu/allasok/kulso/693700) – Europe · remote · **78**
+- [Principal Biostatistician - Biomarker - Anywhere in Europe](https://haszno.com/hu/allasok/kulso/693700) – Europe · remote · **76**
 - [Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany](https://haszno.com/hu/allasok/kulso/654141) – Europe · remote · **76**
 
 ## Syneos Health India Private Limited (12)
@@ -4731,14 +4736,14 @@ Haszno Score: **67**/100
 
 ## Web Redefine (6)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Global SEO Intern](https://haszno.com/hu/allasok/kulso/658493) – remote · **76**
-- [Sales Management Intern](https://haszno.com/hu/allasok/kulso/658492) – remote · **78**
-- [Marketing Intern](https://haszno.com/hu/allasok/kulso/658491) – remote · **76**
-- [Social Media Management Intern](https://haszno.com/hu/allasok/kulso/658490) – remote · **78**
-- [Lead Generation Intern](https://haszno.com/hu/allasok/kulso/658489) – remote · **78**
-- [General Operation Intern](https://haszno.com/hu/allasok/kulso/658488) – remote · **76**
+- [Global SEO Intern](https://haszno.com/hu/allasok/kulso/658493) – remote · **78**
+- [Sales Management Intern](https://haszno.com/hu/allasok/kulso/658492) – remote · **80**
+- [Marketing Intern](https://haszno.com/hu/allasok/kulso/658491) – remote · **78**
+- [Social Media Management Intern](https://haszno.com/hu/allasok/kulso/658490) – remote · **80**
+- [Lead Generation Intern](https://haszno.com/hu/allasok/kulso/658489) – remote · **80**
+- [General Operation Intern](https://haszno.com/hu/allasok/kulso/658488) – remote · **78**
 
 ## WebIndia Inc. (1)
 

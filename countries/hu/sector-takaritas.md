@@ -1,8 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 34 companies · Haszno Score 78/100
+49 open jobs · 35 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Terminál Log KFT – Kecskemét · **83** · 🆕
 
 ## Accor (1)
 
@@ -43,10 +47,11 @@ Haszno Score: **78**/100
 
 - [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **78**
 
-## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+## Budapest Gyógyfürdői és Hévizei Zrt. (2)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
+- [ÉJSZAKAI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/811527) – Budapest · **86**
 - [NAPPALI TAKARÍTÓ](https://haszno.com/hu/allasok/kulso/792479) – Budapest · **90**
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
@@ -189,6 +194,12 @@ Haszno Score: **89**/100
 - [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
 - [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
 - [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
+
+## Terminál Log KFT (1)
+
+Haszno Score: **83**/100
+
+- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Kecskemét · **83** · 🆕
 
 ## The St Regis Budapest Hotel (2)
 

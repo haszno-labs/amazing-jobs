@@ -1,12 +1,13 @@
 # Kecskemét · Hungary – Magyarország
 
-58 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+59 open jobs · 36 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
+- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Terminál Log KFT – Kecskemét · **83** · 🆕
 
 ## ABB (1)
 
@@ -119,9 +120,9 @@ Haszno Score: **75**/100
 
 ## Lipoti Pekseg Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **73**
+- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **71**
 
 ## Lpp Hungary Kft. (1)
 
@@ -208,6 +209,12 @@ Haszno Score: **81**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
+## Terminál Log KFT (1)
+
+Haszno Score: **83**/100
+
+- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Kecskemét · **83** · 🆕
+
 ## Trenkwalder (8)
 
 Haszno Score: **73**/100
@@ -223,11 +230,11 @@ Haszno Score: **73**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **83**
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **83**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **83**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **78**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **78**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

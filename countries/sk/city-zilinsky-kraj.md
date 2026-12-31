@@ -1,11 +1,12 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-67 open jobs · 49 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+68 open jobs · 50 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – NOVOTNY.IS s. r. o. – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – ČSOB Finančná skupina – Žilinský kraj · **76** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
@@ -200,6 +201,12 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **68**
+
+## NOVOTNY.IS s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
 
 ## Persona Grata HR s.r.o. (2)
 

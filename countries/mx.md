@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
@@ -13,7 +13,6 @@
 - [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – ALTEN – Mexico · **77** · 🆕
 - [Machine Learning Engineer Ssr - 100% Remoto](https://haszno.com/hu/allasok/kulso/798461) – MindTech – Mexico · **70** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Sweat Pants Agency – Mexico · **73** · 🆕
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/793591) – Improvado – Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -314,7 +313,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/793591) – Mexico · **75** · 🆕
+- [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/793591) – Mexico · **75**
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Mexico · **75**
 - [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **75**
 

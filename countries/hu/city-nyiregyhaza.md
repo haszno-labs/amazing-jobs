@@ -1,12 +1,8 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+34 open jobs · 22 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Real Fem Bt. – Nyíregyháza · **78** · 🆕
 
 ## Axpel Composite Hungary Kft. (1)
 
@@ -138,7 +134,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Nyíregyháza · **78** · 🆕
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/794337) – Nyíregyháza · **78**
 
 ## Stettin Hungaria Kft. (1)
 

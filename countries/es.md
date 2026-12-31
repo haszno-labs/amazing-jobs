@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+246 open jobs · 114 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,9 +83,9 @@ Haszno Score: **65**/100
 
 ## AXA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Ingeniero/a Soluciones IA\_Madrid](https://haszno.com/hu/allasok/kulso/739200) – Madrid, Community of Madrid, Spain · **69**
+- [Ingeniero/a Soluciones IA\_Madrid](https://haszno.com/hu/allasok/kulso/739200) – Madrid, Community of Madrid, Spain · **64**
 
 ## Baufest (1)
 
@@ -759,6 +759,12 @@ Haszno Score: **77**/100
 
 - [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Spain · **77** · 🆕
 - [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
+
+## Universidad Europea (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer – GenAI &amp; Machine Learning](https://haszno.com/hu/allasok/kulso/811481) – Villaviciosa de Odón, Community of Madrid, Spain · **69**
 
 ## Utopia Co-Living (1)
 

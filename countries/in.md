@@ -1,11 +1,12 @@
 # India
 
-343 open jobs · 232 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
 - [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Netrix Global – Pune Division, Maharashtra, India · remote · **76** · 🆕
 - [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – Conduent – India · **77** · 🆕
 - [Senior UX Designer](https://haszno.com/hu/allasok/kulso/808166) – Precision AQ – India · **75** · 🆕
@@ -136,6 +137,12 @@ Haszno Score: **75**/100
 - [Internship for Global Sourcing Analytics](https://haszno.com/hu/allasok/kulso/788471) – India · **75**
 - [Sr Finance Systems Analyst (4+ Years of Exp in Accounting/Finance + BlackLine/Fi](https://haszno.com/hu/allasok/kulso/757755) – India · **75**
 - [Guidewire Application Architect (10+ Years with 5+ Years in J2EE + in implementi](https://haszno.com/hu/allasok/kulso/757753) – India · **75**
+
+## Atidan Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Mumbai, Maharashtra, India · **73** · 🆕
 
 ## Attain (1)
 
@@ -1174,9 +1181,9 @@ Haszno Score: **70**/100
 
 ## SAP (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Machine Learning Engineer - INT ABS – API Business Services](https://haszno.com/hu/allasok/kulso/739204) – Bengaluru, Karnataka, India · **76**
+- [Senior Machine Learning Engineer - INT ABS – API Business Services](https://haszno.com/hu/allasok/kulso/739204) – Bengaluru, Karnataka, India · **71**
 
 ## Sapiens (1)
 

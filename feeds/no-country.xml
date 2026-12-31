@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T14:11:30.533Z</updated>
+  <updated>2026-12-31T15:11:33.883Z</updated>
+  <entry>
+    <title>AI Engineer – Moviri</title>
+    <id>https://haszno.com/hu/allasok/kulso/811487</id>
+    <link href="https://haszno.com/hu/allasok/kulso/811487"/>
+    <published>2026-12-31T14:42:06.072Z</published>
+    <updated>2026-12-31T14:42:06.072Z</updated>
+    <summary>Greater Milan Metropolitan Area · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>SDE III, WW Speed &amp; AI Tech, Same Day Delivery - LLM &amp; Agentic workflows – Amazon</title>
     <id>https://haszno.com/hu/allasok/kulso/810718</id>
@@ -397,13 +405,5 @@
     <published>2026-12-31T00:25:10.000Z</published>
     <updated>2026-12-31T00:25:10.000Z</updated>
     <summary>Costa Rica · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Security Engineer - Detection &amp; Response (m/f/x) – FINN</title>
-    <id>https://haszno.com/hu/allasok/kulso/798097</id>
-    <link href="https://haszno.com/hu/allasok/kulso/798097"/>
-    <published>2026-12-30T21:07:41.000Z</published>
-    <updated>2026-12-30T21:07:41.000Z</updated>
-    <summary>Europe · Haszno Score 78/100</summary>
   </entry>
 </feed>

@@ -187,7 +187,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Raktáros (XI.kerület)](https://haszno.com/hu/allasok/kulso/794333) – Hungary · **75** · 🆕
+- [Raktáros (XI.kerület)](https://haszno.com/hu/allasok/kulso/794333) – Hungary · **75**
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **70**
 
 ## Baker Mckenzie Switzerland AG (1)
@@ -357,9 +357,9 @@ Haszno Score: **73**/100
 
 ## Brandwatch (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **58**
+- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **53**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -549,9 +549,9 @@ Haszno Score: **76**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **67**
 
 ## Doktor Domus Kft. (2)
 
@@ -648,9 +648,9 @@ Haszno Score: **65**/100
 
 ## Epredia (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Channel Manager - Eastern Europe](https://haszno.com/hu/allasok/kulso/585815) – Hungary · **58**
+- [Channel Manager - Eastern Europe](https://haszno.com/hu/allasok/kulso/585815) – Hungary · **53**
 
 ## Epulet Forma Kft. (1)
 
@@ -1074,7 +1074,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Hungary · **75** · 🆕
+- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Hungary · **75**
 - [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **68**
 
 ## Johnson Johnson AG (1)
@@ -1546,9 +1546,9 @@ Haszno Score: **74**/100
 
 ## Natur Agro Hungaria Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Értékesítési szaktanácsadó](https://haszno.com/hu/allasok/kulso/491012) – Hungary · **70**
+- [Értékesítési szaktanácsadó](https://haszno.com/hu/allasok/kulso/491012) – Hungary · **67**
 
 ## Neu Zrt. (1)
 
@@ -2064,6 +2064,12 @@ Haszno Score: **77**/100
 
 - [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
 
+## Tenengroup Ltd. (1)
+
+Haszno Score: **73**/100
+
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **73** · 🆕
+
 ## teraleads (1)
 
 Haszno Score: **65**/100
@@ -2118,9 +2124,9 @@ Haszno Score: **74**/100
 
 ## Tipographic Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **70**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **67**
 
 ## Top Notch Consultancy (1)
 

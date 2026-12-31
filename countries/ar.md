@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
@@ -16,8 +16,6 @@
 - [Sumate a nuestra red de talento!](https://haszno.com/hu/allasok/kulso/798350) – VEO Branding Company – Argentina · **70** · 🆕
 - [Especialista en Seguridad Informática (AWS, ISO 27001 y Endpoints)](https://haszno.com/hu/allasok/kulso/798370) – TalentCross – Argentina · **70** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
-- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **75** · 🆕
 
 ## Allata (1)
 
@@ -96,7 +94,7 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82** · 🆕
-- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80** · 🆕
+- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80**
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
 ## elev8.io (2)
@@ -332,4 +330,4 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **75**
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **75** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **75**

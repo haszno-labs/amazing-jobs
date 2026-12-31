@@ -1,12 +1,8 @@
 # Sopron · Hungary – Magyarország
 
-17 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+18 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Med Praxis Kft. – Sopron · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -54,7 +50,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Sopron · **78** · 🆕
+- [Pék](https://haszno.com/hu/allasok/kulso/794335) – Sopron · **78**
 
 ## Soproni Vizmu Zrt. (2)
 
@@ -94,3 +90,9 @@ Haszno Score: **78**/100
 
 - [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
 - [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **78**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Pénztáros, árufeltöltő (WHC023971)](https://haszno.com/hu/allasok/kulso/811586) – Sopron · **85**

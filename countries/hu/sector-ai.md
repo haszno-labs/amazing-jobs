@@ -160,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **79**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **74**
 
 ## Rogue Credit Union (1)
 

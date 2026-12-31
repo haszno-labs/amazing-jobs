@@ -1,10 +1,10 @@
 # France – Franciaország
 
-749 open jobs · 85 companies · Haszno Score 75/100 · 🆕 48 new in 24 h
+749 open jobs · 85 companies · Haszno Score 75/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – Mozilla – France · remote · **82** · 🆕
@@ -46,7 +46,7 @@
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) –…](https://haszno.com/hu/allasok/kulso/805895) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805896) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -142,7 +142,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – France · **83** · 🆕
+- [IT Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/793596) – France · **83**
 
 ## B.T.D., s.r.o. (1)
 

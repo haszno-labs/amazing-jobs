@@ -1,14 +1,13 @@
 # Kenya
 
-8 open jobs · 7 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+8 open jobs · 7 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Service Desk Technician, Kenya](https://haszno.com/hu/allasok/kulso/808165) – Smile Train – Kenya · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798339) – Mindrift – Kenya · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793613) – Mindrift – Kenya · **77** · 🆕
 
 ## Aiducation International (1)
 
@@ -33,7 +32,7 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798339) – Kenya · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793613) – Kenya · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793613) – Kenya · **77**
 
 ## RateHawk (1)
 

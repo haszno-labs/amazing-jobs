@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-214 open jobs · 116 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+214 open jobs · 116 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – One Behavioral – Philippines · **70** · 🆕
 - [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/808184) – Pemo – Philippines · **70** · 🆕
@@ -22,8 +22,6 @@
 - [Digital Marketing Fulfillment Specialist](https://haszno.com/hu/allasok/kulso/798441) – Pavago – Philippines · **75** · 🆕
 - [Full-time Sales Consultant](https://haszno.com/hu/allasok/kulso/798448) – LEVEL – Philippines · **73** · 🆕
 - [Technical Carpentry &amp; Production Manager (Remote, Midshift)](https://haszno.com/hu/allasok/kulso/798468) – Shore360 – Philippines · **70** · 🆕
-- [Medical Administrative Assistant - Cardiovascular](https://haszno.com/hu/allasok/kulso/793576) – Staffing for Doctors – Philippines · **75** · 🆕
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/793619) – SupportNinja – Philippines · **75** · 🆕
 
 ## 8x8 (1)
 
@@ -670,7 +668,7 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [RCM Specialist - Behavioral Health - Medi-Cal PREFERRED](https://haszno.com/hu/allasok/kulso/793702) – Philippines · **75**
-- [Medical Administrative Assistant - Cardiovascular](https://haszno.com/hu/allasok/kulso/793576) – Philippines · **75** · 🆕
+- [Medical Administrative Assistant - Cardiovascular](https://haszno.com/hu/allasok/kulso/793576) – Philippines · **75**
 - [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **68**
 - [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **68**
 - [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **68**
@@ -704,7 +702,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/793619) – Philippines · **75** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/793619) – Philippines · **75**
 - [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **68**
 
 ## SWAT Mobility (1)

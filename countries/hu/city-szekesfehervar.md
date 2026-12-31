@@ -123,10 +123,10 @@ Haszno Score: **76**/100
 
 ## Howmet Aerospace (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **73**
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
@@ -145,11 +145,11 @@ Haszno Score: **86**/100
 
 ## Hydro Extrusion Hungary Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Székesfehérvár · **83**
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Székesfehérvár · **83**
-- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
+- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **78**
 
 ## Inovance Technology Hungary Kft. (1)
 
@@ -220,10 +220,10 @@ Haszno Score: **81**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **86**
-- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
+- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **83**
 
 ## Meh Zrt. (1)
 

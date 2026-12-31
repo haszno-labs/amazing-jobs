@@ -1,11 +1,12 @@
 # Chile
 
-28 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+29 open jobs · 17 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Ingeniero de IA Generativa](https://haszno.com/hu/allasok/kulso/811488) – Kibernum – Pudahuel, Santiago Metropolitan Region, Chile · **69** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802547) – Mindrift – Chile · **77** · 🆕
 
 ## BairesDev (1)
@@ -55,6 +56,12 @@ Haszno Score: **66**/100
 - [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **66**
 - [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **66**
 - [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **66**
+
+## Kibernum (1)
+
+Haszno Score: **69**/100
+
+- [Ingeniero de IA Generativa](https://haszno.com/hu/allasok/kulso/811488) – Pudahuel, Santiago Metropolitan Region, Chile · **69** · 🆕
 
 ## Learntastic (1)
 

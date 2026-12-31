@@ -1,6 +1,6 @@
 # Finland – Finnország
 
-6 open jobs · 5 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+6 open jobs · 5 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,9 +26,9 @@ Haszno Score: **69**/100
 
 ## OP Pohjola (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **68**
+- [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **63**
 
 ## Welo Global (1)
 

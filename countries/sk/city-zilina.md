@@ -1,8 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-278 open jobs · 170 companies · Haszno Score 73/100
+279 open jobs · 171 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Asistent predaja (m/ž) \| RESERVED \| MIRAGE \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/810919) – LPP Slovakia, s.r.o. – Žilina · **86** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -489,6 +493,12 @@ Haszno Score: **67**/100
 Haszno Score: **79**/100
 
 - [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **79**
+
+## LPP Slovakia, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Asistent predaja (m/ž) \| RESERVED \| MIRAGE \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/810919) – Žilina · **86** · 🆕
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 

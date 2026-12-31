@@ -4701,9 +4701,9 @@ Haszno Score: **52**/100
 
 ## Cortex, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [API &amp; AI Integration Architect - CDP CareCloud](https://haszno.com/hu/allasok/kulso/544143) – Praha · **74**
+- [API &amp; AI Integration Architect - CDP CareCloud](https://haszno.com/hu/allasok/kulso/544143) – Praha · **70**
 
 ## COSSETTE s.r.o. (1)
 

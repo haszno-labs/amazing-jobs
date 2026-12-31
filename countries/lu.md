@@ -110,9 +110,9 @@ Haszno Score: **79**/100
 
 ## ClimateCamp (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **76**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78**
 
 ## Deloitte (1)

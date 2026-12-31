@@ -81,6 +81,6 @@ Haszno Score: **86**/100
 
 ## UniCredit Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **72**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **67**
