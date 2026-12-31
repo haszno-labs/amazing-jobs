@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,273 open jobs · 1,233 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+3,272 open jobs · 1,233 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Velsera (1)
-
-Haszno Score: **69**/100
-
-- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
 
 ## Vencomatic Group (1)
 
@@ -72,7 +66,7 @@ Haszno Score: **73**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
-- [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
+- [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **72**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **74**
 - [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **72**
@@ -105,16 +99,16 @@ Haszno Score: **76**/100
 
 ## vHive (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **71**
+- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **68**
 
 ## ViaBill (2)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Senior Frontend Developer (Angular) - Remote (EU)](https://haszno.com/hu/allasok/kulso/228289) – remote · **65**
-- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/228270) – remote · **64**
+- [Senior Frontend Developer (Angular) - Remote (EU)](https://haszno.com/hu/allasok/kulso/228289) – remote · **68**
+- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/228270) – remote · **67**
 
 ## VIAJES MARVEL (1)
 
@@ -275,9 +269,9 @@ Haszno Score: **64**/100
 
 ## Wayflyer (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **68**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **65**
 
 ## Wazo (1)
 
@@ -306,9 +300,9 @@ Haszno Score: **75**/100
 
 ## WebPros (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **68**
+- [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **71**
 
 ## WeCookIT (1)
 
@@ -550,7 +544,7 @@ Haszno Score: **67**/100
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **71**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **67**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
-- [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **67**
+- [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **64**
 - [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 
 ## Xsolla (1)

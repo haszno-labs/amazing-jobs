@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-166 open jobs · 97 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+166 open jobs · 97 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,15 +43,15 @@ Haszno Score: **78**/100
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **64**
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **66**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **76**
+- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **62**/100
 
 ## Biogastro Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Törökbálint · **71**
+- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Törökbálint · **73**
 
 ## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (9)
 
@@ -113,9 +113,9 @@ Haszno Score: **80**/100
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **78**
+- [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **80**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
 
@@ -174,9 +174,9 @@ Haszno Score: **75**/100
 
 ## Diaverum Hungary Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/218887) – Budapest · **66**
+- [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/218887) – Budapest · **69**
 
 ## Dombovari Szent Lukacs Kórház (1)
 
@@ -193,16 +193,16 @@ Haszno Score: **76**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **81**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **83**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/639783) – Budapest · **81**
-- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **81**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/639783) – Budapest · **83**
+- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **83**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -237,9 +237,9 @@ Haszno Score: **83**/100
 
 ## Goodwill Pharma Nyrt. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **58**
+- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **61**
 
 ## Haema Plasma Kft. (2)
 
@@ -329,9 +329,9 @@ Haszno Score: **65**/100
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **64**
+- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **66**
 
 ## Márta Mária Otthon (1)
 
@@ -353,7 +353,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Paks · **84**
+- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/794444) – Paks · **88**
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **83**
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Budapest · **83**
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **86**
@@ -368,15 +368,15 @@ Haszno Score: **85**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **83**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **78**
+- [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **80**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -535,10 +535,10 @@ Haszno Score: **73**/100
 
 ## Semmelweis University (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **77**
-- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **77**
+- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **75**
+- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **75**
 
 ## Skin + Me (1)
 
@@ -579,9 +579,9 @@ Haszno Score: **79**/100
 
 ## Szep és Ep Fog Fogaszati Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Hungary · **66**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Hungary · **68**
 
 ## Telemedi (1)
 

@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-280 open jobs · 170 companies · Haszno Score 73/100
+279 open jobs · 170 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -704,9 +704,9 @@ Haszno Score: **86**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **56**
+- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **51**
 - [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/564292) – Žilina · **56**
 - [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/554495) – Žilina · **56**
 
@@ -853,10 +853,10 @@ Haszno Score: **70**/100
 
 ## Siemens (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **76**
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80**
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **78**
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **82**
 
 ## Siemens Slovensko (18)
 
@@ -1125,11 +1125,10 @@ Haszno Score: **64**/100
 
 - [Samostatný strážny úseku eskortnej a špeciálnej činnosti oddelenia ochrany](https://haszno.com/hu/allasok/kulso/633556) – Žilina · **64**
 
-## Žilinský samosprávny kraj (4)
+## Žilinský samosprávny kraj (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Riaditeľ/ka odboru informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609054) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/IT analytička pre ekonomické informačné systémy, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609023) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
-- [Informátor/ - ka, zástup počas materskej a rodičovskej dovolenky, Úrad Žilinského samosprávneho kraja](https://haszno.com/hu/allasok/kulso/566458) – Komenského, Žilina · **68**

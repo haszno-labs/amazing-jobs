@@ -124,9 +124,9 @@ Haszno Score: **69**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
-- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **78**
+- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
 - [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **69**
 
 ## The British International School Bratislava (1)

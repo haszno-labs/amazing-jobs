@@ -18,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Any Where Talent (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **63**
+- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **65**
 
 ## AutoLeap (1)
 
@@ -84,10 +84,10 @@ Haszno Score: **68**/100
 
 ## Mashreq (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **75**
-- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **70**
+- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **68**
 
 ## Mindrift (1)
 

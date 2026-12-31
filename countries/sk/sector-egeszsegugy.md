@@ -987,9 +987,9 @@ Haszno Score: **67**/100
 
 ## TESADENT s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **68**
+- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
 ## Thermo Fisher Scientific (1)
 

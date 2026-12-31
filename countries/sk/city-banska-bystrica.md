@@ -155,9 +155,9 @@ Haszno Score: **72**/100
 
 ## Cestovná kancelária DAKA, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – 29. augusta 37, Banská Bystrica · **80**
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – 29. augusta 37, Banská Bystrica · **82**
 
 ## Človek v ohrození, n.o. (1)
 
@@ -761,9 +761,9 @@ Haszno Score: **83**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **76**
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78**
 
 ## TESEC, s.r.o. (1)
 

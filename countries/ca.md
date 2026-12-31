@@ -1,16 +1,18 @@
 # Canada – Kanada
 
-394 open jobs · 240 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+395 open jobs · 240 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Walmart - Internal – Canada · **77** · 🆕
 - [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Chartwell Retirement Residences – Canada · **70** · 🆕
 - [Senior Financial Analyst - Canada Remote](https://haszno.com/hu/allasok/kulso/808236) – PerfectServe – Canada · **77** · 🆕
 - [Junior/Intermediate Water Resources Engineer](https://haszno.com/hu/allasok/kulso/808253) – Trinity Consultants – Canada · **70** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808336) – NMI – Canada · **73** · 🆕
+- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/809986) – Convera – Canada · remote · **82** · 🆕
+- [Enterprise Account Executive, Canada](https://haszno.com/hu/allasok/kulso/809995) – GitLab – Canada · remote · **81** · 🆕
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Cloudbeds – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
@@ -215,9 +217,9 @@ Haszno Score: **64**/100
 
 ## BlueTuskr (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Marketing Writer - Part Time](https://haszno.com/hu/allasok/kulso/657437) – Canada · **65**
+- [Marketing Writer - Part Time](https://haszno.com/hu/allasok/kulso/657437) – Canada · **63**
 
 ## BMO (1)
 
@@ -297,10 +299,10 @@ Haszno Score: **70**/100
 
 ## Check Point Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Canada · **77**
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **70**
+- [Advanced Technical Account Manager](https://haszno.com/hu/allasok/kulso/782908) – Canada · **75**
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **68**
 
 ## Checkit (1)
 
@@ -319,12 +321,6 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Bilingual Customer Content Specialist](https://haszno.com/hu/allasok/kulso/790411) – Canada · remote · **82**
-
-## Clipboard (1)
-
-Haszno Score: **73**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/533404) – Canada · remote · **73**
 
 ## Cloudbeds (1)
 
@@ -354,14 +350,15 @@ Haszno Score: **75**/100
 
 ## Commvault (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **71**
+- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **73**
 
-## Convera (1)
+## Convera (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/809986) – Canada · remote · **82** · 🆕
 - [Senior Project Manager - Product &amp; Tech](https://haszno.com/hu/allasok/kulso/783779) – Canada · **77**
 
 ## Copernicus Animation Studios (2)
@@ -373,9 +370,9 @@ Haszno Score: **68**/100
 
 ## Copper CRM (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Canada · **65**
+- [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Canada · **63**
 
 ## Credit Law Solutions (1)
 
@@ -397,10 +394,10 @@ Haszno Score: **68**/100
 
 ## D2L (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **71**
-- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **71**
+- [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **73**
+- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **73**
 
 ## Deloitte (3)
 
@@ -540,9 +537,9 @@ Haszno Score: **70**/100
 
 ## Fidelity Canada (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Developer](https://haszno.com/hu/allasok/kulso/638676) – Toronto, Ontario, Canada · remote · **68**
+- [Software Developer](https://haszno.com/hu/allasok/kulso/638676) – Toronto, Ontario, Canada · remote · **70**
 
 ## FirstPrinciples (3)
 
@@ -590,9 +587,9 @@ Haszno Score: **65**/100
 
 ## gaiia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – Canada · **63**
+- [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – Canada · **65**
 
 ## Geotab (1)
 
@@ -606,6 +603,12 @@ Haszno Score: **73**/100
 
 - [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **73**
 
+## GitLab (1)
+
+Haszno Score: **81**/100
+
+- [Enterprise Account Executive, Canada](https://haszno.com/hu/allasok/kulso/809995) – Canada · remote · **81** · 🆕
+
 ## Global Payments (1)
 
 Haszno Score: **68**/100
@@ -614,9 +617,9 @@ Haszno Score: **68**/100
 
 ## GLS (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Tigrinya Medical Interpreter](https://haszno.com/hu/allasok/kulso/657549) – Canada · **72**
+- [Tigrinya Medical Interpreter](https://haszno.com/hu/allasok/kulso/657549) – Canada · **70**
 
 ## GoDaddy (3)
 
@@ -641,9 +644,9 @@ Haszno Score: **71**/100
 
 ## Grondia (CampOne GmbH) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Sales Executive, Campground &amp; RV Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657383) – Canada · **76**
+- [Sales Executive, Campground &amp; RV Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657383) – Canada · **74**
 
 ## Guusto (4)
 
@@ -676,9 +679,9 @@ Haszno Score: **68**/100
 
 ## Healthcare Excellence Canada (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Lead, Talent Programs / Responsable principal(e) Programmes de gestion de](https://haszno.com/hu/allasok/kulso/657380) – Canada · **65**
+- [Senior Lead, Talent Programs / Responsable principal(e) Programmes de gestion de](https://haszno.com/hu/allasok/kulso/657380) – Canada · **63**
 
 ## Helm Operations (1)
 
@@ -744,9 +747,9 @@ Haszno Score: **75**/100
 
 ## Indegene Private limited (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Canada · **76**
+- [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Canada · **73**
 
 ## Ingredion (1)
 
@@ -756,9 +759,9 @@ Haszno Score: **68**/100
 
 ## Innodata (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **63**
+- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **65**
 
 ## insightsoftware (1)
 
@@ -797,11 +800,11 @@ Haszno Score: **71**/100
 
 ## IT Advantage (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Director / Senior Manager, Clinical Informatics](https://haszno.com/hu/allasok/kulso/643369) – Canada · **66**
-- [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – Canada · **66**
-- [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – Canada · **66**
+- [Director / Senior Manager, Clinical Informatics](https://haszno.com/hu/allasok/kulso/643369) – Canada · **68**
+- [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – Canada · **68**
+- [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – Canada · **68**
 
 ## ITMD (1)
 
@@ -833,9 +836,9 @@ Haszno Score: **75**/100
 
 ## Kake (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655432) – Vancouver, British Columbia, Canada · remote · **67**
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655432) – Vancouver, British Columbia, Canada · remote · **69**
 
 ## Kinessor (1)
 
@@ -852,9 +855,9 @@ Haszno Score: **80**/100
 
 ## Language Trainers (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **66**
+- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **68**
 
 ## Leadership Connect (1)
 
@@ -870,9 +873,9 @@ Haszno Score: **72**/100
 
 ## Level Access (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **68**
+- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **70**
 
 ## Lightspeed Commerce (5)
 
@@ -886,18 +889,18 @@ Haszno Score: **73**/100
 
 ## LiveBarn (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Talent Acquisition Partner (Founding Recruiter) - Bilingual](https://haszno.com/hu/allasok/kulso/657404) – Canada · **65**
+- [Senior Talent Acquisition Partner (Founding Recruiter) - Bilingual](https://haszno.com/hu/allasok/kulso/657404) – Canada · **63**
 
 ## Long View Systems (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Technical Consultant, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/737420) – Canada · remote · **74**
-- [Functional Consultant, D365 Customer Engagement](https://haszno.com/hu/allasok/kulso/642854) – Canada · remote · **67**
-- [Solution Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642845) – Canada · remote · **67**
-- [Technical Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642839) – Canada · remote · **69**
+- [Technical Consultant, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/737420) – Canada · remote · **76**
+- [Functional Consultant, D365 Customer Engagement](https://haszno.com/hu/allasok/kulso/642854) – Canada · remote · **69**
+- [Solution Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642845) – Canada · remote · **69**
+- [Technical Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642839) – Canada · remote · **71**
 
 ## M&amp;S Consulting (1)
 
@@ -990,9 +993,9 @@ Haszno Score: **72**/100
 
 ## Mitchell &amp; Whale Insurance Brokers (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Canada · **63**
+- [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Canada · **65**
 
 ## MNP (1)
 
@@ -1020,9 +1023,9 @@ Haszno Score: **72**/100
 
 ## National General Management Corp (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – Canada · **71**
+- [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – Canada · **73**
 
 ## NearSource Technologies (1)
 
@@ -1032,18 +1035,18 @@ Haszno Score: **70**/100
 
 ## Nelson Education LTD (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Freelancer, Content Producer - Health and Physical Education (9-12)](https://haszno.com/hu/allasok/kulso/657565) – Canada · **76**
-- [Freelancer, Program Specialist and Subject Matter Expert - Health &amp; Physical Ed](https://haszno.com/hu/allasok/kulso/657560) – Canada · **76**
+- [Freelancer, Content Producer - Health and Physical Education (9-12)](https://haszno.com/hu/allasok/kulso/657565) – Canada · **74**
+- [Freelancer, Program Specialist and Subject Matter Expert - Health &amp; Physical Ed](https://haszno.com/hu/allasok/kulso/657560) – Canada · **74**
 
 ## Neo Financial (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Staff Software Developer](https://haszno.com/hu/allasok/kulso/790405) – Canada · remote · **74**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/790401) – Canada · remote · **76**
-- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Canada · remote · **76**
+- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Canada · remote · **71**
 
 ## Neo4j (1)
 
@@ -1073,9 +1076,9 @@ Haszno Score: **75**/100
 
 ## Newfoundland Capital Corporation Limited (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [AI Software Developer](https://haszno.com/hu/allasok/kulso/638674) – Montreal, Quebec, Canada · remote · **72**
+- [AI Software Developer](https://haszno.com/hu/allasok/kulso/638674) – Montreal, Quebec, Canada · remote · **74**
 
 ## NMI (1)
 
@@ -1109,9 +1112,9 @@ Haszno Score: **70**/100
 
 ## Ontinue (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/647899) – Canada · **63**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/647899) – Canada · **65**
 
 ## OpenLoop (1)
 
@@ -1170,10 +1173,10 @@ Haszno Score: **71**/100
 
 ## PolicyMe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior IT Manager](https://haszno.com/hu/allasok/kulso/737418) – Canada · remote · **78**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/737417) – Canada · remote · **76**
+- [Senior IT Manager](https://haszno.com/hu/allasok/kulso/737418) – Canada · remote · **76**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/737417) – Canada · remote · **74**
 
 ## Postmedia Network Inc. (1)
 
@@ -1214,9 +1217,9 @@ Haszno Score: **73**/100
 
 ## Revolution Medicines (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **70**
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **68**
 
 ## Rush Street Interactive (1)
 
@@ -1302,15 +1305,15 @@ Haszno Score: **73**/100
 
 ## Sonatype (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Payroll Manager - United States and Canada](https://haszno.com/hu/allasok/kulso/642852) – Canada · remote · **73**
+- [Payroll Manager - United States and Canada](https://haszno.com/hu/allasok/kulso/642852) – Canada · remote · **75**
 
 ## Spoonity (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/657504) – Canada · **65**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/657504) – Canada · **63**
 
 ## StackAdapt (3)
 
@@ -1335,9 +1338,9 @@ Haszno Score: **75**/100
 
 ## Sunlife (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **64**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **66**
 
 ## Tailscale (2)
 
@@ -1372,9 +1375,9 @@ Haszno Score: **80**/100
 
 ## Thales (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **73**
+- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **75**
 
 ## The Agency \| A Two Twelve Company (1)
 
@@ -1455,10 +1458,10 @@ Haszno Score: **70**/100
 
 ## TTEC Digital (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Data Scientist, Marketing Analytics](https://haszno.com/hu/allasok/kulso/638016) – Canada · **66**
-- [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – Canada · **66**
+- [Senior Data Scientist, Marketing Analytics](https://haszno.com/hu/allasok/kulso/638016) – Canada · **68**
+- [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – Canada · **68**
 
 ## Turtles (1)
 
@@ -1532,9 +1535,9 @@ Haszno Score: **77**/100
 
 ## WaterAid (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [WaterAid Canada Volunteer Board Director](https://haszno.com/hu/allasok/kulso/657389) – Canada · **65**
+- [WaterAid Canada Volunteer Board Director](https://haszno.com/hu/allasok/kulso/657389) – Canada · **63**
 
 ## WCG Services (1)
 
@@ -1584,9 +1587,9 @@ Haszno Score: **72**/100
 
 ## Yaqeen Institute (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **63**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **65**
 
 ## Yelp, Inc (1)
 
@@ -1596,16 +1599,16 @@ Haszno Score: **78**/100
 
 ## YouSet (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – Canada · **66**
-- [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – Canada · **66**
+- [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – Canada · **68**
+- [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – Canada · **68**
 
 ## Yubico (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/751213) – Canada · remote · **76**
+- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/751213) – Canada · remote · **78**
 
 ## Zurich Canada (2)
 

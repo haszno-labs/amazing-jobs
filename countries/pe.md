@@ -96,9 +96,9 @@ Haszno Score: **70**/100
 - [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **75**
 - [Asesor de Call Center / Trabajo remoto desde casa / Gana hasta S/1800 + / Todo V](https://haszno.com/hu/allasok/kulso/771645) – Peru · **75**
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **70**
-- [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **70**
-- [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **70**
-- [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **70**
+- [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **68**
+- [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **68**
+- [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **68**
 
 ## Konecta Brasil (7)
 
@@ -180,7 +180,7 @@ Haszno Score: **82**/100
 - [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **80**
 - [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **80**
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **80**
-- [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **80**
+- [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **78**
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **78**
 - [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **78**
 

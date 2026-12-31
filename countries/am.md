@@ -11,9 +11,9 @@
 
 ## Codeex (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **68**
+- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **70**
 
 ## Mindrift (5)
 

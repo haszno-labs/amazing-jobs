@@ -96,9 +96,9 @@ Haszno Score: **79**/100
 
 ## Schaeffler Savaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **76**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **73**
 
 ## Sopronkohidai Kft. (1)
 

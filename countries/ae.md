@@ -11,9 +11,9 @@
 
 ## AE Studio (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **80**
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **75**
 
 ## Bain &amp; Company (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **78**/100
 
 ## Core42 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **66**
+- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **68**
 
 ## Corpay (1)
 
@@ -72,12 +72,12 @@ Haszno Score: **77**/100
 
 ## CPX (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
-- [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **65**
-- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **65**
-- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
+- [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **78**
+- [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **67**
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **67**
+- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
 
 ## Dalil Information Technology \| UAE (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **73**/100
 
 ## Emirates Airlines (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **59**
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **56**
 
 ## ExtraHop (1)
 
@@ -171,9 +171,9 @@ Haszno Score: **60**/100
 
 ## myAlfred (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **71**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **68**
 
 ## techcarrot (1)
 

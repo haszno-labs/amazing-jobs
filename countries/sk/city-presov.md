@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-200 open jobs · 115 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+201 open jobs · 115 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – TRANSFER \| Personálna agentúra – Prešov · **78** · 🆕
 - [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/807373) – ECONOMIC´S s.r.o. – Budovateľská 63A, Prešov · **79** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
 
@@ -338,10 +339,10 @@ Haszno Score: **74**/100
 
 ## KRONOSPAN, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **82**
-- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **75**
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **80**
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **73**
 
 ## LABAŠ s.r.o. (1)
 
@@ -560,9 +561,9 @@ Haszno Score: **84**/100
 
 ## PROENERGS s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hlavná účtovníčka / Hlavný účtovník](https://haszno.com/hu/allasok/kulso/650947) – Prešov · **75**
+- [Hlavná účtovníčka / Hlavný účtovník](https://haszno.com/hu/allasok/kulso/650947) – Prešov · **77**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -691,9 +692,9 @@ Haszno Score: **75**/100
 
 ## TESADENT s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **68**
+- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
 ## TJ-Legal, s. r. o. (1)
 
@@ -707,10 +708,11 @@ Haszno Score: **68**/100
 
 - [Fakturantka / Administratívna asistentka](https://haszno.com/hu/allasok/kulso/574980) – Jesenná 8670, Solivar, Prešov · **68**
 
-## TRANSFER \| Personálna agentúra (6)
+## TRANSFER \| Personálna agentúra (7)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
+- [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – Prešov · **78** · 🆕
 - [Naštartuj svoju kariéru v CNC výrobe! Práca pri Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/595188) – Prešov · **64**
 - [Montážne práce vo výrobe v blízkosti Prešova - práca na 2 zmeny. Dochádzkový bonus 100 € netto.](https://haszno.com/hu/allasok/kulso/594803) – Prešov · **62**
 - [Strojárska výroba pri Prešove – CNC, sústruh, fréza, brúska \| 8/12-hodinové zmeny \| Vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/590447) – Prešov · **69**
@@ -726,9 +728,9 @@ Haszno Score: **65**/100
 
 ## TWF Consulting, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Údržba budovy - §21 nutný, Prešov](https://haszno.com/hu/allasok/kulso/582366) – Prešov · **74**
+- [Údržba budovy - §21 nutný, Prešov](https://haszno.com/hu/allasok/kulso/582366) – Prešov · **69**
 
 ## UNIQA Group Services (3)
 

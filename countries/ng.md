@@ -1,12 +1,8 @@
 # Nigeria – Nigéria
 
-6 open jobs · 6 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+6 open jobs · 6 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Manager, People Operations](https://haszno.com/hu/allasok/kulso/793761) – Reliance Health – Nigeria · **70** · 🆕
 
 ## GUS Consulting Ltd (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **70**/100
 
 ## Oakheed (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **63**
+- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **65**
 
 ## Raenest Business (1)
 
@@ -42,4 +38,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Manager, People Operations](https://haszno.com/hu/allasok/kulso/793761) – Nigeria · **70** · 🆕
+- [Manager, People Operations](https://haszno.com/hu/allasok/kulso/793761) – Nigeria · **70**

@@ -271,9 +271,9 @@ Haszno Score: **79**/100
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (9)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/555478) – Slovakia · remote · **75**
+- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – Slovakia · remote · **84** · 🆕
 - [Právna podpora pre IT s nemeckým jazykom - m/ž](https://haszno.com/hu/allasok/kulso/555204) – Bratislava · **81**
 - [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **81**
 - [Microsoft 365 Administrátor/Administrátorka Medior](https://haszno.com/hu/allasok/kulso/555072) – Slovakia · remote · **79**
@@ -383,9 +383,9 @@ Haszno Score: **70**/100
 
 ## VSD s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Správca bytových domov – Bratislava](https://haszno.com/hu/allasok/kulso/651029) – Trebišovská 3, Bratislava · **77**
+- [Správca bytových domov – Bratislava](https://haszno.com/hu/allasok/kulso/651029) – Trebišovská 3, Bratislava · **79**
 
 ## VSE (13)
 
@@ -1116,12 +1116,11 @@ Haszno Score: **69**/100
 - [SK - Predajca oddelenia kuchýň (m/ž)](https://haszno.com/hu/allasok/kulso/549149) – BRATISLAVA, Bratislava · **71**
 - [Servírka/čašník v reštaurácii XXXLutz - Bratislava](https://haszno.com/hu/allasok/kulso/548956) – Bratislava · **71**
 
-## Yanfeng International Automotive Technology Slovakia s.r.o. (3)
+## Yanfeng International Automotive Technology Slovakia s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Procesný inžinier - výrobná technológia Assembly (m/ž)](https://haszno.com/hu/allasok/kulso/594267) – Námestovo · **77**
-- [Senior Professional, HR - all genders (maternity leave cover)](https://haszno.com/hu/allasok/kulso/580661) – Bratislava · **76**
 - [Technik kvality (m/ž)](https://haszno.com/hu/allasok/kulso/567235) – Námestovo · **81**
 
 ## YELL cuisine, s.r.o. (2)
@@ -1615,16 +1614,15 @@ Haszno Score: **55**/100
 
 - [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **55**
 
-## Žilinský samosprávny kraj (6)
+## Žilinský samosprávny kraj (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Riaditeľ/ka odboru informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609054) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/IT analytička pre ekonomické informačné systémy, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609023) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **73**
 - [Riaditeľ/riaditeľka SOŠ polytechnickej, SOŠ obchodu a služieb, Obchodnej akadémie a Školy umeleckého priemyslu, Ružomberok](https://haszno.com/hu/allasok/kulso/576765) – Scota Viatora, Ružomberok · **73**
-- [Informátor/ - ka, zástup počas materskej a rodičovskej dovolenky, Úrad Žilinského samosprávneho kraja](https://haszno.com/hu/allasok/kulso/566458) – Komenského, Žilina · **68**
 
 ## Zinc Euro, a.s. (1)
 

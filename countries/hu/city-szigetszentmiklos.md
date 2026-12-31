@@ -12,9 +12,9 @@ Haszno Score: **86**/100
 
 ## Eco Tech Vision Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/218853) – Szigetszentmiklós · **66**
+- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/218853) – Szigetszentmiklós · **69**
 
 ## Express Luck Europe Electric Kft. (1)
 
@@ -61,12 +61,12 @@ Haszno Score: **78**/100
 
 ## MŰISZ Iskolaszövetkezet (4)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
 - [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **90**
 - [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **90**
-- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **76**
+- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **78**
 
 ## Pex Automotive Systems Kft. (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **73**/100
 
 ## Sport Hungary Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **66**
+- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **69**
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-294 open jobs · 132 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+293 open jobs · 131 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,12 +268,6 @@ Haszno Score: **66**/100
 
 - [Hlavný/á účtovník/čka (Chief Accountant)](https://haszno.com/hu/allasok/kulso/566440) – Squarebizz Business Center Bory, Devínska Nová Ves, Bratislava · **66**
 
-## EY (1)
-
-Haszno Score: **70**/100
-
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **70**
-
 ## EYKON s.r.o. (1)
 
 Haszno Score: **81**/100
@@ -394,10 +388,10 @@ Haszno Score: **81**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **73**
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **73**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **75**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 

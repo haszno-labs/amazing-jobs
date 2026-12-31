@@ -12,10 +12,10 @@
 
 ## Crystalia Glass (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Business Assistant to CEO](https://haszno.com/hu/allasok/kulso/783037) – Georgia · **73**
-- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **68**
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **66**
 
 ## Improvado (1)
 

@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-740 open jobs · 381 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+738 open jobs · 380 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1105,10 +1105,10 @@ Haszno Score: **73**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **73**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **73**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **75**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
@@ -1176,10 +1176,10 @@ Haszno Score: **79**/100
 
 ## Lear Corporation (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/591857) – Trnava region · **71**
-- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Plavecký Štvrtok · **66**
+- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Plavecký Štvrtok · **61**
 
 ## Leitech s. r. o. (1)
 
@@ -1301,11 +1301,11 @@ Haszno Score: **65**/100
 
 ## Magna (10)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **69**
 - [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **73**
-- [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **66**
+- [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **61**
 - [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **64**
 - [Procesný/á technik/technička (12-hodinové zmeny) - oddelenie údržby výrobných zariadení v spoločnosti Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574774) – Kechnec 265, Kechnec · **69**
 - [Technik/technička preventívnej údržby (denné zmeny) pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574773) – Kechnec · **69**
@@ -2001,10 +2001,10 @@ Haszno Score: **79**/100
 
 ## Siemens (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **76**
-- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **71**
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **78**
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **73**
 
 ## Siemens Healthcare s. r. o. (1)
 
@@ -2075,12 +2075,6 @@ Haszno Score: **69**/100
 
 - [Technik/technička servisu STV – televízne a broadcast technológie](https://haszno.com/hu/allasok/kulso/575153) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **69**
 
-## SLOVENSKÉ CUKROVARY, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **72**
-
 ## Slovenské elektrárne, a.s. (10)
 
 Haszno Score: **79**/100
@@ -2111,9 +2105,9 @@ Haszno Score: **79**/100
 
 ## SLOVNAFT, a.s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **69**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **71**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/566314) – Bratislava · **69**
 
@@ -2443,14 +2437,13 @@ Haszno Score: **75**/100
 - [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76**
 - [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **73**
 
-## Vertiv (4)
+## Vertiv (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **68**
 
 ## Vertiv Slovakia, a. s. (8)
 

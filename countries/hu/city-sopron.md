@@ -29,9 +29,9 @@ Haszno Score: **88**/100
 
 ## Eventus Sopron Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Sopron · **71**
+- [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Sopron · **73**
 
 ## Győri Tankerületi Központ (1)
 
@@ -91,7 +91,7 @@ Haszno Score: **73**/100
 
 ## Velux Magyarország Lkr Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **76**
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **76**
+- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **78**

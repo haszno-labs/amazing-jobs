@@ -47,9 +47,9 @@ Haszno Score: **79**/100
 
 ## SG Auto s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **67**
+- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **69**
 
 ## SIESTA REAL ESTATE s. r. o. (1)
 

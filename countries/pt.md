@@ -35,9 +35,9 @@ Haszno Score: **75**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **71**
 
 ## Binance (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **69**/100
 
 ## Codit (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **70**
+- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **72**
 
 ## Connexall (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **74**/100
 
 ## EDP (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **66**
+- [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **68**
 
 ## EDP S.A. (7)
 

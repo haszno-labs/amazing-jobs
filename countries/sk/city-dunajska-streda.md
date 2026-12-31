@@ -257,9 +257,9 @@ Haszno Score: **78**/100
 
 ## RUPPENTHAL, spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **67**
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **69**
 
 ## Schindler Dunajská Streda a. s. (1)
 

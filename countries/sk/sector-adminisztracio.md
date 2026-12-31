@@ -1,11 +1,14 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-579 open jobs · 434 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+578 open jobs · 433 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Asistent/ka predaja zákazníkom pre Tesco Expres Eurovea](https://haszno.com/hu/allasok/kulso/809003) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
+- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – GATE, a.s. – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
+- [Administratívno-ekonomický pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/808997) – ManpowerGroup Slovensko s.r.o. – Bratislava · **84** · 🆕
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/806078) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **80** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
 - [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
@@ -27,12 +30,6 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Asistentka predaja - Fashion - premiové značky](https://haszno.com/hu/allasok/kulso/585733) – Obchodné Centrum Optima, Moldavská cesta 32, Košice · **72**
-
-## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
-
-Haszno Score: **69**/100
-
-- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **69**
 
 ## A R A V E R a. s. (1)
 
@@ -521,7 +518,7 @@ Haszno Score: **78**/100
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **77**
 - [HR Product Manager Performance (with German) - BA](https://haszno.com/hu/allasok/kulso/544834) – Bratislava · **81**
 - [HR Product Manager Performance (with German) - KE](https://haszno.com/hu/allasok/kulso/544833) – Košice · **81**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **73**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **70**
 
 ## DHL Group (1)
 
@@ -780,9 +777,9 @@ Haszno Score: **67**/100
 
 ## Fronius Österreich (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **62**
+- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **64**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -820,6 +817,12 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/553907) – Palackého 4, Bratislava · **68**
+
+## GATE, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
 
 ## GEMMA stavebná firma a.s. (1)
 
@@ -1070,10 +1073,10 @@ Haszno Score: **65**/100
 
 ## Insignia Lifestyle Services s. r. o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Junior Back Office Manager (mixed shifts - 15 shifts per month)](https://haszno.com/hu/allasok/kulso/609114) – Digital Park, Einsteinova, Petržalka · **80**
-- [Personal Assistant for UHNWI](https://haszno.com/hu/allasok/kulso/582266) – Digital Park, Einsteinova, Petržalka · **70**
+- [Personal Assistant for UHNWI](https://haszno.com/hu/allasok/kulso/582266) – Digital Park, Einsteinova, Petržalka · **65**
 
 ## IZ - Dent s.r.o. (1)
 
@@ -1180,9 +1183,9 @@ Haszno Score: **80**/100
 
 ## KOOPERATIVA, d.s.s., a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Špecialista Back Office, Middle Office a Reportingu (M/Ž)](https://haszno.com/hu/allasok/kulso/650968) – Mlynské nivy, Bratislava · **77**
+- [Špecialista Back Office, Middle Office a Reportingu (M/Ž)](https://haszno.com/hu/allasok/kulso/650968) – Mlynské nivy, Bratislava · **79**
 
 ## KOPEX TRANS s.r.o. (1)
 
@@ -1337,10 +1340,11 @@ Haszno Score: **70**/100
 
 - [Pridajte sa k nášmu tímu! Hľadáme šikovnú zdravotnú sestru alebo zubnú asistentku/asistenta s láskou k pacientom!](https://haszno.com/hu/allasok/kulso/592549) – Prievozská, Bratislava · **70**
 
-## ManpowerGroup Slovensko s.r.o. (4)
+## ManpowerGroup Slovensko s.r.o. (5)
 
 Haszno Score: **83**/100
 
+- [Administratívno-ekonomický pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/808997) – Bratislava · **84** · 🆕
 - [Administratívna podpora na recepcií - Recepčná/Recepčný (nástup vo februári 2027)](https://haszno.com/hu/allasok/kulso/772307) – Bratislava · **84**
 - [Pracovník/pracovníčka back office](https://haszno.com/hu/allasok/kulso/608713) – Bratislava · **84**
 - [Referent/ka zákazníckej podpory do Rožňavy](https://haszno.com/hu/allasok/kulso/581784) – Rožňava · **81**
@@ -1957,12 +1961,11 @@ Haszno Score: **72**/100
 
 - [Administratívny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/574713) – Bardejov · **72**
 
-## Ptáček - veľkoobchod, a. s. (2)
+## Ptáček - veľkoobchod, a. s. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
 - [Referent/ka nákupu - Bratislava](https://haszno.com/hu/allasok/kulso/588100) – Bratislava · **57**
-- [Administratívny pracovník/pracovníčka skladu - Trenčín](https://haszno.com/hu/allasok/kulso/567205) – Trenčín · **59**
 
 ## PURA SLOVAKIA s. r. o. (1)
 
@@ -2203,10 +2206,10 @@ Haszno Score: **75**/100
 
 ## Slovenské národné divadlo (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Hľadáme nových kolegov/kolegyne na pozíciu Referent/ka nákupu a verejného obstarávania!](https://haszno.com/hu/allasok/kulso/587974) – Pribinova 17, Bratislava · **67**
-- [Hľadáme posilu do HR tímu SND – staňte sa súčasťou Slovenského národného divadla](https://haszno.com/hu/allasok/kulso/556343) – Pribinova, Bratislava · **66**
+- [Hľadáme posilu do HR tímu SND – staňte sa súčasťou Slovenského národného divadla](https://haszno.com/hu/allasok/kulso/556343) – Pribinova, Bratislava · **71**
 
 ## Slovenský pozemkový fond (1)
 
@@ -2349,12 +2352,11 @@ Haszno Score: **71**/100
 
 - [Majster/asistent stavbyvedúceho](https://haszno.com/hu/allasok/kulso/565886) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71**
 
-## Swiss Re (3)
+## Swiss Re (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **66**
-- [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **68**
 - [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **73**
 
 ## SYNERGIE (2)
@@ -2430,16 +2432,17 @@ Haszno Score: **76**/100
 
 - [Asistent predaja - TERRANOVA, Nitra](https://haszno.com/hu/allasok/kulso/574877) – Mlyny, Štefánikova trieda, Nitra · **76**
 
-## TESCO STORES SR, a.s. (17)
+## TESCO STORES SR, a.s. (18)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Asistent/ka predaja zákazníkom pre Tesco Expres Eurovea](https://haszno.com/hu/allasok/kulso/809003) – Bratislava · **74** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Trenčianske Teplice](https://haszno.com/hu/allasok/kulso/774114) – Trenčín · **74**
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Jeseniova](https://haszno.com/hu/allasok/kulso/772028) – Bratislava · **74**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **76**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **78**
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – Bratislava · **74**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **69**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **69**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **71**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **71**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **60**
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/592160) – Bratislava · **65**
@@ -2514,10 +2517,10 @@ Haszno Score: **82**/100
 
 ## Trnavský samosprávny kraj (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76**
-- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **66**
+- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **61**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **69**
 
 ## TTDENT s.r.o. (1)
@@ -2554,11 +2557,11 @@ Haszno Score: **72**/100
 
 ## UNIQA Group Services (6)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – Prešov · **78** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **56**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **51**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **61**
@@ -2686,12 +2689,6 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Administratívny pracovník e-shopu - znížená pracovná schopnosť min. 21%](https://haszno.com/hu/allasok/kulso/585273) – Žilina · **76**
-
-## Yanfeng International Automotive Technology Slovakia s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [Senior Professional, HR - all genders (maternity leave cover)](https://haszno.com/hu/allasok/kulso/580661) – Bratislava · **76**
 
 ## YIT Slovakia a.s. (1)
 

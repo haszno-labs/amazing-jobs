@@ -223,9 +223,9 @@ Haszno Score: **82**/100
 
 ## Heineken Slovensko, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Máš obchodného ducha? Zarob si v priemere 2000€ ako External Portfolio Biznis Partner (m/ž) - živnosť](https://haszno.com/hu/allasok/kulso/578866) – Košický kraj · **70**
+- [Máš obchodného ducha? Zarob si v priemere 2000€ ako External Portfolio Biznis Partner (m/ž) - živnosť](https://haszno.com/hu/allasok/kulso/578866) – Košický kraj · **67**
 
 ## Hörmann Slovenská republika s.r.o. (1)
 

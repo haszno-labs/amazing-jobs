@@ -73,9 +73,9 @@ Haszno Score: **77**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **78**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **75**
 
 ## EUTALENTS (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **83**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **80**
 
 ## Magyar Allamkincstar (1)
 
@@ -153,9 +153,9 @@ Haszno Score: **76**/100
 
 ## Novochem Agro Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **66**
+- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **69**
 
 ## OTP Bank (1)
 
@@ -199,9 +199,9 @@ Haszno Score: **81**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **83**
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **80**
 
 ## Seiren Hungary Kft. (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **77**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85**
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **88**
 
 ## Veolia (1)
 

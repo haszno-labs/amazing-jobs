@@ -12,9 +12,9 @@ Haszno Score: **75**/100
 
 ## B Braun Avitum Hungary Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **76**
+- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
 
 ## Bhg Asz Kft. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **78**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Osztályvezető/Elhelyezési ügyintéző](https://haszno.com/hu/allasok/kulso/754799) – Szekszárd · **82**
+- [Osztályvezető/Elhelyezési ügyintéző](https://haszno.com/hu/allasok/kulso/754799) – Szekszárd · **77**
 
 ## Pepco Hungary Kft. (1)
 
@@ -72,10 +72,10 @@ Haszno Score: **75**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **83**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **83**
+- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **80**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **80**
 
 ## Samsonite Hungaria Kft. (1)
 
@@ -85,6 +85,6 @@ Haszno Score: **70**/100
 
 ## Tolna Megyei Kormányhivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **78**
+- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **80**

@@ -1,12 +1,13 @@
 # France – Franciaország
 
-749 open jobs · 85 companies · Haszno Score 75/100 · 🆕 48 new in 24 h
+749 open jobs · 85 companies · Haszno Score 75/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
+- [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – Mozilla – France · remote · **82** · 🆕
 - [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/805770) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Alternance - Chargé.e de communication &amp; évènementiel…](https://haszno.com/hu/allasok/kulso/805771) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -45,8 +46,7 @@
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X)…](https://haszno.com/hu/allasok/kulso/805893) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) –…](https://haszno.com/hu/allasok/kulso/805895) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) -…](https://haszno.com/hu/allasok/kulso/805896) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [STAGE - ASSISTANT.E STUDIO JERSEY (F/H/X) - JUILLET 2027](https://haszno.com/hu/allasok/kulso/805897) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -146,9 +146,9 @@ Haszno Score: **83**/100
 
 ## B.T.D., s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – Francúzsko · **71**
+- [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – Francúzsko · **73**
 
 ## Bain &amp; Company (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **64**/100
 
 ## Coexya (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **78**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **73**
 
 ## Comextrans, s.r.o. (1)
 
@@ -221,9 +221,9 @@ Haszno Score: **82**/100
 
 ## Dougs (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **68**
+- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **65**
 
 ## DSM (1)
 
@@ -296,20 +296,19 @@ Haszno Score: **65**/100
 
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **65**
 
-## Grafana Labs (4)
+## Grafana Labs (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **73**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
-- [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **68**
 
 ## Groupe BBL (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **63**
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **65**
 
 ## Groupe SII (1)
 
@@ -319,9 +318,9 @@ Haszno Score: **69**/100
 
 ## Harmattan AI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **71**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **68**
 
 ## Hubency (1)
 
@@ -365,9 +364,9 @@ Haszno Score: **73**/100
 
 ## Les Bijoux de Paloma (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **65**
+- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **63**
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 
@@ -651,9 +650,9 @@ Haszno Score: **66**/100
 
 ## microDON (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **63**
+- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **65**
 
 ## Mirakl (2)
 
@@ -668,10 +667,11 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (3)
+## Mozilla (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82** · 🆕
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
@@ -763,7 +763,7 @@ Haszno Score: **70**/100
 - [Stage en Gestion de Projets Innovations, Marketing Produit…](https://haszno.com/hu/allasok/kulso/652309) – Franta · **69**
 - [Stage - Chef de Projet Data IA F/H](https://haszno.com/hu/allasok/kulso/651194) – Franta · **69**
 - [Architecte cyber, IA et paiement F/H](https://haszno.com/hu/allasok/kulso/651193) – Franta · **74**
-- [Stagiaire en Test et Développement d'Orchestration de…](https://haszno.com/hu/allasok/kulso/651192) – Franta · **74**
+- [Stagiaire en Test et Développement d'Orchestration de…](https://haszno.com/hu/allasok/kulso/651192) – Franta · **69**
 - [OWF - Stage Chargé(e) de facturation client F/H](https://haszno.com/hu/allasok/kulso/651191) – Franta · **74**
 - [OWF - Stage Assistant(e) Manager de Projet Process &amp;…](https://haszno.com/hu/allasok/kulso/651190) – Franta · **74**
 - [Stage - Chargé de Mécénat Culturel F/H](https://haszno.com/hu/allasok/kulso/651189) – Franta · **69**
@@ -797,7 +797,7 @@ Haszno Score: **70**/100
 - [Stage Développeur / euse DevOps pour l'automatisation des…](https://haszno.com/hu/allasok/kulso/651065) – Franta · **74**
 - [OW - Stagiaire IA et capitalisation des connaissances F/H](https://haszno.com/hu/allasok/kulso/651064) – Franta · **74**
 - [Automatisation de tests de terminaux mobiles F/H](https://haszno.com/hu/allasok/kulso/651063) – Franta · **69**
-- [Stage Data Science - Traces de mobilité et indicateurs…](https://haszno.com/hu/allasok/kulso/651062) – Franta · **74**
+- [Stage Data Science - Traces de mobilité et indicateurs…](https://haszno.com/hu/allasok/kulso/651062) – Franta · **69**
 - [Stage de recherche — Génération et augmentation de réponses…](https://haszno.com/hu/allasok/kulso/651061) – Franta · **69**
 - [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/651060) – Franta · **74**
 - [CDI Technicien Force d'Intervention Rapide Orange - BALMA](https://haszno.com/hu/allasok/kulso/651059) – Franta · **74**

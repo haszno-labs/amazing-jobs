@@ -1,18 +1,17 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-164 open jobs · 111 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+164 open jobs · 111 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
 - [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/803277) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
-- [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – EPTA GROUP – Budapest · **82** · 🆕
+- [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – EPTA GROUP – Budapest · **80** · 🆕
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
 - [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – One Magyarország Zrt. – Hungary · **75** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/790509) – Altegio – Budapest · **75** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/790509) – Budapest · **75** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/790509) – Budapest · **75**
 
 ## Anitaliamo Kft. (1)
 
@@ -183,9 +182,9 @@ Haszno Score: **75**/100
 
 ## E Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Szenior ügyfélszolgálati szakértő](https://haszno.com/hu/allasok/kulso/324447) – Budapest · **73**
+- [Szenior ügyfélszolgálati szakértő](https://haszno.com/hu/allasok/kulso/324447) – Budapest · **70**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -207,10 +206,10 @@ Haszno Score: **72**/100
 
 ## EPTA GROUP (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – Budapest · **82** · 🆕
-- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **78**
+- [French Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/793340) – Budapest · **80** · 🆕
+- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **76**
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -264,9 +263,9 @@ Haszno Score: **78**/100
 
 ## Gepdepo Hu Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **74**
+- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **76**
 
 ## Getronics Global Service Centre Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -288,9 +287,9 @@ Haszno Score: **70**/100
 
 ## Griffsoft Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **69**
+- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **72**
 
 ## Gws Szolgáltató Iskolaszövetkezet (2)
 
@@ -369,9 +368,9 @@ Haszno Score: **79**/100
 
 ## Mao Direkt Import Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Ügyfélszolgálatos](https://haszno.com/hu/allasok/kulso/650867) – Hungary · **66**
+- [Ügyfélszolgálatos](https://haszno.com/hu/allasok/kulso/650867) – Hungary · **68**
 
 ## Marshmallow (3)
 
@@ -431,10 +430,10 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **78**
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **76**
+- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **80**
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 - [Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/371029) – Budapest 2. ker. · **87**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
@@ -463,9 +462,9 @@ Haszno Score: **80**/100
 
 ## Neu Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Energetikai tanácsadó és ügyfélkapcsolati munkatársak](https://haszno.com/hu/allasok/kulso/650873) – Hungary · **68**
+- [Energetikai tanácsadó és ügyfélkapcsolati munkatársak](https://haszno.com/hu/allasok/kulso/650873) – Hungary · **70**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -537,9 +536,9 @@ Haszno Score: **71**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **81**
+- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **78**
 
 ## Red Bull (1)
 
@@ -549,9 +548,9 @@ Haszno Score: **66**/100
 
 ## Rekord Nyilaszaro Centrum Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Százhalombatta · **73**
+- [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Százhalombatta · **71**
 
 ## Rockwool Hungary Kft. (1)
 
@@ -605,9 +604,9 @@ Haszno Score: **77**/100
 
 ## Theseus Solutions (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Budapest · **66**
+- [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Budapest · **68**
 
 ## Trans Sped Container Logistic Kft. (1)
 
@@ -626,9 +625,9 @@ Haszno Score: **76**/100
 
 ## Transcosmos Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [German-speaking Customer Service &amp; Technical Support](https://haszno.com/hu/allasok/kulso/484032) – Budapest · **78**
+- [German-speaking Customer Service &amp; Technical Support](https://haszno.com/hu/allasok/kulso/484032) – Budapest · **81**
 
 ## Trenkwalder (1)
 
@@ -674,9 +673,9 @@ Haszno Score: **75**/100
 
 ## Velux Magyarország Lkr Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **76**
+- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
 
 ## Veolia (1)
 

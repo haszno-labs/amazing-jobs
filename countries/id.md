@@ -1,13 +1,12 @@
 # Indonesia – Indonézia
 
-22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Write Edge – Indonesia · **75** · 🆕
-- [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Write Edge – Indonesia · **75** · 🆕
 
 ## AccorHotel (1)
 
@@ -105,7 +104,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Indonesia · **75** · 🆕
+- [Operations &amp; Student Experience Assistant (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/793727) – Indonesia · **75**
 - [Social Media Content Creator &amp; Video/Reel Editor (Indonesia)](https://haszno.com/hu/allasok/kulso/793712) – Indonesia · **75** · 🆕
 
 ## WRS Health (3)

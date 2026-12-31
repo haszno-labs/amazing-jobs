@@ -1,12 +1,13 @@
 # Poland – Lengyelország
 
-709 open jobs · 106 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+710 open jobs · 107 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Armatis – Poland · **70** · 🆕
+- [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Vonage – Poland · remote · **77** · 🆕
 - [HR &amp; Payroll Specialist (Polish Payroll)](https://haszno.com/hu/allasok/kulso/808189) – Strada – Poland · **80** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808213) – Mindrift – Poland · **77** · 🆕
 - [Kierownik/ Kierowniczka Sekcji Danych AML](https://haszno.com/hu/allasok/kulso/805585) – PKO Bank Polski – Polonia · **84** · 🆕
@@ -25,8 +26,6 @@
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Sweat Pants Agency – Poland · **73** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Lingaro – Poland · **77** · 🆕
 - [Lead Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/793634) – Creatio – Poland · **73** · 🆕
-- [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – IQVIA – Poland · **77** · 🆕
-- [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – U.S. Bank – Poland · **83** · 🆕
 
 ## 360dialog (3)
 
@@ -275,9 +274,9 @@ Haszno Score: **73**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **72**
+- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **70**
 
 ## Digital Forms (6)
 
@@ -320,9 +319,9 @@ Haszno Score: **65**/100
 
 ## Ehvert Engineering Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **71**
+- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **73**
 
 ## Ergomed (1)
 
@@ -414,7 +413,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – Poland · **77** · 🆕
+- [Medical Director - Oncology , Sponsor Dedicated (Home-Based)](https://haszno.com/hu/allasok/kulso/793735) – Poland · **77**
 
 ## Jamf (1)
 
@@ -1014,10 +1013,10 @@ Haszno Score: **70**/100
 
 ## RubyPlay (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – Poland · **73**
-- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **68**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **66**
 
 ## Samsara (2)
 
@@ -1228,7 +1227,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – Poland · **83** · 🆕
+- [Junior Collector Analyst](https://haszno.com/hu/allasok/kulso/793760) – Poland · **83**
 
 ## Veeam Software (1)
 
@@ -1241,6 +1240,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **65**
+
+## Vonage (1)
+
+Haszno Score: **77**/100
+
+- [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Poland · remote · **77** · 🆕
 
 ## Welo Global (2)
 

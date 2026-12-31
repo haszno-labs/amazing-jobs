@@ -114,16 +114,16 @@ Haszno Score: **83**/100
 
 ## Hungarocontrol Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **70**
+- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **72**
 
 ## ITS Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **73**
-- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **70**
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **75**
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **72**
 
 ## Langved Kft. (1)
 
@@ -151,9 +151,9 @@ Haszno Score: **80**/100
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **78**
+- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **80**
 
 ## Prohuman Zrt. (2)
 
@@ -217,6 +217,6 @@ Haszno Score: **85**/100
 
 ## Vm Car Mobility Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **71**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **73**

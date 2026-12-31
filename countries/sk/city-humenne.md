@@ -52,9 +52,9 @@ Haszno Score: **77**/100
 
 ## KOGAL STEEL s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Zámočník](https://haszno.com/hu/allasok/kulso/650954) – Humenné · **71**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/650954) – Humenné · **73**
 
 ## Lepšia Práca (1)
 

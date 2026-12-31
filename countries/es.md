@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Mindrift – Spain · **77** · 🆕
@@ -23,8 +23,6 @@
 - [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Marmon Holdings – Spain · **75** · 🆕
 - [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Welo Global – Spain · remote · **81** · 🆕
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – IRIUM – Spain · **75** · 🆕
-- [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Ecolab Inc. – Spain · **88** · 🆕
-- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Twilio – Spain · remote · **82** · 🆕
 
 ## 011h (1)
 
@@ -110,9 +108,9 @@ Haszno Score: **70**/100
 
 ## Boston Scientific (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **68**
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **70**
 
 ## Canonical (1)
 
@@ -141,9 +139,9 @@ Haszno Score: **71**/100
 
 ## COMEXI GROUP (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **62**
+- [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **64**
 
 ## Cresta (1)
 
@@ -207,15 +205,15 @@ Haszno Score: **77**/100
 
 ## Domingo Alonso Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **74**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/780582) – Las Palmas de Gran Canaria, Canary Islands, Spain · **69**
 
 ## Ecolab Inc. (1)
 
 Haszno Score: **88**/100
 
-- [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Spain · **88** · 🆕
+- [Técnico/a Electromecánico Industrial – Tratamiento de aguas](https://haszno.com/hu/allasok/kulso/793724) – Spain · **88**
 
 ## EverAI (2)
 
@@ -302,9 +300,9 @@ Haszno Score: **71**/100
 
 ## Grupo NS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **65**
+- [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **63**
 
 ## Grupo Planeta (1)
 
@@ -414,9 +412,9 @@ Haszno Score: **65**/100
 
 ## Manbau (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **63**
+- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **65**
 
 ## Marmon Holdings (1)
 
@@ -563,9 +561,9 @@ Haszno Score: **82**/100
 
 ## Rentokil Initial (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **66**
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **68**
 
 ## RIB Software (1)
 
@@ -754,7 +752,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Spain · remote · **82** · 🆕
+- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Spain · remote · **82**
 
 ## Twtspain (2)
 
@@ -789,9 +787,9 @@ Haszno Score: **68**/100
 
 ## Vitae Consultores (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **60**
+- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **62**
 
 ## Wellhub (1)
 

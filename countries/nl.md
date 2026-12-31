@@ -1,14 +1,25 @@
 # Netherlands – Hollandia
 
-177 open jobs · 71 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+184 open jobs · 71 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – PSI CRO – Netherlands · **80** · 🆕
 - [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Wellspring – Netherlands · **73** · 🆕
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Mindrift – Netherlands · **77** · 🆕
+- [Práca so skladovou elektronikou](https://haszno.com/hu/allasok/kulso/809009) – COVEBO WORK OFFICE SP. Z O.O. – Letisko Amsterdam Schiphol, Holandsko · **86** · 🆕
+- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/809008) – COVEBO WORK OFFICE SP. Z O.O. – Wijhe, Holandsko · **86** · 🆕
+- [Order picker – sklad potravinárskych výrobkov](https://haszno.com/hu/allasok/kulso/809007) – COVEBO WORK OFFICE SP. Z O.O. – Zeewolde, Nizozemsko · **86** · 🆕
+- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/809006) – Duijndam Works – Holandsko · **76** · 🆕
+- [Práca so skladovou elektronikou](https://haszno.com/hu/allasok/kulso/808983) – COVEBO WORK OFFICE SP. Z O.O. – Letisko Amsterdam Schiphol, Holandsko · **86** · 🆕
+- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/808982) – COVEBO WORK OFFICE SP. Z O.O. – Wijhe, Holandsko · **86** · 🆕
+- [Order picker – sklad potravinárskych výrobkov](https://haszno.com/hu/allasok/kulso/808981) – COVEBO WORK OFFICE SP. Z O.O. – Zeewolde, Nizozemsko · **86** · 🆕
+- [Práce v mrazírenském skladu](https://haszno.com/hu/allasok/kulso/808980) – COVEBO WORK OFFICE SP. Z O.O. – Deventer, Nizozemsko · **86** · 🆕
+- [Order picker ve skladu s oblečením](https://haszno.com/hu/allasok/kulso/808979) – COVEBO WORK OFFICE SP. Z O.O. – Nieuwveen, Nizozemsko · **86** · 🆕
+- [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/808978) – COVEBO WORK OFFICE SP. Z O.O. – Deventer, Nizozemsko · **86** · 🆕
+- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/808977) – Duijndam Works – Holandsko · **76** · 🆕
 - [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/798472) – Nerdio – Netherlands · **78** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
@@ -34,9 +45,9 @@ Haszno Score: **72**/100
 
 ## Alea (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **63**
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **65**
 
 ## Alfa1 Group (2)
 
@@ -99,21 +110,28 @@ Haszno Score: **74**/100
 
 ## commercetools (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **68**
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **65**
 
-## COVEBO WORK OFFICE SP. Z O.O. (10)
+## COVEBO WORK OFFICE SP. Z O.O. (17)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
+- [Práca so skladovou elektronikou](https://haszno.com/hu/allasok/kulso/809009) – Letisko Amsterdam Schiphol, Holandsko · **86** · 🆕
+- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/809008) – Wijhe, Holandsko · **86** · 🆕
+- [Order picker – sklad potravinárskych výrobkov](https://haszno.com/hu/allasok/kulso/809007) – Zeewolde, Nizozemsko · **86** · 🆕
+- [Práca so skladovou elektronikou](https://haszno.com/hu/allasok/kulso/808983) – Letisko Amsterdam Schiphol, Holandsko · **86** · 🆕
+- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/808982) – Wijhe, Holandsko · **86** · 🆕
+- [Order picker – sklad potravinárskych výrobkov](https://haszno.com/hu/allasok/kulso/808981) – Zeewolde, Nizozemsko · **86** · 🆕
+- [Práce v mrazírenském skladu](https://haszno.com/hu/allasok/kulso/808980) – Deventer, Nizozemsko · **86** · 🆕
+- [Order picker ve skladu s oblečením](https://haszno.com/hu/allasok/kulso/808979) – Nieuwveen, Nizozemsko · **86** · 🆕
+- [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/808978) – Deventer, Nizozemsko · **86** · 🆕
 - [Order picker - sklad automobilových súčiastok](https://haszno.com/hu/allasok/kulso/594762) – Ede, Holandsko · **72**
-- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/594583) – Wijhe, Holandsko · **72**
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/592726) – Gouda, Holandsko · **72**
 - [Order picker - sklad automobilových súčiastok](https://haszno.com/hu/allasok/kulso/549358) – Ede, Holandsko · **72**
 - [Skladový pracovník s elektronikou](https://haszno.com/hu/allasok/kulso/549357) – Schiphol, Nizozemsko · **72**
 - [Obsluha vysokozdvižného vozíku typu Reachtruck](https://haszno.com/hu/allasok/kulso/549356) – Vianen, Nizozemsko · **72**
-- [Práca vo výrobe mäsových výrobkov – 17,41 €/h](https://haszno.com/hu/allasok/kulso/549169) – Wijhe, Holandsko · **72**
 - [Práce ve výrobě a balení rýžových chlebíčků](https://haszno.com/hu/allasok/kulso/549165) – Veenendaal, Nizozemsko · **72**
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **72**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **77**
@@ -126,10 +144,10 @@ Haszno Score: **80**/100
 
 ## Duijndam Works (2)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/582404) – Holandsko · **71**
-- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/548190) – Holandsko · **71**
+- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/809006) – Holandsko · **76** · 🆕
+- [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/808977) – Holandsko · **76** · 🆕
 
 ## Eming BV (8)
 
@@ -205,16 +223,16 @@ Haszno Score: **58**/100
 
 ## Horizon3.ai (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **80**
+- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **75**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **75**
 
 ## Igepa Nederland B.V. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **62**
+- [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **64**
 
 ## IMI (1)
 
@@ -359,9 +377,9 @@ Haszno Score: **78**/100
 
 ## NewCold (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **64**
+- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **66**
 
 ## Okta (1)
 

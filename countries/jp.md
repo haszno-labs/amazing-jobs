@@ -1,11 +1,12 @@
 # Japan – Japán
 
-47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+47 open jobs · 32 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Celebal Technologies – Tokyo, Japan · **80** · 🆕
@@ -14,9 +15,9 @@
 
 ## Acquia, Inc. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **77**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **79**
 
 ## Aghanim (1)
 
@@ -102,17 +103,17 @@ Haszno Score: **82**/100
 
 - [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82**
 
+## Databricks (1)
+
+Haszno Score: **80**/100
+
+- [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Japan · remote · **80** · 🆕
+
 ## Deccan AI (1)
 
 Haszno Score: **77**/100
 
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Japan · **77** · 🆕
-
-## Filigran (1)
-
-Haszno Score: **73**/100
-
-- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **73**
 
 ## Freightos (1)
 
@@ -190,9 +191,9 @@ Haszno Score: **74**/100
 
 ## Vercel (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **71**
+- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **73**
 
 ## Welo Global (2)
 

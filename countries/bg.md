@@ -1,16 +1,15 @@
 # Bulgaria – Bulgária
 
-1,073 open jobs · 395 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
+1,073 open jobs · 395 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Водач на автобус](https://haszno.com/hu/allasok/kulso/807304) – ЛИБЪРТИ АП ООД – София · **59** · 🆕
 - [ПРОДАВАЧ - КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/807303) – СПОРАТЕКС ООД – Бургас · **49** · 🆕
 - [Готвач](https://haszno.com/hu/allasok/kulso/807302) – САКИС 78 ЕООД – София · **59** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Mindrift – Bulgaria · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -213,9 +212,9 @@ Haszno Score: **72**/100
 
 ## Hopper (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **74**
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **69**
 
 ## HUMAN POWER BG LTD (13)
 
@@ -272,7 +271,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Bulgaria · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **72**
@@ -306,12 +305,12 @@ Haszno Score: **55**/100
 
 ## Personalbüro U. Herrmann (4)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [German-Speaking Customer Support Advisor \| Telecommunications (m,f)](https://haszno.com/hu/allasok/kulso/554565) – Аязмото · **65**
-- [Customer Support Agent – Gaming Industry German](https://haszno.com/hu/allasok/kulso/546137) – Аязмото · **67**
-- [French-speaking Digital Trust &amp; Safety specialist\: welcome bonus](https://haszno.com/hu/allasok/kulso/543195) – София · **67**
-- [Arabic Digital Trust &amp; Safety specialists](https://haszno.com/hu/allasok/kulso/543194) – София · **65**
+- [German-Speaking Customer Support Advisor \| Telecommunications (m,f)](https://haszno.com/hu/allasok/kulso/554565) – Аязмото · **63**
+- [Customer Support Agent – Gaming Industry German](https://haszno.com/hu/allasok/kulso/546137) – Аязмото · **65**
+- [French-speaking Digital Trust &amp; Safety specialist\: welcome bonus](https://haszno.com/hu/allasok/kulso/543195) – София · **65**
+- [Arabic Digital Trust &amp; Safety specialists](https://haszno.com/hu/allasok/kulso/543194) – София · **63**
 
 ## Roso OG (1)
 
@@ -423,9 +422,9 @@ Haszno Score: **78**/100
 
 ## Ucha.se / Уча.се (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **74**
+- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **76**
 
 ## Welo Global (1)
 
@@ -1607,9 +1606,9 @@ Haszno Score: **36**/100
 
 ## ЗЕВСКЛАБ ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Бръснар в барбършоп Зевс Варна](https://haszno.com/hu/allasok/kulso/645369) – Варна · **57**
+- [Бръснар в барбършоп Зевс Варна](https://haszno.com/hu/allasok/kulso/645369) – Варна · **59**
 
 ## Зелени Дел Петров исие СД (2)
 
@@ -1692,9 +1691,9 @@ Haszno Score: **54**/100
 
 ## Изи Паркинг ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Охрана в платен паркинг](https://haszno.com/hu/allasok/kulso/638765) – София · **57**
+- [Охрана в платен паркинг](https://haszno.com/hu/allasok/kulso/638765) – София · **59**
 
 ## Илюжън 2026 ЕООД (1)
 
@@ -2212,9 +2211,9 @@ Haszno Score: **56**/100
 
 ## Нова 7М ЕООД (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Кредитен експерт](https://haszno.com/hu/allasok/kulso/553483) – София · **62**
+- [Кредитен експерт](https://haszno.com/hu/allasok/kulso/553483) – София · **59**
 
 ## Новатех ЕООД (1)
 
@@ -2236,9 +2235,9 @@ Haszno Score: **56**/100
 
 ## Ню Кариър ООД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **46**/100
 
-- [РАБОТНИК АВТОМИВКА И АВТОПАРК](https://haszno.com/hu/allasok/kulso/552326) – София · **49**
+- [РАБОТНИК АВТОМИВКА И АВТОПАРК](https://haszno.com/hu/allasok/kulso/552326) – София · **46**
 
 ## НЮ СТАРТ ЕЙЧ АР СЪРВИСЕС ЕООД (1)
 
@@ -2444,9 +2443,9 @@ Haszno Score: **62**/100
 
 ## Радиян 8 ООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – София · **57**
+- [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – София · **59**
 
 ## РВ МОТОРСПОРТ ООД (1)
 
@@ -2475,9 +2474,9 @@ Haszno Score: **59**/100
 
 ## Рейл Солюшънс ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Административен асистент](https://haszno.com/hu/allasok/kulso/544253) – София · **59**
+- [Административен асистент](https://haszno.com/hu/allasok/kulso/544253) – София · **56**
 
 ## РЗИ Габрово (1)
 
@@ -2493,12 +2492,12 @@ Haszno Score: **46**/100
 
 ## РизълтсСиЕкс България ЕАД (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Кол център оператор с английски език (без опит, от вкъщи)](https://haszno.com/hu/allasok/kulso/545743) – Варна · **61**
-- [Customer Service Representative with German and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541900) – Варна · **72**
-- [Customer Service Representative with Italian and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541899) – Варна · **72**
-- [Customer Service Representative with French and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541898) – Варна · **72**
+- [Кол център оператор с английски език (без опит, от вкъщи)](https://haszno.com/hu/allasok/kulso/545743) – Варна · **59**
+- [Customer Service Representative with German and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541900) – Варна · **70**
+- [Customer Service Representative with Italian and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541899) – Варна · **70**
+- [Customer Service Representative with French and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541898) – Варна · **70**
 
 ## РИЪЛНЕТ ООД (1)
 

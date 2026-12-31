@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-18 open jobs · 13 companies · Haszno Score 74/100
+18 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,6 +83,6 @@ Haszno Score: **70**/100
 
 ## YCP (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **68**
+- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **70**

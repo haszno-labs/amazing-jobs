@@ -24,9 +24,9 @@ Haszno Score: **84**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **78**
+- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **75**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **83**/100
 
 ## Nordic Systems Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/641842) – Salgótarján · **76**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/641842) – Salgótarján · **78**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **86**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Salgótarján · **78**
+- [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Salgótarján · **75**
 
 ## Tedi Arukereskedelmi Kft. (2)
 

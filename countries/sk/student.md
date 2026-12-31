@@ -1,18 +1,13 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-387 open jobs · 236 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+386 open jobs · 234 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – NAY a.s. – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 - [Brigáda pre študentov – EXIsport B. Bystrica](https://haszno.com/hu/allasok/kulso/807358) – EXIsport, s.r.o. – Banská Bystrica · **84** · 🆕
-
-## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
-
-Haszno Score: **69**/100
-
-- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **69**
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -28,9 +23,9 @@ Haszno Score: **69**/100
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **78**
+- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **80**
 
 ## Advokátska kancelária PROFICIO, s.r.o. (1)
 
@@ -287,9 +282,9 @@ Haszno Score: **68**/100
 
 ## CORIS-BRATISLAVA, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **77**
+- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **79**
 
 ## Covestro (1)
 
@@ -341,12 +336,6 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Zmenový kuchár/ hlavný kuchár/ Kuchár/ Pomocný kuchár/Brigádnik do kuchyne](https://haszno.com/hu/allasok/kulso/787261) – Námestie mieru 1, Liptovský Mikuláš · **76**
-
-## Decathlon SK s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **66**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
@@ -653,8 +642,8 @@ Haszno Score: **75**/100
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – Banská Bystrica · **80**
 - [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – Nitra · **80**
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **80**
-- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **67**
-- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
+- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **62**
+- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **65**
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **70**
 - [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **72**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **70**
@@ -970,10 +959,11 @@ Haszno Score: **71**/100
 
 - [Müller Avion Shopping park - Pracovník zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/575032) – AVION Shopping Park, Ivanská cesta, Bratislava · **71**
 
-## NAY a.s. (2)
+## NAY a.s. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 - [Brigádnik/čka na upratovanie pre NAY (Poprad, ul. Svitská cesta 2)](https://haszno.com/hu/allasok/kulso/595226) – Poprad-Veľká · **70**
 - [Brigádnik/čka na dokladanie tovaru pre NAY (Poprad, ul. Svitská 2/A)](https://haszno.com/hu/allasok/kulso/588422) – Poprad-Veľká · **75**
 
@@ -1103,9 +1093,9 @@ Haszno Score: **60**/100
 
 ## PLANEO (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **62**
+- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **57**
 
 ## Porsche Werkzeugbau s. r. o. (1)
 
@@ -1342,9 +1332,9 @@ Haszno Score: **76**/100
 
 ## Stredná odborná škola vinársko - ovocinárska (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **65**
+- [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **62**
 
 ## Stredoslovenská distribučná, a.s. (1)
 
@@ -1418,9 +1408,9 @@ Haszno Score: **68**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **74**
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
 - [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **69**
 
 ## Textile House for EURO TRADE, s.r.o. (3)

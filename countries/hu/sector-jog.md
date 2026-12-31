@@ -1,14 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-61 open jobs · 49 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+61 open jobs · 49 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Jogi szakértő](https://haszno.com/hu/allasok/kulso/803211) – Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag – Budapest · **78** · 🆕
-- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/794410) – Sci Halozat Zrt. – Budapest · **81** · 🆕
-- [Regulatory Affairs Responsible](https://haszno.com/hu/allasok/kulso/790513) – Opella – Budapest · **80** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -38,9 +36,9 @@ Haszno Score: **86**/100
 
 ## Baker Mckenzie Switzerland AG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **63**
+- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **65**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
@@ -57,9 +55,9 @@ Haszno Score: **74**/100
 
 ## BlackRock (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **71**
+- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **66**
 
 ## Borsodi Sorgyar Kft. (1)
 
@@ -107,9 +105,9 @@ Haszno Score: **82**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **78**
 
 ## GE Vernova (2)
 
@@ -144,9 +142,9 @@ Haszno Score: **81**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **67**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **73**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **67**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
@@ -206,16 +204,16 @@ Haszno Score: **79**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
-- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **78**
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **80**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 
 ## Opella (1)
 
 Haszno Score: **80**/100
 
-- [Regulatory Affairs Responsible](https://haszno.com/hu/allasok/kulso/790513) – Budapest · **80** · 🆕
+- [Regulatory Affairs Responsible](https://haszno.com/hu/allasok/kulso/790513) – Budapest · **80**
 
 ## Pannonjob Kft. (2)
 
@@ -240,7 +238,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/794410) – Budapest · **81** · 🆕
+- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/794410) – Budapest · **81**
 
 ## Semmelweis Egyetem Jogi és Igazgatasi Foigazgatosag (1)
 
@@ -269,9 +267,9 @@ Haszno Score: **78**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **71**
+- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **74**
 
 ## Veolia (1)
 
@@ -293,9 +291,9 @@ Haszno Score: **81**/100
 
 ## VOIS (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **76**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **67**
 
 ## WHC Ltd (1)

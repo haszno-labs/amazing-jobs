@@ -40,9 +40,9 @@ Haszno Score: **73**/100
 
 ## Faber Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **66**
+- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **69**
 
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -116,9 +116,9 @@ Haszno Score: **89**/100
 
 ## Staphyt Hungary Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **66**
+- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **69**
 
 ## Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **86**/100
 
 ## Top Estate Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **78**
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **80**
 
 ## Tranzit Ker Zrt. (1)
 

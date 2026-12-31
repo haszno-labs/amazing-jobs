@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-71 open jobs · 49 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+70 open jobs · 49 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,7 +18,7 @@
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/798464) – Bolder Apps – Argentina · **70** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – CookUnity – Argentina · remote · **80** · 🆕
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Zulay Kitchen – Argentina · **75** · 🆕
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **77** · 🆕
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – CommIT – Argentina · **75** · 🆕
 - [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Zulay Kitchen – Argentina · **75** · 🆕
 - [Cobrador Mora Tardía - Soluciones NPL](https://haszno.com/hu/allasok/kulso/793703) – Banco Comafi – Argentina · **70** · 🆕
 
@@ -78,9 +78,9 @@ Haszno Score: **75**/100
 
 ## CommIT (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **77** · 🆕
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **75** · 🆕
 
 ## Community Sports Partners (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **68**/100
 
 ## Enterprise Management Solutions, Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **71**
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **73**
 
 ## Grow UP HR (1)
 
@@ -193,16 +193,15 @@ Haszno Score: **65**/100
 
 ## Pomelo (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **62**
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
 
-## R/GA (2)
+## R/GA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **71**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **68**
 
 ## R/GA Careers Page (1)
 
@@ -264,11 +263,11 @@ Haszno Score: **76**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **70**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **68**
 
 ## Syneos Health India Private Limited (2)
 

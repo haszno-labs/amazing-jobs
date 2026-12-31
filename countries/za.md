@@ -1,10 +1,10 @@
 # South Africa – Dél-afrikai Köztársaság
 
-39 open jobs · 23 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – Verve – South Africa · **77** · 🆕
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – ReWorks Solutions – South Africa · **75** · 🆕
@@ -12,13 +12,12 @@
 - [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – Huzzle – South Africa · **80** · 🆕
 - [Penetration Tester - South Africa](https://haszno.com/hu/allasok/kulso/798460) – Cognisys – South Africa · **70** · 🆕
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – ReWorks Solutions – South Africa · **75** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – Mindrift – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **63**
+- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **65**
 
 ## 2U (1)
 
@@ -61,12 +60,12 @@ Haszno Score: **70**/100
 
 ## Exclusively Remote (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – South Africa · **73**
-- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73**
-- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73**
-- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **66**
+- [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – South Africa · **75**
+- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **75**
+- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **75**
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**
 
 ## Flight Centre Travel Group (1)
 
@@ -95,9 +94,9 @@ Haszno Score: **70**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **70**
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **68**
 
 ## JWC Distribution Inc. (1)
 
@@ -115,7 +114,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – South Africa · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793752) – South Africa · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **70**

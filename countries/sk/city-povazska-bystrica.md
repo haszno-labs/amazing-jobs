@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-121 open jobs · 43 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+120 open jobs · 42 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -162,12 +162,6 @@ Haszno Score: **72**/100
 
 - [Inžinier/Inžinierka údržby](https://haszno.com/hu/allasok/kulso/595348) – Považská Bystrica · **72**
 - [Špecialista/Špecialistka optimalizácie výrobných procesov](https://haszno.com/hu/allasok/kulso/594567) – Považská Bystrica · **72**
-
-## Manuvia, a. s. (1)
-
-Haszno Score: **66**/100
-
-- [Pracovník/čka výroby na vstrekolisy – stabilná práca v trojzmennom režime v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/567186) – Považská Bystrica · **66**
 
 ## Mateso s. r. o. (2)
 

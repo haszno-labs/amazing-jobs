@@ -1,11 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-58 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+59 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Építő Simon Kft. – Kecskemét · **78** · 🆕
 
 ## ABB (1)
@@ -22,10 +23,10 @@ Haszno Score: **75**/100
 
 ## Bács-Kiskun Megyei Kormányhivatal (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **88**
-- [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **88**
+- [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **86**
+- [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **86**
 
 ## Cabtec Kft. (3)
 
@@ -84,10 +85,11 @@ Haszno Score: **76**/100
 
 - [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **76**
 
-## Freudenberg Sealing Technologies Kft. (1)
+## Freudenberg Sealing Technologies Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Kecskemét · **80** · 🆕
 - [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **78**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
@@ -124,9 +126,9 @@ Haszno Score: **73**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **88**
+- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **85**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -142,11 +144,11 @@ Haszno Score: **78**/100
 
 ## Mercedes-Benz Group (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **73**
-- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
+- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **70**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 

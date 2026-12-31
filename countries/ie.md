@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-48 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+47 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,9 +11,9 @@
 
 ## 8 West Consulting (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **63**
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **65**
 
 ## Action1 (2)
 
@@ -36,9 +36,9 @@ Haszno Score: **74**/100
 
 ## Aptiv (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/683014) – Dublin 2, County Dublin, Ireland · **69**
+- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/683014) – Dublin 2, County Dublin, Ireland · **71**
 
 ## Astronomer (1)
 
@@ -69,9 +69,9 @@ Haszno Score: **75**/100
 
 ## Crowdstrike (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Sr. Automation Engineer (Remote)](https://haszno.com/hu/allasok/kulso/745502) – Greater Dublin · remote · **74**
+- [Sr. Automation Engineer (Remote)](https://haszno.com/hu/allasok/kulso/745502) – Greater Dublin · remote · **76**
 
 ## Dr.Shane Cadden (2)
 
@@ -110,12 +110,11 @@ Haszno Score: **91**/100
 
 - [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
-## Grafana Labs (2)
+## Grafana Labs (1)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
-- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **72**
 
 ## Huntress (4)
 
@@ -233,6 +232,6 @@ Haszno Score: **73**/100
 
 ## Zeelo (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **63**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **65**

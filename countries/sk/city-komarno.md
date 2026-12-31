@@ -1,8 +1,12 @@
 # Komárno · Slovakia – Szlovákia
 
-43 open jobs · 31 companies · Haszno Score 75/100
+44 open jobs · 32 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – GATE, a.s. – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -74,6 +78,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Pomocný pracovník/pomocná pracovníčka v elektrovýrobe](https://haszno.com/hu/allasok/kulso/588249) – Elektrárenská cesta 10, Komárno · **68**
+
+## GATE, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
 
 ## Herbal Life s.r.o. (1)
 

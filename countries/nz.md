@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 72/100
+20 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,15 +27,15 @@ Haszno Score: **65**/100
 
 ## Halter (8)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – New Zealand · remote · **76**
 - [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – New Zealand · remote · **76**
 - [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76**
-- [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
-- [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**
-- [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **76**
-- [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **76**
+- [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **73**
+- [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **71**
+- [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **71**
+- [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **71**
 - [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **69**
 
 ## HighlightTA (1)
@@ -64,9 +64,9 @@ Haszno Score: **65**/100
 
 ## Xe.com (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **69**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/672943) – Christchurch, Canterbury, New Zealand · **71**
 
 ## ZURU (1)
 

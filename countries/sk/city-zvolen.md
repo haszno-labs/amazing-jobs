@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-110 open jobs · 56 companies · Haszno Score 75/100
+110 open jobs · 56 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -122,11 +122,11 @@ Haszno Score: **86**/100
 
 ## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/787250) – Zvolen · **84**
 - [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **81**
-- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
+- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **65**
 - [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **74**
 
 ## INTEC PHARMA s.r.o. (1)
@@ -235,9 +235,9 @@ Haszno Score: **82**/100
 
 ## OBI Slovakia s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Predavač oddelenie Stavba - OBI Zvolen (m/ž)](https://haszno.com/hu/allasok/kulso/582565) – Zvolen · **64**
+- [Predavač oddelenie Stavba - OBI Zvolen (m/ž)](https://haszno.com/hu/allasok/kulso/582565) – Zvolen · **59**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
@@ -254,11 +254,11 @@ Haszno Score: **79**/100
 
 ## PLANEO (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609123) – Zvolen · **74**
 - [Predajca/ predajkyňa elektrospotrebičov v PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609118) – Zvolen · **74**
-- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **62**
+- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **57**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 

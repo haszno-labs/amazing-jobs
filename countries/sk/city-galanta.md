@@ -12,9 +12,9 @@ Haszno Score: **62**/100
 
 ## Autoprofit, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Servisný poradca / poradkyňa](https://haszno.com/hu/allasok/kulso/650966) – Šalská, Galanta · **77**
+- [Servisný poradca / poradkyňa](https://haszno.com/hu/allasok/kulso/650966) – Šalská, Galanta · **79**
 
 ## AVA-STAV s.r.o. (3)
 

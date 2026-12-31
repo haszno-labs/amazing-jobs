@@ -20,12 +20,12 @@ Haszno Score: **62**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **88**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
+- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
+- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **79**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **72**
 
 ## Centre technique Municipal (1)
 

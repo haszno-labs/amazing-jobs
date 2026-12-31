@@ -1,11 +1,12 @@
 # Türkiye – Törökország
 
-23 open jobs · 17 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+24 open jobs · 18 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Kurmay Yayın Grubu – Ankara, Türkiye · **69** · 🆕
 - [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – AZURREO – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Mindrift – Turkey · **77** · 🆕
 
@@ -41,9 +42,9 @@ Haszno Score: **70**/100
 
 ## DigiHyre (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73**
+- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **75**
 
 ## Docplanner (1)
 
@@ -65,9 +66,15 @@ Haszno Score: **75**/100
 
 ## Kake (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **67**
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **69**
+
+## Kurmay Yayın Grubu (1)
+
+Haszno Score: **69**/100
+
+- [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Ankara, Türkiye · **69** · 🆕
 
 ## Manay CPA Inc. (1)
 

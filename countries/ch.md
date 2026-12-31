@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
 - [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – baseVISION – Switzerland · **70** · 🆕
@@ -15,8 +15,7 @@
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Nestlé – Elvetia · **76** · 🆕
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
 - [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – SBB CFF FFS – Elvetia · **76** · 🆕
-- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **86** · 🆕
-- [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Rocken® – Olten, Solothurn, Switzerland · **74** · 🆕
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – adesso Schweiz AG – Basel, Switzerland · **82** · 🆕
 
 ## ABB (21)
 
@@ -52,11 +51,11 @@ Haszno Score: **74**/100
 
 ## adesso Schweiz AG (3)
 
-Haszno Score: **86**/100
+Haszno Score: **82**/100
 
-- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **86** · 🆕
-- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **86**
-- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **86**
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **82** · 🆕
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **82**
+- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **82**
 
 ## ANGEHEUERT (1)
 
@@ -132,15 +131,15 @@ Haszno Score: **70**/100
 
 ## H1 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **73**
+- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **71**
 
 ## Horizon3.ai (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **80**
+- [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **75**
 
 ## ifeel (1)
 
@@ -295,7 +294,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74** · 🆕
+- [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74**
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
 ## SBB CFF FFS (53)
@@ -431,9 +430,9 @@ Haszno Score: **72**/100
 
 ## Universit T (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **63**
+- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **65**
 
 ## Veeam Software (1)
 
@@ -449,9 +448,9 @@ Haszno Score: **75**/100
 
 ## Workiva (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **68**
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **70**
 
 ## yellowshark AG (2)
 

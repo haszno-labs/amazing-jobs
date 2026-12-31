@@ -1,18 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-76 open jobs · 27 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+76 open jobs · 27 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Avalon Park Kft. – Miskolc · **78** · 🆕
 
 ## Avalon Park Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Miskolc · **78** · 🆕
+- [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Miskolc · **78**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -54,7 +50,7 @@ Haszno Score: **87**/100
 - [Beszerzési Minőségbiztosítási Mérnök - autóipari terület \| Purchasing Quality Engineer - automotive area](https://haszno.com/hu/allasok/kulso/599212) – Miskolc · **88**
 - [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **88**
 - [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **88**
-- [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **92**
+- [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **88**
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
 - [Fejlesztőmérnök gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599188) – Miskolc · **90**
@@ -71,9 +67,9 @@ Haszno Score: **70**/100
 
 ## Continental Dohanyipari Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **73**
+- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **71**
 
 ## Dauch (4)
 
@@ -105,9 +101,9 @@ Haszno Score: **87**/100
 
 ## Fogarasi Ép-Gépész Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **76**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **78**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
@@ -121,9 +117,9 @@ Haszno Score: **79**/100
 
 ## Hell Energy Magyarország Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **74**
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **76**
 
 ## Humán Centrum Kft. (1)
 

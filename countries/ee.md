@@ -1,13 +1,18 @@
 # Estonia – Észtország
 
-1,060 open jobs · 350 companies · Haszno Score 58/100 · 🆕 25 new in 24 h
+1,065 open jobs · 351 companies · Haszno Score 58/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Mindrift – Estonia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
+- [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808988) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808987) – Rimi Eesti Food AS – Estonia · **74** · 🆕
+- [Õde õendusabi osakonda](https://haszno.com/hu/allasok/kulso/808986) – Narva Haigla SA\* – Narva · **74** · 🆕
+- [Kvaliteediinsener (kaamerasüsteemid)](https://haszno.com/hu/allasok/kulso/808985) – Threod Systems AS – Estonia · **66** · 🆕
+- [Sales Manager eFlow/eHub](https://haszno.com/hu/allasok/kulso/808984) – Telema AS – Estonia · **59** · 🆕
 - [Süsteemiadministraator](https://haszno.com/hu/allasok/kulso/807319) – Kaitseressursside Amet – Estonia · **58** · 🆕
 - [Tehisaru arendaja](https://haszno.com/hu/allasok/kulso/807318) – Kaitseressursside Amet – Estonia · **58** · 🆕
 - [Accountant](https://haszno.com/hu/allasok/kulso/807317) – Magnetic MRO AS – Estonia · remote · **72** · 🆕
@@ -331,9 +336,9 @@ Haszno Score: **56**/100
 
 ## Connecto (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Vanemraamatupidaja-palgaarvestaja](https://haszno.com/hu/allasok/kulso/592136) – Estonia · remote · **59**
+- [Vanemraamatupidaja-palgaarvestaja](https://haszno.com/hu/allasok/kulso/592136) – Estonia · remote · **56**
 
 ## Coop Eesti Keskühistu (15)
 
@@ -357,12 +362,12 @@ Haszno Score: **53**/100
 
 ## Coop Pank AS (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Müügispetsialist](https://haszno.com/hu/allasok/kulso/615977) – Estonia · **61**
-- [Tööandja brändingu ja sotsiaalmeedia projektijuht (vanemapuhkusel oleva töötaja asendamiseks)](https://haszno.com/hu/allasok/kulso/611029) – Estonia · **64**
-- [IT tooteanalüütik (IT tarbimisfinantseerimine, liising ja avatud pangandus)](https://haszno.com/hu/allasok/kulso/592426) – Estonia · **61**
-- [Protsessijuht (tarbimisfinantseerimise äriliin)](https://haszno.com/hu/allasok/kulso/592130) – Estonia · **61**
+- [Müügispetsialist](https://haszno.com/hu/allasok/kulso/615977) – Estonia · **59**
+- [Tööandja brändingu ja sotsiaalmeedia projektijuht (vanemapuhkusel oleva töötaja asendamiseks)](https://haszno.com/hu/allasok/kulso/611029) – Estonia · **62**
+- [IT tooteanalüütik (IT tarbimisfinantseerimine, liising ja avatud pangandus)](https://haszno.com/hu/allasok/kulso/592426) – Estonia · **59**
+- [Protsessijuht (tarbimisfinantseerimise äriliin)](https://haszno.com/hu/allasok/kulso/592130) – Estonia · **59**
 
 ## Coral Travel Estonia OÜ (1)
 
@@ -415,9 +420,9 @@ Haszno Score: **48**/100
 
 ## Datasky OÜ (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Andmeinsener](https://haszno.com/hu/allasok/kulso/634756) – Estonia · remote · **62**
+- [Andmeinsener](https://haszno.com/hu/allasok/kulso/634756) – Estonia · remote · **59**
 
 ## Decathlon Estonia (1)
 
@@ -542,9 +547,9 @@ Haszno Score: **51**/100
 
 ## Elisa Eesti AS (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Senior Technology Specialist](https://haszno.com/hu/allasok/kulso/610943) – Estonia · remote · **70**
+- [Senior Technology Specialist](https://haszno.com/hu/allasok/kulso/610943) – Estonia · remote · **67**
 
 ## Elva Vallavalitsus (1)
 
@@ -560,9 +565,9 @@ Haszno Score: **67**/100
 
 ## Ericsson Estonia AS (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/591793) – Estonia · remote · **67**
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/591793) – Estonia · remote · **64**
 
 ## ESTO AS (3)
 
@@ -589,9 +594,9 @@ Haszno Score: **61**/100
 
 ## Eventus Ehitus OÜ (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Ehitusprojektide eelarvestaja](https://haszno.com/hu/allasok/kulso/651028) – Estonia · remote · **57**
+- [Ehitusprojektide eelarvestaja](https://haszno.com/hu/allasok/kulso/651028) – Estonia · remote · **59**
 
 ## EY Estonia (6)
 
@@ -827,9 +832,9 @@ Haszno Score: **71**/100
 
 ## Inchcape Motors Estonia OÜ (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Järelteeninduse klienditoe tiimijuht (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591723) – Estonia · remote · **59**
+- [Järelteeninduse klienditoe tiimijuht (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591723) – Estonia · remote · **56**
 
 ## Industrial Systems Engineering OÜ (1)
 
@@ -857,9 +862,9 @@ Haszno Score: **64**/100
 
 ## Interim Agentuur Velström Vallner Tohver (1)
 
-Haszno Score: **51**/100
+Haszno Score: **48**/100
 
-- [AJ Tooted B2B müügiesindaja](https://haszno.com/hu/allasok/kulso/611121) – Estonia · **51**
+- [AJ Tooted B2B müügiesindaja](https://haszno.com/hu/allasok/kulso/611121) – Estonia · **48**
 
 ## International School of Estonia (3)
 
@@ -1147,9 +1152,9 @@ Haszno Score: **51**/100
 
 ## Lasteaed Naeratus (1)
 
-Haszno Score: **51**/100
+Haszno Score: **48**/100
 
-- [Lasteaed Naeratuse abiõpetaja](https://haszno.com/hu/allasok/kulso/592303) – Estonia · **51**
+- [Lasteaed Naeratuse abiõpetaja](https://haszno.com/hu/allasok/kulso/592303) – Estonia · **48**
 
 ## Lasteaed Ojake (1)
 
@@ -1233,9 +1238,9 @@ Haszno Score: **62**/100
 
 ## M-Partner (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Sindi Gümnaasiumi direktor](https://haszno.com/hu/allasok/kulso/772081) – Sindi · **64**
+- [Sindi Gümnaasiumi direktor](https://haszno.com/hu/allasok/kulso/772081) – Sindi · **59**
 
 ## M2V Rakennus OY (1)
 
@@ -1341,9 +1346,9 @@ Haszno Score: **59**/100
 
 ## Metsaserv OÜ (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Erametsaoksjoni portaali juht](https://haszno.com/hu/allasok/kulso/651027) – Estonia · remote · **57**
+- [Erametsaoksjoni portaali juht](https://haszno.com/hu/allasok/kulso/651027) – Estonia · remote · **59**
 
 ## Mimica (1)
 
@@ -1398,10 +1403,11 @@ Haszno Score: **64**/100
 
 - [Namsen Fritid](https://haszno.com/hu/allasok/kulso/590434) – Estonia · remote · **64**
 
-## Narva Haigla SA\* (8)
+## Narva Haigla SA\* (9)
 
 Haszno Score: **74**/100
 
+- [Õde õendusabi osakonda](https://haszno.com/hu/allasok/kulso/808986) – Narva · **74** · 🆕
 - [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/758108) – Narva · **74**
 - [Kardioloog](https://haszno.com/hu/allasok/kulso/758107) – Narva · **74**
 - [Sisehaiguste arst](https://haszno.com/hu/allasok/kulso/758106) – Narva · **74**
@@ -1455,9 +1461,9 @@ Haszno Score: **59**/100
 
 ## NORDIC INVESTMENT BANK (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [(Senior) Integrity Analyst](https://haszno.com/hu/allasok/kulso/651022) – Estonia · **57**
+- [(Senior) Integrity Analyst](https://haszno.com/hu/allasok/kulso/651022) – Estonia · **59**
 
 ## Nords AS (1)
 
@@ -1762,10 +1768,12 @@ Haszno Score: **59**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **59**
 
-## Rimi Eesti Food AS (62)
+## Rimi Eesti Food AS (64)
 
 Haszno Score: **71**/100
 
+- [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808988) – Estonia · **74** · 🆕
+- [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/808987) – Estonia · **74** · 🆕
 - [Kaubapaigutaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805421) – Estonia · **74** · 🆕
 - [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/805420) – Estonia · **74** · 🆕
 - [Kokk-pagar - Saue Rimi Supermarket](https://haszno.com/hu/allasok/kulso/805419) – Estonia · **74** · 🆕
@@ -2205,11 +2213,11 @@ Haszno Score: **60**/100
 
 ## Swedbank AS (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [ESG Risk Expert](https://haszno.com/hu/allasok/kulso/611938) – Estonia · remote · **69**
-- [Business Delivery Manager](https://haszno.com/hu/allasok/kulso/590476) – Estonia · remote · **67**
-- [Krediidiriski valdkonna juuniorspetsialist](https://haszno.com/hu/allasok/kulso/590340) – Estonia · remote · **72**
+- [ESG Risk Expert](https://haszno.com/hu/allasok/kulso/611938) – Estonia · remote · **67**
+- [Business Delivery Manager](https://haszno.com/hu/allasok/kulso/590476) – Estonia · remote · **65**
+- [Krediidiriski valdkonna juuniorspetsialist](https://haszno.com/hu/allasok/kulso/590340) – Estonia · remote · **70**
 
 ## SystemTest OÜ (1)
 
@@ -2271,12 +2279,12 @@ Haszno Score: **48**/100
 
 ## Tallinna Erihoolekande- ja Rehabilitatsiooniteenuste Keskus (4)
 
-Haszno Score: **55**/100
+Haszno Score: **53**/100
 
-- [Eripedagoog](https://haszno.com/hu/allasok/kulso/613372) – Estonia · **53**
-- [Muusikaterapeut (asenduskoht)](https://haszno.com/hu/allasok/kulso/613292) – Estonia · **56**
-- [Tegevusjuhendaja graafikuga](https://haszno.com/hu/allasok/kulso/610929) – Estonia · **56**
-- [Tegevusjuhendaja](https://haszno.com/hu/allasok/kulso/610927) – Estonia · **56**
+- [Eripedagoog](https://haszno.com/hu/allasok/kulso/613372) – Estonia · **51**
+- [Muusikaterapeut (asenduskoht)](https://haszno.com/hu/allasok/kulso/613292) – Estonia · **54**
+- [Tegevusjuhendaja graafikuga](https://haszno.com/hu/allasok/kulso/610929) – Estonia · **54**
+- [Tegevusjuhendaja](https://haszno.com/hu/allasok/kulso/610927) – Estonia · **54**
 
 ## Tallinna Haridusamet (2)
 
@@ -2376,9 +2384,9 @@ Haszno Score: **53**/100
 
 ## Tallinna Läänemere Gümnaasium (1)
 
-Haszno Score: **51**/100
+Haszno Score: **48**/100
 
-- [Eesti keel teise keelena õpetaja](https://haszno.com/hu/allasok/kulso/592085) – Estonia · **51**
+- [Eesti keel teise keelena õpetaja](https://haszno.com/hu/allasok/kulso/592085) – Estonia · **48**
 
 ## Tallinna Lasteaed Karikakar (1)
 
@@ -2446,10 +2454,10 @@ Haszno Score: **48**/100
 
 ## Tallinna Linnamäe Vene Lütseum (2)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Loodusõpetuse õpetaja](https://haszno.com/hu/allasok/kulso/636396) – Estonia · **56**
-- [Kunstiõpetaja](https://haszno.com/hu/allasok/kulso/636393) – Estonia · **56**
+- [Loodusõpetuse õpetaja](https://haszno.com/hu/allasok/kulso/636396) – Estonia · **54**
+- [Kunstiõpetaja](https://haszno.com/hu/allasok/kulso/636393) – Estonia · **54**
 
 ## Tallinna Linnatransport (2)
 
@@ -2472,11 +2480,11 @@ Haszno Score: **51**/100
 
 ## Tallinna Mahtra Põhikool (3)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
-- [Eesti keele õpetaja](https://haszno.com/hu/allasok/kulso/616051) – Estonia · **56**
-- [Eripedagoog](https://haszno.com/hu/allasok/kulso/611206) – Estonia · **53**
-- [Keemiaõpetaja](https://haszno.com/hu/allasok/kulso/611205) – Estonia · **53**
+- [Eesti keele õpetaja](https://haszno.com/hu/allasok/kulso/616051) – Estonia · **54**
+- [Eripedagoog](https://haszno.com/hu/allasok/kulso/611206) – Estonia · **51**
+- [Keemiaõpetaja](https://haszno.com/hu/allasok/kulso/611205) – Estonia · **51**
 
 ## Tallinna Mardi Lasteaed (1)
 
@@ -2696,20 +2704,27 @@ Haszno Score: **59**/100
 - [Müügijuht (Baltikum ja Skandinaavia)](https://haszno.com/hu/allasok/kulso/611263) – Estonia · **59**
 - [Plastipuhumisseadmete seadistaja](https://haszno.com/hu/allasok/kulso/591828) – Estonia · **59**
 
+## Telema AS (1)
+
+Haszno Score: **59**/100
+
+- [Sales Manager eFlow/eHub](https://haszno.com/hu/allasok/kulso/808984) – Estonia · **59** · 🆕
+
 ## Terviseamet (1)
 
 Haszno Score: **51**/100
 
 - [Peadirektori asetäitja rahvatervise valdkonnas](https://haszno.com/hu/allasok/kulso/610944) – Estonia · **51**
 
-## Threod Systems AS (4)
+## Threod Systems AS (5)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Mechanical Engineer (Launch Systems) / Mehaanikainsener (stardisüsteemid)](https://haszno.com/hu/allasok/kulso/778075) – Estonia · **64**
-- [Bürooassistent](https://haszno.com/hu/allasok/kulso/591843) – Estonia · **62**
-- [IT Support Manager / IT kasutajatoe juht](https://haszno.com/hu/allasok/kulso/591677) – Estonia · **59**
-- [Kvaliteedispetsialist (EOS)](https://haszno.com/hu/allasok/kulso/590324) – Estonia · **62**
+- [Kvaliteediinsener (kaamerasüsteemid)](https://haszno.com/hu/allasok/kulso/808985) – Estonia · **66** · 🆕
+- [Mechanical Engineer (Launch Systems) / Mehaanikainsener (stardisüsteemid)](https://haszno.com/hu/allasok/kulso/778075) – Estonia · **66**
+- [Bürooassistent](https://haszno.com/hu/allasok/kulso/591843) – Estonia · **64**
+- [IT Support Manager / IT kasutajatoe juht](https://haszno.com/hu/allasok/kulso/591677) – Estonia · **61**
+- [Kvaliteedispetsialist (EOS)](https://haszno.com/hu/allasok/kulso/590324) – Estonia · **64**
 
 ## Tiskre Kool (1)
 

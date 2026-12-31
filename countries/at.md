@@ -362,9 +362,9 @@ Haszno Score: **76**/100
 
 ## PKE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **62**
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **64**
 
 ## Pytloun Hotels Management s.r.o. (3)
 
@@ -603,9 +603,9 @@ Haszno Score: **83**/100
 
 ## TQG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – Austria · **73**
+- [Key Account Manager (gn) – LEH Österreich](https://haszno.com/hu/allasok/kulso/784226) – Austria · **75**
 
 ## Trummer kadrovska agencija d.o.o. (1)
 
@@ -668,6 +668,6 @@ Haszno Score: **74**/100
 
 ## Wire (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **63**
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **65**

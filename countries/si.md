@@ -1,11 +1,19 @@
 # Slovenia – Szlovénia
 
-1,062 open jobs · 141 companies · Haszno Score 62/100 · 🆕 21 new in 24 h
+1,070 open jobs · 141 companies · Haszno Score 62/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Diplomirana sestra v intenzivni terapiji I, II (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808996) – UKCLJ – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v intenzivni negi (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808995) – UKCLJ – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni terapiji I, II (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808994) – UKCLJ – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v negovalni enoti (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808993) – UKCLJ – Ljubljana · **66** · 🆕
+- [Oskrbovalka v bolnišnici (m/ž) Oskrbovalne službe, služba za spremstvo bolnikov](https://haszno.com/hu/allasok/kulso/808992) – UKCLJ – Ljubljana · **66** · 🆕
+- [Monter prezračevalnih sistemov m/ž](https://haszno.com/hu/allasok/kulso/808991) – Trummer kadrovska agencija d.o.o. – Avstrija · **66** · 🆕
+- [Delavec v proizvodnji - oddelek pakiranja m/ž](https://haszno.com/hu/allasok/kulso/808990) – Trummer kadrovska agencija d.o.o. – Avstrija, okolica Feldbacha 8330 · **66** · 🆕
+- [Mojstrica za brezhibno delovanje – vzdrževalka poslovnih prostorov (ž/m)](https://haszno.com/hu/allasok/kulso/808989) – VCAG d.o.o. – Ljubljana · **66** · 🆕
 - [CNC Strugar m/ž](https://haszno.com/hu/allasok/kulso/807353) – Trummer kadrovska agencija d.o.o. – Avstrija, Wolkersdorf 2120 · **66** · 🆕
 - [Čistilec/ka (m/ž) - Počivališče Čatež](https://haszno.com/hu/allasok/kulso/807352) – EES sistemi d.o.o. – Čatež · **66** · 🆕
 - [Posluževalec strojev - Lienz m/ž](https://haszno.com/hu/allasok/kulso/807351) – Trummer kadrovska agencija d.o.o. – Avstrija, Lienz 9900 · **66** · 🆕
@@ -37,9 +45,9 @@ Haszno Score: **59**/100
 
 ## AENA d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Hotelski receptor (m/ž)](https://haszno.com/hu/allasok/kulso/656010) – Petrovče · **57**
+- [Hotelski receptor (m/ž)](https://haszno.com/hu/allasok/kulso/656010) – Petrovče · **59**
 
 ## AGADO d.o.o. (2)
 
@@ -56,9 +64,9 @@ Haszno Score: **52**/100
 
 ## ALPINA, d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Planer proizvodnje m/ž](https://haszno.com/hu/allasok/kulso/639244) – Naša proizvodna enota na Kitajskem (Zhongshan) · **57**
+- [Planer proizvodnje m/ž](https://haszno.com/hu/allasok/kulso/639244) – Naša proizvodna enota na Kitajskem (Zhongshan) · **59**
 
 ## Alpinia d.o.o. (2)
 
@@ -95,9 +103,9 @@ Haszno Score: **62**/100
 
 ## BARTOG d.o.o. Trebnje (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/547921) – Mirna Peč · **59**
+- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/547921) – Mirna Peč · **56**
 
 ## BAUHAUS d.o.o., k.d. (2)
 
@@ -201,9 +209,9 @@ Haszno Score: **59**/100
 
 ## DRAGANOVIĆ d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Prometni administrator - organizator transporta v mednarodnem prometu (m/ž)](https://haszno.com/hu/allasok/kulso/656011) – Žalec · **57**
+- [Prometni administrator - organizator transporta v mednarodnem prometu (m/ž)](https://haszno.com/hu/allasok/kulso/656011) – Žalec · **59**
 
 ## DS SMITH SLOVENIJA d.o.o. (3)
 
@@ -490,9 +498,9 @@ Haszno Score: **60**/100
 
 ## Jelovica hiše d.o.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Vodja prodaje hiš in objektov (m/ž)](https://haszno.com/hu/allasok/kulso/578296) – Preddvor · **62**
+- [Vodja prodaje hiš in objektov (m/ž)](https://haszno.com/hu/allasok/kulso/578296) – Preddvor · **59**
 
 ## JKPS d.o.o. (5)
 
@@ -518,12 +526,12 @@ Haszno Score: **56**/100
 
 ## K-NORMA d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Skrbnik ključnih kupcev (m/ž)](https://haszno.com/hu/allasok/kulso/548352) – Ljubljana · **61**
-- [Samostojni živilski tehnolog za proizvodne procese (m/ž)](https://haszno.com/hu/allasok/kulso/544716) – Ljubljana, Šiška · **61**
-- [Kuhar/vodja priprave živil (m/ž)](https://haszno.com/hu/allasok/kulso/544714) – Ljubljana, Industrijska cona šiška · **61**
-- [Pomočnik v kuhinji (m/ž)](https://haszno.com/hu/allasok/kulso/544710) – Ljubljana, Industrijska cona Šiška · **61**
+- [Skrbnik ključnih kupcev (m/ž)](https://haszno.com/hu/allasok/kulso/548352) – Ljubljana · **59**
+- [Samostojni živilski tehnolog za proizvodne procese (m/ž)](https://haszno.com/hu/allasok/kulso/544716) – Ljubljana, Šiška · **59**
+- [Kuhar/vodja priprave živil (m/ž)](https://haszno.com/hu/allasok/kulso/544714) – Ljubljana, Industrijska cona šiška · **59**
+- [Pomočnik v kuhinji (m/ž)](https://haszno.com/hu/allasok/kulso/544710) – Ljubljana, Industrijska cona Šiška · **59**
 
 ## K-PRINT d.o.o. (1)
 
@@ -544,9 +552,9 @@ Haszno Score: **64**/100
 
 ## KARBA mge, d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **57**
+- [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **59**
 
 ## Kariera d.o.o. (91)
 
@@ -986,9 +994,9 @@ Haszno Score: **56**/100
 
 ## Renderspace d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Specialist za spletne vsebine (m/ž)](https://haszno.com/hu/allasok/kulso/653600) – Ljubljana, hibridno\: 3 dni v pisarni / po dogovoru · **57**
+- [Specialist za spletne vsebine (m/ž)](https://haszno.com/hu/allasok/kulso/653600) – Ljubljana, hibridno\: 3 dni v pisarni / po dogovoru · **59**
 
 ## RLS d.o.o. (3)
 
@@ -1093,12 +1101,12 @@ Haszno Score: **61**/100
 
 ## Semenarna Ljubljana d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/546998) – Spodnje Hoče, Ljubljanska cesta 65 · **61**
-- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/546997) – Spodnje Hoče, Ljubljanska cesta 65 · **61**
-- [Kontrolor prevzema in izdaje blaga (m/ž)](https://haszno.com/hu/allasok/kulso/546996) – Spodnje Hoče, Ljubljanska cesta 65 · **61**
-- [Voznik v notranjem prometu (m/ž)](https://haszno.com/hu/allasok/kulso/546995) – Hoče - prevzem vozila · **61**
+- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/546998) – Spodnje Hoče, Ljubljanska cesta 65 · **59**
+- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/546997) – Spodnje Hoče, Ljubljanska cesta 65 · **59**
+- [Kontrolor prevzema in izdaje blaga (m/ž)](https://haszno.com/hu/allasok/kulso/546996) – Spodnje Hoče, Ljubljanska cesta 65 · **59**
+- [Voznik v notranjem prometu (m/ž)](https://haszno.com/hu/allasok/kulso/546995) – Hoče - prevzem vozila · **59**
 
 ## Sežana Logistic d.o.o. (1)
 
@@ -1233,17 +1241,17 @@ Haszno Score: **56**/100
 
 ## TERME KRKA, d.o.o., Novo mesto (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [MEDICINSKA SESTRA / ZDRAVSTVENI TEHNIK v Šmarjeških Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/639247) – Šmarješke Toplice · **62**
+- [MEDICINSKA SESTRA / ZDRAVSTVENI TEHNIK v Šmarjeških Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/639247) – Šmarješke Toplice · **59**
 
 ## Tips d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Kontrolor kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/548784) – Krško · **61**
-- [Elektro monter strojev in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/548558) – Krško · **61**
-- [Vodja oddelka elektro konstrukcije (m/ž)](https://haszno.com/hu/allasok/kulso/545915) – Krško · **61**
+- [Kontrolor kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/548784) – Krško · **59**
+- [Elektro monter strojev in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/548558) – Krško · **59**
+- [Vodja oddelka elektro konstrukcije (m/ž)](https://haszno.com/hu/allasok/kulso/545915) – Krško · **59**
 
 ## Tosama d.o.o. (6)
 
@@ -1509,10 +1517,12 @@ Haszno Score: **62**/100
 - [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543470) – Ljubljana · **59**
 - [Voznik viličarja (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543269) – LJUBLJANA · **64**
 
-## Trummer kadrovska agencija d.o.o. (45)
+## Trummer kadrovska agencija d.o.o. (47)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Monter prezračevalnih sistemov m/ž](https://haszno.com/hu/allasok/kulso/808991) – Avstrija · **66** · 🆕
+- [Delavec v proizvodnji - oddelek pakiranja m/ž](https://haszno.com/hu/allasok/kulso/808990) – Avstrija, okolica Feldbacha 8330 · **66** · 🆕
 - [CNC Strugar m/ž](https://haszno.com/hu/allasok/kulso/807353) – Avstrija, Wolkersdorf 2120 · **66** · 🆕
 - [Posluževalec strojev - Lienz m/ž](https://haszno.com/hu/allasok/kulso/807351) – Avstrija, Lienz 9900 · **66** · 🆕
 - [Voznik tovornega vozila C kategorije m/ž](https://haszno.com/hu/allasok/kulso/807350) – Avstrija, Leibnitz z okolico, 8452 · **66** · 🆕
@@ -1567,10 +1577,15 @@ Haszno Score: **62**/100
 - [Operater mešalnika za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775653) – Komenda, Potok pri Komendi · **64**
 - [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **59**
 
-## UKCLJ (45)
+## UKCLJ (50)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
+- [Diplomirana sestra v intenzivni terapiji I, II (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808996) – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v intenzivni negi (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808995) – Ljubljana · **66** · 🆕
+- [Srednja medicinska sestra v intenzivni terapiji I, II (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808994) – Ljubljana · **66** · 🆕
+- [Diplomirana medicinska sestra v negovalni enoti (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/808993) – Ljubljana · **66** · 🆕
+- [Oskrbovalka v bolnišnici (m/ž) Oskrbovalne službe, služba za spremstvo bolnikov](https://haszno.com/hu/allasok/kulso/808992) – Ljubljana · **66** · 🆕
 - [Dipl. medicinska sestra v urgentni dejavnosti (UC) (m/ž) Interna klinika, Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/791180) – Ljubljana · **66**
 - [Dipl. medicinska sestra-dispečer v reševalni postaji (m/ž) Dispečerski center zdravstva Ljubljana](https://haszno.com/hu/allasok/kulso/786502) – Ljubljana · **66**
 - [Srednja medicinska sestra-zdravstveni dispečer v dispečerskem centru (m/ž) Dispečerske službe zdravstva, Dispečerski center zdravstva Ljubljana](https://haszno.com/hu/allasok/kulso/786501) – Ljubljana · **66**
@@ -1640,10 +1655,11 @@ Haszno Score: **62**/100
 - [Kadrovski referent (m/ž)](https://haszno.com/hu/allasok/kulso/584375) – Ljubljana · **62**
 - [Vodja banketov (m/ž)](https://haszno.com/hu/allasok/kulso/575455) – Ljubljana · **62**
 
-## VCAG d.o.o. (5)
+## VCAG d.o.o. (6)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Mojstrica za brezhibno delovanje – vzdrževalka poslovnih prostorov (ž/m)](https://haszno.com/hu/allasok/kulso/808989) – Ljubljana · **66** · 🆕
 - [Direktor servisne mreže GEELY v poprodaji (m/ž)](https://haszno.com/hu/allasok/kulso/752461) – Ljubljana · **66**
 - [Koordinator v kleparsko-ličarski delavnici Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548986) – Ljubljana · **61**
 - [Servisni svetovalec – sprejemnik vozil Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548985) – Ljubljana · **61**
@@ -1785,9 +1801,9 @@ Haszno Score: **61**/100
 
 ## Želva d.o.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Varuh v Varstveno delovnem centru (m/ž)](https://haszno.com/hu/allasok/kulso/610843) – Preserje - Braslovče · **62**
+- [Varuh v Varstveno delovnem centru (m/ž)](https://haszno.com/hu/allasok/kulso/610843) – Preserje - Braslovče · **59**
 
 ## ZPIZ (1)
 

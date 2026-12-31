@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Auchan Retail Magyarország (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **72**
+- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **67**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
@@ -93,9 +93,9 @@ Haszno Score: **72**/100
 
 ## Kontron Hungary (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **70**
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **72**
 
 ## Lagermax Autotranszport Kft. (1)
 
@@ -123,11 +123,11 @@ Haszno Score: **78**/100
 
 ## Melon Hr Technology Kft. (3)
 
-Haszno Score: **86**/100
+Haszno Score: **82**/100
 
-- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **83**
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **86**
+- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **80**
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **83**
+- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **83**
 
 ## Mercarius Kft. (2)
 
@@ -158,9 +158,9 @@ Haszno Score: **81**/100
 
 ## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **76**
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -192,10 +192,10 @@ Haszno Score: **83**/100
 
 ## Tesco Magyarország (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **73**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **73**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **68**
 
 ## TotalEnergies (1)
 

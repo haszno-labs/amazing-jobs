@@ -1,8 +1,12 @@
 # Rimavská Sobota · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 72/100
+35 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – NAY a.s. – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 
 ## ALS SK, s. r. o. (1)
 
@@ -72,6 +76,12 @@ Haszno Score: **69**/100
 
 - [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **68**
 - [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **69**
+
+## NAY a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Brigádnik/čka na dokladanie tovaru pre NAY (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/809004) – Rimavská Sobota, Rimavská Sobota · **84** · 🆕
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 

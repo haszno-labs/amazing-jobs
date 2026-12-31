@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **66**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **69**
 
 ## Bardi Auto (2)
 
@@ -158,11 +158,11 @@ Haszno Score: **75**/100
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **74**
-- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **74**
-- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **74**
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **76**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **76**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **76**
 
 ## Intersnack Magyarország Kft. (1)
 
@@ -196,9 +196,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **78**
+- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **75**
 
 ## Mateco-Hungary Kft. (1)
 
@@ -208,10 +208,10 @@ Haszno Score: **81**/100
 
 ## Matusz Vad Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **83**
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **86**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **80**
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **84**
 
 ## Medicare Zrt. (1)
 
@@ -228,9 +228,9 @@ Haszno Score: **81**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **83**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **80**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -240,15 +240,15 @@ Haszno Score: **88**/100
 
 ## Off Highway Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **76**
+- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **73**
 
 ## Otp Ingatlanpont Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **74**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **76**
 
 ## Pannon Viz Zrt. (2)
 

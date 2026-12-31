@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-91 open jobs · 63 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+90 open jobs · 62 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,6 @@
 - [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807356) – NAY a.s. – Senec · **86** · 🆕
 - [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807354) – NAY a.s. – Senec · **86** · 🆕
 - [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
-
-## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
-
-Haszno Score: **69**/100
-
-- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **69**
 
 ## ADHEX TECHNOLOGIES SLOVAKIA s. r. o. (1)
 
@@ -186,9 +180,9 @@ Haszno Score: **73**/100
 
 ## KUEHNE + NAGEL, s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Skladový Manipulant/Skladová Manipulantka - práca v Senci](https://haszno.com/hu/allasok/kulso/582567) – Diaľničná cesta 24, Senec · **66**
+- [Skladový Manipulant/Skladová Manipulantka - práca v Senci](https://haszno.com/hu/allasok/kulso/582567) – Diaľničná cesta 24, Senec · **61**
 - [Skladník/Skladníčka VZV (2 zmenná prevádzka) - príspevok na dopravu do zamestnania 87,50 - 122,50 €](https://haszno.com/hu/allasok/kulso/579075) – Diaľničná cesta 10C, Senec · **66**
 
 ## LAMA SK a. s. (2)

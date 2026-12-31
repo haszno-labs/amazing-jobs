@@ -98,11 +98,11 @@ Haszno Score: **77**/100
 
 ## Netcompany (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **76**
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **69**
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **69**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **78**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 
 ## PSI CRO (1)
 
@@ -118,6 +118,6 @@ Haszno Score: **72**/100
 
 ## Μητροπολιτικό Κολλέγιο (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **63**
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **65**

@@ -17,9 +17,9 @@
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **83**
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **81**
 
 ## Abbott (2)
 
@@ -37,9 +37,9 @@ Haszno Score: **74**/100
 
 ## Auxis (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/653393) – Bogotá, Capital District, Colombia · **64**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/653393) – Bogotá, Capital District, Colombia · **66**
 
 ## Beneficiar Entidad Cooperativa (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **68**
 
 ## Codekeeper (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **68**/100
 
 ## Mercado Libre (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **62**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **64**
 
 ## Mercy Corps (1)
 
@@ -377,22 +377,22 @@ Haszno Score: **70**/100
 
 ## The Auctus Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **63**
+- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **65**
 
 ## The Intern Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **65**
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **63**
 
 ## The Ward Law Group (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **70**
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **70**
+- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **68**
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **68**
 
 ## TripleTen (1)
 
@@ -414,6 +414,6 @@ Haszno Score: **65**/100
 
 ## Vozy (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **63**
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **65**

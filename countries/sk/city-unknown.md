@@ -202,13 +202,12 @@ Haszno Score: **76**/100
 - [SAP FiCo Consultant](https://haszno.com/hu/allasok/kulso/579031) – Remote work · **77**
 - [AI &amp; Big Data Engineer](https://haszno.com/hu/allasok/kulso/555716) – Slovakia · remote · **75**
 
-## Bloomreach (3)
+## Bloomreach (2)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **60**
 
 ## BONISPOL, s.r.o. (1)
 
@@ -656,9 +655,9 @@ Haszno Score: **57**/100
 
 ## INSTALMONT SK, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Koordinátor (dispečer) havarijných výjazdov](https://haszno.com/hu/allasok/kulso/651050) – Slovakia · remote · **67**
+- [Koordinátor (dispečer) havarijných výjazdov](https://haszno.com/hu/allasok/kulso/651050) – Slovakia · remote · **69**
 
 ## IVAR SK, spol. s r.o. (1)
 
@@ -1358,9 +1357,9 @@ Haszno Score: **73**/100
 
 ## TELUS Digital (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/609147) – Remote work · **81**
+- [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/609147) – Remote work · **78**
 
 ## Tessero Czech Republic s.r.o. (1)
 
@@ -1476,9 +1475,9 @@ Haszno Score: **79**/100
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/555478) – Slovakia · remote · **75**
+- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – Slovakia · remote · **84** · 🆕
 - [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **81**
 - [Microsoft 365 Administrátor/Administrátorka Medior](https://haszno.com/hu/allasok/kulso/555072) – Slovakia · remote · **79**
 - [Cloud Monitoring DevOps - m/ž](https://haszno.com/hu/allasok/kulso/553562) – Slovakia · remote · **79**

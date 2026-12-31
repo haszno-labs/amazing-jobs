@@ -206,9 +206,9 @@ Haszno Score: **80**/100
 
 ## RSBA, s.r.o (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Supervízor / Supervízorka upratovacích služieb – Zvolen](https://haszno.com/hu/allasok/kulso/651143) – Banskobystrický kraj · **75**
+- [Supervízor / Supervízorka upratovacích služieb – Zvolen](https://haszno.com/hu/allasok/kulso/651143) – Banskobystrický kraj · **77**
 
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 

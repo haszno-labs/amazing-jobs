@@ -1,8 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-479 open jobs · 279 companies · Haszno Score 73/100
+480 open jobs · 280 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – KOPPERT, s.r.o. – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -364,9 +368,9 @@ Haszno Score: **63**/100
 
 ## Essity (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **67**
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **69**
 
 ## Essity Slovakia, s.r.o. (1)
 
@@ -780,9 +784,9 @@ Haszno Score: **62**/100
 
 ## KOLIBA Trade, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Operátor / operátorka výroby](https://haszno.com/hu/allasok/kulso/650957) – Hriňová · **75**
+- [Operátor / operátorka výroby](https://haszno.com/hu/allasok/kulso/650957) – Hriňová · **77**
 
 ## KOMPOZITUM s.r.o. (2)
 
@@ -790,6 +794,12 @@ Haszno Score: **73**/100
 
 - [Operátor/ka výroby - Rezač - ranná zmena](https://haszno.com/hu/allasok/kulso/590407) – Dopravná 3A, Topoľčany · **73**
 - [Operátor/ka výroby - Brúsič - ranná zmena](https://haszno.com/hu/allasok/kulso/590405) – Topoľčany · **73**
+
+## KOPPERT, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## KOVAL SYSTEMS, a. s. (1)
 
@@ -1583,9 +1593,9 @@ Haszno Score: **76**/100
 
 ## Stranger Soccer (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **71**
+- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **69**
 
 ## Stredoslovenská distribučná, a.s. (1)
 
@@ -1656,9 +1666,9 @@ Haszno Score: **75**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **74**
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **69**
 
 ## TESEC, s.r.o. (1)

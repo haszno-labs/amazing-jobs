@@ -60,9 +60,9 @@ Haszno Score: **85**/100
 
 ## BMW Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **78**
+- [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **80**
 
 ## CATL Debrecen (3)
 
@@ -74,17 +74,17 @@ Haszno Score: **73**/100
 
 ## CEE Chamber (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **69**
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **69**
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **71**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **71**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **74**
-- [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **74**
+- [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **76**
+- [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **76**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (5)
 
@@ -173,9 +173,9 @@ Haszno Score: **83**/100
 
 ## Ecofamily (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **66**
+- [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **68**
 
 ## Ecopro Bm Hungary Zrt. (3)
 
@@ -314,15 +314,15 @@ Haszno Score: **83**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **85**
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **83**
+- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **80**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -333,11 +333,11 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
-- [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **78**
-- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **78**
-- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **78**
+- [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **80**
+- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **80**
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **80**
 - [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 
@@ -349,9 +349,9 @@ Haszno Score: **80**/100
 
 ## Noritta Trade Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **71**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **73**
 
 ## Opus Titasz Zrt. (1)
 
@@ -379,10 +379,10 @@ Haszno Score: **75**/100
 
 ## Postaflotta Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **69**
-- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **69**
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **72**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **72**
 
 ## Raiffeisen Bank Polska S.A. (1)
 
@@ -480,6 +480,6 @@ Haszno Score: **75**/100
 
 ## Zf Chassis Modules Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **78**
+- [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **75**

@@ -1,6 +1,6 @@
 # Iceland – Izland
 
-2 open jobs · 2 companies · Haszno Score 70/100
+2 open jobs · 2 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,6 @@ Haszno Score: **73**/100
 
 ## LXT (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Icelandic Speakers Needed for a Remote AI Project](https://haszno.com/hu/allasok/kulso/647966) – Iceland · **66**
+- [Icelandic Speakers Needed for a Remote AI Project](https://haszno.com/hu/allasok/kulso/647966) – Iceland · **68**

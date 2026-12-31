@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-51 open jobs · 34 companies · Haszno Score 77/100
+52 open jobs · 34 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,9 @@ Haszno Score: **83**/100
 
 ## Cheppers Szolgáltató Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **74**
+- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **76**
 
 ## DATAPAO (1)
 
@@ -170,10 +170,11 @@ Haszno Score: **66**/100
 
 - [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **66**
 
-## SAP (8)
+## SAP (9)
 
 Haszno Score: **73**/100
 
+- [Development Architect – LLM Proxy &amp; Agent Asset Registry](https://haszno.com/hu/allasok/kulso/810162) – Budapest · **76**
 - [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
 - [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **71**
@@ -215,12 +216,12 @@ Haszno Score: **78**/100
 
 ## WorldQuant (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **75**
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **78**
 
 ## x1F (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **71**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **69**

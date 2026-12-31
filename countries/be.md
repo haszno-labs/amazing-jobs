@@ -156,9 +156,9 @@ Haszno Score: **75**/100
 
 ## EMW, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **73**
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **71**
 
 ## Esko (1)
 

@@ -1,59 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,758 open jobs · 1,096 companies · Haszno Score 77/100 · 🆕 110 new in 24 h
+4,746 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## RC Fornax PLC (1)
-
-Haszno Score: **78**/100
-
-- [Mechanical Engineer (Land)](https://haszno.com/hu/allasok/kulso/757659) – United Kingdom · **78**
-
-## Reach plc (1)
-
-Haszno Score: **73**/100
-
-- [Senior AWS Platform Engineer](https://haszno.com/hu/allasok/kulso/670993) – United Kingdom · **73**
-
-## React Recruitment Limited (1)
-
-Haszno Score: **81**/100
-
-- [Depot Manager](https://haszno.com/hu/allasok/kulso/613501) – Reading · **81**
-
-## Reactive Permanent Recruitment (1)
-
-Haszno Score: **70**/100
-
-- [Car Sales Executive](https://haszno.com/hu/allasok/kulso/555844) – Bristol · **70**
-
-## Reading Buses (1)
-
-Haszno Score: **71**/100
-
-- [Trainee Bus Drivers](https://haszno.com/hu/allasok/kulso/612884) – Reading · **71**
-
-## REAP RECRUITMENT LTD (1)
-
-Haszno Score: **79**/100
-
-- [Commercial Property Management Surveyor](https://haszno.com/hu/allasok/kulso/543644) – London · **79**
-
-## Recruit UK (1)
-
-Haszno Score: **75**/100
-
-- [Junior Paraplanner / Paraplanner](https://haszno.com/hu/allasok/kulso/613080) – Cardiff · **75**
-
-## Recruit4Talent (2)
-
-Haszno Score: **75**/100
-
-- [HSE Coordinator](https://haszno.com/hu/allasok/kulso/614249) – Runcorn · **74**
-- [Quality Controller](https://haszno.com/hu/allasok/kulso/555991) – Bilston · **75**
 
 ## Recruitee (1)
 
@@ -96,9 +47,9 @@ Haszno Score: **73**/100
 
 ## RecruitMyMom (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **63**
+- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**
 
 ## Red 5 People Ltd (11)
 
@@ -834,9 +785,9 @@ Haszno Score: **73**/100
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **72**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **72**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **72**
-- [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **72**
-- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **72**
-- [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **72**
+- [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **70**
+- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **70**
+- [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **70**
 - [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **73**
 - [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **71**
 - [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **71**
@@ -1074,9 +1025,9 @@ Haszno Score: **74**/100
 
 ## Smartkarma (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **63**
+- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **65**
 
 ## Smartsearch Recruitment (1)
 
@@ -1380,7 +1331,7 @@ Haszno Score: **70**/100
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **70**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
-- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **70**
+- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **68**
 
 ## Swoogo (2)
 
@@ -1528,14 +1479,11 @@ Haszno Score: **78**/100
 - [Project Controller](https://haszno.com/hu/allasok/kulso/545821) – Luton · **80**
 - [Principal Network Engineer](https://haszno.com/hu/allasok/kulso/545820) – London · **76**
 
-## Temporal Technologies (4)
+## Temporal Technologies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Senior Platform Architect, EMEA](https://haszno.com/hu/allasok/kulso/524900) – United Kingdom · remote · **73**
-- [Sales Director, Commercial](https://haszno.com/hu/allasok/kulso/484778) – United Kingdom · remote · **68**
-- [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **70**
-- [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **70**
 
 ## Tenth Revolution Group (4)
 
@@ -1560,22 +1508,22 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **84**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **86**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **83**
 
 ## Thames Water Utilities Limited (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Instrumentation, Control &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/549506) – Oxford · **82**
+- [Instrumentation, Control &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/549506) – Oxford · **77**
 
 ## The Ardonagh Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **70**
+- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **68**
 - [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **68**
 
 ## The Automobile Association (3)
@@ -1870,10 +1818,10 @@ Haszno Score: **68**/100
 
 ## Titan Wealth Holdings Limited (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **80**
-- [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **80**
+- [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **82**
+- [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **82**
 
 ## TJX (4)
 
@@ -2030,12 +1978,12 @@ Haszno Score: **81**/100
 
 ## Travelodge (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Housekeeping Team Member](https://haszno.com/hu/allasok/kulso/550058) – Maldon · **74**
-- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548625) – Hitchin · **76**
-- [Housekeeping Team Member - Part time](https://haszno.com/hu/allasok/kulso/548622) – Preston · **74**
-- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548619) – Romford · **76**
+- [Housekeeping Team Member](https://haszno.com/hu/allasok/kulso/550058) – Maldon · **72**
+- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548625) – Hitchin · **74**
+- [Housekeeping Team Member - Part time](https://haszno.com/hu/allasok/kulso/548622) – Preston · **72**
+- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548619) – Romford · **74**
 
 ## Trescal Limited (2)
 
@@ -2167,11 +2115,11 @@ Haszno Score: **73**/100
 
 ## University of Oxford (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Programme Manager](https://haszno.com/hu/allasok/kulso/549504) – Oxford · **74**
-- [Research Assistant in determining cell cycle control mechanisms of centromere assembly](https://haszno.com/hu/allasok/kulso/549503) – Oxford · **78**
-- [Postdoctoral Research Associate in Cell Biology](https://haszno.com/hu/allasok/kulso/544914) – Oxford · **78**
+- [Programme Manager](https://haszno.com/hu/allasok/kulso/549504) – Oxford · **72**
+- [Research Assistant in determining cell cycle control mechanisms of centromere assembly](https://haszno.com/hu/allasok/kulso/549503) – Oxford · **76**
+- [Postdoctoral Research Associate in Cell Biology](https://haszno.com/hu/allasok/kulso/544914) – Oxford · **76**
 
 ## University Of Southampton Students Union (1)
 
@@ -2209,9 +2157,9 @@ Haszno Score: **71**/100
 
 ## Vanden Recycling (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **63**
+- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **65**
 
 ## Vantage Point Global (1)
 
@@ -2632,9 +2580,9 @@ Haszno Score: **68**/100
 
 ## Workiva (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **75**
+- [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **77**
 
 ## Workstreet (1)
 
@@ -2704,9 +2652,9 @@ Haszno Score: **62**/100
 
 ## Xe.com (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/660438) – London, England, UK · **71**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/660438) – London, England, UK · **73**
 
 ## Xpansiv (1)
 

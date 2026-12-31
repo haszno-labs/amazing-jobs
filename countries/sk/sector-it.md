@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+544 open jobs · 252 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – VOLKSWAGEN GROUP SERVICES, s.r.o. – Slovakia · remote · **84** · 🆕
 - [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – ESET, spol. s r.o. – Bratislava · **66** · 🆕
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 
@@ -236,13 +237,6 @@ Haszno Score: **76**/100
 - [Senior Software Engineer - Digital Workplace](https://haszno.com/hu/allasok/kulso/680682) – Bratislava · **76**
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/680681) – Bratislava · remote · **74**
 
-## capco (2)
-
-Haszno Score: **67**/100
-
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **68**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **66**
-
 ## Caterpillar Slovakia, s. r. o. (6)
 
 Haszno Score: **71**/100
@@ -279,12 +273,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/782648) – Bratislava · remote · **75**
-
-## Cisco (1)
-
-Haszno Score: **68**/100
-
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **68**
 
 ## Clarios (3)
 
@@ -490,11 +478,10 @@ Haszno Score: **68**/100
 
 - [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **68**
 
-## Energotel,a.s. (3)
+## Energotel,a.s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **71**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **77**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **81**
 
@@ -540,7 +527,7 @@ Haszno Score: **61**/100
 
 - [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – Bratislava · **66** · 🆕
 - [Senior Platform Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/785053) – Bratislava · **66**
-- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78**
+- [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **76**
 - [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594755) – Košice · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594744) – Bratislava · **57**
@@ -641,9 +628,9 @@ Haszno Score: **67**/100
 
 ## Frequentis (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **78**
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **73**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (4)
 
@@ -701,9 +688,9 @@ Haszno Score: **83**/100
 
 ## GOPAS SR, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – Dr. Vladimíra Clementisa, Bratislava · **77**
+- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – Dr. Vladimíra Clementisa, Bratislava · **79**
 
 ## Grafton Slovakia s.r.o. (5)
 
@@ -845,9 +832,9 @@ Haszno Score: **77**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **73**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (4)
 
@@ -898,9 +885,9 @@ Haszno Score: **82**/100
 
 ## Lear Corporation (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **66**
+- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **61**
 - [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Plavecký Štvrtok · **71**
 
 ## LEKOS - Internet a televízia (1)
@@ -1140,9 +1127,9 @@ Haszno Score: **75**/100
 
 ## Nexi Central Europe, a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Graduate Program 2027 \| Operations, IT, Risk Governance &amp; Compliance](https://haszno.com/hu/allasok/kulso/651049) – Bratislava · **81**
+- [Graduate Program 2027 \| Operations, IT, Risk Governance &amp; Compliance](https://haszno.com/hu/allasok/kulso/651049) – Bratislava · **83**
 
 ## Nokia Slovakia, a.s. (1)
 
@@ -1743,9 +1730,9 @@ Haszno Score: **75**/100
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/555478) – Slovakia · remote · **75**
+- [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – Slovakia · remote · **84** · 🆕
 - [Cloud Monitoring DevOps - m/ž](https://haszno.com/hu/allasok/kulso/553562) – Slovakia · remote · **79**
 - [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **81**
 - [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **81**

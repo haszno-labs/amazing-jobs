@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,15 +18,9 @@ Haszno Score: **65**/100
 
 ## Belkins (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **75**
-
-## Binance (1)
-
-Haszno Score: **74**/100
-
-- [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **74**
+- [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **70**
 
 ## Boosta (1)
 
@@ -67,9 +61,9 @@ Haszno Score: **71**/100
 
 ## GT (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **74**
+- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **69**
 
 ## Kyivstar (1)
 
@@ -99,9 +93,9 @@ Haszno Score: **83**/100
 
 ## OSW Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **68**
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **65**
 
 ## Playson (1)
 

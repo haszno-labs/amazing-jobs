@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-291 open jobs · 158 companies · Haszno Score 74/100
+289 open jobs · 157 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -230,13 +230,6 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [Kuriér DPD](https://haszno.com/hu/allasok/kulso/565018) – Pobočka DPD, Strojárenská, Trnava · **66**
-
-## Decathlon SK s. r. o. (2)
-
-Haszno Score: **66**/100
-
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Plný úväzok](https://haszno.com/hu/allasok/kulso/567010) – Trnava · **66**
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **66**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -953,10 +946,10 @@ Haszno Score: **57**/100
 
 ## Trnavský samosprávny kraj (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Odborný/á referent/tka odbor financií](https://haszno.com/hu/allasok/kulso/787258) – Starohájska, Trnava · **76**
-- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **66**
+- [Odborný/á referent/ka - odbor sociálnych vecí](https://haszno.com/hu/allasok/kulso/582209) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **61**
 - [Odborný/á referent/ka - Oddelenie verejného obstarávania](https://haszno.com/hu/allasok/kulso/555611) – Úrad Trnavského samosprávneho kraja, Starohájska, Trnava · **69**
 
 ## TTDENT s.r.o. (1)

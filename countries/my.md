@@ -1,13 +1,12 @@
 # Malaysia – Malajzia
 
-24 open jobs · 22 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Write Edge – Malaysia · **75** · 🆕
-- [Intake Associate - Malaysia](https://haszno.com/hu/allasok/kulso/795540) – Lyra Health – Malaysia · remote · **82** · 🆕
+- [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Welo Global – Malaysia · remote · **63** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -42,9 +41,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **61**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **56**
 
 ## Dr. Paws (1)
 
@@ -74,7 +73,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Intake Associate - Malaysia](https://haszno.com/hu/allasok/kulso/795540) – Malaysia · remote · **82** · 🆕
+- [Intake Associate - Malaysia](https://haszno.com/hu/allasok/kulso/795540) – Malaysia · remote · **82**
 
 ## Neat (1)
 
@@ -114,22 +113,22 @@ Haszno Score: **70**/100
 
 ## SEAhub Asia (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **66**
-- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **66**
+- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **68**
+- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **68**
 
 ## Streamline Studios (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **63**
+- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **65**
 
 ## TP-Link USA Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **68**
+- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **65**
 
 ## U Mobile (1)
 
@@ -137,8 +136,14 @@ Haszno Score: **68**/100
 
 - [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **68**
 
+## Welo Global (1)
+
+Haszno Score: **63**/100
+
+- [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Malaysia · remote · **63** · 🆕
+
 ## Write Edge (1)
 
 Haszno Score: **75**/100
 
-- [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Malaysia · **75** · 🆕
+- [Finance Executive (KL / Full Time / Remote)](https://haszno.com/hu/allasok/kulso/793738) – Malaysia · **75**

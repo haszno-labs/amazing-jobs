@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T11:11:51.624Z</updated>
+  <updated>2026-12-31T13:11:31.301Z</updated>
   <entry>
     <title>Agency Partner Manager - Manchester, Remote – Okendo</title>
     <id>https://haszno.com/hu/allasok/kulso/808159</id>
@@ -45,6 +45,30 @@
     <published>2026-12-31T07:25:59.000Z</published>
     <updated>2026-12-31T07:25:59.000Z</updated>
     <summary>United Kingdom · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Business Development Manager - Residential Fire – Ajax Systems</title>
+    <id>https://haszno.com/hu/allasok/kulso/809735</id>
+    <link href="https://haszno.com/hu/allasok/kulso/809735"/>
+    <published>2026-12-31T06:51:08.000Z</published>
+    <updated>2026-12-31T06:51:08.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Credit Model Validation Manager (Machine Learning &amp; NPV Models) – Monzo</title>
+    <id>https://haszno.com/hu/allasok/kulso/809739</id>
+    <link href="https://haszno.com/hu/allasok/kulso/809739"/>
+    <published>2026-12-31T04:56:29.000Z</published>
+    <updated>2026-12-31T04:56:29.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Staff Design Engineer - UK – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/809741</id>
+    <link href="https://haszno.com/hu/allasok/kulso/809741"/>
+    <published>2026-12-31T04:51:32.000Z</published>
+    <updated>2026-12-31T04:51:32.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>AI Technical Transformation Lead – ICS.AI</title>
@@ -381,29 +405,5 @@
     <published>2026-12-30T15:38:05.357Z</published>
     <updated>2026-12-30T15:38:05.357Z</updated>
     <summary>Belfast · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Pharmacy Assistant - MPharm Student – Well Pharmacy</title>
-    <id>https://haszno.com/hu/allasok/kulso/805467</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805467"/>
-    <published>2026-12-30T15:38:04.917Z</published>
-    <updated>2026-12-30T15:38:04.917Z</updated>
-    <summary>Gateshead · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Painter and Decorator (Temp) – OCS</title>
-    <id>https://haszno.com/hu/allasok/kulso/805468</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805468"/>
-    <published>2026-12-30T15:38:04.217Z</published>
-    <updated>2026-12-30T15:38:04.217Z</updated>
-    <summary>Chessington · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Casual Security Officer – OCS</title>
-    <id>https://haszno.com/hu/allasok/kulso/805637</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805637"/>
-    <published>2026-12-30T15:37:59.687Z</published>
-    <updated>2026-12-30T15:37:59.687Z</updated>
-    <summary>Milton Keynes · Haszno Score 78/100</summary>
   </entry>
 </feed>

@@ -23,9 +23,9 @@ Haszno Score: **81**/100
 
 ## Daniella Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **81**
+- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **78**
 
 ## Fressnapf Hungaria Kft. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **78**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **81**
+- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **78**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **80**/100
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **66**
+- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **69**
 
 ## Magyar Vagon Vasuti Kft. (4)
 

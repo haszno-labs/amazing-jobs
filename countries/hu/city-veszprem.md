@@ -41,9 +41,9 @@ Haszno Score: **83**/100
 
 ## Commit Smart Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **71**
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **73**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **82**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **74**
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **76**
 
 ## Kfc (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **72**/100
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **71**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
 
 ## Lidl (1)
 
@@ -108,9 +108,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **81**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **78**
 
 ## Magnum Icc Hungary Supply Kft. (2)
 
@@ -127,9 +127,9 @@ Haszno Score: **86**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **88**
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **85**
 
 ## OPSWAT (3)
 
@@ -165,9 +165,9 @@ Haszno Score: **60**/100
 
 ## Trafimax Bt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **74**
+- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **76**
 
 ## Valeo (6)
 

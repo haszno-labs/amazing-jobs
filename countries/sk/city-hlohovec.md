@@ -1,11 +1,12 @@
 # Hlohovec · Slovakia – Szlovákia
 
-44 open jobs · 24 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+45 open jobs · 25 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Lidl Slovenská republika, s.r.o. – Hlohovec · **74** · 🆕
 - [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Manuvia, a. s. – Hlohovec · **78** · 🆕
 
 ## 1.day s.r.o. (1)
@@ -85,6 +86,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [Farmaceut/ka - Hlohovec](https://haszno.com/hu/allasok/kulso/595134) – Hlohovec · **64**
+
+## Lidl Slovenská republika, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Hlohovec · **74** · 🆕
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 

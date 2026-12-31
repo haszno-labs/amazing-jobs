@@ -17,9 +17,9 @@ Haszno Score: **78**/100
 
 ## BMW Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **71**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **73**
 
 ## Bosch (2)
 
@@ -51,9 +51,9 @@ Haszno Score: **73**/100
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **71**
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **73**
 
 ## Fresh Corner Restaurants Kft. (2)
 

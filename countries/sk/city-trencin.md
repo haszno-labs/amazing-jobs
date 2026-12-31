@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-153 open jobs · 99 companies · Haszno Score 72/100
+152 open jobs · 98 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -420,12 +420,6 @@ Haszno Score: **62**/100
 Haszno Score: **71**/100
 
 - [Inventúry v predajniach oblečenia v Trenčíne a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575163) – Trenčín · **71**
-
-## Ptáček - veľkoobchod, a. s. (1)
-
-Haszno Score: **59**/100
-
-- [Administratívny pracovník/pracovníčka skladu - Trenčín](https://haszno.com/hu/allasok/kulso/567205) – Trenčín · **59**
 
 ## Reiwag Facility Service Sk s.r.o. (1)
 

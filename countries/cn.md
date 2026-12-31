@@ -56,10 +56,10 @@ Haszno Score: **74**/100
 
 ## Airbnb (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **69**
-- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **71**
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **69**
 
 ## Amgen (3)
 
@@ -77,9 +77,9 @@ Haszno Score: **70**/100
 
 ## Axalta (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – China · **73**
+- [Segment &amp; Business Development Manager](https://haszno.com/hu/allasok/kulso/788500) – China · **75**
 
 ## Bausch Health (1)
 
@@ -238,9 +238,9 @@ Haszno Score: **80**/100
 
 ## Gilead Sciences (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **63**
+- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **65**
 
 ## Global LT (1)
 
@@ -256,9 +256,9 @@ Haszno Score: **70**/100
 
 ## PeopleScope (Asia) (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **63**
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **65**
 
 ## Precision Medicine Group (1)
 
@@ -281,9 +281,9 @@ Haszno Score: **71**/100
 
 ## Siemens (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **67**
+- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **69**
 
 ## STEMCELL Technologies Inc. (1)
 
@@ -293,16 +293,16 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **83**
-- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **83**
+- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **81**
 
 ## TCL.Online Services Incorporated (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **65**
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **67**
 
 ## TransPerfect (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **65**/100
 
 ## Welo Global (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **83**
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **78**
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **73**
 
 ## 北京汽车研究总院有限公司 (1)
@@ -375,9 +375,9 @@ Haszno Score: **71**/100
 
 ## 纬创软件有限公司 (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **58**
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **60**
 
 ## 联创科技集团 (1)
 

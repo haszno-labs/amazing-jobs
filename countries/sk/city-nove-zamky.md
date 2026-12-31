@@ -1,8 +1,13 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-61 open jobs · 49 companies · Haszno Score 73/100
+63 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – KOPPERT, s.r.o. – Nové Zámky · **82** · 🆕
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – KOPPERT, s.r.o. – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -127,6 +132,13 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **71**
+
+## KOPPERT, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – Nové Zámky · **82** · 🆕
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## Lekárne Dr.Max (1)
 

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/kr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T12:11:54.351Z</updated>
+  <updated>2026-12-31T13:11:31.301Z</updated>
+  <entry>
+    <title>Ads Quality Rater - Korean – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/809978</id>
+    <link href="https://haszno.com/hu/allasok/kulso/809978"/>
+    <published>2026-12-31T07:00:33.000Z</published>
+    <updated>2026-12-31T07:00:33.000Z</updated>
+    <summary>remote · Haszno Score 61/100</summary>
+  </entry>
   <entry>
     <title>Forward Deployed Sales Engineer, Platform (Remote, KOR) – Crowdstrike</title>
     <id>https://haszno.com/hu/allasok/kulso/808311</id>
@@ -59,8 +67,8 @@
     <id>https://haszno.com/hu/allasok/kulso/777905</id>
     <link href="https://haszno.com/hu/allasok/kulso/777905"/>
     <published>2026-12-29T10:54:39.000Z</published>
-    <updated>2026-12-29T10:54:39.000Z</updated>
-    <summary>South Korea · Haszno Score 73/100</summary>
+    <updated>2026-12-31T13:11:31.301Z</updated>
+    <summary>South Korea · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Software Engineer, AI Agents, Seoul at a $30B AI Agent Company: Top of the Korean Market + Equity, Founding Korea Team – Harper</title>
@@ -79,20 +87,20 @@
     <summary>South Korea · Haszno Score 73/100</summary>
   </entry>
   <entry>
-    <title>AI Engineer (Brain, AIOC) – Toss</title>
-    <id>https://haszno.com/hu/allasok/kulso/763892</id>
-    <link href="https://haszno.com/hu/allasok/kulso/763892"/>
-    <published>2026-12-28T20:42:22.527Z</published>
-    <updated>2026-12-28T20:42:22.527Z</updated>
-    <summary>Seoul, South Korea · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
     <title>Software Engineer, Machine Learning Engineer (Agentic AI) – FuriosaAI</title>
     <id>https://haszno.com/hu/allasok/kulso/791072</id>
     <link href="https://haszno.com/hu/allasok/kulso/791072"/>
     <published>2026-12-28T00:00:00.000Z</published>
     <updated>2026-12-28T00:00:00.000Z</updated>
     <summary>Seoul, South Korea · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer (Brain, AIOC) – Toss</title>
+    <id>https://haszno.com/hu/allasok/kulso/763892</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763892"/>
+    <published>2026-12-28T00:00:00.000Z</published>
+    <updated>2026-12-31T13:11:31.301Z</updated>
+    <summary>Seoul, South Korea · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>ML Engineer (Product) – Toss</title>
@@ -277,13 +285,5 @@
     <published>2026-12-20T09:20:34.000Z</published>
     <updated>2026-12-27T10:11:49.055Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Forward Deployed Engineer, Agentic Platform (Korea) – Cohere</title>
-    <id>https://haszno.com/hu/allasok/kulso/579982</id>
-    <link href="https://haszno.com/hu/allasok/kulso/579982"/>
-    <published>2026-12-18T00:00:00.000Z</published>
-    <updated>2026-12-31T12:11:54.351Z</updated>
-    <summary>Seoul, South Korea · remote · Haszno Score 68/100</summary>
   </entry>
 </feed>

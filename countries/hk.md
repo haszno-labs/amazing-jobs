@@ -1,14 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-33 open jobs · 12 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+33 open jobs · 12 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Generative Audio Evaluation - Hongkong Accent English](https://haszno.com/hu/allasok/kulso/802555) – RWS Group – Hong Kong · **77** · 🆕
-- [Centre / Operations Manager (Remote / Cantonese Speaking)](https://haszno.com/hu/allasok/kulso/793723) – Write Edge – Hong Kong · **75** · 🆕
-- [Part Time Enrolment Support Specialist](https://haszno.com/hu/allasok/kulso/793754) – Write Edge – Hong Kong · **75** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -43,9 +41,9 @@ Haszno Score: **77**/100
 
 ## Comply365 (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **63**
+- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **65**
 
 ## Freightos (1)
 
@@ -67,9 +65,9 @@ Haszno Score: **66**/100
 
 ## NXP Semiconductors (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **63**
+- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **65**
 
 ## OKX (8)
 
@@ -100,5 +98,5 @@ Haszno Score: **58**/100
 
 Haszno Score: **75**/100
 
-- [Part Time Enrolment Support Specialist](https://haszno.com/hu/allasok/kulso/793754) – Hong Kong · **75** · 🆕
-- [Centre / Operations Manager (Remote / Cantonese Speaking)](https://haszno.com/hu/allasok/kulso/793723) – Hong Kong · **75** · 🆕
+- [Part Time Enrolment Support Specialist](https://haszno.com/hu/allasok/kulso/793754) – Hong Kong · **75**
+- [Centre / Operations Manager (Remote / Cantonese Speaking)](https://haszno.com/hu/allasok/kulso/793723) – Hong Kong · **75**

@@ -1,8 +1,12 @@
 # Thailand – Thaiföld
 
-20 open jobs · 13 companies · Haszno Score 72/100
+21 open jobs · 14 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Welo Global – Thailand · remote · **63** · 🆕
 
 ## Binance (1)
 
@@ -79,12 +83,18 @@ Haszno Score: **78**/100
 
 ## Strada Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **71**
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **73**
 
 ## Tilt Collective (1)
 
 Haszno Score: **68**/100
 
 - [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **68**
+
+## Welo Global (1)
+
+Haszno Score: **63**/100
+
+- [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Thailand · remote · **63** · 🆕
