@@ -125,10 +125,10 @@ Haszno Score: **65**/100
 
 ## TP (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **80**
-- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **78**
+- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **73**
 
 ## webook.com (1)
 

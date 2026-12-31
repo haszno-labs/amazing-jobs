@@ -1,16 +1,15 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-357 open jobs · 215 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+355 open jobs · 213 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76** · 🆕
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – TAKKT Group – Budapest · **80** · 🆕
 - [Supply Planning Source Manager – Supply Finance (Fixed-Term, Parental Leave Cover)](https://haszno.com/hu/allasok/kulso/794282) – Diageo – Budapest · **78** · 🆕
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/794453) – Magyar Posta Zrt. – Oroszlány · **81** · 🆕
-- [Pénzügyi-számviteli asszisztens](https://haszno.com/hu/allasok/kulso/803266) – As Hungaria Kft. – Budaörs · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -110,7 +109,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi-számviteli asszisztens](https://haszno.com/hu/allasok/kulso/803266) – Budaörs · **78** · 🆕
+- [Pénzügyi-számviteli asszisztens](https://haszno.com/hu/allasok/kulso/803266) – Budaörs · **78**
 
 ## Auchan Mh Magyarország Kft. (2)
 
@@ -944,10 +943,10 @@ Haszno Score: **77**/100
 
 ## MŰISZ Iskolaszövetkezet (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **80**
-- [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – Budapest · **80**
+- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **78**
+- [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – Budapest · **78**
 - [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
 - [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/371028) – Budapest 2. ker. · **83**
 - [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – Budapest XIII. kerület · **87**
@@ -1021,9 +1020,9 @@ Haszno Score: **81**/100
 
 ## Ostorosbor Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostoros · **78**
+- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostoros · **75**
 
 ## P S Pipes Kft. (1)
 
@@ -1330,12 +1329,6 @@ Haszno Score: **87**/100
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **88**
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **86**
 
-## UniCredit Group (1)
-
-Haszno Score: **67**/100
-
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **67**
-
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (4)
 
 Haszno Score: **86**/100
@@ -1405,12 +1398,6 @@ Haszno Score: **73**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **73**
 
-## VÖRÖSKŐ Kft. (1)
-
-Haszno Score: **78**/100
-
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **78**
-
 ## WHC Ltd (1)
 
 Haszno Score: **86**/100
@@ -1440,6 +1427,6 @@ Haszno Score: **79**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **70**
+- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **67**

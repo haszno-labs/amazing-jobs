@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2752,7 +2752,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **69**/100
 
-- [Channel Account Manager, Global](https://haszno.com/hu/allasok/kulso/799916) – United States · remote · **69** · 🆕
+- [Channel Account Manager, Global](https://haszno.com/hu/allasok/kulso/799916) – United States · remote · **69**
 
 ## Manifest Law (2)
 
@@ -11864,10 +11864,10 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799917) – United States · remote · **80** · 🆕
-- [Principal Technical Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799914) – United States · remote · **80** · 🆕
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/799912) – United States · remote · **76** · 🆕
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/799909) – United States · remote · **80** · 🆕
+- [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799917) – United States · remote · **80**
+- [Principal Technical Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799914) – United States · remote · **80**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/799912) – United States · remote · **76**
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/799909) – United States · remote · **80**
 - [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/777785) – United States · **75**
 - [Mission Executive, USSF](https://haszno.com/hu/allasok/kulso/762054) – United States · remote · **78**
 - [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/762051) – United States · remote · **76**

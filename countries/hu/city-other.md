@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-972 open jobs
+969 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,11 +9,10 @@
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/749627) – Abai Fórum Étterem – Aba · **77**
 - [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità – Aba · **66**
 
-## Ajka (7)
+## Ajka (6)
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/703674) – Beck And Partners Kft. – Ajka · **80**
 - [Bolti dolgozó - Ajka, Hársfa utca 1/A (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644089) – Lidl – Ajka · **77**
-- [Rakodómunkás-sofőr](https://haszno.com/hu/allasok/kulso/526798) – HunGast – Ajka · **65**
 - [Strategic Buyer – Technical (BOM &amp; Non-BOM)](https://haszno.com/hu/allasok/kulso/475728) – Payer Industries Hungary Kft. – Ajka · **78**
 - [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/442462) – Payer Industries Hungary Kft. – Ajka · **73**
 - [Eladó-pénztáros (Ajka)](https://haszno.com/hu/allasok/kulso/261395) – Pepco Hungary Kft. – Ajka · **80**
@@ -43,7 +42,7 @@
 
 - [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Staphyt Hungary Kft. – Alsonana · **69**
 
-## Alsónémedi (13)
+## Alsónémedi (12)
 
 - [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Randstad Hungary – Alsónémedi · **80** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/641844) – Village Service Center Kft. – Alsónémedi · **76**
@@ -54,7 +53,6 @@
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Beck And Partners Kft. – Alsónémedi · **78**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Gls General Logistics Systems Hungary Kft. – Alsónémedi · **81**
 - [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – PENNY Hungary – Alsónémedi · **65**
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – PENNY – Alsónémedi · **60**
 - [TOBORZÁSI ÉS KIVÁLASZTÁSI CSOPORTVEZETŐ](https://haszno.com/hu/allasok/kulso/324347) – Penny Market Kft. – Alsónémedi · **80**
 - [TOBORZÁSI ÉS KIVÁLASZTÁSI SPECIALISTA (RÉSZMUNKAIDŐS LEHETŐSÉG)](https://haszno.com/hu/allasok/kulso/324348) – Penny Market Kft. – Alsónémedi · **80**
 - [Cloud DevOps &amp; Backend Engineer](https://haszno.com/hu/allasok/kulso/324370) – Gls General Logistics Systems Hungary Kft. – Alsónémedi · **73**
@@ -197,7 +195,7 @@
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Spar Magyarország Kft. – Bicske · **83**
 - [Húsüzemi áruátvevő](https://haszno.com/hu/allasok/kulso/499254) – Spar Magyarország Kft. – Bicske · **78**
 - [Beszerzési belső tréner](https://haszno.com/hu/allasok/kulso/276642) – Spar Magyarország Kft. – Bicske · **80**
-- [Minőségbiztosítási szakértő](https://haszno.com/hu/allasok/kulso/234085) – Spar Magyarország Kft. – Bicske · **75**
+- [Minőségbiztosítási szakértő](https://haszno.com/hu/allasok/kulso/234085) – Spar Magyarország Kft. – Bicske · **71**
 
 ## Birján (1)
 
@@ -467,7 +465,7 @@
 
 ## Dabas (1)
 
-- [Eladó-pénztáros (Dabas)](https://haszno.com/hu/allasok/kulso/794460) – Pepco Hungary Kft. – Dabas · **85** · 🆕
+- [Eladó-pénztáros (Dabas)](https://haszno.com/hu/allasok/kulso/794460) – Pepco Hungary Kft. – Dabas · **85**
 
 ## Dalmand (1)
 
@@ -570,7 +568,7 @@
 
 ## Dunaújváros (8)
 
-- [Csoportvezető (Dunaújváros)](https://haszno.com/hu/allasok/kulso/794459) – Pepco Hungary Kft. – Dunaújváros · **85** · 🆕
+- [Csoportvezető (Dunaújváros)](https://haszno.com/hu/allasok/kulso/794459) – Pepco Hungary Kft. – Dunaújváros · **85**
 - [Irodavezető és pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/794409) – Melon Hr Technology Kft. – Dunaújváros · **85**
 - [Műszaki Vezető](https://haszno.com/hu/allasok/kulso/779495) – gumimax – Dunaújváros · **67**
 - [Szerelő](https://haszno.com/hu/allasok/kulso/758008) – gumimax – Dunaújváros · **70**
@@ -630,7 +628,7 @@
 
 - [Alkalmi masszőr állás](https://haszno.com/hu/allasok/kulso/754791) – VICTUS&amp;T Kft – Esztergom · **81**
 - [Operátor (Összeszerelő üzem)](https://haszno.com/hu/allasok/kulso/716618) – Suzuki – Esztergom · **52**
-- [Csoportvezető (Esztergom)](https://haszno.com/hu/allasok/kulso/660607) – Pepco Hungary Kft. – Esztergom · **85**
+- [Csoportvezető (Esztergom)](https://haszno.com/hu/allasok/kulso/660607) – Pepco Hungary Kft. – Esztergom · **83**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Tatabányai Tankerületi Központ – Esztergom · **68**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – POSTAAUTÓ DUNA ZRT. – Esztergom · **79**
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/546225) – Diamond Electric Kft. – Esztergom · **73**
@@ -740,7 +738,7 @@
 ## Gödöllő (12)
 
 - [Bolti eladó / pénztáros](https://haszno.com/hu/allasok/kulso/803334) – Godollo Coop Zrt. – Gödöllő · **78** · 🆕
-- [Eladó-pénztáros drogéria részlegen (Gödöllő)](https://haszno.com/hu/allasok/kulso/794329) – Muller Drogeria Magyarország Bt. – Gödöllő · **81** · 🆕
+- [Eladó-pénztáros drogéria részlegen (Gödöllő)](https://haszno.com/hu/allasok/kulso/794329) – Muller Drogeria Magyarország Bt. – Gödöllő · **81**
 - [Bolti dolgozó - Gödöllő, Ottó Ferenc utca 2-4. (8,6,4, órás munkaidő)](https://haszno.com/hu/allasok/kulso/796278) – Lidl – Gödöllő · **84**
 - [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Kfc – Gödöllő · **77**
 - [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – GSK – Gödöllő · **84**
@@ -884,7 +882,7 @@
 
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Castrol – Hungary - Budapest · **89**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/671708) – Veeva Systems – Hungary - Budapest · remote · **67**
-- [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Castrol – Hungary - Budapest · **91**
+- [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Castrol – Hungary - Budapest · **88**
 - [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Castrol – Hungary - Budapest · **81**
 - [Head of Customer Operations](https://haszno.com/hu/allasok/kulso/603522) – Castrol – Hungary - Budapest · **84**
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Castrol – Hungary - Budapest · **86**
@@ -1204,11 +1202,10 @@
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **80**
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **75**
 
-## Marcali (6)
+## Marcali (5)
 
 - [Operátor/Betanított munkatárs (Marcali, főállás)](https://haszno.com/hu/allasok/kulso/781669) – Energofish Kft. – Marcali · **78**
 - [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Zalaco Zrt – Marcali · **80**
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Cégcsoport\: Bonafarm Csoport – Marcali · **70**
 - [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Drv Zrt. – Marcali · **75**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Ziehl Abegg Kft. – Marcali · **70**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Humán Centrum Kft. – Marcali · **72**
@@ -1451,7 +1448,7 @@
 
 ## Ostoros (1)
 
-- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostorosbor Zrt. – Ostoros · **78**
+- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostorosbor Zrt. – Ostoros · **75**
 
 ## Otteveny (1)
 

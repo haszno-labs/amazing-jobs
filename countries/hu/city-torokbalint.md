@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-22 open jobs · 11 companies · Haszno Score 74/100
+22 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,7 +70,7 @@ Haszno Score: **72**/100
 - [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **73**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **75**
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **71**
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **70**
+- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **67**
 - [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **72**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **72**
 - [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**

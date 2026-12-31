@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 369 new in 24 h
+11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 318 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -679,8 +679,8 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Socialsekreterare till enheten Barn och Familj 3](https://haszno.com/hu/allasok/kulso/805537) – Göteborg · **76** · 🆕
-- [Barn och Unga Mottag söker socialsekreterare](https://haszno.com/hu/allasok/kulso/792763) – Göteborg · **76** · 🆕
-- [Sjuksköterska till kommunal primärvård, Centrum](https://haszno.com/hu/allasok/kulso/792757) – Göteborg · **76** · 🆕
+- [Barn och Unga Mottag söker socialsekreterare](https://haszno.com/hu/allasok/kulso/792763) – Göteborg · **76**
+- [Sjuksköterska till kommunal primärvård, Centrum](https://haszno.com/hu/allasok/kulso/792757) – Göteborg · **76**
 - [Arbetsterapeut till Sydväst Redegatan](https://haszno.com/hu/allasok/kulso/792739) – Göteborg · **76** · 🆕
 - [Socialsekreterare till mottaget försörjningsstöd](https://haszno.com/hu/allasok/kulso/792721) – Göteborg · **76** · 🆕
 - [Receptionist - Kontorsservice](https://haszno.com/hu/allasok/kulso/791400) – Göteborg · **76**
@@ -1272,7 +1272,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **72**/100
 
-- [Behandlingspedagog till Trappans stödboende 16-21 år](https://haszno.com/hu/allasok/kulso/792759) – Göteborg · **72** · 🆕
+- [Behandlingspedagog till Trappans stödboende 16-21 år](https://haszno.com/hu/allasok/kulso/792759) – Göteborg · **72**
 - [Skyddskonsulent till Trappans skyddade boende](https://haszno.com/hu/allasok/kulso/792753) – Göteborg · **72** · 🆕
 - [Barnsamordnare till Trappans skyddade boende](https://haszno.com/hu/allasok/kulso/789329) – Göteborg · **72**
 
@@ -2230,8 +2230,8 @@ Haszno Score: **85**/100
 - [C++ Software Developer Sensor Signal Processing for Automa - Automotive](https://haszno.com/hu/allasok/kulso/673045) – Stockholm · **84**
 - [IT Security Champion (OT / Windows / Linux Platforms)](https://haszno.com/hu/allasok/kulso/673031) – Lund · **84**
 - [Senior Systemutvecklare Java, Kubernetes &amp; Cloud Native](https://haszno.com/hu/allasok/kulso/673030) – Sundsvall · **84**
-- [Senior Software Architect Embedded Systems, IoT &amp; Cloud Integration](https://haszno.com/hu/allasok/kulso/659350) – Landskrona · **86**
-- [Equipment Engineer / Project Leader Manufacturing Engineering](https://haszno.com/hu/allasok/kulso/659349) – Skövde · **86**
+- [Senior Software Architect Embedded Systems, IoT &amp; Cloud Integration](https://haszno.com/hu/allasok/kulso/659350) – Landskrona · **84**
+- [Equipment Engineer / Project Leader Manufacturing Engineering](https://haszno.com/hu/allasok/kulso/659349) – Skövde · **84**
 - [Senior System Developer Java, Kubernetes &amp; Cloud Native Technologies](https://haszno.com/hu/allasok/kulso/658183) – Sundsvall · **84**
 - [Certification Engineer Vehicle Homologation &amp; Regulatory Compliance](https://haszno.com/hu/allasok/kulso/658182) – Stockholm · **84**
 - [Senior System Developer / Systems Specialist C\#, SQL &amp; Microservices](https://haszno.com/hu/allasok/kulso/658181) – Göteborg · **86**
@@ -2328,7 +2328,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Vi söker säljare till Guldfynd i Solna centrum](https://haszno.com/hu/allasok/kulso/792781) – Solna · **80** · 🆕
+- [Vi söker säljare till Guldfynd i Solna centrum](https://haszno.com/hu/allasok/kulso/792781) – Solna · **80**
 - [Vi söker säljare till Albrekts Guld i Borlänge, Kupolen](https://haszno.com/hu/allasok/kulso/791319) – Borlänge · **80**
 - [Vi söker säljare till Guldfynd i Varberg](https://haszno.com/hu/allasok/kulso/789412) – Varberg · **80**
 - [Vi söker säljare till Guldfynd i Halmstad, Hallarna](https://haszno.com/hu/allasok/kulso/785911) – Halmstad · **80**
@@ -2651,8 +2651,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **82**/100
 
-- [Merchandiser DVH, Göteborg - Instore Business AB](https://haszno.com/hu/allasok/kulso/792674) – Göteborg · **82** · 🆕
-- [Merchandiser DVH, Stockholm - Instore Business AB](https://haszno.com/hu/allasok/kulso/792673) – Stockholm · **82** · 🆕
+- [Merchandiser DVH, Göteborg - Instore Business AB](https://haszno.com/hu/allasok/kulso/792674) – Göteborg · **82**
+- [Merchandiser DVH, Stockholm - Instore Business AB](https://haszno.com/hu/allasok/kulso/792673) – Stockholm · **82**
 - [Merchandiser DVH, Varberg - Instore Business AB](https://haszno.com/hu/allasok/kulso/791257) – Varberg · **82**
 - [Merchandiser DVH, Karlskrona - Instore Business AB](https://haszno.com/hu/allasok/kulso/791254) – Karlskrona · **82**
 - [Merchandiser DVH, Kalmar - Instore Business AB](https://haszno.com/hu/allasok/kulso/791253) – Kalmar · **82**
@@ -4417,7 +4417,7 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Säljare och/eller Egenvårdsrådgivare till Kronans Apotek i Arvidsjaur](https://haszno.com/hu/allasok/kulso/809048) – Arvidsjaur · **84** · 🆕
-- [Logistikmedarbetare sökes till Kronans Apoteks E-handel](https://haszno.com/hu/allasok/kulso/792772) – Enköping · **84** · 🆕
+- [Logistikmedarbetare sökes till Kronans Apoteks E-handel](https://haszno.com/hu/allasok/kulso/792772) – Enköping · **84**
 - [Farmaceut till Kronans Apotek i Alingsås](https://haszno.com/hu/allasok/kulso/785928) – Alingsås · **84**
 - [Farmaceut till Kronans Apotek i Västra Frölunda nr1 AB (Vipan, Franchise)](https://haszno.com/hu/allasok/kulso/783378) – Göteborg · **84**
 - [Farmaceut till Kronans Apotek i Falkenberg - Vi hjälper dig med ditt CSN!](https://haszno.com/hu/allasok/kulso/772211) – Falkenberg · **84**
@@ -5642,8 +5642,8 @@ Haszno Score: **81**/100
 
 - [Erfaren Servitör/servitris](https://haszno.com/hu/allasok/kulso/700572) – Haninge · **79**
 - [Skiftledare inom servering](https://haszno.com/hu/allasok/kulso/700570) – Haninge · **79**
-- [Junior köksbiträde &amp; runner](https://haszno.com/hu/allasok/kulso/700536) – Haninge · **82**
-- [Erfaren Kallskänka](https://haszno.com/hu/allasok/kulso/700531) – Haninge · **82**
+- [Junior köksbiträde &amp; runner](https://haszno.com/hu/allasok/kulso/700536) – Haninge · **79**
+- [Erfaren Kallskänka](https://haszno.com/hu/allasok/kulso/700531) – Haninge · **79**
 - [Junior Butik- och reception](https://haszno.com/hu/allasok/kulso/700340) – Haninge · **82**
 - [Gästservice/vaktmästare](https://haszno.com/hu/allasok/kulso/586417) – Haninge · **82**
 - [Housekeeping/stugservice till Gålö Havsbad](https://haszno.com/hu/allasok/kulso/580267) – Haninge · **82**
@@ -6036,7 +6036,7 @@ Haszno Score: **79**/100
 
 ## Malmö kommun (48)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Socialpedagog till Disponentvillan](https://haszno.com/hu/allasok/kulso/774400) – Malmö · **76**
 - [Utvecklingssamordnare till kvalitets- och kansliavdelningen](https://haszno.com/hu/allasok/kulso/759700) – Malmö · **76**
@@ -6044,11 +6044,11 @@ Haszno Score: **72**/100
 - [Specialistundersköterska – Välkommen till vårt team på Celsiusgatan!](https://haszno.com/hu/allasok/kulso/745640) – Malmö · **76**
 - [Socialpedagoger till Qvarnen - boende för hemlösa](https://haszno.com/hu/allasok/kulso/745626) – Malmö · **76**
 - [Familjerättssekreterare till Familjerätten](https://haszno.com/hu/allasok/kulso/710088) – Malmö · **76**
-- [Sommarjobb i daglig verksamhet LSS](https://haszno.com/hu/allasok/kulso/700534) – Malmö · **74**
-- [Sommarjobb i LSS-boende](https://haszno.com/hu/allasok/kulso/700532) – Malmö · **74**
-- [Sommarjobb inom personlig assistans](https://haszno.com/hu/allasok/kulso/700530) – Malmö · **74**
-- [Sommarjobb inom socialpsykiatrin](https://haszno.com/hu/allasok/kulso/700529) – Malmö · **74**
-- [Sommarjobb inom socialpsykiatrin, stödhuset](https://haszno.com/hu/allasok/kulso/700528) – Malmö · **74**
+- [Sommarjobb i daglig verksamhet LSS](https://haszno.com/hu/allasok/kulso/700534) – Malmö · **71**
+- [Sommarjobb i LSS-boende](https://haszno.com/hu/allasok/kulso/700532) – Malmö · **71**
+- [Sommarjobb inom personlig assistans](https://haszno.com/hu/allasok/kulso/700530) – Malmö · **71**
+- [Sommarjobb inom socialpsykiatrin](https://haszno.com/hu/allasok/kulso/700529) – Malmö · **71**
+- [Sommarjobb inom socialpsykiatrin, stödhuset](https://haszno.com/hu/allasok/kulso/700528) – Malmö · **71**
 - [Bevattningspersonal till Kommunteknik - säsongen 2027](https://haszno.com/hu/allasok/kulso/700391) – Malmö · **74**
 - [Stödassistenter LSS-boende](https://haszno.com/hu/allasok/kulso/641987) – Malmö · **74**
 - [Är du vår framtida utredare inom kontroll och rättssäkerhet?](https://haszno.com/hu/allasok/kulso/641972) – Malmö · **74**

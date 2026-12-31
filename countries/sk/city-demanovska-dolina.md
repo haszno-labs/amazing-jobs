@@ -1,6 +1,6 @@
 # Demänovská Dolina · Slovakia – Szlovákia
 
-30 open jobs · 9 companies · Haszno Score 75/100
+29 open jobs · 9 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,9 +59,9 @@ Haszno Score: **64**/100
 - [Kuchár / kuchárka v rezorte Hotel Bjornson &amp; Bjornson Tree Houses 13,00 - 13,50€ / hodina netto](https://haszno.com/hu/allasok/kulso/595086) – Jasná Nízke Tatry, Demänovská Dolina · **60**
 - [Prevádzkový a &amp; FB manažér / manažérka hotelového rezortu Bjornson &amp; Bjornson Tree houses Jasná](https://haszno.com/hu/allasok/kulso/548428) – Jasna, Demänovská Dolina · **69**
 
-## Tatry mountain resorts, a.s. (9)
+## Tatry mountain resorts, a.s. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Čašník/čka - Barman/ka – Hotel SKI JASNÁ](https://haszno.com/hu/allasok/kulso/792636) – Demänovská Dolina · **84**
 - [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82**
@@ -69,7 +69,6 @@ Haszno Score: **78**/100
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **72**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **73**
 - [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **79**
-- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **69**
 - [Pomocná sila do kuchyne (m/ž) Hotel Pošta 4\*](https://haszno.com/hu/allasok/kulso/574595) – Hotel Pošta, Demänovská Dolina · **79**
 - [Recepcia – Hotel Pošta, Jasná](https://haszno.com/hu/allasok/kulso/554062) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **79**
 

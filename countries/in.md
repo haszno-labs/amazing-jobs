@@ -1,10 +1,10 @@
 # India
 
-344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
 - [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Netrix Global – Pune Division, Maharashtra, India · remote · **76** · 🆕
@@ -31,8 +31,6 @@
 - [Senior SDET (Manual + Playwright Automation)](https://haszno.com/hu/allasok/kulso/798485) – Deque Systems – India · **70** · 🆕
 - [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – Fortive – India · **77** · 🆕
 - [Digital Marketing -Team lead ( Experience\: 6-7 Years)](https://haszno.com/hu/allasok/kulso/794291) – Codknox – Mohali district, India · **71** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792457) – IOT Solutions World – Gurgaon, Haryana, India · **71** · 🆕
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792454) – Mad Men Marketing India – Delhi, India · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -640,9 +638,9 @@ Haszno Score: **73**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Bengaluru, Karnataka, India · **74**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Bengaluru, Karnataka, India · **69**
 
 ## HRS Group (1)
 
@@ -707,7 +705,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **71**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792457) – Gurgaon, Haryana, India · **71** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792457) – Gurgaon, Haryana, India · **71**
 
 ## JumpCloud (1)
 
@@ -808,7 +806,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792454) – Delhi, India · **73** · 🆕
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/792454) – Delhi, India · **73**
 
 ## Maker Lab (1)
 

@@ -200,6 +200,6 @@ Haszno Score: **66**/100
 
 ## ZKW (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **64**
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**

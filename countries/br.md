@@ -1245,9 +1245,9 @@ Haszno Score: **61**/100
 
 ## Virtustant (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **73**
+- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **68**
 
 ## Visa (1)
 

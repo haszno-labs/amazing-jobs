@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-577 open jobs · 434 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+576 open jobs · 434 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Zubný asistent/ recepčná](https://haszno.com/hu/allasok/kulso/810923) – Dentika s. r. o. – Nitra · **71** · 🆕
 - [Asistent predaja (m/ž) \| RESERVED \| MIRAGE \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/810919) – LPP Slovakia, s.r.o. – Žilina · **86** · 🆕
@@ -12,8 +12,6 @@
 - [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – GATE, a.s. – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
 - [Administratívno-ekonomický pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/808997) – ManpowerGroup Slovensko s.r.o. – Bratislava · **84** · 🆕
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/806078) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **80** · 🆕
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
-- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -520,13 +518,13 @@ Haszno Score: **71**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/806078) – Košice · **80** · 🆕
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **77**
 - [HR Product Manager Performance (with German) - BA](https://haszno.com/hu/allasok/kulso/544834) – Bratislava · **81**
 - [HR Product Manager Performance (with German) - KE](https://haszno.com/hu/allasok/kulso/544833) – Košice · **81**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **70**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **65**
 
 ## DHL Group (1)
 
@@ -538,7 +536,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76** · 🆕
+- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76**
 
 ## Diamond Medical, s.r.o. (1)
 
@@ -1504,14 +1502,13 @@ Haszno Score: **65**/100
 
 - [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **65**
 
-## METRO Cash &amp; Carry SR s. r. o. (4)
+## METRO Cash &amp; Carry SR s. r. o. (3)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
 - [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/792631) – Žilina · **66**
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/756864) – Nitra · **66**
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/594816) – Nitra · **52**
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **51**
 
 ## Mgr. Katarína Muchová (1)
 
@@ -2566,7 +2563,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **68**/100
 
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – Prešov · **78** · 🆕
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – Prešov · **78**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **61**

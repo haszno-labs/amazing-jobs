@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-247 open jobs · 175 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+246 open jobs · 174 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
@@ -13,7 +13,6 @@
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Cembra Money Bank AG – Hungary · **73** · 🆕
 - [Engineering Leader - EU](https://haszno.com/hu/allasok/kulso/795737) – Ashby – Budapest · remote · **76** · 🆕
 - [Lead Murex Engineer](https://haszno.com/hu/allasok/kulso/794280) – IDBC Group – Budapest · **78** · 🆕
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnoki Talajvedelmi Laboratorium Kft. – Szolnok · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -155,12 +154,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **71**
-
-## Cégcsoport\: Bonafarm Csoport (1)
-
-Haszno Score: **70**/100
-
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **70**
 
 ## Cembra Money Bank AG (1)
 
@@ -441,9 +434,9 @@ Haszno Score: **78**/100
 
 ## Helbling Technik AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **68**
+- [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **66**
 
 ## Hilti Hungaria Kft. (1)
 
@@ -697,7 +690,7 @@ Haszno Score: **78**/100
 Haszno Score: **85**/100
 
 - [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **90**
-- [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **80**
+- [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **78**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **87**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
@@ -911,11 +904,11 @@ Haszno Score: **90**/100
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [EHS Manager in Project (EHSMiP) – EL](https://haszno.com/hu/allasok/kulso/426146) – Budapest · **75**
-- [Electrical Engineer - EL](https://haszno.com/hu/allasok/kulso/234083) – Budapest · **75**
-- [Technical Documentation Engineer - EL](https://haszno.com/hu/allasok/kulso/234082) – Budapest · **75**
+- [Electrical Engineer - EL](https://haszno.com/hu/allasok/kulso/234083) – Budapest · **71**
+- [Technical Documentation Engineer - EL](https://haszno.com/hu/allasok/kulso/234082) – Budapest · **71**
 
 ## Smart Grid Solutions Kft. (1)
 
@@ -987,7 +980,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnok · **78** · 🆕
+- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnok · **78**
 
 ## Szolnoki Tankerületi Központ (1)
 
@@ -1059,9 +1052,9 @@ Haszno Score: **60**/100
 
 ## Vat Vakuumventile AG (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **70**
+- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **68**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
 
 ## Veeva Systems (1)

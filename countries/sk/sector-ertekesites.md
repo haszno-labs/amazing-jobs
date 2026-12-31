@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-509 open jobs · 257 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+511 open jobs · 258 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
 - [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
 - [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Lidl Slovenská republika, s.r.o. – Hlohovec · **74** · 🆕
 - [Key Account Manager pre MultiSport](https://haszno.com/hu/allasok/kulso/807379) – Benefit Systems Slovakia s.r.o. – Bratislava · **84** · 🆕
@@ -451,10 +452,10 @@ Haszno Score: **77**/100
 
 ## Deloitte (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **75**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **75**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **73**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **73**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **61**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)
@@ -569,6 +570,12 @@ Haszno Score: **74**/100
 
 - [Account Manager (Air Traffic Management)](https://haszno.com/hu/allasok/kulso/587876) – Karadžičova 8, Ružinov · **75**
 - [Account Manager (Public Safety)](https://haszno.com/hu/allasok/kulso/587875) – Karadžičova 8, Ružinov · **73**
+
+## Freudenberg Home and Cleaning Solutions (1)
+
+Haszno Score: **75**/100
+
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75** · 🆕
 
 ## G4S Technology Solutions (SK), s. r. o. (2)
 
@@ -743,9 +750,9 @@ Haszno Score: **67**/100
 
 ## Inalfa Roof Systems Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **66**
+- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **61**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (1)
 
@@ -807,10 +814,11 @@ Haszno Score: **59**/100
 
 - [Sales representative pre pobočku Allianz- TPP](https://haszno.com/hu/allasok/kulso/594857) – Liptovský Mikuláš · **59**
 
-## JYSK s.r.o. (12)
+## JYSK s.r.o. (13)
 
 Haszno Score: **77**/100
 
+- [ASISTENT/KA PREDAJA V PREDAJNI JYSK POPRAD 1280 EUR brutto + bonusy (plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/812097) – Poprad · **78**
 - [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **71**
 - [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **69**
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **72**

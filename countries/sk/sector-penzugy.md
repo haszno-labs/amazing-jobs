@@ -1,14 +1,13 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-293 open jobs · 131 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+292 open jobs · 131 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
 - [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Johnson Controls – Bratislava · **81** · 🆕
 - [Lead Accountant](https://haszno.com/hu/allasok/kulso/795751) – KK Group – Čachtice · **77** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
@@ -113,11 +112,10 @@ Haszno Score: **67**/100
 
 - [Student Internship - Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/549528) – Bratislava · **67**
 
-## Clarios (5)
+## Clarios (4)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **51**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **61**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **61**
 - [Accountant PTP - 50% part-time contract](https://haszno.com/hu/allasok/kulso/567166) – Bratislava · **61**
@@ -384,7 +382,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81**
 
 ## Kanadevia Inova (2)
 

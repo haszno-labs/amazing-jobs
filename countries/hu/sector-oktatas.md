@@ -1,13 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-76 open jobs · 54 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+76 open jobs · 54 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/803241) – Budapesti Gepeszeti Szc Magyar Hajozasi Technikum – Budapest · **70** · 🆕
-- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/803230) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -119,9 +118,9 @@ Haszno Score: **75**/100
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **70**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **66**
 
 ## Dunaújvárosi Tankerületi Központ (4)
 
@@ -162,7 +161,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **82**/100
 
-- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/803230) – Budapest · **85** · 🆕
+- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/803230) – Budapest · **85**
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **78**
 
 ## Győri Tankerületi Központ (1)
@@ -208,9 +207,9 @@ Haszno Score: **78**/100
 
 ## International Testing Agency Sportfioktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **78**
+- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **75**
 
 ## Kecskeméti Tankerületi Központ (1)
 

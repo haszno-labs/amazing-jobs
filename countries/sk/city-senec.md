@@ -1,15 +1,14 @@
 # Senec · Slovakia – Szlovákia
 
-89 open jobs · 62 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+90 open jobs · 63 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Vedúci/a zmeny NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807357) – NAY a.s. – Senec · **86** · 🆕
 - [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807356) – NAY a.s. – Senec · **86** · 🆕
 - [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807354) – NAY a.s. – Senec · **86** · 🆕
-- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – DHL Supply Chain – Senec · **76** · 🆕
 
 ## ADHEX TECHNOLOGIES SLOVAKIA s. r. o. (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76** · 🆕
+- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76**
 
 ## Dokument Logistik, s.r.o. (1)
 
@@ -403,6 +402,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Personálny koordinátor](https://haszno.com/hu/allasok/kulso/567239) – Pezinská, Senec · **78**
+
+## Yusen Logistics (1)
+
+Haszno Score: **80**/100
+
+- [Head of Operations, Land Transport, CZ&amp;SK](https://haszno.com/hu/allasok/kulso/812096) – Senec · **80**
 
 ## Základná škola, Kysucká 14, Senec (1)
 

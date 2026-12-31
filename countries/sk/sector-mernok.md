@@ -454,11 +454,11 @@ Haszno Score: **72**/100
 
 ## Danfoss (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **70**
 
 ## Danfoss Power Solutions a.s. (4)
 
@@ -2437,11 +2437,11 @@ Haszno Score: **75**/100
 
 ## Vertiv (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
+- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **68**
 
 ## Vertiv Slovakia, a. s. (8)
 
@@ -2624,9 +2624,9 @@ Haszno Score: **71**/100
 
 ## ZKW (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **64**
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**
 
 ## ZKW Slovakia s.r.o. (4)
 

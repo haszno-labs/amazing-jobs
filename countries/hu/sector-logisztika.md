@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-349 open jobs · 228 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+347 open jobs · 227 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -612,12 +612,6 @@ Haszno Score: **78**/100
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/559966) – Budapest XXIII. · **77**
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/559962) – Budapest XXIII. · **79**
 
-## HunGast (1)
-
-Haszno Score: **65**/100
-
-- [Rakodómunkás-sofőr](https://haszno.com/hu/allasok/kulso/526798) – Ajka · **65**
-
 ## Huniroyal Kft. (1)
 
 Haszno Score: **73**/100
@@ -648,12 +642,11 @@ Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/475862) – Tata · **73**
 
-## IKEA (2)
+## IKEA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – Budaörs · **80**
-- [Raktáros munkatárs (éjszakai munkavégzés 40% műszakpótlékkal) - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/523528) – Budapest · **70**
 
 ## Inter Cars Hungaria Kft. (2)
 
@@ -705,9 +698,9 @@ Haszno Score: **76**/100
 
 ## Keri Pharma Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Üzemeltetési és Flotta Koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/241723) – Debrecen · **70**
+- [Üzemeltetési és Flotta Koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/241723) – Debrecen · **66**
 
 ## Kfc (1)
 
@@ -755,10 +748,10 @@ Haszno Score: **70**/100
 
 ## Leggett &amp; Platt (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/567849) – Hungary · remote · **74**
-- [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/492573) – Hungary · remote · **74**
+- [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/492573) – Hungary · remote · **71**
 
 ## Lego Manufacturing Kft. (1)
 

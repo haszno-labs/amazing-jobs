@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+26 open jobs · 16 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,12 +66,6 @@ Haszno Score: **68**/100
 
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **68**
 - [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **68**
-
-## IQVIA (1)
-
-Haszno Score: **68**/100
-
-- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **68**
 
 ## Keyvoto (3)
 

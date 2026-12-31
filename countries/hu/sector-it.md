@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-375 open jobs · 225 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+374 open jobs · 224 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -603,12 +603,6 @@ Haszno Score: **68**/100
 
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **68**
 
-## Groupama (1)
-
-Haszno Score: **70**/100
-
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **70**
-
 ## Groupama Biztosito Zrt. (1)
 
 Haszno Score: **83**/100
@@ -1194,10 +1188,10 @@ Haszno Score: **77**/100
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (2)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [C++ Software Developer (Core System &amp; Electrical Engineering) - EL](https://haszno.com/hu/allasok/kulso/234182) – Budapest · **75**
-- [Software Engineer - IIC/OMC](https://haszno.com/hu/allasok/kulso/234180) – Budapest · **75**
+- [C++ Software Developer (Core System &amp; Electrical Engineering) - EL](https://haszno.com/hu/allasok/kulso/234182) – Budapest · **71**
+- [Software Engineer - IIC/OMC](https://haszno.com/hu/allasok/kulso/234180) – Budapest · **71**
 
 ## Silent Signal Informaciobiztonsagi Informatikai Tanacsado és Szolgáltató Kft. (1)
 

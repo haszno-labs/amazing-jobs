@@ -424,9 +424,9 @@ Haszno Score: **77**/100
 
 ## Tieto (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/739729) – Plovdiv, Bulgaria · **78**
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/739729) – Plovdiv, Bulgaria · **73**
 
 ## Ucha.se / Уча.се (1)
 

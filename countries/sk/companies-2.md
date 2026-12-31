@@ -1987,6 +1987,12 @@ Haszno Score: **75**/100
 - [Global Manager Transfer Pricing (f/m/d)](https://haszno.com/hu/allasok/kulso/587866) – Remote work · **75**
 - [Global Technical Product Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/585336) – Potvorice · **75**
 
+## Freudenberg Home and Cleaning Solutions (1)
+
+Haszno Score: **75**/100
+
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75** · 🆕
+
 ## Fronius Österreich (1)
 
 Haszno Score: **64**/100
@@ -3396,9 +3402,9 @@ Haszno Score: **79**/100
 
 ## Henkel (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **73**
+- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **68**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (31)
 
@@ -3886,10 +3892,11 @@ Haszno Score: **69**/100
 
 - [Obchodní zástupce – spojovací materiál](https://haszno.com/hu/allasok/kulso/587069) – Slovakia · **69**
 
-## HR Innovations, s. r. o. (1)
+## HR Innovations, s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **76**/100
 
+- [International Lab Manager](https://haszno.com/hu/allasok/kulso/812100) – Trnava Region · **81**
 - [International Qualification and Lab Manager](https://haszno.com/hu/allasok/kulso/549331) – Trnavský kraj · **70**
 
 ## HRC Slovakia, s.r.o. (1)
@@ -4321,9 +4328,9 @@ Haszno Score: **75**/100
 
 ## Inalfa Roof Systems Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **66**
+- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **61**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (9)
 
@@ -4818,7 +4825,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **79**/100
 
-- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **80** · 🆕
+- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **80**
 - [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
 
 ## IRDistribution, a. s. (1)
@@ -5287,7 +5294,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81**
 
 ## JOHNNY SERVIS s.r.o. (2)
 
@@ -5382,10 +5389,11 @@ Haszno Score: **67**/100
 
 - [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **67**
 
-## JYSK s.r.o. (12)
+## JYSK s.r.o. (13)
 
 Haszno Score: **77**/100
 
+- [ASISTENT/KA PREDAJA V PREDAJNI JYSK POPRAD 1280 EUR brutto + bonusy (plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/812097) – Poprad · **78**
 - [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **71**
 - [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **69**
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **72**

@@ -4733,7 +4733,7 @@ Haszno Score: **81**/100
 - [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **79**
 - [Nástrojár/ka v kovovýrobe](https://haszno.com/hu/allasok/kulso/587098) – Rastislavova 12, Nitra-Mlynárce · **82**
 
-## Clarios (13)
+## Clarios (12)
 
 Haszno Score: **59**/100
 
@@ -4742,7 +4742,6 @@ Haszno Score: **59**/100
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **52**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **52**
 - [Power Platform / Copilot Studio Platform Architect](https://haszno.com/hu/allasok/kulso/592693) – Bratislava · **52**
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **51**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **61**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **61**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **61**
@@ -5671,13 +5670,13 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80** · 🆕
-- [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Vrbové · **82** · 🆕
+- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
+- [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Vrbové · **82**
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **70**
 
 ## Danfoss Power Solutions a.s. (12)
 
@@ -5972,8 +5971,8 @@ Haszno Score: **65**/100
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **80**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **71**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **75**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **75**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **73**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **73**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64**
 - [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **57**
 - [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **57**
@@ -6249,7 +6248,7 @@ Haszno Score: **80**/100
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **79**
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **81**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **70**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **65**
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
@@ -6322,7 +6321,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76** · 🆕
+- [Junior Back Office Analyst](https://haszno.com/hu/allasok/kulso/792446) – Senec · **76**
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 
@@ -6350,9 +6349,9 @@ Haszno Score: **79**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **66**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **61**
 
 ## DIECÉZNA CHARITA NITRA (3)
 

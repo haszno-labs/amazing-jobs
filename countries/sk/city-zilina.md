@@ -191,9 +191,9 @@ Haszno Score: **72**/100
 
 ## Deloitte (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **75**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **73**
 
 ## Dentoma, spol. s r. o. (1)
 

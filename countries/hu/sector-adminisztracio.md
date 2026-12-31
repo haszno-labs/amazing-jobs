@@ -633,9 +633,9 @@ Haszno Score: **75**/100
 
 ## Iron Mountain Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Expedíciós Munkatárs](https://haszno.com/hu/allasok/kulso/499232) – Budapest · **73**
+- [Expedíciós Munkatárs](https://haszno.com/hu/allasok/kulso/499232) – Budapest · **70**
 
 ## Joker Karrier Iskolaszövetkezet (1)
 
@@ -742,9 +742,9 @@ Haszno Score: **75**/100
 
 ## Leaseplan Hungaria Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Budapest · **78**
+- [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Budapest · **76**
 
 ## Lidl Magyarország (1)
 

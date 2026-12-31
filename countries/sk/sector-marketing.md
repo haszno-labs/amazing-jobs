@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-889 open jobs · 518 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+888 open jobs · 518 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2965,13 +2965,12 @@ Haszno Score: **78**/100
 - [Operátor/ka škrobárne - náborový príspevok 900 EUR](https://haszno.com/hu/allasok/kulso/594460) – Boleráz · **72**
 - [Pracovník laboratória príjmu kukurice](https://haszno.com/hu/allasok/kulso/578903) – Boleráz · **84**
 
-## Tatry mountain resorts, a.s. (4)
+## Tatry mountain resorts, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82**
 - [Kuchár/kuchárka Hotel Galéria Bešeňová - práca na sezónu](https://haszno.com/hu/allasok/kulso/772315) – Hotel Galeria Thermal Bešeňová, Bešeňová · **86**
-- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **69**
 - [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **79**
 
 ## TDI - Kompleting, spol. s r.o. (2)

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 369 new in 24 h
+11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 318 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -879,7 +879,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **67**/100
 
-- [Byggnadsarbetare / Snickare](https://haszno.com/hu/allasok/kulso/792761) – Staffanstorp · **67** · 🆕
+- [Byggnadsarbetare / Snickare](https://haszno.com/hu/allasok/kulso/792761) – Staffanstorp · **67**
 
 ## Nordex Sverige AB (1)
 
@@ -1073,7 +1073,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **79**/100
 
-- [Serveringspersonal till asiatisk restaurang i Växjö](https://haszno.com/hu/allasok/kulso/792787) – Växjö · **78** · 🆕
+- [Serveringspersonal till asiatisk restaurang i Växjö](https://haszno.com/hu/allasok/kulso/792787) – Växjö · **78**
 - [Sushi- och wokkock till asiatisk restaurang i Växjö](https://haszno.com/hu/allasok/kulso/759629) – Växjö · **80**
 
 ## Norion Bank AB (1)
@@ -3062,7 +3062,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **72**/100
 
-- [Psykolog](https://haszno.com/hu/allasok/kulso/792775) – Upplands Väsby · **76** · 🆕
+- [Psykolog](https://haszno.com/hu/allasok/kulso/792775) – Upplands Väsby · **76**
 - [Är du vår nya kollega? Luleå Tandvård söker tandsköterska!](https://haszno.com/hu/allasok/kulso/772161) – Luleå · **74**
 - [Specialistläkare i allmänmedicin till Johannesvården](https://haszno.com/hu/allasok/kulso/758307) – Göteborg · **76**
 - [Undersköterska (tim anställd) sökes till Lidingödoktorn](https://haszno.com/hu/allasok/kulso/700274) – Lidingö · **74**
@@ -4131,7 +4131,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Sjuksköterska till neuromottagningen](https://haszno.com/hu/allasok/kulso/792767) – Linköping · **76** · 🆕
+- [Sjuksköterska till neuromottagningen](https://haszno.com/hu/allasok/kulso/792767) – Linköping · **76**
 - [Vårdadministratör till neurologiska kliniken](https://haszno.com/hu/allasok/kulso/792718) – Norrköping · **76** · 🆕
 - [Sjuksköterska till njurmedicinska mottagningen](https://haszno.com/hu/allasok/kulso/784862) – Linköping · **76**
 - [Sjuksköterska till kardiologiska kliniken](https://haszno.com/hu/allasok/kulso/779886) – Linköping · **76**
@@ -4201,7 +4201,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Biomedicinska analytiker till Laboratoriemedicin bas i Kristianstad](https://haszno.com/hu/allasok/kulso/792764) – Kristianstad · **76** · 🆕
+- [Biomedicinska analytiker till Laboratoriemedicin bas i Kristianstad](https://haszno.com/hu/allasok/kulso/792764) – Kristianstad · **76**
 - [Sjuksköterskor till Neurologiavdelning i Lund](https://haszno.com/hu/allasok/kulso/791407) – Lund · **76**
 - [Taktisk tillgångsförvaltare för nya Öresundståg till Skånetrafiken](https://haszno.com/hu/allasok/kulso/791393) – Hässleholm · **76**
 - [Sjuksköterska med teamsamordnaruppdrag till Bup vårdavdelning 2 i Malmö](https://haszno.com/hu/allasok/kulso/791321) – Malmö · **76**
@@ -4360,9 +4360,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Är du sjuksköterska med vidareutbildning inom medicinsk lymfterapi?](https://haszno.com/hu/allasok/kulso/792785) – Stockholm · **76** · 🆕
-- [Specialistläkare i Allmänmedicin, Rissne vårdcentral](https://haszno.com/hu/allasok/kulso/792770) – Sundbyberg · **76** · 🆕
-- [Är du fysioterapeut med vidareutbildning inom medicinsk lymfterapi?](https://haszno.com/hu/allasok/kulso/792760) – Stockholm · **76** · 🆕
+- [Är du sjuksköterska med vidareutbildning inom medicinsk lymfterapi?](https://haszno.com/hu/allasok/kulso/792785) – Stockholm · **76**
+- [Specialistläkare i Allmänmedicin, Rissne vårdcentral](https://haszno.com/hu/allasok/kulso/792770) – Sundbyberg · **76**
+- [Är du fysioterapeut med vidareutbildning inom medicinsk lymfterapi?](https://haszno.com/hu/allasok/kulso/792760) – Stockholm · **76**
 - [Dietist sökes till Ekerö Rehab](https://haszno.com/hu/allasok/kulso/792749) – Ekerö · **76** · 🆕
 - [Är du arbetsterapeut med vidareutbildning inom medicinsk lymfterapi?](https://haszno.com/hu/allasok/kulso/792738) – Stockholm · **76** · 🆕
 - [Fysioterapeut för projektanställning till Centrum för cancerrehabilitering](https://haszno.com/hu/allasok/kulso/792732) – Stockholm · **76** · 🆕
@@ -4570,9 +4570,9 @@ Haszno Score: **71**/100
 - [Ambulanssjuksköterskor/sjuksköterskor till Säffle, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700655) – Säffle · **71**
 - [Ambulanssjukvårdare, Prio 1 behörighet till Säffle, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700653) – Säffle · **71**
 - [Ambulanssjuksköterskor/sjuksköterskor till Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700591) – Torsby · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700568) – Filipstad · **74**
-- [Ambulanssjuksköterskor/sjuksköterskor till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700538) – Filipstad · **74**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700537) – Torsby · **74**
+- [Ambulanssjukvårdare, Prio 1 behörighet till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700568) – Filipstad · **71**
+- [Ambulanssjuksköterskor/sjuksköterskor till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700538) – Filipstad · **71**
+- [Ambulanssjukvårdare, Prio 1 behörighet till Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700537) – Torsby · **71**
 - [Elingenjör/Teknikspecialist El till Fastighetsteknik](https://haszno.com/hu/allasok/kulso/636419) – Karlstad · **74**
 - [Biträdande enhetschef till Laboratoriemedicin i Karlstad](https://haszno.com/hu/allasok/kulso/636189) – Karlstad · **74**
 - [Fysioterapeut till Fysioterapimottagningen i Arvika](https://haszno.com/hu/allasok/kulso/632784) – Arvika · **69**
@@ -4788,13 +4788,13 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Lättmatros Göteborgs Södra Skärgård](https://haszno.com/hu/allasok/kulso/792784) – Göteborg · **77** · 🆕
+- [Lättmatros Göteborgs Södra Skärgård](https://haszno.com/hu/allasok/kulso/792784) – Göteborg · **77**
 
 ## Restaurang Årstatorg AB (1)
 
 Haszno Score: **67**/100
 
-- [Restaurang biträde](https://haszno.com/hu/allasok/kulso/792789) – Stockholm · **67** · 🆕
+- [Restaurang biträde](https://haszno.com/hu/allasok/kulso/792789) – Stockholm · **67**
 
 ## Restaurang Basta Falun AB (2)
 
@@ -5113,8 +5113,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **82**/100
 
-- [Säljare till Nordby - Deltid, 30%](https://haszno.com/hu/allasok/kulso/792779) – Strömstad · **82** · 🆕
-- [Säljare till Nordby - Deltid, 15%](https://haszno.com/hu/allasok/kulso/792778) – Strömstad · **82** · 🆕
+- [Säljare till Nordby - Deltid, 30%](https://haszno.com/hu/allasok/kulso/792779) – Strömstad · **82**
+- [Säljare till Nordby - Deltid, 15%](https://haszno.com/hu/allasok/kulso/792778) – Strömstad · **82**
 
 ## Rustabo Sverige AB (2)
 
@@ -5946,7 +5946,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Taxiförare HELTID - till ny kund i Stockholm!](https://haszno.com/hu/allasok/kulso/792783) – Stockholm · **86** · 🆕
+- [Taxiförare HELTID - till ny kund i Stockholm!](https://haszno.com/hu/allasok/kulso/792783) – Stockholm · **86**
 - [Servicetekniker inom säkerhetsbranschen - Malmö](https://haszno.com/hu/allasok/kulso/792751) – Malmö · **84** · 🆕
 - [Vi söker C-Chaufförer - Heltid - Malmö](https://haszno.com/hu/allasok/kulso/792745) – Malmö · **84** · 🆕
 - [CE-chaufför – nattjobb i Bålsta – Heltid](https://haszno.com/hu/allasok/kulso/787435) – Håbo · **84**

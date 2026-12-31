@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+29 open jobs · 22 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnoki Talajvedelmi Laboratorium Kft. – Szolnok · **78** · 🆕
 
 ## ALDI (2)
 
@@ -127,7 +123,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnok · **78** · 🆕
+- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/794330) – Szolnok · **78**
 
 ## Szolnoki Tankerületi Központ (1)
 

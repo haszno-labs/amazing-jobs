@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -370,10 +370,10 @@ Haszno Score: **62**/100
 
 ## Roku (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/805617) – Boston, MA · remote · **78** · 🆕
-- [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/739731) – Austin, TX · remote · **78**
+- [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/739731) – Austin, TX · remote · **73**
 
 ## Rolando Cantu (1)
 
@@ -2832,9 +2832,9 @@ Haszno Score: **65**/100
 
 ## Skydance (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/739732) – New York, NY · **76**
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/739732) – New York, NY · **71**
 
 ## SKYGEN (2)
 

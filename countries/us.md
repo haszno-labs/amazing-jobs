@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (410)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (401)
 
 - [QA Test Engineer](https://haszno.com/hu/allasok/kulso/808152) – VivSoft Technologies – United States · **77** · 🆕
 - [Senior Accessibility Specialist](https://haszno.com/hu/allasok/kulso/808151) – Miles Partnership – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Utilization Management RN FML](https://haszno.com/hu/allasok/kulso/808206) – Franciscan Missionaries of Our Lady Health System – United States · **70** · 🆕
 - [Mobile App Engineer](https://haszno.com/hu/allasok/kulso/808208) – Eventeny – United States · **70** · 🆕
 - [Director, Customer Onboarding &amp; Professional Services](https://haszno.com/hu/allasok/kulso/808209) – Boulevard – United States · **75** · 🆕
-- … 370 more, marked 🆕 in the company list (all parts)
+- … 361 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -3328,7 +3328,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Account Manager, Majors](https://haszno.com/hu/allasok/kulso/799911) – United States · remote · **82** · 🆕
+- [Account Manager, Majors](https://haszno.com/hu/allasok/kulso/799911) – United States · remote · **82**
 - [Account Executive, Mid City (Southeast)](https://haszno.com/hu/allasok/kulso/630762) – United States · remote · **71**
 - [Air Account Executive](https://haszno.com/hu/allasok/kulso/630759) – United States · remote · **75**
 

@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 106 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Agency Partner Manager - Manchester, Remote](https://haszno.com/hu/allasok/kulso/808159) – Okendo – United Kingdom · **75** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/808182) – Cera Care – United Kingdom · **73** · 🆕
@@ -36,19 +36,6 @@
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/799679) – Lemonade – United Kingdom · remote · **78** · 🆕
 - [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/805444) – eFinancialCareers – London · **78** · 🆕
 - [HR Administrator - Ongoing Temp](https://haszno.com/hu/allasok/kulso/805445) – eFinancialCareers – London · **76** · 🆕
-- [AI Automation Engineer at AI startup (£60-65k)](https://haszno.com/hu/allasok/kulso/792456) – Jumpstart – London Area, United Kingdom · **75** · 🆕
-- [Seasonal Ecologist - Peterborough](https://haszno.com/hu/allasok/kulso/805447) – Jacobs Solutions – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Birmingham](https://haszno.com/hu/allasok/kulso/805446) – Jacobs Solutions – Birmingham · **76** · 🆕
-- [Temporary Works Design Engineer](https://haszno.com/hu/allasok/kulso/805448) – Kier Group – Birmingham · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805449) – Elior UK – Llandudno · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805450) – Elior UK – Worthing · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805451) – Elior UK – Dundee · **76** · 🆕
-- [Casual Front of House Assistant](https://haszno.com/hu/allasok/kulso/805453) – Elior UK – Paisley · **76** · 🆕
-- [Casual Food Service Assistant](https://haszno.com/hu/allasok/kulso/805452) – Elior UK – Glasgow · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805459) – Elior UK – London · **76** · 🆕
-- [Casual Night Porter](https://haszno.com/hu/allasok/kulso/805457) – Elior UK – Isle of Benbecula · **78** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805455) – Elior UK – New Milton · **76** · 🆕
-- … 66 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -2805,54 +2792,54 @@ Haszno Score: **88**/100
 
 Haszno Score: **76**/100
 
-- [Casual Mobile Catering Assistant](https://haszno.com/hu/allasok/kulso/805819) – Hockley · **74** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805818) – Birmingham · **76** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805817) – Beccles · **76** · 🆕
-- [Casual Barista](https://haszno.com/hu/allasok/kulso/805816) – London · **74** · 🆕
-- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805748) – London · **76** · 🆕
-- [)Casual Warehouse Cleaner (Nights)](https://haszno.com/hu/allasok/kulso/805747) – Reading · **80** · 🆕
-- [Casual Relief Chef](https://haszno.com/hu/allasok/kulso/805746) – Runcorn · **74** · 🆕
-- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805745) – London · **78** · 🆕
-- [Casual Matchday Manager](https://haszno.com/hu/allasok/kulso/805743) – London · **76** · 🆕
-- [Casual Cook](https://haszno.com/hu/allasok/kulso/805742) – Glossop · **76** · 🆕
-- [Casual Matchday Bar Staff](https://haszno.com/hu/allasok/kulso/805740) – London · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805739) – Isle of Benbecula · **78** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805738) – Braintree · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805737) – Llanelli · **80** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805736) – St. Neots · **76** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805735) – Greenford · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805734) – Grimsby · **76** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805733) – Brighton · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805732) – Llanelli · **80** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805730) – Bristol · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805729) – Milton Keynes · **76** · 🆕
-- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805728) – Glasgow · **76** · 🆕
-- [Casual Food Service Assistant](https://haszno.com/hu/allasok/kulso/805727) – Loughborough · **78** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805726) – Tadcaster · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805725) – Towcester · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805659) – Southampton · **78** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805658) – Milton Keynes · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805657) – Croydon · **74** · 🆕
-- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805656) – Glasgow · **78** · 🆕
-- [Casual Mobile Catering Assistant](https://haszno.com/hu/allasok/kulso/805654) – Clacton-on-Sea · **74** · 🆕
-- [Casual Sous Chef](https://haszno.com/hu/allasok/kulso/805653) – Towcester · **76** · 🆕
-- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805652) – Braintree · **78** · 🆕
-- [Matchday &amp; Events Casual Chef](https://haszno.com/hu/allasok/kulso/805464) – London · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805463) – Shrewsbury · **76** · 🆕
-- [Casual Project Administrator – Supplier Transformation](https://haszno.com/hu/allasok/kulso/805462) – London · **76** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805461) – Bournemouth · **76** · 🆕
-- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805460) – Southampton · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805459) – London · **76** · 🆕
-- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805458) – Dundee · **78** · 🆕
-- [Casual Night Porter](https://haszno.com/hu/allasok/kulso/805457) – Isle of Benbecula · **78** · 🆕
-- [Casual Night Coffee Shop Assistant](https://haszno.com/hu/allasok/kulso/805456) – Nottingham · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805455) – New Milton · **76** · 🆕
-- [Casual Kitchen Assistant](https://haszno.com/hu/allasok/kulso/805454) – Burgess Hill · **76** · 🆕
-- [Casual Front of House Assistant](https://haszno.com/hu/allasok/kulso/805453) – Paisley · **76** · 🆕
-- [Casual Food Service Assistant](https://haszno.com/hu/allasok/kulso/805452) – Glasgow · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805451) – Dundee · **76** · 🆕
-- [Casual Chef](https://haszno.com/hu/allasok/kulso/805450) – Worthing · **76** · 🆕
-- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805449) – Llandudno · **76** · 🆕
+- [Casual Mobile Catering Assistant](https://haszno.com/hu/allasok/kulso/805819) – Hockley · **74**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805818) – Birmingham · **76**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805817) – Beccles · **76**
+- [Casual Barista](https://haszno.com/hu/allasok/kulso/805816) – London · **74**
+- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805748) – London · **76**
+- [)Casual Warehouse Cleaner (Nights)](https://haszno.com/hu/allasok/kulso/805747) – Reading · **80**
+- [Casual Relief Chef](https://haszno.com/hu/allasok/kulso/805746) – Runcorn · **74**
+- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805745) – London · **78**
+- [Casual Matchday Manager](https://haszno.com/hu/allasok/kulso/805743) – London · **76**
+- [Casual Cook](https://haszno.com/hu/allasok/kulso/805742) – Glossop · **76**
+- [Casual Matchday Bar Staff](https://haszno.com/hu/allasok/kulso/805740) – London · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805739) – Isle of Benbecula · **78**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805738) – Braintree · **76**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805737) – Llanelli · **80**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805736) – St. Neots · **76**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805735) – Greenford · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805734) – Grimsby · **76**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805733) – Brighton · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805732) – Llanelli · **80**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805730) – Bristol · **76**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805729) – Milton Keynes · **76**
+- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805728) – Glasgow · **76**
+- [Casual Food Service Assistant](https://haszno.com/hu/allasok/kulso/805727) – Loughborough · **78**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805726) – Tadcaster · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805725) – Towcester · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805659) – Southampton · **78**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805658) – Milton Keynes · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805657) – Croydon · **74**
+- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805656) – Glasgow · **78**
+- [Casual Mobile Catering Assistant](https://haszno.com/hu/allasok/kulso/805654) – Clacton-on-Sea · **74**
+- [Casual Sous Chef](https://haszno.com/hu/allasok/kulso/805653) – Towcester · **76**
+- [Casual Cleaner](https://haszno.com/hu/allasok/kulso/805652) – Braintree · **78**
+- [Matchday &amp; Events Casual Chef](https://haszno.com/hu/allasok/kulso/805464) – London · **76**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805463) – Shrewsbury · **76**
+- [Casual Project Administrator – Supplier Transformation](https://haszno.com/hu/allasok/kulso/805462) – London · **76**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805461) – Bournemouth · **76**
+- [Casual General Assistant](https://haszno.com/hu/allasok/kulso/805460) – Southampton · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805459) – London · **76**
+- [Casual Kitchen Porter](https://haszno.com/hu/allasok/kulso/805458) – Dundee · **78**
+- [Casual Night Porter](https://haszno.com/hu/allasok/kulso/805457) – Isle of Benbecula · **78**
+- [Casual Night Coffee Shop Assistant](https://haszno.com/hu/allasok/kulso/805456) – Nottingham · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805455) – New Milton · **76**
+- [Casual Kitchen Assistant](https://haszno.com/hu/allasok/kulso/805454) – Burgess Hill · **76**
+- [Casual Front of House Assistant](https://haszno.com/hu/allasok/kulso/805453) – Paisley · **76**
+- [Casual Food Service Assistant](https://haszno.com/hu/allasok/kulso/805452) – Glasgow · **76**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805451) – Dundee · **76**
+- [Casual Chef](https://haszno.com/hu/allasok/kulso/805450) – Worthing · **76**
+- [Casual Catering Assistant](https://haszno.com/hu/allasok/kulso/805449) – Llandudno · **76**
 
 ## Elix Sourcing Solutions Limited (7)
 
@@ -3407,9 +3394,9 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [Graduate Design Engineer 2027 - Temporary Works](https://haszno.com/hu/allasok/kulso/805731) – Northwich · **82** · 🆕
-- [Temporary Works Design Engineer](https://haszno.com/hu/allasok/kulso/805650) – Normanton · **80** · 🆕
-- [Temporary Works Senior Design Engineer](https://haszno.com/hu/allasok/kulso/805465) – Northwich · **82** · 🆕
+- [Graduate Design Engineer 2027 - Temporary Works](https://haszno.com/hu/allasok/kulso/805731) – Northwich · **82**
+- [Temporary Works Design Engineer](https://haszno.com/hu/allasok/kulso/805650) – Normanton · **80**
+- [Temporary Works Senior Design Engineer](https://haszno.com/hu/allasok/kulso/805465) – Northwich · **82**
 
 ## Gap Technical (1)
 
@@ -4682,18 +4669,18 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Seasonal Ecologist - Edinburgh](https://haszno.com/hu/allasok/kulso/805649) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Glasgow](https://haszno.com/hu/allasok/kulso/805648) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Cardiff](https://haszno.com/hu/allasok/kulso/805647) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Manchester](https://haszno.com/hu/allasok/kulso/805646) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Newcastle](https://haszno.com/hu/allasok/kulso/805645) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Leeds](https://haszno.com/hu/allasok/kulso/805644) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - London](https://haszno.com/hu/allasok/kulso/805643) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Reading](https://haszno.com/hu/allasok/kulso/805642) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Norwich](https://haszno.com/hu/allasok/kulso/805641) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Bristol](https://haszno.com/hu/allasok/kulso/805640) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Peterborough](https://haszno.com/hu/allasok/kulso/805447) – Birmingham · **76** · 🆕
-- [Seasonal Ecologist - Birmingham](https://haszno.com/hu/allasok/kulso/805446) – Birmingham · **76** · 🆕
+- [Seasonal Ecologist - Edinburgh](https://haszno.com/hu/allasok/kulso/805649) – Birmingham · **76**
+- [Seasonal Ecologist - Glasgow](https://haszno.com/hu/allasok/kulso/805648) – Birmingham · **76**
+- [Seasonal Ecologist - Cardiff](https://haszno.com/hu/allasok/kulso/805647) – Birmingham · **76**
+- [Seasonal Ecologist - Manchester](https://haszno.com/hu/allasok/kulso/805646) – Birmingham · **76**
+- [Seasonal Ecologist - Newcastle](https://haszno.com/hu/allasok/kulso/805645) – Birmingham · **76**
+- [Seasonal Ecologist - Leeds](https://haszno.com/hu/allasok/kulso/805644) – Birmingham · **76**
+- [Seasonal Ecologist - London](https://haszno.com/hu/allasok/kulso/805643) – Birmingham · **76**
+- [Seasonal Ecologist - Reading](https://haszno.com/hu/allasok/kulso/805642) – Birmingham · **76**
+- [Seasonal Ecologist - Norwich](https://haszno.com/hu/allasok/kulso/805641) – Birmingham · **76**
+- [Seasonal Ecologist - Bristol](https://haszno.com/hu/allasok/kulso/805640) – Birmingham · **76**
+- [Seasonal Ecologist - Peterborough](https://haszno.com/hu/allasok/kulso/805447) – Birmingham · **76**
+- [Seasonal Ecologist - Birmingham](https://haszno.com/hu/allasok/kulso/805446) – Birmingham · **76**
 
 ## Jade Recruitment Ltd (1)
 
@@ -4772,7 +4759,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [AI Automation Engineer at AI startup (£60-65k)](https://haszno.com/hu/allasok/kulso/792456) – London Area, United Kingdom · **75** · 🆕
+- [AI Automation Engineer at AI startup (£60-65k)](https://haszno.com/hu/allasok/kulso/792456) – London Area, United Kingdom · **75**
 
 ## Just IT (4)
 
@@ -4924,11 +4911,11 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Temporary Works Coordinator](https://haszno.com/hu/allasok/kulso/805744) – Newcastle Upon Tyne · **80** · 🆕
-- [Senior Temporary Works Engineer](https://haszno.com/hu/allasok/kulso/805661) – Birmingham · **74** · 🆕
-- [Principal Temporary Works Engineer](https://haszno.com/hu/allasok/kulso/805660) – Birmingham · **74** · 🆕
-- [Temporary Works Coordinator](https://haszno.com/hu/allasok/kulso/805655) – Plymouth · **74** · 🆕
-- [Temporary Works Design Engineer](https://haszno.com/hu/allasok/kulso/805448) – Birmingham · **76** · 🆕
+- [Temporary Works Coordinator](https://haszno.com/hu/allasok/kulso/805744) – Newcastle Upon Tyne · **80**
+- [Senior Temporary Works Engineer](https://haszno.com/hu/allasok/kulso/805661) – Birmingham · **74**
+- [Principal Temporary Works Engineer](https://haszno.com/hu/allasok/kulso/805660) – Birmingham · **74**
+- [Temporary Works Coordinator](https://haszno.com/hu/allasok/kulso/805655) – Plymouth · **74**
+- [Temporary Works Design Engineer](https://haszno.com/hu/allasok/kulso/805448) – Birmingham · **76**
 
 ## Kingdom People (2)
 
@@ -6318,10 +6305,10 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805639) – Hatfield · **76** · 🆕
-- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805638) – Wirral · **78** · 🆕
-- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805637) – Milton Keynes · **78** · 🆕
-- [Painter and Decorator (Temp)](https://haszno.com/hu/allasok/kulso/805468) – Chessington · **76** · 🆕
+- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805639) – Hatfield · **76**
+- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805638) – Wirral · **78**
+- [Casual Security Officer](https://haszno.com/hu/allasok/kulso/805637) – Milton Keynes · **78**
+- [Painter and Decorator (Temp)](https://haszno.com/hu/allasok/kulso/805468) – Chessington · **76**
 
 ## Office Angels (48)
 
@@ -7463,3 +7450,35 @@ Haszno Score: **72**/100
 
 - [CNC Miller Programmer](https://haszno.com/hu/allasok/kulso/556119) – Havant · **71**
 - [Welder Fabricator](https://haszno.com/hu/allasok/kulso/556099) – Droitwich · **73**
+
+## Recruitment Solutions (North West) Ltd (4)
+
+Haszno Score: **82**/100
+
+- [Business Administrator](https://haszno.com/hu/allasok/kulso/621871) – Middleton · **84**
+- [Business Development Executive](https://haszno.com/hu/allasok/kulso/621759) – Yeovil · **80**
+- [Inside Sales Advisor](https://haszno.com/hu/allasok/kulso/565349) – Oldham · **81**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/557679) – Bury · **81**
+
+## RecruitmentRevolution.com (6)
+
+Haszno Score: **77**/100
+
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621645) – Windsor · **76**
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621639) – West London · **76**
+- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621577) – Reading · **76**
+- [Junior Software Developer - Tech Powering Legal Sector](https://haszno.com/hu/allasok/kulso/619957) – Birmingham · **78**
+- [Senior Technical Support Lead (3rd Line Escalation)](https://haszno.com/hu/allasok/kulso/618845) – Birmingham · **78**
+- [B2B Marketing Coordinator - Analytics / Intelligence Software for Telecoms](https://haszno.com/hu/allasok/kulso/617138) – Uxbridge · **76**
+
+## RecruitmentService.uk (1)
+
+Haszno Score: **73**/100
+
+- [Automated Gate Engineer](https://haszno.com/hu/allasok/kulso/618470) – Woking · **73**
+
+## RecruitMyMom (1)
+
+Haszno Score: **65**/100
+
+- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**

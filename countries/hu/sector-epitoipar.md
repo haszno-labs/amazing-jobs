@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-287 open jobs · 202 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+287 open jobs · 202 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [IRÁNYÍTÁSTECHNIKAI MŰSZERÉSZ](https://haszno.com/hu/allasok/kulso/810167) – SCADA GROUP – Nagyhegyes · **70** · 🆕
 - [Villamos Távvezetéki Tervezőmérnök](https://haszno.com/hu/allasok/kulso/807927) – MVM – Budapest · **84** · 🆕
@@ -13,7 +13,6 @@
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 - [Épületkarbantartó technikus](https://haszno.com/hu/allasok/kulso/794325) – Facility Concept Kft. – Budapest · **78** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/794388) – Ipartechnologia Kft. – Tiszaújváros · **78** · 🆕
-- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Rack Auto Kft. – Székesfehérvár · **78** · 🆕
 
 ## AFRY (1)
 
@@ -967,7 +966,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Székesfehérvár · **78** · 🆕
+- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/794331) – Székesfehérvár · **78**
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1210,8 +1209,8 @@ Haszno Score: **72**/100
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/769668) – Kecskemét · **77**
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **72**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **72**
-- [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **64**
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **64**
+- [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **62**
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **62**
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **70**
 - [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **70**
 

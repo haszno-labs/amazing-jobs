@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 369 new in 24 h
+11,980 open jobs · 2,707 companies · Haszno Score 76/100 · 🆕 318 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (369)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (318)
 
 - [Erfaren IT-ingenjör inom nätverk och systemutveckling till Remeo AB](https://haszno.com/hu/allasok/kulso/810937) – QRIOS AB – Stockholm · **77** · 🆕
 - [Arbetsledare, Burger King Årsta](https://haszno.com/hu/allasok/kulso/810936) – B.King Group AB – Stockholm · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Sjuksköterska sökes till onkologisk slutenvård i Sundsvall feb–maj](https://haszno.com/hu/allasok/kulso/807904) – Sanandum AB – Sundsvall · **84** · 🆕
 - [Anestesisjuksköterska sökes till operationsverksamhet i Borås jan 2027](https://haszno.com/hu/allasok/kulso/807903) – Sanandum AB – Borås · **82** · 🆕
 - [Svetsare med resemontörskompetens](https://haszno.com/hu/allasok/kulso/807902) – MK Manning AB – Karlstad · **82** · 🆕
-- … 329 more, marked 🆕 in the company list (all parts)
+- … 278 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1262,8 +1262,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **85**/100
 
-- [Allakando läxhjälp Skärholmen, privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/792669) – Stockholm · **86** · 🆕
-- [Allakando läxhjälp Vega, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/792668) – Haninge · **86** · 🆕
+- [Allakando läxhjälp Skärholmen, privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/792669) – Stockholm · **86**
+- [Allakando läxhjälp Vega, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/792668) – Haninge · **86**
 - [Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Kemi](https://haszno.com/hu/allasok/kulso/792660) – Uppsala · **86** · 🆕
 - [Allakando läxhjälp Årjäng, privatlärare 1-2 lektioner/vecka, Svenska](https://haszno.com/hu/allasok/kulso/792659) – Årjäng · **86** · 🆕
 - [Allakando läxhjälp Lund, privatlärare, Tyska](https://haszno.com/hu/allasok/kulso/792656) – Lund · **86** · 🆕
@@ -2381,10 +2381,10 @@ Haszno Score: **77**/100
 
 Haszno Score: **83**/100
 
-- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Malmö!](https://haszno.com/hu/allasok/kulso/792681) – Malmö · **84** · 🆕
-- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Helsingbo](https://haszno.com/hu/allasok/kulso/792680) – Helsingborg · **84** · 🆕
-- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Kristians](https://haszno.com/hu/allasok/kulso/792679) – Kristianstad · **84** · 🆕
-- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Karlskron](https://haszno.com/hu/allasok/kulso/792677) – Karlskrona · **84** · 🆕
+- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Malmö!](https://haszno.com/hu/allasok/kulso/792681) – Malmö · **84**
+- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Helsingbo](https://haszno.com/hu/allasok/kulso/792680) – Helsingborg · **84**
+- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Kristians](https://haszno.com/hu/allasok/kulso/792679) – Kristianstad · **84**
+- [Säsongsanställd Fastighetsskötare till Axcell Fastighetspartner i Karlskron](https://haszno.com/hu/allasok/kulso/792677) – Karlskrona · **84**
 - [Fastighetsskötare till Axcell Fastighetspartner i Kalmar!](https://haszno.com/hu/allasok/kulso/606409) – Kalmar · **77**
 
 ## Axel Arigato AB (1)
@@ -2744,7 +2744,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [ICA Kvantum Tumba söker Kassachef &amp; Kassaledare förbutik](https://haszno.com/hu/allasok/kulso/792758) – Stockholm · **82** · 🆕
+- [ICA Kvantum Tumba söker Kassachef &amp; Kassaledare förbutik](https://haszno.com/hu/allasok/kulso/792758) – Stockholm · **82**
 - [Morgonpigga varuplockare till ICA-butiker i Göteborg](https://haszno.com/hu/allasok/kulso/792655) – Göteborg · **82** · 🆕
 - [Extrajobb i delikatessdisk på ICA-butiker i Stockholm](https://haszno.com/hu/allasok/kulso/792654) – Stockholm · **82** · 🆕
 - [Är du student och vill jobba extra på ICA-butiker?](https://haszno.com/hu/allasok/kulso/792653) – Landskrona · **82** · 🆕
@@ -5266,9 +5266,9 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Elgiganten Örebro söker Department Manager Sales för vitvaror och Epoq-kök!](https://haszno.com/hu/allasok/kulso/792782) – Örebro · **76** · 🆕
-- [Elgiganten Örebro söker Department Manager Sales](https://haszno.com/hu/allasok/kulso/792777) – Örebro · **76** · 🆕
-- [Elgiganten Södertälje söker vikarierande Sales Advisor](https://haszno.com/hu/allasok/kulso/792773) – Södertälje · **76** · 🆕
+- [Elgiganten Örebro söker Department Manager Sales för vitvaror och Epoq-kök!](https://haszno.com/hu/allasok/kulso/792782) – Örebro · **76**
+- [Elgiganten Örebro söker Department Manager Sales](https://haszno.com/hu/allasok/kulso/792777) – Örebro · **76**
+- [Elgiganten Södertälje söker vikarierande Sales Advisor](https://haszno.com/hu/allasok/kulso/792773) – Södertälje · **76**
 - [Elgiganten Uppsala söker Sales Advisor till Tech](https://haszno.com/hu/allasok/kulso/775785) – Uppsala · **76**
 - [Elgiganten Uppsala söker Sales Advisor Vitvaror](https://haszno.com/hu/allasok/kulso/758418) – Uppsala · **76**
 - [Elgiganten Mora Phonehouse söker Sales Advisor 50%](https://haszno.com/hu/allasok/kulso/758399) – Mora · **76**
@@ -5683,7 +5683,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Pool Club Supervisor](https://haszno.com/hu/allasok/kulso/792766) – Landskrona · **82** · 🆕
+- [Pool Club Supervisor](https://haszno.com/hu/allasok/kulso/792766) – Landskrona · **82**
 - [Sommarjobba på Ystad Saltsjöbad, Shuffle &amp; Villan!](https://haszno.com/hu/allasok/kulso/701613) – Ystad · **77**
 - [Barsupervisor till Club Room](https://haszno.com/hu/allasok/kulso/607381) – Härryda · **75**
 
@@ -5845,7 +5845,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Svetsare till Uddcomb](https://haszno.com/hu/allasok/kulso/792768) – Karlskrona · **84** · 🆕
+- [Svetsare till Uddcomb](https://haszno.com/hu/allasok/kulso/792768) – Karlskrona · **84**
 - [Operativ inköpare till industriföretag i Ludvika](https://haszno.com/hu/allasok/kulso/789441) – Ludvika · **84**
 - [Coromatic i Östersund söker en verifikationstekniker](https://haszno.com/hu/allasok/kulso/779956) – Östersund · **84**
 - [Produktionsledare \| Hajon Skjutdörrar](https://haszno.com/hu/allasok/kulso/778259) – Göteborg · **84**
@@ -6235,7 +6235,7 @@ Haszno Score: **81**/100
 - [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/700726) – Vadstena · **79**
 - [Vaktmästare till First Camp](https://haszno.com/hu/allasok/kulso/700725) – Vadstena · **79**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/700724) – Vadstena · **79**
-- [Campingmedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/700533) – Västerås · **82**
+- [Campingmedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/700533) – Västerås · **79**
 - [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/700527) – Västerås · **82**
 - [Bistromedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/700526) – Västerås · **82**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/700525) – Västerås · **82**

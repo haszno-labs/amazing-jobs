@@ -1,42 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 106 new in 24 h
+4,744 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Recruitment Solutions (North West) Ltd (4)
-
-Haszno Score: **82**/100
-
-- [Business Administrator](https://haszno.com/hu/allasok/kulso/621871) – Middleton · **84**
-- [Business Development Executive](https://haszno.com/hu/allasok/kulso/621759) – Yeovil · **80**
-- [Inside Sales Advisor](https://haszno.com/hu/allasok/kulso/565349) – Oldham · **81**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/557679) – Bury · **81**
-
-## RecruitmentRevolution.com (6)
-
-Haszno Score: **77**/100
-
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621645) – Windsor · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621639) – West London · **76**
-- [Textile &amp; Fabric Designer - Luxury Interiors &amp; Furnishing](https://haszno.com/hu/allasok/kulso/621577) – Reading · **76**
-- [Junior Software Developer - Tech Powering Legal Sector](https://haszno.com/hu/allasok/kulso/619957) – Birmingham · **78**
-- [Senior Technical Support Lead (3rd Line Escalation)](https://haszno.com/hu/allasok/kulso/618845) – Birmingham · **78**
-- [B2B Marketing Coordinator - Analytics / Intelligence Software for Telecoms](https://haszno.com/hu/allasok/kulso/617138) – Uxbridge · **76**
-
-## RecruitmentService.uk (1)
-
-Haszno Score: **73**/100
-
-- [Automated Gate Engineer](https://haszno.com/hu/allasok/kulso/618470) – Woking · **73**
-
-## RecruitMyMom (1)
-
-Haszno Score: **65**/100
-
-- [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – United Kingdom · **65**
 
 ## Red 5 People Ltd (11)
 
@@ -913,7 +881,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Senior Residential Childcare Support Worker - Temp to Perm (12 Weeks)](https://haszno.com/hu/allasok/kulso/805651) – Goole · **81** · 🆕
+- [Senior Residential Childcare Support Worker - Temp to Perm (12 Weeks)](https://haszno.com/hu/allasok/kulso/805651) – Goole · **81**
 
 ## Sharp Consultancy (2)
 
@@ -2391,10 +2359,10 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805815) – Paisley · **78** · 🆕
-- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805724) – Leicester · **78** · 🆕
-- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805467) – Gateshead · **78** · 🆕
-- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805466) – Belfast · **78** · 🆕
+- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805815) – Paisley · **78**
+- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805724) – Leicester · **78**
+- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805467) – Gateshead · **78**
+- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805466) – Belfast · **78**
 
 ## Well Placed HR (2)
 

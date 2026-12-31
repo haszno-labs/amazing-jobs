@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-104 open jobs · 74 companies · Haszno Score 73/100
+105 open jobs · 75 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -165,6 +165,12 @@ Haszno Score: **77**/100
 Haszno Score: **67**/100
 
 - [Predajca remeselných potravín so zodpovednosťou za chod marketu Beňovský v Spišskej Sobote (objednávky, sklady, predaj, administratíva)](https://haszno.com/hu/allasok/kulso/591903) – Poprad · **67**
+
+## JYSK s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [ASISTENT/KA PREDAJA V PREDAJNI JYSK POPRAD 1280 EUR brutto + bonusy (plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/812097) – Poprad · **78**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 

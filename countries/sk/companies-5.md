@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
-## VIPERA, s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Rozvozvoz balíkov do balíkoboxov - Žilina - na živnosť alebo s.r.o.](https://haszno.com/hu/allasok/kulso/582099) – Žilinský kraj · **74**
-
 ## VIPO a. s. (5)
 
 Haszno Score: **75**/100
@@ -1053,6 +1047,12 @@ Haszno Score: **74**/100
 - [Administratívny pracovník / Administratívna pracovníčka oddelenia HR so znalosťou anglického jazyka](https://haszno.com/hu/allasok/kulso/595211) – Rimavská Sobota · **70**
 - [Údržbár/Údržbárka budov a zariadení](https://haszno.com/hu/allasok/kulso/579105) – Rimavská Sobota · **77**
 
+## Yusen Logistics (1)
+
+Haszno Score: **80**/100
+
+- [Head of Operations, Land Transport, CZ&amp;SK](https://haszno.com/hu/allasok/kulso/812096) – Senec · **80**
+
 ## YVEX, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -1515,9 +1515,9 @@ Haszno Score: **81**/100
 
 ## ZKW (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **64**
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **59**
 
 ## ZKW Slovakia s.r.o. (4)
 

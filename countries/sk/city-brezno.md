@@ -1,6 +1,6 @@
 # Brezno · Slovakia – Szlovákia
 
-16 open jobs · 11 companies · Haszno Score 73/100
+15 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,11 +54,10 @@ Haszno Score: **81**/100
 
 - [Osobný bankár - Brezno (M/Ž)](https://haszno.com/hu/allasok/kulso/576818) – Brezno · **81**
 
-## Tatry mountain resorts, a.s. (3)
+## Tatry mountain resorts, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [HĽADÁME POSILU DO TÍMU TATRY MOTION - Predaj/Obsluha požičovne](https://haszno.com/hu/allasok/kulso/585636) – Tatry Motion - CHopok JUH, Brezno · **69**
 - [Zimná Brigáda\: Masér/ka – horský Hotel SRDIEČKO](https://haszno.com/hu/allasok/kulso/575364) – Brezno · **79**
 - [Pomocná sila do kuchyne (m/ž) horský Hotel Srdiečko](https://haszno.com/hu/allasok/kulso/574653) – Hotel Srdiečko\*\*\*, Brezno · **77**
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+10,604 open jobs · 7,602 companies · Haszno Score 72/100 · 🆕 401 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1632,9 +1632,9 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Commercial Counsel - US](https://haszno.com/hu/allasok/kulso/799915) – United States · remote · **82** · 🆕
-- [Account Executive - Enterprise - Financial Services](https://haszno.com/hu/allasok/kulso/799910) – United States · remote · **82** · 🆕
-- [Account Executive - Enterprise - Consumer Brands](https://haszno.com/hu/allasok/kulso/799908) – United States · remote · **82** · 🆕
+- [Commercial Counsel - US](https://haszno.com/hu/allasok/kulso/799915) – United States · remote · **82**
+- [Account Executive - Enterprise - Financial Services](https://haszno.com/hu/allasok/kulso/799910) – United States · remote · **82**
+- [Account Executive - Enterprise - Consumer Brands](https://haszno.com/hu/allasok/kulso/799908) – United States · remote · **82**
 
 ## Elhannon Wholesale Nursery, Inc. (1)
 

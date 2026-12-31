@@ -204,9 +204,9 @@ Haszno Score: **79**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **80**
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **78**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 
 ## Opella (1)

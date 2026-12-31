@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-52 open jobs · 34 companies · Haszno Score 77/100
+51 open jobs · 33 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,9 +102,9 @@ Haszno Score: **72**/100
 
 ## Idak Food Group AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **65**
+- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **63**
 
 ## Jobot (1)
 
@@ -157,12 +157,6 @@ Haszno Score: **73**/100
 
 - [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **70**
 - [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **75**
-
-## Raiffeisen Bank Polska S.A. (1)
-
-Haszno Score: **74**/100
-
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **74**
 
 ## Rogue Credit Union (1)
 

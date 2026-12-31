@@ -1,14 +1,13 @@
 # IT · Slovakia – Szlovákia
 
-543 open jobs · 252 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+543 open jobs · 252 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/809001) – VOLKSWAGEN GROUP SERVICES, s.r.o. – Slovakia · remote · **84** · 🆕
 - [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – ESET, spol. s r.o. – Bratislava · **66** · 🆕
-- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -351,7 +350,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80** · 🆕
+- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## Datacomp s.r.o. (1)
@@ -1344,9 +1343,9 @@ Haszno Score: **61**/100
 
 ## SAP (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **75**
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **70**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (2)
 
@@ -1678,9 +1677,9 @@ Haszno Score: **68**/100
 
 ## Unique People Košice (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **68**
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **63**
 
 ## Unlimit Recruitment, s.r.o. (3)
 

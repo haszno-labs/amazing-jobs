@@ -1,12 +1,8 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-120 open jobs · 42 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+120 open jobs · 42 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 
 ## Alpin Consulting s.r.o. (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80** · 🆕
+- [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
 
 ## Danfoss Power Solutions a.s. (10)

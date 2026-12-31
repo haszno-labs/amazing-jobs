@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-16 open jobs · 13 companies · Haszno Score 77/100
+15 open jobs · 12 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,9 +78,3 @@ Haszno Score: **70**/100
 Haszno Score: **86**/100
 
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **86**
-
-## UniCredit Group (1)
-
-Haszno Score: **67**/100
-
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **67**

@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,482 open jobs · 1,268 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+3,480 open jobs · 1,268 companies · Haszno Score 74/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -491,13 +491,12 @@ Haszno Score: **73**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **74**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **70**
 
-## Valsoft Corporation (3)
+## Valsoft Corporation (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **81**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **72**
-- [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **70**
 
 ## Valutico (2)
 

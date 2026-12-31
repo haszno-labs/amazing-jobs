@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,370 open jobs · 883 companies · Haszno Score 75/100 · 🆕 108 new in 24 h
+2,370 open jobs · 883 companies · Haszno Score 75/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (105)
 
 - [Werkstudent (m/w/d) - Human Resources](https://haszno.com/hu/allasok/kulso/807945) – Gusti Leder GmbH – Rostock, Mecklenburg-Vorpommern, Deutschland · **86** · 🆕
 - [Senior Data Scientist - Research EU/UK (m/f/x)](https://haszno.com/hu/allasok/kulso/807944) – Makersite GmbH – Remote job, Remote · **86** · 🆕
@@ -46,7 +46,7 @@
 - [Strategic Account Executive - Germany](https://haszno.com/hu/allasok/kulso/807978) – Zip – Remote - Germany · **82** · 🆕
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/808321) – Mindrift – Germany · **77** · 🆕
 - [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/807981) – Amperecloud GmbH – Berlin , Berlin, Germany · **82** · 🆕
-- … 68 more, marked 🆕 in the company list (all parts)
+- … 65 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -786,9 +786,9 @@ Haszno Score: **71**/100
 
 ## Berlitz (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/661769) – Berlin · **75**
+- [Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/661769) – Berlin · **73**
 
 ## bewerbeo (1)
 
@@ -5059,14 +5059,14 @@ Haszno Score: **73**/100
 
 ## Resonance (6)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661768) – Berlin · **75**
-- [AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661767) – Berlin · **73**
-- [Senior AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661766) – Berlin · **73**
-- [Graduate Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661765) – Berlin · **71**
-- [Graduate AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661764) – Berlin · **75**
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Berlin · **73**
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661768) – Berlin · **73**
+- [AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661767) – Berlin · **71**
+- [Senior AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661766) – Berlin · **71**
+- [Graduate Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661765) – Berlin · **69**
+- [Graduate AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661764) – Berlin · **73**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Berlin · **71**
 
 ## Resourceful Talent Group (1)
 
@@ -5160,7 +5160,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer II, System Integration](https://haszno.com/hu/allasok/kulso/793357) – Berlin · **75** · 🆕
+- [Software Engineer II, System Integration](https://haszno.com/hu/allasok/kulso/793357) – Berlin · **75**
 
 ## RIZM (2)
 
@@ -6268,7 +6268,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/793358) – Berlin · **80** · 🆕
+- [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/793358) – Berlin · **80**
 - [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/767123) – Berlin · **80**
 - [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/598221) – Berlin · **73**
 
@@ -6527,7 +6527,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Key Account Manager / Post Sales - German Speaking (f/m/d)](https://haszno.com/hu/allasok/kulso/793361) – Hamburg · **81** · 🆕
+- [Key Account Manager / Post Sales - German Speaking (f/m/d)](https://haszno.com/hu/allasok/kulso/793361) – Hamburg · **81**
 
 ## Voize (1)
 

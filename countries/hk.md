@@ -53,9 +53,9 @@ Haszno Score: **73**/100
 
 ## Lalamove (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **78**
+- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **73**
 
 ## Madison Pearl (1)
 

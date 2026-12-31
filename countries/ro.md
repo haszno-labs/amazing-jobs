@@ -1417,9 +1417,9 @@ Haszno Score: **74**/100
 
 ## Ecollim Holdings SL (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Creative strategist Romania](https://haszno.com/hu/allasok/kulso/547641) – București · remote · **69**
+- [Creative strategist Romania](https://haszno.com/hu/allasok/kulso/547641) – București · remote · **66**
 
 ## ECOVENT EXPERT S.R.L. (1)
 
@@ -3388,9 +3388,9 @@ Haszno Score: **74**/100
 
 ## PwC Romania (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **73**
+- [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **68**
 
 ## Pythian (1)
 

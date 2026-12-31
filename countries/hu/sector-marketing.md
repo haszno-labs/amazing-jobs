@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+157 open jobs · 105 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -384,15 +384,9 @@ Haszno Score: **71**/100
 
 ## Luxoya Paris Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **70**
-
-## MailerLite (1)
-
-Haszno Score: **73**/100
-
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – Budapest · remote · **73**
+- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **66**
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
@@ -528,12 +522,6 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **76**
-
-## PENNY (1)
-
-Haszno Score: **60**/100
-
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **60**
 
 ## PENNY Hungary (1)
 

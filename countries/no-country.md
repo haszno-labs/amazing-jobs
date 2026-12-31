@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,659 open jobs · 682 companies · Haszno Score 74/100 · 🆕 81 new in 24 h
+1,658 open jobs · 682 companies · Haszno Score 74/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/811487) – Moviri – Greater Milan Metropolitan Area · **77** · 🆕
 - [SDE III, WW Speed &amp; AI Tech, Same Day Delivery - LLM &amp; Agentic workflows](https://haszno.com/hu/allasok/kulso/810718) – Amazon – Bellevue, WA · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802514) – Mindrift – Kiribati · **77** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/802548) – Upsun (formerly Platform.sh) – France, Germany, Spain, United Kingdom · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802550) – Mindrift – Fiji · **77** · 🆕
-- … 41 more, marked 🆕 in the company list (all parts)
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1328,9 +1328,9 @@ Haszno Score: **69**/100
 
 - [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **69**
 
-## Deloitte (94)
+## Deloitte (93)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/806634) – Colorado Springs, CO · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793351) – Salt Lake City Metropolitan Area · **78** · 🆕
@@ -1425,7 +1425,6 @@ Haszno Score: **74**/100
 - [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **71**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **71**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **71**
-- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **66**
 
 ## Dev.Pro (1)
 
@@ -2059,9 +2058,9 @@ Haszno Score: **75**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Greater Västerås Metropolitan Area · **76**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Greater Västerås Metropolitan Area · **71**
 
 ## Hive.app (1)
 
@@ -2755,10 +2754,10 @@ Haszno Score: **87**/100
 
 ## Metrea (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [First Officer DHC-8](https://haszno.com/hu/allasok/kulso/600294) – Remote - EMEA · **82**
-- [DCH-8 Captain](https://haszno.com/hu/allasok/kulso/600293) – Remote - EMEA · **89**
+- [DCH-8 Captain](https://haszno.com/hu/allasok/kulso/600293) – Remote - EMEA · **86**
 - [Captain DHC-8](https://haszno.com/hu/allasok/kulso/600292) – Remote - EMEA · **82**
 
 ## mewssystems (2)
@@ -3607,7 +3606,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Versicherungskaufmann / Versicherungskauffrau (m/w/d)](https://haszno.com/hu/allasok/kulso/793359) – Berlin HQ · **78** · 🆕
+- [Versicherungskaufmann / Versicherungskauffrau (m/w/d)](https://haszno.com/hu/allasok/kulso/793359) – Berlin HQ · **78**
 - [(Senior) Projektmanager\:in Onboarding &amp; Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/643114) – Berlin HQ · **69**
 
 ## RapidSOS (1)
@@ -3620,8 +3619,8 @@ Haszno Score: **86**/100
 
 Haszno Score: **78**/100
 
-- [AI Automation Solutions Engineer](https://haszno.com/hu/allasok/kulso/792461) – St. Petersburg, FL · **78** · 🆕
-- [AI Automation Solutions Engineer](https://haszno.com/hu/allasok/kulso/792460) – Memphis, TN · **78** · 🆕
+- [AI Automation Solutions Engineer](https://haszno.com/hu/allasok/kulso/792461) – St. Petersburg, FL · **78**
+- [AI Automation Solutions Engineer](https://haszno.com/hu/allasok/kulso/792460) – Memphis, TN · **78**
 
 ## Reaktor (1)
 
@@ -4521,7 +4520,7 @@ Haszno Score: **80**/100
 Haszno Score: **83**/100
 
 - [Influencer Manager (m/w/d) - Fokus Schweizer Markt](https://haszno.com/hu/allasok/kulso/793364) – Ansbach · **84**
-- [PLM Specialist – Product Creation &amp; Development (m/w/d)](https://haszno.com/hu/allasok/kulso/793360) – Ansbach · **82** · 🆕
+- [PLM Specialist – Product Creation &amp; Development (m/w/d)](https://haszno.com/hu/allasok/kulso/793360) – Ansbach · **82**
 
 ## Thales (1)
 

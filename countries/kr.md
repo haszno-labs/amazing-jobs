@@ -1,16 +1,15 @@
 # South Korea – Dél-Korea
 
-35 open jobs · 20 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+35 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – Welo Global – South Korea · remote · **61** · 🆕
 - [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
 - [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – GitLab – South Korea · remote · **81** · 🆕
 - [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – Deccan AI – South Korea · **77** · 🆕
-- [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – Elevenlabs – South Korea · remote · **82** · 🆕
 
 ## Aghanim (1)
 
@@ -58,7 +57,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – South Korea · remote · **82** · 🆕
+- [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – South Korea · remote · **82**
 
 ## FuriosaAI (1)
 

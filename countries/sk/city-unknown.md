@@ -508,6 +508,12 @@ Haszno Score: **75**/100
 
 - [Global Manager Transfer Pricing (f/m/d)](https://haszno.com/hu/allasok/kulso/587866) – Remote work · **75**
 
+## Freudenberg Home and Cleaning Solutions (1)
+
+Haszno Score: **75**/100
+
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75** · 🆕
+
 ## G4S Technology Solutions (SK), s. r. o. (1)
 
 Haszno Score: **65**/100

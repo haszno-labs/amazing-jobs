@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-107 open jobs · 55 companies · Haszno Score 75/100
+106 open jobs · 55 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,11 +205,10 @@ Haszno Score: **70**/100
 - [Vedúci/vedúca oddelenia investícií](https://haszno.com/hu/allasok/kulso/582234) – Mestský úrad, Námestie slobody, Zvolen · **71**
 - [Referent/referentka investičnej výstavby](https://haszno.com/hu/allasok/kulso/582229) – Námestie slobody, Zvolen · **71**
 
-## METRO Cash &amp; Carry SR s. r. o. (3)
+## METRO Cash &amp; Carry SR s. r. o. (2)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **51**
 - [Konsolidátor (m/ž)](https://haszno.com/hu/allasok/kulso/582362) – Zvolen · **61**
 - [Obchodný zástupca pre maloobchodných zákazníkov -BB, Horehronie (m/ž)](https://haszno.com/hu/allasok/kulso/582146) – Zvolen · **61**
 

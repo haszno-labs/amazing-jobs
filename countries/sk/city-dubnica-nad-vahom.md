@@ -59,10 +59,10 @@ Haszno Score: **69**/100
 
 ## Danfoss (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **70**
 
 ## Danfoss Power Solutions a.s. (2)
 
