@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-54 open jobs · 32 companies · Haszno Score 73/100
+53 open jobs · 31 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,12 +193,6 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **69**
-
-## Unilabs Slovensko, s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **66**
 
 ## VanDrack SK s.r.o. (1)
 

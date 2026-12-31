@@ -1,6 +1,6 @@
 # Vác · Hungary – Magyarország
 
-21 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+19 open jobs · 9 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,13 +42,6 @@ Haszno Score: **69**/100
 - [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **62**
 - [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **70**
 
-## Humán Centrum Kft. (2)
-
-Haszno Score: **72**/100
-
-- [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Vác · **71**
-- [Nyugdíjas árufeltöltő](https://haszno.com/hu/allasok/kulso/560340) – Vác · **72**
-
 ## Maslen Kft. (1)
 
 Haszno Score: **78**/100
@@ -69,9 +62,9 @@ Haszno Score: **58**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **70**
 
 ## Zollner Kft. (3)
 

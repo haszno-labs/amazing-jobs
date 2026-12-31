@@ -1,8 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-196 open jobs · 135 companies · Haszno Score 73/100
+197 open jobs · 136 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Brigáda pre študentov – EXIsport B. Bystrica](https://haszno.com/hu/allasok/kulso/807358) – EXIsport, s.r.o. – Banská Bystrica · **84** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -281,6 +285,12 @@ Haszno Score: **77**/100
 
 - [Stavbyvedúci / CA](https://haszno.com/hu/allasok/kulso/566416) – Banská Bystrica, okres Banská Bystrica · **77**
 - [Výrobný prípravár / výrobná prípravárka](https://haszno.com/hu/allasok/kulso/566415) – Banská Bystrica · **77**
+
+## EXIsport, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Brigáda pre študentov – EXIsport B. Bystrica](https://haszno.com/hu/allasok/kulso/807358) – Banská Bystrica · **84** · 🆕
 
 ## Fakultná nemocnica s poliklinikou F. D. Roosevelta Banská Bystrica (1)
 

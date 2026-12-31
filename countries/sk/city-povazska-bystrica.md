@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-122 open jobs · 44 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+121 open jobs · 43 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,12 +47,6 @@ Haszno Score: **83**/100
 - [Sourcing Project Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/555891) – Považská Bystrica · **83**
 - [Senior Engineer System Application (m/f/d)](https://haszno.com/hu/allasok/kulso/555729) – Považská Bystrica · **83**
 - [CNC operátor/ka kovov \| nástupný bonus 1 500 €](https://haszno.com/hu/allasok/kulso/552250) – Považská Bystrica · **84**
-
-## DEICHMANN-OBUV SK s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **64**
 
 ## Desma Slovakia s.r.o. (1)
 

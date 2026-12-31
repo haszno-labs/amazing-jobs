@@ -1,8 +1,12 @@
 # Israel – Izrael
 
-13 open jobs · 11 companies · Haszno Score 71/100
+14 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Machine Learning Researcher, Chip Design](https://haszno.com/hu/allasok/kulso/808291) – NVIDIA – Israel · **77** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -40,6 +44,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Technical Project Manager (Major Maintenances)](https://haszno.com/hu/allasok/kulso/594728) – Amsterdam, Netherlands; London, United Kingdom; Remote - Europe; Tel Aviv, Israel · **77**
+
+## NVIDIA (1)
+
+Haszno Score: **77**/100
+
+- [Machine Learning Researcher, Chip Design](https://haszno.com/hu/allasok/kulso/808291) – Israel · **77** · 🆕
 
 ## Papaya Global (1)
 

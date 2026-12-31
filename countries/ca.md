@@ -1,11 +1,16 @@
 # Canada – Kanada
 
-389 open jobs · 235 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
+394 open jobs · 240 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Walmart - Internal – Canada · **77** · 🆕
+- [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Chartwell Retirement Residences – Canada · **70** · 🆕
+- [Senior Financial Analyst - Canada Remote](https://haszno.com/hu/allasok/kulso/808236) – PerfectServe – Canada · **77** · 🆕
+- [Junior/Intermediate Water Resources Engineer](https://haszno.com/hu/allasok/kulso/808253) – Trinity Consultants – Canada · **70** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808336) – NMI – Canada · **73** · 🆕
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Cloudbeds – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
@@ -284,6 +289,12 @@ Haszno Score: **68**/100
 
 - [Senior Business Architect – Digital Health](https://haszno.com/hu/allasok/kulso/631349) – Canada · **68**
 - [Senior Change Manager – Digital Health](https://haszno.com/hu/allasok/kulso/626983) – Canada · **68**
+
+## Chartwell Retirement Residences (1)
+
+Haszno Score: **70**/100
+
+- [Specialist Disability &amp; Claims Mgmt - Bilingual](https://haszno.com/hu/allasok/kulso/808173) – Canada · **70** · 🆕
 
 ## Check Point Software (2)
 
@@ -598,9 +609,9 @@ Haszno Score: **73**/100
 
 ## Global Payments (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Senior Product Manager, Interac &amp; Canadian Payments](https://haszno.com/hu/allasok/kulso/626992) – Canada · **65**
+- [Senior Product Manager, Interac &amp; Canadian Payments](https://haszno.com/hu/allasok/kulso/626992) – Canada · **68**
 
 ## GLS (1)
 
@@ -1067,6 +1078,12 @@ Haszno Score: **72**/100
 
 - [AI Software Developer](https://haszno.com/hu/allasok/kulso/638674) – Montreal, Quebec, Canada · remote · **72**
 
+## NMI (1)
+
+Haszno Score: **73**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808336) – Canada · **73** · 🆕
+
 ## NQX Canada (1)
 
 Haszno Score: **65**/100
@@ -1127,6 +1144,12 @@ Haszno Score: **70**/100
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **70**
 
+## PerfectServe (1)
+
+Haszno Score: **77**/100
+
+- [Senior Financial Analyst - Canada Remote](https://haszno.com/hu/allasok/kulso/808236) – Canada · **77** · 🆕
+
 ## PLATO (1)
 
 Haszno Score: **65**/100
@@ -1141,9 +1164,9 @@ Haszno Score: **70**/100
 
 ## PointClickCare (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **73**
+- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **71**
 - [Event Manager (Canada)](https://haszno.com/hu/allasok/kulso/602781) – Canada · **70**
 
 ## PolicyMe (2)
@@ -1417,6 +1440,12 @@ Haszno Score: **70**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **70**
 
+## Trinity Consultants (1)
+
+Haszno Score: **70**/100
+
+- [Junior/Intermediate Water Resources Engineer](https://haszno.com/hu/allasok/kulso/808253) – Canada · **70** · 🆕
+
 ## Trolley (3)
 
 Haszno Score: **70**/100
@@ -1495,6 +1524,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Canada · remote · **73**
+
+## Walmart - Internal (1)
+
+Haszno Score: **77**/100
+
+- [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Canada · **77** · 🆕
 
 ## WaterAid (1)
 

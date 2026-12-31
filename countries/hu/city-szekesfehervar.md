@@ -1,10 +1,10 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 54 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+81 open jobs · 54 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Magyar Posta Zrt. – Székesfehérvár · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Grafton Recruitment – Székesfehérvár · **77** · 🆕
 - [Finance intern](https://haszno.com/hu/allasok/kulso/803271) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
-- [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – OTP Bank – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -259,7 +258,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **85** · 🆕
+- [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **85**
 
 ## Ozon Kft. (2)
 
@@ -315,9 +314,9 @@ Haszno Score: **73**/100
 
 ## Spektrum (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
+- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **83**
 
 ## Supratec Membrane Kft. (1)
 

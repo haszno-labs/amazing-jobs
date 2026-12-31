@@ -1,15 +1,14 @@
 # Singapore – Szingapúr
 
-89 open jobs · 54 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+89 open jobs · 54 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Arize AI – Singapore · remote · **75** · 🆕
 - [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/791927) – Zurich Insurance – Singapore · **70** · 🆕
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Hire Digital – Singapore · **65** · 🆕
 - [AI Engineer (Management Trainee)](https://haszno.com/hu/allasok/kulso/790523) – Seatrium – Singapore · **65** · 🆕
 
 ## ABeam Consulting (1)
@@ -160,9 +159,9 @@ Haszno Score: **61**/100
 
 ## Hire Digital (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Singapore · **65** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/790524) – Singapore · **68**
 
 ## Illumina (1)
 

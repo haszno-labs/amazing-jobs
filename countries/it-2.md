@@ -1,49 +1,10 @@
 # Italy – Olaszország
 
-4,454 open jobs · 1,132 companies · Haszno Score 67/100 · 🆕 62 new in 24 h
+4,435 open jobs · 1,134 companies · Haszno Score 67/100 · 🆕 66 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Ferrara (2)
-
-Haszno Score: **67**/100
-
-- [ADDETTO/A ALLA SEGNALETICA STRADALE a FERRARA](https://haszno.com/hu/allasok/kulso/556391) – Ferrara (FE) · **72**
-- [RESPONSABILE SALA-RISTORANTE](https://haszno.com/hu/allasok/kulso/547621) – Bologna (BO) · **62**
-
-## Orienta Filiale di Firenze - Divisione Altro Lavoro (3)
-
-Haszno Score: **65**/100
-
-- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/617811) – San Giovanni in Persiceto (BO) · **58**
-- [ADDETTO/A HSE (Health, Safety &amp; Environment) JUNIOR](https://haszno.com/hu/allasok/kulso/554683) – Campi Bisenzio (FI) · **74**
-- [IMPIEGATO/A CONTABILE JUNIOR](https://haszno.com/hu/allasok/kulso/554674) – Calenzano (FI) · **62**
-
-## Orienta Filiale di Foligno (1)
-
-Haszno Score: **59**/100
-
-- [OPERAIO/A AGRICOLO/A - ALLEVAMENTO](https://haszno.com/hu/allasok/kulso/777003) – Montefalco (PG) · **59**
-
-## Orienta Filiale di Genova (1)
-
-Haszno Score: **59**/100
-
-- [ADDETTO/A ALLE VENDITE](https://haszno.com/hu/allasok/kulso/557794) – Serravalle Scrivia (AL) · **59**
-
-## Orienta Filiale di Ivrea (1)
-
-Haszno Score: **57**/100
-
-- [TORNITORE CNC](https://haszno.com/hu/allasok/kulso/611186) – Pont-Saint-Martin (AO) · **57**
-
-## Orienta Filiale di Legnago (1)
-
-Haszno Score: **61**/100
-
-- [OPERAIO/A ADDETTO/A ALLA SALDOBRASATURA](https://haszno.com/hu/allasok/kulso/621530) – Legnago (VR) · **61**
 
 ## Orienta Filiale di Mantova (7)
 
@@ -118,12 +79,11 @@ Haszno Score: **70**/100
 - [Infermiere](https://haszno.com/hu/allasok/kulso/556382) – Pieve Porto Morone (PV) · **70**
 - [OSS](https://haszno.com/hu/allasok/kulso/556381) – Pieve Porto Morone (PV) · **72**
 
-## Orienta Filiale di Milano Venini (2)
+## Orienta Filiale di Milano Venini (1)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
 - [Data Operator](https://haszno.com/hu/allasok/kulso/616100) – Parma (PR) · **65**
-- [SALES ASSISTANT SUPPORTO SALDI OUTLET](https://haszno.com/hu/allasok/kulso/552880) – Vicolungo (NO) · **55**
 
 ## Orienta Filiale di Mirandola (9)
 
@@ -147,9 +107,9 @@ Haszno Score: **61**/100
 - [SALES ENGINEER JUNIOR](https://haszno.com/hu/allasok/kulso/549227) – Modena (MO) · **60**
 - [UN/A ADDETTO/A AL PICKING SETTORE ABBIGLIAMENTO - CATEGORIA PROTETTA L.68/99](https://haszno.com/hu/allasok/kulso/548875) – Formigine (MO) · **62**
 
-## Orienta Filiale di Padova (19)
+## Orienta Filiale di Padova (18)
 
-Haszno Score: **64**/100
+Haszno Score: **65**/100
 
 - [CUOCO/A DI SUPERMERCATO](https://haszno.com/hu/allasok/kulso/787581) – Piove di Sacco (PD) · **66**
 - [RESPONSABILE DI MAGAZZINO](https://haszno.com/hu/allasok/kulso/621590) – Noventa Padovana (PD) · **64**
@@ -169,7 +129,6 @@ Haszno Score: **64**/100
 - [TIROCINIO TPV PSICOLOGIA - HR RECRUITING](https://haszno.com/hu/allasok/kulso/613795) – Padova (PD) · **66**
 - [TECNICO DI CANTIERE - SICUREZZA E CONTROLLI](https://haszno.com/hu/allasok/kulso/613794) – Montebelluna (TV) · **66**
 - [RESPONSABILE OFFICINA](https://haszno.com/hu/allasok/kulso/566034) – Selvazzano Dentro (PD) · **66**
-- [IMPIEGATO/A - CAT. PROTETTA](https://haszno.com/hu/allasok/kulso/556758) – Rubano (PD) · **57**
 
 ## Orienta Filiale di Palermo (2)
 
@@ -203,13 +162,12 @@ Haszno Score: **66**/100
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **74**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **74**
 
-## Orienta Filiale di Pisa (4)
+## Orienta Filiale di Pisa (3)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
 - [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
 - [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **62**
-- [OPERATORE SOCIO SANITARIO - OSS](https://haszno.com/hu/allasok/kulso/565629) – Massa (MS) · **53**
 - [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **62**
 
 ## Orienta Filiale di Rimini (2)
@@ -2518,6 +2476,12 @@ Haszno Score: **82**/100
 - [Calandratore ESPERTO plastica](https://haszno.com/hu/allasok/kulso/612562) – in Provincia di Varese,Tradate,Venegono Superiore · **82**
 - [Magazziniere esperto ricambi AUTO](https://haszno.com/hu/allasok/kulso/612473) – Varese,in Provincia di Varese · **82**
 - [Meccanico Junior per concessionaria auto](https://haszno.com/hu/allasok/kulso/612469) – Varese,in Provincia di Varese · **82**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Italy · **88** · 🆕
 
 ## Synergie Filiale di Alba (1)
 

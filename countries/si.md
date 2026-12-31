@@ -1,11 +1,23 @@
 # Slovenia – Szlovénia
 
-1,050 open jobs · 140 companies · Haszno Score 62/100 · 🆕 9 new in 24 h
+1,062 open jobs · 141 companies · Haszno Score 62/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [CNC Strugar m/ž](https://haszno.com/hu/allasok/kulso/807353) – Trummer kadrovska agencija d.o.o. – Avstrija, Wolkersdorf 2120 · **66** · 🆕
+- [Čistilec/ka (m/ž) - Počivališče Čatež](https://haszno.com/hu/allasok/kulso/807352) – EES sistemi d.o.o. – Čatež · **66** · 🆕
+- [Posluževalec strojev - Lienz m/ž](https://haszno.com/hu/allasok/kulso/807351) – Trummer kadrovska agencija d.o.o. – Avstrija, Lienz 9900 · **66** · 🆕
+- [Voznik tovornega vozila C kategorije m/ž](https://haszno.com/hu/allasok/kulso/807350) – Trummer kadrovska agencija d.o.o. – Avstrija, Leibnitz z okolico, 8452 · **66** · 🆕
+- [Avtoklepar m/ž](https://haszno.com/hu/allasok/kulso/807349) – Trummer kadrovska agencija d.o.o. – Avstrija, Bad Gleichenberg z okolico, 8344 · **66** · 🆕
+- [Komercialist za tuje trge (m/ž)](https://haszno.com/hu/allasok/kulso/807348) – Aplast d.o.o. – Žalec, tudi tujina (pretežno Evropa) · **59** · 🆕
+- [Ključavničar m/ž](https://haszno.com/hu/allasok/kulso/807347) – Trummer kadrovska agencija d.o.o. – Avstrija, Schrems 3943 · **66** · 🆕
+- [Monter strojnih inštalacij m/ž](https://haszno.com/hu/allasok/kulso/807346) – Trummer kadrovska agencija d.o.o. – Avstrija - 8443 Gleinstätten · **66** · 🆕
+- [Delavec v proizvodnji – ena izmena m/ž](https://haszno.com/hu/allasok/kulso/807345) – Trummer kadrovska agencija d.o.o. – Avstrija, okolica Feldbacha 8330 · **66** · 🆕
+- [Kovinar za avtogeno rezanje m/ž](https://haszno.com/hu/allasok/kulso/807344) – Trummer kadrovska agencija d.o.o. – Avstrija, Graz 8041 · **66** · 🆕
+- [Industrijski elektrikar m/ž](https://haszno.com/hu/allasok/kulso/807343) – Trummer kadrovska agencija d.o.o. – 3532 Rastenfeld, Avstrija · **66** · 🆕
+- [Voznik bočnega viličarja - dve izmeni m/ž](https://haszno.com/hu/allasok/kulso/807342) – Trummer kadrovska agencija d.o.o. – Avstrija, okolica Kalsdorfa · **66** · 🆕
 - [Čistilec/ka (m/ž) - Domžale Mercator](https://haszno.com/hu/allasok/kulso/806088) – EES sistemi d.o.o. – Domžale, Mercator · **66** · 🆕
 - [Administrator logistike (m/ž)](https://haszno.com/hu/allasok/kulso/806087) – Kuehne+Nagel d.o.o. – Zgornji Brnik · **66** · 🆕
 - [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/806086) – Kariera d.o.o. – Osrednjeslovenska · **66** · 🆕
@@ -60,6 +72,12 @@ Haszno Score: **59**/100
 Haszno Score: **57**/100
 
 - [Koordinator/ka pisarniškega poslovanja (m/ž)](https://haszno.com/hu/allasok/kulso/658164) – Ljubljana · **57**
+
+## Aplast d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Komercialist za tuje trge (m/ž)](https://haszno.com/hu/allasok/kulso/807348) – Žalec, tudi tujina (pretežno Evropa) · **59** · 🆕
 
 ## Avtotransporti Kastelec, d.o.o. (2)
 
@@ -195,10 +213,11 @@ Haszno Score: **62**/100
 - [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – Rakek · **64**
 - [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **59**
 
-## EES sistemi d.o.o. (9)
+## EES sistemi d.o.o. (10)
 
 Haszno Score: **63**/100
 
+- [Čistilec/ka (m/ž) - Počivališče Čatež](https://haszno.com/hu/allasok/kulso/807352) – Čatež · **66** · 🆕
 - [Čistilec/ka (m/ž) - Domžale Mercator](https://haszno.com/hu/allasok/kulso/806088) – Domžale, Mercator · **66** · 🆕
 - [Čistilec/ka (m/ž) - Škofja Loka - Avtobusna postaja](https://haszno.com/hu/allasok/kulso/584390) – Škofja Loka, Avtobusna postaja · **64**
 - [Čistilec/ka (m/ž) - Steklarna Hrastnik](https://haszno.com/hu/allasok/kulso/578277) – Steklarna Hrastnik · **64**
@@ -1490,10 +1509,20 @@ Haszno Score: **62**/100
 - [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543470) – Ljubljana · **59**
 - [Voznik viličarja (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543269) – LJUBLJANA · **64**
 
-## Trummer kadrovska agencija d.o.o. (35)
+## Trummer kadrovska agencija d.o.o. (45)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
+- [CNC Strugar m/ž](https://haszno.com/hu/allasok/kulso/807353) – Avstrija, Wolkersdorf 2120 · **66** · 🆕
+- [Posluževalec strojev - Lienz m/ž](https://haszno.com/hu/allasok/kulso/807351) – Avstrija, Lienz 9900 · **66** · 🆕
+- [Voznik tovornega vozila C kategorije m/ž](https://haszno.com/hu/allasok/kulso/807350) – Avstrija, Leibnitz z okolico, 8452 · **66** · 🆕
+- [Avtoklepar m/ž](https://haszno.com/hu/allasok/kulso/807349) – Avstrija, Bad Gleichenberg z okolico, 8344 · **66** · 🆕
+- [Ključavničar m/ž](https://haszno.com/hu/allasok/kulso/807347) – Avstrija, Schrems 3943 · **66** · 🆕
+- [Monter strojnih inštalacij m/ž](https://haszno.com/hu/allasok/kulso/807346) – Avstrija - 8443 Gleinstätten · **66** · 🆕
+- [Delavec v proizvodnji – ena izmena m/ž](https://haszno.com/hu/allasok/kulso/807345) – Avstrija, okolica Feldbacha 8330 · **66** · 🆕
+- [Kovinar za avtogeno rezanje m/ž](https://haszno.com/hu/allasok/kulso/807344) – Avstrija, Graz 8041 · **66** · 🆕
+- [Industrijski elektrikar m/ž](https://haszno.com/hu/allasok/kulso/807343) – 3532 Rastenfeld, Avstrija · **66** · 🆕
+- [Voznik bočnega viličarja - dve izmeni m/ž](https://haszno.com/hu/allasok/kulso/807342) – Avstrija, okolica Kalsdorfa · **66** · 🆕
 - [Slikopleskar m/ž](https://haszno.com/hu/allasok/kulso/791179) – Avstrija · **66**
 - [Monter hladilnih naprav m/ž](https://haszno.com/hu/allasok/kulso/791178) – Avstrija · **66**
 - [Avtomehanik za tovorna vozila m/ž](https://haszno.com/hu/allasok/kulso/578275) – Avstrija, Spittal 9800 · **64**

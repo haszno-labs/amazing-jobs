@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,269 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+3,268 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -55,7 +55,7 @@ Haszno Score: **74**/100
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **76**
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
 - [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
 - [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
@@ -241,10 +241,10 @@ Haszno Score: **72**/100
 
 ## water IT Security GmbH (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
-- [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **84**
+- [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **81**
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
@@ -461,9 +461,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **73**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **70**
 
 ## World Organization of the Scout Movement (1)
 

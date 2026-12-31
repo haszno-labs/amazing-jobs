@@ -1,11 +1,18 @@
 # Spain – Spanyolország
 
-238 open jobs · 111 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+245 open jobs · 113 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – TECDATA ENGINEERING – Spain · **80** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Mindrift – Spain · **77** · 🆕
+- [Docentes Acreditados Especialistas en Neuropsicología y Educación](https://haszno.com/hu/allasok/kulso/808285) – International University of La Rioja – Spain · **70** · 🆕
+- [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Twtspain – Spain · **77** · 🆕
+- [Consultor/a Natural Adabas](https://haszno.com/hu/allasok/kulso/808331) – TECDATA ENGINEERING – Spain · **80** · 🆕
+- [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/808339) – TransPerfect – Spain · **80** · 🆕
+- [Data Engineer - Palantir Foundry](https://haszno.com/hu/allasok/kulso/808344) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/802497) – PSI CRO – Spain · **80** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Mindrift – Spain · **77** · 🆕
 - [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Recavia Capital – Spain · **70** · 🆕
@@ -335,6 +342,12 @@ Haszno Score: **68**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **68**
 
+## International University of La Rioja (1)
+
+Haszno Score: **70**/100
+
+- [Docentes Acreditados Especialistas en Neuropsicología y Educación](https://haszno.com/hu/allasok/kulso/808285) – Spain · **70** · 🆕
+
 ## Intertek (1)
 
 Haszno Score: **78**/100
@@ -411,10 +424,11 @@ Haszno Score: **75**/100
 
 - [Account Executive (Distributor Management)](https://haszno.com/hu/allasok/kulso/798489) – Spain · **75** · 🆕
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Spain · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Spain · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **72**
@@ -687,10 +701,13 @@ Haszno Score: **70**/100
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **70**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **70**
 
-## TECDATA ENGINEERING (5)
+## TECDATA ENGINEERING (8)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Data Engineer - Palantir Foundry](https://haszno.com/hu/allasok/kulso/808344) – Spain · **80** · 🆕
+- [Consultor/a Natural Adabas](https://haszno.com/hu/allasok/kulso/808331) – Spain · **80** · 🆕
+- [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – Spain · **80** · 🆕
 - [Analista Especialista en Gestión de Vulnerabilidades (CrowdStrike)](https://haszno.com/hu/allasok/kulso/784074) – Spain · **80**
 - [Perfil Gestión de Cambios IBM](https://haszno.com/hu/allasok/kulso/783040) – Spain · **80**
 - [Gestión de Cambios Stratus](https://haszno.com/hu/allasok/kulso/782921) – Spain · **80**
@@ -708,6 +725,12 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75**
+
+## TransPerfect (1)
+
+Haszno Score: **80**/100
+
+- [Computational Linguist – Polish](https://haszno.com/hu/allasok/kulso/808339) – Spain · **80** · 🆕
 
 ## Tucuvi (1)
 
@@ -733,10 +756,11 @@ Haszno Score: **82**/100
 
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/795312) – Spain · remote · **82** · 🆕
 
-## Twtspain (1)
+## Twtspain (2)
 
 Haszno Score: **77**/100
 
+- [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Spain · **77** · 🆕
 - [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
 
 ## Utopia Co-Living (1)

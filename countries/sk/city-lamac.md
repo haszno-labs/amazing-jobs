@@ -1,8 +1,12 @@
 # Lamač · Slovakia – Szlovákia
 
-19 open jobs · 10 companies · Haszno Score 73/100
+20 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86** · 🆕
 
 ## CINRE s. r. o. (5)
 
@@ -65,10 +69,11 @@ Haszno Score: **69**/100
 
 - [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **69**
 
-## Todos s.r.o. (3)
+## Todos s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **82**
-- [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **77**
-- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **79**
+- [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86** · 🆕
+- [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **84**
+- [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **79**
+- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **81**

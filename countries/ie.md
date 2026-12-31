@@ -112,10 +112,10 @@ Haszno Score: **91**/100
 
 ## Grafana Labs (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
-- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
+- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **72**
 
 ## Huntress (4)
 

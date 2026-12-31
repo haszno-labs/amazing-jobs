@@ -96,9 +96,9 @@ Haszno Score: **83**/100
 
 ## Oppstar Berhad (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **68**
+- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **63**
 
 ## Parexel (1)
 

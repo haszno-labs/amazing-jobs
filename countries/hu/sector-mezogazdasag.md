@@ -24,9 +24,9 @@ Haszno Score: **68**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **73**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **70**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 

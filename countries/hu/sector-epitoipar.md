@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-285 open jobs · 201 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+286 open jobs · 202 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Villamos Távvezetéki Tervezőmérnök](https://haszno.com/hu/allasok/kulso/807927) – MVM – Budapest · **84** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/803305) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Építőipari szakmunkás és segédmunkás](https://haszno.com/hu/allasok/kulso/803257) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Válogató/segédmunkás](https://haszno.com/hu/allasok/kulso/803264) – Meh Zrt. – Székesfehérvár · **83** · 🆕
@@ -851,6 +852,12 @@ Haszno Score: **84**/100
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – Szentendre · **83**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – Budapest X. kerület · **87**
+
+## MVM (1)
+
+Haszno Score: **84**/100
+
+- [Villamos Távvezetéki Tervezőmérnök](https://haszno.com/hu/allasok/kulso/807927) – Budapest · **84** · 🆕
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 

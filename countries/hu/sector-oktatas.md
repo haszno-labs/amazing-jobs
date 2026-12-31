@@ -100,9 +100,9 @@ Haszno Score: **84**/100
 
 ## DATAPAO (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **91**
+- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **88**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -311,9 +311,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **57**
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
@@ -357,9 +357,9 @@ Haszno Score: **74**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **70**
 
 ## wppmedia (1)
 

@@ -151,9 +151,9 @@ Haszno Score: **79**/100
 
 ## ASKO - NÁBYTOK, spol. s r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74**
+- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **76**
 
 ## ATENA (2)
 
@@ -682,9 +682,9 @@ Haszno Score: **71**/100
 
 ## EXIsport, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **73**
+- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **75**
 
 ## Expat experts s.r.o. (1)
 

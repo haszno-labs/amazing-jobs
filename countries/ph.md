@@ -1,11 +1,17 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 110 companies · Haszno Score 73/100 · 🆕 37 new in 24 h
+214 open jobs · 116 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
+- [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – One Behavioral – Philippines · **70** · 🆕
+- [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/808184) – Pemo – Philippines · **70** · 🆕
+- [Remote Patient Monitoring (RPM) Specialists](https://haszno.com/hu/allasok/kulso/808241) – iScale Solutions – Philippines · **70** · 🆕
+- [Amazon PPC Specialist](https://haszno.com/hu/allasok/kulso/808250) – PlanetArt – Philippines · **70** · 🆕
+- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Peak Support – Philippines · **70** · 🆕
+- [Property Management &amp; Leasing Specialist (Buildium)](https://haszno.com/hu/allasok/kulso/808333) – SmartScale360 – Philippines · **70** · 🆕
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Binance – Philippines · remote · **84** · 🆕
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Remote Workmate – Philippines · **75** · 🆕
 - [MSP - Recruiter](https://haszno.com/hu/allasok/kulso/802610) – Axiom Path – Philippines · **70** · 🆕
@@ -40,9 +46,7 @@
 - [SAP SuccessFactors Talent Consultant](https://haszno.com/hu/allasok/kulso/793744) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
 - [SAP Project Manager](https://haszno.com/hu/allasok/kulso/793748) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
 - [Medical Billing and Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/793750) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
-- [Marketing Campaign Manager](https://haszno.com/hu/allasok/kulso/793751) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
-- [Sales Development Representative (B2B \| Outbound)](https://haszno.com/hu/allasok/kulso/793757) – Atticus Advisory Solutions Inc. – Philippines · **83** · 🆕
-- [Intake Associate - Philippines](https://haszno.com/hu/allasok/kulso/795538) – Lyra Health – Philippines · remote · **82** · 🆕
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 8x8 (1)
 
@@ -364,6 +368,12 @@ Haszno Score: **70**/100
 
 - [Capacity Planner](https://haszno.com/hu/allasok/kulso/783672) – Philippines · **70**
 
+## iScale Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Remote Patient Monitoring (RPM) Specialists](https://haszno.com/hu/allasok/kulso/808241) – Philippines · **70** · 🆕
+
 ## Karbon (1)
 
 Haszno Score: **64**/100
@@ -445,6 +455,12 @@ Haszno Score: **65**/100
 
 - [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **65**
 
+## One Behavioral (1)
+
+Haszno Score: **70**/100
+
+- [Remote Virtual Assistant – Psychology Department](https://haszno.com/hu/allasok/kulso/808154) – Philippines · **70** · 🆕
+
 ## One Click LCA (1)
 
 Haszno Score: **72**/100
@@ -481,6 +497,18 @@ Haszno Score: **75**/100
 
 - [Digital Marketing Fulfillment Specialist](https://haszno.com/hu/allasok/kulso/798441) – Philippines · **75** · 🆕
 
+## Peak Support (1)
+
+Haszno Score: **70**/100
+
+- [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Philippines · **70** · 🆕
+
+## Pemo (1)
+
+Haszno Score: **70**/100
+
+- [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/808184) – Philippines · **70** · 🆕
+
 ## Peoplegig (1)
 
 Haszno Score: **70**/100
@@ -505,6 +533,12 @@ Haszno Score: **71**/100
 
 - [Director of Client Services](https://haszno.com/hu/allasok/kulso/798326) – Philippines · **73** · 🆕
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **68**
+
+## PlanetArt (1)
+
+Haszno Score: **70**/100
+
+- [Amazon PPC Specialist](https://haszno.com/hu/allasok/kulso/808250) – Philippines · **70** · 🆕
 
 ## Pontoon Solutions (1)
 
@@ -606,6 +640,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **65**
+
+## SmartScale360 (1)
+
+Haszno Score: **70**/100
+
+- [Property Management &amp; Leasing Specialist (Buildium)](https://haszno.com/hu/allasok/kulso/808333) – Philippines · **70** · 🆕
 
 ## Snapscale (1)
 

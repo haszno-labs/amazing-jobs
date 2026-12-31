@@ -580,9 +580,9 @@ Haszno Score: **63**/100
 
 ## EXIsport, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/574625) – Opatovská cesta, Košice · **77**
+- [Účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/574625) – Opatovská cesta, Košice · **79**
 
 ## EY – Ernst &amp; Young (3)
 

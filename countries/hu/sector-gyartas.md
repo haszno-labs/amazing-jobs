@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-276 open jobs · 171 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+278 open jobs · 171 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -669,10 +669,11 @@ Haszno Score: **73**/100
 
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **73**
 
-## Mercedes-Benz Manufacturing Hungary Kft. (1)
+## Mercedes-Benz Manufacturing Hungary Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
+- [Műszakvezető a karosszériaüzem minőségbiztosítási területén (északi gyár)](https://haszno.com/hu/allasok/kulso/807923) – Kecskemét · **88**
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **79**
 
 ## Mind-Diák Iskolaszövetkezet (14)
@@ -723,9 +724,9 @@ Haszno Score: **89**/100
 
 ## Mvm Demasz Aramhalozati Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **78**
+- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **76**
 - [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **73**
 
 ## Mvm Onenergy Zrt. (1)
@@ -747,10 +748,11 @@ Haszno Score: **76**/100
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **77**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **75**
 
-## Omterra (2)
+## Omterra (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Gyártás technológus gyakornok (Engineering Intern)](https://haszno.com/hu/allasok/kulso/807924) – Budapest · **82**
 - [CNC gépkezelő (4 műszakos munkarend) - 15.kerület](https://haszno.com/hu/allasok/kulso/694402) – Budapest · **77**
 - [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **77**
 

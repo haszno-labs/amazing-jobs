@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-433 open jobs · 256 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
+432 open jobs · 256 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Bicske - Értékesítési operációs manager](https://haszno.com/hu/allasok/kulso/806628) – Spar Magyarország Kft. – Bicske · **77** · 🆕
@@ -22,7 +22,6 @@
 - [Üzletvezető (Budapest, KÖKI)](https://haszno.com/hu/allasok/kulso/794462) – Pepco Hungary Kft. – Budapest · **85** · 🆕
 - [Field Sales Engineer](https://haszno.com/hu/allasok/kulso/794396) – Emerson Process Management Kft. – Budapest · **78** · 🆕
 - [Sales support - Private Label Department](https://haszno.com/hu/allasok/kulso/794383) – Hell Energy Magyarország Kft. – Budapest · **81** · 🆕
-- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/794386) – Delivery Hero Hungary Kft. – Foodora · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -381,7 +380,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **78**/100
 
-- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/794386) – Foodora · **78** · 🆕
+- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/794386) – Foodora · **78**
 
 ## Delta Group Nyrt. (1)
 
@@ -455,11 +454,11 @@ Haszno Score: **77**/100
 
 ## Ebury (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Senior FX Sales Specialist](https://haszno.com/hu/allasok/kulso/667056) – Budapest · **89**
 - [FX Sales Associate](https://haszno.com/hu/allasok/kulso/667054) – Budapest · **91**
-- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **81**
+- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **77**
 - [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **79**
 
 ## Ecofamily (1)
@@ -708,14 +707,12 @@ Haszno Score: **83**/100
 
 - [Senior Account Manager](https://haszno.com/hu/allasok/kulso/663918) – Budapest, Hungary · **83**
 
-## Humán Centrum Kft. (5)
+## Humán Centrum Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
 - [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/771808) – Szolnok · **88**
 - [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Szolnok · **86**
-- [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Vác · **71**
-- [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560337) – Budapest 11. kerület · **71**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/559976) – Országos · **72**
 
 ## Human Telex Advertising Kft. (1)
@@ -834,10 +831,10 @@ Haszno Score: **70**/100
 
 ## KEYENCE CORPORATION (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655426) – Nagykanizsa District · **73**
-- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **73**
+- [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655426) – Nagykanizsa District · **71**
+- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **71**
 - [Sales Engineer - Budapest](https://haszno.com/hu/allasok/kulso/655420) – Budapest · **71**
 - [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655418) – Budapest · **71**
 
@@ -1075,10 +1072,11 @@ Haszno Score: **70**/100
 
 - [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **70**
 
-## Mondelēz International (1)
+## Mondelēz International (2)
 
 Haszno Score: **80**/100
 
+- [Junior Key Account Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/807921) – Budapest · **80**
 - [Junior Key Account Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/779499) – Budapest · **80**
 
 ## Mountex Kft. (1)

@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-106 open jobs · 59 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+106 open jobs · 59 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
@@ -13,7 +13,6 @@
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Deccan AI – Australia · **77** · 🆕
 - [Associate Principal Incident Responder - Australia](https://haszno.com/hu/allasok/kulso/798325) – Dragos – Australia · **70** · 🆕
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Crowdstrike – Australia · **77** · 🆕
-- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Twilio – Australia · remote · **80** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -388,7 +387,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Australia · remote · **80** · 🆕
+- [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Australia · remote · **80**
 
 ## Vivanti Consulting (1)
 

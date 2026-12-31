@@ -57,9 +57,9 @@ Haszno Score: **81**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **78**
+- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/687682) – Békéscsaba · **76**
 
 ## Royal Traktor Zrt. (1)
 

@@ -1,19 +1,18 @@
 # Pécs · Hungary – Magyarország
 
-57 open jobs · 41 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+57 open jobs · 41 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
-- [Ügyfélkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/794425) – Anitaliamo Kft. – Pécs · **78** · 🆕
 
 ## Anitaliamo Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Ügyfélkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/794425) – Pécs · **78** · 🆕
+- [Ügyfélkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/794425) – Pécs · **78**
 
 ## Aprocikk Kft. (1)
 
@@ -148,9 +147,9 @@ Haszno Score: **70**/100
 
 ## Multi Alarm Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78**
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **76**
 
 ## Novochem Agro Kft. (1)
 

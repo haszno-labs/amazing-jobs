@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-72 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+74 open jobs · 46 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – SIXT – Portugal · **70** · 🆕
 - [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – NOS – Portugalia · **74** · 🆕
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
@@ -19,10 +20,10 @@ Haszno Score: **73**/100
 
 ## Adentis Portugal (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **69**
-- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **74**
+- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **69**
 - [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **69**
 - [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **71**
 
@@ -158,6 +159,12 @@ Haszno Score: **72**/100
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **70**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **70**
 
+## Fyld (1)
+
+Haszno Score: **69**/100
+
+- [Ai Engineer (Genai)](https://haszno.com/hu/allasok/kulso/807935) – Lisbon, Portugal · **69**
+
 ## Gopuff (2)
 
 Haszno Score: **72**/100
@@ -219,17 +226,17 @@ Haszno Score: **77**/100
 
 ## NOS (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74** · 🆕
 - [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74** · 🆕
-- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **69**
+- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
 
 ## Okendo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **73**
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **75**
 
 ## Recruityard (1)
 
@@ -249,6 +256,12 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **68**
+
+## SIXT (1)
+
+Haszno Score: **70**/100
+
+- [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – Portugal · **70** · 🆕
 
 ## Speechify (1)
 

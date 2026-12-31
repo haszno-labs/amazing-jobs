@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 75/100
+25 open jobs · 17 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,6 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/567075) – Krásno nad Kysucou · **79**
-
-## IKEA Bratislava, s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **62**
 
 ## JOB FARM s.r.o. (1)
 

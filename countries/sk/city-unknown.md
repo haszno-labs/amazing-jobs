@@ -134,6 +134,12 @@ Haszno Score: **68**/100
 
 - [Vodič/vodička MKD sk. C+E / sk. C (frigo) – až 100 € v čistom za každý deň na ceste, aj víkendy a pauzy](https://haszno.com/hu/allasok/kulso/575396) – Slovakia · **68**
 
+## B&amp;I Company s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/807377) – Slovakia · **76** · 🆕
+
 ## Barbora Birošová (1)
 
 Haszno Score: **71**/100

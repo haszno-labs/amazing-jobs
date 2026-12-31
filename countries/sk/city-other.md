@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,727 open jobs
+1,729 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -870,6 +870,7 @@
 
 ## Holíč (12)
 
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) - Holíč](https://haszno.com/hu/allasok/kulso/807367) – TERNO real estate s.r.o. – Holíč · **86** · 🆕
 - [Inžinier/ka kvality IMDS &amp; požiadavky zákazníka, mzda už od 1 800 EUR](https://haszno.com/hu/allasok/kulso/553738) – Eissmann Automotive Slovensko s. r. o. – Holíč · **71**
 - [Inžinier/ka kvality, mzda už od 2 700 EUR v závislosti od skúseností kandidáta/ky.](https://haszno.com/hu/allasok/kulso/553737) – Eissmann Automotive Slovensko s. r. o. – Holíč · **71**
 - [Plánovač/ka logistiky, mzda už od 2 500 EUR v závislosti od skúseností kandidáta/ky.](https://haszno.com/hu/allasok/kulso/553582) – Eissmann Automotive Slovensko s. r. o. – Holíč · **73**
@@ -877,7 +878,6 @@
 - [Koordinátor/ka nábehu projektov - nástupná mzda od 2 900 EUR podľa skúseností kandidáta/ky](https://haszno.com/hu/allasok/kulso/575181) – Eissmann Automotive Slovensko s. r. o. – Lesná 880/1, Holíč · **73**
 - [Šička (Horwich sewing)](https://haszno.com/hu/allasok/kulso/579118) – Lepšia Práca – Holíč · **69**
 - [Hľadáme šikovnú Krupiérku/Krupiéra na našu novú pobočku MonacoBET v Holíči](https://haszno.com/hu/allasok/kulso/581894) – UNCLE SAM SK, s. r. o. – Holíč · **64**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) - Holíč](https://haszno.com/hu/allasok/kulso/587798) – TERNO real estate s.r.o. – Holíč · **81**
 - [Pracovník / Pracovníčka lakovne](https://haszno.com/hu/allasok/kulso/588209) – Fortaco s. r. o. – Holíč · **64**
 - [Technik/Technička laboratória s nástupnou mzdou od 1500 EUR/mesiac](https://haszno.com/hu/allasok/kulso/576293) – Eissmann Automotive Slovensko s. r. o. – Holíč · **64**
 - [Vedúci účtovného oddelenia (m/ž)](https://haszno.com/hu/allasok/kulso/595153) – NonStop Consulting Ltd – Holíč · **74**
@@ -959,10 +959,9 @@
 
 - [Výpravca / Výpravkyňa pre obvod ŽST Plešivec - Hucín, okres Revúca](https://haszno.com/hu/allasok/kulso/588219) – Železnice Slovenskej republiky – Hucín · **69**
 
-## Hurbanovo (7)
+## Hurbanovo (6)
 
 - [Pracovník/čka zvozu zberných nádob z miest a obcí (Hurbanovo)](https://haszno.com/hu/allasok/kulso/553749) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Hurbanovo · **71**
-- [Zmenový elektromechanik/elektromechanička](https://haszno.com/hu/allasok/kulso/564303) – Heineken Slovensko, a.s. – Hurbanovo · **62**
 - [Kuriér GLS](https://haszno.com/hu/allasok/kulso/576302) – Cs&amp;H - Logistic servis s. r. o. – Hurbanovo · **59**
 - [Obchodný zástupca/ Obchodná zástupkyňa - rozvoz tovaru na dodávke do 3,5t](https://haszno.com/hu/allasok/kulso/578964) – Flóra Obal s.r.o. – Hurbanovo · **79**
 - [Fleet manager/manager vozového parku](https://haszno.com/hu/allasok/kulso/578963) – Flóra Obal s.r.o. – Hurbanovo · **79**
@@ -1163,10 +1162,11 @@
 - [Advanced Quality Engineer](https://haszno.com/hu/allasok/kulso/576424) – IEE Sensing Slovakia s.r.o. – Bahýľova 1658, Košice-Barca · **85**
 - [Pekár/Pekárka](https://haszno.com/hu/allasok/kulso/595142) – Goron, s.r.o. – Hraničná 8, Košice - Barca · **67**
 
-## Košice - Juh (3)
+## Košice - Juh (4)
 
+- [Predajca plánovaných kuchýň (Košice)](https://haszno.com/hu/allasok/kulso/807360) – ASKO - NÁBYTOK, spol. s r.o. – Pri prachárni 1636/3, Košice - Juh · **78** · 🆕
 - [Store manager/ka pre Under Armour \| Bratislava](https://haszno.com/hu/allasok/kulso/778088) – ML CZECH REPUBLIC s.r.o. – Moldavská cesta 2700/32, Košice - Juh · **77**
-- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – ASKO - NÁBYTOK, spol. s r.o. – Pri prachárni 1636/3, Košice - Juh · **60**
+- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – ASKO - NÁBYTOK, spol. s r.o. – Pri prachárni 1636/3, Košice - Juh · **62**
 - [Vedúci / Vedúca Call Centra SK+HU trh](https://haszno.com/hu/allasok/kulso/595040) – DERTOUR SK a. s. – Moldavská cesta 3110/10b, Košice - Juh · **57**
 
 ## Košice - Kechnec (1)
@@ -1610,9 +1610,9 @@
 
 ## Lúka (4)
 
-- [Diaľničný McDonald's D1 Lúka hľadá baristov/baristky na plný / skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/554763) – McDonald's – Lúka · **61**
+- [Diaľničný McDonald's D1 Lúka hľadá baristov/baristky na plný / skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/554763) – McDonald's – Lúka · **56**
 - [Office manager/ka](https://haszno.com/hu/allasok/kulso/587229) – BUDIŠ a. s. – Lúka · **68**
-- [Diaľničný McDonald's D1 Lúka hľadá brigádnikov/brigádničky od 6,85€ / hod](https://haszno.com/hu/allasok/kulso/555475) – McDonald's – Lúka · **57**
+- [Diaľničný McDonald's D1 Lúka hľadá brigádnikov/brigádničky od 6,85€ / hod](https://haszno.com/hu/allasok/kulso/555475) – McDonald's – Lúka · **52**
 - [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – McDonald's – Lúka · **52**
 
 ## Lužianky (11)
@@ -1664,9 +1664,9 @@
 
 ## Malinovo (5)
 
+- [Zástupca vedúceho predajne (M/Ž) Terno- Malinovo](https://haszno.com/hu/allasok/kulso/807364) – TERNO real estate s.r.o. – Malinovo · **86** · 🆕
 - [Predavač Pokladník (M/Ž) Terno - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/753852) – TERNO real estate s.r.o. – Malinovo · **86**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/753851) – TERNO real estate s.r.o. – Malinovo · **86**
-- [Zástupca vedúceho predajne (M/Ž) Terno- Malinovo](https://haszno.com/hu/allasok/kulso/555464) – TERNO real estate s.r.o. – Malinovo · **81**
 - [Predavač Pokladník (M/Ž) Terno - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/592824) – TERNO real estate s.r.o. – Malinovo · **72**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/592823) – TERNO real estate s.r.o. – Malinovo · **72**
 
@@ -1740,7 +1740,7 @@
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Stredná odborná škola vinársko - ovocinárska – Modra · **65**
 - [Zvárač /zváračka M/Ž](https://haszno.com/hu/allasok/kulso/566327) – KNOTT spol. s r.o. – Modra · **71**
 - [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – INDEX NOSLUŠ s.r.o. – Modra · **72**
-- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Stredná odborná škola vinársko - ovocinárska – Modra · **62**
+- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Stredná odborná škola vinársko - ovocinárska – Modra · **57**
 - [Obchodný pracovník (ž/m) - Modra](https://haszno.com/hu/allasok/kulso/588046) – BILLA s.r.o. – Modra · **75**
 - [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – hameln rds s. r. o. – Modra · **69**
 - [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Ko.Ma.Co-sk s.r.o. – Modra · **73**
@@ -1773,12 +1773,12 @@
 
 ## Most pri Bratislave (7)
 
+- [Zástupca vedúceho predajne Terno (M/Ž) Most pri Bratislave](https://haszno.com/hu/allasok/kulso/807362) – TERNO real estate s.r.o. – Most pri Bratislave · **86** · 🆕
 - [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – INDEX NOSLUŠ s.r.o. – Most pri Bratislave · **80**
 - [Predavač Pokladník (M/Ž) Terno - Most pri Bratislave (skrátený úväzok))](https://haszno.com/hu/allasok/kulso/557369) – TERNO real estate s.r.o. – Most pri Bratislave · **81**
 - [Mzdový účtovník/personalista (m/ž)](https://haszno.com/hu/allasok/kulso/574707) – Lunys, s.r.o. – Most pri Bratislave · **79**
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – INDEX NOSLUŠ s.r.o. – Hamuliakovo, Most pri Bratislave · **70**
 - [KRAJ potravín Zástupca vedúceho predajne Most pri Bratislave](https://haszno.com/hu/allasok/kulso/581832) – TERNO real estate s.r.o. – Most pri Bratislave · **81**
-- [Zástupca vedúceho predajne Terno (M/Ž) Most pri Bratislave](https://haszno.com/hu/allasok/kulso/555465) – TERNO real estate s.r.o. – Most pri Bratislave · **81**
 - [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – PROPLUSCO spol. s r. o. – Most pri Bratislave · **60**
 
 ## Mostová (1)
@@ -1803,8 +1803,9 @@
 
 - [Účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/591660) – Národný onkologický ústav v Bratislave – Národný onkologický ústav, Klenová 1, Bratislava 3 - Nové Mesto · **64**
 
-## Nemšová (1)
+## Nemšová (2)
 
+- [Manažér predajne (m/ž) - Férová odmena od 2100 EUR mesačne](https://haszno.com/hu/allasok/kulso/807376) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Nemšová · **76** · 🆕
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/544601) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Nemšová · **72**
 
 ## Nitra - Dolné Krškany (1)
@@ -1827,8 +1828,9 @@
 - [Servisný pracovník lyží Domivosport](https://haszno.com/hu/allasok/kulso/592019) – domivosport s.r.o. – Levická, Nitra-Chrenová · **72**
 - [Vychovávateľ/ka](https://haszno.com/hu/allasok/kulso/595310) – Centrum pre deti a rodiny Nitra – Dlhá 179, Nitra-Chrenová · **59**
 
-## Nitra-Dražovce (1)
+## Nitra-Dražovce (2)
 
+- [Skladník / skladníčka v e-shope KD GARDEN – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/807374) – I&amp;B TANDEM s.r.o. – Pri Jelšine 5361/1B, Nitra-Dražovce · **82** · 🆕
 - [Učiteľ/ka ZŠ (2.stupeň)](https://haszno.com/hu/allasok/kulso/554204) – Základná škola, Ščasného 22, Nitra – Sčasného 22, Nitra-Dražovce · **67**
 
 ## Nitra-Horné Krškany (2)
@@ -2976,7 +2978,7 @@
 
 ## Trenčianska Turná (4)
 
-- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – ASKO - NÁBYTOK, spol. s r.o. – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74**
+- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – ASKO - NÁBYTOK, spol. s r.o. – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **76**
 - [Autoelektrikár/ka - Automechanik/čka – diagnostika a servis vozidiel MG](https://haszno.com/hu/allasok/kulso/554771) – T.O.B. s.r.o. – Trenčianska Turná · **76**
 - [Akciová spoločnosť AUTOŠTÝL príjme do administratívneho centra v Trenčíne Účtovníčku](https://haszno.com/hu/allasok/kulso/585539) – AUTOŠTÝL, a.s. – Trenčianska Turná · **77**
 - [Akciová spoločnosť AUTOŠTÝL príjme do servisno-predajného centra v Trenčíne Automechanika / Automechaničku](https://haszno.com/hu/allasok/kulso/594470) – AUTOŠTÝL, a.s. – AUTOŠTÝL a.s., Trenčianska Turná · **70**

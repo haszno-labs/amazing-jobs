@@ -1,6 +1,6 @@
 # Belgium
 
-255 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+254 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -211,9 +211,9 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (33)
+## Janssen Pharmaceutica (32)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **78**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **78**
@@ -237,7 +237,6 @@ Haszno Score: **73**/100
 - [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **69**
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **68**
-- [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **66**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **68**

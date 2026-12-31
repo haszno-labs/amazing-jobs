@@ -67,9 +67,9 @@ Haszno Score: **73**/100
 
 ## EGEM, s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **64**/100
 
-- [Projektant/ka - elektro](https://haszno.com/hu/allasok/kulso/595120) – Ružomberok · **59**
+- [Projektant/ka - elektro](https://haszno.com/hu/allasok/kulso/595120) – Ružomberok · **64**
 
 ## ENERGA s.r.o. (1)
 

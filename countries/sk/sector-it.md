@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+548 open jobs · 254 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – ESET, spol. s r.o. – Bratislava · **66** · 🆕
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Danfoss – Považská Bystrica · **80** · 🆕
 
 ## 91 s.r.o. (1)
@@ -533,13 +534,14 @@ Haszno Score: **67**/100
 
 - [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **67**
 
-## ESET, spol. s r.o. (22)
+## ESET, spol. s r.o. (23)
 
 Haszno Score: **61**/100
 
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/807375) – Bratislava · **66** · 🆕
 - [Senior Platform Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/785053) – Bratislava · **66**
 - [Security Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/782656) – Bratislava · **78**
-- [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **52**
+- [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594755) – Košice · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594744) – Bratislava · **57**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594743) – Žilina · **57**
@@ -1220,12 +1222,11 @@ Haszno Score: **52**/100
 
 - [Koordinátor predajní Slovak Telekom (obchodný partner - STAVENA Mobile s.r.o.](https://haszno.com/hu/allasok/kulso/595312) – Prešovský kraj, Košický kraj · **52**
 
-## Penta Bank, a. s. (3)
+## Penta Bank, a. s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [BI Developer/ka](https://haszno.com/hu/allasok/kulso/566428) – Bratislava · **75**
-- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **70**
 - [Senior Risk Data &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/557764) – Bratislava · **79**
 
 ## Persona Grata HR s.r.o. (1)

@@ -1,17 +1,20 @@
 # Peru
 
-91 open jobs · 22 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+94 open jobs · 22 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c](https://haszno.com/hu/allasok/kulso/808222) – TRUSTCORP SAC – Peru · **81** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Mindrift – Peru · **77** · 🆕
+- [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Konecta Brasil – Peru · **77** · 🆕
 - [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Atento – Peru · **77** · 🆕
 - [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – MDY – Peru · **75** · 🆕
 - [¡Buscamos Asesores Y Teleoperadores Para Claro! ¡Elige Tu Horario De 6 U 8 Horas](https://haszno.com/hu/allasok/kulso/798431) – Partner Service SAC – Peru · **85** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Mindrift – Peru · **77** · 🆕
 - [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – MDY – Peru · **75** · 🆕
-- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Konecta Brasil – Peru · **75** · 🆕
+- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Konecta Brasil – Peru · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Mindrift – Peru · **77** · 🆕
 - [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Atento – Peru · **77** · 🆕
 - [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – MDY – Peru · **75** · 🆕
@@ -97,16 +100,17 @@ Haszno Score: **70**/100
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **70**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **70**
 
-## Konecta Brasil (6)
+## Konecta Brasil (7)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **75** · 🆕
-- [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Peru · **75**
-- [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **65**
-- [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **60**
-- [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **70**
-- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **68**
+- [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Peru · **77** · 🆕
+- [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77** · 🆕
+- [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Peru · **77**
+- [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **67**
+- [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **62**
+- [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **72**
+- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **70**
 
 ## Marketeros Agencia (1)
 
@@ -135,10 +139,11 @@ Haszno Score: **74**/100
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **70**
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **70**
 
-## Mindrift (5)
+## Mindrift (6)
 
 Haszno Score: **77**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Peru · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793608) – Peru · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793569) – Peru · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77**
@@ -205,11 +210,12 @@ Haszno Score: **78**/100
 
 - [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/771703) – Peru · **78**
 
-## TRUSTCORP SAC (1)
+## TRUSTCORP SAC (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – Peru · **78**
+- [Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c](https://haszno.com/hu/allasok/kulso/808222) – Peru · **81** · 🆕
+- [Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para](https://haszno.com/hu/allasok/kulso/783790) – Peru · **81**
 
 ## Universidad Continental (1)
 

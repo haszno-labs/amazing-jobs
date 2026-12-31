@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-34 open jobs · 20 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
 - [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – GitLab – South Korea · remote · **81** · 🆕
 - [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – Deccan AI – South Korea · **77** · 🆕
 - [Deployment Strategist - South Korea](https://haszno.com/hu/allasok/kulso/799913) – Elevenlabs – South Korea · remote · **82** · 🆕
@@ -39,6 +40,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Forward Deployed Engineer, Agentic Platform (Korea)](https://haszno.com/hu/allasok/kulso/579982) – Seoul, South Korea · remote · **73**
+
+## Crowdstrike (1)
+
+Haszno Score: **77**/100
+
+- [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – South Korea · **77** · 🆕
 
 ## Danaher (1)
 

@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,481 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+3,480 open jobs · 1,267 companies · Haszno Score 74/100 · 🆕 57 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -259,9 +259,9 @@ Haszno Score: **76**/100
 
 ## TripleTen (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **74**
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **76**
 
 ## TRM Labs (3)
 
@@ -390,9 +390,9 @@ Haszno Score: **72**/100
 
 ## Unisys (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/494669) – remote · **81**
+- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/494669) – remote · **78**
 
 ## Uniting People (1)
 
@@ -484,9 +484,9 @@ Haszno Score: **73**/100
 
 ## Valsoft Corporation (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **83**
+- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **81**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **72**
 - [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **70**
 
@@ -649,7 +649,7 @@ Haszno Score: **74**/100
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **76**
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **76**
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **78**
 - [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **76**
 - [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
@@ -834,10 +834,10 @@ Haszno Score: **72**/100
 
 ## water IT Security GmbH (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
-- [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **84**
+- [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **81**
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
@@ -1079,9 +1079,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **73**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **70**
 
 ## World Organization of the Scout Movement (1)
 

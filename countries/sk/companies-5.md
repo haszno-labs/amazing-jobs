@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
-## Verve Facility Services, s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/590452) – Bratislava · **66**
-
 ## VERY GOODIES SK s. r. o. (2)
 
 Haszno Score: **71**/100
@@ -686,13 +680,12 @@ Haszno Score: **63**/100
 
 - [Vodič, skladník](https://haszno.com/hu/allasok/kulso/596034) – Jesenná 3, Solivar, Prešov · **63**
 
-## WaterRows s.r.o. (3)
+## WaterRows s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Junior Účtovník / Junior Účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582372) – Voderady 406, Voderady · **79**
 - [Hlavný účtovník / Hlavná účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582371) – Voderady 406, Voderady · **79**
-- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **72**
 
 ## WEARMEE s. r. o. (1)
 

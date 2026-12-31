@@ -1,13 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-57 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+58 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Építész szerkesztő (Archicad / BIM) – Kecskemét](https://haszno.com/hu/allasok/kulso/794398) – Építő Simon Kft. – Kecskemét · **78** · 🆕
-- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Hovany Csoport – Kecskemét · **75** · 🆕
 
 ## ABB (1)
 
@@ -108,7 +107,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **72**/100
 
-- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Kecskemét · **75** · 🆕
+- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Kecskemét · **75**
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **68**
 
 ## Kecskeméti Tankerületi Központ (1)
@@ -148,6 +147,12 @@ Haszno Score: **75**/100
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **73**
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
+
+## Mercedes-Benz Manufacturing Hungary Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Műszakvezető a karosszériaüzem minőségbiztosítási területén (északi gyár)](https://haszno.com/hu/allasok/kulso/807923) – Kecskemét · **88**
 
 ## Meta Hungary Kft. (2)
 

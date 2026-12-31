@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-134 open jobs · 87 companies · Haszno Score 72/100
+133 open jobs · 87 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -534,12 +534,11 @@ Haszno Score: **71**/100
 
 - [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
 
-## Veolia Energia Slovensko, a. s. (3)
+## Veolia Energia Slovensko, a. s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **73**
-- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **68**
 - [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **76**
 
 ## VERMONT Services Slovakia s. r. o. (2)

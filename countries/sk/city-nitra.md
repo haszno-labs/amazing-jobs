@@ -1,12 +1,13 @@
 # Nitra · Slovakia – Szlovákia
 
-379 open jobs · 195 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+380 open jobs · 196 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **79** · 🆕
+- [Klientsky/-a poradca/-kyňa - Nitra](https://haszno.com/hu/allasok/kulso/807355) – Union poisťovňa, a. s. – Nitra · **69** · 🆕
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – I&amp;B TANDEM s.r.o. – Nitra · **82** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -79,10 +80,10 @@ Haszno Score: **55**/100
 
 ## B&amp;I Company s.r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/596099) – Nitra · **64**
-- [Rozpočtár](https://haszno.com/hu/allasok/kulso/594546) – Nitra · **68**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/596099) – Nitra · **69**
+- [Rozpočtár](https://haszno.com/hu/allasok/kulso/594546) – Nitra · **73**
 - [Administratívny pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/547890) – Nitra · **80**
 
 ## Beauty Shop s.r.o. - PUPA MILANO (1)
@@ -490,9 +491,9 @@ Haszno Score: **77**/100
 
 ## I&amp;B TANDEM s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – Nitra · **79** · 🆕
+- [Odborný predajca / predajkyňa / KD Garden – Nitra \| Jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/806081) – Nitra · **82** · 🆕
 
 ## IMPA Bratislava, a.s. (1)
 
@@ -1264,6 +1265,12 @@ Haszno Score: **78**/100
 - [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zdarma. Nástup 7. január.](https://haszno.com/hu/allasok/kulso/639174) – Nitra · **84**
 - [Manuálna práca vo výrobe - odoberanie výliskov z linky. 3 zmeny, 13. plat, doprava v rámci Nitry zdarma / príspevok na dopravu. Nástup dohodou.](https://haszno.com/hu/allasok/kulso/582502) – Nitra · **74**
 - [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zabezpečená. Nástup január.](https://haszno.com/hu/allasok/kulso/574703) – Nitra · **76**
+
+## Union poisťovňa, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Klientsky/-a poradca/-kyňa - Nitra](https://haszno.com/hu/allasok/kulso/807355) – Nitra · **69** · 🆕
 
 ## UNIQA Group Services (6)
 

@@ -1,14 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 97 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+165 open jobs · 97 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/795756) – PSI CRO – Hungary · remote · **83** · 🆕
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/794440) – Caninus Bt. – Vecsés · **78** · 🆕
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Phoenix Pharma Zrt. – Szeged · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -62,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **72**
+- [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **70**
 
 ## Beled Város Önkormányzata (1)
 
@@ -454,7 +453,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83** · 🆕
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83**
 
 ## Pilisvorosvari Szakrendelo (2)
 

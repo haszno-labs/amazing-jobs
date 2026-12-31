@@ -46,9 +46,9 @@ Haszno Score: **83**/100
 
 ## KEYENCE CORPORATION (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **73**
+- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **71**
 
 ## Lipoti Sutoipari Kft. (1)
 

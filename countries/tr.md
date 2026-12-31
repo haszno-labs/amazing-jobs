@@ -1,8 +1,19 @@
 # Türkiye – Törökország
 
-21 open jobs · 16 companies · Haszno Score 74/100
+23 open jobs · 17 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – AZURREO – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Mindrift – Turkey · **77** · 🆕
+
+## AZURREO (1)
+
+Haszno Score: **77**/100
+
+- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
 
 ## Bentego (1)
 
@@ -64,10 +75,11 @@ Haszno Score: **78**/100
 
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **78**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Turkey · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **70**

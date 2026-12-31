@@ -1,11 +1,15 @@
 # Argentina – Argentína
 
-67 open jobs · 47 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+71 open jobs · 49 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
+- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **73** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
 - [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Improvado – Argentina · **75** · 🆕
@@ -153,10 +157,24 @@ Haszno Score: **75**/100
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75** · 🆕
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75**
 
-## Mindrift (3)
+## Lux Decor Collection (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **73** · 🆕
+
+## MarketFully (1)
+
+Haszno Score: **75**/100
+
+- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – Argentina · **75** · 🆕
+
+## Mindrift (5)
+
+Haszno Score: **74**/100
+
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Argentina · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Argentina · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **70**

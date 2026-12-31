@@ -1,8 +1,12 @@
 # Croatia – Horvátország
 
-9 open jobs · 8 companies · Haszno Score 71/100
+10 open jobs · 8 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808270) – Mindrift – Croatia · **77** · 🆕
 
 ## Canonical (1)
 
@@ -22,10 +26,11 @@ Haszno Score: **68**/100
 
 - [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **68**
 
-## Mindrift (2)
+## Mindrift (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808270) – Croatia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **70**
 

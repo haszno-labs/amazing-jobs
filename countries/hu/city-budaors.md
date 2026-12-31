@@ -87,9 +87,9 @@ Haszno Score: **72**/100
 
 ## Kontron Hungary (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **72**
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **70**
 
 ## Lagermax Autotranszport Kft. (1)
 

@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-292 open jobs · 158 companies · Haszno Score 74/100
+291 open jobs · 158 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -514,13 +514,12 @@ Haszno Score: **71**/100
 - [Vodič - šofér v strešnom centre LAD plus Trnava, nad 3,5 t a obsluha auta s hydraulickou rukou.](https://haszno.com/hu/allasok/kulso/582048) – Trnava · **71**
 - [Obchodný zástupca v strešnom centre L.A.D. plus, s.r.o. Trnava](https://haszno.com/hu/allasok/kulso/582019) – Zlievarenská 8, Trnava · **71**
 
-## Lekárne Dr.Max (3)
+## Lekárne Dr.Max (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582086) – Trnava · **73**
 - [Zodpovedný/á farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582049) – Trnava · **73**
-- [Farmaceutický/á laborant/ka - Trnava](https://haszno.com/hu/allasok/kulso/552564) – Trnava · **71**
 
 ## Lindström, s.r.o. (4)
 

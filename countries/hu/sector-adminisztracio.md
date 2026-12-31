@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+304 open jobs · 225 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Belvaros Lipotvaros Egeszsegugyi – Szolgalat · **70** · 🆕
 - [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/793341) – UPS – Vecsés · **84** · 🆕
@@ -13,7 +13,6 @@
 - [HR Intern](https://haszno.com/hu/allasok/kulso/794479) – Hydro Extrusion Hungary Kft. – Székesfehérvár · **83** · 🆕
 - [Szenior értékpapír ügyintéző](https://haszno.com/hu/allasok/kulso/803274) – Richter Gedeon Nyrt. – Budapest · **88** · 🆕
 - [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Hovany Csoport – Kecskemét · **75** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -565,7 +564,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Kecskemét · **75** · 🆕
+- [Koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/794306) – Kecskemét · **75**
 
 ## HSP Group (1)
 

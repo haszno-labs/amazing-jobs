@@ -137,7 +137,7 @@ Haszno Score: **74**/100
 - [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/622032) – Luxemburg · **68**
 - [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/622031) – Luxemburg · **73**
 - [KAM Travel Market](https://haszno.com/hu/allasok/kulso/622030) – Luxemburg · **68**
-- [Global Category Development Manager - Sweet Spreads](https://haszno.com/hu/allasok/kulso/622028) – Luxemburg · **73**
+- [Global Category Development Manager - Sweet Spreads](https://haszno.com/hu/allasok/kulso/622028) – Luxemburg · **68**
 - [FSQ System Processes Specialist](https://haszno.com/hu/allasok/kulso/622025) – Luxemburg · **75**
 - [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622024) – Luxemburg · **73**
 - [Luxembourg Entities Customs Manager](https://haszno.com/hu/allasok/kulso/622022) – Luxemburg · **70**

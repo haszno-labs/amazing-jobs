@@ -1,11 +1,14 @@
 # Bulgaria – Bulgária
 
-1,073 open jobs · 392 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
+1,073 open jobs · 395 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Водач на автобус](https://haszno.com/hu/allasok/kulso/807304) – ЛИБЪРТИ АП ООД – София · **59** · 🆕
+- [ПРОДАВАЧ - КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/807303) – СПОРАТЕКС ООД – Бургас · **49** · 🆕
+- [Готвач](https://haszno.com/hu/allasok/kulso/807302) – САКИС 78 ЕООД – София · **59** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Mindrift – Bulgaria · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Mindrift – Bulgaria · **77** · 🆕
 
@@ -1937,6 +1940,12 @@ Haszno Score: **56**/100
 
 - [Продавач- консултант, касиер бензиностанция](https://haszno.com/hu/allasok/kulso/545317) – София · **56**
 
+## ЛИБЪРТИ АП ООД (1)
+
+Haszno Score: **59**/100
+
+- [Водач на автобус](https://haszno.com/hu/allasok/kulso/807304) – София · **59** · 🆕
+
 ## Лис Мари ООД (1)
 
 Haszno Score: **59**/100
@@ -2174,12 +2183,11 @@ Haszno Score: **61**/100
 - [Водопроводчик, поддръжка](https://haszno.com/hu/allasok/kulso/543184) – София · **61**
 - [Електротехник, поддръжка на сгради](https://haszno.com/hu/allasok/kulso/543183) – София · **61**
 
-## НелиВанес ЕООД (3)
+## НелиВанес ЕООД (2)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
 - [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – София · **62**
-- [Продавач-консултант за магазин за вино и био храни – пазар „Младост 1“](https://haszno.com/hu/allasok/kulso/555767) – София · **54**
 - [Продавач-консултант – мобилни аксесоари - Пазар Димитър Петков](https://haszno.com/hu/allasok/kulso/553978) – София · **59**
 
 ## НЕС-Нови Енергийни Системи ООД (3)
@@ -2539,6 +2547,12 @@ Haszno Score: **46**/100
 
 - [🚛 ТЪРСИМ МЕЖДУНАРОДНИ ШОФЬОРИ НА ТЕЖКОТОВАРНИ АВТОМОБИЛИ!](https://haszno.com/hu/allasok/kulso/550162) – София · **46**
 
+## САКИС 78 ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Готвач](https://haszno.com/hu/allasok/kulso/807302) – София · **59** · 🆕
+
 ## САН МАКС ТРЕЙД ЕООД (1)
 
 Haszno Score: **59**/100
@@ -2633,6 +2647,12 @@ Haszno Score: **59**/100
 
 - [Акаунт мениджър с френски език](https://haszno.com/hu/allasok/kulso/545310) – София · **59**
 - [Търговец за Франция](https://haszno.com/hu/allasok/kulso/544664) – София · **59**
+
+## СПОРАТЕКС ООД (1)
+
+Haszno Score: **49**/100
+
+- [ПРОДАВАЧ - КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/807303) – Бургас · **49** · 🆕
 
 ## СПОРТЯНЕ ЕООД (1)
 
@@ -2997,14 +3017,12 @@ Haszno Score: **59**/100
 
 - [Готвач за обедно меню – понеделник до петък](https://haszno.com/hu/allasok/kulso/774199) – София · **59**
 
-## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (4)
+## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (2)
 
-Haszno Score: **57**/100
+Haszno Score: **61**/100
 
 - [Касиер-счетоводител и административно обслужване](https://haszno.com/hu/allasok/kulso/791176) – София · **64**
 - [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **57**
-- [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **54**
-- [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **54**
 
 ## ЦСМП Бургас (5)
 

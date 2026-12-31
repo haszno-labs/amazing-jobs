@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-199 open jobs · 114 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+200 open jobs · 115 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/807373) – ECONOMIC´S s.r.o. – Budovateľská 63A, Prešov · **79** · 🆕
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – UNIQA Group Services – Prešov · **78** · 🆕
 
 ## 365DentalCare s. r. o. (1)
@@ -48,10 +49,10 @@ Haszno Score: **75**/100
 
 ## ASKO - NÁBYTOK, spol. s r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **65**
-- [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **71**
+- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **67**
+- [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **73**
 
 ## ATALIAN SK s. r. o. (1)
 
@@ -163,6 +164,12 @@ Haszno Score: **73**/100
 Haszno Score: **62**/100
 
 - [Pomocný prevádzkový pracovník/Pomocná prevádzková pracovníčka - TPP/skrátený úväzok/na dohodu](https://haszno.com/hu/allasok/kulso/566448) – Lomnická, Solivar, Prešov · **62**
+
+## ECONOMIC´S s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/807373) – Budovateľská 63A, Prešov · **79** · 🆕
 
 ## EKOfence, s.r.o. (1)
 

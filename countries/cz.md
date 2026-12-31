@@ -1,13 +1,15 @@
 # Czechia – Csehország
 
-7,781 open jobs · 4,576 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
+7,783 open jobs · 4,578 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – CliqSales – Czechia · remote · **69** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Harbor Compliance – Czechia · **70** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Mindrift – Czechia · **77** · 🆕
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/802619) – MarketFully – Czechia · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802646) – Mindrift – Czechia · **77** · 🆕
@@ -21,7 +23,6 @@
 - [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805382) – HOFMANN WIZARD s.r.o. – Kuřim · **86** · 🆕
 - [Montážní mechanik CNC strojů (m/ž) \| 1 směna \| bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/805381) – HOFMANN WIZARD s.r.o. – Hulín · **86** · 🆕
 - [IT Product &amp; Project Manager – E-commerce \| AI First](https://haszno.com/hu/allasok/kulso/794496) – Mixit s.r.o. – Praha · **77** · 🆕
-- [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Donio – Praha · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -88,9 +89,9 @@ Haszno Score: **70**/100
 
 ## 2Bminer.com (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obchodní konzultant \| 2Bminer](https://haszno.com/hu/allasok/kulso/544393) – Praha · **62**
+- [Obchodní konzultant \| 2Bminer](https://haszno.com/hu/allasok/kulso/544393) – Praha · **57**
 
 ## 2JCP a.s. (1)
 
@@ -486,8 +487,8 @@ Haszno Score: **68**/100
 - [Hledáme usměvavé posily do našeho stánku v OC Kolín](https://haszno.com/hu/allasok/kulso/549367) – Okres Kolín · **60**
 - [Picker do moderního skladu \| Bonus až 18 000 Kč](https://haszno.com/hu/allasok/kulso/549366) – Okres Pardubice · **64**
 - [Obchodní zástupce \| B2B obchod ve strojírenství](https://haszno.com/hu/allasok/kulso/548979) – Moravskoslezský kraj · **62**
-- [Production Supervisor/Výrobní Supervizor/ka](https://haszno.com/hu/allasok/kulso/548966) – Rudná u Prahy · **67**
-- [Pracovník kovovýroby – moderní technologie, klimatizovaná hala](https://haszno.com/hu/allasok/kulso/548964) – Tuřanka 1460, Slatina · **69**
+- [Production Supervisor/Výrobní Supervizor/ka](https://haszno.com/hu/allasok/kulso/548966) – Rudná u Prahy · **62**
+- [Pracovník kovovýroby – moderní technologie, klimatizovaná hala](https://haszno.com/hu/allasok/kulso/548964) – Tuřanka 1460, Slatina · **64**
 - [Specialista zákaznického servisu s němčinou a angličtinou](https://haszno.com/hu/allasok/kulso/548757) – Praha · **64**
 - [Obchodní projektový manažer](https://haszno.com/hu/allasok/kulso/548748) – Brno - město · **65**
 - [Mistr výroby/Vedoucí provozu](https://haszno.com/hu/allasok/kulso/548745) – Okres Šumperk · **65**
@@ -4493,6 +4494,12 @@ Haszno Score: **63**/100
 
 - [Šič/Šička - švadlena](https://haszno.com/hu/allasok/kulso/564833) – Ostrava · **63**
 
+## CliqSales (1)
+
+Haszno Score: **69**/100
+
+- [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – Czechia · remote · **69** · 🆕
+
 ## Člověk zpět k člověku, z.s. (4)
 
 Haszno Score: **61**/100
@@ -6396,7 +6403,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Praha · **69** · 🆕
+- [Senior Backend Engineer (PHP, GCP, AI)](https://haszno.com/hu/allasok/kulso/789202) – Praha · **69**
 
 ## DonLukas s.r.o. (1)
 
@@ -7579,9 +7586,9 @@ Haszno Score: **67**/100
 
 ## Escro (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Product Builder](https://haszno.com/hu/allasok/kulso/543286) – Praha · **66**
+- [Product Builder](https://haszno.com/hu/allasok/kulso/543286) – Praha · **61**
 
 ## Eskárna, s.r.o. (1)
 
@@ -8725,10 +8732,10 @@ Haszno Score: **60**/100
 
 ## Freelo (7)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [🔊 Produktový designér](https://haszno.com/hu/allasok/kulso/544392) – Pardubice · **67**
-- [💻 Produktový manažer](https://haszno.com/hu/allasok/kulso/544391) – Pardubice · **67**
+- [🔊 Produktový designér](https://haszno.com/hu/allasok/kulso/544392) – Pardubice · **62**
+- [💻 Produktový manažer](https://haszno.com/hu/allasok/kulso/544391) – Pardubice · **62**
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/543509) – Pardubice · **71**
 - [Junior Grafik](https://haszno.com/hu/allasok/kulso/543292) – Pardubice · **71**
 - [Product Marketing Trainee](https://haszno.com/hu/allasok/kulso/543291) – Pardubice · **71**
@@ -9179,9 +9186,9 @@ Haszno Score: **70**/100
 
 ## Get24 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Chief Business Officer – posuň GET24 z desítek micromarketů na stovky](https://haszno.com/hu/allasok/kulso/544630) – Praha · **64**
+- [Chief Business Officer – posuň GET24 z desítek micromarketů na stovky](https://haszno.com/hu/allasok/kulso/544630) – Praha · **59**
 
 ## GF mount s.r.o. (1)
 
@@ -9836,6 +9843,12 @@ Haszno Score: **64**/100
 Haszno Score: **67**/100
 
 - [Pomocní kuchaři](https://haszno.com/hu/allasok/kulso/560439) – Praha · **67**
+
+## Harbor Compliance (1)
+
+Haszno Score: **70**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Czechia · **70** · 🆕
 
 ## Harika Catering s.r.o. (5)
 
@@ -10624,16 +10637,3 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **72**
-
-## Hotel Ondrášův dvůr, s.r.o. (2)
-
-Haszno Score: **67**/100
-
-- [Pokojská (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/560948) – Bílá · **67**
-- [Masér/masérka (ZamK, progr KZ)](https://haszno.com/hu/allasok/kulso/560306) – Bílá · **67**
-
-## Hotel Pod Kapličkou s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Šéfkuchař](https://haszno.com/hu/allasok/kulso/564043) – Malá Morávka · **60**

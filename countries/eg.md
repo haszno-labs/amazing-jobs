@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+26 open jobs · 20 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – GamaLearn – Egypt · **70** · 🆕
 - [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
 - [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Müller\`s Solutions – Egypt · **73** · 🆕
 
@@ -60,6 +61,12 @@ Haszno Score: **68**/100
 Haszno Score: **69**/100
 
 - [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **69**
+
+## GamaLearn (1)
+
+Haszno Score: **70**/100
+
+- [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – Egypt · **70** · 🆕
 
 ## HYPR Service (1)
 

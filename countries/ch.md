@@ -1,12 +1,13 @@
 # Switzerland – Svájc
 
-256 open jobs · 36 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+257 open jobs · 37 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
+- [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – baseVISION – Switzerland · **70** · 🆕
 - [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Nestlé – Elvetia · **78** · 🆕
 - [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Nestlé – Elvetia · **76** · 🆕
 - [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Nestlé – Elvetia · **76** · 🆕
@@ -76,6 +77,12 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **65**
+
+## baseVISION (1)
+
+Haszno Score: **70**/100
+
+- [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – Switzerland · **70** · 🆕
 
 ## Bini's Travel (3)
 

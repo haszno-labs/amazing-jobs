@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+113 open jobs · 58 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
 - [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – teleperformance.com – Colombia · **75** · 🆕
@@ -204,10 +205,11 @@ Haszno Score: **65**/100
 
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
 
-## Mindrift (5)
+## Mindrift (6)
 
 Haszno Score: **74**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Colombia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
@@ -246,9 +248,9 @@ Haszno Score: **76**/100
 
 ## Okendo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Colombia · **73**
+- [Software Onboarding Manager, B2B E-commerce (Colombia Remote)](https://haszno.com/hu/allasok/kulso/783847) – Colombia · **75**
 
 ## PAR Servicios Integrales (2)
 
@@ -394,9 +396,9 @@ Haszno Score: **70**/100
 
 ## TripleTen (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **66**
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **68**
 
 ## Twilio (1)
 

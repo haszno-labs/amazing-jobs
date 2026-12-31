@@ -1,11 +1,19 @@
 # India
 
-340 open jobs · 228 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+348 open jobs · 236 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Netrix Global – Pune Division, Maharashtra, India · remote · **76** · 🆕
+- [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – Conduent – India · **77** · 🆕
+- [Senior UX Designer](https://haszno.com/hu/allasok/kulso/808166) – Precision AQ – India · **75** · 🆕
+- [Punjabi to English Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/808245) – Welocalize – India · **80** · 🆕
+- [Manager Cold Chain Sales](https://haszno.com/hu/allasok/kulso/808263) – Copeland – India · **73** · 🆕
+- [CAD, Polylining and Space Business Analyst](https://haszno.com/hu/allasok/kulso/808303) – Attain – India · **70** · 🆕
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/808306) – SupplyHouse.com – India · **70** · 🆕
+- [Sales Support Specialist Full Time &amp; Temp](https://haszno.com/hu/allasok/kulso/808329) – PopSockets (PopSockets LLC) – India · **78** · 🆕
 - [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – Embrace Software Inc – India · **78** · 🆕
 - [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – Fortive – India · **77** · 🆕
 - [Senior Salesforce Administrator](https://haszno.com/hu/allasok/kulso/802608) – Precision Medicine Group – India · **80** · 🆕
@@ -132,6 +140,12 @@ Haszno Score: **75**/100
 - [Internship for Global Sourcing Analytics](https://haszno.com/hu/allasok/kulso/788471) – India · **75**
 - [Sr Finance Systems Analyst (4+ Years of Exp in Accounting/Finance + BlackLine/Fi](https://haszno.com/hu/allasok/kulso/757755) – India · **75**
 - [Guidewire Application Architect (10+ Years with 5+ Years in J2EE + in implementi](https://haszno.com/hu/allasok/kulso/757753) – India · **75**
+
+## Attain (1)
+
+Haszno Score: **70**/100
+
+- [CAD, Polylining and Space Business Analyst](https://haszno.com/hu/allasok/kulso/808303) – India · **70** · 🆕
 
 ## Axalta (1)
 
@@ -294,11 +308,23 @@ Haszno Score: **66**/100
 
 - [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **66**
 
+## Conduent (1)
+
+Haszno Score: **77**/100
+
+- [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – India · **77** · 🆕
+
 ## Connect Career (1)
 
 Haszno Score: **71**/100
 
 - [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Bengaluru, Karnataka, India · **71**
+
+## Copeland (1)
+
+Haszno Score: **73**/100
+
+- [Manager Cold Chain Sales](https://haszno.com/hu/allasok/kulso/808263) – India · **73** · 🆕
 
 ## Cornerstone OnDemand (1)
 
@@ -425,9 +451,9 @@ Haszno Score: **80**/100
 
 ## ePlus inc. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Agentic AI Developer, Req \#1512](https://haszno.com/hu/allasok/kulso/680685) – Bengaluru East, Karnataka, India · **77**
+- [Agentic AI Developer, Req \#1512](https://haszno.com/hu/allasok/kulso/680685) – Bengaluru East, Karnataka, India · **72**
 
 ## Ergomed (1)
 
@@ -913,6 +939,12 @@ Haszno Score: **70**/100
 
 - [Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I](https://haszno.com/hu/allasok/kulso/793632) – India · **70** · 🆕
 
+## Netrix Global (1)
+
+Haszno Score: **76**/100
+
+- [AI / Agent Developer](https://haszno.com/hu/allasok/kulso/807939) – Pune Division, Maharashtra, India · remote · **76** · 🆕
+
 ## NextGen Healthcare (2)
 
 Haszno Score: **68**/100
@@ -964,9 +996,9 @@ Haszno Score: **68**/100
 
 ## Ovation Law Firm (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **65**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **68**
 
 ## Parallel (1)
 
@@ -1036,6 +1068,18 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **68**
+
+## PopSockets (PopSockets LLC) (1)
+
+Haszno Score: **78**/100
+
+- [Sales Support Specialist Full Time &amp; Temp](https://haszno.com/hu/allasok/kulso/808329) – India · **78** · 🆕
+
+## Precision AQ (1)
+
+Haszno Score: **75**/100
+
+- [Senior UX Designer](https://haszno.com/hu/allasok/kulso/808166) – India · **75** · 🆕
 
 ## Precision Medicine Group (1)
 
@@ -1292,6 +1336,12 @@ Haszno Score: **73**/100
 - [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – India · **73**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – India · **73**
 
+## SupplyHouse.com (1)
+
+Haszno Score: **70**/100
+
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/808306) – India · **70** · 🆕
+
 ## Syneos Health India Private Limited (4)
 
 Haszno Score: **85**/100
@@ -1478,6 +1528,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Talent Specialist](https://haszno.com/hu/allasok/kulso/582856) – India · **73**
+
+## Welocalize (1)
+
+Haszno Score: **80**/100
+
+- [Punjabi to English Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/808245) – India · **80** · 🆕
 
 ## World Business Lenders (1)
 

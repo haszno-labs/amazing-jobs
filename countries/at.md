@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-385 open jobs · 54 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+385 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Nachhilfeunterricht – Austria · **77** · 🆕
 - [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – ÖBB – Austria · **76** · 🆕
@@ -16,7 +16,6 @@
 - [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Red Bull GmbH – Austria · **86** · 🆕
 - [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Red Bull GmbH – Austria · **88** · 🆕
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Red Bull GmbH – Austria · **84** · 🆕
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – GitLab – Austria · remote · **81** · 🆕
 
 ## A1 Telekom Austria (12)
 
@@ -205,7 +204,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – Austria · remote · **81** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – Austria · remote · **81**
 
 ## Greisinger GmbH (4)
 
@@ -306,7 +305,7 @@ Haszno Score: **66**/100
 
 ## ÖBB (39)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – Austria · **76** · 🆕
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76**
@@ -322,7 +321,7 @@ Haszno Score: **73**/100
 - [Service Owner\:in Fahrplansysteme](https://haszno.com/hu/allasok/kulso/683083) – Austria · **76**
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – Austria · **76**
 - [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **71**
-- [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **71**
+- [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **66**
 - [Zugvorbereiter\:in Quereinstieg, Oberösterreich (Voll- und…](https://haszno.com/hu/allasok/kulso/618933) – Austria · **66**
 - [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **71**
 - [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **66**

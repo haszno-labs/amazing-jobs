@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-564 open jobs · 353 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+564 open jobs · 353 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – BookXchange – Hungary · **61** · 🆕
 - [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
@@ -28,7 +28,6 @@
 - [Product Operations Coordinator](https://haszno.com/hu/allasok/kulso/794382) – Adecco Kft. – Budapest · **85** · 🆕
 - [Csoportvezető](https://haszno.com/hu/allasok/kulso/794384) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Lpp Hungary Kft. – Fót · **88** · 🆕
-- [Specialist Operations Planning](https://haszno.com/hu/allasok/kulso/794437) – Haribo Hungaria Kft. – Nemesvamos · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -327,12 +326,12 @@ Haszno Score: **65**/100
 
 ## Canonical (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Director of Talent Analytics](https://haszno.com/hu/allasok/kulso/755440) – Budapest · remote · **81**
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Budapest · remote · **81**
 - [Alliances &amp; Channels Leader](https://haszno.com/hu/allasok/kulso/676264) – Budapest · remote · **68**
-- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Budapest · remote · **72**
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Budapest · remote · **70**
 
 ## Castrol (4)
 
@@ -389,9 +388,9 @@ Haszno Score: **80**/100
 
 ## Cloudera (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/735375) – Budapest · remote · **76**
+- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/735375) – Budapest · remote · **71**
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
@@ -731,9 +730,9 @@ Haszno Score: **78**/100
 
 ## Formlabs (1)
 
-Haszno Score: **91**/100
+Haszno Score: **87**/100
 
-- [Head of Services, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/253255) – Budapest, Hungary · **91**
+- [Head of Services, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/253255) – Budapest, Hungary · **87**
 
 ## Foundever Magyarország Kft. (2)
 
@@ -825,7 +824,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Specialist Operations Planning](https://haszno.com/hu/allasok/kulso/794437) – Nemesvamos · **78** · 🆕
+- [Specialist Operations Planning](https://haszno.com/hu/allasok/kulso/794437) – Nemesvamos · **78**
 
 ## Haworth Schweiz AG (1)
 
@@ -1554,9 +1553,9 @@ Haszno Score: **65**/100
 
 ## Oms Retail Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Hungary · **73**
+- [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Hungary · **71**
 - [Projektvezető gyakornok – vezetői utánpótlásprogram német nyelvtudással](https://haszno.com/hu/allasok/kulso/660521) – Hungary · **73**
 
 ## Omterra (2)
@@ -1909,9 +1908,9 @@ Haszno Score: **89**/100
 
 ## Shift4 (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Product Manager](https://haszno.com/hu/allasok/kulso/735374) – Budapest · **75**
+- [Senior Technical Product Manager](https://haszno.com/hu/allasok/kulso/735374) – Budapest · **70**
 
 ## Shiwaforce Com Zrt. (2)
 

@@ -1,8 +1,12 @@
 # Norway – Norvégia
 
-15 open jobs · 8 companies · Haszno Score 70/100
+16 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – dell – Norway · **75** · 🆕
 
 ## Accenture Nordics (1)
 
@@ -22,6 +26,12 @@ Haszno Score: **78**/100
 
 - [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **78**
 
+## dell (1)
+
+Haszno Score: **75**/100
+
+- [Senior Principal Engineer- DLC Thermal Design Lead, Data Center Solutions.](https://haszno.com/hu/allasok/kulso/808191) – Norway · **75** · 🆕
+
 ## Horizon3.ai (1)
 
 Haszno Score: **75**/100
@@ -30,9 +40,9 @@ Haszno Score: **75**/100
 
 ## Posten Bring AS (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **72**
+- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **67**
 
 ## Sopra Steria (5)
 

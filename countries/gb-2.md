@@ -1,16 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,764 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 110 new in 24 h
+4,758 open jobs · 1,096 companies · Haszno Score 77/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Rayment Recruitment (1)
-
-Haszno Score: **68**/100
-
-- [Kitchen Porter](https://haszno.com/hu/allasok/kulso/557682) – Basildon · **68**
 
 ## RC Fornax PLC (1)
 
@@ -155,7 +149,7 @@ Haszno Score: **76**/100
 - [Customer Service- temp interviewing immediately](https://haszno.com/hu/allasok/kulso/805830) – Cheltenham · **73**
 - [Customer Service- temp](https://haszno.com/hu/allasok/kulso/805829) – Cheltenham · **73**
 - [Warehouse Operative – Andover (Temp-to-Perm)](https://haszno.com/hu/allasok/kulso/787606) – Andover · **71**
-- [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/787289) – Bath · **76**
+- [Temporary Administrator, Bath](https://haszno.com/hu/allasok/kulso/787289) – Bath · **73**
 - [Casual Driver (Passenger Fleet)](https://haszno.com/hu/allasok/kulso/787284) – Leicester · **80**
 - [HR Administrator - Temporary](https://haszno.com/hu/allasok/kulso/787279) – Croydon · **76**
 - [Immediately Available Accounts Payable Assistant \| Temporary](https://haszno.com/hu/allasok/kulso/787276) – Oxford · **74**
@@ -697,14 +691,13 @@ Haszno Score: **76**/100
 - [Finance Project Accountant - ERP](https://haszno.com/hu/allasok/kulso/562704) – London · **75**
 - [ER Advisor - 6 months contract](https://haszno.com/hu/allasok/kulso/555506) – London · **75**
 
-## Robertson Bell (4)
+## Robertson Bell (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Temporary Part Time Financial Accountant](https://haszno.com/hu/allasok/kulso/787271) – London · **76**
 - [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – London · **72**
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/607750) – London · **74**
-- [Interim Financial Accountant - 6 Months](https://haszno.com/hu/allasok/kulso/554407) – London · **66**
 
 ## Robinsons Brewery (1)
 
@@ -783,12 +776,11 @@ Haszno Score: **68**/100
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **68**
 
-## Rutherford Briant (3)
+## Rutherford Briant (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Credit Controller](https://haszno.com/hu/allasok/kulso/611086) – Dagenham · **74**
-- [Recruitment Onboarding Administrator](https://haszno.com/hu/allasok/kulso/565598) – Basildon · **68**
 - [Management Accountant](https://haszno.com/hu/allasok/kulso/556100) – Basildon · **71**
 
 ## Ryder Reid Legal Ltd (1)
@@ -2154,9 +2146,9 @@ Haszno Score: **73**/100
 
 ## Unisys (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **76**
+- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **73**
 
 ## Unit21 (1)
 
@@ -2730,9 +2722,9 @@ Haszno Score: **79**/100
 
 ## Xsolla (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **78**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **76**
 
 ## Yell Ltd (1)
 

@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-164 open jobs · 103 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+165 open jobs · 103 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 - [Responsable de RVOE y Gestión Académica - EdTech](https://haszno.com/hu/allasok/kulso/798344) – KINEDRIK – Mexico · **70** · 🆕
 - [Sr. Business Applications Engineer- NPI Automation](https://haszno.com/hu/allasok/kulso/798353) – Arrow Electronics, Inc. – Mexico · **83** · 🆕
@@ -326,11 +327,12 @@ Haszno Score: **75**/100
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Mexico · **75**
 - [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **75**
 
-## Infios (1)
+## Infios (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **65**
+- [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Mexico · **75** · 🆕
+- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **68**
 
 ## INFUSE (1)
 

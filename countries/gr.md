@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-26 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Mindrift – Greece · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Mindrift – Greece · **77** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798389) – PSI CRO – Greece · **80** · 🆕
 
@@ -87,10 +88,11 @@ Haszno Score: **77**/100
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77**
 - [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
 
-## Mindrift (2)
+## Mindrift (3)
 
 Haszno Score: **77**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Greece · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Greece · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77**
 

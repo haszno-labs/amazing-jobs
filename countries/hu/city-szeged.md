@@ -1,12 +1,8 @@
 # Szeged · Hungary – Magyarország
 
-41 open jobs · 36 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+41 open jobs · 36 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Phoenix Pharma Zrt. – Szeged · **83** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -184,7 +180,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83** · 🆕
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/794442) – Szeged · **83**
 
 ## Securitas (1)
 
