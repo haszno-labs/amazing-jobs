@@ -2648,10 +2648,11 @@ Haszno Score: **75**/100
 - [IT Security Specialist \| Cyber Security &amp; GRC](https://haszno.com/hu/allasok/kulso/554060) – Bratislava · **81**
 - [Business Development &amp; Key Account Manager – Slovensko](https://haszno.com/hu/allasok/kulso/547691) – Slovakia · **69**
 
-## GoodWill Recruitment, s.r.o. (40)
+## GoodWill Recruitment, s.r.o. (41)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Customs &amp; Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/820512) – Košice region · **88** · 🆕
 - [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – Košický kraj · **86**
 - [Head of Global Business Services (Košice) - Greenfield](https://haszno.com/hu/allasok/kulso/636662) – Košice · **84**
 - [QMS inžinier/ka](https://haszno.com/hu/allasok/kulso/595254) – Košice · **70**

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-161 open jobs · 109 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+160 open jobs · 109 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,12 +69,11 @@ Haszno Score: **77**/100
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **73**
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **81**
 
-## Bosch (3)
+## Bosch (2)
 
 Haszno Score: **87**/100
 
 - [Global Marketing Data Domain Owner](https://haszno.com/hu/allasok/kulso/599222) – Budapest · **86**
-- [Termékportfólió-menedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599192) – Budapest · **87**
 - [Mechanical Lead Designer at Power Electronics Engineering](https://haszno.com/hu/allasok/kulso/599177) – Budapest · **88**
 
 ## Boston Consulting Group (BCG) (1)
@@ -136,7 +135,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **86**/100
 
-- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **78**
+- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **73**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **77**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **73**
@@ -459,10 +458,10 @@ Haszno Score: **78**/100
 
 ## MOL Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **82**
+- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **77**
 
 ## MŰISZ Iskolaszövetkezet (4)
 

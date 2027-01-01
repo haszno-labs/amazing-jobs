@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-72 open jobs · 45 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – SIXT – Portugal · **70** · 🆕
 - [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – NOS – Portugalia · **74** · 🆕
 - [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Teya – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -62,12 +61,6 @@ Haszno Score: **75**/100
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74**
-
-## Cloudbeds (1)
-
-Haszno Score: **64**/100
-
-- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **64**
 
 ## Codit (1)
 
@@ -261,12 +254,6 @@ Haszno Score: **70**/100
 
 - [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – Portugal · **70** · 🆕
 
-## Speechify (1)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **70**
-
 ## Staq.io (1)
 
 Haszno Score: **65**/100
@@ -292,7 +279,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Portugal · **80** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/802552) – Portugal · **80**
 
 ## TripActions (3)
 

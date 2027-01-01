@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 25 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+43 open jobs · 26 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -174,3 +174,9 @@ Haszno Score: **76**/100
 Haszno Score: **56**/100
 
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **56**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Spanyol fordító diákmunka (WHC024150)](https://haszno.com/hu/allasok/kulso/821258) – Zalaegerszeg · **85**

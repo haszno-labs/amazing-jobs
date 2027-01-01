@@ -1,15 +1,14 @@
 # Egypt – Egyiptom
 
-28 open jobs · 22 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+26 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Future Group – Egypt · **78** · 🆕
 - [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Abbott – Egypt · **77** · 🆕
 - [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – GamaLearn – Egypt · **70** · 🆕
-- [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Müller\`s Solutions – Egypt · **73** · 🆕
 
 ## Abbott (1)
 
@@ -19,9 +18,9 @@ Haszno Score: **77**/100
 
 ## Borders &amp; Gates (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70**
+- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **65**
 
 ## Cleopatra Hospitals Group (2)
 
@@ -56,13 +55,6 @@ Haszno Score: **68**/100
 
 - [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **68**
 
-## Docusign (2)
-
-Haszno Score: **68**/100
-
-- [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Egypt · **68**
-- [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Egypt · **68**
-
 ## FullStack (1)
 
 Haszno Score: **69**/100
@@ -95,15 +87,15 @@ Haszno Score: **70**/100
 
 ## Mozn (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70**
+- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **65**
 
 ## Müller\`s Solutions (2)
 
 Haszno Score: **73**/100
 
-- [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Egypt · **73** · 🆕
+- [Oracle E-Business Suite SCM Consultant](https://haszno.com/hu/allasok/kulso/802591) – Egypt · **73**
 - [Oracle E-Business Suite Financials Consultant](https://haszno.com/hu/allasok/kulso/798317) – Egypt · **73**
 
 ## Qsource (1)

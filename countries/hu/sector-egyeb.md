@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-197 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+203 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
 - [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -107,10 +108,11 @@ Haszno Score: **95**/100
 
 - [Adobe Workfront &amp; Workfront Fusion Contractor](https://haszno.com/hu/allasok/kulso/658131) – Budapest, Hungary · remote · **95**
 
-## BMW Group (1)
+## BMW Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80** · 🆕
 - [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **73**
 
 ## Bonafarm Csoport (1)
@@ -738,10 +740,15 @@ Haszno Score: **78**/100
 
 - [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
 
-## WHC Diák Iskolaszövetkezet (3)
+## WHC Diák Iskolaszövetkezet (8)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
+- [Kasszás diákmunka- Komárom (WHC023462)](https://haszno.com/hu/allasok/kulso/821262) – Komárom · **85**
+- [Hétvégi diákmunka (WHC022101)](https://haszno.com/hu/allasok/kulso/821260) – Szombathely · **83**
+- [Állandó éjszakai diákmunka (WHC022320)](https://haszno.com/hu/allasok/kulso/821259) – Szombathely · **83**
+- [Iratrendező diákmunka (WHC024152)](https://haszno.com/hu/allasok/kulso/821256) – Mezőtúr · **83**
+- [Fagyiárus diákmunka (WHC023658)](https://haszno.com/hu/allasok/kulso/821236) – Lenti · **88**
 - [Karbantrató gyakornoki diákmunka (WHC024142)](https://haszno.com/hu/allasok/kulso/819921) – Győr · **85**
 - [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**

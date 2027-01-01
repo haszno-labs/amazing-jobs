@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-357 open jobs · 227 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+361 open jobs · 227 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,9 +167,9 @@ Haszno Score: **77**/100
 
 - [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **77**
 
-## Bosch (14)
+## Bosch (13)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/599238) – Budapest · **93**
 - [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
@@ -181,7 +181,6 @@ Haszno Score: **85**/100
 - [Logisztikai gyakornok](https://haszno.com/hu/allasok/kulso/599211) – Hatvan · **80**
 - [Műszakvezető Logisztika területre (Import)](https://haszno.com/hu/allasok/kulso/599208) – Maklár · **88**
 - [Logisztikai gyakornok - Onboarding területre](https://haszno.com/hu/allasok/kulso/599204) – Budapest · **86**
-- [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **75**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **92**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
@@ -916,9 +915,9 @@ Haszno Score: **77**/100
 
 ## MOL Group (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80**
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **77**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
@@ -1132,11 +1131,11 @@ Haszno Score: **76**/100
 
 ## Rohlik Group (6)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Budapest HQ · remote · **87**
 - [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Biatorbagy FC · **82**
-- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **92**
+- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **87**
 - [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/577413) – Budapest FC · **84**
 - [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/577411) – Budapest FC · **88**
 - [Fleet Team Leader Biatorbágy](https://haszno.com/hu/allasok/kulso/577410) – Biatorbagy FC · **88**
@@ -1436,10 +1435,15 @@ Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **73**
 
-## WHC Diák Iskolaszövetkezet (5)
+## WHC Diák Iskolaszövetkezet (10)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
+- [Raktári kisegítő diákmunka (WHC024174)](https://haszno.com/hu/allasok/kulso/821254) – Zalaegerszeg · **90**
+- [Áruösszekészítő (WHC024053)](https://haszno.com/hu/allasok/kulso/821250) – Debrecen · **92**
+- [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – Tata · **90**
+- [Árufeltöltő, pakolós diákmunka (WHC024102)](https://haszno.com/hu/allasok/kulso/821246) – Szombathely · **90**
+- [Kasszás/áruösszekészítő diákmunka a győri Tescoban! (WHC024106)](https://haszno.com/hu/allasok/kulso/821241) – Győr · **90**
 - [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90**
 - [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90**
 - [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
@@ -1448,9 +1452,9 @@ Haszno Score: **85**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **75**
+- [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **77**
 
 ## WHC PERSONAL KFT. (2)
 

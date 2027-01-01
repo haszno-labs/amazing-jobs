@@ -83,9 +83,9 @@ Haszno Score: **62**/100
 
 ## Ashby (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Budapest · remote · **78**
+- [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Budapest · remote · **73**
 
 ## Autowallis Nyrt. (1)
 
@@ -1447,9 +1447,9 @@ Haszno Score: **68**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **75**
+- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **77**
 
 ## wherewework Jobs (2)
 

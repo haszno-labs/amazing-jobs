@@ -61,9 +61,9 @@ Haszno Score: **73**/100
 
 ## DEPT® (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **84**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **79**
 
 ## Esko (4)
 

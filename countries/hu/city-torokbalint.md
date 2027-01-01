@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-21 open jobs · 10 companies · Haszno Score 74/100
+22 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,6 +45,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **90**/100
+
+- [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
 
 ## wherewework Jobs (5)
 

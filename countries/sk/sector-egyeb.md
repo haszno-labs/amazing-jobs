@@ -1,10 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,821 open jobs · 2,227 companies · Haszno Score 72/100
+4,821 open jobs · 2,227 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 

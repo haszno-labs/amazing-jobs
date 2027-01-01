@@ -1,16 +1,15 @@
 # Italy – Olaszország
 
-4,452 open jobs · 1,137 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,460 open jobs · 1,138 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Mindrift – Italy · **77** · 🆕
 - [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Syneos Health India Private Limited – Italy · **88** · 🆕
-- [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Belka – Italy · **70** · 🆕
 
 ## AB Lavoro (12)
 
@@ -1854,7 +1853,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Italy · **70** · 🆕
+- [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Italy · **70**
 
 ## Bitsight (1)
 
@@ -2088,10 +2087,11 @@ Haszno Score: **56**/100
 
 - [SPECIALISTA FISCALE E TRIBUTARIO](https://haszno.com/hu/allasok/kulso/549406) – provincia di Brindisi · **56**
 
-## Direzione Lavoro (26)
+## Direzione Lavoro (27)
 
 Haszno Score: **65**/100
 
+- [ADDETTI/E AL RIFORNIMENTO SCAFFALI - ARZIGNANO (VI)](https://haszno.com/hu/allasok/kulso/820528) – Arzignano (VI) · **64**
 - [ADDETTI AL CARICO / SCARICO DEI MEZZI](https://haszno.com/hu/allasok/kulso/777010) – Verona (VR) · **66**
 - [RESPONSABILE LOGISTICA - CONTRACT TEMPORARY](https://haszno.com/hu/allasok/kulso/750348) – Salerno (SA) · **61**
 - [Venditore / Venditrice autoveicoli - Colonna](https://haszno.com/hu/allasok/kulso/632568) – Colonna (RM) · **74**
@@ -3185,10 +3185,11 @@ Haszno Score: **56**/100
 
 - [ADDETTO/A AL TAGLIO CNC](https://haszno.com/hu/allasok/kulso/545175) – provincia di Treviso · **56**
 
-## Gi Group SpA Filiale di Correggio (2)
+## Gi Group SpA Filiale di Correggio (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Addetto/a all'assemblaggio elettronico](https://haszno.com/hu/allasok/kulso/820533) – provincia di Reggio Emilia · **74**
 - [COLLABORATORE COMUNICAZIONE - INFORMAZIONE E COMUNICAZIONE ISTITUZIONALE](https://haszno.com/hu/allasok/kulso/809018) – provincia di Modena · **64**
 - [Transport Planner](https://haszno.com/hu/allasok/kulso/620078) – provincia di Reggio Emilia · **72**
 
@@ -3254,11 +3255,14 @@ Haszno Score: **68**/100
 - [ADDETTO/A GASTRONOMIA](https://haszno.com/hu/allasok/kulso/547258) – provincia di Firenze · **61**
 - [Tecnico TLC di campo – Reti radio e ponti radio](https://haszno.com/hu/allasok/kulso/544755) – provincia di Firenze · **71**
 
-## Gi Group SpA Filiale di Gemona del Friuli (UD) (1)
+## Gi Group SpA Filiale di Gemona del Friuli (UD) (4)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/812123) – provincia di Udine · **59**
+- [ADDETTO/A ALL' ASSEMBLAGGIO ELETTRONICO](https://haszno.com/hu/allasok/kulso/820530) – provincia di Udine · **62**
+- [ADDETTO /A MACCHINE CNC](https://haszno.com/hu/allasok/kulso/820527) – provincia di Udine · **62**
+- [ADDETTI/E IMBALLAGGIO](https://haszno.com/hu/allasok/kulso/820526) – provincia di Udine · **62**
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/812123) – provincia di Udine · **62**
 
 ## Gi Group SpA Filiale di Genova Savonarola (8)
 
@@ -3567,10 +3571,11 @@ Haszno Score: **64**/100
 - [HR GENERALIST](https://haszno.com/hu/allasok/kulso/613529) – provincia di Milano · **62**
 - [Progettista meccanico](https://haszno.com/hu/allasok/kulso/546042) – provincia di Monza e della Brianza · **69**
 
-## Gi Group SpA Filiale di Padova (16)
+## Gi Group SpA Filiale di Padova (17)
 
 Haszno Score: **65**/100
 
+- [Disponente traffico notturno](https://haszno.com/hu/allasok/kulso/820529) – provincia di Padova · **76**
 - [OPERAIO/A ADDETTO/ADDETTA ALLA CONDUZIONE DI LINEA](https://haszno.com/hu/allasok/kulso/621380) – provincia di Padova · **64**
 - [AGENTE DI COMMERCIO - VENETO](https://haszno.com/hu/allasok/kulso/617887) – provincia di Verona · **64**
 - [AGENTE DI COMMERCIO - VENETO](https://haszno.com/hu/allasok/kulso/617885) – provincia di Vicenza · **64**
@@ -3848,6 +3853,12 @@ Haszno Score: **67**/100
 - [ADDETTO/A MENSA](https://haszno.com/hu/allasok/kulso/552383) – provincia di Torino · **61**
 - [TECNICO MANUTENTORE DI INFRASTRUTTURE DI RICARICA PER VEICOLI ELETTRICI](https://haszno.com/hu/allasok/kulso/549806) – provincia di Torino · **61**
 - [Manutentore Meccanico](https://haszno.com/hu/allasok/kulso/545407) – provincia di Torino · **71**
+
+## Gi Group SpA Filiale di Torino Veronese (1)
+
+Haszno Score: **59**/100
+
+- [TECNICO AMBIENTALE](https://haszno.com/hu/allasok/kulso/820532) – provincia di Torino · **59**
 
 ## Gi Group SpA Filiale di Trento (1)
 
@@ -4421,10 +4432,11 @@ Haszno Score: **53**/100
 
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **53**
 
-## Iziwork SpA (48)
+## Iziwork SpA (49)
 
 Haszno Score: **74**/100
 
+- [Addetto vendita ricambi automotive](https://haszno.com/hu/allasok/kulso/820531) – Castegnato (BS) · **78**
 - [Magazziniere Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/781799) – Palazzolo sull'Oglio (BS) · **78**
 - [Operaio/a Generico](https://haszno.com/hu/allasok/kulso/775922) – Calvenzano (BG) · **76**
 - [Addetto mensa](https://haszno.com/hu/allasok/kulso/670537) – San Mauro Pascoli (FC) · **76**
@@ -4791,9 +4803,9 @@ Haszno Score: **72**/100
 
 ## LeTueLezioni (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
+- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **72**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **72**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **72**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **72**
@@ -6882,25 +6894,3 @@ Haszno Score: **67**/100
 Haszno Score: **62**/100
 
 - [Data Operator](https://haszno.com/hu/allasok/kulso/616100) – Parma (PR) · **62**
-
-## Orienta Filiale di Mirandola (9)
-
-Haszno Score: **61**/100
-
-- [OPERAIO/A TESSILE](https://haszno.com/hu/allasok/kulso/787557) – Carpi (MO) · **66**
-- [OPERAIO/A REPARTO THT](https://haszno.com/hu/allasok/kulso/787556) – Mirandola (MO) · **66**
-- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/618874) – Mirandola (MO) · **64**
-- [ADDETTO/A PULIZIE PART-TIME](https://haszno.com/hu/allasok/kulso/549980) – Modena (MO) · **59**
-- [OPERAIO/A CNC JUNIOR](https://haszno.com/hu/allasok/kulso/549979) – Reggiolo (RE) · **61**
-- [ADDETTO/A ASSEMBLAGGIO SCHEDE ELETTRONICHE THT](https://haszno.com/hu/allasok/kulso/549978) – Mirandola (MO) · **61**
-- [OPERATORE/TRICE CNC CONOSCENZA AUTOCAD](https://haszno.com/hu/allasok/kulso/549977) – Reggiolo (RE) · **56**
-- [OPERAIO/A CHIMICO JUNIOR](https://haszno.com/hu/allasok/kulso/549976) – Revere (MN) · **56**
-- [ADDETTO/A AL TAGLIO TESSUTI](https://haszno.com/hu/allasok/kulso/549804) – Carpi (MO) · **56**
-
-## Orienta Filiale di Modena (3)
-
-Haszno Score: **59**/100
-
-- [TIROCINIO - UFFICIO SPEDIZIONI](https://haszno.com/hu/allasok/kulso/613641) – Modena (MO) · **62**
-- [SALES ENGINEER JUNIOR](https://haszno.com/hu/allasok/kulso/549227) – Modena (MO) · **57**
-- [UN/A ADDETTO/A AL PICKING SETTORE ABBIGLIAMENTO - CATEGORIA PROTETTA L.68/99](https://haszno.com/hu/allasok/kulso/548875) – Formigine (MO) · **59**

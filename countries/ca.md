@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-403 open jobs · 241 companies · Haszno Score 71/100 · 🆕 30 new in 24 h
+401 open jobs · 240 companies · Haszno Score 71/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
 - [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
@@ -33,9 +33,6 @@
 - [Enterprise Account Executive, Canada](https://haszno.com/hu/allasok/kulso/809995) – GitLab – Canada · remote · **81** · 🆕
 - [VP Marketing &amp; Growth](https://haszno.com/hu/allasok/kulso/802493) – Plooto – Canada · **70** · 🆕
 - [Football – Responsable des données et de l’analytique (Unité de performance)](https://haszno.com/hu/allasok/kulso/802509) – Canada Soccer – Canada · **73** · 🆕
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Cloudbeds – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
-- [Sales Channel/Affiliate Manager (Microsoft Dynamics Partner &amp; Alliance Manager)](https://haszno.com/hu/allasok/kulso/802565) – Wolters Kluwer – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
-- [Software Engineer / Senior Software Engineer](https://haszno.com/hu/allasok/kulso/804255) – Leadership Connect – Canada · remote · **73** · 🆕
 
 ## 3Y Health (3)
 
@@ -334,7 +331,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77**
 
 ## Coalition (2)
 
@@ -351,9 +348,9 @@ Haszno Score: **65**/100
 
 ## Cogeco Connexion (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **78**
+- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **73**
 - [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **65**
 
 ## Commvault (1)
@@ -468,9 +465,9 @@ Haszno Score: **71**/100
 
 ## eCapital (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – Canada · **70**
+- [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – Canada · **65**
 
 ## Elastic Path (1)
 
@@ -555,13 +552,12 @@ Haszno Score: **70**/100
 
 - [Software Developer](https://haszno.com/hu/allasok/kulso/638676) – Toronto, Ontario, Canada · remote · **70**
 
-## FirstPrinciples (3)
+## FirstPrinciples (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/790424) – Canada · remote · **81**
 - [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/790416) – Canada · remote · **81**
-- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **71**
 
 ## Foci Solutions Inc. (1)
 
@@ -864,7 +860,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineer / Senior Software Engineer](https://haszno.com/hu/allasok/kulso/804255) – Canada · remote · **73** · 🆕
+- [Software Engineer / Senior Software Engineer](https://haszno.com/hu/allasok/kulso/804255) – Canada · remote · **73**
 
 ## Leidos (1)
 
@@ -981,9 +977,9 @@ Haszno Score: **77**/100
 
 ## Mindtickle (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Canada · **70**
+- [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Canada · **65**
 
 ## Miratech (3)
 
@@ -1244,12 +1240,6 @@ Haszno Score: **76**/100
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77**
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **70**
 
-## Sargent &amp; Lundy (1)
-
-Haszno Score: **68**/100
-
-- [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/598550) – Canada · **68**
-
 ## Scopely (1)
 
 Haszno Score: **73**/100
@@ -1385,9 +1375,9 @@ Haszno Score: **80**/100
 
 ## Thales (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **75**
+- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **70**
 
 ## The Agency \| A Two Twelve Company (1)
 
@@ -1571,7 +1561,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Sales Channel/Affiliate Manager (Microsoft Dynamics Partner &amp; Alliance Manager)](https://haszno.com/hu/allasok/kulso/802565) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
+- [Sales Channel/Affiliate Manager (Microsoft Dynamics Partner &amp; Alliance Manager)](https://haszno.com/hu/allasok/kulso/802565) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80**
 
 ## Wood (5)
 

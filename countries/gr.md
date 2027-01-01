@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,9 +11,9 @@
 
 ## 3Y Health (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **73**
+- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **70**
 
 ## Accenture Greece (1)
 
@@ -102,6 +102,12 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/798389) – Greece · **80**
+
+## Qualco Group (1)
+
+Haszno Score: **73**/100
+
+- [CRM Engineer](https://haszno.com/hu/allasok/kulso/820441) – Athens, Attiki, Greece · **73**
 
 ## SGS (1)
 

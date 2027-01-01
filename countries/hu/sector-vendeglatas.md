@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-191 open jobs · 95 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+194 open jobs · 95 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -655,10 +655,13 @@ Haszno Score: **78**/100
 
 - [Deputy Restaurant Leader - Industrial Catering](https://haszno.com/hu/allasok/kulso/794397) – Racalmas · **78**
 
-## WHC Diák Iskolaszövetkezet (2)
+## WHC Diák Iskolaszövetkezet (5)
 
-Haszno Score: **87**/100
+Haszno Score: **88**/100
 
+- [Felszolgáló diákmunka (WHC023659)](https://haszno.com/hu/allasok/kulso/821238) – Lenti · **88**
+- [Szobalány diákmunka Győr (WHC023217)](https://haszno.com/hu/allasok/kulso/821237) – Győr · **88**
+- [Recepciós diákmunka (WHC024139)](https://haszno.com/hu/allasok/kulso/820507) – Zalaegerszeg · **90**
 - [Felszolgáló diákmunka (WHC024162)](https://haszno.com/hu/allasok/kulso/815033) – Sopron · **85**
 - [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – Lenti · **88**
 

@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 203 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+297 open jobs · 203 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Schaeffler – Szombathely · **82** · 🆕
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
 - [Ingatlan-tanácsadó](https://haszno.com/hu/allasok/kulso/813649) – Contact Developments Kft. – Budapest · **78** · 🆕
@@ -811,9 +812,9 @@ Haszno Score: **75**/100
 
 ## MOL Group (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **80**
+- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **75**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **77**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **77**
@@ -1048,10 +1049,11 @@ Haszno Score: **76**/100
 
 - [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Biatorbágy · **76**
 
-## Schaeffler (1)
+## Schaeffler (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
 
 ## Schaeffler Debrecen Kft. (1)

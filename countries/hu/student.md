@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-571 open jobs · 139 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+588 open jobs · 139 companies · Haszno Score 79/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1260,10 +1260,27 @@ Haszno Score: **72**/100
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 
-## WHC Diák Iskolaszövetkezet (16)
+## WHC Diák Iskolaszövetkezet (33)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Kasszás diákmunka- Komárom (WHC023462)](https://haszno.com/hu/allasok/kulso/821262) – Komárom · **85**
+- [Hétvégi diákmunka (WHC022101)](https://haszno.com/hu/allasok/kulso/821260) – Szombathely · **83**
+- [Állandó éjszakai diákmunka (WHC022320)](https://haszno.com/hu/allasok/kulso/821259) – Szombathely · **83**
+- [Spanyol fordító diákmunka (WHC024150)](https://haszno.com/hu/allasok/kulso/821258) – Zalaegerszeg · **85**
+- [Iratrendező diákmunka (WHC024152)](https://haszno.com/hu/allasok/kulso/821256) – Mezőtúr · **83**
+- [Raktári kisegítő diákmunka (WHC024174)](https://haszno.com/hu/allasok/kulso/821254) – Zalaegerszeg · **90**
+- [Áruösszekészítő (WHC024053)](https://haszno.com/hu/allasok/kulso/821250) – Debrecen · **92**
+- [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – Tata · **90**
+- [Árufeltöltő, pakolós diákmunka (WHC024102)](https://haszno.com/hu/allasok/kulso/821246) – Szombathely · **90**
+- [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
+- [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – Szentgotthárd · **90**
+- [Kasszás/áruösszekészítő diákmunka a győri Tescoban! (WHC024106)](https://haszno.com/hu/allasok/kulso/821241) – Győr · **90**
+- [Felszolgáló diákmunka (WHC023659)](https://haszno.com/hu/allasok/kulso/821238) – Lenti · **88**
+- [Szobalány diákmunka Győr (WHC023217)](https://haszno.com/hu/allasok/kulso/821237) – Győr · **88**
+- [Fagyiárus diákmunka (WHC023658)](https://haszno.com/hu/allasok/kulso/821236) – Lenti · **88**
+- [Csomagoló diákmunka (WHC024033)](https://haszno.com/hu/allasok/kulso/821234) – Göd · **90**
+- [Recepciós diákmunka (WHC024139)](https://haszno.com/hu/allasok/kulso/820507) – Zalaegerszeg · **90**
 - [Karbantrató gyakornoki diákmunka (WHC024142)](https://haszno.com/hu/allasok/kulso/819921) – Győr · **85**
 - [Felszolgáló diákmunka (WHC024162)](https://haszno.com/hu/allasok/kulso/815033) – Sopron · **85**
 - [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90**

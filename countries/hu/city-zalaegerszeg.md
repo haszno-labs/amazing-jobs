@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-33 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+36 open jobs · 19 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,6 +109,14 @@ Haszno Score: **74**/100
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **75**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **72**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+
+## WHC Diák Iskolaszövetkezet (3)
+
+Haszno Score: **88**/100
+
+- [Spanyol fordító diákmunka (WHC024150)](https://haszno.com/hu/allasok/kulso/821258) – Zalaegerszeg · **85**
+- [Raktári kisegítő diákmunka (WHC024174)](https://haszno.com/hu/allasok/kulso/821254) – Zalaegerszeg · **90**
+- [Recepciós diákmunka (WHC024139)](https://haszno.com/hu/allasok/kulso/820507) – Zalaegerszeg · **90**
 
 ## WHC PERSONAL KFT. (2)
 

@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-20 open jobs · 9 companies · Haszno Score 80/100
+21 open jobs · 10 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,6 +62,12 @@ Haszno Score: **76**/100
 
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **76**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **76**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Kasszás diákmunka- Komárom (WHC023462)](https://haszno.com/hu/allasok/kulso/821262) – Komárom · **85**
 
 ## WHC PERSONAL KFT. (1)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T00:11:30.819Z</updated>
+  <updated>2027-01-01T03:11:14.010Z</updated>
   <entry>
     <title>Integration &amp; HyperAutomation Engineer – The Clorox Company</title>
     <id>https://haszno.com/hu/allasok/kulso/818339</id>
@@ -303,14 +303,6 @@
     <summary>Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · Haszno Score 71/100</summary>
   </entry>
   <entry>
-    <title>Software Engineer, AI Data - Cork, Ireland – Speechify</title>
-    <id>https://haszno.com/hu/allasok/kulso/598533</id>
-    <link href="https://haszno.com/hu/allasok/kulso/598533"/>
-    <published>2026-12-21T22:57:13.000Z</published>
-    <updated>2026-12-29T08:09:20.133Z</updated>
-    <summary>Ireland · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
     <title>Senior Customer Service Agent – The Portfolio Group</title>
     <id>https://haszno.com/hu/allasok/kulso/611993</id>
     <link href="https://haszno.com/hu/allasok/kulso/611993"/>
@@ -405,5 +397,13 @@
     <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-29T13:11:35.613Z</updated>
     <summary>Cork, County Cork, Ireland · Haszno Score 67/100</summary>
+  </entry>
+  <entry>
+    <title>International Accounting Manager – Fivetran</title>
+    <id>https://haszno.com/hu/allasok/kulso/604039</id>
+    <link href="https://haszno.com/hu/allasok/kulso/604039"/>
+    <published>2026-12-18T11:12:50.000Z</published>
+    <updated>2026-12-18T11:12:50.000Z</updated>
+    <summary>Remote, Ireland, EMEA · remote · Haszno Score 91/100</summary>
   </entry>
 </feed>

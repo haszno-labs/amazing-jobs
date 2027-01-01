@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,934 open jobs · 561 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+1,933 open jobs · 560 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (51)
 
+- [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Lux Med – Romania · remote · **76** · 🆕
 - [Electrician](https://haszno.com/hu/allasok/kulso/818684) – SAMCOM MEAT S.R.L. – Botoșani · **67** · 🆕
 - [RECEPTIOER / RECEPTIONERA](https://haszno.com/hu/allasok/kulso/818685) – AQUA LIFE SWIMMING SRL – București · **76** · 🆕
 - [postului de sudor](https://haszno.com/hu/allasok/kulso/818686) – APAVIL SA – Romania · **80** · 🆕
@@ -45,7 +46,6 @@
 - [Frigotehnist Senior – 8.000–9.000 lei NET + bonusuri + auto](https://haszno.com/hu/allasok/kulso/818710) – LIFE ART DISTRIBUTIE SRL – București · **79** · 🆕
 - [Dispecer monitorizare sisteme de securitate](https://haszno.com/hu/allasok/kulso/818711) – AGEXIM TRANSPORT &amp; LOGISTICS – Pitești · **69** · 🆕
 - [Manager Ferma](https://haszno.com/hu/allasok/kulso/818712) – MINERALPORT SRL – Caracal · **75** · 🆕
-- [Seller Onboarding Associate with German - Social Media Shop (€500 Signing Bonus)](https://haszno.com/hu/allasok/kulso/818713) – Conectys – București · **73** · 🆕
 - … 11 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
@@ -1997,7 +1997,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/805751) – București · **71** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/805751) – București · **71**
 
 ## GENERAL SECURITY CENTER SRL (6)
 
@@ -2128,9 +2128,9 @@ Haszno Score: **66**/100
 
 ## Holycode (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [eCommerce Tracking &amp; Data Insights Manager/Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/747694) – Romania · **70**
+- [eCommerce Tracking &amp; Data Insights Manager/Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/747694) – Romania · **65**
 
 ## Honeywell (42)
 
@@ -2687,10 +2687,11 @@ Haszno Score: **81**/100
 - [Manager Magazin, Manager Adjunct si Responsabil Tura- Tulcea](https://haszno.com/hu/allasok/kulso/556689) – Brăila · **79**
 - [Dispacher - Bucuresti](https://haszno.com/hu/allasok/kulso/547853) – București · **79**
 
-## Lux Med (1)
+## Lux Med (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Romania · remote · **76** · 🆕
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Romania · remote · **74**
 
 ## LYONSHIELD S.R.L. (1)
@@ -4174,13 +4175,6 @@ Haszno Score: **73**/100
 - [Operator depozit (macaragiu - gr.E pod rulant)](https://haszno.com/hu/allasok/kulso/618171) – Timișoara · **66**
 - [Operator statie betoane](https://haszno.com/hu/allasok/kulso/618170) – Buzău · **75**
 - [Operator mentenanta electrica - electrician](https://haszno.com/hu/allasok/kulso/618169) – Buzău · **77**
-
-## Speechify (2)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **70**
-- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **70**
 
 ## STABILUS ROMANIA S.R.L (1)
 

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 18 companies · Haszno Score 70/100
+30 open jobs · 19 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **68**/100
 - [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **68**
 - [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **68**
 - [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **68**
+
+## Clustox (1)
+
+Haszno Score: **73**/100
+
+- [Senior/Principal Software Engineer (Java Full Stack)](https://haszno.com/hu/allasok/kulso/820444) – Lahore, Punjab, Pakistan · **73**
 
 ## Contour Software (3)
 

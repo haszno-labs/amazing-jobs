@@ -1,10 +1,10 @@
 # Peru
 
-100 open jobs · 22 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+92 open jobs · 20 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – MDY – Peru · **75** · 🆕
 - [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – MDY – Peru · **75** · 🆕
@@ -15,8 +15,6 @@
 - [Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c](https://haszno.com/hu/allasok/kulso/808222) – TRUSTCORP SAC – Peru · **81** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808233) – Mindrift – Peru · **77** · 🆕
 - [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Konecta Brasil – Peru · **77** · 🆕
-- [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Atento – Peru · **77** · 🆕
-- [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -40,7 +38,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Peru · **77** · 🆕
+- [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Peru · **77**
 - [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Peru · **77**
 - [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **77**
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **77**
@@ -125,7 +123,7 @@ Haszno Score: **74**/100
 - [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – Peru · **75** · 🆕
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Atención a cliente y toma de pedido/Full Time/Excelentes c](https://haszno.com/hu/allasok/kulso/812989) – Peru · **75** · 🆕
-- [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – Peru · **75** · 🆕
+- [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – Peru · **75**
 - [¡Oportunidad laboral R.E.M.O.T.O! Atención al Cliente y Cross Selling/ - Lima e](https://haszno.com/hu/allasok/kulso/793701) – Peru · **75**
 - [Gana excelentes comisiones/Asesor Cross Selling A.T.C/ R.E.M.O.T.O - Lima y prov](https://haszno.com/hu/allasok/kulso/793592) – Peru · **75**
 - [Trabajo Remoto / Call Center/ Solo Atencion al Cliente Claro/ Turno PM - Full Ti](https://haszno.com/hu/allasok/kulso/784081) – Peru · **75**
@@ -152,16 +150,6 @@ Haszno Score: **75**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **72**
-
-## NetPartners International (5)
-
-Haszno Score: **64**/100
-
-- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **70**
-- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **60**
-- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **60**
-- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
-- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
 
 ## Partner Service SAC (20)
 
@@ -193,14 +181,6 @@ Haszno Score: **81**/100
 Haszno Score: **71**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **71**
-
-## Publicis Groupe (3)
-
-Haszno Score: **70**/100
-
-- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **70**
-- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **70**
-- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **70**
 
 ## SGS (1)
 

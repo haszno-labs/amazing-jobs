@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+243 open jobs · 115 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
 - [Clinical Quality Assurance Specialist - Oncology Clinical Research](https://haszno.com/hu/allasok/kulso/813004) – START Center for Cancer Research – Spain · **75** · 🆕
@@ -18,7 +18,6 @@
 - [Data Engineer - Palantir Foundry](https://haszno.com/hu/allasok/kulso/808344) – TECDATA ENGINEERING – Spain · **80** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/802497) – PSI CRO – Spain · **80** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Mindrift – Spain · **77** · 🆕
-- [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Recavia Capital – Spain · **70** · 🆕
 
 ## 011h (1)
 
@@ -159,9 +158,9 @@ Haszno Score: **72**/100
 
 ## CTI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – Spain · **70**
+- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – Spain · **65**
 
 ## Dandy (1)
 
@@ -526,9 +525,9 @@ Haszno Score: **78**/100
 
 ## Pult (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Spain · **70**
+- [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Spain · **65**
 
 ## RDT (2)
 
@@ -541,7 +540,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Spain · **70** · 🆕
+- [Closer comercial (remoto) · Servicios jurídicos para empresas con deudas · Leads](https://haszno.com/hu/allasok/kulso/802544) – Spain · **70**
 
 ## Remote Labs SRL (10)
 
@@ -734,17 +733,16 @@ Haszno Score: **75**/100
 
 - [Senior Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/783056) – Spain · **75**
 
-## Tusclasesparticulares (7)
+## Tusclasesparticulares (6)
 
 Haszno Score: **73**/100
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77**
 - [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77**
-- [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **77**
+- [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **72**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **70**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **70**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
-- [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **70**
 
 ## Twilio (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-989 open jobs
+997 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -243,7 +243,7 @@
 
 ## Budapest FC (4)
 
-- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Rohlik Group – Budapest FC · **92**
+- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Rohlik Group – Budapest FC · **87**
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Rohlik Group – Budapest FC · **88**
 - [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/577413) – Rohlik Group – Budapest FC · **84**
 - [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/577411) – Rohlik Group – Budapest FC · **88**
@@ -287,7 +287,7 @@
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76** · 🆕
 - [IRÁNYÍTÁSTECHNIKAI RENDSZERMÉRNÖK](https://haszno.com/hu/allasok/kulso/774542) – SCADA GROUP – Budapest Metropolitan Area · **70**
-- [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – MOL Group – Budapest Metropolitan Area · **82**
+- [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – MOL Group – Budapest Metropolitan Area · **77**
 - [Social Media &amp; Digital Marketing Manager – Automotive New Brand Launch (Hungarian speaking)](https://haszno.com/hu/allasok/kulso/703484) – MOBILIZE Talent Acquisition – Budapest Metropolitan Area · **66**
 - [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **73**
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **73**
@@ -614,7 +614,7 @@
 - [Logisztikai operátor I.](https://haszno.com/hu/allasok/kulso/750212) – Magyar Posta Zrt. – Ecser · **85**
 - [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – JYSK – Ecser · **65**
 - [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – JYSK – Ecser · **65**
-- [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – WHC Heads – Ecser · **75**
+- [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – WHC Heads – Ecser · **77**
 - [Éjszakai targoncás anyagmozgató](https://haszno.com/hu/allasok/kulso/559988) – Humán Centrum Kft. – Ecser · **79**
 - [Targoncás anyagmozgató](https://haszno.com/hu/allasok/kulso/559981) – Humán Centrum Kft. – Ecser · **79**
 
@@ -752,8 +752,9 @@
 
 - [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – MOL Group – Gomba · **77**
 
-## Göd (7)
+## Göd (8)
 
+- [Csomagoló diákmunka (WHC024033)](https://haszno.com/hu/allasok/kulso/821234) – WHC Diák Iskolaszövetkezet – Göd · **90**
 - [Minőségügyi technikus (Validation)](https://haszno.com/hu/allasok/kulso/794468) – Samsung Sdi Magyarország Zrt. – Göd · **83**
 - [Fogyóeszköz beszerző](https://haszno.com/hu/allasok/kulso/794435) – Samsung Sdi Magyarország Zrt. – Göd · **83**
 - [Egyszerű összeszerelői álláslehetőség Gödön](https://haszno.com/hu/allasok/kulso/779489) – HD Direkt Hungary Kft. – Göd · **77**
@@ -1193,8 +1194,10 @@
 
 - [Team leader material planning](https://haszno.com/hu/allasok/kulso/375287) – Kromberg és Schubert Kft. – Lebeny · **70**
 
-## Lenti (3)
+## Lenti (5)
 
+- [Felszolgáló diákmunka (WHC023659)](https://haszno.com/hu/allasok/kulso/821238) – WHC Diák Iskolaszövetkezet – Lenti · **88**
+- [Fagyiárus diákmunka (WHC023658)](https://haszno.com/hu/allasok/kulso/821236) – WHC Diák Iskolaszövetkezet – Lenti · **88**
 - [Felszolgáló, ételkiadó nyugdíjas munka (WHC071336)](https://haszno.com/hu/allasok/kulso/814967) – WHC Senior – Lenti · **80**
 - [Felszolgáló, ételkiadó diákmunka (WHC023410)](https://haszno.com/hu/allasok/kulso/814965) – WHC Diák Iskolaszövetkezet – Lenti · **88**
 - [Felszolgáló, ételkiadó kismama munka (WHC071335)](https://haszno.com/hu/allasok/kulso/814962) – WHC Senior – Lenti · **80**
@@ -1292,6 +1295,10 @@
 ## Mezőcsát (1)
 
 - [nappali ellátás szakmai vezető](https://haszno.com/hu/allasok/kulso/754809) – Mezőcsáti Kistérség Humánszolgáltató Központ – Mezőcsát · **75**
+
+## Mezőtúr (1)
+
+- [Iratrendező diákmunka (WHC024152)](https://haszno.com/hu/allasok/kulso/821256) – WHC Diák Iskolaszövetkezet – Mezőtúr · **83**
 
 ## Mikepércs (1)
 
@@ -1686,8 +1693,9 @@
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **73**
 - [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospataki Tankerületi Központ – Sárospatak · **75**
 
-## Sárvár (4)
+## Sárvár (5)
 
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/821251) – WHC Heads – Sárvár · **84**
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Raba Nyrt. – Sárvár · **78**
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **73**
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Rába Automotive Holding Plc. – Sárvár · **78**
@@ -1777,14 +1785,15 @@
 - [Line Leader](https://haszno.com/hu/allasok/kulso/816111) – Trivium Packaging – Szenna · **78**
 - [Planner](https://haszno.com/hu/allasok/kulso/816108) – Trivium Packaging – Szenna · **76**
 
-## Szentendre (8)
+## Szentendre (9)
 
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
 - [HR generalista](https://haszno.com/hu/allasok/kulso/813729) – Abz Innovation Kft. – Szentendre · **78** · 🆕
 - [Éttermi munkatárs - Szentendre](https://haszno.com/hu/allasok/kulso/803303) – Kfc – Szentendre · **77**
-- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78**
+- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **82**
 - [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Premium Parts Design Kft. – Szentendre · **73**
-- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Ford Magyarország – Szentendre · **80**
-- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Ford Magyarország – Szentendre · **75**
+- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Ford Magyarország – Szentendre · **84**
+- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Ford Magyarország – Szentendre · **79**
 - [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Gondozási Központ Szentendre – Szentendre · **70**
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – MŰISZ Iskolaszövetkezet – Szentendre · **83**
 
@@ -1795,6 +1804,10 @@
 - [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Unix Auto Kft. – Szentes · **86**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – ALDI – Szentes · **77**
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **71**
+
+## Szentgotthárd (1)
+
+- [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – WHC Diák Iskolaszövetkezet – Szentgotthárd · **90**
 
 ## Szentgyorgyvolgy (1)
 
@@ -1884,8 +1897,9 @@
 
 - [jegyző](https://haszno.com/hu/allasok/kulso/686378) – Tarpai Közös Önkormányzati Hivatal – Tarpa · **76**
 
-## Tata (6)
+## Tata (7)
 
+- [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – WHC Diák Iskolaszövetkezet – Tata · **90**
 - [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Ifk Ampron Kft. – Tata · **78**
 - [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tatabányai Tankerületi Központ – Tata · **78**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tatabányai Tankerületi Központ – Tata · **63**
@@ -1940,9 +1954,9 @@
 
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/794388) – Ipartechnologia Kft. – Tiszaújváros · **78**
-- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – MOL Group – Tiszaújváros · **80**
+- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – MOL Group – Tiszaújváros · **75**
 - [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – MOL Group – Tiszaújváros · **79**
-- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78**
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **73**
 - [Senior Operations Project Manager](https://haszno.com/hu/allasok/kulso/686425) – Jabil – Tiszaújváros · **78**
 - [Teszt folyamattechnikus I](https://haszno.com/hu/allasok/kulso/629875) – Jabil Circuit Hungary Contract Manufacturing Services Ltd. – Tiszaújváros · **78**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Adecco Kft. – Tiszaújváros · **78**

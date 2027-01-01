@@ -464,12 +464,6 @@ Haszno Score: **78**/100
 
 - [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Budapest · **78**
 
-## Emerson (1)
-
-Haszno Score: **69**/100
-
-- [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **69**
-
 ## Emerson Process Management Kft. (1)
 
 Haszno Score: **78**/100
@@ -1681,6 +1675,12 @@ Haszno Score: **83**/100
 - [Bolti kisegítő diákmunka- Oroszlány (WHC024172)](https://haszno.com/hu/allasok/kulso/811584) – Oroszlány · **86**
 - [Pénztáros diákmunka - Pécs (WHC022581)](https://haszno.com/hu/allasok/kulso/771826) – Pécs · **88**
 - [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **75**
+
+## WHC Heads (1)
+
+Haszno Score: **84**/100
+
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/821251) – Sárvár · **84**
 
 ## Whc Holding Vagyonkezelo és Tanacsado Korlátolt Felelősségű Társaság (1)
 

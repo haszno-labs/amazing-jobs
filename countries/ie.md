@@ -1,15 +1,14 @@
 # Ireland – Írország
 
-51 open jobs · 39 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+50 open jobs · 38 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
 - [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
 - [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Freebird Club – Ireland · **70** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Smartling – Ireland · remote · **78** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -187,19 +186,13 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Ireland · remote · **78** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Ireland · remote · **78**
 
 ## SMBC Group (1)
 
 Haszno Score: **66**/100
 
 - [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **66**
-
-## Speechify (1)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **70**
 
 ## The Clorox Company (2)
 

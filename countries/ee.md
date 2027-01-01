@@ -1,13 +1,12 @@
 # Estonia – Észtország
 
-1,033 open jobs · 343 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,033 open jobs · 343 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Mindrift – Estonia · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Mindrift – Estonia · **77** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -1300,7 +1299,7 @@ Haszno Score: **62**/100
 Haszno Score: **75**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808342) – Estonia · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Estonia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802576) – Estonia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Estonia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **72**
 

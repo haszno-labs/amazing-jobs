@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-21 open jobs · 16 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+20 open jobs · 15 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,12 +38,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **70**
-
-## DECA (1)
-
-Haszno Score: **65**/100
-
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
 
 ## Lifted (an Upwork Company) (1)
 

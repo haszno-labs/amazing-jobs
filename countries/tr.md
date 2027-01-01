@@ -101,11 +101,11 @@ Haszno Score: **75**/100
 
 ## Simplyright GmbH (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Turkey · **85** · 🆕
 - [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Turkey · **85** · 🆕
-- [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85**
+- [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **80**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **78**
 
 ## SOTI (1)

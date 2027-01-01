@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-14 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+13 open jobs · 8 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **81**/100
 
 - [Hotelový personál v 4 a 5-hviezdičkových hoteloch na Cypre - strava a ubytovanie zabezpečené, vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/579235) – Cyprus · **81**
-
-## Citrus Systems (1)
-
-Haszno Score: **65**/100
-
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **65**
 
 ## Foundever (1)
 

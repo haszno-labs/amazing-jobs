@@ -1,98 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,485 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,464 open jobs · 1,264 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Studio (3)
-
-Haszno Score: **71**/100
-
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **74**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
-- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **65**
-
-## Thomson Reuters (1)
-
-Haszno Score: **71**/100
-
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **71**
-
-## ThreatDown (1)
-
-Haszno Score: **73**/100
-
-- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/791823) – remote · **73**
-
-## ThriveCart (1)
-
-Haszno Score: **69**/100
-
-- [Sales Team Manager](https://haszno.com/hu/allasok/kulso/69170) – remote · **69**
-
-## Tiens (1)
-
-Haszno Score: **70**/100
-
-- [Market Support Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/279956) – Hungary, Türkiye · remote · **70**
-
-## Tiger Resourcing Group (1)
-
-Haszno Score: **70**/100
-
-- [Sales Director (ITS Sector)](https://haszno.com/hu/allasok/kulso/392012) – remote · **70**
-
-## Tilt Collective (1)
-
-Haszno Score: **76**/100
-
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
-
-## Timeleft (1)
-
-Haszno Score: **72**/100
-
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/99843) – remote · **72**
-
-## TMC International (2)
-
-Haszno Score: **76**/100
-
-- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/786998) – remote · **78**
-- [Ingénieur en Intégration de Composants Haute Tension (Full Remote)(H/F/X)](https://haszno.com/hu/allasok/kulso/786994) – remote · **74**
-
-## Together Light Inc (2)
-
-Haszno Score: **77**/100
-
-- [Sr. Project Marketing Manager and Social Media Head](https://haszno.com/hu/allasok/kulso/1655) – remote · **78**
-- [Performance Marketing Lead](https://haszno.com/hu/allasok/kulso/1635) – remote · **76**
-
-## Topcon Positioning Systems (1)
-
-Haszno Score: **66**/100
-
-- [Business Development Manager Construction – Mass Distribution](https://haszno.com/hu/allasok/kulso/442703) – remote · **66**
-
-## topi (1)
-
-Haszno Score: **72**/100
-
-- [Senior Go Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/321730) – remote · **72**
-
-## Toptal (5)
-
-Haszno Score: **73**/100
-
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **70**
-- [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **70**
-- [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
-- [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **81**
 
 ## TraceLink (2)
 
@@ -180,9 +94,9 @@ Haszno Score: **73**/100
 
 ## Tremendous (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [SDR Manager International](https://haszno.com/hu/allasok/kulso/499926) – remote · **71**
+- [SDR Manager International](https://haszno.com/hu/allasok/kulso/499926) – remote · **68**
 
 ## TRG Research and Development (2)
 
@@ -330,9 +244,9 @@ Haszno Score: **66**/100
 
 ## Udacity (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://haszno.com/hu/allasok/kulso/499929) – remote · **73**
+- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://haszno.com/hu/allasok/kulso/499929) – remote · **70**
 - [Cybersecurity Technical Mentor - Independent Contractor (US Canada, Europe, MENA](https://haszno.com/hu/allasok/kulso/444205) – remote · **75**
 - [Claude AI Engineer Technical Mentor - Independent Contractor (US Canada, Europe,](https://haszno.com/hu/allasok/kulso/442888) – remote · **75**
 
@@ -608,7 +522,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
-- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
+- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **66**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **72**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **74**
@@ -809,12 +723,6 @@ Haszno Score: **81**/100
 Haszno Score: **64**/100
 
 - [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
-
-## Wayflyer (1)
-
-Haszno Score: **60**/100
-
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **60**
 
 ## Wazo (1)
 

@@ -1,23 +1,10 @@
 # Czechia – Csehország
 
-7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## PROAGRO Nymburk a.s. (1)
-
-Haszno Score: **69**/100
-
-- [Zpracovatelé masa](https://haszno.com/hu/allasok/kulso/558755) – Městec Králové · **69**
-
-## Prochazka &amp; Partners s.r.o. (2)
-
-Haszno Score: **73**/100
-
-- [Architekt – ArchViz &amp; interaktivní 3D prezentace](https://haszno.com/hu/allasok/kulso/544620) – Praha · **68**
-- [Senior SEO &amp; AI Search specialista (AEO/GEO)](https://haszno.com/hu/allasok/kulso/542153) – Praha · **77**
 
 ## ProDomax s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-9 open jobs · 8 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+7 open jobs · 6 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **74**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Zagreb, Croatia · remote · **74**
-
-## EverAI (1)
-
-Haszno Score: **69**/100
-
-- [Mid/Senior Talent Acquisition Specialist (Remote - Croatia)](https://haszno.com/hu/allasok/kulso/500078) – Croatia · remote · **69**
 
 ## Global App Testing (1)
 
@@ -41,18 +35,12 @@ Haszno Score: **64**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **83**
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **78**
 
 ## Welo Global (1)
 
 Haszno Score: **56**/100
 
 - [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **56**
-
-## Zscaler (1)
-
-Haszno Score: **68**/100
-
-- [Senior Technical Writer](https://haszno.com/hu/allasok/kulso/491718) – Croatia · remote · **68**

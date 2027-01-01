@@ -721,9 +721,9 @@ Haszno Score: **77**/100
 
 ## Ford Magyarország (1)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
-- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Szentendre · **78**
+- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Szentendre · **82**
 
 ## Formlabs (1)
 
@@ -964,7 +964,7 @@ Haszno Score: **72**/100
 
 ## INFUSE (8)
 
-Haszno Score: **38**/100
+Haszno Score: **37**/100
 
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/771855) – Budapest · **40**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/768144) – Hungary · **50**
@@ -973,7 +973,7 @@ Haszno Score: **38**/100
 - [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628158) – Hungary · **31**
 - [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **31**
 - [Middle+ Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628155) – Hungary · **46**
-- [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **43**
+- [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **38**
 
 ## Ingyen Energia Haz Kft. (1)
 
@@ -1408,11 +1408,11 @@ Haszno Score: **83**/100
 
 ## MOL Group (9)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/806626) – Hajdúszoboszló · **82**
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – Budapest · **82**
-- [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – Budapest Metropolitan Area · **82**
+- [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – Budapest Metropolitan Area · **77**
 - [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – Tiszaújváros · **79**
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **75**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **73**

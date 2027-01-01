@@ -184,9 +184,9 @@ Haszno Score: **60**/100
 
 ## FICO (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **77**
+- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **72**
 
 ## GoDaddy (3)
 

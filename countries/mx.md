@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-168 open jobs · 107 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+164 open jobs · 105 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Samsara – Mexico · **77** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Samsara – Mexico · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Trimble – Mexico · **77** · 🆕
 - [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – SOTI – Mexico · **73** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Infios – Mexico · **75** · 🆕
-- [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Concentrix – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -35,14 +34,12 @@ Haszno Score: **71**/100
 
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **71**
 
-## ALTEN (4)
+## ALTEN (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – Mexico · **77**
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **72**
-- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **70**
-- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **70**
 
 ## Applaudo (1)
 
@@ -161,7 +158,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Mexico · **77** · 🆕
+- [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Mexico · **77**
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Mexico · **77**
 
 ## Consultec-TI (2)
@@ -207,12 +204,6 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Lider Técnico (IA)](https://haszno.com/hu/allasok/kulso/806640) – México, Mexico · **76**
-
-## DIDI Global (1)
-
-Haszno Score: **68**/100
-
-- [Future Talent \@ DiDi - Human Resources Opportunities Mex](https://haszno.com/hu/allasok/kulso/598493) – Mexico · **68**
 
 ## Distro (1)
 
@@ -312,12 +303,6 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **70**
-
-## Illumina (1)
-
-Haszno Score: **68**/100
-
-- [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **68**
 
 ## Improvado (3)
 
@@ -677,10 +662,10 @@ Haszno Score: **66**/100
 
 ## Welo Global (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Mexico · remote · **83**
-- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80**
+- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **75**
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **78**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **74**
 

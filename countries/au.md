@@ -1,18 +1,15 @@
 # Australia – Ausztrália
 
-105 open jobs · 62 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+105 open jobs · 62 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Smartsheet – Australia · remote · **80** · 🆕
 - [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – HB Travels – Australia · **73** · 🆕
 - [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Getaway Travel Agency – Australia · **77** · 🆕
 - [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – PowerData Group Consulting – Australia · **70** · 🆕
-- [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
-- [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
-- [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – LeoLabs – Australia · **70** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -28,9 +25,9 @@ Haszno Score: **65**/100
 
 ## Ajax Systems (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **77**
+- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **75**
 
 ## Alimentiv (3)
 
@@ -195,8 +192,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Australia · remote · **76** · 🆕
-- [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Australia · remote · **76** · 🆕
+- [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Australia · remote · **76**
+- [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Australia · remote · **76**
 - [Field Operations Specialist (Queensland)](https://haszno.com/hu/allasok/kulso/790466) – Australia · remote · **78**
 - [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76**
@@ -206,8 +203,8 @@ Haszno Score: **75**/100
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76**
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **71**
 - [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **71**
-- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **71**
-- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **71**
+- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **69**
+- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **69**
 
 ## Harris (2)
 
@@ -230,9 +227,9 @@ Haszno Score: **64**/100
 
 ## I-MED Radiology (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – Australia · **70**
+- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – Australia · **65**
 
 ## IAG (2)
 
@@ -271,7 +268,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – Australia · **70** · 🆕
+- [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – Australia · **70**
 
 ## LINC Education (2)
 
@@ -355,9 +352,9 @@ Haszno Score: **80**/100
 
 ## Spawnpoint Media (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Australia · **70**
+- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Australia · **65**
 
 ## Spill (1)
 

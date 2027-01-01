@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-26 open jobs · 24 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,12 +8,6 @@
 
 - [Financial Crime Compliance Manager - Remote, Malaysia](https://haszno.com/hu/allasok/kulso/813101) – AML RightSource – Malaysia · **70** · 🆕
 - [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Welo Global – Malaysia · remote · **63** · 🆕
-
-## Akamai Technologies (1)
-
-Haszno Score: **70**/100
-
-- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **70**
 
 ## AML RightSource (1)
 

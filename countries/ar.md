@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+70 open jobs · 50 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
 - [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
@@ -15,8 +15,6 @@
 - [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
 - [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
-- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – CookUnity – Argentina · remote · **82** · 🆕
-- [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – TransPerfect – Argentina · **80** · 🆕
 
 ## AgileEngine (1)
 
@@ -96,13 +94,12 @@ Haszno Score: **68**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **68**
 
-## CookUnity (3)
+## CookUnity (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82** · 🆕
+- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82**
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80**
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **72**
 
 ## elev8.io (2)
 
@@ -134,17 +131,11 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **71**
+- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **69**
 - [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **71**
 - [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **71**
 - [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **71**
 - [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **71**
-
-## Happy Agencies (1)
-
-Haszno Score: **68**/100
-
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
 ## Hello Sunshine Travels (1)
 
@@ -312,7 +303,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – Argentina · **80** · 🆕
+- [Voice Director - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/802587) – Argentina · **80**
 
 ## VEO Branding Company (1)
 

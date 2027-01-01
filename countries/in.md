@@ -1,10 +1,10 @@
 # India
 
-352 open jobs · 240 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
+348 open jobs · 236 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – GRUNDFOS – Chennai, Tamil Nadu, India · **78** · 🆕
 - [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – dell – India · **77** · 🆕
@@ -33,9 +33,6 @@
 - [CAD, Polylining and Space Business Analyst](https://haszno.com/hu/allasok/kulso/808303) – Attain – India · **70** · 🆕
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/808306) – SupplyHouse.com – India · **70** · 🆕
 - [Sales Support Specialist Full Time &amp; Temp](https://haszno.com/hu/allasok/kulso/808329) – PopSockets (PopSockets LLC) – India · **78** · 🆕
-- [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – Embrace Software Inc – India · **78** · 🆕
-- [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – Fortive – India · **77** · 🆕
-- [Senior Salesforce Administrator](https://haszno.com/hu/allasok/kulso/802608) – Precision Medicine Group – India · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -79,28 +76,16 @@ Haszno Score: **75**/100
 
 ## AHEAD (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **75**
-- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **75**
+- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **70**
+- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **70**
 
 ## Alimentiv (1)
 
 Haszno Score: **73**/100
 
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – India · **73**
-
-## AlphaSense (1)
-
-Haszno Score: **73**/100
-
-- [Senior Engineering Manager - Product Platforms](https://haszno.com/hu/allasok/kulso/598495) – India · **73**
-
-## AmbaFlex (1)
-
-Haszno Score: **65**/100
-
-- [Remote IT Service Desk Analyst - India (6 month contract)](https://haszno.com/hu/allasok/kulso/598543) – India · **65**
 
 ## Antares Tech (1)
 
@@ -311,9 +296,9 @@ Haszno Score: **68**/100
 
 ## CoinDCX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **73**
+- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **68**
 
 ## Concentrix (1)
 
@@ -404,9 +389,9 @@ Haszno Score: **71**/100
 
 ## Datamark, Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Italian Language Interpreter](https://haszno.com/hu/allasok/kulso/747698) – India · **81**
+- [Italian Language Interpreter](https://haszno.com/hu/allasok/kulso/747698) – India · **76**
 
 ## Datavail (2)
 
@@ -480,7 +465,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – India · **78** · 🆕
+- [CRM Implementation Specialist (Salesforce)](https://haszno.com/hu/allasok/kulso/802606) – India · **78**
 
 ## Energy Exemplar (1)
 
@@ -515,9 +500,9 @@ Haszno Score: **75**/100
 
 ## Excelya (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **80**
+- [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **75**
 
 ## EXL (10)
 
@@ -536,9 +521,9 @@ Haszno Score: **73**/100
 
 ## Firework (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **73**
+- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **68**
 
 ## First Advantage (3)
 
@@ -570,7 +555,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – India · **77** · 🆕
+- [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – India · **77**
 - [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – India · **77**
 - [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **70**
 
@@ -901,12 +886,6 @@ Haszno Score: **73**/100
 
 - [Software Engineer I](https://haszno.com/hu/allasok/kulso/789101) – Hyderabad, Telangana, India · remote · **73**
 
-## Miratech (1)
-
-Haszno Score: **70**/100
-
-- [Amazon Connect Developer](https://haszno.com/hu/allasok/kulso/598437) – India · **70**
-
 ## MKS Instruments (1)
 
 Haszno Score: **73**/100
@@ -971,9 +950,9 @@ Haszno Score: **66**/100
 
 ## Nestifytech Solutions Private Limited (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – India · **78**
+- [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – India · **73**
 
 ## NetApp (1)
 
@@ -1127,7 +1106,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Senior Salesforce Administrator](https://haszno.com/hu/allasok/kulso/802608) – India · **80** · 🆕
+- [Senior Salesforce Administrator](https://haszno.com/hu/allasok/kulso/802608) – India · **80**
 
 ## Productive Playhouse (2)
 
@@ -1208,9 +1187,9 @@ Haszno Score: **77**/100
 
 ## Rolling Arrays (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – India · **70**
+- [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – India · **65**
 
 ## Rubrik (1)
 
@@ -1324,12 +1303,6 @@ Haszno Score: **72**/100
 - [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – India · **72**
 - [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – India · **72**
 - [Test 07 May](https://haszno.com/hu/allasok/kulso/689787) – India · **72**
-
-## Speechify (1)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Hyderabad, India](https://haszno.com/hu/allasok/kulso/598537) – India · **70**
 
 ## Spreetail Inc. (1)
 
@@ -1476,9 +1449,9 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Consultant](https://haszno.com/hu/allasok/kulso/747720) – India · **80**
+- [Consultant](https://haszno.com/hu/allasok/kulso/747720) – India · **75**
 
 ## Verint (1)
 

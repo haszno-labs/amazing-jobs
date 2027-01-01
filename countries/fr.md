@@ -1,11 +1,13 @@
 # France – Franciaország
 
-759 open jobs · 83 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+758 open jobs · 81 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
+- [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – Hello Sunshine Travels – France · **73** · 🆕
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
 - [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
@@ -13,7 +15,6 @@
 - [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
 - [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – Mozilla – France · remote · **82** · 🆕
-- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -122,17 +123,12 @@ Haszno Score: **78**/100
 
 - [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **78**
 
-## BioCatch (1)
+## BIOCODEX (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
-- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
-
-## BIOCODEX (1)
-
-Haszno Score: **69**/100
-
-- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **69**
+- [Chargé de Surveillance - Tous genres](https://haszno.com/hu/allasok/kulso/820443) – Gentilly, Île-de-France, France · **74**
+- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **67**
 
 ## BJAK (1)
 
@@ -154,9 +150,9 @@ Haszno Score: **67**/100
 
 ## Coexya (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **73**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **68**
 
 ## Comextrans, s.r.o. (1)
 
@@ -302,10 +298,10 @@ Haszno Score: **55**/100
 
 ## Inato (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **73**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **71**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **70**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **68**
 
 ## Infotel (1)
 
@@ -347,10 +343,11 @@ Haszno Score: **66**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **66**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **66**
 
-## LVMH Moët Hennessy Louis Vuitton SE (270)
+## LVMH Moët Hennessy Louis Vuitton SE (271)
 
 Haszno Score: **82**/100
 
+- [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – Franta · **86** · 🆕
 - [Copie de STAGE – ASSISTANT(E) FORECAST ANALYST TRAVEL…](https://haszno.com/hu/allasok/kulso/818752) – Franta · **84**
 - [CDD / Short Term Assignment - Responsable Qualité (F/H/X)](https://haszno.com/hu/allasok/kulso/818750) – Franta · **84**
 - [STAGE - ACCOUNT DEVELOPER - JUILLET 2027](https://haszno.com/hu/allasok/kulso/818748) – Franta · **86**
@@ -420,7 +417,7 @@ Haszno Score: **82**/100
 - [Responsable Ressources Humaines Retail - Paris (F/H)](https://haszno.com/hu/allasok/kulso/805772) – Franta · **84**
 - [Alternance - Chargé.e de communication &amp; évènementiel…](https://haszno.com/hu/allasok/kulso/805771) – Franta · **86**
 - [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/805770) – Franta · **84**
-- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – Franta · **86** · 🆕
+- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/805765) – Franta · **86**
 - [Stage – Assistant Trade Marketing France- Juillet 2027](https://haszno.com/hu/allasok/kulso/785032) – Franta · **86**
 - [Stage – Assistant Juriste Propriété Intellectuelle](https://haszno.com/hu/allasok/kulso/785031) – Franta · **84**
 - [STAGE - ASSISTANT.E VISUAL MERCHANDISING EME (F/H/X) -…](https://haszno.com/hu/allasok/kulso/785027) – Franta · **84**
@@ -696,10 +693,11 @@ Haszno Score: **65**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
 
-## Orange S.A. France (240)
+## Orange S.A. France (241)
 
 Haszno Score: **70**/100
 
+- [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Franta · **76** · 🆕
 - [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **76**
 - [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **76**
 - [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **78**
@@ -792,7 +790,7 @@ Haszno Score: **70**/100
 - [Stage de recherche — Génération et augmentation de réponses…](https://haszno.com/hu/allasok/kulso/651061) – Franta · **69**
 - [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/651060) – Franta · **74**
 - [CDI Technicien Force d'Intervention Rapide Orange - BALMA](https://haszno.com/hu/allasok/kulso/651059) – Franta · **74**
-- [Expert Paie F/H](https://haszno.com/hu/allasok/kulso/651058) – Franta · **74**
+- [Expert Paie F/H](https://haszno.com/hu/allasok/kulso/651058) – Franta · **69**
 - [CDD - Data Scientist F/H](https://haszno.com/hu/allasok/kulso/651057) – Franta · **69**
 - [Optimisation conjointe des déploiements réseau &amp; stratégies…](https://haszno.com/hu/allasok/kulso/651056) – Franta · **74**
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Franta · **74**
@@ -1043,14 +1041,13 @@ Haszno Score: **78**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **78**
 
-## Samsara (4)
+## Samsara (3)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **72**
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **72**
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **63**
 
 ## SEIDOR (4)
 
@@ -1108,13 +1105,6 @@ Haszno Score: **71**/100
 - [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **72**
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **72**
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **62**
-
-## Speechify (2)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **70**
-- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **70**
 
 ## Talent Quanta (3)
 

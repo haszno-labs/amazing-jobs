@@ -1,16 +1,14 @@
 # Colombia – Kolumbia
 
-113 open jobs · 59 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
+100 open jobs · 55 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Getaway Travel Agency – Colombia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
-- [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
-- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – teleperformance.com – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -133,19 +131,12 @@ Haszno Score: **73**/100
 
 - [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/622408) – Colombia · **73**
 
-## Happy Agencies (2)
-
-Haszno Score: **68**/100
-
-- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
-- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
-
 ## HIGHSCALE (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – Colombia · **73**
-- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **73**
+- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **68**
 
 ## HOTELES DECAMERON COLOMBIA S. A. S. (1)
 
@@ -178,12 +169,6 @@ Haszno Score: **73**/100
 
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Colombia · **73**
 
-## Localpayment (1)
-
-Haszno Score: **68**/100
-
-- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **68**
-
 ## Marketeros Agencia (1)
 
 Haszno Score: **68**/100
@@ -211,12 +196,6 @@ Haszno Score: **73**/100
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **72**
-
-## NetPartners International (1)
-
-Haszno Score: **70**/100
-
-- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **70**
 
 ## NovoPayment (1)
 
@@ -257,29 +236,15 @@ Haszno Score: **68**/100
 
 ## Power Digital Marketing (1)
 
-Haszno Score: **75**/100
-
-- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **75**
-
-## Publicis Groupe (9)
-
 Haszno Score: **70**/100
 
-- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **70**
-- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **70**
-- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **70**
-- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **70**
-- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **70**
-- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **70**
-- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **70**
-- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **70**
-- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **70**
+- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **70**
 
 ## Qualcomm (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Colombia · **75**
+- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Colombia · **70**
 
 ## RAB2B (1)
 
@@ -330,7 +295,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Colombia · **80** · 🆕
+- [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Colombia · **80**
 
 ## Sweat Pants Agency (1)
 
@@ -362,7 +327,7 @@ Haszno Score: **53**/100
 
 Haszno Score: **75**/100
 
-- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **75** · 🆕
+- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **75**
 - [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75**
 
 ## TGP (1)

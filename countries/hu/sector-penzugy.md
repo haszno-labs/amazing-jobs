@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-361 open jobs · 218 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+362 open jobs · 218 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
 - [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 - [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – wherewework Jobs – Budapest · remote · **84** · 🆕
@@ -299,9 +300,9 @@ Haszno Score: **74**/100
 
 ## Dauch (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **78**
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **73**
 
 ## Delivery Hero (1)
 
@@ -356,10 +357,10 @@ Haszno Score: **78**/100
 
 ## Eaton (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Győr · **80**
-- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **80**
+- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **75**
 - [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **73**
 
 ## Eatrend Kft. (1)
@@ -440,10 +441,10 @@ Haszno Score: **78**/100
 
 ## EY (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Senior Swiss Payroll Specialist](https://haszno.com/hu/allasok/kulso/760795) – Budapest · **84**
-- [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **82**
+- [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **77**
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **77**
 
 ## Fgsz Foldgazszallito Zrt. (1)
@@ -483,11 +484,12 @@ Haszno Score: **83**/100
 
 - [Night Auditor](https://haszno.com/hu/allasok/kulso/769635) – Budapest · **83**
 
-## Ford Magyarország (1)
+## Ford Magyarország (2)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
-- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **80**
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84** · 🆕
+- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **84**
 
 ## Ford Petrányi (1)
 
@@ -939,9 +941,9 @@ Haszno Score: **83**/100
 
 ## MOL Group (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **80**
+- [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **75**
 - [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **79**
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **75**
 - [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **77**

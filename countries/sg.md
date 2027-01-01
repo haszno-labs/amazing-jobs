@@ -1,15 +1,19 @@
 # Singapore – Szingapúr
 
-90 open jobs · 55 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+92 open jobs · 53 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Codex Solutions – Singapore · **70** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Codex Solutions – Singapore · **70** · 🆕
+- [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Codex Solutions – Singapore · **72** · 🆕
+- [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Codex Solutions – Singapore · **70** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Codex Solutions – Singapore · **70** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Codex Solutions – Singapore · **70** · 🆕
 - [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – GovTech Singapore – Singapore · **66** · 🆕
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Remote People – Singapore · **75** · 🆕
-- [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Arize AI – Singapore · remote · **75** · 🆕
-- [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -27,7 +31,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **75**/100
 
-- [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Singapore · remote · **75** · 🆕
+- [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Singapore · remote · **75**
 
 ## AsiaLocalize (2)
 
@@ -93,11 +97,17 @@ Haszno Score: **73**/100
 - [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **76**
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **69**
 
-## Codex Solutions (1)
+## Codex Solutions (7)
 
-Haszno Score: **58**/100
+Haszno Score: **69**/100
 
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **58**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Singapore · **70** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Singapore · **70** · 🆕
+- [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Singapore · **72** · 🆕
+- [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Singapore · **70** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Singapore · **70** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Singapore · **70** · 🆕
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **63**
 
 ## Crowdstrike (3)
 
@@ -137,13 +147,11 @@ Haszno Score: **70**/100
 
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **70**
 
-## FPT Asia Pacific Pte Ltd (3)
+## FPT Asia Pacific Pte Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **83** · 🆕
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **76**
-- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **76**
+- [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **83**
 
 ## GitLab (4)
 
@@ -211,12 +219,6 @@ Haszno Score: **80**/100
 - [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **80**
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **80**
 
-## Nethermind (1)
-
-Haszno Score: **63**/100
-
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **63**
-
 ## Newbridge (1)
 
 Haszno Score: **73**/100
@@ -260,12 +262,6 @@ Haszno Score: **71**/100
 Haszno Score: **79**/100
 
 - [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **79**
-
-## Relativity (1)
-
-Haszno Score: **68**/100
-
-- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **68**
 
 ## Remote People (2)
 

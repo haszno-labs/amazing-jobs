@@ -1,21 +1,19 @@
 # Belgium
 
-251 open jobs · 41 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+253 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Colruyt Group – Belgia · **76** · 🆕
-- [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Colruyt Group – Belgia · **76** · 🆕
-- [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Colruyt Group – Belgia · **76** · 🆕
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Colruyt Group – Belgia · **76** · 🆕
-- [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Elia Group – Belgia · **80** · 🆕
+- [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – AB InBev – Belgia · **86** · 🆕
+- [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Syensqo – Belgia · **78** · 🆕
 
-## AB InBev (13)
+## AB InBev (14)
 
 Haszno Score: **80**/100
 
+- [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – Belgia · **86** · 🆕
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
@@ -80,11 +78,11 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Belgia · **76** · 🆕
-- [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Belgia · **76** · 🆕
-- [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Belgia · **76** · 🆕
-- [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Belgia · **76** · 🆕
-- [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **76**
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Belgia · **76**
+- [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Belgia · **76**
+- [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Belgia · **76**
+- [Head of Marketing](https://haszno.com/hu/allasok/kulso/805754) – Belgia · **76**
+- [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **74**
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **66**
 - [Menuisier/monteur](https://haszno.com/hu/allasok/kulso/618094) – Belgia · **69**
 - [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **71**
@@ -109,8 +107,8 @@ Haszno Score: **71**/100
 - [Business Developer Franchising Flandre](https://haszno.com/hu/allasok/kulso/549460) – Belgia · **71**
 - [Patissier](https://haszno.com/hu/allasok/kulso/549457) – Belgia · **71**
 - [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **71**
-- [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **76**
-- [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **74**
+- [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **73**
+- [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **71**
 
 ## DECRAN-SK s. r. o. (1)
 
@@ -134,7 +132,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **74**/100
 
-- [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80** · 🆕
+- [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80**
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **78**
@@ -211,24 +209,24 @@ Haszno Score: **75**/100
 
 ## Janssen Pharmaceutica (32)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **78**
-- [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **78**
-- [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/670659) – Belgia · **76**
-- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/670658) – Belgia · **76**
-- [Associate Director, Clinical Development &amp; Research](https://haszno.com/hu/allasok/kulso/670657) – Belgia · **78**
-- [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **76**
-- [Senior Manager, Model-Informed Design (MID) Team Lead](https://haszno.com/hu/allasok/kulso/670655) – Belgia · **78**
-- [EHS Staff Expert Project Safety](https://haszno.com/hu/allasok/kulso/670654) – Belgia · **76**
-- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/670653) – Belgia · **78**
-- [Senior Scientist - AI Solutions](https://haszno.com/hu/allasok/kulso/670652) – Belgia · **76**
-- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/670651) – Belgia · **76**
-- [Manager, QC Operations (eLIMS CoE)](https://haszno.com/hu/allasok/kulso/670650) – Belgia · **78**
-- [Self-Driving Labs Engineer - Automation &amp; Systems…](https://haszno.com/hu/allasok/kulso/670649) – Belgia · **76**
-- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/670648) – Belgia · remote · **76**
-- [Senior ML Engineer, Biologics Discovery - BE](https://haszno.com/hu/allasok/kulso/670646) – Belgia · **71**
-- [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/670643) – Belgia · **71**
+- [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **76**
+- [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **76**
+- [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/670659) – Belgia · **74**
+- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/670658) – Belgia · **74**
+- [Associate Director, Clinical Development &amp; Research](https://haszno.com/hu/allasok/kulso/670657) – Belgia · **76**
+- [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **74**
+- [Senior Manager, Model-Informed Design (MID) Team Lead](https://haszno.com/hu/allasok/kulso/670655) – Belgia · **76**
+- [EHS Staff Expert Project Safety](https://haszno.com/hu/allasok/kulso/670654) – Belgia · **74**
+- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/670653) – Belgia · **76**
+- [Senior Scientist - AI Solutions](https://haszno.com/hu/allasok/kulso/670652) – Belgia · **74**
+- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/670651) – Belgia · **74**
+- [Manager, QC Operations (eLIMS CoE)](https://haszno.com/hu/allasok/kulso/670650) – Belgia · **76**
+- [Self-Driving Labs Engineer - Automation &amp; Systems…](https://haszno.com/hu/allasok/kulso/670649) – Belgia · **74**
+- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/670648) – Belgia · remote · **74**
+- [Senior ML Engineer, Biologics Discovery - BE](https://haszno.com/hu/allasok/kulso/670646) – Belgia · **69**
+- [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/670643) – Belgia · **69**
 - [Technical Fellow](https://haszno.com/hu/allasok/kulso/621332) – Belgia · **71**
 - [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **68**
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
@@ -240,11 +238,11 @@ Haszno Score: **74**/100
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **68**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **68**
-- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **76**
-- [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **76**
-- [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **74**
-- [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **71**
-- [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **74**
+- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **73**
+- [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **73**
+- [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **71**
+- [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **68**
+- [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **71**
 
 ## KPMG Australia (1)
 
@@ -377,10 +375,11 @@ Haszno Score: **72**/100
 
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **72**
 
-## Syensqo (7)
+## Syensqo (8)
 
 Haszno Score: **76**/100
 
+- [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Belgia · **78** · 🆕
 - [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Belgia · **80**
 - [Change Management Commercial Excellence - Business Analyst…](https://haszno.com/hu/allasok/kulso/618090) – Belgia · **73**
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Belgia · **76**

@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,859 open jobs · 3,739 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+10,860 open jobs · 3,739 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,273)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,252)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,585 | 3 |
+| [Bratislava](sk/city-bratislava.md) | 2,585 | 6 |
 | [Košice](sk/city-kosice.md) | 551 |  |
 | [Nitra](sk/city-nitra.md) | 376 |  |
 | [Trnava](sk/city-trnava.md) | 286 |  |
@@ -105,7 +105,7 @@
 | [Partizánske](sk/city-partizanske.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,721 | 1 |
+| [Other places – Többi település](sk/city-other.md) | 1,722 | 2 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 1 |
 
 ## By sector – Szakterület szerint
@@ -113,8 +113,8 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 378 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,821 |  |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,107 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,821 | 1 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,107 | 3 |
 | [Marketing](sk/sector-marketing.md) | 888 |  |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 728 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 572 |  |
@@ -130,13 +130,17 @@
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 48 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 39 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 32 |  |
-| [Legal – Jog](sk/sector-jog.md) | 29 |  |
+| [Legal – Jog](sk/sector-jog.md) | 30 | 1 |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Customs &amp; Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/820512) – GoodWill Recruitment, s.r.o. – Košice region · **88** · 🆕
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
+- [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/820510) – Slovenské elektrárne, a.s. – Bratislava · **84** · 🆕
+- [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
 - [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
 - [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕

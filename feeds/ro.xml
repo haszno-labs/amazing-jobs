@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T01:11:28.617Z</updated>
+  <updated>2027-01-01T03:11:14.010Z</updated>
+  <entry>
+    <title>Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR – Lux Med</title>
+    <id>https://haszno.com/hu/allasok/kulso/820591</id>
+    <link href="https://haszno.com/hu/allasok/kulso/820591"/>
+    <published>2027-01-01T01:28:26.000Z</published>
+    <updated>2027-01-01T01:28:26.000Z</updated>
+    <summary>Romania · remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Electrician – SAMCOM MEAT S.R.L.</title>
     <id>https://haszno.com/hu/allasok/kulso/818684</id>
@@ -397,13 +405,5 @@
     <published>2026-12-31T06:57:00.000Z</published>
     <updated>2026-12-31T06:57:00.000Z</updated>
     <summary>Baia Mare · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Remote POV video recording, choose your own hours – Mindrift</title>
-    <id>https://haszno.com/hu/allasok/kulso/802492</id>
-    <link href="https://haszno.com/hu/allasok/kulso/802492"/>
-    <published>2026-12-31T03:41:47.000Z</published>
-    <updated>2026-12-31T03:41:47.000Z</updated>
-    <summary>Romania · Haszno Score 77/100</summary>
   </entry>
 </feed>

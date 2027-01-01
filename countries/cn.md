@@ -1,14 +1,13 @@
 # China – Kína
 
-99 open jobs · 57 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+99 open jobs · 57 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – AsiaLocalize – China · **77** · 🆕
 - [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
-- [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – Agilent Technologies – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -26,11 +25,11 @@ Haszno Score: **72**/100
 
 ## AbbVie (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77**
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
-- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
+- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **72**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
 
 ## adidas (1)
@@ -49,7 +48,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – China · **77** · 🆕
+- [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – China · **77**
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **70**
 
 ## Airbnb (2)
@@ -134,9 +133,9 @@ Haszno Score: **78**/100
 
 ## CAXA (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **72**
+- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **67**
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **65**
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **65**
 - [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **65**

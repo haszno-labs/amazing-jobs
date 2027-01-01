@@ -1,14 +1,13 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 18 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+23 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808180) – Mindrift – Ukraine · **77** · 🆕
 - [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Description Ciklum – Ukraine · **77** · 🆕
-- [Affiliate Business Development Manager, CIS](https://haszno.com/hu/allasok/kulso/804023) – OKX – Ukraine · remote · **83** · 🆕
 
 ## Alcor (1)
 
@@ -74,16 +73,16 @@ Haszno Score: **75**/100
 
 ## Nextiva (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **82**
+- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **80**
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **71**
 
 ## OKX (1)
 
 Haszno Score: **83**/100
 
-- [Affiliate Business Development Manager, CIS](https://haszno.com/hu/allasok/kulso/804023) – Ukraine · remote · **83** · 🆕
+- [Affiliate Business Development Manager, CIS](https://haszno.com/hu/allasok/kulso/804023) – Ukraine · remote · **83**
 
 ## OSW Group (1)
 

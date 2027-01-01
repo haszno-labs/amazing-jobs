@@ -1,18 +1,16 @@
 # Czechia – Csehország
 
-7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Forward-Deployed Engineer pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/816825) – Granotic – Czechia · remote · **74** · 🆕
 - [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – CliqSales – Czechia · remote · **69** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Harbor Compliance – Czechia · **70** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Mindrift – Czechia · **77** · 🆕
-- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/802619) – MarketFully – Czechia · **75** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -10729,3 +10727,16 @@ Haszno Score: **67**/100
 Haszno Score: **60**/100
 
 - [Šéfkuchař](https://haszno.com/hu/allasok/kulso/564043) – Malá Morávka · **60**
+
+## Hotel Říčky s.r.o. (2)
+
+Haszno Score: **72**/100
+
+- [Číšník / servírka](https://haszno.com/hu/allasok/kulso/561670) – Říčky v Orlických horách · **73**
+- [Číšník / servírka](https://haszno.com/hu/allasok/kulso/560893) – Říčky v Orlických horách · **70**
+
+## Hotel Stará škola s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/562982) – Sloup · **60**

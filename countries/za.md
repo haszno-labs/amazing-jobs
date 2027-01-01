@@ -1,12 +1,8 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 22 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+36 open jobs · 22 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – Verve – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
@@ -145,7 +141,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – South Africa · **77** · 🆕
+- [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – South Africa · **77**
 
 ## World Fuel Services (2)
 

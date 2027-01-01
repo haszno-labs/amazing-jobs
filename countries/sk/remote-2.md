@@ -1,74 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,273 open jobs · 1,234 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,252 open jobs · 1,230 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Veta Virtual (19)
-
-Haszno Score: **73**/100
-
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
-- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **71**
-- [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **72**
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **72**
-- [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **74**
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/231818) – remote · **72**
-- [Staff Accountant](https://haszno.com/hu/allasok/kulso/230324) – remote · **69**
-- [Customer Retention Representative](https://haszno.com/hu/allasok/kulso/230314) – remote · **74**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/230306) – remote · **76**
-- [Treasury Analyst](https://haszno.com/hu/allasok/kulso/225548) – remote · **72**
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/225538) – remote · **76**
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/221839) – remote · **78**
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/221833) – remote · **74**
-- [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **72**
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **72**
-- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **72**
-- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **67**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **72**
-- [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **72**
-
-## Vetric (2)
-
-Haszno Score: **81**/100
-
-- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/808360) – remote · **83** · 🆕
-- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/801906) – remote · **79**
-
-## VGW (1)
-
-Haszno Score: **76**/100
-
-- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76**
-
-## vHive (1)
-
-Haszno Score: **68**/100
-
-- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **68**
-
-## ViaBill (2)
-
-Haszno Score: **68**/100
-
-- [Senior Frontend Developer (Angular) - Remote (EU)](https://haszno.com/hu/allasok/kulso/228289) – remote · **68**
-- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/228270) – remote · **67**
-
-## VIAJES MARVEL (1)
-
-Haszno Score: **67**/100
-
-- [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
-
-## Vial (1)
-
-Haszno Score: **69**/100
-
-- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/707113) – remote · **69**
 
 ## Viatris (2)
 
@@ -215,12 +153,6 @@ Haszno Score: **81**/100
 Haszno Score: **64**/100
 
 - [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
-
-## Wayflyer (1)
-
-Haszno Score: **60**/100
-
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **60**
 
 ## Wazo (1)
 

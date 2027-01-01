@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **77** · 🆕
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **80** · 🆕
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Street Kitchen Kft. – Hungary · **75** · 🆕
 - [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **81** · 🆕
@@ -210,9 +210,9 @@ Haszno Score: **93**/100
 
 ## Bosch Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **77** · 🆕
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **80** · 🆕
 
 ## BT Group (1)
 
@@ -379,9 +379,9 @@ Haszno Score: **62**/100
 
 ## Dr Racz Zoltan Ugyvedi Iroda (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Jogi asszisztens](https://haszno.com/hu/allasok/kulso/254427) – Budapest · **70**
+- [Jogi asszisztens](https://haszno.com/hu/allasok/kulso/254427) – Budapest · **66**
 
 ## Duna Aszfalt Zrt. (1)
 
@@ -470,9 +470,9 @@ Haszno Score: **63**/100
 
 ## Ford Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/658689) – Budapest · **73**
+- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/658689) – Budapest · **77**
 
 ## Formlabs (1)
 
@@ -1416,9 +1416,9 @@ Haszno Score: **77**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **71**
+- [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **73**
 
 ## WHC Ltd (1)
 

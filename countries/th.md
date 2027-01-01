@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-22 open jobs · 15 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+21 open jobs · 14 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,12 +69,6 @@ Haszno Score: **83**/100
 Haszno Score: **65**/100
 
 - [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **65**
-
-## Recruitment CoSourcing (1)
-
-Haszno Score: **65**/100
-
-- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **65**
 
 ## Seagate Technology, LLC (1)
 

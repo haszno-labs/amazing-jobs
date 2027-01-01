@@ -1,8 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-31 open jobs · 22 companies · Haszno Score 79/100
+35 open jobs · 22 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Schaeffler – Szombathely · **82** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -81,10 +85,11 @@ Haszno Score: **88**/100
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90**
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 
-## Schaeffler (3)
+## Schaeffler (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **82**
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **77**
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**
@@ -126,10 +131,13 @@ Haszno Score: **75**/100
 
 - [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **75**
 
-## WHC Diák Iskolaszövetkezet (1)
+## WHC Diák Iskolaszövetkezet (4)
 
-Haszno Score: **90**/100
+Haszno Score: **87**/100
 
+- [Hétvégi diákmunka (WHC022101)](https://haszno.com/hu/allasok/kulso/821260) – Szombathely · **83**
+- [Állandó éjszakai diákmunka (WHC022320)](https://haszno.com/hu/allasok/kulso/821259) – Szombathely · **83**
+- [Árufeltöltő, pakolós diákmunka (WHC024102)](https://haszno.com/hu/allasok/kulso/821246) – Szombathely · **90**
 - [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90**
 
 ## WHC Senior (2)

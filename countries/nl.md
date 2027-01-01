@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-185 open jobs · 72 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+183 open jobs · 71 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,12 +69,11 @@ Haszno Score: **75**/100
 
 - [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75**
 
-## Axon (2)
+## Axon (1)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **68**
-- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **73**
+- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **70**
 
 ## Beyond (1)
 
@@ -242,10 +241,10 @@ Haszno Score: **62**/100
 
 ## ING Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72**
-- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **61**
+- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **58**
 
 ## International Comprehensive Care Association (1)
 
@@ -273,10 +272,11 @@ Haszno Score: **69**/100
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Eindhoven, North Brabant, Netherlands · **69**
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Utrecht, Netherlands · **69**
 
-## Joxfy s. r. o. (13)
+## Joxfy s. r. o. (14)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Chceš zarobiť takmer 3550€ za mesiac v Amsterdame bez ťažkej roboty? Práca v sklade s kvetmi je jednoduchá, príjemná a skúsenosti nepotrebuješ.](https://haszno.com/hu/allasok/kulso/820508) – Holandsko · **78**
 - [Chceš zarobiť takmer 3550€ za mesiac v Amsterdame bez ťažkej roboty? Práca v sklade s kvetmi je jednoduchá, príjemná a skúsenosti nepotrebuješ.](https://haszno.com/hu/allasok/kulso/818510) – Holandsko · **78**
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759501) – Netherlands · **70**
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759480) – Netherlands · **70**
@@ -450,12 +450,6 @@ Haszno Score: **67**/100
 - [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **72**
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **62**
 
-## Speechify (1)
-
-Haszno Score: **70**/100
-
-- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **70**
-
 ## T.W.S Tig Welding Support B.V. (2)
 
 Haszno Score: **62**/100
@@ -547,10 +541,9 @@ Haszno Score: **52**/100
 
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **52**
 
-## Zscaler (3)
+## Zscaler (2)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81**
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85**
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **70**

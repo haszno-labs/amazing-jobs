@@ -1,12 +1,8 @@
 # Hong Kong SAR China – Hongkong KKT
 
-33 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+33 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Generative Audio Evaluation - Hongkong Accent English](https://haszno.com/hu/allasok/kulso/802555) – RWS Group – Hong Kong · **77** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -71,13 +67,13 @@ Haszno Score: **65**/100
 
 ## OKX (8)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **79**
 - [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **79**
-- [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **81**
-- [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **79**
-- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**
+- [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **76**
+- [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **74**
+- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **78**
 - [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **72**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **72**
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **72**
@@ -86,7 +82,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Generative Audio Evaluation - Hongkong Accent English](https://haszno.com/hu/allasok/kulso/802555) – Hong Kong · **77** · 🆕
+- [Generative Audio Evaluation - Hongkong Accent English](https://haszno.com/hu/allasok/kulso/802555) – Hong Kong · **77**
 
 ## Welo Global (1)
 

@@ -16,9 +16,9 @@ Haszno Score: **78**/100
 
 ## Crowdstrike (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Regional Sales Manager, Saudi Arabia](https://haszno.com/hu/allasok/kulso/747716) – Saudi Arabia · **77**
+- [Regional Sales Manager, Saudi Arabia](https://haszno.com/hu/allasok/kulso/747716) – Saudi Arabia · **72**
 
 ## DA Hospitality (1)
 

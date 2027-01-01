@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-293 open jobs · 176 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+296 open jobs · 177 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -716,9 +716,9 @@ Haszno Score: **80**/100
 
 ## MOL Group (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Technológus tervező](https://haszno.com/hu/allasok/kulso/748515) – Budapest · **84**
+- [Technológus tervező](https://haszno.com/hu/allasok/kulso/748515) – Budapest · **79**
 - [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **77**
 
 ## Mossbau Építőipari Kft. (1)
@@ -1145,6 +1145,14 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/794472) – Celldomolk · **83**
+
+## WHC Diák Iskolaszövetkezet (3)
+
+Haszno Score: **90**/100
+
+- [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
+- [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – Szentgotthárd · **90**
+- [Csomagoló diákmunka (WHC024033)](https://haszno.com/hu/allasok/kulso/821234) – Göd · **90**
 
 ## WHC PERSONAL KFT. (7)
 

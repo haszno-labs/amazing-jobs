@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 75 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+112 open jobs · 76 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [HR vezető](https://haszno.com/hu/allasok/kulso/813732) – Menton Jobs Kft. – Debrecen · **85** · 🆕
 
@@ -60,10 +61,11 @@ Haszno Score: **85**/100
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Debrecen · **85** · 🆕
 - [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Debrecen · **85**
 
-## BMW Group (1)
+## BMW Group (2)
 
 Haszno Score: **80**/100
 
+- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80** · 🆕
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **80**
 
 ## CATL Debrecen (3)
@@ -487,6 +489,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **75**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **92**/100
+
+- [Áruösszekészítő (WHC024053)](https://haszno.com/hu/allasok/kulso/821250) – Debrecen · **92**
 
 ## Zf Chassis Modules Hungary Kft. (1)
 

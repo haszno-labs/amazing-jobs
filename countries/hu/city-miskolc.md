@@ -86,11 +86,11 @@ Haszno Score: **71**/100
 
 ## Dauch (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **78**
 - [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **82**
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **78**
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **73**
 
 ## Deichmann (1)
 

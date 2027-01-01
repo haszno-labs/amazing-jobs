@@ -1,8 +1,12 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-29 open jobs · 25 companies · Haszno Score 71/100
+30 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customs &amp; Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/820512) – GoodWill Recruitment, s.r.o. – Košice region · **88** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -65,6 +69,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **73**
+
+## GoodWill Recruitment, s.r.o. (1)
+
+Haszno Score: **88**/100
+
+- [Customs &amp; Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/820512) – Košice region · **88** · 🆕
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
