@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-211 open jobs · 118 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+211 open jobs · 118 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **85** · 🆕
@@ -13,7 +13,6 @@
 - [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
 - [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Prodiák Iskolaszövetkezet – Budapest XVIII. kerület · **92** · 🆕
-- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -456,7 +455,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81** · 🆕
+- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81**
 
 ## MATERASSO Slovakia s.r.o (1)
 

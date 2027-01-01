@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 418 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11248,7 +11248,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Virtual Medical Scribe \|Family Medicine\| 7\:00 AM - 4\:00 PM (Central Standard Tim](https://haszno.com/hu/allasok/kulso/817623) – United States · **70** · 🆕
+- [Virtual Medical Scribe \|Family Medicine\| 7\:00 AM - 4\:00 PM (Central Standard Tim](https://haszno.com/hu/allasok/kulso/817623) – United States · **70**
 
 ## Prosper (3)
 
@@ -12203,7 +12203,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/817624) – United States · **70** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/817624) – United States · **70**
 
 ## Real Green Turf LLC (1)
 

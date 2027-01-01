@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Instacart – Canada · remote · **80** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
@@ -33,7 +33,6 @@
 - [Software Engineering Manager, Insurance (Hands-On) - Canada](https://haszno.com/hu/allasok/kulso/824316) – NerdWallet – Canada · remote · **76** · 🆕
 - [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
 - [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
-- [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Arctic Wolf – Canada · **75** · 🆕
 
 ## 3Y Health (3)
 
@@ -173,7 +172,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Canada · **75** · 🆕
+- [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Canada · **75**
 
 ## Arista Networks (1)
 

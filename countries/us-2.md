@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 418 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3005,7 +3005,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Medical Information Client Manager - Team Lead](https://haszno.com/hu/allasok/kulso/817631) – United States · **80** · 🆕
+- [Medical Information Client Manager - Team Lead](https://haszno.com/hu/allasok/kulso/817631) – United States · **80**
 - [Director, Medical (Pharma Ad Agency Experience Required)](https://haszno.com/hu/allasok/kulso/812943) – United States · **80**
 - [Medical, Legal and Regulatory (MLR) Coordinator](https://haszno.com/hu/allasok/kulso/793584) – United States · **80**
 - [Associate Programmatic Media Trader](https://haszno.com/hu/allasok/kulso/788379) – United States · **80**
@@ -8642,7 +8642,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Task Force Sales Manager - Embassy Suites by Hilton Atlanta Buckhead](https://haszno.com/hu/allasok/kulso/817628) – United States · **70** · 🆕
+- [Task Force Sales Manager - Embassy Suites by Hilton Atlanta Buckhead](https://haszno.com/hu/allasok/kulso/817628) – United States · **70**
 
 ## Hilton Grand Vacations (1)
 
@@ -9866,7 +9866,7 @@ Haszno Score: **79**/100
 - [Senior Engagement Manager](https://haszno.com/hu/allasok/kulso/829032) – United States · remote · **80** · 🆕
 - [Senior Omnichannel Strategist](https://haszno.com/hu/allasok/kulso/829029) – United States · remote · **80** · 🆕
 - [Financial Planning and Analysis Manager](https://haszno.com/hu/allasok/kulso/819632) – United States · remote · **78**
-- [Regulatory Operations Coordinator](https://haszno.com/hu/allasok/kulso/819627) – United States · remote · **84** · 🆕
+- [Regulatory Operations Coordinator](https://haszno.com/hu/allasok/kulso/819627) – United States · remote · **84**
 - [Copy Supervisor](https://haszno.com/hu/allasok/kulso/656869) – United States · remote · **75**
 - [Director, DevOps](https://haszno.com/hu/allasok/kulso/656864) – United States · remote · **73**
 
@@ -10234,7 +10234,7 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Brand Partnerships Manager](https://haszno.com/hu/allasok/kulso/819635) – United States · remote · **78**
-- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/819630) – United States · remote · **80** · 🆕
+- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/819630) – United States · remote · **80**
 
 ## Israel Vidal Landscaping Inc (1)
 

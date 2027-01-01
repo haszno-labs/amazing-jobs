@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-576 open jobs · 360 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+576 open jobs · 360 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
@@ -26,7 +26,6 @@
 - [Terméktámogató és partnerkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/823338) – E Educatio Zrt. – Budapest · **78** · 🆕
 - [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Diageo – Budapest · **80** · 🆕
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Veeva Systems – Hungary · remote · **85** · 🆕
-- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – The Flex – Hungary · **70** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -2095,7 +2094,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **70** · 🆕
+- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **70**
 
 ## The Magnum Ice Cream Company (1)
 

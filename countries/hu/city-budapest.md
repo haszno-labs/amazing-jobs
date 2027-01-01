@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,677 open jobs · 697 companies · Haszno Score 78/100 · 🆕 44 new in 24 h
+1,677 open jobs · 697 companies · Haszno Score 78/100 · 🆕 43 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 - [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 - [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Diageo – Budapest · **80** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 4flow (1)
 
@@ -2876,7 +2876,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81** · 🆕
+- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81**
 
 ## Magyar Muszaki és Kozlekedesi Muzeum (1)
 

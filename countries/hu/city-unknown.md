@@ -2076,7 +2076,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **61**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61**
 
 ## Tenengroup Ltd. (2)
 
@@ -2120,7 +2120,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **70** · 🆕
+- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **70**
 
 ## Thermo Fisher Scientific (2)
 

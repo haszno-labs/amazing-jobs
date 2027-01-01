@@ -1,10 +1,10 @@
 # Peru
 
-97 open jobs · 21 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+97 open jobs · 21 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Konecta Brasil – Peru · **77** · 🆕
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
@@ -13,7 +13,6 @@
 - [Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa](https://haszno.com/hu/allasok/kulso/822588) – MDY – Peru · **75** · 🆕
 - [Ejecutivo de Contact Center / Part time (Remoto)](https://haszno.com/hu/allasok/kulso/822618) – Clinicainternacional – Peru · **70** · 🆕
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – MDY – Peru · **75** · 🆕
-- [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -128,7 +127,7 @@ Haszno Score: **73**/100
 
 - [Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa](https://haszno.com/hu/allasok/kulso/822588) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Excelentes comisiones - Arequi](https://haszno.com/hu/allasok/kulso/817636) – Peru · **75**
-- [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – Peru · **75** · 🆕
+- [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – Peru · **75**
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Atención a cliente y toma de pedido/Full Time/Excelentes c](https://haszno.com/hu/allasok/kulso/812989) – Peru · **75**
 - [Trabaja R.E.M.O.T.O. Solo A.T.C. /No Ventas/ Sin Experiencia / Turno Mañana - Tr](https://haszno.com/hu/allasok/kulso/802592) – Peru · **75**

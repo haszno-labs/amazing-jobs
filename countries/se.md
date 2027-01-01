@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
+9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 240 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (241)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (240)
 
 - [Säljare i butik / Leverans och installation](https://haszno.com/hu/allasok/kulso/832689) – Hagbergs &amp; Edfors AB – Sollefteå · **70** · 🆕
 - [CE-Chaufför](https://haszno.com/hu/allasok/kulso/832688) – Höviksnäs Kyltransport AB – Kungälv · **75** · 🆕
@@ -48,7 +48,7 @@
 - [MAX Hörby söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828126) – Max Burgers Aktiebolag – Hörby · **76** · 🆕
 - [MAX Länna söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828127) – Max Burgers Aktiebolag – Huddinge · **76** · 🆕
 - [Självgående snickare i Göteborg/Kungsbacka](https://haszno.com/hu/allasok/kulso/828128) – Västsvensk Byggdesign AB – Kungsbacka · **82** · 🆕
-- … 201 more, marked 🆕 in the company list (all parts)
+- … 200 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 

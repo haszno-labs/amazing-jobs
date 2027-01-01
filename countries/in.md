@@ -1,10 +1,10 @@
 # India
 
-338 open jobs · 229 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+338 open jobs · 229 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
@@ -25,7 +25,6 @@
 - [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – Sun King – India · **73** · 🆕
 - [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – GRUNDFOS – Chennai, Tamil Nadu, India · **78** · 🆕
 - [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – dell – India · **77** · 🆕
-- [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – Databricks – India · **77** · 🆕
 
 ## A10 Networks (2)
 
@@ -382,7 +381,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – India · **77** · 🆕
+- [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – India · **77**
 
 ## Datacolor (1)
 

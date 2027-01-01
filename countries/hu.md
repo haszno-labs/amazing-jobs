@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,556 open jobs · 1,814 companies · Haszno Score 77/100 · 🆕 200 new in 24 h
+4,556 open jobs · 1,814 companies · Haszno Score 77/100 · 🆕 197 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,677 | 44 |
+| [Budapest](hu/city-budapest.md) | 1,677 | 43 |
 | [Debrecen](hu/city-debrecen.md) | 120 | 11 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 91 | 7 |
 | [Miskolc](hu/city-miskolc.md) | 83 | 1 |
@@ -46,15 +46,15 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
 | [Other places – Többi település](hu/city-other.md) | 1,041 | 56 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 638 | 42 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 638 | 40 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 613 | 36 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 576 | 21 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 449 | 23 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 576 | 20 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 449 | 22 |
 | [IT](hu/sector-it.md) | 371 | 12 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 365 | 15 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 355 | 10 |
@@ -62,7 +62,7 @@
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 313 | 5 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 307 | 20 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 262 | 19 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 211 | 8 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 211 | 7 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 210 | 27 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 169 | 3 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 165 | 7 |
@@ -75,7 +75,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 30 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (200)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (197)
 
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
@@ -117,4 +117,4 @@
 - [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
 - [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
-- … 160 more, marked 🆕 in [the company list](hu/companies.md)
+- … 157 more, marked 🆕 in [the company list](hu/companies.md)

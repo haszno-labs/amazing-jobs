@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 418 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (418)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (407)
 
 - [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – DecisionPoint Corporation – United States · **75** · 🆕
 - [Patient Champion - Student Applicants!](https://haszno.com/hu/allasok/kulso/831748) – Grapefruit Health – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Electrical Sr. Designer](https://haszno.com/hu/allasok/kulso/831779) – Leidos – United States · **77** · 🆕
 - [Sr. Manager, Global Presource Sourcing](https://haszno.com/hu/allasok/kulso/831780) – Cardinal Health – United States · **77** · 🆕
 - [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – DecisionPoint Corporation – United States · **75** · 🆕
-- … 378 more, marked 🆕 in the company list (all parts)
+- … 367 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -5607,7 +5607,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Documentation Specialist](https://haszno.com/hu/allasok/kulso/817627) – United States · **73** · 🆕
+- [Documentation Specialist](https://haszno.com/hu/allasok/kulso/817627) – United States · **73**
 
 ## BNS Harvesting, Inc (IA\#1) (1)
 

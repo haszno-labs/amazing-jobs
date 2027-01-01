@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 418 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4094,7 +4094,7 @@ Haszno Score: **80**/100
 Haszno Score: **77**/100
 
 - [Sr. Systems Engineer II (Remote Eligible)](https://haszno.com/hu/allasok/kulso/819636) – United States · remote · **82**
-- [VP, User Experience and Design Innovation](https://haszno.com/hu/allasok/kulso/819626) – United States · remote · **78** · 🆕
+- [VP, User Experience and Design Innovation](https://haszno.com/hu/allasok/kulso/819626) – United States · remote · **78**
 - [Sr. Software Engineer I, Agent Engineering (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795535) – United States · remote · **78**
 - [Sr. Software Engineer II, AI Experience (Remote Eligible)](https://haszno.com/hu/allasok/kulso/795531) – United States · remote · **76**
 - [Senior Manager, Indirect Tax](https://haszno.com/hu/allasok/kulso/790384) – United States · remote · **82**
@@ -4215,7 +4215,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Creative Strategist &amp; Editor](https://haszno.com/hu/allasok/kulso/817629) – United States · **70** · 🆕
+- [Creative Strategist &amp; Editor](https://haszno.com/hu/allasok/kulso/817629) – United States · **70**
 
 ## SNL Farms (1)
 
@@ -10488,7 +10488,7 @@ Haszno Score: **68**/100
 Haszno Score: **79**/100
 
 - [LVN Case Manager](https://haszno.com/hu/allasok/kulso/819633) – United States · remote · **82**
-- [Behavioral Health Case Manager](https://haszno.com/hu/allasok/kulso/819628) – United States · remote · **82** · 🆕
+- [Behavioral Health Case Manager](https://haszno.com/hu/allasok/kulso/819628) – United States · remote · **82**
 - [Nurse Practitioner (CA License)](https://haszno.com/hu/allasok/kulso/814751) – United States · remote · **82**
 - [Collaborating Physician](https://haszno.com/hu/allasok/kulso/814748) – United States · remote · **80**
 - [Clinical Outreach Specialist](https://haszno.com/hu/allasok/kulso/814746) – United States · remote · **82**
@@ -12252,7 +12252,7 @@ Haszno Score: **79**/100
 Haszno Score: **81**/100
 
 - [Software Engineer I](https://haszno.com/hu/allasok/kulso/819634) – United States · remote · **82**
-- [Solutions Architect, AdTech](https://haszno.com/hu/allasok/kulso/819629) – United States · remote · **80** · 🆕
+- [Solutions Architect, AdTech](https://haszno.com/hu/allasok/kulso/819629) – United States · remote · **80**
 - [Senior Software Engineer, Ad Platform](https://haszno.com/hu/allasok/kulso/814759) – United States · remote · **82**
 - [Distribution Partnerships Lead](https://haszno.com/hu/allasok/kulso/790373) – United States · remote · **80**
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/790366) – United States · remote · **82**

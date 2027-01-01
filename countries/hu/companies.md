@@ -7508,7 +7508,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81** · 🆕
+- [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Budapest · **81**
 
 ## Magyar Maltai Szeretetszolgalat Egyesulet Nydr (1)
 
