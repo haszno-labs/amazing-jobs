@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-301 open jobs · 178 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+303 open jobs · 179 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -449,9 +449,9 @@ Haszno Score: **78**/100
 
 ## Grundfos Holding A (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Termelési Csoportvezető](https://haszno.com/hu/allasok/kulso/248552) – S · **65**
+- [Termelési Csoportvezető](https://haszno.com/hu/allasok/kulso/248552) – S · **61**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
@@ -504,9 +504,9 @@ Haszno Score: **68**/100
 
 ## Hubner H Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **78**
+- [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **76**
 
 ## Humán Centrum Kft. (13)
 
@@ -788,6 +788,12 @@ Haszno Score: **78**/100
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **78**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
 
+## OBO Bettermann Hungary Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Gyártáselőkészítő (Industrial Engineer)](https://haszno.com/hu/allasok/kulso/831003) – PE · **85**
+
 ## Omterra (3)
 
 Haszno Score: **79**/100
@@ -1009,9 +1015,9 @@ Haszno Score: **52**/100
 
 ## Tdk Hungary Components Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **76**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **73**
 
 ## thyssenkrupp (2)
 
@@ -1152,10 +1158,11 @@ Haszno Score: **83**/100
 
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/794472) – Celldomolk · **83**
 
-## WHC Diák Iskolaszövetkezet (3)
+## WHC Diák Iskolaszövetkezet (4)
 
-Haszno Score: **90**/100
+Haszno Score: **91**/100
 
+- [Repair termeléstámogató mérnök gyakornok (WHC023931)](https://haszno.com/hu/allasok/kulso/830998) – Veresegyház · **92**
 - [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
 - [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – Szentgotthárd · **90**
 - [Csomagoló diákmunka (WHC024033)](https://haszno.com/hu/allasok/kulso/821234) – Göd · **90**

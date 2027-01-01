@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 399 new in 24 h
+10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (399)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (383)
 
 - [Financial Analyst Intern](https://haszno.com/hu/allasok/kulso/827279) – Avary.ai – United States · **70** · 🆕
 - [Claims Adjuster - General Liability \| Jurisdiction\: All States \| Licensing\: Home](https://haszno.com/hu/allasok/kulso/827281) – Sedgwick – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – S&amp;P Global – United States · **78** · 🆕
 - [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – Blue Cross &amp; Blue Shield of Rhode Island – United States · **73** · 🆕
 - [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – Evolent – United States · **73** · 🆕
-- … 359 more, marked 🆕 in the company list (all parts)
+- … 343 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -3736,7 +3736,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/819678) – United States · remote · **76** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/819678) – United States · remote · **76**
 - [DevOps Lead, Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/790479) – United States · remote · **76**
 - [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/790475) – United States · remote · **76**
 - [Project Manager, International Production](https://haszno.com/hu/allasok/kulso/790471) – United States · remote · **78**
@@ -4358,7 +4358,7 @@ Haszno Score: **72**/100
 - [Senior Manager, Marketing - Brukinsa](https://haszno.com/hu/allasok/kulso/813021) – United States · **77**
 - [Director, Oncology Program Management](https://haszno.com/hu/allasok/kulso/783834) – United States · **77**
 - [Senior Director Regulatory Affairs, CMC](https://haszno.com/hu/allasok/kulso/747640) – United States · **72**
-- [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **72**
+- [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **70**
 - [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **72**
 - [Senior Clinical Research Manager](https://haszno.com/hu/allasok/kulso/680016) – United States · **72**
 - [Senior Manager, Small Molecule &amp; IMP Disposition](https://haszno.com/hu/allasok/kulso/675611) – United States · **70**
@@ -5562,9 +5562,9 @@ Haszno Score: **74**/100
 
 ## BlueCross BlueShield of South Carolina (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Physical Medicine and Rehabilitation Medical Director](https://haszno.com/hu/allasok/kulso/680109) – United States · **70**
+- [Physical Medicine and Rehabilitation Medical Director](https://haszno.com/hu/allasok/kulso/680109) – United States · **68**
 - [Medical Reviewer II - Palmetto GBA](https://haszno.com/hu/allasok/kulso/622419) – United States · **68**
 
 ## BlueCross BlueShield of Tennessee (1)
@@ -8229,9 +8229,9 @@ Haszno Score: **73**/100
 
 ## Center for Workforce Inclusion (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Auditor - DOI ESP Program](https://haszno.com/hu/allasok/kulso/680082) – United States · **65**
+- [Auditor - DOI ESP Program](https://haszno.com/hu/allasok/kulso/680082) – United States · **63**
 
 ## CENTER HILL NURSERY (1)
 
@@ -8247,9 +8247,9 @@ Haszno Score: **74**/100
 
 ## Central Insurance Company (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Transportation Underwriter](https://haszno.com/hu/allasok/kulso/680115) – United States · **65**
+- [Transportation Underwriter](https://haszno.com/hu/allasok/kulso/680115) – United States · **63**
 
 ## Central Moloney (2)
 
@@ -9070,11 +9070,11 @@ Haszno Score: **65**/100
 
 ## Cisco (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sr Staff Applied AI Research Engineer](https://haszno.com/hu/allasok/kulso/742930) – United States · **72**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/738360) – United States · **72**
-- [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/680091) – United States · **72**
+- [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/680091) – United States · **70**
 - [Virtual Sales Account Executive - Splunk Public Sector SLED East](https://haszno.com/hu/allasok/kulso/626963) – United States · **70**
 
 ## Cision (2)
@@ -9625,9 +9625,9 @@ Haszno Score: **75**/100
 
 ## Cochlear (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Engagement Manager I - New England](https://haszno.com/hu/allasok/kulso/680106) – United States · **65**
+- [Engagement Manager I - New England](https://haszno.com/hu/allasok/kulso/680106) – United States · **63**
 
 ## Codal (2)
 
@@ -10120,9 +10120,9 @@ Haszno Score: **63**/100
 
 ## Constructive Dialogue Institute (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Director of Partnerships](https://haszno.com/hu/allasok/kulso/680117) – United States · **68**
+- [Director of Partnerships](https://haszno.com/hu/allasok/kulso/680117) – United States · **66**
 - [Senior Director of Partnerships](https://haszno.com/hu/allasok/kulso/675647) – United States · **66**
 - [Partnerships Development Rep](https://haszno.com/hu/allasok/kulso/675638) – United States · **66**
 
@@ -10601,9 +10601,9 @@ Haszno Score: **79**/100
 
 ## Coursedog (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Consultant](https://haszno.com/hu/allasok/kulso/680114) – United States · **65**
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/680114) – United States · **63**
 
 ## Courser (1)
 

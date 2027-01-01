@@ -1,10 +1,10 @@
 # South Korea – Dél-Korea
 
-39 open jobs · 21 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+39 open jobs · 21 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – Bjak – South Korea · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – Bjak – South Korea · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – Bjak – South Korea · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – Bjak – South Korea · **80** · 🆕
 - [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **75** · 🆕
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
 
 ## Aghanim (1)
 
@@ -154,6 +153,6 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81** · 🆕
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81**
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61**
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **76**

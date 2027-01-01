@@ -1,12 +1,8 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+44 open jobs · 33 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -172,7 +168,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85** · 🆕
+- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85**
 
 ## Valeo (6)
 

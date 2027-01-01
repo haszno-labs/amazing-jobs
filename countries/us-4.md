@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 399 new in 24 h
+10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2106,7 +2106,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/819684) – United States · remote · **83** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/819684) – United States · remote · **83**
 
 ## Sara Ann Musgraves LLC (1)
 
@@ -4238,10 +4238,10 @@ Haszno Score: **75**/100
 
 ## Southern New Hampshire University (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Online Adjuncts- Integrated Health Professions](https://haszno.com/hu/allasok/kulso/802649) – United States · **77**
-- [Online Adjunct Faculty - FIN-460 Estate Planning and Taxation](https://haszno.com/hu/allasok/kulso/680096) – United States · **72**
+- [Online Adjunct Faculty - FIN-460 Estate Planning and Taxation](https://haszno.com/hu/allasok/kulso/680096) – United States · **70**
 - [AI Solutions Partner](https://haszno.com/hu/allasok/kulso/680071) – United States · **72**
 - [Online Adjunct Faculty - Intro to Game Development](https://haszno.com/hu/allasok/kulso/638011) – United States · **70**
 
@@ -5240,10 +5240,10 @@ Haszno Score: **67**/100
 
 ## Strategic Education, Inc. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Advising Support Representative](https://haszno.com/hu/allasok/kulso/784233) – United States · **83**
-- [Senior Engineer - SaaS Applications](https://haszno.com/hu/allasok/kulso/680099) – United States · **78**
+- [Senior Engineer - SaaS Applications](https://haszno.com/hu/allasok/kulso/680099) – United States · **76**
 
 ## Stratton Sheep Co. (1)
 
@@ -6119,9 +6119,9 @@ Haszno Score: **74**/100
 
 ## Tandem Diabetes Care (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Sr Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/680102) – United States · **70**
+- [Sr Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/680102) – United States · **68**
 - [Sr Software Engineer I](https://haszno.com/hu/allasok/kulso/666410) – United States · **68**
 
 ## Tandy King (1)
@@ -7010,8 +7010,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Editor, Local Newsletters](https://haszno.com/hu/allasok/kulso/819673) – United States · remote · **76** · 🆕
-- [New England Bureau Chief](https://haszno.com/hu/allasok/kulso/819671) – United States · remote · **78** · 🆕
+- [Editor, Local Newsletters](https://haszno.com/hu/allasok/kulso/819673) – United States · remote · **76**
+- [New England Bureau Chief](https://haszno.com/hu/allasok/kulso/819671) – United States · remote · **78**
 - [Designer (Temporary)](https://haszno.com/hu/allasok/kulso/762045) – United States · remote · **80**
 
 ## The North Carolina Grower's Association, Inc. (1)
@@ -7973,10 +7973,10 @@ Haszno Score: **70**/100
 
 ## TraceAir Technologies (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Emerging Products Sales Executive](https://haszno.com/hu/allasok/kulso/817604) – United States · **73** · 🆕
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/680108) – United States · **68**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/680108) – United States · **66**
 
 ## Track A Land and Cattle Company (1)
 
@@ -8169,10 +8169,10 @@ Haszno Score: **72**/100
 
 ## Trend Micro (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – United States · **70**
-- [Director, Sales-Southeast](https://haszno.com/hu/allasok/kulso/680079) – United States · **70**
+- [Director, Sales-Southeast](https://haszno.com/hu/allasok/kulso/680079) – United States · **68**
 
 ## TrendyMinds (1)
 
@@ -9599,10 +9599,10 @@ Haszno Score: **79**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Monetization Strategy Manager](https://haszno.com/hu/allasok/kulso/798366) – United States · **77**
-- [Director, Sales Engineering](https://haszno.com/hu/allasok/kulso/680087) – United States · **72**
+- [Director, Sales Engineering](https://haszno.com/hu/allasok/kulso/680087) – United States · **70**
 
 ## Veeva Systems (3)
 
@@ -9620,9 +9620,9 @@ Haszno Score: **71**/100
 
 ## Velera (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **68**
+- [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **66**
 - [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **68**
 
 ## Velocity Vehicle Group (1)
@@ -12417,7 +12417,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [Account Executive, Commercial - Ohio](https://haszno.com/hu/allasok/kulso/819683) – United States · remote · **83** · 🆕
+- [Account Executive, Commercial - Ohio](https://haszno.com/hu/allasok/kulso/819683) – United States · remote · **83**
 - [Account Executive, Commercial - Private Equity](https://haszno.com/hu/allasok/kulso/812933) – United States · **80**
 - [Account Executive, Commercial - Chicago](https://haszno.com/hu/allasok/kulso/742016) – United States · remote · **83**
 - [Account Executive, Commercial - Heartland](https://haszno.com/hu/allasok/kulso/742011) – United States · remote · **83**

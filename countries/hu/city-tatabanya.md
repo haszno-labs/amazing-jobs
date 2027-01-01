@@ -66,9 +66,9 @@ Haszno Score: **83**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **75**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **71**
 
 ## Nhsz Tatabanya Zrt. (1)
 

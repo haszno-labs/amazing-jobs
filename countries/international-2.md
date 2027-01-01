@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,014 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 82 new in 24 h
+5,013 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 80 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -324,9 +324,9 @@ Haszno Score: **67**/100
 
 ## NLab (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior FullStack PHP/React/Node.js Engineer (EU only)](https://haszno.com/hu/allasok/kulso/677188) – remote · **71**
+- [Senior FullStack PHP/React/Node.js Engineer (EU only)](https://haszno.com/hu/allasok/kulso/677188) – remote · **73**
 
 ## Nomina (1)
 
@@ -636,9 +636,9 @@ Haszno Score: **78**/100
 
 ## OpenSea (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/683657) – remote · **75**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/683657) – remote · **73**
 
 ## Opensignal (1)
 
@@ -2435,10 +2435,10 @@ Haszno Score: **64**/100
 
 ## ShopFully (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/804021) – remote · **76**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/683795) – Italy, Spain · remote · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/683795) – Italy, Spain · remote · **74**
 
 ## shopware AG (1)
 
@@ -3608,10 +3608,10 @@ Haszno Score: **81**/100
 
 ## The Flex (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **66**
-- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **66**
+- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **68**
+- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **68**
 
 ## The Global Talent Co. (2)
 
@@ -4365,9 +4365,9 @@ Haszno Score: **70**/100
 
 ## Veriff (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/684034) – remote · **71**
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/684034) – remote · **69**
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/537335) – Estonia, Spain, United Kingdom · remote · **69**
 
 ## Versus Trade (1)
@@ -4733,7 +4733,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Senior Project Manager - Life Sciences](https://haszno.com/hu/allasok/kulso/814710) – Argentina, Mexico · remote · **83** · 🆕
+- [Senior Project Manager - Life Sciences](https://haszno.com/hu/allasok/kulso/814710) – Argentina, Mexico · remote · **83**
 - [Senior German Patent Linguist](https://haszno.com/hu/allasok/kulso/799681) – remote · **83**
 - [Sterrennacht Catalan - Audio Transcription Generalist](https://haszno.com/hu/allasok/kulso/799671) – France, Italy, Spain · remote · **83**
 - [English to Uzbek (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/792369) – remote · **81**

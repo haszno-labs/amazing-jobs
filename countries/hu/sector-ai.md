@@ -1,14 +1,13 @@
 # AI – MI · Hungary – Magyarország
 
-56 open jobs · 37 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+56 open jobs · 37 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Bosch Hungary – Budapest · **76** · 🆕
 - [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## Axelera AI (1)
 
@@ -213,7 +212,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77** · 🆕
+- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77**
 
 ## Ujhaz (1)
 

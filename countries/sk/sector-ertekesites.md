@@ -1,12 +1,8 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-499 open jobs · 254 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+499 open jobs · 254 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
 
 ## 1.day s.r.o. (7)
 
@@ -549,7 +545,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75** · 🆕
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75**
 
 ## G4S Technology Solutions (SK), s. r. o. (2)
 

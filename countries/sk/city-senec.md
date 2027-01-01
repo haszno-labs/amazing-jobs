@@ -347,7 +347,7 @@ Haszno Score: **79**/100
 
 - [Disponent medzinárodnej kamiónovej dopravy s Ukrajinským/Srbským/ Rumunským/Talianskym jazykom aj bez praxe](https://haszno.com/hu/allasok/kulso/805700) – TN Logistica, Senec · **79**
 
-## Tomra (1)
+## TOMRA (1)
 
 Haszno Score: **68**/100
 

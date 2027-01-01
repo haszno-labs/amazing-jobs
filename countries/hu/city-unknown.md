@@ -914,9 +914,9 @@ Haszno Score: **74**/100
 
 ## Hireload (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **71**
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
 
 ## Homewell Kft. (1)
 
@@ -1932,9 +1932,9 @@ Haszno Score: **72**/100
 
 ## Sodexo Services Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Mobil klíma- és hűtéstechnikai szerviztechnikus](https://haszno.com/hu/allasok/kulso/248589) – Hungary · **65**
+- [Mobil klíma- és hűtéstechnikai szerviztechnikus](https://haszno.com/hu/allasok/kulso/248589) – Hungary · **61**
 
 ## Solid Bcn Kft. (1)
 
@@ -2127,9 +2127,9 @@ Haszno Score: **67**/100
 
 ## The Flex (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **68** · 🆕
+- [General Manager, New Ventures](https://haszno.com/hu/allasok/kulso/816115) – Hungary · **70** · 🆕
 
 ## Thermo Fisher Scientific (2)
 
@@ -2203,9 +2203,9 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Hungary · **77** · 🆕
-- [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Hungary · **77** · 🆕
-- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77** · 🆕
+- [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Hungary · **77**
+- [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Hungary · **77**
+- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77**
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Hungary · **72**
 
 ## Unisys (1)

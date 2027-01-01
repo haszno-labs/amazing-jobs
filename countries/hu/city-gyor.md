@@ -1,14 +1,14 @@
 # Győr · Hungary – Magyarország
 
-70 open jobs · 49 companies · Haszno Score 78/100
+70 open jobs · 49 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Arrabona Burger Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **73**
+- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **70**
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -171,9 +171,9 @@ Haszno Score: **72**/100
 
 ## Kodano Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **78**
+- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **75**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 

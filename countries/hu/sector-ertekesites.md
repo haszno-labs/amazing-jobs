@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-442 open jobs · 262 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+440 open jobs · 261 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,16 +72,15 @@ Haszno Score: **75**/100
 
 - [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **75**
 
-## ALDI (6)
+## ALDI (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Bolti eladó (Dabas)](https://haszno.com/hu/allasok/kulso/815003) – Dabas · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/775564) – Szolnok · **84**
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **77**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – Szentes · **77**
-- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **72**
 
 ## Alfa Laval (1)
 
@@ -795,10 +794,10 @@ Haszno Score: **76**/100
 
 ## Johnson Controls (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **78**
-- [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **78**
+- [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **80**
+- [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **80**
 
 ## JYSK (1)
 
@@ -1482,12 +1481,6 @@ Haszno Score: **61**/100
 Haszno Score: **73**/100
 
 - [Senior Partner Business Development Manager](https://haszno.com/hu/allasok/kulso/654660) – Budapest · **73**
-
-## SOLARKIT (1)
-
-Haszno Score: **65**/100
-
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **65**
 
 ## Spar Magyarország Kft. (1)
 

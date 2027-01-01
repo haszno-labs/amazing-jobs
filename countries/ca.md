@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-399 open jobs · 239 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
+398 open jobs · 238 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1107,9 +1107,9 @@ Haszno Score: **65**/100
 
 ## Parallels (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **70**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **65**
 
 ## PerfectServe (1)
 
@@ -1214,12 +1214,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Data Platform Enablement Lead](https://haszno.com/hu/allasok/kulso/642850) – Canada · remote · **71**
-
-## Sadie (1)
-
-Haszno Score: **61**/100
-
-- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **61**
 
 ## Samsara (4)
 

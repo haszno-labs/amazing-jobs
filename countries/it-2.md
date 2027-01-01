@@ -1,20 +1,10 @@
 # Italy – Olaszország
 
-4,477 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
+4,473 open jobs · 1,135 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Milano Giotto (5)
-
-Haszno Score: **63**/100
-
-- [TIROCINANTE AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/618197) – Pontecagnano Faiano (SA) · **64**
-- [IMPIEGATO/A CONTABILE](https://haszno.com/hu/allasok/kulso/618117) – Pontecagnano Faiano (SA) · **64**
-- [MAGAZZINIERE CON MULETTO - MILANO](https://haszno.com/hu/allasok/kulso/613854) – Milano (MI) · **60**
-- [STAGE HR AREA FORMAZIONE–POLITICHE ATTIVE](https://haszno.com/hu/allasok/kulso/613541) – Milano (MI) · **64**
-- [CAPOTURNO / RESPONSABILE DI LINEA](https://haszno.com/hu/allasok/kulso/557773) – San Marcellino (CE) · **63**
 
 ## Orienta Filiale di Milano Giotto HPA (33)
 

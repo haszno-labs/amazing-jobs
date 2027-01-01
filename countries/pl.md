@@ -1020,10 +1020,10 @@ Haszno Score: **86**/100
 
 ## Sphera (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **70**
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **72**
+- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **70**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **70**
 
 ## Sprout Social (1)

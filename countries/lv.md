@@ -1053,7 +1053,7 @@ Haszno Score: **62**/100
 
 ## Reģ. Nr. 90000067986 (13)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/810837) – Rīga · **66**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/810836) – Rīga · **66**
@@ -1064,7 +1064,7 @@ Haszno Score: **64**/100
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/614928) – Zaķumuiža · **64**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/614927) – Zaķumuiža · **64**
 - [Izglītības darba speciālists](https://haszno.com/hu/allasok/kulso/614926) – Rīga · **64**
-- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/614925) – Ulbroka · **59**
+- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/614925) – Ulbroka · **54**
 - [Telpiskās attīstības plānotājs](https://haszno.com/hu/allasok/kulso/614924) – Ulbroka · **64**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589608) – Langstiņi · **61**
 - [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589403) – Ropaži · **61**
@@ -1444,11 +1444,11 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90002056972 (3)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635933) – Rīga · **62**
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589807) – Rīga · **55**
-- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **54**
+- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **49**
 
 ## Reģ. Nr. 90002064522 (1)
 

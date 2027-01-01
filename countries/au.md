@@ -311,9 +311,9 @@ Haszno Score: **70**/100
 
 ## Parexel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **75**
+- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **73**
 
 ## Permhunt (2)
 

@@ -6424,10 +6424,10 @@ Haszno Score: **77**/100
 
 ## Vertiv (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **73**
-- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **73**
+- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **71**
 
 ## Vertiv Slovakia, a. s. (12)
 

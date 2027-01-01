@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Auchan Mh Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **73**
+- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **69**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 

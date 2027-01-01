@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-35 open jobs · 31 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **84**/100
 Haszno Score: **71**/100
 
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **71**
-
-## Brain Co. (1)
-
-Haszno Score: **64**/100
-
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **64**
 
 ## BRD Holding (2)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 399 new in 24 h
+10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -295,7 +295,7 @@ Haszno Score: **72**/100
 
 - [Senior Compliance Analyst, Special Investigations Unit](https://haszno.com/hu/allasok/kulso/817632) – United States · **77** · 🆕
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/684515) – United States · **72**
-- [Assistant General Counsel for Contracting](https://haszno.com/hu/allasok/kulso/680120) – United States · **72**
+- [Assistant General Counsel for Contracting](https://haszno.com/hu/allasok/kulso/680120) – United States · **70**
 - [Preventative Primary Care APP Manager](https://haszno.com/hu/allasok/kulso/675728) – United States · **70**
 - [Appeals Coordinator](https://haszno.com/hu/allasok/kulso/662034) – United States · **70**
 
@@ -496,13 +496,13 @@ Haszno Score: **79**/100
 
 ## Dine Development Corporation (7)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [IBM z/OS Systems Programmer](https://haszno.com/hu/allasok/kulso/802650) – United States · **75**
 - [Technical Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/793572) – United States · **75**
 - [Sr. Cloud Migration/DevSecOps Engineer--FMxC2](https://haszno.com/hu/allasok/kulso/680133) – United States · **68**
 - [Technical Project Lead](https://haszno.com/hu/allasok/kulso/680131) – United States · **68**
-- [Senior AWS DevSecOps Engineer--PAMS](https://haszno.com/hu/allasok/kulso/680119) – United States · **70**
+- [Senior AWS DevSecOps Engineer--PAMS](https://haszno.com/hu/allasok/kulso/680119) – United States · **68**
 - [Independent Test/Automation Engineer II--PAMS](https://haszno.com/hu/allasok/kulso/679979) – United States · **70**
 - [Sr. Software/Integration Eng.--IMDS CDB/MSM](https://haszno.com/hu/allasok/kulso/675754) – United States · **68**
 
@@ -1481,9 +1481,9 @@ Haszno Score: **62**/100
 
 ## E3M Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Energy Business Lead](https://haszno.com/hu/allasok/kulso/680085) – United States · **65**
+- [Energy Business Lead](https://haszno.com/hu/allasok/kulso/680085) – United States · **63**
 
 ## e4.health (1)
 
@@ -1827,9 +1827,9 @@ Haszno Score: **79**/100
 
 ## Edwards Health Care Services, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Registered Dietitian - Bilingual](https://haszno.com/hu/allasok/kulso/680088) – United States · **73**
+- [Registered Dietitian - Bilingual](https://haszno.com/hu/allasok/kulso/680088) – United States · **71**
 
 ## Edwards Lifesciences (1)
 
@@ -2172,9 +2172,9 @@ Haszno Score: **71**/100
 
 ## Empiric Earth (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Partnerships &amp; Business Development, Americas](https://haszno.com/hu/allasok/kulso/680113) – United States · **65**
+- [Director of Partnerships &amp; Business Development, Americas](https://haszno.com/hu/allasok/kulso/680113) – United States · **63**
 
 ## Employbridge (2)
 
@@ -3441,8 +3441,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Account Executive, Construction](https://haszno.com/hu/allasok/kulso/819680) – United States · remote · **74** · 🆕
-- [Field Application Engineer](https://haszno.com/hu/allasok/kulso/819677) – United States · remote · **76** · 🆕
+- [Enterprise Account Executive, Construction](https://haszno.com/hu/allasok/kulso/819680) – United States · remote · **74**
+- [Field Application Engineer](https://haszno.com/hu/allasok/kulso/819677) – United States · remote · **76**
 
 ## Fieldguide (2)
 
@@ -7882,7 +7882,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **74**/100
 
-- [Staff Product Marketing Manager (PMM), Provider Growth](https://haszno.com/hu/allasok/kulso/819685) – United States · remote · **74** · 🆕
+- [Staff Product Marketing Manager (PMM), Provider Growth](https://haszno.com/hu/allasok/kulso/819685) – United States · remote · **74**
 - [Staff Product Marketing Manager (PMM), Patient Growth](https://haszno.com/hu/allasok/kulso/814761) – United States · remote · **74**
 
 ## Health Care District of Palm Beach County (1)
@@ -9460,9 +9460,9 @@ Haszno Score: **74**/100
 
 ## Ignite Human Capital (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR Benefits Specialist (Remote Contract Role)](https://haszno.com/hu/allasok/kulso/680112) – United States · **65**
+- [HR Benefits Specialist (Remote Contract Role)](https://haszno.com/hu/allasok/kulso/680112) – United States · **63**
 
 ## iHeartMedia (1)
 

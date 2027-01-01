@@ -20,9 +20,9 @@
 
 ## Acceleration Partners (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Mexico · remote · **73**
+- [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Mexico · remote · **71**
 
 ## AlertMedia (1)
 
@@ -589,13 +589,13 @@ Haszno Score: **77**/100
 
 ## Truelogic (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Data Engineer (TypeScript) - Real Estate - Mexico](https://haszno.com/hu/allasok/kulso/795539) – Mexico · remote · **82**
 - [Senior Back-End Engineer (.NET/Azure) - Creative, Media &amp; Social (Mexico)](https://haszno.com/hu/allasok/kulso/790485) – Mexico · remote · **78**
 - [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Mexico · remote · **73**
-- [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **75**
-- [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **73**
+- [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **73**
+- [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **71**
 
 ## Twilio (1)
 

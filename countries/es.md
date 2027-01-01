@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-242 open jobs · 113 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+241 open jobs · 113 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,9 +59,9 @@ Haszno Score: **80**/100
 
 ## Alvarez &amp; Marsal (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **74**
+- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **69**
 
 ## Anyone AI (1)
 
@@ -129,12 +129,11 @@ Haszno Score: **68**/100
 
 - [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Spain · **68**
 
-## Client Server (2)
+## Client Server (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **71**
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **66**
 
 ## COMEXI GROUP (1)
 
@@ -277,9 +276,9 @@ Haszno Score: **64**/100
 
 ## Gobik (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Yecla, Región de Murcia, Spain · **69**
+- [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Yecla, Región de Murcia, Spain · **64**
 
 ## Grafana Labs (2)
 

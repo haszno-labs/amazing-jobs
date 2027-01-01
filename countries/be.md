@@ -64,9 +64,9 @@ Haszno Score: **73**/100
 
 ## Axon (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **80**
+- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **78**
 
 ## Capyx (1)
 
@@ -270,9 +270,9 @@ Haszno Score: **76**/100
 
 ## Parexel (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Belgium · **75**
+- [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Belgium · **73**
 
 ## Ping Identity (1)
 

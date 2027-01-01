@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/rs.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T11:11:26.244Z</updated>
+  <updated>2027-01-01T16:11:24.312Z</updated>
   <entry>
     <title>Prodavac – Lidl Srbija KD</title>
     <id>https://haszno.com/hu/allasok/kulso/827047</id>
@@ -141,6 +141,14 @@
     <published>2026-12-31T03:28:33.000Z</published>
     <updated>2026-12-31T03:28:33.000Z</updated>
     <summary>Serbia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Workflow &amp; AI Automation Specialist – TOMRA</title>
+    <id>https://haszno.com/hu/allasok/kulso/830985</id>
+    <link href="https://haszno.com/hu/allasok/kulso/830985"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Belgrade, Serbia · remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Brand Executive – Knjaz Miloš a.d.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-31T00:00:00.000Z</published>
     <updated>2026-12-31T00:00:00.000Z</updated>
     <summary>Beograd · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Magacioner ekspeditor - vozač B – Beokolp d.o.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/827005</id>
-    <link href="https://haszno.com/hu/allasok/kulso/827005"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Subotica · Haszno Score 59/100</summary>
   </entry>
 </feed>

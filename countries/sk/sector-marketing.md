@@ -1,11 +1,19 @@
 # Marketing · Slovakia – Szlovákia
 
-872 open jobs · 509 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+881 open jobs · 515 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Bloomreach – Slovakia · **70** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Johnson Controls – Bratislava · **85** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – The Flex – Bratislava · **80** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 - [Vedúci / vedúca technickej prípravy výroby – modulárne drevostavby](https://haszno.com/hu/allasok/kulso/828109) – Ark - SHELTER invest, s.r.o. – Vysoká nad Kysucou 1287, Vysoká nad Kysucou · **77** · 🆕
 - [Pracovná príležitosť v Malackách - retrakár vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/826884) – INDEX NOSLUŠ s.r.o. – Priemyselná · **82** · 🆕
 
@@ -356,6 +364,12 @@ Haszno Score: **75**/100
 Haszno Score: **62**/100
 
 - [Brand manager - Beauty segment](https://haszno.com/hu/allasok/kulso/591999) – Námestie Mateja Korvína 1, Bratislava · **62**
+
+## Bloomreach (1)
+
+Haszno Score: **70**/100
+
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70** · 🆕
 
 ## Bodhi s.r.o. - www&#46;bodhispa.sk (1)
 
@@ -1311,6 +1325,13 @@ Haszno Score: **70**/100
 
 - [Kontrolór kvality na dohodu \| 7,20 €hod. + príplatky \| Nástupný bonus 200 €](https://haszno.com/hu/allasok/kulso/564290) – Dolný Kubín · **70**
 
+## Johnson Controls (2)
+
+Haszno Score: **84**/100
+
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+
 ## JUDr. Barbora Gereg Kubicová, notár (1)
 
 Haszno Score: **61**/100
@@ -2073,6 +2094,12 @@ Haszno Score: **62**/100
 
 - [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **62**
 
+## Novartis Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Brand Manager – Oncology &amp; Neuroscience](https://haszno.com/hu/allasok/kulso/830964) – Bratislava · **73**
+
 ## Novoplast, výrobné družstvo Sereď (2)
 
 Haszno Score: **72**/100
@@ -2245,6 +2272,13 @@ Haszno Score: **76**/100
 Haszno Score: **79**/100
 
 - [Stavebný majstri vítaní – spoľahlivá práca s perspektívou rastu, zemné a výkopové práce(m+ž)](https://haszno.com/hu/allasok/kulso/574618) – Banskobystrický kraj, Žilinský kraj · **79**
+
+## Philip Morris International (2)
+
+Haszno Score: **80**/100
+
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
 
 ## Philip Morris Slovakia s.r.o. (1)
 
@@ -2948,6 +2982,13 @@ Haszno Score: **79**/100
 
 - [Hľadáme skúseného CNC frézara na stabilnú prácu v modernom tíme](https://haszno.com/hu/allasok/kulso/785087) – Sučany · **79**
 
+## The Flex (2)
+
+Haszno Score: **80**/100
+
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80** · 🆕
+
 ## The Holsters Company, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -2981,7 +3022,7 @@ Haszno Score: **84**/100
 - [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86**
 - [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **81**
 
-## Tomra (1)
+## TOMRA (1)
 
 Haszno Score: **68**/100
 
@@ -3095,6 +3136,12 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/575244) – Krasovského 3986/15, Petržalka, Bratislava · **71**
+
+## UNIQA CZ (1)
+
+Haszno Score: **74**/100
+
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74** · 🆕
 
 ## Univerzitná nemocnica - Nemocnica svätého Michala, a. s. (5)
 

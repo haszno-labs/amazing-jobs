@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,477 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
+4,473 open jobs · 1,135 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -323,7 +323,7 @@ Haszno Score: **67**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **71**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **71**
 
-## Adecco Talent Attraction (504)
+## Adecco Talent Attraction (503)
 
 Haszno Score: **71**/100
 
@@ -521,7 +521,6 @@ Haszno Score: **71**/100
 - [Impiegato di magazzino (M/F)](https://haszno.com/hu/allasok/kulso/616116) – provincia di Brescia · **74**
 - [Meccanico/a Mezzi Pesanti](https://haszno.com/hu/allasok/kulso/616108) – provincia di Pordenone · **72**
 - [Operatore addetto pala meccanica](https://haszno.com/hu/allasok/kulso/616008) – provincia di Teramo · **74**
-- [OPERAI CON SELEZIONE LIVELLO F1](https://haszno.com/hu/allasok/kulso/614287) – provincia di Venezia · **52**
 - [Disegnatore Progettista Meccanico](https://haszno.com/hu/allasok/kulso/614286) – provincia di Biella · **74**
 - [Addetto/a caffetteria e banco](https://haszno.com/hu/allasok/kulso/614285) – provincia di Udine · **72**
 - [Addetta Vendite - L68](https://haszno.com/hu/allasok/kulso/614284) – provincia di Udine · **72**
@@ -3021,16 +3020,15 @@ Haszno Score: **69**/100
 
 - [Operatore/operatrice frese](https://haszno.com/hu/allasok/kulso/613784) – provincia di Cuneo · **69**
 
-## Gi Group SpA Filiale di Ancona (6)
+## Gi Group SpA Filiale di Ancona (5)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [OTTICO/A CON ABILITAZIONE\_SIENA](https://haszno.com/hu/allasok/kulso/805685) – provincia di Siena · **66**
 - [Referente Reparto Pescheria\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805672) – provincia di Ancona · **76**
 - [Referente Reparto Ortofrutta\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805671) – provincia di Ancona · **76**
 - [Referente Reparto Macelleria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805670) – provincia di Ancona · **76**
 - [Referente Reparto Gastronomia/Salumeria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805669) – provincia di Ancona · **76**
-- [ADDETTO\\A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/614006) – provincia di Ancona · **56**
 
 ## Gi Group SpA Filiale di Atessa (1)
 
@@ -5248,13 +5246,12 @@ Haszno Score: **71**/100
 - [Manutentore Elettrico - Tempo indeterminato](https://haszno.com/hu/allasok/kulso/612480) – provincia di Brescia · **70**
 - [Operaio Addetto Movimentazione Materiali](https://haszno.com/hu/allasok/kulso/611181) – provincia di Brescia · **70**
 
-## Manpower MANTOVA (HUB) (3)
+## Manpower MANTOVA (HUB) (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
 - [AUTISTA patente C e CQC](https://haszno.com/hu/allasok/kulso/638774) – provincia di Mantova · **72**
 - [Addetto/a al confezionamento alimentare part-time](https://haszno.com/hu/allasok/kulso/638772) – provincia di Mantova · **72**
-- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **50**
 
 ## Manpower MERATE Prinetti (4)
 
@@ -5549,12 +5546,6 @@ Haszno Score: **68**/100
 
 - [addetta/o pulizie part time](https://haszno.com/hu/allasok/kulso/617382) – provincia di Piacenza · **70**
 - [addetto/a imballo](https://haszno.com/hu/allasok/kulso/555272) – provincia di Piacenza · **65**
-
-## Manpower PINEROLO Engeneering (1)
-
-Haszno Score: **47**/100
-
-- [ADDETTI/E MONTAGGIO](https://haszno.com/hu/allasok/kulso/612560) – provincia di Torino · **47**
 
 ## Manpower PISTOIA GALVANI (1)
 
@@ -6864,3 +6855,13 @@ Haszno Score: **63**/100
 - [OPERATORE AEROPORTUALE](https://haszno.com/hu/allasok/kulso/548462) – Quinto di Treviso (TV) · **61**
 - [EDUCATORE \| EDUCATRICE PER LA PRIMA INFANZIA](https://haszno.com/hu/allasok/kulso/548460) – Udine (UD) · **61**
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548283) – Venezia (VE) · **63**
+
+## Orienta Filiale di Milano Giotto (5)
+
+Haszno Score: **63**/100
+
+- [TIROCINANTE AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/618197) – Pontecagnano Faiano (SA) · **64**
+- [IMPIEGATO/A CONTABILE](https://haszno.com/hu/allasok/kulso/618117) – Pontecagnano Faiano (SA) · **64**
+- [MAGAZZINIERE CON MULETTO - MILANO](https://haszno.com/hu/allasok/kulso/613854) – Milano (MI) · **60**
+- [STAGE HR AREA FORMAZIONE–POLITICHE ATTIVE](https://haszno.com/hu/allasok/kulso/613541) – Milano (MI) · **64**
+- [CAPOTURNO / RESPONSABILE DI LINEA](https://haszno.com/hu/allasok/kulso/557773) – San Marcellino (CE) · **63**

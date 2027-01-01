@@ -1,17 +1,16 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-360 open jobs · 227 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+359 open jobs · 226 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
-- [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -251,12 +250,12 @@ Haszno Score: **73**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Debrecen · **84**
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Debrecen · **88**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Debrecen · **88**
-- [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **78**
+- [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **74**
 
 ## Darwin Recruitment (1)
 
@@ -859,9 +858,9 @@ Haszno Score: **84**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **75**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **71**
 
 ## Metrans Szeged Kft. (1)
 
@@ -1025,10 +1024,10 @@ Haszno Score: **75**/100
 
 ## Pannon Work Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **78**
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **78**
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **76**
 
 ## Pannon Work Zrt. (1)
 
@@ -1168,12 +1167,6 @@ Haszno Score: **85**/100
 Haszno Score: **83**/100
 
 - [Csatornatisztító gépkezelő - sofőr](https://haszno.com/hu/allasok/kulso/608808) – Szlovák Köztársaság, Magyarország · **83**
-
-## Sika (1)
-
-Haszno Score: **70**/100
-
-- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Biatorbágy · **70**
 
 ## Smoking Acc International Kft. (1)
 
@@ -1347,7 +1340,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Hungary · **77** · 🆕
+- [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Hungary · **77**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (3)
 

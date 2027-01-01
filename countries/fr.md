@@ -1,10 +1,10 @@
 # France – Franciaország
 
-755 open jobs · 80 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+755 open jobs · 80 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – Advanced Instruments, LLC – France · **81** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
@@ -13,7 +13,6 @@
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – Hello Sunshine Travels – France · **73** · 🆕
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
 - [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -278,9 +277,9 @@ Haszno Score: **65**/100
 
 ## Groupe SII (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Forward Deployed AI Engineer (FDE)](https://haszno.com/hu/allasok/kulso/752425) – Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · **69**
+- [Forward Deployed AI Engineer (FDE)](https://haszno.com/hu/allasok/kulso/752425) – Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · **64**
 
 ## Harmattan AI (1)
 
@@ -660,7 +659,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **92**
+- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **89**
 - [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **83**
 - [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **83**
 - [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **83**
@@ -1153,7 +1152,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81** · 🆕
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81**
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **79**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **71**

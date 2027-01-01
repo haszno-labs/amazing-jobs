@@ -212,9 +212,9 @@ Haszno Score: **76**/100
 
 ## Tines (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **76**
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **74**
 
 ## Trolley (1)
 

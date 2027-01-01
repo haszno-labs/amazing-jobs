@@ -270,9 +270,9 @@ Haszno Score: **78**/100
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **78**
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **76**
 
 ## Pannonjob Kft. (10)
 

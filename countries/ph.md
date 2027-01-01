@@ -40,9 +40,9 @@ Haszno Score: **80**/100
 
 ## American Avenue (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **70**
+- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **68**
 
 ## Argos Multilingual (1)
 
@@ -411,9 +411,9 @@ Haszno Score: **70**/100
 
 ## One Click LCA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **72**
+- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **70**
 
 ## Outsource Access (1)
 

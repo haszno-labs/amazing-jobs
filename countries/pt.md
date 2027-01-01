@@ -101,9 +101,9 @@ Haszno Score: **74**/100
 
 ## Decskill (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **66**
+- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **61**
 
 ## Deloitte (1)
 

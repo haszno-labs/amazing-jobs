@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+377 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1539,11 +1539,10 @@ Haszno Score: **84**/100
 
 - [Systems Engineer](https://haszno.com/hu/allasok/kulso/44048) – Budapest, Hungary · **84**
 
-## Zocks (2)
+## Zocks (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **64**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **71**
 
 ## Zollner Kft. (1)

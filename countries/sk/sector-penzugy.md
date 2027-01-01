@@ -362,9 +362,9 @@ Haszno Score: **81**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81**
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **83**
 
 ## Kanadevia Inova (2)
 

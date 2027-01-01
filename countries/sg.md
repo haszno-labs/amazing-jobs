@@ -269,9 +269,9 @@ Haszno Score: **68**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **69**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **67**
 
 ## Reddit (1)
 

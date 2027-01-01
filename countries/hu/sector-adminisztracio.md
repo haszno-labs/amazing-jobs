@@ -1,14 +1,13 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-312 open jobs · 231 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+312 open jobs · 231 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **80** · 🆕
-- [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -346,9 +345,9 @@ Haszno Score: **75**/100
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **73**
+- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **69**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (1)
 
@@ -388,9 +387,9 @@ Haszno Score: **73**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Albertirsa · **73**
+- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Albertirsa · **69**
 
 ## Eco Tech Vision Kft. (1)
 
@@ -657,9 +656,9 @@ Haszno Score: **78**/100
 
 ## K H Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **73**
+- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **71**
 
 ## Kaposvári Tankerületi Központ (1)
 
@@ -1318,9 +1317,9 @@ Haszno Score: **80**/100
 
 ## Tranzit Ker Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **73**
+- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **69**
 
 ## Trenkwalder (1)
 
@@ -1333,7 +1332,7 @@ Haszno Score: **70**/100
 Haszno Score: **83**/100
 
 - [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813726) – Budapest · **85**
-- [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Budapest · **85** · 🆕
+- [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Budapest · **85**
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **78**
 
 ## Tv Zrt. (1)

@@ -111,9 +111,9 @@ Haszno Score: **78**/100
 
 ## Deloitte (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **61**
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **56**
 
 ## Ferrero International S.A. (36)
 

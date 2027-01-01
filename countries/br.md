@@ -566,9 +566,9 @@ Haszno Score: **70**/100
 
 ## Grupo Tellescom (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Brazil · **65**
+- [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Brazil · **63**
 
 ## GSK (1)
 

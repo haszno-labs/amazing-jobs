@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-16 open jobs · 15 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+16 open jobs · 15 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,9 +89,9 @@ Haszno Score: **78**/100
 
 ## Samsonite Hungaria Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **70**
+- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **66**
 
 ## Tolna Megyei Kormányhivatal (1)
 

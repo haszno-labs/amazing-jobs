@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,724 open jobs · 1,005 companies · Haszno Score 61/100 · 🆕 15 new in 24 h
+1,725 open jobs · 1,006 companies · Haszno Score 61/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6080,6 +6080,12 @@ Haszno Score: **59**/100
 Haszno Score: **56**/100
 
 - [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/555540) – Futog · **56**
+
+## TOMRA (1)
+
+Haszno Score: **73**/100
+
+- [Workflow &amp; AI Automation Specialist](https://haszno.com/hu/allasok/kulso/830985) – Belgrade, Serbia · remote · **73**
 
 ## Top Gips (1)
 

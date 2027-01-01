@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 399 new in 24 h
+10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 383 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1435,11 +1435,11 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Manager, Talent Partnerships](https://haszno.com/hu/allasok/kulso/819676) – United States · remote · **78** · 🆕
-- [Principal Product Manager, AI &amp; Brand Experience](https://haszno.com/hu/allasok/kulso/819675) – United States · remote · **78** · 🆕
-- [Senior Director, Media Measurement &amp; Effectiveness](https://haszno.com/hu/allasok/kulso/819674) – United States · remote · **78** · 🆕
-- [Team Lead, Market Activation (BDR)](https://haszno.com/hu/allasok/kulso/819672) – United States · remote · **78** · 🆕
-- [VP of Creator Partnerships &amp; Strategic Growth](https://haszno.com/hu/allasok/kulso/819670) – United States · remote · **78** · 🆕
+- [Manager, Talent Partnerships](https://haszno.com/hu/allasok/kulso/819676) – United States · remote · **78**
+- [Principal Product Manager, AI &amp; Brand Experience](https://haszno.com/hu/allasok/kulso/819675) – United States · remote · **78**
+- [Senior Director, Media Measurement &amp; Effectiveness](https://haszno.com/hu/allasok/kulso/819674) – United States · remote · **78**
+- [Team Lead, Market Activation (BDR)](https://haszno.com/hu/allasok/kulso/819672) – United States · remote · **78**
+- [VP of Creator Partnerships &amp; Strategic Growth](https://haszno.com/hu/allasok/kulso/819670) – United States · remote · **78**
 
 ## Lathe Dean Arnston (1)
 
@@ -3447,7 +3447,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Certified Recovery Coach\: App Moderator](https://haszno.com/hu/allasok/kulso/819681) – United States · remote · **78** · 🆕
+- [Certified Recovery Coach\: App Moderator](https://haszno.com/hu/allasok/kulso/819681) – United States · remote · **78**
 - [Certified Peer - Delaware](https://haszno.com/hu/allasok/kulso/766364) – United States · remote · **80**
 
 ## Marion Ymker dba Ymker Greenhouse (1)
@@ -4798,7 +4798,7 @@ Haszno Score: **77**/100
 - [Recruiter](https://haszno.com/hu/allasok/kulso/513220) – United States · **73**
 - [Nurse Practitioner/Physician Assistant](https://haszno.com/hu/allasok/kulso/513219) – United States · **78**
 - [Cleared Recruiter](https://haszno.com/hu/allasok/kulso/513218) – United States · **73**
-- [Family Medicine Physician](https://haszno.com/hu/allasok/kulso/509206) – United States · **74**
+- [Family Medicine Physician](https://haszno.com/hu/allasok/kulso/509206) – United States · **71**
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/485499) – United States · **75**
 - [Internal Medicine Physician](https://haszno.com/hu/allasok/kulso/456229) – United States · **70**
 - [CDI Specialist](https://haszno.com/hu/allasok/kulso/452138) – United States · **75**
@@ -6408,10 +6408,10 @@ Haszno Score: **69**/100
 
 ## NCR Atleos (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Professional Services Technical Installer](https://haszno.com/hu/allasok/kulso/793606) – United States · **73**
-- [PS Technical Consultant III](https://haszno.com/hu/allasok/kulso/680081) – United States · **68**
+- [PS Technical Consultant III](https://haszno.com/hu/allasok/kulso/680081) – United States · **66**
 
 ## NCR Country Club (1)
 
@@ -7864,7 +7864,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Senior Financial Analyst, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/819682) – United States · remote · **76** · 🆕
+- [Senior Financial Analyst, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/819682) – United States · remote · **76**
 - [Senior Cost &amp; Inventory Accountant](https://haszno.com/hu/allasok/kulso/647425) – United States · remote · **71**
 
 ## OLLY PBC (1)
@@ -8650,7 +8650,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **67**/100
 
-- [Remote travel/vacation planner](https://haszno.com/hu/allasok/kulso/680098) – United States · **68**
+- [Remote travel/vacation planner](https://haszno.com/hu/allasok/kulso/680098) – United States · **66**
 - [Remote travel advisor](https://haszno.com/hu/allasok/kulso/679991) – United States · **68**
 - [Remote travel agent/vacation planner](https://haszno.com/hu/allasok/kulso/675587) – United States · **66**
 
@@ -8834,9 +8834,9 @@ Haszno Score: **60**/100
 
 ## Paramount Field Services, LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Title Landman - Oil &amp; Gas \| Remote](https://haszno.com/hu/allasok/kulso/680083) – United States · **73**
+- [Title Landman - Oil &amp; Gas \| Remote](https://haszno.com/hu/allasok/kulso/680083) – United States · **71**
 
 ## ParetoHealth (6)
 
@@ -9898,7 +9898,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Support Specialist](https://haszno.com/hu/allasok/kulso/819679) – United States · remote · **76** · 🆕
+- [Support Specialist](https://haszno.com/hu/allasok/kulso/819679) – United States · remote · **76**
 - [GTM Recruiter](https://haszno.com/hu/allasok/kulso/746669) – United States · remote · **74**
 - [Technical Recruiter - Specialized Eng](https://haszno.com/hu/allasok/kulso/746664) – United States · remote · **78**
 
@@ -11262,10 +11262,10 @@ Haszno Score: **70**/100
 
 ## Quilr Inc. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Director of Technology Alliances (OEM and Embedded Integrations)](https://haszno.com/hu/allasok/kulso/762999) – United States · **81**
-- [Malware &amp; Reverse Engineering Researcher](https://haszno.com/hu/allasok/kulso/680080) – United States · **76**
+- [Malware &amp; Reverse Engineering Researcher](https://haszno.com/hu/allasok/kulso/680080) – United States · **74**
 - [AI Threat Intelligence Researcher](https://haszno.com/hu/allasok/kulso/675696) – United States · **74**
 
 ## Quin Blair Enterprises, Inc. (2)
@@ -11452,7 +11452,7 @@ Haszno Score: **70**/100
 - [VP, Clinical Operations Transformation](https://haszno.com/hu/allasok/kulso/747597) – United States · **70**
 - [Remote General Radiologist- Diagnostic Radiology Services](https://haszno.com/hu/allasok/kulso/684406) – United States · **70**
 - [Remote Body Radiologist - Radiology Partners Valley](https://haszno.com/hu/allasok/kulso/684403) – United States · **70**
-- [Remote Daytime General Radiologist with Body a Plus- Mori, Bean &amp; Brooks](https://haszno.com/hu/allasok/kulso/680116) – United States · **70**
+- [Remote Daytime General Radiologist with Body a Plus- Mori, Bean &amp; Brooks](https://haszno.com/hu/allasok/kulso/680116) – United States · **68**
 - [Remote General Early Morning/Swing Radiologist - Southern Alliance Radiology](https://haszno.com/hu/allasok/kulso/680072) – United States · **70**
 
 ## RAE Security (1)

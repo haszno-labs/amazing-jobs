@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-298 open jobs · 202 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+298 open jobs · 203 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -443,9 +443,9 @@ Haszno Score: **76**/100
 
 ## Grundfos Holding A (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Épületkarbantartási (Facility) Csoportvezető](https://haszno.com/hu/allasok/kulso/248549) – S · **65**
+- [Épületkarbantartási (Facility) Csoportvezető](https://haszno.com/hu/allasok/kulso/248549) – S · **61**
 
 ## GSK (1)
 
@@ -612,12 +612,11 @@ Haszno Score: **73**/100
 
 - [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **73**
 
-## Kronospan (2)
+## Kronospan (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Karbantartó lakatos / Fitter](https://haszno.com/hu/allasok/kulso/710592) – Mohács · **75**
-- [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **68**
 
 ## Kuka Hungaria Kft. (4)
 
@@ -1009,6 +1008,12 @@ Haszno Score: **88**/100
 Haszno Score: **72**/100
 
 - [Principal Hardware Architect](https://haszno.com/hu/allasok/kulso/773093) – Budapest · **72**
+
+## Rosenberger Magyarország Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/831004) – SZ · **85**
 
 ## Rossmann Magyarország Kft. (1)
 

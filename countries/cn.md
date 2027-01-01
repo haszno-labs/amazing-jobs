@@ -337,9 +337,9 @@ Haszno Score: **67**/100
 
 ## TransPerfect (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **75**
+- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **73**
 
 ## Valeo (1)
 

@@ -956,9 +956,9 @@ Haszno Score: **67**/100
 
 ## Renata Votroubková, PUP s.r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Uklízeč / uklízečka](https://haszno.com/hu/allasok/kulso/561221) – Rychnov nad Kněžnou · **62**
+- [Uklízeč / uklízečka](https://haszno.com/hu/allasok/kulso/561221) – Rychnov nad Kněžnou · **57**
 
 ## RENOME SPC s.r.o. (1)
 
@@ -2645,16 +2645,16 @@ Haszno Score: **66**/100
 
 ## SINOMA CBMI Czech Engineering s.r.o. (8)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Kvalifikovaný pracovník ve stavebnictví (m/ž)](https://haszno.com/hu/allasok/kulso/615288) – Brno-venkov · **75**
 - [Kvalifikovaný pracovník ve stavebnictví (m/ž)](https://haszno.com/hu/allasok/kulso/615285) – Brno-venkov · **69**
 - [Montér ve stavebnictví (m/ž)](https://haszno.com/hu/allasok/kulso/615198) – Brno-venkov · **69**
 - [Kvalifikovaný pracovník ve stavebnictví (m/ž)](https://haszno.com/hu/allasok/kulso/615197) – Brno-venkov · **69**
 - [Kvalifikovaný pracovník ve stavebnictví (m/ž)](https://haszno.com/hu/allasok/kulso/615196) – Brno-venkov · **69**
-- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561512) – Brno-venkov · **64**
-- [Pracovník v oboru elektroniky (m/ž)](https://haszno.com/hu/allasok/kulso/561511) – Brno-venkov · **64**
-- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561510) – Brno-venkov · **70**
+- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561512) – Brno-venkov · **59**
+- [Pracovník v oboru elektroniky (m/ž)](https://haszno.com/hu/allasok/kulso/561511) – Brno-venkov · **59**
+- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561510) – Brno-venkov · **65**
 
 ## SINOP SMP s.r.o. (8)
 
@@ -3477,11 +3477,11 @@ Haszno Score: **62**/100
 
 ## spravneGroup s.r.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561090) – Moutnice · **62**
-- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561089) – Moutnice · **62**
-- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561088) – Moutnice · **62**
+- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561090) – Moutnice · **57**
+- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561089) – Moutnice · **57**
+- [Pomocní pracovníci ve smíšeném hospodářství (m/ž)](https://haszno.com/hu/allasok/kulso/561088) – Moutnice · **57**
 
 ## Spring Praha , spol. s r.o. (3)
 
@@ -4263,9 +4263,9 @@ Haszno Score: **57**/100
 
 ## Střední škola obchodu, řemesel, služeb a Základní škola, Ústí nad Labem, příspěvková organizace (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Učitel/ka anglického jazyka](https://haszno.com/hu/allasok/kulso/560506) – Ústí nad Labem · **54**
+- [Učitel/ka anglického jazyka](https://haszno.com/hu/allasok/kulso/560506) – Ústí nad Labem · **49**
 
 ## Střední škola polytechnická Brno, Jílová, příspěvková organizace (5)
 
@@ -4558,9 +4558,9 @@ Haszno Score: **59**/100
 
 ## SV Holding CZ s.r.o. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Obsluha strojů na úpravu vláken (m/ž)](https://haszno.com/hu/allasok/kulso/560367) – Modřice · **65**
+- [Obsluha strojů na úpravu vláken (m/ž)](https://haszno.com/hu/allasok/kulso/560367) – Modřice · **60**
 - [Brusiči nástrojů a kovů](https://haszno.com/hu/allasok/kulso/558870) – Brno · **67**
 - [Obsluha strojů na úpravu vláken (m/ž)](https://haszno.com/hu/allasok/kulso/558763) – Tišnov · **65**
 
@@ -4815,12 +4815,12 @@ Haszno Score: **70**/100
 
 ## TalentFlow s.r.o. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
 - [Koordinátor agenturních zaměstnanců](https://haszno.com/hu/allasok/kulso/710061) – Czechia · **62**
 - [Koordinátoři agenturních zaměstnanců](https://haszno.com/hu/allasok/kulso/564475) – Czechia · **58**
-- [Montážní dělníci ostatních výrobků](https://haszno.com/hu/allasok/kulso/559204) – Čerčany · **62**
-- [Ostatní odborní pracovníci úřadů práce a pracovních agentur](https://haszno.com/hu/allasok/kulso/559191) – Czechia · **57**
+- [Montážní dělníci ostatních výrobků](https://haszno.com/hu/allasok/kulso/559204) – Čerčany · **57**
+- [Ostatní odborní pracovníci úřadů práce a pracovních agentur](https://haszno.com/hu/allasok/kulso/559191) – Czechia · **52**
 
 ## TAMDA BRNO s.r.o. (1)
 
@@ -4974,7 +4974,7 @@ Haszno Score: **59**/100
 - [EKONOMICKÁ FAKULTA - VEDOUCÍ KATEDRY MARKETINGU A OBCHODU](https://haszno.com/hu/allasok/kulso/561587) – Liberec · **51**
 - [PROJEKTOVÝ/Á MANAŽER/KA PRO ODDĚLENÍ ROZVOJE A PROJEKTŮ FAKULTY STROJNÍ TUL](https://haszno.com/hu/allasok/kulso/559173) – Liberec · **61**
 - [KOORDINÁTOR/KA MEZINÁRODNÍCH MOBILIT](https://haszno.com/hu/allasok/kulso/559170) – Liberec · **61**
-- [KOORDINÁTOR/KA PROPAGAČNÍCH AKTIVIT ALIANCE RUN-EU](https://haszno.com/hu/allasok/kulso/559160) – Liberec · **56**
+- [KOORDINÁTOR/KA PROPAGAČNÍCH AKTIVIT ALIANCE RUN-EU](https://haszno.com/hu/allasok/kulso/559160) – Liberec · **51**
 - [FAKULTA UMĚNÍ A ARCHITEKTURY - AKADEMICKÝ/Á PRACOVNÍK/ICE - VEDENÍ ARCHITEKTONICKÉHO ATELIÉRU PRO KATEDRU ARCHITEKTURY](https://haszno.com/hu/allasok/kulso/559148) – Liberec · **61**
 - [ODBORNÝ/Á REFERENT/KA DOBROVOLNICKÉHO CENTRA TUL](https://haszno.com/hu/allasok/kulso/558550) – Liberec · **57**
 - [FAKULTA PŘÍRODOVĚDNĚ-HUMANITNÍ A PEDAGOGICKÁ - ODBORNÝ/Á ASISTENT/KA PRO KATEDRU CHEMIE, ODDĚLENÍ BIOINŽENÝRSTVÍ](https://haszno.com/hu/allasok/kulso/558544) – Liberec · **61**
@@ -6456,7 +6456,7 @@ Haszno Score: **69**/100
 - [Koordinátor/ka projektu Outplacement II](https://haszno.com/hu/allasok/kulso/559368) – Pardubice · **71**
 - [Sociální pracovník v Oddělení KoP Vysoké Mýto Odboru KoP Ústí nad Orlicí Krajské pobočky Úřadu práce České republiky v Pardubicích](https://haszno.com/hu/allasok/kulso/559282) – Vysoké Mýto · **71**
 - [Právník](https://haszno.com/hu/allasok/kulso/558999) – Chrudim · **73**
-- [ODBORNÝ/Á PRACOVNÍK/CE APZ (ID 10003460)](https://haszno.com/hu/allasok/kulso/558949) – Liberec · **54**
+- [ODBORNÝ/Á PRACOVNÍK/CE APZ (ID 10003460)](https://haszno.com/hu/allasok/kulso/558949) – Liberec · **49**
 - [Specialista pro práci s osobami s migrační zkušeností, projektu „EURES+ 3Z Up!“ (ID 10000842)](https://haszno.com/hu/allasok/kulso/558715) – Ústí nad Labem · **71**
 - [Specialista pro CS](https://haszno.com/hu/allasok/kulso/558559) – Olomouc · **71**
 - [Sociální pracovník (M/Ž)](https://haszno.com/hu/allasok/kulso/558448) – Tábor · **73**
@@ -8028,10 +8028,10 @@ Haszno Score: **58**/100
 
 ## World work agency s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Montážní dělníci mechanických zařízení (m+ž)](https://haszno.com/hu/allasok/kulso/783199) – Hlavenec · **75**
-- [Montážní dělníci mechanických zařízení (m+ž)](https://haszno.com/hu/allasok/kulso/559440) – Hlavenec · **65**
+- [Montážní dělníci mechanických zařízení (m+ž)](https://haszno.com/hu/allasok/kulso/559440) – Hlavenec · **60**
 
 ## Wotan Forest, a.s. (15)
 
@@ -8648,10 +8648,10 @@ Haszno Score: **56**/100
 
 ## Základní škola Chýnov, okres Tábor (2)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
 - [Asistenti pedagogů](https://haszno.com/hu/allasok/kulso/653529) – Chýnov · **62**
-- [Uklízeči a pomocníci v administrativních objektech](https://haszno.com/hu/allasok/kulso/559168) – Chýnov · **54**
+- [Uklízeči a pomocníci v administrativních objektech](https://haszno.com/hu/allasok/kulso/559168) – Chýnov · **49**
 
 ## Základní škola Dobříš, Lidická 384 (1)
 
@@ -8769,9 +8769,9 @@ Haszno Score: **59**/100
 
 ## Základní škola Máj II, M.Chlajna 23, České Budějovice (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [ASISTENT PEDAGOGA (m/ž)](https://haszno.com/hu/allasok/kulso/558877) – České Budějovice · **54**
+- [ASISTENT PEDAGOGA (m/ž)](https://haszno.com/hu/allasok/kulso/558877) – České Budějovice · **49**
 
 ## Základní škola Moravská Třebová, Palackého 1351, okres Svitavy (1)
 
@@ -8837,9 +8837,9 @@ Haszno Score: **56**/100
 
 ## Základní škola Sedmikráska, o.p.s. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Asistent/ka pedagoga](https://haszno.com/hu/allasok/kulso/558635) – Rožnov pod Radhoštěm · **54**
+- [Asistent/ka pedagoga](https://haszno.com/hu/allasok/kulso/558635) – Rožnov pod Radhoštěm · **49**
 
 ## Základní škola sgt. J.C.Kluttze a Mateřská škola Kovářská, okres Chomutov (1)
 

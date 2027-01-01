@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,644 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/828097) – Dataiku – London, England, UK · **76** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/827327) – Driftrock – United Kingdom · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Account Executive - UK&amp;I (Majors)](https://haszno.com/hu/allasok/kulso/817751) – Cyera – United Kingdom · **77** · 🆕
 - [Korean Interpreter Remote Opportunity](https://haszno.com/hu/allasok/kulso/817749) – ContactLink Solutions – United Kingdom · **75** · 🆕
 - [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812695) – Kaluza – Bristol, England, UK · **76** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -1931,9 +1931,9 @@ Haszno Score: **71**/100
 - [Social Media and Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/565212) – Pewsey · **71**
 - [Resource Planning Lead](https://haszno.com/hu/allasok/kulso/564480) – Bath · **71**
 
-## CO-OP (21)
+## CO-OP (20)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611921) – Windsor · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611920) – Southampton · **78**
@@ -1943,7 +1943,6 @@ Haszno Score: **78**/100
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611916) – Caversham · **78**
 - [Mobile Funeral Arranger](https://haszno.com/hu/allasok/kulso/611915) – Southampton · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611914) – Great Tey · **80**
-- [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611913) – Hull · **68**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611912) – Bideford · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611911) – Leamington Spa · **78**
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611910) – Weymouth · **78**
@@ -2392,12 +2391,11 @@ Haszno Score: **77**/100
 
 - [Native British English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802691) – United Kingdom · **77**
 
-## Dee Set (6)
+## Dee Set (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Retail Merchandiser PT Netherfield, Nottingham](https://haszno.com/hu/allasok/kulso/621660) – Nottingham · **78**
-- [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **66**
 - [Retail Merchandiser PT Birkenhead](https://haszno.com/hu/allasok/kulso/613807) – Birkenhead · **76**
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **73**
 - [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **74**
@@ -3202,12 +3200,6 @@ Haszno Score: **84**/100
 
 - [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/604040) – Remote, United Kingdom, EMEA · **84**
 
-## Flat Fee Recruiter (1)
-
-Haszno Score: **61**/100
-
-- [Test Job Biscuit Sales Manager](https://haszno.com/hu/allasok/kulso/612584) – Leeds · **61**
-
 ## Flex (1)
 
 Haszno Score: **73**/100
@@ -3741,9 +3733,9 @@ Haszno Score: **64**/100
 
 ## HarrisonParrott Ltd (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Qualified Accountant - Part time, Temporary](https://haszno.com/hu/allasok/kulso/785866) – London · **79**
+- [Qualified Accountant - Part time, Temporary](https://haszno.com/hu/allasok/kulso/785866) – London · **76**
 
 ## Harvey Beric Associates (2)
 

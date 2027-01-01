@@ -1,14 +1,14 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,087 open jobs · 551 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,088 open jobs · 552 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/820510) – Slovenské elektrárne, a.s. – Bratislava · **84** · 🆕
-- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -1964,6 +1964,12 @@ Haszno Score: **76**/100
 
 - [Tím líder výroby](https://haszno.com/hu/allasok/kulso/553905) – Košický kraj · **76**
 
+## Macmillan Education (1)
+
+Haszno Score: **73**/100
+
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
+
 ## MAFRESTAV, s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -3106,7 +3112,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **72**/100
 
-- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – Bratislava · **78** · 🆕
+- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – Bratislava · **78**
 - [Špecialista/Špecialistka na pracovné a životné prostredie](https://haszno.com/hu/allasok/kulso/784982) – Bratislava · **74**
 - [Špecialista/Špecialistka procesnej bezpečnosti](https://haszno.com/hu/allasok/kulso/784975) – Bratislava · **74**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **72**

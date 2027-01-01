@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,749 open jobs · 2,363 companies · Haszno Score 76/100 · 🆕 234 new in 24 h
+9,748 open jobs · 2,362 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1408,7 +1408,7 @@ Haszno Score: **77**/100
 
 ## JobBusters Aktiebolag (7)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/792664) – Finspång · **78**
 - [Exportspeditör](https://haszno.com/hu/allasok/kulso/608332) – Finspång · **74**
@@ -1416,7 +1416,7 @@ Haszno Score: **72**/100
 - [UX Designer](https://haszno.com/hu/allasok/kulso/586553) – Stockholm · **74**
 - [Senior kommunikatör](https://haszno.com/hu/allasok/kulso/542974) – Sundsvall · **66**
 - [Redovisningsekonom](https://haszno.com/hu/allasok/kulso/542554) – Stockholm · **66**
-- [Production Manager – Creative Optimization](https://haszno.com/hu/allasok/kulso/542051) – Stockholm · **71**
+- [Production Manager – Creative Optimization](https://haszno.com/hu/allasok/kulso/542051) – Stockholm · **68**
 
 ## Jobcenter in Sweden AB (6)
 
@@ -2658,7 +2658,7 @@ Haszno Score: **74**/100
 
 ## Kura Omsorg i Sverige AB (13)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Timvikarie sökes till kvinna i 40-årsåldern i Linköping](https://haszno.com/hu/allasok/kulso/774298) – Linköping · **84**
 - [Personlig assistent för dygnstjänst 75 % hos en tjej i Örnsköldsvik!](https://haszno.com/hu/allasok/kulso/632748) – Örnsköldsvik · **77**
@@ -2670,9 +2670,9 @@ Haszno Score: **78**/100
 - [Engagerade personlig assistenter till kille i Gävle!](https://haszno.com/hu/allasok/kulso/542547) – Gävle · **74**
 - [Syskonpar söker timvikarie i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/542525) – Örnsköldsvik · **74**
 - [Personlig assistent för timvikariat sökes till man i Trollhättan!](https://haszno.com/hu/allasok/kulso/542502) – Vänersborg · **74**
-- [Personliga assistenter sökes hos man i Linköping!](https://haszno.com/hu/allasok/kulso/542081) – Linköping · **77**
-- [Pojke i Skinnskatteberg söker timvikarier](https://haszno.com/hu/allasok/kulso/541991) – Skinnskatteberg · **77**
-- [Personlig assistent sökes till man utanför Karlshamn](https://haszno.com/hu/allasok/kulso/541946) – Karlshamn · **77**
+- [Personliga assistenter sökes hos man i Linköping!](https://haszno.com/hu/allasok/kulso/542081) – Linköping · **74**
+- [Pojke i Skinnskatteberg söker timvikarier](https://haszno.com/hu/allasok/kulso/541991) – Skinnskatteberg · **74**
+- [Personlig assistent sökes till man utanför Karlshamn](https://haszno.com/hu/allasok/kulso/541946) – Karlshamn · **74**
 
 ## Kurera Assistans AB (4)
 
@@ -2913,10 +2913,10 @@ Haszno Score: **75**/100
 
 ## Läkemedelsverket (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Utredare beredskap inom medicinteknik](https://haszno.com/hu/allasok/kulso/632771) – Uppsala · **67**
-- [Tillsynsutredare, tidsbegränsad](https://haszno.com/hu/allasok/kulso/541952) – Uppsala · **67**
+- [Tillsynsutredare, tidsbegränsad](https://haszno.com/hu/allasok/kulso/541952) – Uppsala · **64**
 
 ## Lalo La Gondola AB (1)
 
@@ -3876,7 +3876,7 @@ Haszno Score: **71**/100
 - [Lärare i svenska till Universitetsholmens gymnasium](https://haszno.com/hu/allasok/kulso/610542) – Malmö · **69**
 - [Speciallärare åk. 7-9 Ämne till Videdalsskolans anpassade grundskola](https://haszno.com/hu/allasok/kulso/610448) – Malmö · **69**
 - [Sommarjobb i barnenheten på funktionsstödsförvaltningen](https://haszno.com/hu/allasok/kulso/542625) – Malmö · **71**
-- [Timanställda till Kirsebergsgården, Bostadsbyn och Disponentvillan](https://haszno.com/hu/allasok/kulso/541768) – Malmö · **74**
+- [Timanställda till Kirsebergsgården, Bostadsbyn och Disponentvillan](https://haszno.com/hu/allasok/kulso/541768) – Malmö · **71**
 
 ## Malmö Universitet (2)
 
@@ -4050,7 +4050,7 @@ Haszno Score: **74**/100
 - [MAX Birsta Sundsvall 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/754037) – Sundsvall · **76**
 - [Få en bra start på karriären hos MAX](https://haszno.com/hu/allasok/kulso/745717) – Mjölby · **76**
 - [MAX \*RESTAURANGNAMN\* söker nya arbetskollegor](https://haszno.com/hu/allasok/kulso/700734) – Trollhättan · **71**
-- [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **76**
+- [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **74**
 - [Max Kungsbcaka 2 - Onsalamotet söker duktiga medarbatare](https://haszno.com/hu/allasok/kulso/645399) – Kungsbacka · **69**
 - [MAX söker Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/634484) – Stockholm · **69**
 - [MAX Skellefteå 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/623112) – Skellefteå · **69**
@@ -4307,7 +4307,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Personlig assistent Stockholm](https://haszno.com/hu/allasok/kulso/812163) – Stockholm · **78** · 🆕
+- [Personlig assistent Stockholm](https://haszno.com/hu/allasok/kulso/812163) – Stockholm · **78**
 - [Personlig assistent Nattjänst](https://haszno.com/hu/allasok/kulso/745728) – Stockholm · **78**
 
 ## Minbil i Stockholm AB (4)

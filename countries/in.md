@@ -1,11 +1,12 @@
 # India
 
-340 open jobs · 231 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+341 open jobs · 232 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – BrowserStack – India · **75** · 🆕
 - [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – A10 Networks – India · **73** · 🆕
 - [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – A10 Networks – India · **73** · 🆕
@@ -116,9 +117,9 @@ Haszno Score: **73**/100
 
 ## ASHWARYA INFOTECH (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **59**
+- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **54**
 
 ## Assurant (3)
 
@@ -353,6 +354,12 @@ Haszno Score: **68**/100
 
 - [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **68**
 - [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **68**
+
+## Cummins India (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Pune Division, Maharashtra, India · **73** · 🆕
 
 ## Customertimes (1)
 
@@ -659,9 +666,9 @@ Haszno Score: **69**/100
 
 ## HRS Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **64**
+- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **59**
 
 ## Info Origin Inc. (1)
 

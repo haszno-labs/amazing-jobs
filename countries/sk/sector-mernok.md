@@ -445,10 +445,10 @@ Haszno Score: **72**/100
 
 ## Danfoss (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **77**
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **73**
 
 ## Danfoss Power Solutions a.s. (4)
 
@@ -2416,9 +2416,9 @@ Haszno Score: **75**/100
 
 ## Vertiv (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **77**
+- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **75**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **77**
 
 ## Vertiv Slovakia, a. s. (8)

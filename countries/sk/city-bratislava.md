@@ -1,18 +1,24 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,548 open jobs · 989 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+2,556 open jobs · 993 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Johnson Controls – Bratislava · **85** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – The Flex – Bratislava · **80** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
 - [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/829910) – Západoslovenská energetika, a.s. – Bratislava · **84** · 🆕
 - [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Lidl Slovenská republika, s.r.o. – Bratislava · **74** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/820510) – Slovenské elektrárne, a.s. – Bratislava · **84** · 🆕
 - [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
-- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -3202,11 +3208,13 @@ Haszno Score: **71**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
-## Johnson Controls (1)
+## Johnson Controls (3)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81**
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **83**
 
 ## JUDr. Dominika Doušek, notár (1)
 
@@ -3791,6 +3799,12 @@ Haszno Score: **81**/100
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/717174) – Staviteľská, Bratislava · **80**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/710067) – Staviteľská, Bratislava · **80**
+
+## Macmillan Education (1)
+
+Haszno Score: **73**/100
+
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
 
 ## madarasdental s. r. o. (1)
 
@@ -4576,6 +4590,12 @@ Haszno Score: **71**/100
 - [Senior DevSecOps Engineer – Cloud Security](https://haszno.com/hu/allasok/kulso/592221) – Bratislava · **70**
 - [DevOps Architect](https://haszno.com/hu/allasok/kulso/592217) – Bratislava · **72**
 
+## Novartis Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Brand Manager – Oncology &amp; Neuroscience](https://haszno.com/hu/allasok/kulso/830964) – Bratislava · **73**
+
 ## Novo Trade Group s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -4993,6 +5013,13 @@ Haszno Score: **76**/100
 
 - [Media Account Director](https://haszno.com/hu/allasok/kulso/591845) – Bratislava · **75**
 - [Media Account Manager](https://haszno.com/hu/allasok/kulso/590355) – Pribinova 34, Bratislava · **77**
+
+## Philip Morris International (2)
+
+Haszno Score: **80**/100
+
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
 
 ## Philip Morris Slovakia s.r.o. (2)
 
@@ -6070,7 +6097,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – Bratislava · **78** · 🆕
+- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – Bratislava · **78**
 - [Cyber Security Specialist](https://haszno.com/hu/allasok/kulso/785041) – Bratislava · **74**
 - [Špecialista/Špecialistka na pracovné a životné prostredie](https://haszno.com/hu/allasok/kulso/784982) – Bratislava · **74**
 - [Špecialista/Špecialistka procesnej bezpečnosti](https://haszno.com/hu/allasok/kulso/784975) – Bratislava · **74**
@@ -6772,6 +6799,13 @@ Haszno Score: **74**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/576827) – Bratislava · **73**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **75**
+
+## The Flex (2)
+
+Haszno Score: **80**/100
+
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80** · 🆕
 
 ## The Holsters Company, s.r.o. (1)
 

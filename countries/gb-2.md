@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,644 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1770,7 +1770,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Drama Students and Graduates](https://haszno.com/hu/allasok/kulso/820548) – Swindon · **80** · 🆕
+- [Drama Students and Graduates](https://haszno.com/hu/allasok/kulso/820548) – Swindon · **80**
 - [Student Support Worker (SEMH)](https://haszno.com/hu/allasok/kulso/787609) – Blackpool · **73**
 - [EYFS Teacher - Alternative Provision (Temp to Perm)](https://haszno.com/hu/allasok/kulso/787591) – Clitheroe · **73**
 - [Biology Teacher](https://haszno.com/hu/allasok/kulso/622007) – Barnet · **78**

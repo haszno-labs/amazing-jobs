@@ -24,10 +24,10 @@ Haszno Score: **65**/100
 
 ## Danfoss (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **73**
 
 ## Danfoss Power Solutions a.s. (10)
 

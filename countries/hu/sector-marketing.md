@@ -1,14 +1,13 @@
 # Marketing · Hungary – Magyarország
 
-159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – DEPT® – Budapest · **82** · 🆕
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
 
 ## 4flow (1)
 
@@ -329,9 +328,9 @@ Haszno Score: **75**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **75**
+- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **71**
 
 ## Keskeny és Tarsai Kft. (1)
 
@@ -654,7 +653,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85** · 🆕
+- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85**
 
 ## Unione Hotel Management Kft. (1)
 

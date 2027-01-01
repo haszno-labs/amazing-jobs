@@ -419,6 +419,12 @@ Haszno Score: **68**/100
 - [Údržbár/ka - elektrikár/ka](https://haszno.com/hu/allasok/kulso/595317) – Častá · **68**
 - [Údržbár/ka](https://haszno.com/hu/allasok/kulso/595313) – Častá · **68**
 
+## Macmillan Education (1)
+
+Haszno Score: **73**/100
+
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
+
 ## madarasdental s. r. o. (1)
 
 Haszno Score: **59**/100
@@ -3654,6 +3660,12 @@ Haszno Score: **71**/100
 - [Operátor výroby papierových výrobkov \| Pezinok](https://haszno.com/hu/allasok/kulso/594531) – Bratislavská 87, Pezinok · **70**
 - [Obchodný manažér B2B – Český trh \| Export Sales Manager](https://haszno.com/hu/allasok/kulso/549134) – Slovakia · **71**
 
+## Novartis Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Brand Manager – Oncology &amp; Neuroscience](https://haszno.com/hu/allasok/kulso/830964) – Bratislava · **73**
+
 ## NOVIDEA, s.r.o. (2)
 
 Haszno Score: **78**/100
@@ -5125,6 +5137,13 @@ Haszno Score: **76**/100
 - [Media Account Director](https://haszno.com/hu/allasok/kulso/591845) – Bratislava · **75**
 - [Media Account Manager](https://haszno.com/hu/allasok/kulso/590355) – Pribinova 34, Bratislava · **77**
 
+## Philip Morris International (2)
+
+Haszno Score: **80**/100
+
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
+
 ## Philip Morris Slovakia s.r.o. (3)
 
 Haszno Score: **80**/100
@@ -6446,20 +6465,3 @@ Haszno Score: **71**/100
 - [Senior IT Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567022) – Bratislava · **73**
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
-
-## PwC Slovakia (5)
-
-Haszno Score: **78**/100
-
-- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
-- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
-
-## QLF Slovakia s. r. o. (2)
-
-Haszno Score: **66**/100
-
-- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **62**
-- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **69**

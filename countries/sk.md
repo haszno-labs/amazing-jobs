@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,714 open jobs · 3,708 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+10,724 open jobs · 3,712 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,269)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,268)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,548 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,556 | 13 |
 | [Košice](sk/city-kosice.md) | 535 | 1 |
 | [Nitra](sk/city-nitra.md) | 369 | 1 |
 | [Trnava](sk/city-trnava.md) | 280 | 1 |
@@ -21,7 +21,7 @@
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 153 |  |
 | [Trenčín](sk/city-trencin.md) | 150 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 143 |  |
-| [Petržalka](sk/city-petrzalka.md) | 131 |  |
+| [Petržalka](sk/city-petrzalka.md) | 132 | 1 |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 130 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 120 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 110 | 1 |
@@ -105,7 +105,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,728 | 13 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 369 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 370 | 1 |
 
 ## By sector – Szakterület szerint
 
@@ -113,12 +113,12 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 366 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,760 | 14 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,087 | 3 |
-| [Marketing](sk/sector-marketing.md) | 872 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,088 | 3 |
+| [Marketing](sk/sector-marketing.md) | 881 | 10 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 722 | 4 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 1 |
 | [IT](sk/sector-it.md) | 537 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 | 1 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 479 | 3 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 284 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 257 |  |
@@ -134,8 +134,17 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Bloomreach – Slovakia · **70** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Johnson Controls – Bratislava · **85** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – The Flex – Bratislava · **80** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
@@ -165,5 +174,3 @@
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/820510) – Slovenské elektrárne, a.s. – Bratislava · **84** · 🆕
 - [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
-- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
-- [Špecialista / špecialistka skladovania](https://haszno.com/hu/allasok/kulso/812104) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕

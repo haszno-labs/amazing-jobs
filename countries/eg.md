@@ -37,15 +37,15 @@ Haszno Score: **64**/100
 
 ## Dawam Business Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **65**
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **63**
 
 ## Deloitte (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80**
+- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **75**
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **73**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **71**
 

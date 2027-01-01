@@ -6,6 +6,50 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## VOLZ Filters SK s. r. o. (2)
+
+Haszno Score: **69**/100
+
+- [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **69**
+- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **69**
+
+## Voňavučko s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Upratovač/upratovačka - otvárame 3 pracovné pozície](https://haszno.com/hu/allasok/kulso/579107) – Poprad · **66**
+
+## VONSCH spol. s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **74**
+
+## Vortech s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pracovník poruchovej ( havarijnej) služby](https://haszno.com/hu/allasok/kulso/556193) – Bratislava · **74**
+
+## Votamax s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Key account manager pro Maďarsko](https://haszno.com/hu/allasok/kulso/792634) – Slovakia · remote · **77**
+
+## VPS Vysoké Tatry, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76**
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
+
+## Vrátna Dolina, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Kuchár/kuchárka - horský hotel, Vrátna Dolina](https://haszno.com/hu/allasok/kulso/588117) – Terchová-Vrátna · **70**
+
 ## VSD s.r.o. (1)
 
 Haszno Score: **79**/100

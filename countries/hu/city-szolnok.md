@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-31 open jobs · 24 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+31 open jobs · 24 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/823315) – Szolnok Megyei Jogu Varos Onkormanyzata – Szolnok · **78** · 🆕
 
 ## ALDI (2)
 
@@ -127,7 +123,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/823315) – Szolnok · **78** · 🆕
+- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/823315) – Szolnok · **78**
 
 ## Szolnoki Talajvedelmi Laboratorium Kft. (1)
 

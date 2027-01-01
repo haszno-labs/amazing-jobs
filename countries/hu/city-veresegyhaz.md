@@ -1,6 +1,6 @@
 # Veresegyház · Hungary – Magyarország
 
-21 open jobs · 10 companies · Haszno Score 80/100
+22 open jobs · 11 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **80**/100
 Haszno Score: **83**/100
 
 - [beruházási referens](https://haszno.com/hu/allasok/kulso/754805) – Veresegyház · **83**
+
+## WHC Diák Iskolaszövetkezet (1)
+
+Haszno Score: **92**/100
+
+- [Repair termeléstámogató mérnök gyakornok (WHC023931)](https://haszno.com/hu/allasok/kulso/830998) – Veresegyház · **92**
 
 ## WHC Heads (2)
 

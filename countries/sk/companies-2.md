@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## EL-STRA s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Elektrikár/Elektrikárka, Elektromontér/Elektromontérka](https://haszno.com/hu/allasok/kulso/557633) – Nitriansky kraj · **74**
+
 ## ELBA, a.s. Kremnica (8)
 
 Haszno Score: **80**/100
@@ -1837,7 +1843,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75** · 🆕
+- [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Slovakia · remote · **75**
 
 ## Fronius Österreich (1)
 
@@ -5063,11 +5069,13 @@ Haszno Score: **71**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
-## Johnson Controls (1)
+## Johnson Controls (3)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **81**
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+- [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **83**
 
 ## JOHNNY SERVIS s.r.o. (2)
 

@@ -1,10 +1,10 @@
 # Japan – Japán
 
-52 open jobs · 31 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+52 open jobs · 31 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – GoGlobal – Japan · **70** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Bjak – Japan · **80** · 🆕
@@ -16,7 +16,6 @@
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Bjak – Japan · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Bjak – Japan · **80** · 🆕
 - [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Instructure – Japan · remote · **87** · 🆕
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Welo Global – Japan · remote · **81** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -210,7 +209,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **79**/100
 
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81** · 🆕
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81**
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
 
 ## Worldwide Clinical Trials (1)
