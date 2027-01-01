@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-106 open jobs · 55 companies · Haszno Score 75/100
+104 open jobs · 54 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -212,12 +212,11 @@ Haszno Score: **61**/100
 - [Konsolidátor (m/ž)](https://haszno.com/hu/allasok/kulso/582362) – Zvolen · **61**
 - [Obchodný zástupca pre maloobchodných zákazníkov -BB, Horehronie (m/ž)](https://haszno.com/hu/allasok/kulso/582146) – Zvolen · **61**
 
-## Mister Croissant s. r. o. (2)
+## Mister Croissant s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **74**/100
 
 - [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **74**
-- [Ekonóm](https://haszno.com/hu/allasok/kulso/584470) – Námestie SNP, Zvolen · **57**
 
 ## NANTE, s.r.o. (1)
 
@@ -325,12 +324,6 @@ Haszno Score: **66**/100
 Haszno Score: **50**/100
 
 - [Upratovač/Upratovačka](https://haszno.com/hu/allasok/kulso/594616) – Zvolen · **50**
-
-## Technická univerzita vo Zvolene (1)
-
-Haszno Score: **52**/100
-
-- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **52**
 
 ## TERNO real estate s.r.o. (2)
 

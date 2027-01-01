@@ -1,6 +1,6 @@
 # France – Franciaország
 
-756 open jobs · 80 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+755 open jobs · 80 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -340,7 +340,7 @@ Haszno Score: **68**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
 
-## LVMH Moët Hennessy Louis Vuitton SE (271)
+## LVMH Moët Hennessy Louis Vuitton SE (270)
 
 Haszno Score: **82**/100
 
@@ -612,7 +612,6 @@ Haszno Score: **82**/100
 - [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **82**
 - [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **79**
 - [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82**
-- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **74**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
 - [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **79**
 
@@ -628,11 +627,12 @@ Haszno Score: **64**/100
 
 - [Ingénieur IA appliquée - Médisup PARIS, H/F](https://haszno.com/hu/allasok/kulso/744902) – Paris, Île-de-France, France · **64**
 
-## MERITIS (1)
+## MERITIS (2)
 
-Haszno Score: **66**/100
+Haszno Score: **73**/100
 
-- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **66**
+- [Développeur python Banque (H/F)](https://haszno.com/hu/allasok/kulso/829795) – Paris, Île-de-France, France · **76**
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **69**
 
 ## microDON (1)
 
@@ -685,7 +685,7 @@ Haszno Score: **65**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
 
-## Orange S.A. France (241)
+## Orange S.A. France (240)
 
 Haszno Score: **70**/100
 
@@ -920,7 +920,6 @@ Haszno Score: **70**/100
 - [Responsable Achats F/H](https://haszno.com/hu/allasok/kulso/548687) – Franta · **71**
 - [Stage Chargé de missions RH F/H](https://haszno.com/hu/allasok/kulso/548509) – Franta · **71**
 - [Gestionnaire ADV – Contrôleur de gestion - F/H](https://haszno.com/hu/allasok/kulso/548504) – Franta · **71**
-- [CDD - Responsable de mission RH F/H](https://haszno.com/hu/allasok/kulso/548501) – Franta · **61**
 - [Stagiaire en Deep Learning pour la détection…](https://haszno.com/hu/allasok/kulso/545897) – Franta · **66**
 - [Etude optique de cohabitation de signaux QKD &amp; Télécom sur…](https://haszno.com/hu/allasok/kulso/544741) – Franta · **74**
 - [CDD Contrôleur de Gestion Senior F/H](https://haszno.com/hu/allasok/kulso/544738) – Franta · **74**

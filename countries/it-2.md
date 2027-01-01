@@ -1,28 +1,10 @@
 # Italy – Olaszország
 
-4,496 open jobs · 1,139 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
+4,479 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Legnago (1)
-
-Haszno Score: **56**/100
-
-- [OPERAIO/A ADDETTO/A ALLA SALDOBRASATURA](https://haszno.com/hu/allasok/kulso/621530) – Legnago (VR) · **56**
-
-## Orienta Filiale di Mantova (7)
-
-Haszno Score: **59**/100
-
-- [AUTISTI PATENTE CE](https://haszno.com/hu/allasok/kulso/552879) – Borgo Virgilio (MN) · **57**
-- [RESPONSABILE AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/552876) – Roverbella (MN) · **59**
-- [STAGE ADDETTO/A GESTIONE FLOTTA](https://haszno.com/hu/allasok/kulso/552698) – Castellucchio (MN) · **59**
-- [MANUTENTORE ELETTROMECCANICO](https://haszno.com/hu/allasok/kulso/552528) – Marcaria (MN) · **61**
-- [IMPIEGATO/A LOGISTICO/A E SPEDIZIONI](https://haszno.com/hu/allasok/kulso/552526) – Pegognaga (MN) · **59**
-- [ADDETTA/O VENDITE](https://haszno.com/hu/allasok/kulso/552525) – Mantova (MN) · **61**
-- [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/552367) – Mantova (MN) · **59**
 
 ## Orienta Filiale di Mestre (8)
 
@@ -220,7 +202,7 @@ Haszno Score: **61**/100
 - [MANOVALI EDILI](https://haszno.com/hu/allasok/kulso/554379) – provincia di L'Aquila · **61**
 - [MANOVALE EDILE](https://haszno.com/hu/allasok/kulso/554378) – Castellalto (TE) · **61**
 
-## Orienta Filiale di San Bonifacio (64)
+## Orienta Filiale di San Bonifacio (63)
 
 Haszno Score: **65**/100
 
@@ -287,7 +269,6 @@ Haszno Score: **65**/100
 - [ADDETTO/A PULIZIE - CAT. PROTETTE](https://haszno.com/hu/allasok/kulso/610902) – Arcole (VR) · **64**
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/610901) – Oppeano (VR) · **64**
 - [IMPIEGATO/A COMMERCIALE](https://haszno.com/hu/allasok/kulso/610900) – Italia · **64**
-- [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/545163) – Colognola ai Colli (VR) · **51**
 
 ## Orienta Filiale di Santa Croce Sull'Arno (1)
 
@@ -2639,12 +2620,11 @@ Haszno Score: **62**/100
 - [ADDETTO/A VENDITE PER NOGOZIO DI BELLEZZA E CURA DELLA CASA](https://haszno.com/hu/allasok/kulso/617586) – Azzano Mella (BS) · **62**
 - [ADDETTI/E VENDITE PER NOGOZIO DI BELLEZZA E CURA DELLA CASA](https://haszno.com/hu/allasok/kulso/617451) – Brescia (BS) · **62**
 
-## Synergie Filiale di Busto Arsizio (3)
+## Synergie Filiale di Busto Arsizio (2)
 
-Haszno Score: **55**/100
+Haszno Score: **59**/100
 
 - [IMPIEGATO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/616438) – Busto Arsizio (VA) · **60**
-- [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **47**
 - [ADDETTO / A VENDITE - PANIFICIO](https://haszno.com/hu/allasok/kulso/556762) – Busto Arsizio (VA) · **57**
 
 ## Synergie Filiale di Cantù (1)
@@ -3209,12 +3189,6 @@ Haszno Score: **59**/100
 - [MONTATORI/MONTATRICI ELETTRICI SPECIALIZZATI/E](https://haszno.com/hu/allasok/kulso/613869) – Caselle Torinese (TO) · **62**
 - [ADDETTI ALLA FORATURA E LAVORAZIONE MANUALE METALLI](https://haszno.com/hu/allasok/kulso/547045) – Lusigliè (TO) · **57**
 - [IMPIEGATO/A LOGISTICO CON LINGUA INGLESE](https://haszno.com/hu/allasok/kulso/545830) – Lusigliè (TO) · **59**
-
-## Sysdig (1)
-
-Haszno Score: **70**/100
-
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **70**
 
 ## Talenti Agenzia per il Lavoro Filiale di Taranto (1)
 

@@ -1,15 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-84 open jobs · 32 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+84 open jobs · 32 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -58,7 +57,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **87**/100
 
-- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
+- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **55**
 - [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **86**
 - [Karbantartó mérnök - Épületvillamossági terület](https://haszno.com/hu/allasok/kulso/599227) – Miskolc · **88**
@@ -183,7 +182,7 @@ Haszno Score: **80**/100
 
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85** · 🆕
-- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85** · 🆕
+- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **75**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **79**
 - [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **72**

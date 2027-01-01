@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-106 open jobs · 75 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+104 open jobs · 75 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,13 +222,12 @@ Haszno Score: **73**/100
 
 - [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **73**
 
-## Lunys, s.r.o. (6)
+## Lunys, s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Marketingový špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/633701) – Poprad · **82**
 - [Operátor linky/segmentový vychystávač (m/ž)](https://haszno.com/hu/allasok/kulso/594680) – Poprad · **72**
-- [Projektový koordinátor pre školské programy (m/ž)](https://haszno.com/hu/allasok/kulso/587954) – Poprad · **65**
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **81**
 - [Senior obchodník pre nákladnú dopravu a zasielateľstvo (m/ž)](https://haszno.com/hu/allasok/kulso/557148) – Poprad · **79**
 - [Disponent pre nákladnú cestnú dopravu (m/ž)](https://haszno.com/hu/allasok/kulso/554660) – Poprad · **81**
@@ -305,11 +304,10 @@ Haszno Score: **79**/100
 
 - [Zubný lekár/ -ka s možnosťou ubytovania v služobnom byte v Poprade, v blízkosti ambulancie](https://haszno.com/hu/allasok/kulso/576700) – Poprad · **79**
 
-## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/567008) – Poprad · **51**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/562266) – Poprad · **56**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/555882) – Poprad · **56**
 

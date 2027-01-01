@@ -1,10 +1,10 @@
 # Ireland – Írország
 
-56 open jobs · 38 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+56 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
@@ -14,7 +14,6 @@
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Bjak – Ireland · **80** · 🆕
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
 - [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
-- [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Freebird Club – Ireland · **70** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -107,9 +106,9 @@ Haszno Score: **73**/100
 
 ## Dun &amp; Bradstreet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **70**
+- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **65**
 
 ## Ecolab Inc. (1)
 
@@ -133,7 +132,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **70**/100
 
-- [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Ireland · **70** · 🆕
+- [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Ireland · **70**
 
 ## Grafana Labs (1)
 
@@ -164,11 +163,11 @@ Haszno Score: **77**/100
 
 ## OpenText (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **67**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **62**
 
 ## Reddit (1)
 
@@ -240,9 +239,9 @@ Haszno Score: **79**/100
 
 ## Veolia (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Ireland · **77**
+- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Ireland · **72**
 
 ## Workday (1)
 

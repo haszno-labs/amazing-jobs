@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-151 open jobs · 110 companies · Haszno Score 75/100
+150 open jobs · 109 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -210,12 +210,6 @@ Haszno Score: **79**/100
 
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **79**
-
-## EXACT Invest s. r. o. (1)
-
-Haszno Score: **61**/100
-
-- [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – Chocholná - Velčice · **61**
 
 ## FARGUELL Nitra s.r.o. (2)
 

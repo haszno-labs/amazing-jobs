@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-55 open jobs · 26 companies · Haszno Score 73/100
+54 open jobs · 25 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,12 +67,6 @@ Haszno Score: **79**/100
 - [Mechanik/čka - údržbár, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576418) – Trnavská cesta, Sereď · **81**
 - [Elektronik/čka s §22, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576397) – Sereď · **81**
 - [Pracuj v sklade plnom sladkostí !Pracovník kompletizácie a balenia](https://haszno.com/hu/allasok/kulso/576329) – Sereď · **81**
-
-## I2M, s. r. o. (1)
-
-Haszno Score: **52**/100
-
-- [Vodič nákladného vozidla skupiny C](https://haszno.com/hu/allasok/kulso/596107) – Sereď · **52**
 
 ## JUDr. Oľga Melišíková PhD., notár (1)
 

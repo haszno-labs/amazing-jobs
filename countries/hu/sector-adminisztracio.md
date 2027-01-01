@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-311 open jobs · 231 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+311 open jobs · 231 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **80** · 🆕
@@ -13,8 +13,6 @@
 - [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **81** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [Asszisztens munkatárs](https://haszno.com/hu/allasok/kulso/813648) – Zoldhaz Építő Mernoki Iroda Kft. – Budapest · **78** · 🆕
-- [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813726) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -54,9 +52,9 @@ Haszno Score: **78**/100
 
 ## Alteo Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Kistarcsa · **78**
+- [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Kistarcsa · **76**
 
 ## AMCS Group (1)
 
@@ -448,9 +446,9 @@ Haszno Score: **78**/100
 
 ## Faerch Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **81**
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **78**
 
 ## Fiege (1)
 
@@ -853,10 +851,10 @@ Haszno Score: **66**/100
 
 ## Melon Hr Technology Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [EHS Asszisztens](https://haszno.com/hu/allasok/kulso/794470) – Budapest · **85**
-- [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Babolna · **83**
+- [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Babolna · **80**
 
 ## Menton Jobs Kft. (2)
 
@@ -1337,7 +1335,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813726) – Budapest · **85** · 🆕
+- [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813726) – Budapest · **85**
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Budapest · **85** · 🆕
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **78**
 
@@ -1480,4 +1478,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Asszisztens munkatárs](https://haszno.com/hu/allasok/kulso/813648) – Budapest · **78** · 🆕
+- [Asszisztens munkatárs](https://haszno.com/hu/allasok/kulso/813648) – Budapest · **78**

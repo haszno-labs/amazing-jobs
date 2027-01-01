@@ -1,6 +1,6 @@
 # China – Kína
 
-113 open jobs · 58 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+112 open jobs · 57 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -206,12 +206,6 @@ Haszno Score: **72**/100
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/782616) – Shanghai, China · **72**
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72**
 
-## Cummins (1)
-
-Haszno Score: **71**/100
-
-- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **71**
-
 ## Danaher (4)
 
 Haszno Score: **75**/100
@@ -305,10 +299,10 @@ Haszno Score: **78**/100
 
 ## Qualcomm (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/757862) – Beijing, China · **78**
-- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **78**
+- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/757862) – Beijing, China · **73**
+- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **73**
 
 ## RMG Talent (1)
 

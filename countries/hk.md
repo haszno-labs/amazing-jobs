@@ -83,9 +83,9 @@ Haszno Score: **73**/100
 
 ## Madison Pearl (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **66**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71**
 
 ## NXP Semiconductors (1)
 

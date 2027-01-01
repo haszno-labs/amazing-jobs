@@ -1,6 +1,6 @@
 # Sládkovičovo · Slovakia – Szlovákia
 
-16 open jobs · 8 companies · Haszno Score 74/100
+15 open jobs · 7 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,6 @@ Haszno Score: **75**/100
 
 - [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – Cukrovarská, Sládkovičovo · **73**
 - [Skladník-skladníčka / vodič-vodička VZV – moderný poloautomatizovaný sklad](https://haszno.com/hu/allasok/kulso/554500) – Veľkoúľanská cesta, Sládkovičovo · **77**
-
-## ASCENDENS s. r. o. (1)
-
-Haszno Score: **59**/100
-
-- [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – J. Dalloša 1354/30, Sládkovičovo · **59**
 
 ## Bekaert (3)
 

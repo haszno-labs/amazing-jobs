@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-111 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+110 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -159,11 +159,10 @@ Haszno Score: **75**/100
 
 - [Údržbár - elektrikár / m, ž /](https://haszno.com/hu/allasok/kulso/591714) – Nové Mesto nad Váhom · **75**
 
-## Neumann Consulting s. r. o. (2)
+## Neumann Consulting s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **57**
 - [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **67**
 
 ## NT Automation s.r.o. (1)

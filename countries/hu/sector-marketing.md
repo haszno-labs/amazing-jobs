@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -441,10 +441,11 @@ Haszno Score: **78**/100
 
 - [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **78**
 
-## MOL Group (2)
+## MOL Group (3)
 
 Haszno Score: **80**/100
 
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/829782) – Budapest · **82**
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **77**
 
@@ -584,9 +585,9 @@ Haszno Score: **77**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **80**
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **75**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 

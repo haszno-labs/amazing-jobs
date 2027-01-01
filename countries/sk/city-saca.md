@@ -1,17 +1,16 @@
 # Šaca · Slovakia – Szlovákia
 
-54 open jobs · 13 companies · Haszno Score 77/100
+52 open jobs · 12 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (32)
+## AGEL SK a.s. (31)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Hľadáme fyzioterapeuta (M/Ž) do nášho tímu v Kechneci – Oddelenie dlhodobo chorých](https://haszno.com/hu/allasok/kulso/651136) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **84**
 - [Elektrikár (m/ž) pre prevádzku Kechnec](https://haszno.com/hu/allasok/kulso/651133) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **82**
 - [Obsluha kotolne - údržbár (m/ž) pre prevádzku Kechnec](https://haszno.com/hu/allasok/kulso/651132) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **82**
-- [Sestra (m/ž) na Internú kliniku - ranné zmeny náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/609246) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **72**
 - [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **72**
 - [Sanitár/ka pre Kardiocentrum AGEL a.s.](https://haszno.com/hu/allasok/kulso/595282) – Kardiocentrum AGEL Košice-Šaca, a.s., Lúčna, Šaca · **72**
 - [Biomedicínsky inžinier / Biomedicínska inžinierka](https://haszno.com/hu/allasok/kulso/595262) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **72**
@@ -110,12 +109,6 @@ Haszno Score: **79**/100
 Haszno Score: **66**/100
 
 - [Žeriavnik](https://haszno.com/hu/allasok/kulso/580647) – NIPPON STEEL SLOVAKIA s. r. o., Vstupný areál NIPPON STEEL SLOVAKIA 1, Šaca · **66**
-
-## TMS International Kosice s.r.o (1)
-
-Haszno Score: **64**/100
-
-- [Kontrolór/kontrolórka kovového odpadu](https://haszno.com/hu/allasok/kulso/548765) – Vstupný areál NIPPON STEEL, Šaca · **64**
 
 ## TSC Slovakia s. r. o. (1)
 

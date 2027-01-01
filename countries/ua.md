@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-22 open jobs · 17 companies · Haszno Score 73/100
+21 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,6 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **65**
-
-## Centro.team (1)
-
-Haszno Score: **65**/100
-
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **65**
 
 ## Description Ciklum (2)
 

@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-146 open jobs · 96 companies · Haszno Score 73/100
+143 open jobs · 94 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,12 +64,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Stavbyvedúci / Projektový manažér](https://haszno.com/hu/allasok/kulso/567014) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **69**
-
-## BARTFAY,s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Technik zameriavania a prípravy do výroby - interiérové prvky z kameňa a keramiky](https://haszno.com/hu/allasok/kulso/609225) – Bratislavský kraj, Banskobystrický kraj, Nitriansky kraj · **65**
 
 ## BELEVIS Construction, s.r.o. (2)
 
@@ -349,12 +343,11 @@ Haszno Score: **65**/100
 
 - [Bezpečnostný technik, technik PO](https://haszno.com/hu/allasok/kulso/581940) – Nitriansky kraj · **65**
 
-## Lugera &amp; Maklér spol.s r.o. (18)
+## Lugera &amp; Maklér spol.s r.o. (17)
 
 Haszno Score: **69**/100
 
 - [Obchodník/Obchodníčka pre NR kraj (stavebníctvo)](https://haszno.com/hu/allasok/kulso/584239) – Nitriansky kraj · **74**
-- [Stavbyvedúci/a elektroinštalácií](https://haszno.com/hu/allasok/kulso/544407) – Nitriansky kraj · **57**
 - [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **62**
 - [Projektový/á manažér/ka - HVAC](https://haszno.com/hu/allasok/kulso/544395) – Nitriansky kraj · **62**
 - [Servisný technik/ Servisná technička](https://haszno.com/hu/allasok/kulso/543933) – Nitriansky kraj · **65**
@@ -410,12 +403,6 @@ Haszno Score: **82**/100
 Haszno Score: **67**/100
 
 - [Medicínsky/ka reprezentant/ka - ortopédia a traumatológia](https://haszno.com/hu/allasok/kulso/592202) – Bratislavský kraj, Nitriansky kraj · **67**
-
-## MS Express s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Vodič/ka na rozvoz zásielok pre Packetu – Nitra](https://haszno.com/hu/allasok/kulso/582443) – Nitriansky kraj · **65**
 
 ## Muehlbauer Technologies s.r.o. (3)
 

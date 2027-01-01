@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-100 open jobs · 81 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+98 open jobs · 79 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -404,12 +404,6 @@ Haszno Score: **72**/100
 
 - [Bratislava Ružinov, Podunajské Biskupice - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594985) – Ružinov · **72**
 
-## Starbucks (1)
-
-Haszno Score: **63**/100
-
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **63**
-
 ## Storge SK s. r. o. (1)
 
 Haszno Score: **74**/100
@@ -482,12 +476,6 @@ Haszno Score: **66**/100
 Haszno Score: **81**/100
 
 - [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **81**
-
-## WESTech, spol. s r.o. (1)
-
-Haszno Score: **57**/100
-
-- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **57**
 
 ## Wood Service Group, s. r. o. (1)
 

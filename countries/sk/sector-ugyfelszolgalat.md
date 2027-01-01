@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-49 open jobs · 37 companies · Haszno Score 74/100
+47 open jobs · 35 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **73**
-
-## Customer Service World k. s. (1)
-
-Haszno Score: **58**/100
-
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **58**
 
 ## DanubePay, a. s. (1)
 
@@ -231,9 +225,3 @@ Haszno Score: **81**/100
 Haszno Score: **85**/100
 
 - [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/762799) – Košice · remote · **85**
-
-## Wolt Slovensko s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **69**

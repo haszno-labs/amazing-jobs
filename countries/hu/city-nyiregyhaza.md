@@ -12,16 +12,16 @@ Haszno Score: **73**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **80**
+- [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **78**
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **78**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **70**
+- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **66**
 
 ## Dape Trade Kft. (1)
 

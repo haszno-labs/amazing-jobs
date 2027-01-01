@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-361 open jobs · 227 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+361 open jobs · 227 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
@@ -14,9 +14,6 @@
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
 - [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Street Kitchen Kft. – Hungary · **75** · 🆕
-- [Raktári Munkatárs](https://haszno.com/hu/allasok/kulso/813795) – Hungaropharma Zrt. – Budapest · **86** · 🆕
-- [Targoncavezető raktári munkatárs / Polgár](https://haszno.com/hu/allasok/kulso/813797) – Gebruder Weiss Kft. – Polgar · **78** · 🆕
-- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -177,7 +174,7 @@ Haszno Score: **77**/100
 Haszno Score: **86**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/599238) – Budapest · **93**
-- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **60**
+- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **55**
 - [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
 - [Line Planner for Power Module Area](https://haszno.com/hu/allasok/kulso/599223) – Hatvan · **88**
 - [Line Planner](https://haszno.com/hu/allasok/kulso/599221) – Hatvan · **88**
@@ -320,9 +317,9 @@ Haszno Score: **70**/100
 
 ## Dorko (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dunakeszi · **70**
+- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dunakeszi · **68**
 
 ## DP World (1)
 
@@ -387,10 +384,10 @@ Haszno Score: **73**/100
 
 ## EWOR (2)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
 - [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – Budapest, Hungary · remote · **91**
-- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **86**
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **83**
 
 ## Exelect Hungary Kft. (1)
 
@@ -400,9 +397,9 @@ Haszno Score: **70**/100
 
 ## Festo Am Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Budapest · **78**
+- [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Budapest · **76**
 
 ## Filtrona Filters Kft. (1)
 
@@ -477,7 +474,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Targoncavezető raktári munkatárs / Polgár](https://haszno.com/hu/allasok/kulso/813797) – Polgar · **78** · 🆕
+- [Targoncavezető raktári munkatárs / Polgár](https://haszno.com/hu/allasok/kulso/813797) – Polgar · **78**
 
 ## Geodis Hungary Logistics Kft. (2)
 
@@ -591,9 +588,9 @@ Haszno Score: **75**/100
 
 ## Human Bioplazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **78**
+- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **75**
 
 ## Humán Centrum Kft. (6)
 
@@ -610,7 +607,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **86**/100
 
-- [Raktári Munkatárs](https://haszno.com/hu/allasok/kulso/813795) – Budapest · **86** · 🆕
+- [Raktári Munkatárs](https://haszno.com/hu/allasok/kulso/813795) – Budapest · **86**
 
 ## Huntsman Corporation Hungary Zrt. (1)
 
@@ -884,7 +881,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85** · 🆕
+- [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85**
 - [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77**
 - [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Budapest I. kerület · **88**
@@ -908,11 +905,11 @@ Haszno Score: **77**/100
 
 ## MOL Group (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **77**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **68**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
 
 ## Momax (1)
@@ -1242,9 +1239,9 @@ Haszno Score: **76**/100
 
 ## Starjobs Magyarország Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **83**
+- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **81**
 - [Futár](https://haszno.com/hu/allasok/kulso/640317) – Budapest · **81**
 
 ## Street Kitchen Kft. (1)

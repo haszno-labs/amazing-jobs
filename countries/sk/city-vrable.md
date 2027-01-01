@@ -1,6 +1,6 @@
 # Vráble · Slovakia – Szlovákia
 
-41 open jobs · 18 companies · Haszno Score 75/100
+40 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,11 @@ Haszno Score: **80**/100
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – Vráble · **84**
 - [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **74**
 
-## Lienka DD, n.o. (2)
+## Lienka DD, n.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
 - [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **76**
-- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **62**
 
 ## MAGNUM Co.,s.r.o. (1)
 

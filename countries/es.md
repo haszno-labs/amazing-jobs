@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-244 open jobs · 114 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,11 @@ Haszno Score: **81**/100
 - [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **81**
 - [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **81**
 
-## Airalo (2)
+## Airalo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80**
-- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **73**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -291,9 +290,9 @@ Haszno Score: **75**/100
 
 ## Growing Up (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [IT BUSINESS PARTNER OPERACIONES \#6560](https://haszno.com/hu/allasok/kulso/757787) – Spain · **60**
+- [IT BUSINESS PARTNER OPERACIONES \#6560](https://haszno.com/hu/allasok/kulso/757787) – Spain · **55**
 
 ## Grupo Euroformac (2)
 
@@ -357,12 +356,6 @@ Haszno Score: **72**/100
 - [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – Spain · **75**
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **68**
 
-## Job&amp;Talent (1)
-
-Haszno Score: **68**/100
-
-- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **68**
-
 ## JUNGLE 21, S.A. (1)
 
 Haszno Score: **65**/100
@@ -394,12 +387,6 @@ Haszno Score: **90**/100
 Haszno Score: **66**/100
 
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **66**
-
-## Logicalis Spain (1)
-
-Haszno Score: **65**/100
-
-- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **65**
 
 ## Manbau (1)
 
@@ -713,9 +700,9 @@ Haszno Score: **69**/100
 
 ## TomTom (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **68**
 
 ## TransPerfect (1)
 

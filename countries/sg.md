@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-100 open jobs · 53 companies · Haszno Score 71/100 · 🆕 16 new in 24 h
+100 open jobs · 53 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
 - [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Bjak – Singapore · remote · **76** · 🆕
@@ -14,7 +14,6 @@
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Bjak – Singapore · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822706) – Bjak – Singapore · **80** · 🆕
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/829039) – Bjak – Singapore · remote · **76** · 🆕
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Codex Solutions – Singapore · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Codex Solutions – Singapore · **70** · 🆕
 - [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Codex Solutions – Singapore · **72** · 🆕
 - [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Codex Solutions – Singapore · **70** · 🆕
@@ -90,9 +89,9 @@ Haszno Score: **81**/100
 
 ## capco (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – Singapore · **65**
+- [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – Singapore · **60**
 
 ## Chainguard (1)
 
@@ -117,7 +116,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Singapore · **70** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Singapore · **70**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Singapore · **70** · 🆕
 - [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Singapore · **72** · 🆕
 - [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Singapore · **70** · 🆕
@@ -365,9 +364,9 @@ Haszno Score: **68**/100
 
 ## Vitol (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **60**
 
 ## WGT EHR Pte Ltd (1)
 

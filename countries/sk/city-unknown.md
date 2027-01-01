@@ -34,12 +34,6 @@ Haszno Score: **57**/100
 
 - [Cestujúca vedúca / Cestujúci vedúci predajní ADAM](https://haszno.com/hu/allasok/kulso/592705) – Slovakia · **57**
 
-## AGEL a.s. (1)
-
-Haszno Score: **65**/100
-
-- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **65**
-
 ## AGEL SK a.s. (1)
 
 Haszno Score: **78**/100
@@ -326,12 +320,11 @@ Haszno Score: **76**/100
 
 - [Pracujte z domu a buďte súčasťou komunity, kde je rodina na prvom mieste! Vhodné aj pre maminky na rodičáku. Možná práca v LM alebo v BA aj online](https://haszno.com/hu/allasok/kulso/574750) – Slovakia · remote · **76**
 
-## Description Ciklum (2)
+## Description Ciklum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **75**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **70**
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
@@ -391,12 +384,6 @@ Haszno Score: **73**/100
 Haszno Score: **63**/100
 
 - [THRONE-GARD - Manažér/ka predaja a rozvoja obchodu pre Európu](https://haszno.com/hu/allasok/kulso/615959) – Slovakia · **63**
-
-## EKOfarma Salatín s. r. o. (1)
-
-Haszno Score: **39**/100
-
-- [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **39**
 
 ## EM CARD a.s. (1)
 
@@ -1548,12 +1535,6 @@ Haszno Score: **68**/100
 Haszno Score: **58**/100
 
 - [Vodič kamióna – pomocný pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/582171) – Slovakia · **58**
-
-## Wolt Slovensko s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **69**
 
 ## XENEX, s.r.o. (1)
 

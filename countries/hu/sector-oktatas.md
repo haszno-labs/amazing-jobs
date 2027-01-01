@@ -124,12 +124,12 @@ Haszno Score: **69**/100
 
 ## Dunaújvárosi Tankerületi Központ (4)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [tanító](https://haszno.com/hu/allasok/kulso/754816) – Sárkeresztúr · **78**
-- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **76**
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **76**
-- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **76**
+- [tanító](https://haszno.com/hu/allasok/kulso/754816) – Sárkeresztúr · **73**
+- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **71**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **71**
+- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **71**
 
 ## Egri Tankerületi Központ (1)
 

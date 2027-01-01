@@ -1,8 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-376 open jobs · 197 companies · Haszno Score 72/100
+369 open jobs · 192 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Samostatný elektrotechnik prevádzky VVN (m/ž) - Nitra](https://haszno.com/hu/allasok/kulso/829911) – Západoslovenská energetika, a.s. – Nitra · **84** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -81,12 +85,6 @@ Haszno Score: **73**/100
 - [Rozpočtár](https://haszno.com/hu/allasok/kulso/594546) – Nitra · **73**
 - [Administratívny pracovník / pracovníčka](https://haszno.com/hu/allasok/kulso/547890) – Nitra · **77**
 
-## Beauty Shop s.r.o. - PUPA MILANO (1)
-
-Haszno Score: **69**/100
-
-- [Predajca/predajkyňa kozmetiky - 20 hodín týždenne OC Mlyny Nitra](https://haszno.com/hu/allasok/kulso/579399) – Nitra · **69**
-
 ## BELBA PLUS, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -126,12 +124,6 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Elektrikár/ka - údržbár/ka 12 hod. zmena](https://haszno.com/hu/allasok/kulso/592398) – Nitra · **70**
-
-## CALZEDONIA SLOVAK s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [INTIMISSIMI \| Asistent/ka predaja - Mlyny Nitra \| Plný úväzok alebo Skrátený úväzok 30/20 hodín týždenne!](https://haszno.com/hu/allasok/kulso/588313) – Mlyny, Štefánikova trieda, Nitra · **67**
 
 ## Carrier chladiaca technika Slovakia s.r.o. (1)
 
@@ -193,12 +185,6 @@ Haszno Score: **75**/100
 Haszno Score: **64**/100
 
 - [Údržbár/Údržbárka - elektrikár/elektrikárka - PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/592218) – Štúrova 74/138, Mlynárce, Nitra · **64**
-
-## COOP Jednota (1)
-
-Haszno Score: **51**/100
-
-- [Predavač/Predavačka v obslužnom úseku - predajňa Tempo Nitra](https://haszno.com/hu/allasok/kulso/574737) – Nitra · **51**
 
 ## DANDU s. r. o. (1)
 
@@ -674,14 +660,13 @@ Haszno Score: **84**/100
 
 - [Manažér Prevádzky (m/ž) \| SINSAY \| SHOPLAND \| TPP](https://haszno.com/hu/allasok/kulso/587067) – Nitra · **84**
 
-## Lugera &amp; Maklér spol.s r.o. (8)
+## Lugera &amp; Maklér spol.s r.o. (7)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **78**
 - [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Nitra · **74**
 - [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
-- [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544408) – Nitra · **55**
 - [APQP špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/543737) – Nitra · **71**
 - [Projektový manažér/Projektová manažérka](https://haszno.com/hu/allasok/kulso/543733) – Nitra · **71**
 - [Nastavovač/ka vo výrobe](https://haszno.com/hu/allasok/kulso/543527) – Nitra · **71**
@@ -886,12 +871,11 @@ Haszno Score: **80**/100
 - [VŠ študenti/tky - Brigádnici/čky - NEW Yorker - Nitra - OC Mlyny(predavač/ka)](https://haszno.com/hu/allasok/kulso/609119) – Nitra · **82**
 - [Asistent/ka predaja - New Yorker - Nitra (OC PROMENADA MALL)](https://haszno.com/hu/allasok/kulso/574846) – Nitra · **77**
 
-## Nitrianska teplárenská spoločnosť, a.s. (2)
+## Nitrianska teplárenská spoločnosť, a.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
 - [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **68**
-- [Údržba KVET (kogeneračných jednotiek)](https://haszno.com/hu/allasok/kulso/594683) – Nitra · **65**
 
 ## Nitriansky samosprávny kraj (1)
 
@@ -942,12 +926,11 @@ Haszno Score: **75**/100
 
 - [Čašník/Barista pre Café Dias v OC Mlyny Nitra – Buď srdcom našej kaviarne a prinášaj radosť z kávy!](https://haszno.com/hu/allasok/kulso/585301) – Shopping Centre Mlyny, Štefánikova trieda, Nitra · **75**
 
-## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Nitra (OC Galéria)](https://haszno.com/hu/allasok/kulso/579317) – Nitra · **56**
-- [Obchodný zástupca/obchodná zástupkyňa - Nitra](https://haszno.com/hu/allasok/kulso/567009) – Nitra · **51**
 - [Obchodný zástupca/obchodná zástupkyňa - Nitra](https://haszno.com/hu/allasok/kulso/555881) – Nitra · **56**
 
 ## Penta Hospitals SK, a. s. (9)
@@ -1060,12 +1043,6 @@ Haszno Score: **67**/100
 Haszno Score: **62**/100
 
 - [Skladník+vodič](https://haszno.com/hu/allasok/kulso/585450) – Nitra · **62**
-
-## ROTHLEHNER pracovné plošiny s.r.o. (1)
-
-Haszno Score: **69**/100
-
-- [HUNTER - prenájom pracovných plošín](https://haszno.com/hu/allasok/kulso/585554) – ROTHLEHNER pracovné plošiny s.r.o., Dolné Krškany, Nitra · **69**
 
 ## S.O.S. TEAM NITRA s.r.o. (1)
 
@@ -1244,12 +1221,6 @@ Haszno Score: **67**/100
 
 - [Koordinátor zájazdov](https://haszno.com/hu/allasok/kulso/594241) – Nitra · **67**
 
-## TRIGO Slovakia, s.r.o. (1)
-
-Haszno Score: **71**/100
-
-- [Administratívna pracovníčka - Nitra](https://haszno.com/hu/allasok/kulso/567105) – Nitra · **71**
-
 ## TÜV Thüringen Slovakia s.r.o. (1)
 
 Haszno Score: **64**/100
@@ -1351,10 +1322,11 @@ Haszno Score: **65**/100
 
 - [Špeciálny/a pedagóg/ička](https://haszno.com/hu/allasok/kulso/555473) – Základná škola, Sčasného, Dražovce, Nitra · **65**
 
-## Západoslovenská energetika, a.s. (2)
+## Západoslovenská energetika, a.s. (3)
 
 Haszno Score: **84**/100
 
+- [Samostatný elektrotechnik prevádzky VVN (m/ž) - Nitra](https://haszno.com/hu/allasok/kulso/829911) – Nitra · **84** · 🆕
 - [Supervízor tímu akvizičného predaja (telesales linka) (m/ž)](https://haszno.com/hu/allasok/kulso/587076) – Nitra · **82**
 - [Predajca energetických služieb (m/ž)](https://haszno.com/hu/allasok/kulso/587073) – Nitra · **86**
 

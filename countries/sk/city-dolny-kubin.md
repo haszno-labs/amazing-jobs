@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-41 open jobs · 25 companies · Haszno Score 73/100
+40 open jobs · 25 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,12 +150,11 @@ Haszno Score: **69**/100
 
 - [Poradca zákazníckeho centra Dolný Kubín (m/ž)](https://haszno.com/hu/allasok/kulso/555889) – Dolný Kubín · **69**
 
-## TRANSFER \| Personálna agentúra (3)
+## TRANSFER \| Personálna agentúra (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
 - [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – Dolný Kubín · **72**
-- [Práca v Dolnom Kubíne\: Operátor/ka výroby, mzda 1350 + dochádzkový bonus 100 € ...](https://haszno.com/hu/allasok/kulso/595019) – Dolný Kubín · **55**
 - [Práca v automotive – zarob až 1 350 € a získaj extra bonusy!](https://haszno.com/hu/allasok/kulso/557051) – Dolný Kubín · **69**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)

@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,725 open jobs · 1,005 companies · Haszno Score 61/100 · 🆕 15 new in 24 h
+1,724 open jobs · 1,005 companies · Haszno Score 61/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4327,12 +4327,11 @@ Haszno Score: **61**/100
 - [Kasir na pumpi (Novi Beograd)](https://haszno.com/hu/allasok/kulso/548851) – Beograd · **61**
 - [Prodavac na štandu – Novi Beograd](https://haszno.com/hu/allasok/kulso/541980) – Beograd · **56**
 
-## Omladinska zadruga LEI (2)
+## Omladinska zadruga LEI (1)
 
-Haszno Score: **54**/100
+Haszno Score: **59**/100
 
 - [Prodavac krofni i kafe](https://haszno.com/hu/allasok/kulso/557743) – Beograd · **59**
-- [Pakovanje Online porudžbina za Web](https://haszno.com/hu/allasok/kulso/541978) – Beograd · **49**
 
 ## Omladinska zadruga Nefertiti (31)
 

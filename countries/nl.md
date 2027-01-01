@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-185 open jobs · 70 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+184 open jobs · 70 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -239,12 +239,11 @@ Haszno Score: **62**/100
 
 - [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **62**
 
-## ING Group (2)
+## ING Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
 - [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72**
-- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **53**
 
 ## International Comprehensive Care Association (1)
 

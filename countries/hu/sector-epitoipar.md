@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-298 open jobs · 202 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+298 open jobs · 202 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
 - [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -13,8 +13,6 @@
 - [Ingatlanközvetítő szakértő](https://haszno.com/hu/allasok/kulso/823365) – Arany Centrum Ingatlanhasznosito és Szolgáltató Kft. – Kiskunhalas · **78** · 🆕
 - [Településtervező munkatárs](https://haszno.com/hu/allasok/kulso/823248) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/823252) – Homewell Kft. – Hungary · **70** · 🆕
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
 
 ## AFRY (1)
 
@@ -672,8 +670,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81** · 🆕
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81** · 🆕
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81**
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81**
 
 ## Leier Hungaria Kft. (1)
 
@@ -951,9 +949,9 @@ Haszno Score: **71**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Kornye · **85**
+- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Kornye · **83**
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Gödöllő · **78**
 
 ## Prysmian Mkm Magyar Kabel Muvek Kft. (1)
@@ -1093,9 +1091,9 @@ Haszno Score: **80**/100
 
 ## Simple Red Solar Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ablaküveg szigetelő](https://haszno.com/hu/allasok/kulso/703693) – Hungary · **65**
+- [Ablaküveg szigetelő](https://haszno.com/hu/allasok/kulso/703693) – Hungary · **63**
 
 ## Smartfm Ingatlanuzemelteto Kft. (1)
 
@@ -1249,9 +1247,9 @@ Haszno Score: **68**/100
 
 ## Vajda Real Estate Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Dunafoldvar · **73**
+- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Dunafoldvar · **69**
 
 ## Varosi Ingatlaniroda Kft. (1)
 

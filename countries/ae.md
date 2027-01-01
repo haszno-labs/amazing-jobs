@@ -99,9 +99,9 @@ Haszno Score: **71**/100
 
 ## dell (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **77**
+- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **72**
 
 ## Elevenlabs (1)
 

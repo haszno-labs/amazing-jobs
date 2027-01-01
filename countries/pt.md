@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-76 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+74 open jobs · 44 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,15 +123,14 @@ Haszno Score: **68**/100
 
 - [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **68**
 
-## EDP S.A. (7)
+## EDP S.A. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
-- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **61**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **68**
 
@@ -210,12 +209,6 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Portugal · **65**
-
-## Körber (1)
-
-Haszno Score: **68**/100
-
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **68**
 
 ## Mindrift (3)
 

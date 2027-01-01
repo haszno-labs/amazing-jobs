@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-442 open jobs · 262 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+443 open jobs · 263 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – MOL Group – Budapest · **84** · 🆕
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Wolt – Budapest · **87** · 🆕
 - [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Swibeco SA – Hungary · **73** · 🆕
 - [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
@@ -18,9 +19,6 @@
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/813702) – Ibo Szivattyu Kft. – Hungary · **70** · 🆕
 - [HORECA területi értékesítő (fűszerek, fűszerkeverékek)](https://haszno.com/hu/allasok/kulso/813704) – Midl Fuszeruzem Zrt. – Hungary · **70** · 🆕
 - [Regional Sales Manager SINSAY](https://haszno.com/hu/allasok/kulso/813705) – Lpp Hungary Kft. – Budapest · **85** · 🆕
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/813707) – Mercarius Kft. – Budapest · **81** · 🆕
-- [Területi értékesítő](https://haszno.com/hu/allasok/kulso/813708) – Makro Energy Kft. – Hungary · **70** · 🆕
-- [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Whc Holding Vagyonkezelo és Tanacsado Korlátolt Felelősségű Társaság – Cvdb · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -73,9 +71,9 @@ Haszno Score: **76**/100
 
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **75**
 
 ## ALDI (6)
 
@@ -176,11 +174,11 @@ Haszno Score: **70**/100
 
 ## Beck And Partners Kft. (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Bekes · **85**
 - [Műszaki területi képviselő (Dél-Magyarország)](https://haszno.com/hu/allasok/kulso/781666) – Tolna · **85**
-- [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **80**
+- [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **78**
 - [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **78**
 - [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Heves · **78**
 - [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **78**
@@ -979,7 +977,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Területi értékesítő](https://haszno.com/hu/allasok/kulso/813708) – Hungary · **70** · 🆕
+- [Területi értékesítő](https://haszno.com/hu/allasok/kulso/813708) – Hungary · **70**
 
 ## Marex Composites Kft. (1)
 
@@ -1013,9 +1011,9 @@ Haszno Score: **81**/100
 
 ## Medison Pharma (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Manager, Market Research &amp; Business Development, European Partner Markets](https://haszno.com/hu/allasok/kulso/610151) – Budapest · **70**
+- [Manager, Market Research &amp; Business Development, European Partner Markets](https://haszno.com/hu/allasok/kulso/610151) – Budapest · **65**
 
 ## Melinda Steel Kft. (1)
 
@@ -1027,7 +1025,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/813707) – Budapest · **81** · 🆕
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/813707) – Budapest · **81**
 - [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **80**
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
 
@@ -1085,6 +1083,12 @@ Haszno Score: **76**/100
 
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Budapest · **76**
 
+## MOL Group (1)
+
+Haszno Score: **84**/100
+
+- [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – Budapest · **84** · 🆕
+
 ## Momax (1)
 
 Haszno Score: **70**/100
@@ -1137,9 +1141,9 @@ Haszno Score: **70**/100
 
 ## n8n (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [GTM Strategy &amp; Operations Manager, Post-Sales](https://haszno.com/hu/allasok/kulso/758023) – Hungary · remote · **78**
+- [GTM Strategy &amp; Operations Manager, Post-Sales](https://haszno.com/hu/allasok/kulso/758023) – Hungary · remote · **73**
 
 ## Natur Agro Hungaria Kft. (1)
 
@@ -1606,9 +1610,9 @@ Haszno Score: **73**/100
 
 ## Tungsten Automation (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/757452) – Budapest · **73**
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/757452) – Budapest · **68**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 
@@ -1716,7 +1720,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Cvdb · **78** · 🆕
+- [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Cvdb · **78**
 
 ## WHC PERSONAL KFT. (1)
 

@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-280 open jobs · 171 companies · Haszno Score 72/100
+276 open jobs · 169 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,11 +80,10 @@ Haszno Score: **68**/100
 
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/585303) – Žilina · **68**
 
-## Be Lenka s.r.o. (2)
+## Be Lenka s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [E-mail Marketing Specialist](https://haszno.com/hu/allasok/kulso/594820) – Žilina · **65**
 - [PPC Špecialista](https://haszno.com/hu/allasok/kulso/594817) – Žilina · **72**
 
 ## BENU / PHOENIX (1)
@@ -335,12 +334,6 @@ Haszno Score: **74**/100
 
 - [Hľadáme technického poradcu/poradkyňu - vykurovanie a chladenie](https://haszno.com/hu/allasok/kulso/576716) – Bánovská cesta, Žilina · **74**
 
-## Holiday Inn Žilina \*\*\*\* (1)
-
-Haszno Score: **58**/100
-
-- [Marketingový pracovník Holiday Inn Žilina \*\*\*\* m/ž](https://haszno.com/hu/allasok/kulso/585393) – Športová 2, Žilina · **58**
-
 ## HOOK, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -484,12 +477,6 @@ Haszno Score: **82**/100
 
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82**
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82**
-
-## Lidl Slovenská republika, s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Asistent manažéra predajne (m/ž), Žilina](https://haszno.com/hu/allasok/kulso/543314) – Žilina · **62**
 
 ## Lindex Slovakia s.r.o. (1)
 
@@ -1004,12 +991,11 @@ Haszno Score: **78**/100
 - [Údržbár/ka / elektrikár/ka -priemerná mzda 1980€ mesačne / nástupná mzda 1800 €](https://haszno.com/hu/allasok/kulso/576368) – Cestárska 1, Žilina · **79**
 - [Účtovník/Účtovníčka (zástup počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/567308) – Žilina · **77**
 
-## SYNERGIE (2)
+## SYNERGIE (1)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
 - [Hlavný fyzioterapeut](https://haszno.com/hu/allasok/kulso/610850) – Žilina · **72**
-- [Fyzioterapeut v modernej súkromnej klinike](https://haszno.com/hu/allasok/kulso/556586) – Žilina · **59**
 
 ## Takko Fashion Slovakia s. r. o. (1)
 

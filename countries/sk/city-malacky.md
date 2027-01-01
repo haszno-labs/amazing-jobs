@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-69 open jobs · 43 companies · Haszno Score 72/100
+68 open jobs · 42 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -231,12 +231,6 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **76**
-
-## Šalátovo Hormi s. r. o. (1)
-
-Haszno Score: **52**/100
-
-- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **52**
 
 ## Snop Automotive Malacky, a. s. (1)
 

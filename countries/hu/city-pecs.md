@@ -120,9 +120,9 @@ Haszno Score: **78**/100
 
 ## Körber Campus Pécs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **75**
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **70**
 
 ## Lpp Hungary Kft. (1)
 

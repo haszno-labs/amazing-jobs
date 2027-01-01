@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-30 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+28 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,11 +38,10 @@ Haszno Score: **60**/100
 
 - [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **60**
 
-## BTCS Slovakia s. r. o. (2)
+## BTCS Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **65**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **73**
 
 ## Canonical (1)
@@ -131,12 +130,6 @@ Haszno Score: **82**/100
 Haszno Score: **65**/100
 
 - [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **65**
-
-## Slovenská sporiteľňa, a.s. (1)
-
-Haszno Score: **55**/100
-
-- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **55**
 
 ## SLOVNAFT, a.s. (1)
 

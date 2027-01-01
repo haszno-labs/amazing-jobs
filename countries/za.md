@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-38 open jobs · 23 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+38 open jobs · 23 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **65**/100
 
 ## 2U (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **75**
+- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **70**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -63,11 +63,11 @@ Haszno Score: **70**/100
 
 ## Exclusively Remote (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – South Africa · **77**
 - [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **72**
-- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **77**
+- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **72**
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **70**
 
 ## Flight Centre Travel Group (1)
@@ -103,9 +103,9 @@ Haszno Score: **68**/100
 
 ## Mediboost (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70**
+- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **65**
 
 ## Mindrift (3)
 
@@ -146,9 +146,9 @@ Haszno Score: **77**/100
 
 ## Veolia (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **77**
+- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **72**
 
 ## Verve (1)
 

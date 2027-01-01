@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-21 open jobs · 12 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+20 open jobs · 11 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **70** · 🆕
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **70**
 
 ## Stroke Aotearoa (1)
 

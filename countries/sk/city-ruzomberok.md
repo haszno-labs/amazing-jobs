@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-47 open jobs · 41 companies · Haszno Score 71/100
+44 open jobs · 39 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,11 +96,10 @@ Haszno Score: **64**/100
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **62**
 - [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **65**
 
-## Kallis, s.r.o. (2)
+## Kallis, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Náborár/ka + administratívna práca](https://haszno.com/hu/allasok/kulso/588290) – Sládkovičova, Ružomberok · **67**
 - [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **72**
 
 ## Kaufland Slovenská republika v.o.s. (1)
@@ -189,12 +188,6 @@ Haszno Score: **84**/100
 
 - [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84**
 
-## Performia s. r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **64**
-
 ## PK Metrostav a. s. (1)
 
 Haszno Score: **64**/100
@@ -224,12 +217,6 @@ Haszno Score: **69**/100
 Haszno Score: **62**/100
 
 - [Obchodný zástupca/obchodná zástupkyňa v stavebninách](https://haszno.com/hu/allasok/kulso/588099) – Bystrická cesta 68, Ružomberok · **62**
-
-## STOLAMED PLUS,s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **67**
 
 ## TESEC, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-72 open jobs · 51 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+71 open jobs · 50 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **70**/100
 
 - [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Argentina · **60** · 🆕
 - [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Argentina · **80** · 🆕
-
-## Areti Bank (1)
-
-Haszno Score: **73**/100
-
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **73**
 
 ## Banco Comafi (1)
 
@@ -215,9 +209,9 @@ Haszno Score: **68**/100
 
 ## Relm Insurance (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **70**
+- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **65**
 
 ## Sezzle (1)
 
@@ -319,9 +313,9 @@ Haszno Score: **70**/100
 
 ## Veolia (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Argentina · **77**
+- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Argentina · **72**
 
 ## Viasano Salud (1)
 

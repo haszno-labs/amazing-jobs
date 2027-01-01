@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-110 open jobs · 59 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+110 open jobs · 59 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,9 +103,9 @@ Haszno Score: **71**/100
 
 ## Canibuild Au Pty Ltd (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Australia · **81**
+- [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Australia · **76**
 
 ## ClickUp (1)
 

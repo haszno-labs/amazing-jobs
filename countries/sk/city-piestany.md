@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-101 open jobs · 46 companies · Haszno Score 71/100
+99 open jobs · 45 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -244,12 +244,6 @@ Haszno Score: **79**/100
 
 - [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **79**
 
-## SlavicGastro s. r. o. (1)
-
-Haszno Score: **57**/100
-
-- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **57**
-
 ## Slovenská sporiteľňa, a.s. (1)
 
 Haszno Score: **69**/100
@@ -312,13 +306,12 @@ Haszno Score: **74**/100
 
 - [Krupiér/krupiérka - čašník/čašníčka - CÉZAR Piešťany](https://haszno.com/hu/allasok/kulso/552262) – Piešťany · **74**
 
-## TRANSFER \| Personálna agentúra (12)
+## TRANSFER \| Personálna agentúra (11)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76**
 - [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
-- [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **55**
 - [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **62**
 - [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **65**
 - [Pracuj vo Vrbovom a jedz za 0,50 €! Mzda 1 350 € + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/585619) – Piešťany · **71**

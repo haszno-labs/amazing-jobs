@@ -1,6 +1,6 @@
 # Komárno · Slovakia – Szlovákia
 
-44 open jobs · 32 companies · Haszno Score 74/100
+43 open jobs · 32 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,11 +47,10 @@ Haszno Score: **77**/100
 - [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **73**
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80**
 
-## ČSOB Finančná skupina (2)
+## ČSOB Finančná skupina (1)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
-- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **61**
 - [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **73**
 
 ## Duna Electronics, s.r.o. (2)

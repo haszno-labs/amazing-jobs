@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,476 open jobs · 1,267 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+3,475 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -351,7 +351,7 @@ Haszno Score: **77**/100
 - [EU - Architect / Analyst (AA) - Ayesa - 1896](https://haszno.com/hu/allasok/kulso/786858) – remote · **78**
 - [Cybersecurity IT Specialist, EU (100% remote) - International client](https://haszno.com/hu/allasok/kulso/786179) – remote · **80**
 - [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/785660) – remote · **80**
-- [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **78**
+- [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **75**
 
 ## TXOne Networks (1)
 
@@ -755,9 +755,9 @@ Haszno Score: **71**/100
 
 ## Virtuagym (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **75**
+- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **73**
 
 ## Virtuozzo (2)
 

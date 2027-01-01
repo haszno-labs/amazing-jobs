@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-482 open jobs · 281 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+479 open jobs · 279 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -239,13 +239,6 @@ Haszno Score: **81**/100
 Haszno Score: **72**/100
 
 - [Chceš si dobre zarobiť ? Tak nastúp k nám, ponúkame najvyššiu mzdu v regióne na pozícii Operátor CNC strojov.](https://haszno.com/hu/allasok/kulso/590463) – Banská Bystrica · **72**
-
-## Cresto Safety s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **65**
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **65**
 
 ## Daejung Europe s.r.o. (2)
 
@@ -595,12 +588,6 @@ Haszno Score: **74**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/633547) – Matuškova 48, Vlkanová · **74**
 - [Operátor/Operátorka odlievacích liniek - nízkotlakové odlievanie hliníka](https://haszno.com/hu/allasok/kulso/633546) – Vlkanová · **74**
-
-## Hengstler, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **65**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 

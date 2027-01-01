@@ -276,9 +276,9 @@ Haszno Score: **78**/100
 
 ## IQVIA (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **74**
+- [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **69**
 - [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **76**
 
 ## Johnson &amp; Johnson MedTech (1)

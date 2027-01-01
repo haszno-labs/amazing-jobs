@@ -1,14 +1,8 @@
 # Trenčín · Slovakia – Szlovákia
 
-152 open jobs · 98 companies · Haszno Score 71/100
+150 open jobs · 97 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
-
-Haszno Score: **59**/100
-
-- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **59**
 
 ## Akebono Brake Slovakia s. r. o. (1)
 
@@ -565,13 +559,12 @@ Haszno Score: **75**/100
 
 - [Referent/referentka pohľadávok a pokút](https://haszno.com/hu/allasok/kulso/557622) – ÚRAD PRE DOHĽAD NAD ZDRAVOTNOU STAROSTLIVOSŤOU pobočka Trenčín, 1. mája, Trenčín · **75**
 
-## Vaillant Industrial Slovakia s.r.o. (3)
+## Vaillant Industrial Slovakia s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **79**
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **79**
-- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **69**
 
 ## VALAKO s.r.o. (1)
 

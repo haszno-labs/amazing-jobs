@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-9 open jobs · 8 companies · Haszno Score 71/100
+9 open jobs · 8 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **78**/100
 
 ## If Insurance (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Landbrugsassurandør til Jylland Nord](https://haszno.com/hu/allasok/kulso/757777) – Denmark · **70**
+- [Landbrugsassurandør til Jylland Nord](https://haszno.com/hu/allasok/kulso/757777) – Denmark · **65**
 
 ## MASCOT® WORKWEAR (1)
 

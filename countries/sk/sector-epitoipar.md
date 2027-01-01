@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-114 open jobs · 90 companies · Haszno Score 73/100
+111 open jobs · 88 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -201,13 +201,6 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Servisný technik/ technička \| nástup ihneď](https://haszno.com/hu/allasok/kulso/609142) – Jablonové · **71**
-
-## FIRE PREVENTION s.r.o. (2)
-
-Haszno Score: **69**/100
-
-- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **69**
-- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **69**
 
 ## GOLEM TECH,s.r.o. (2)
 
@@ -484,12 +477,6 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Pracuj len 4 dni a ďalšie 4 dni máš voľno. Hľadáme novú posilu na pozíciu\: elektroúdržbár - montáž/zvarovňa (m/ž)](https://haszno.com/hu/allasok/kulso/609134) – Trnava · **76**
-
-## STOLAMED PLUS,s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **67**
 
 ## Stores inSPORTline SK, s. r. o. (3)
 

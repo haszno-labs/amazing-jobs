@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-131 open jobs · 89 companies · Haszno Score 74/100
+130 open jobs · 89 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -500,12 +500,11 @@ Haszno Score: **76**/100
 - [Stavbyvedúci pre oblasť pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/772493) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **76**
 - [Projektový manažér pre oblasť pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/772483) – Bratislavský kraj, Košický kraj · **76**
 
-## SYNERGIE (3)
+## SYNERGIE (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78**
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **61**
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **69**
 
 ## Talent Solutions, s.r.o. (1)

@@ -1,60 +1,10 @@
 # Czechia – Csehország
 
-7,858 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,845 open jobs · 4,628 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## PRESIDENT SECURITIES a.s. (1)
-
-Haszno Score: **64**/100
-
-- [Recepční](https://haszno.com/hu/allasok/kulso/559207) – Chomutov · **64**
-
-## Preston s.r.o. (3)
-
-Haszno Score: **68**/100
-
-- [Asistent/-ka účetní / Junior účetní](https://haszno.com/hu/allasok/kulso/615292) – Praha · **70**
-- [Všeobecní administrativní pracovníci](https://haszno.com/hu/allasok/kulso/615291) – Praha · **67**
-- [Všeobecní administrativní pracovníci](https://haszno.com/hu/allasok/kulso/615289) – Praha · **67**
-
-## PREVIO s.r.o. (1)
-
-Haszno Score: **79**/100
-
-- [Samostatný Obchodník - cestovný ruch (fixný plat)](https://haszno.com/hu/allasok/kulso/548391) – Bratislavský kraj, Trnavský kraj · **79**
-
-## PricewaterhouseCoopers Česká republika, s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Analytik (Senior Data Analyst)](https://haszno.com/hu/allasok/kulso/559789) – Praha · **64**
-
-## PricewaterhouseCoopers IT Services Limited, odštěpný závod (1)
-
-Haszno Score: **64**/100
-
-- [Threat Response Analyst](https://haszno.com/hu/allasok/kulso/615282) – Praha · **64**
-
-## Prima agency s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/560947) – Rudná · **64**
-
-## PRIMA PROFI s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Kvalitáři a testovači výrobků, laboranti ( kromě potravin a nápojů )](https://haszno.com/hu/allasok/kulso/562445) – Trutnov · **60**
-
-## primehammer 🚀 (1)
-
-Haszno Score: **57**/100
-
-- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **57**
 
 ## PRIMO CAR Cheb s.r.o. (1)
 
@@ -6327,11 +6277,10 @@ Haszno Score: **64**/100
 
 - [ZAMĚSTNANEC SKLADU A EXPEDICE (m/ž)](https://haszno.com/hu/allasok/kulso/561912) – České Budějovice · **64**
 
-## uLékaře.cz s.r.o. (2)
+## uLékaře.cz s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
-- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **65**
 - [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **77**
 
 ## ULLMANNA (1)

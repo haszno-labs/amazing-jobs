@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-260 open jobs · 37 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+257 open jobs · 35 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,10 +100,10 @@ Haszno Score: **75**/100
 
 ## Bundesamt für Bauten und Logistik BBL (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Switzerland · **73**
-- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Switzerland · **73**
+- [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Switzerland · **68**
+- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Switzerland · **68**
 
 ## Code Compass 🧭 (1)
 
@@ -392,27 +392,15 @@ Haszno Score: **70**/100
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **74**
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **71**
 
-## Sobi (1)
-
-Haszno Score: **73**/100
-
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **73**
-
-## TEAM PARTNERS (1)
-
-Haszno Score: **65**/100
-
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **65**
-
 ## TT Transport AG (1)
 
 Haszno Score: **65**/100
 
 - [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **65**
 
-## UBS (28)
+## UBS (27)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – Elvetia · **80**
 - [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – Elvetia · **76**
@@ -430,7 +418,6 @@ Haszno Score: **71**/100
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/620202) – Elvetia · **73**
 - [Emerging Markets Portfolio Manager – Fixed Income](https://haszno.com/hu/allasok/kulso/614336) – Elvetia · **66**
 - [Real Estate Portfolio Management Support (12-month contract)](https://haszno.com/hu/allasok/kulso/614324) – Elvetia · **68**
-- [Client Manager Digital Banking Support Basel, 60-100%](https://haszno.com/hu/allasok/kulso/608969) – Elvetia · **64**
 - [Client Service Advisor Affluent, Bern, Basel oder Brugg 80…](https://haszno.com/hu/allasok/kulso/549279) – Elvetia · **71**
 - [Client Advisor Global Window Gstaad (WM Bern)](https://haszno.com/hu/allasok/kulso/549277) – Elvetia · **66**
 - [Client Advisor Global Window St. Moritz (WM Ostschweiz)](https://haszno.com/hu/allasok/kulso/549101) – Elvetia · **71**

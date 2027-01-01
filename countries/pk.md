@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-31 open jobs · 20 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,13 +66,12 @@ Haszno Score: **65**/100
 
 - [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **65**
 
-## HR Ways (3)
+## HR Ways (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – Pakistan · **75**
 - [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75**
-- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **68**
 
 ## Huzzle (1)
 
@@ -121,20 +120,8 @@ Haszno Score: **76**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/815580) – Lahore, Punjab, Pakistan · **76**
 - [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/796943) – Lahore, Punjab, Pakistan · **76**
 
-## Taent Sphere 360 (1)
-
-Haszno Score: **65**/100
-
-- [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **65**
-
 ## VIDIZMO (1)
 
 Haszno Score: **65**/100
 
 - [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **65**
-
-## We Are Working (1)
-
-Haszno Score: **65**/100
-
-- [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **65**

@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-166 open jobs · 103 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+163 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,12 +23,6 @@
 Haszno Score: **73**/100
 
 - [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Mexico · remote · **73**
-
-## Accendra Health, Inc. (1)
-
-Haszno Score: **76**/100
-
-- [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **76**
 
 ## AlertMedia (1)
 
@@ -318,12 +312,6 @@ Haszno Score: **72**/100
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Mexico · **75**
 - [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **68**
 
-## INFUSE (1)
-
-Haszno Score: **70**/100
-
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/609606) – Mexico · **70**
-
 ## Ingredion (1)
 
 Haszno Score: **70**/100
@@ -388,12 +376,6 @@ Haszno Score: **68**/100
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **68**
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **68**
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **68**
-
-## micro1 (1)
-
-Haszno Score: **70**/100
-
-- [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **70**
 
 ## Mindrift (2)
 

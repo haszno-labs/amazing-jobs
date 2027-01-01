@@ -1,6 +1,6 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-30 open jobs · 20 companies · Haszno Score 70/100
+29 open jobs · 19 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,12 +66,6 @@ Haszno Score: **81**/100
 Haszno Score: **65**/100
 
 - [Technik kvality - Strojárstvo/ Automobilový priemysel](https://haszno.com/hu/allasok/kulso/582063) – Devínska Nová Ves · **65**
-
-## H&amp;O Group (1)
-
-Haszno Score: **59**/100
-
-- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **59**
 
 ## HECHT SK, spol. s r.o. (2)
 

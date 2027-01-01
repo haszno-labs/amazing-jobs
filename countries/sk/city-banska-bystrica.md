@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-198 open jobs · 136 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+196 open jobs · 135 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -182,13 +182,6 @@ Haszno Score: **61**/100
 Haszno Score: **72**/100
 
 - [Chceš si dobre zarobiť ? Tak nastúp k nám, ponúkame najvyššiu mzdu v regióne na pozícii Operátor CNC strojov.](https://haszno.com/hu/allasok/kulso/590463) – Banská Bystrica · **72**
-
-## Cresto Safety s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **65**
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **65**
 
 ## CUS - Centrum účtovníkov Slovenska, s.r.o (1)
 

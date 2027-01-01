@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-80 open jobs · 63 companies · Haszno Score 72/100
+79 open jobs · 62 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,12 +43,6 @@ Haszno Score: **79**/100
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **79**
 - [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **79**
 - [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **79**
-
-## BP AUTO s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **67**
 
 ## BysReal, s. r. o. (1)
 

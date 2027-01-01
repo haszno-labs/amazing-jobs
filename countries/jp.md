@@ -1,6 +1,6 @@
 # Japan – Japán
 
-54 open jobs · 33 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+52 open jobs · 31 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -159,12 +159,6 @@ Haszno Score: **80**/100
 
 - [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **80**
 
-## Hyred (1)
-
-Haszno Score: **65**/100
-
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
-
 ## Instructure (1)
 
 Haszno Score: **87**/100
@@ -218,12 +212,6 @@ Haszno Score: **79**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
-
-## Whistle (1)
-
-Haszno Score: **68**/100
-
-- [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **68**
 
 ## Worldwide Clinical Trials (1)
 

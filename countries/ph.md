@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-209 open jobs · 109 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+207 open jobs · 107 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,17 +121,11 @@ Haszno Score: **77**/100
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
 
-## Boogie Consulting &amp; Projects (1)
-
-Haszno Score: **65**/100
-
-- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **65**
-
 ## Boomering Inc (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Philippines · **81**
+- [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Philippines · **76**
 - [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Philippines · **76**
 
 ## Brixio (1)
@@ -567,10 +561,10 @@ Haszno Score: **70**/100
 
 ## Scalify (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **75**
-- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **75**
+- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **70**
+- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **70**
 
 ## Shore360 (1)
 
@@ -595,12 +589,6 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Customer Service Representative (Spanish Bilingual) - Remote](https://haszno.com/hu/allasok/kulso/647888) – Philippines · **68**
-
-## Sonic Electronix (1)
-
-Haszno Score: **65**/100
-
-- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **65**
 
 ## Sorren Philippines, Inc. (5)
 
@@ -711,11 +699,11 @@ Haszno Score: **75**/100
 
 ## Unilever (3)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Philippines · **77**
-- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **77**
-- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **77**
+- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Philippines · **72**
+- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **72**
+- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **72**
 
 ## Vector Outsourcing Solutions Phils. Inc. (4)
 

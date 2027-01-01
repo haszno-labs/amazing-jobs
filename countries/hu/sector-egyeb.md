@@ -155,10 +155,10 @@ Haszno Score: **75**/100
 
 ## Canonical (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Technical Author (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/702953) – Budapest · remote · **74**
-- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **74**
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **72**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -533,9 +533,9 @@ Haszno Score: **89**/100
 
 ## MVM (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
+- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **68**
 
 ## Nestlé (1)
 

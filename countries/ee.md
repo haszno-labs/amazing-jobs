@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,036 open jobs · 343 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,034 open jobs · 343 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1236,7 +1236,7 @@ Haszno Score: **48**/100
 
 - [Müügikonsultant](https://haszno.com/hu/allasok/kulso/591824) – Estonia · **48**
 
-## MAXIMA Eesti OÜ (25)
+## MAXIMA Eesti OÜ (24)
 
 Haszno Score: **53**/100
 
@@ -1254,7 +1254,6 @@ Haszno Score: **53**/100
 - [Tallinna kaupluse juht](https://haszno.com/hu/allasok/kulso/611124) – Estonia · **53**
 - [Kaupluse töötaja Sindi Maximas](https://haszno.com/hu/allasok/kulso/611043) – Estonia · **53**
 - [Vahetuse vanem Nõmme Maximas](https://haszno.com/hu/allasok/kulso/611042) – Estonia · **53**
-- [Toidukaupade kategooriajuht](https://haszno.com/hu/allasok/kulso/592477) – Estonia · **43**
 - [Vahetuse juht Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/592456) – Estonia · **53**
 - [Kaupluse töötaja Haabersti Maximas](https://haszno.com/hu/allasok/kulso/592358) – Estonia · **53**
 - [Viimsi XX Maxima kaupluse töötaja](https://haszno.com/hu/allasok/kulso/592355) – Estonia · **53**
@@ -1700,7 +1699,7 @@ Haszno Score: **59**/100
 
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **59**
 
-## Rimi Eesti Food AS (63)
+## Rimi Eesti Food AS (62)
 
 Haszno Score: **71**/100
 
@@ -1747,7 +1746,6 @@ Haszno Score: **71**/100
 - [Teenindaja (osaline koormus) - Paide Rimi Mini](https://haszno.com/hu/allasok/kulso/592309) – Estonia · **69**
 - [Ekspresskuller (käsundusleping) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592308) – Estonia · **69**
 - [Teenindaja (värske osakond, tähtajaline leping) - Peterburi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592268) – Estonia · **69**
-- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592174) – Estonia · **59**
 - [Teenindaja (värske osakond) - Tartu Kesklinna Rimi Mini](https://haszno.com/hu/allasok/kulso/592170) – Estonia · **69**
 - [Teenindaja - Pärnu Martensi Rimi Mini](https://haszno.com/hu/allasok/kulso/592044) – Estonia · **64**
 - [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592042) – Estonia · **64**

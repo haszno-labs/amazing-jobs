@@ -1,17 +1,14 @@
 # Kecskemét · Hungary – Magyarország
 
-62 open jobs · 39 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+62 open jobs · 39 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823369) – Autoflex Knott Kft. – Kecskemét · **81** · 🆕
 - [Élhajlító](https://haszno.com/hu/allasok/kulso/813793) – Autoflex Knott Kft. – Kecskemét · **81** · 🆕
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
-- [Áruforgalmi műszakvezető](https://haszno.com/hu/allasok/kulso/813677) – Greenfarm Kft. – Kecskemét · **78** · 🆕
 
 ## ABB (1)
 
@@ -120,7 +117,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Áruforgalmi műszakvezető](https://haszno.com/hu/allasok/kulso/813677) – Kecskemét · **78** · 🆕
+- [Áruforgalmi műszakvezető](https://haszno.com/hu/allasok/kulso/813677) – Kecskemét · **78**
 
 ## Hovany Csoport (2)
 
@@ -139,8 +136,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81** · 🆕
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81** · 🆕
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81**
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81**
 
 ## Lipoti Pekseg Kft. (1)
 

@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-60 open jobs · 50 companies · Haszno Score 73/100
+59 open jobs · 49 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,12 +88,6 @@ Haszno Score: **81**/100
 Haszno Score: **79**/100
 
 - [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **79**
-
-## Gymnázium V. B. Nedožerského (1)
-
-Haszno Score: **56**/100
-
-- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **56**
 
 ## HAPPE s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-133 open jobs · 88 companies · Haszno Score 72/100
+131 open jobs · 87 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -232,12 +232,6 @@ Haszno Score: **77**/100
 - [Treasury Manager](https://haszno.com/hu/allasok/kulso/574842) – Digital Park, Einsteinova, Petržalka · **70**
 - [Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/555896) – Digital Park I, Petržalka · **79**
 
-## Invest Ness s. r. o. (1)
-
-Haszno Score: **52**/100
-
-- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **52**
-
 ## JG INVEST s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -277,11 +271,10 @@ Haszno Score: **74**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **74**
 
-## KRAVKY, s.r.o. (2)
+## KRAVKY, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **70**
 - [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **77**
 
 ## Leberfinger s. r. o. (1)

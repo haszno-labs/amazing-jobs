@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-959 open jobs · 380 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+955 open jobs · 380 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,9 +50,9 @@ Haszno Score: **56**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **56**
 
-## Bulwork First IT/ ITES Recruitment Agency (36)
+## Bulwork First IT/ ITES Recruitment Agency (34)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
 - [Складов служител „Опаковане и подреждане на компоненти“](https://haszno.com/hu/allasok/kulso/783167) – София · **66**
 - [Технически Ръководител - Строителен обект](https://haszno.com/hu/allasok/kulso/655993) – София · **64**
@@ -64,7 +64,6 @@ Haszno Score: **59**/100
 - [Senior Windows Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/636182) – София · **64**
 - [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64**
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **53**
-- [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **53**
 - [STRUCTURAL ENGINEER (BUILDING CONSTRUCTION)](https://haszno.com/hu/allasok/kulso/553644) – София · **55**
 - [Ръководител Строителен обект](https://haszno.com/hu/allasok/kulso/553471) – София · **56**
 - [Azure Data Platform Architect](https://haszno.com/hu/allasok/kulso/552650) – София · **67**
@@ -79,7 +78,6 @@ Haszno Score: **59**/100
 - [Junior Sales (Digital and POS Payments)](https://haszno.com/hu/allasok/kulso/545081) – София · **63**
 - [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/544869) – Варна · **65**
 - [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d) – 100% Homeoffice](https://haszno.com/hu/allasok/kulso/544868) – Варна · **63**
-- [Електромонтажник](https://haszno.com/hu/allasok/kulso/544854) – София · **51**
 - [Машинен оператор – лазерно рязане](https://haszno.com/hu/allasok/kulso/544847) – София · **61**
 - [РЪКОВОДИТЕЛ БИЗНЕС ЗВЕНО](https://haszno.com/hu/allasok/kulso/544846) – Бургас · **51**
 - [GERMAN-SPEAKING JAVA SOFTWARE DEVELOPER](https://haszno.com/hu/allasok/kulso/544661) – София · **51**
@@ -2539,13 +2537,11 @@ Haszno Score: **56**/100
 - [ЕЛЕКТРОТЕХНИК](https://haszno.com/hu/allasok/kulso/614960) – София · **52**
 - [Шофьори за тролейбуси и електробуси](https://haszno.com/hu/allasok/kulso/555770) – София · **59**
 
-## Столична община (5)
+## Столична община (3)
 
-Haszno Score: **52**/100
+Haszno Score: **59**/100
 
 - [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **64**
-- [Директор](https://haszno.com/hu/allasok/kulso/545939) – София · **41**
-- [Директор](https://haszno.com/hu/allasok/kulso/545929) – София · **41**
 - [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **51**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/543171) – София · **61**
 

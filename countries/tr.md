@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-27 open jobs · 20 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+26 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [AI Solutions Engineer – Applied AI &amp; Automation](https://haszno.com/hu/allasok/kulso/779465) – Manisa, Türkiye · **75**
-
-## Conduent (1)
-
-Haszno Score: **70**/100
-
-- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **70**
 
 ## DigiHyre (1)
 

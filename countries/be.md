@@ -1,6 +1,6 @@
 # Belgium
 
-254 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+252 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,7 +81,7 @@ Haszno Score: **71**/100
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
-## Colruyt Group (31)
+## Colruyt Group (30)
 
 Haszno Score: **71**/100
 
@@ -104,7 +104,6 @@ Haszno Score: **71**/100
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **71**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **71**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **71**
-- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **61**
 - [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **66**
 - [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **66**
 - [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **66**
@@ -214,7 +213,7 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (34)
+## Janssen Pharmaceutica (33)
 
 Haszno Score: **73**/100
 
@@ -247,7 +246,6 @@ Haszno Score: **73**/100
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
-- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **63**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **73**
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **71**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **68**
@@ -459,9 +457,9 @@ Haszno Score: **80**/100
 
 ## Veolia (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **77**
+- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **72**
 
 ## Welo Global (2)
 

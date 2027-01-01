@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-26 open jobs · 17 companies · Haszno Score 72/100
+25 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,12 +76,6 @@ Haszno Score: **68**/100
 Haszno Score: **66**/100
 
 - [Ochrana kasína](https://haszno.com/hu/allasok/kulso/552763) – Šamorín · **66**
-
-## Kaufland Slovenská republika v.o.s. (1)
-
-Haszno Score: **55**/100
-
-- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **55**
 
 ## Lekárne Dr.Max (1)
 

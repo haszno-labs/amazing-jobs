@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-391 open jobs · 51 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+376 open jobs · 52 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
@@ -24,10 +24,11 @@
 - [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/820581) – ÖBB – Austria · **76** · 🆕
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Voestalpine – Austria · **76** · 🆕
 - [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Red Bull GmbH – Austria · **84** · 🆕
+- [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Ing. Petra Hugecová – Rakúsko · **65** · 🆕
 - [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – SPAR Österreich – Austria · **76** · 🆕
 - [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Red Bull GmbH – Austria · **86** · 🆕
 
-## A1 Telekom Austria (12)
+## A1 Telekom Austria (11)
 
 Haszno Score: **73**/100
 
@@ -42,7 +43,6 @@ Haszno Score: **73**/100
 - [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – Austria · **73**
 - [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – Austria · **71**
 - [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **73**
-- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **64**
 
 ## AMEOS (2)
 
@@ -234,6 +234,12 @@ Haszno Score: **76**/100
 Haszno Score: **62**/100
 
 - [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **62**
+
+## Ing. Petra Hugecová (1)
+
+Haszno Score: **65**/100
+
+- [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Rakúsko · **65** · 🆕
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
@@ -427,9 +433,9 @@ Haszno Score: **67**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **67**
 
-## SPAR Österreich (144)
+## SPAR Österreich (129)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Mitarbeiter Obst &amp; Gemüse (m/w/d), 20 Std./Woche, IM31](https://haszno.com/hu/allasok/kulso/818751) – Austria · **78**
 - [Mitarbeiter Lager/Leergut 38,5 Stunden](https://haszno.com/hu/allasok/kulso/818749) – Austria · **78**
@@ -527,29 +533,14 @@ Haszno Score: **73**/100
 - [Projektmanager - Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/611889) – Austria · **74**
 - [Grillkoch / Buffetkraft (m/w/d), 30 Std./Woche, IM27G](https://haszno.com/hu/allasok/kulso/611879) – Austria · **74**
 - [Verkäufer Getränkeabteilung (m/w/d) 38,5 Std./Wo - 1210…](https://haszno.com/hu/allasok/kulso/611269) – Austria · **76**
-- [Mitarbeiter Verkauf Feinkost (m/w/d) 30 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/549998) – Austria · **61**
-- [Abwäscher (m/w/d), 30 - 40 Std./Woche, IM83G](https://haszno.com/hu/allasok/kulso/549993) – Austria · **63**
-- [Mitarbeiter Kassa (m/w/d), 38,5 Std./Woche, IM53](https://haszno.com/hu/allasok/kulso/549853) – Austria · **63**
-- [Abteilungsleitung Obst und Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/549852) – Austria · **63**
-- [Reinigungskraft (m/w/d) 10 Std./Wo, Mo-Fr 16-18 Uhr - SPAR…](https://haszno.com/hu/allasok/kulso/549851) – Austria · **61**
-- [SPAR Kaufmann/-frau in Au im Bregenzerwald](https://haszno.com/hu/allasok/kulso/549850) – Austria · **61**
-- [Kaffeebar Mitarbeiter (m/w/d), 30 - 40 Std./Woche, IM83G](https://haszno.com/hu/allasok/kulso/549849) – Austria · **61**
-- [Abwäscher (m/w/d), 25 - 30 Std./Woche, IM54G](https://haszno.com/hu/allasok/kulso/549848) – Austria · **63**
-- [Küchengehilfe (m/w/d), 30 - 40 Std./Woche, IM83G](https://haszno.com/hu/allasok/kulso/549846) – Austria · **63**
-- [Restaurantleiter mit Schwerpunkt Küche (m/w/d), 40…](https://haszno.com/hu/allasok/kulso/549845) – Austria · **61**
-- [Verkäufer Feinkost (m/w/d) 20 bis 38,5 Std./Wo - 3150…](https://haszno.com/hu/allasok/kulso/549844) – Austria · **63**
 - [Koch (m/w/d), 30 - 40 Std./Woche, IM82G](https://haszno.com/hu/allasok/kulso/549843) – Austria · **73**
 - [Restaurantleiter mit Schwerpunkt Küche (m/w/d), 40…](https://haszno.com/hu/allasok/kulso/549842) – Austria · **71**
 - [Marktleitung (m/w/d)](https://haszno.com/hu/allasok/kulso/549841) – Austria · **71**
-- [Mitarbeiter Verkauf Feinkost (m/w/d) 15-35 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/549840) – Austria · **59**
 - [Mitarbeiter Kassa (m/w/d) 30 Std./Wo](https://haszno.com/hu/allasok/kulso/549839) – Austria · **73**
 - [Bäcker im Verkauf (m/w/d), 38,5 Std./Woche, IM52](https://haszno.com/hu/allasok/kulso/549838) – Austria · **73**
 - [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/549837) – Austria · **71**
 - [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549836) – Austria · **73**
-- [Mitarbeiter Einkauf Frischware 30h/Woche (m/w/d)](https://haszno.com/hu/allasok/kulso/549835) – Austria · **63**
-- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/549834) – Austria · **63**
 - [Koch (m/w/d) mit Weiterentwicklung zur Restaurantleitung,…](https://haszno.com/hu/allasok/kulso/549833) – Austria · **71**
-- [Verkäufer Kühlung (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/549831) – Austria · **63**
 - [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/546661) – Austria · **73**
 - [Mitarbeiter Kassa (m/w/d), 20 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/546660) – Austria · **73**
 - [Verkäufer Allrounder (m/w/d) 15 bis 38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/546659) – Austria · **73**

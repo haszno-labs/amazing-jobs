@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-201 open jobs · 115 companies · Haszno Score 73/100
+196 open jobs · 113 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -373,11 +373,10 @@ Haszno Score: **81**/100
 
 - [Asistent Predaja (m/ž) \| SINSAY \| EPERIA \| TPP na skrátený úväzok](https://haszno.com/hu/allasok/kulso/576637) – Prešov · **81**
 
-## Lugera &amp; Maklér spol.s r.o. (2)
+## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **71**/100
 
-- [Programátor zváracích robotov](https://haszno.com/hu/allasok/kulso/544411) – Prešov · **57**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543529) – Prešov · **71**
 
 ## Lukáš Ildža architekti s. r. o. (1)
@@ -483,12 +482,6 @@ Haszno Score: **69**/100
 
 - [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69**
 
-## Ňakat, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **67**
-
 ## NEOTECHNOLOGY, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -507,13 +500,12 @@ Haszno Score: **74**/100
 
 - [Konzultant/ka predaja O2 Prešov (NOVUM)](https://haszno.com/hu/allasok/kulso/791203) – Prešov · **74**
 
-## Občianske združenie Barlička (3)
+## Občianske združenie Barlička (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
 - [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **74**
 - [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **67**
-- [Zdravotnícky asistent, praktická sestra - koordinátor](https://haszno.com/hu/allasok/kulso/581867) – Matice slovenskej 13, Prešov · **61**
 
 ## OZEX s.r.o. Prešov (1)
 
@@ -670,12 +662,6 @@ Haszno Score: **77**/100
 - [Manažér / Manažérka kvality](https://haszno.com/hu/allasok/kulso/594932) – Prešov · **72**
 - [Operátor/operátorka výroby v Prešove. Práca vhodná aj pre absolventa/absolventku.](https://haszno.com/hu/allasok/kulso/588180) – Prešov · **77**
 
-## TANGO TRANS s. r. o. (1)
-
-Haszno Score: **57**/100
-
-- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **57**
-
 ## Tatra banka, a.s. (3)
 
 Haszno Score: **77**/100
@@ -708,12 +694,11 @@ Haszno Score: **68**/100
 
 - [Fakturantka / Administratívna asistentka](https://haszno.com/hu/allasok/kulso/574980) – Jesenná 8670, Solivar, Prešov · **68**
 
-## TRANSFER \| Personálna agentúra (7)
+## TRANSFER \| Personálna agentúra (6)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/809002) – Prešov · **78**
-- [Naštartuj svoju kariéru v CNC výrobe! Práca pri Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/595188) – Prešov · **59**
 - [Montážne práce vo výrobe v blízkosti Prešova - práca na 2 zmeny. Dochádzkový bonus 100 € netto.](https://haszno.com/hu/allasok/kulso/594803) – Prešov · **62**
 - [Strojárska výroba pri Prešove – CNC, sústruh, fréza, brúska \| 8/12-hodinové zmeny \| Vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/590447) – Prešov · **69**
 - [Zámočníctvo – strojárska výroba \| atraktívna odmena a zabezpečené ubytovanie](https://haszno.com/hu/allasok/kulso/585624) – Prešov · **69**

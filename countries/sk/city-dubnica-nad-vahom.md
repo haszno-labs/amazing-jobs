@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-79 open jobs · 41 companies · Haszno Score 72/100
+78 open jobs · 40 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,12 +75,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Odborný predajca (Dubnica nad Váhom)](https://haszno.com/hu/allasok/kulso/592013) – Dubnica nad Váhom · **70**
-
-## Delta Electronics (Slovakia), s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Nákupca](https://haszno.com/hu/allasok/kulso/555602) – Priemyselná 4600/1, Dubnica nad Váhom · **67**
 
 ## DONGWON SK, s.r.o. (2)
 

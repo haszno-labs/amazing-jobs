@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-101 open jobs · 55 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
+99 open jobs · 53 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -170,12 +170,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Data Engineer, AI &amp; Cloud](https://haszno.com/hu/allasok/kulso/783729) – Colombia · **73**
-
-## Marketeros Agencia (1)
-
-Haszno Score: **68**/100
-
-- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **68**
 
 ## Mercado Libre (1)
 
@@ -374,12 +368,6 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **70**
-
-## Ualá (1)
-
-Haszno Score: **65**/100
-
-- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **65**
 
 ## Vozy (1)
 

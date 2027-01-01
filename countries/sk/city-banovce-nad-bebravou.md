@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-39 open jobs · 22 companies · Haszno Score 72/100
+38 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,11 +88,10 @@ Haszno Score: **73**/100
 
 - [Farmaceut/ka - Bánovce nad Bebravou](https://haszno.com/hu/allasok/kulso/582085) – Bánovce nad Bebravou · **73**
 
-## Lugera &amp; Maklér spol.s r.o. (2)
+## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **67**/100
 
-- [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **55**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **67**
 
 ## MAN Components s.r.o. (1)

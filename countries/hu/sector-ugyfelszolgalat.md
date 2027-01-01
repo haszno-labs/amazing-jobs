@@ -439,9 +439,9 @@ Haszno Score: **78**/100
 
 ## n8n (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – Hungary · remote · **80**
+- [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – Hungary · remote · **75**
 
 ## Neu Zrt. (1)
 

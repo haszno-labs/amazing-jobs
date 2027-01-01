@@ -58,9 +58,9 @@ Haszno Score: **78**/100
 
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78**
+- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **76**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -132,9 +132,9 @@ Haszno Score: **80**/100
 
 ## OPSWAT (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **75**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **69**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
 

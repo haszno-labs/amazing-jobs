@@ -1,44 +1,10 @@
 # Czechia – Csehország
 
-7,858 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,845 open jobs · 4,628 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Hotei s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Taxikáři osobních a malých dodávkových automobilů](https://haszno.com/hu/allasok/kulso/794567) – Praha · **67**
-
-## Hotel Evropa Praha, s.r.o. (5)
-
-Haszno Score: **71**/100
-
-- [Řídící pracovníci v restauracích](https://haszno.com/hu/allasok/kulso/614993) – Praha · **72**
-- [Supervisor Restaurace](https://haszno.com/hu/allasok/kulso/614989) – Praha · **72**
-- [Kuchaři](https://haszno.com/hu/allasok/kulso/614988) – Praha · **72**
-- [Assistant Bars Manager](https://haszno.com/hu/allasok/kulso/561334) – Praha · **69**
-- [Barman/ka](https://haszno.com/hu/allasok/kulso/559436) – Praha · **69**
-
-## Hotel Fénix s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [KUCHAŘKA/KUCHAŘ HOTELOVÉ KUCHYNĚ pro přípravu snídaní](https://haszno.com/hu/allasok/kulso/562774) – Liberec · **70**
-
-## Hotel Galerie Třeboň, spol. s r.o. (1)
-
-Haszno Score: **58**/100
-
-- [kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/560351) – Třeboň · **58**
-
-## Hotel Group Luxury s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Masér/ka](https://haszno.com/hu/allasok/kulso/558503) – Karlovy Vary · **64**
 
 ## Hotel Helios s.r.o. (1)
 
@@ -5045,7 +5011,7 @@ Haszno Score: **60**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **60**
 
-## ManpowerGroup s.r.o. (299)
+## ManpowerGroup s.r.o. (295)
 
 Haszno Score: **79**/100
 
@@ -5095,8 +5061,6 @@ Haszno Score: **79**/100
 - [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **72**
 - [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **81**
 - [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **79**
-- [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **65**
-- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **67**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **70**
 - [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **72**
 - [Projektant energetických staveb \| vhodné i pro absolventy](https://haszno.com/hu/allasok/kulso/545024) – Moravskoslezský kraj · **72**
@@ -5140,10 +5104,8 @@ Haszno Score: **79**/100
 - [Výrobní dělník/ce \| Krupka \| Až 15 000 Kč \| Pouze 7 směn měsíčně](https://haszno.com/hu/allasok/kulso/544582) – Krupka · **72**
 - [Operátor skladu - Letohrad - jen 2 směny a kariérní růst!](https://haszno.com/hu/allasok/kulso/544581) – Pardubický kraj · **72**
 - [Projektový manažer stavebních zakázek \| Ostrava](https://haszno.com/hu/allasok/kulso/544580) – Moravskoslezský kraj · **70**
-- [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **69**
 - [Vydělej si na Vánoce v tiskárně na Chodově! 200 Kč/hod](https://haszno.com/hu/allasok/kulso/544578) – Praha · **68**
 - [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **72**
-- [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **69**
 - [Specialista zákaznické podpory pro logistiku a výrobu](https://haszno.com/hu/allasok/kulso/544575) – Jihomoravský kraj · **70**
 - [PLC &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/544574) – Zlínský kraj · **79**
 - [Technický dozor investora \| Ostrava \| pozemní stavby](https://haszno.com/hu/allasok/kulso/544573) – Moravskoslezský kraj · **77**
@@ -10548,3 +10510,53 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Obráběč kovů (m/ž)](https://haszno.com/hu/allasok/kulso/561834) – Přerov · **67**
+
+## PRESIDENT SECURITIES a.s. (1)
+
+Haszno Score: **64**/100
+
+- [Recepční](https://haszno.com/hu/allasok/kulso/559207) – Chomutov · **64**
+
+## Preston s.r.o. (3)
+
+Haszno Score: **68**/100
+
+- [Asistent/-ka účetní / Junior účetní](https://haszno.com/hu/allasok/kulso/615292) – Praha · **70**
+- [Všeobecní administrativní pracovníci](https://haszno.com/hu/allasok/kulso/615291) – Praha · **67**
+- [Všeobecní administrativní pracovníci](https://haszno.com/hu/allasok/kulso/615289) – Praha · **67**
+
+## PREVIO s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Samostatný Obchodník - cestovný ruch (fixný plat)](https://haszno.com/hu/allasok/kulso/548391) – Bratislavský kraj, Trnavský kraj · **79**
+
+## PricewaterhouseCoopers Česká republika, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Analytik (Senior Data Analyst)](https://haszno.com/hu/allasok/kulso/559789) – Praha · **64**
+
+## PricewaterhouseCoopers IT Services Limited, odštěpný závod (1)
+
+Haszno Score: **64**/100
+
+- [Threat Response Analyst](https://haszno.com/hu/allasok/kulso/615282) – Praha · **64**
+
+## Prima agency s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/560947) – Rudná · **64**
+
+## PRIMA PROFI s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Kvalitáři a testovači výrobků, laboranti ( kromě potravin a nápojů )](https://haszno.com/hu/allasok/kulso/562445) – Trutnov · **60**
+
+## primehammer 🚀 (1)
+
+Haszno Score: **57**/100
+
+- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **57**

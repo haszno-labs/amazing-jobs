@@ -291,9 +291,9 @@ Haszno Score: **90**/100
 
 ## Emerson Process Management Mo Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **78**
 
 ## EUROAPI (2)
 
@@ -328,11 +328,11 @@ Haszno Score: **68**/100
 
 ## Flextronics International Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **80**
-- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **80**
-- [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **80**
+- [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **78**
+- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **78**
+- [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **78**
 
 ## Fonor Kft. (1)
 
@@ -360,9 +360,9 @@ Haszno Score: **81**/100
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **81**
+- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **78**
 - [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **78**
 
 ## Freudenberg Sealing Technologies Kft. (2)
@@ -411,9 +411,9 @@ Haszno Score: **78**/100
 
 ## Grundfos Pumps (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **78**
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **73**
 
 ## gumimax (1)
 
@@ -572,9 +572,9 @@ Haszno Score: **73**/100
 
 ## Körber Campus Pécs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **75**
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **70**
 
 ## Ksh Bt. (1)
 
@@ -675,7 +675,7 @@ Haszno Score: **81**/100
 
 ## MOL Group (10)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – Budapest · **80**
 - [Drilling and Workover Engineer](https://haszno.com/hu/allasok/kulso/748521) – Budapest · **75**
@@ -684,9 +684,9 @@ Haszno Score: **76**/100
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **77**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **75**
 - [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **77**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **75**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **75**
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **77**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **70**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **70**
+- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **72**
 
 ## Mol Nyrt. (1)
 
@@ -760,9 +760,9 @@ Haszno Score: **65**/100
 
 ## Ozon Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **86**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **84**
 
 ## Pannon Viz Zrt. (1)
 

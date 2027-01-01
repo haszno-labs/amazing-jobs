@@ -67,10 +67,10 @@ Haszno Score: **75**/100
 
 ## Emerson Process Management Mo Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **81**
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **78**
 
 ## EUTALENTS (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **78**/100
 
 ## Grundfos Pumps (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **78**
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **73**
 
 ## Harman Becker Kft. (2)
 
@@ -263,9 +263,9 @@ Haszno Score: **88**/100
 
 ## Ozon Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **86**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **84**
 - [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **72**
 
 ## Pannon Work Iskolaszövetkezet (1)

@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-81 open jobs · 49 companies · Haszno Score 72/100
+80 open jobs · 48 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,12 +70,6 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/575729) – Banskobystrický kraj · **77**
-
-## INCAR, s.r.o. (1)
-
-Haszno Score: **69**/100
-
-- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **69**
 
 ## ISMONT, s.r.o. (2)
 
