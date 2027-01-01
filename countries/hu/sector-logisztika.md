@@ -529,9 +529,9 @@ Haszno Score: **80**/100
 
 ## Givaudan (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **82**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **77**
 - [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **71**
 
 ## Global Meat Kft. (1)
@@ -937,10 +937,10 @@ Haszno Score: **77**/100
 
 ## MOL Group (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **77**
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **75**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
 
 ## Momax (1)

@@ -243,9 +243,9 @@ Haszno Score: **70**/100
 
 ## RAB2B (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **68**
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **66**
 
 ## Sezzle (1)
 

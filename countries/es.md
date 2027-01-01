@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-240 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -180,9 +180,9 @@ Haszno Score: **77**/100
 
 ## Dexcom (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **72**
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **70**
 
 ## Docplanner (6)
 
@@ -229,9 +229,9 @@ Haszno Score: **73**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **68**
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **66**
 
 ## Fever (4)
 
@@ -501,10 +501,10 @@ Haszno Score: **70**/100
 
 ## PSI CRO (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/802497) – Spain · **80**
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **75**
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **73**
 
 ## Pult (1)
 
@@ -514,10 +514,10 @@ Haszno Score: **65**/100
 
 ## RDT (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **68**
-- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **68**
+- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **66**
+- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **66**
 
 ## Recavia Capital (1)
 
@@ -583,12 +583,10 @@ Haszno Score: **76**/100
 
 - [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76**
 
-## Skillbourg (48)
+## Skillbourg (46)
 
 Haszno Score: **73**/100
 
-- [Java Developer](https://haszno.com/hu/allasok/kulso/621468) – Spania · remote · **75**
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/621467) – Spania · remote · **75**
 - [Fractional SEO Specialist – Spain](https://haszno.com/hu/allasok/kulso/618329) – Spania · remote · **75**
 - [Junior Product Analyst – Spain](https://haszno.com/hu/allasok/kulso/618326) – Spania · remote · **75**
 - [Fractional Employment Law Advisor – Spain](https://haszno.com/hu/allasok/kulso/618324) – Spania · remote · **75**
@@ -754,9 +752,9 @@ Haszno Score: **69**/100
 
 ## Utopia Co-Living (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **70**
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **68**
 
 ## Veeam Software (1)
 

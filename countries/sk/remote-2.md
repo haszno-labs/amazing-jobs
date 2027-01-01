@@ -1,12 +1,27 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,261 open jobs · 1,230 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
+3,263 open jobs · 1,231 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## VendueTech (3)
+
+Haszno Score: **75**/100
+
+- [Lead Data Analyst - Remote, Europe, Part Time](https://haszno.com/hu/allasok/kulso/802159) – remote · **79**
+- [Founding Head of Sales - Remote, Europe](https://haszno.com/hu/allasok/kulso/334895) – remote · **76**
+- [Growth Marketer - Europe, Part Time](https://haszno.com/hu/allasok/kulso/170535) – remote · **70**
+
+## Verbio (2)
+
+Haszno Score: **70**/100
+
+- [C++/Python Software Engineer (C++ required)](https://haszno.com/hu/allasok/kulso/369443) – remote · **69**
+- [Backend Software Engineer - Remote](https://haszno.com/hu/allasok/kulso/361938) – remote · **71**
 
 ## Versus Trade (1)
 
@@ -16,9 +31,9 @@ Haszno Score: **69**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Senior Manager - Market Intelligence](https://haszno.com/hu/allasok/kulso/399304) – remote · **81**
+- [Senior Manager - Market Intelligence](https://haszno.com/hu/allasok/kulso/399304) – remote · **79**
 
 ## Vertiv (1)
 

@@ -32,10 +32,10 @@ Haszno Score: **71**/100
 
 ## ALTEN (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [3400 Systems Requirements Engineer MED](https://haszno.com/hu/allasok/kulso/798446) – Mexico · **73**
-- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **68**
+- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **66**
 
 ## Applaudo (1)
 
@@ -314,9 +314,9 @@ Haszno Score: **73**/100
 
 ## Ingredion (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **70**
+- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **68**
 
 ## IT SCOUT (2)
 
@@ -446,9 +446,9 @@ Haszno Score: **78**/100
 
 ## RAB2B (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **68**
+- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **66**
 
 ## Reach Digital (1)
 
@@ -644,9 +644,9 @@ Haszno Score: **77**/100
 
 ## WilsonHCG EMEA Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **78**
+- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **76**
 
 ## Workera AI (1)
 

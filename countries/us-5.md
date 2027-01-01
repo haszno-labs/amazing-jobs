@@ -1,25 +1,10 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 392 new in 24 h
+10,891 open jobs · 7,780 companies · Haszno Score 71/100 · 🆕 380 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · **Z**
-
-## Zillow Group (4)
-
-Haszno Score: **72**/100
-
-- [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/831932) – United States · **73** · 🆕
-- [Photo Editor](https://haszno.com/hu/allasok/kulso/788554) – United States · **73**
-- [Senior Manager, Software Development Engineering](https://haszno.com/hu/allasok/kulso/782914) – United States · **73**
-- [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **68**
-
-## Zimba Dairy Inc (1)
-
-Haszno Score: **67**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705281) – Deford, MI · **67**
 
 ## Zinier (2)
 

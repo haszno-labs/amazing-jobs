@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,738 open jobs · 3,714 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
+10,736 open jobs · 3,714 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,261)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,263)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,560 | 17 |
+| [Bratislava](sk/city-bratislava.md) | 2,558 | 17 |
 | [Košice](sk/city-kosice.md) | 535 | 1 |
 | [Nitra](sk/city-nitra.md) | 369 | 1 |
 | [Trnava](sk/city-trnava.md) | 284 | 5 |
@@ -120,9 +120,9 @@
 | [IT](sk/sector-it.md) | 539 | 4 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 481 | 5 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 286 | 2 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 285 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 257 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 152 | 2 |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 151 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 135 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 111 |  |
 | [AI – MI](sk/sector-ai.md) | 63 |  |

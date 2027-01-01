@@ -199,9 +199,9 @@ Haszno Score: **63**/100
 
 ## KPMG Singapore (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65**
+- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **60**
 
 ## Land Transport Authority (LTA) Singapore (1)
 
@@ -286,11 +286,11 @@ Haszno Score: **75**/100
 
 ## SAP (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Full Stack Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services](https://haszno.com/hu/allasok/kulso/810716) – Singapore · **70**
 - [Backend Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services](https://haszno.com/hu/allasok/kulso/791074) – Singapore · **68**
-- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68**
+- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **63**
 - [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **61**
 
 ## Sea (3)

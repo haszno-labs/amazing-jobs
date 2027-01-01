@@ -204,7 +204,7 @@ Haszno Score: **87**/100
 - [SAP Key User - eBike terület (Fizikai Logisztikai terület)](https://haszno.com/hu/allasok/kulso/599220) – Miskolc · **88**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **88**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599199) – Maklár · **88**
-- [Data Engineer gyakornok](https://haszno.com/hu/allasok/kulso/599195) – Budapest · **85**
+- [Data Engineer gyakornok](https://haszno.com/hu/allasok/kulso/599195) – Budapest · **80**
 - [Backend development és QA support gyakornok](https://haszno.com/hu/allasok/kulso/599186) – Budapest · **92**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599174) – Maklár · **92**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **90**
@@ -863,11 +863,11 @@ Haszno Score: **69**/100
 
 ## Mav Szolgáltató Központ Zrt. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Budapest · **80**
-- [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **83**
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **75**
+- [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **80**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **72**
 - [IT Szakértő](https://haszno.com/hu/allasok/kulso/366754) – Budapest · **75**
 - [IT biztonsági szakértő](https://haszno.com/hu/allasok/kulso/307834) – Budapest · **75**
 - [IT biztonsági szakértő](https://haszno.com/hu/allasok/kulso/307832) – Budapest · **75**
@@ -1390,10 +1390,10 @@ Haszno Score: **73**/100
 
 ## Tulip Interfaces (4)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Solutions Engineer - Life Sciences - EMEA](https://haszno.com/hu/allasok/kulso/595966) – Budapest, Hungary · **89**
-- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **88**
+- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **83**
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/595964) – Budapest, Hungary · **91**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/595963) – Budapest, Hungary · **91**
 

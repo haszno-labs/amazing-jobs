@@ -319,10 +319,10 @@ Haszno Score: **68**/100
 
 ## McDermott (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **68**
-- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **68**
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **66**
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **66**
 
 ## Medikus UBT Německo (2)
 
@@ -333,9 +333,9 @@ Haszno Score: **74**/100
 
 ## Mindler AB (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **78**
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **76**
 
 ## Mindrift (1)
 
@@ -399,9 +399,9 @@ Haszno Score: **80**/100
 
 ## Qargo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **68**
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **66**
 
 ## Qblox (1)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T20:11:30.519Z</updated>
+  <updated>2027-01-01T22:11:26.950Z</updated>
   <entry>
     <title>RWE Health Economist Europe (remote, part-time) – P95</title>
     <id>https://haszno.com/hu/allasok/kulso/833930</id>
@@ -29,6 +29,14 @@
     <published>2027-01-01T13:59:32.000Z</published>
     <updated>2027-01-01T13:59:32.000Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Head of Sales B2B (m/w/d) – Mitglied der Geschäftsleitung – Kruut GmbH</title>
+    <id>https://haszno.com/hu/allasok/kulso/835044</id>
+    <link href="https://haszno.com/hu/allasok/kulso/835044"/>
+    <published>2027-01-01T13:42:23.000Z</published>
+    <updated>2027-01-01T13:42:23.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>Web Designer at AIOS — Remote, $100k-$200k/yr (including equity) – AIOS (YC W20/S21)</title>
@@ -397,13 +405,5 @@
     <published>2026-12-31T22:43:53.000Z</published>
     <updated>2026-12-31T22:43:53.000Z</updated>
     <summary>remote · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Delivery Manager in Drug Development – Appsilon</title>
-    <id>https://haszno.com/hu/allasok/kulso/825549</id>
-    <link href="https://haszno.com/hu/allasok/kulso/825549"/>
-    <published>2026-12-31T22:43:46.000Z</published>
-    <updated>2026-12-31T22:43:46.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

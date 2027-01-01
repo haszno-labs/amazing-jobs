@@ -206,9 +206,9 @@ Haszno Score: **65**/100
 
 ## RAB2B (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **68**
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **66**
 
 ## Relm Insurance (1)
 

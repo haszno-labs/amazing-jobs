@@ -388,9 +388,9 @@ Haszno Score: **73**/100
 
 ## Thread Recruitment (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **65**
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **63**
 
 ## Twilio (1)
 

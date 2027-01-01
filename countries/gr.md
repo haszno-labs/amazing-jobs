@@ -110,9 +110,9 @@ Haszno Score: **73**/100
 
 ## SGS (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **72**
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **70**
 
 ## Welo Global (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,041 open jobs
+1,039 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -302,7 +302,7 @@
 - [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **73**
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **73**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **72**
-- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **75**
+- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **70**
 
 ## Budapest V. (3)
 
@@ -486,10 +486,6 @@
 ## Csopak (1)
 
 - [Wine Estate General Manager (Hospitality &amp; Guest Operations)](https://haszno.com/hu/allasok/kulso/794367) – Memoar Estate Kft. – Csopak · **78**
-
-## Csorna (1)
-
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Győri Tankerületi Központ – Csorna · **72**
 
 ## Csömör (4)
 
@@ -888,10 +884,9 @@
 - [Univerzális tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/426099) – Mbh Bank Nyrt. – Hajdúböszörmény · **80**
 - [Fiókvezető - Hajdúböszörmény, Balmazújváros](https://haszno.com/hu/allasok/kulso/392317) – Mbh Bank Nyrt. – Hajdúböszörmény · **80**
 
-## Hajdúnánás (2)
+## Hajdunanas (1)
 
 - [Területi képviselő (Hajdúnánás)](https://haszno.com/hu/allasok/kulso/823262) – IKR Agrár Kft. – Hajdunanas · **78**
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Otp Bank Nyrt. – Hajdúnánás · **76**
 
 ## Hajdusamson (2)
 
@@ -962,7 +957,7 @@
 - [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/831531) – HSP Group – Hungary - Remote · **96**
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – HSP Group – Hungary - Remote · **98**
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Veeva Systems – Hungary - Remote · **80**
-- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – HSP Group – Hungary - Remote · **95**
+- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – HSP Group – Hungary - Remote · **91**
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – HSP Group – Hungary - Remote · **83**
 
 ## Hungary; Ireland; Italy; Poland; Portugal; United Kingdom (1)
@@ -1277,7 +1272,7 @@
 - [Szerelő](https://haszno.com/hu/allasok/kulso/750294) – Hydromax Hungaria Korlátolt Felelősségű Társaság – Makó · **73**
 - [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/754787) – Galla és Társa Kereskedohaz Zrt. – Makó · **85**
 - [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Csongrád-Csanád Megyei Kormányhivatal – Makó · **81**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **82**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **77**
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **75**
 
 ## Marcali (5)
@@ -1963,7 +1958,7 @@
 ## Tata (7)
 
 - [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – WHC Diák Iskolaszövetkezet – Tata · **90**
-- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Ifk Ampron Kft. – Tata · **78**
+- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Ifk Ampron Kft. – Tata · **76**
 - [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tatabányai Tankerületi Központ – Tata · **73**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tatabányai Tankerületi Központ – Tata · **63**
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629754) – Fogaskerekgyar Kft. – Tata · **73**
@@ -2116,7 +2111,7 @@
 
 ## Velence (2)
 
-- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Nemzeti Elelmiszerlanc Biztonsagi Hivatal – Velence · **86**
+- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Nemzeti Elelmiszerlanc Biztonsagi Hivatal – Velence · **81**
 - [Karbantartó csoportvezető (Velence)](https://haszno.com/hu/allasok/kulso/490872) – Rwi Zrt. – Velence · **70**
 
 ## Veroce (1)

@@ -1,6 +1,6 @@
 # India
 
-337 open jobs · 228 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+336 open jobs · 228 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -359,9 +359,9 @@ Haszno Score: **80**/100
 
 ## Cytel (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – India · **65**
+- [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – India · **63**
 
 ## Danaher (2)
 
@@ -433,12 +433,11 @@ Haszno Score: **73**/100
 
 - [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **73**
 
-## Ecolab (2)
+## Ecolab (1)
 
 Haszno Score: **71**/100
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **71**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **70**
 
 ## Eicore (1)
 
@@ -621,9 +620,9 @@ Haszno Score: **78**/100
 
 ## Gusti Leder GmbH (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Customer Support Specialist (Backup Support)](https://haszno.com/hu/allasok/kulso/777813) – India · **85**
+- [Customer Support Specialist (Backup Support)](https://haszno.com/hu/allasok/kulso/777813) – India · **83**
 
 ## Hach (1)
 
@@ -773,9 +772,9 @@ Haszno Score: **75**/100
 
 ## Lighthouse (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Development Manager India](https://haszno.com/hu/allasok/kulso/684569) – India · **68**
+- [Business Development Manager India](https://haszno.com/hu/allasok/kulso/684569) – India · **66**
 
 ## LINC Education (1)
 
@@ -937,11 +936,11 @@ Haszno Score: **76**/100
 
 ## NextGen Healthcare (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Sr. Interoperability &amp; Integration Solutions Advisor](https://haszno.com/hu/allasok/kulso/827446) – India · **73** · 🆕
-- [Sr. Staff Data Engineer](https://haszno.com/hu/allasok/kulso/684478) – India · **68**
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – India · **68**
+- [Sr. Staff Data Engineer](https://haszno.com/hu/allasok/kulso/684478) – India · **66**
+- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – India · **66**
 
 ## Nextpower (1)
 
@@ -981,9 +980,9 @@ Haszno Score: **65**/100
 
 ## Parallel (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Founding Product Marketing Lead](https://haszno.com/hu/allasok/kulso/684554) – India · **70**
+- [Founding Product Marketing Lead](https://haszno.com/hu/allasok/kulso/684554) – India · **68**
 
 ## Parexel (2)
 
@@ -1087,9 +1086,9 @@ Haszno Score: **71**/100
 
 ## R.S.Consultants (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Recruitment Consultant - IT (WFH)](https://haszno.com/hu/allasok/kulso/684584) – India · **65**
+- [Recruitment Consultant - IT (WFH)](https://haszno.com/hu/allasok/kulso/684584) – India · **63**
 
 ## Rackspace US, Inc. (1)
 
@@ -1291,12 +1290,12 @@ Haszno Score: **70**/100
 
 ## Syneos Health India Private Limited (5)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – India · **88** · 🆕
 - [Senior Statistical Programmer](https://haszno.com/hu/allasok/kulso/783819) – India · **88**
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **88**
-- [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **83**
+- [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **81**
 - [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **81**
 
 ## Tarantula.net India Private Limited (1)
@@ -1401,9 +1400,9 @@ Haszno Score: **68**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **85**
+- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **83**
 
 ## Vertis Digital (1)
 

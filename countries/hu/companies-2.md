@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–N](companies.md) · **N–Z**
 
-## Nufarm Hungaria Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Supply Planning Data Analyst](https://haszno.com/hu/allasok/kulso/619635) – Hungary · **68**
-
-## Nurse Kft. (1)
-
-Haszno Score: **70**/100
-
-- [HR vezető](https://haszno.com/hu/allasok/kulso/400879) – Budapest · **70**
-
 ## Nyergesújfalu Város Önkormányzata (1)
 
 Haszno Score: **80**/100
@@ -286,9 +274,9 @@ Haszno Score: **75**/100
 
 - [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostoros · **75**
 
-## Otp Bank Nyrt. (14)
+## Otp Bank Nyrt. (12)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Karcag · **88**
 - [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **88**
@@ -299,8 +287,6 @@ Haszno Score: **82**/100
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **81**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **81**
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **81**
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **76**
-- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **78**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **83**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **83**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **74**
@@ -2340,9 +2326,9 @@ Haszno Score: **78**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **73**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **70**
 
 ## Sugo Food Kft. (1)
 
@@ -3315,10 +3301,10 @@ Haszno Score: **80**/100
 
 ## Tulip Interfaces (6)
 
-Haszno Score: **92**/100
+Haszno Score: **91**/100
 
 - [Solutions Engineer - Life Sciences - EMEA](https://haszno.com/hu/allasok/kulso/595966) – Budapest, Hungary · **89**
-- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **88**
+- [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **83**
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/595964) – Budapest, Hungary · **91**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/595963) – Budapest, Hungary · **91**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/595961) – Budapest, Hungary · **95**
@@ -3653,7 +3639,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85** · 🆕
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85**
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
 - [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **80**
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Hungary - Remote · **80**
@@ -4129,7 +4115,7 @@ Haszno Score: **78**/100
 - [Telefonos Értékesítő (TeleSales)](https://haszno.com/hu/allasok/kulso/829252) – Törökbálint · **82**
 - [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – Budapest · **84** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/819872) – Zalaegerszeg · **84**
-- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84** · 🆕
+- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84**
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82**
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
@@ -4150,7 +4136,7 @@ Haszno Score: **78**/100
 - [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **77**
 - [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **77**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **77**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **72**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

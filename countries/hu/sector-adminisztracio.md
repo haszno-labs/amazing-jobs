@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-313 open jobs · 232 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+312 open jobs · 232 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **73**/100
 
 ## Ayvens (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [SME Account Referent](https://haszno.com/hu/allasok/kulso/591640) – Budapest · **66**
+- [SME Account Referent](https://haszno.com/hu/allasok/kulso/591640) – Budapest · **61**
 
 ## Bajai Szakképzési Centrum (2)
 
@@ -225,13 +225,12 @@ Haszno Score: **71**/100
 
 - [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalasz · **71**
 
-## Budapest Fovaros Kormanyhivatala (5)
+## Budapest Fovaros Kormanyhivatala (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Műemlékfelügyelő](https://haszno.com/hu/allasok/kulso/750308) – Budapest · **85**
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **83**
-- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **73**
 - [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **80**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **75**
 
@@ -578,9 +577,9 @@ Haszno Score: **75**/100
 
 ## HSP Group (1)
 
-Haszno Score: **95**/100
+Haszno Score: **91**/100
 
-- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – Hungary - Remote · **95**
+- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – Hungary - Remote · **91**
 
 ## Huawei Technologies Hungary Kft. (2)
 
@@ -1432,9 +1431,9 @@ Haszno Score: **75**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **77**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **72**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

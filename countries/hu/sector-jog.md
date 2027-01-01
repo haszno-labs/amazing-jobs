@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 50 companies · Haszno Score 77/100
+66 open jobs · 50 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,9 +108,9 @@ Haszno Score: **82**/100
 
 ## Givaudan (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior Regulatory Science Manager Feed (m/f/d)](https://haszno.com/hu/allasok/kulso/764414) – Budapest · **82**
+- [Senior Regulatory Science Manager Feed (m/f/d)](https://haszno.com/hu/allasok/kulso/764414) – Budapest · **77**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 

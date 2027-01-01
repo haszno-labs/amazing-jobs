@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+367 open jobs · 52 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,7 +121,7 @@ Haszno Score: **64**/100
 
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **64**
 
-## Erste Group (36)
+## Erste Group (35)
 
 Haszno Score: **73**/100
 
@@ -130,7 +130,6 @@ Haszno Score: **73**/100
 - [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76**
 - [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Austria · **76**
 - [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **76**
-- [Serviceberater\:in in Ausbildung Alter Markt - Start April…](https://haszno.com/hu/allasok/kulso/621985) – Austria · **71**
 - [Serviceberater\:in in Ausbildung Josefiau - Start April 2027](https://haszno.com/hu/allasok/kulso/620040) – Austria · **71**
 - [Betreuer\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619004) – Austria · **71**
 - [Teamleiter\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619003) – Austria · **71**
@@ -431,7 +430,7 @@ Haszno Score: **67**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **67**
 
-## SPAR Österreich (129)
+## SPAR Österreich (122)
 
 Haszno Score: **75**/100
 
@@ -511,13 +510,6 @@ Haszno Score: **75**/100
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/624440) – Austria · **76**
 - [Mitarbeiter Frischdienst (m/w/d), 25 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/624439) – Austria · **76**
 - [Traineeprogramm Filialleitung - 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/624438) – Austria · **74**
-- [Brot &amp; Gebäck Ausführer (m/w/d), 35 Std./Woche, IM68B](https://haszno.com/hu/allasok/kulso/621967) – Austria · **73**
-- [Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Traboch](https://haszno.com/hu/allasok/kulso/621964) – Austria · **73**
-- [Verkäufer Allrounder (m/w/d) 20-30 Std./Wo - SPAR Knabl,…](https://haszno.com/hu/allasok/kulso/621836) – Austria · **71**
-- [Mitarbeiter Non-Food (m/w/d), 20 - 25 Std./Woche, IM48](https://haszno.com/hu/allasok/kulso/621560) – Austria · **73**
-- [Koch (m/w/d), 40 Std./Woche, IM46G](https://haszno.com/hu/allasok/kulso/621557) – Austria · **73**
-- [Abteilungsleitung Verkauf Feinkost (m/w/d) 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/621555) – Austria · **73**
-- [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/621547) – Austria · **71**
 - [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612024) – Austria · **76**
 - [LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B](https://haszno.com/hu/allasok/kulso/612023) – Austria · **76**
 - [Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30…](https://haszno.com/hu/allasok/kulso/612022) – Austria · **76**

@@ -1352,9 +1352,9 @@ Haszno Score: **70**/100
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **75**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **72**
 
 ## Maxwell Biosystems AG (1)
 
@@ -1991,9 +1991,9 @@ Haszno Score: **75**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **73**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **70**
 
 ## Suvoda (2)
 
@@ -2239,7 +2239,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85** · 🆕
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Hungary · remote · **85**
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
 - [Senior Technical Consultant - R&amp;D Cloud Solutions](https://haszno.com/hu/allasok/kulso/744237) – Hungary · remote · **80**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **78**

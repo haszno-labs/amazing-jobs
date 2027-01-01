@@ -1,6 +1,6 @@
 # France – Franciaország
 
-752 open jobs · 77 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+743 open jobs · 77 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -665,9 +665,9 @@ Haszno Score: **73**/100
 
 ## Ofelia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
+- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **63**
 
 ## Orange S.A. France (240)
 
@@ -944,18 +944,11 @@ Haszno Score: **84**/100
 
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **84**
 
-## RMT Labs (61)
+## RMT Labs (54)
 
 Haszno Score: **70**/100
 
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **74**
-- [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **69**
-- [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621550) – Franta · remote · **69**
-- [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621549) – Franta · remote · **69**
-- [Coordinateur recrutement Senior (H/F)](https://haszno.com/hu/allasok/kulso/621539) – Franta · remote · **69**
-- [Coordinateur recrutement Senior (H/F)](https://haszno.com/hu/allasok/kulso/621538) – Franta · **71**
-- [Recruteur IT Senior (H/F)](https://haszno.com/hu/allasok/kulso/621487) – Franta · remote · **69**
-- [Talent Sourcer Senior (H/F)](https://haszno.com/hu/allasok/kulso/621486) – Franta · remote · **69**
 - [Ingénieur MLOps confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618847) – Franta · remote · **69**
 - [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618846) – Franta · remote · **69**
 - [Responsable IA (H/F)](https://haszno.com/hu/allasok/kulso/618795) – Franta · remote · **69**
@@ -1047,12 +1040,10 @@ Haszno Score: **68**/100
 - [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **68**
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **68**
 
-## Skillbourg (11)
+## Skillbourg (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/621480) – Franta · remote · **75**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/621479) – Franta · remote · **75**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **72**
 - [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74**
 - [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72**

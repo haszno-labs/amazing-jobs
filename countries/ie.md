@@ -163,10 +163,10 @@ Haszno Score: **77**/100
 
 ## OpenText (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **62**
 
 ## Reddit (1)
 

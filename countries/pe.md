@@ -52,10 +52,10 @@ Haszno Score: **75**/100
 
 ## BairesDev (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Agentic AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783069) – Peru · remote · **80**
-- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80**
+- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **75**
 - [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **73**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **73**
 

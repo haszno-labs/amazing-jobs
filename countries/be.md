@@ -1,6 +1,6 @@
 # Belgium
 
-249 open jobs · 39 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+241 open jobs · 39 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,18 +294,13 @@ Haszno Score: **70**/100
 
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **70**
 
-## RMT Labs (16)
+## RMT Labs (11)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – Belgia · remote · **76**
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – Belgia · remote · **74**
 - [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **72**
-- [Juriste protection des données (RGPD) Senior (H/F)](https://haszno.com/hu/allasok/kulso/621554) – Belgia · remote · **69**
-- [Juriste protection des données (RGPD) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/621553) – Belgia · remote · **69**
-- [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621552) – Belgia · **71**
-- [Contrôleur de gestion Junior (H/F)](https://haszno.com/hu/allasok/kulso/621541) – Belgia · remote · **69**
-- [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621540) – Belgia · remote · **69**
 - [Medior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617043) – Belgia · **71**
 - [Junior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617040) – Belgia · remote · **69**
 - [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/617039) – Belgia · **73**
@@ -315,12 +310,10 @@ Haszno Score: **71**/100
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
 
-## Skillbourg (42)
+## Skillbourg (40)
 
 Haszno Score: **73**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/621482) – Belgia · remote · **75**
-- [Accountant](https://haszno.com/hu/allasok/kulso/621477) – Belgia · remote · **75**
 - [Développeur Java confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544015) – Belgia · remote · **72**
 - [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544012) – Belgia · **74**
 - [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544009) – Belgia · **74**
@@ -427,11 +420,10 @@ Haszno Score: **73**/100
 - [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
 - [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**
 
-## UZ Leuven (9)
+## UZ Leuven (8)
 
 Haszno Score: **74**/100
 
-- [Jobstudent verpleegkundige doorheen het academiejaar](https://haszno.com/hu/allasok/kulso/710131) – Belgia · **73**
 - [Medisch laboratoriumtechnoloog - stamcelbloedbank en…](https://haszno.com/hu/allasok/kulso/670611) – Belgia · **74**
 - [Operationeel afdelingshoofd logistiek en mobiliteit](https://haszno.com/hu/allasok/kulso/670610) – Belgia · **74**
 - [Stafmedewerker genetische diagnostiek](https://haszno.com/hu/allasok/kulso/670609) – Belgia · **74**

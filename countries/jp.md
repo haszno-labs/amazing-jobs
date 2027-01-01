@@ -27,9 +27,9 @@ Haszno Score: **79**/100
 
 ## Aghanim (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **71**
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **69**
 
 ## Agilent Technologies (2)
 
@@ -46,9 +46,9 @@ Haszno Score: **63**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **72**
+- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **70**
 
 ## AsiaLocalize (1)
 

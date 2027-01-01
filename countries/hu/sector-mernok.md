@@ -529,9 +529,9 @@ Haszno Score: **78**/100
 
 ## Ifk Ampron Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Tata · **78**
+- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Tata · **76**
 
 ## Ipackchem Kft. (1)
 

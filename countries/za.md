@@ -113,9 +113,9 @@ Haszno Score: **74**/100
 
 ## Motorola Solutions (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **72**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **70**
 
 ## Parexel (1)
 

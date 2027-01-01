@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -754,9 +754,9 @@ Haszno Score: **67**/100
 
 ## Ideella fören Skyddsvärnet-anno 1910 med firma S (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Sommarvikarier sökes](https://haszno.com/hu/allasok/kulso/541188) – Lund · **69**
+- [Sommarvikarier sökes](https://haszno.com/hu/allasok/kulso/541188) – Lund · **66**
 
 ## Idrottens Bingo i Göteborg AB (1)
 

@@ -97,9 +97,9 @@ Haszno Score: **71**/100
 
 ## ALGAR (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **70**
+- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **68**
 - [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – Brazil · **68**
 
 ## Aliare (1)
@@ -264,9 +264,9 @@ Haszno Score: **73**/100
 
 ## Central Ailos (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **65**
+- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **63**
 
 ## Cheesecake Labs (1)
 
@@ -336,9 +336,9 @@ Haszno Score: **73**/100
 
 ## Concurrences (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **68**
+- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **66**
 
 ## Conetic Group (1)
 
@@ -555,9 +555,9 @@ Haszno Score: **73**/100
 
 ## Grupo RBS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **65**
+- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **63**
 
 ## Grupo TD consulting (1)
 
@@ -585,9 +585,9 @@ Haszno Score: **70**/100
 
 ## Hand Talk (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **68**
+- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **66**
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **66**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **66**
 
@@ -1217,10 +1217,10 @@ Haszno Score: **70**/100
 
 ## VINCI Energies (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [TECNICO DE PLANEJAMENTO](https://haszno.com/hu/allasok/kulso/802521) – Brazil · **63**
-- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **58**
+- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **56**
 
 ## Virtustant (1)
 

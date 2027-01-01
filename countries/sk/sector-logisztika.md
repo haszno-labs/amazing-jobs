@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-152 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+151 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -572,12 +572,11 @@ Haszno Score: **55**/100
 
 - [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **55**
 
-## Talent Solutions, s.r.o. (2)
+## Talent Solutions, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
 - [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Bratislava · **86** · 🆕
-- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/579389) – Bratislava · **81**
 
 ## TB transport s.r.o. (1)
 

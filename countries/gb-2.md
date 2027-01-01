@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,652 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,651 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1244,9 +1244,9 @@ Haszno Score: **81**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **83**
+- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **81**
 
 ## Synergy Plus Recruitment Ltd (1)
 
@@ -1709,10 +1709,10 @@ Haszno Score: **82**/100
 
 ## TJX (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77**
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **72**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **70**
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **70**
 
 ## TLTP Education (7)

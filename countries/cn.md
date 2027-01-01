@@ -53,9 +53,9 @@ Haszno Score: **66**/100
 
 ## Aghanim (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **71**
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **69**
 
 ## Agilent Technologies (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **73**/100
 
 ## EverAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **80**
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **78**
 
 ## Fortive (1)
 
@@ -320,9 +320,9 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **83**
+- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **81**
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **81**
 
 ## TCL.Online Services Incorporated (1)

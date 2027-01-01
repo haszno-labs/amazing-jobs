@@ -24,9 +24,9 @@ Haszno Score: **74**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **68**
+- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **66**
 
 ## Mindrift (4)
 

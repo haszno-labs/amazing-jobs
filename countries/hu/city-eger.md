@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-19 open jobs · 14 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+18 open jobs · 14 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,11 @@ Haszno Score: **81**/100
 - [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80**
 - [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **82**
 
-## Egri Tankerületi Központ (2)
+## Egri Tankerületi Központ (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
 
 ## Emerson Automation Fcp Kft. (1)
 

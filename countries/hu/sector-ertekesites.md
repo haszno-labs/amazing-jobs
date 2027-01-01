@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-449 open jobs · 263 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+449 open jobs · 263 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Tenengroup Ltd. – Hungary · remote · **84** · 🆕
@@ -26,8 +26,6 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Shell Hungary Kereskedelmi Zrt. – Balatonfüred · **85** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
 - [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
-- [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – iBanFirst – Budapest · **73** · 🆕
-- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – MVM – Szeged · **82** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -743,7 +741,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – Budapest · **73** · 🆕
+- [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – Budapest · **73**
 
 ## Ibo Szivattyu Kft. (1)
 
@@ -777,9 +775,9 @@ Haszno Score: **70**/100
 
 ## INNIO Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **72**
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **67**
 
 ## Interspar (2)
 
@@ -1150,7 +1148,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – Szeged · **82** · 🆕
+- [Tömeges kisüzleti értékesítési menedzser](https://haszno.com/hu/allasok/kulso/816672) – Szeged · **82**
 
 ## Mvm Next Energiakereskedelmi Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-393 open jobs · 236 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+393 open jobs · 236 companies · Haszno Score 71/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **76**/100
 
 ## Alteryx (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **65**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **63**
 
 ## Altra (1)
 
@@ -175,9 +175,9 @@ Haszno Score: **75**/100
 
 ## Arista Networks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **75**
+- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **73**
 
 ## Asana (1)
 
@@ -469,11 +469,11 @@ Haszno Score: **73**/100
 
 ## Estoras Group of Companies (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **68**
-- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **68**
-- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **68**
+- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **66**
+- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **66**
+- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **66**
 
 ## Ethicrithm (1)
 
@@ -1187,9 +1187,9 @@ Haszno Score: **70**/100
 
 ## Resource Environmental Solutions LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **73**
+- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **71**
 
 ## Revolution Medicines (1)
 
@@ -1347,10 +1347,10 @@ Haszno Score: **73**/100
 
 ## TELUS (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – Canada · **73** · 🆕
-- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **68**
+- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **66**
 
 ## Tenable (1)
 
@@ -1379,9 +1379,9 @@ Haszno Score: **69**/100
 
 ## Thomson Reuters (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
+- [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **73**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **73**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **73**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **73**
@@ -1494,9 +1494,9 @@ Haszno Score: **72**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **80**
+- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **78**
 
 ## Vision33 (1)
 

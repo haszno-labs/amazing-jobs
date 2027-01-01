@@ -1,6 +1,6 @@
 # Saudi Arabia – Szaúd-Arábia
 
-12 open jobs · 10 companies · Haszno Score 73/100
+12 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,15 +18,15 @@ Haszno Score: **72**/100
 
 ## DA Hospitality (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [F&amp;B Procurement Manager](https://haszno.com/hu/allasok/kulso/684540) – Saudi Arabia · **65**
+- [F&amp;B Procurement Manager](https://haszno.com/hu/allasok/kulso/684540) – Saudi Arabia · **63**
 
 ## DataRobot (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **70**
+- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **68**
 
 ## dell (1)
 

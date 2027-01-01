@@ -15,9 +15,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **71**
+- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **69**
 
 ## AIA KOREA (1)
 
@@ -81,12 +81,12 @@ Haszno Score: **73**/100
 
 ## GitLab (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – South Korea · remote · **81**
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **78**
-- [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **78**
-- [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **76**
+- [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **76**
+- [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **74**
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **76**
 
 ## Google (1)

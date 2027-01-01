@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (242)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (241)
 
 - [Personlig Assistent centralt Åmål](https://haszno.com/hu/allasok/kulso/834866) – Hemmalaget Assistans Aktiebolag – Åmål · **72** · 🆕
 - [Elevassistent, anpassad grundskola Ersboda](https://haszno.com/hu/allasok/kulso/834867) – Umeå kommun – Umeå · **76** · 🆕
@@ -48,7 +48,7 @@
 - [Operativ butiksansvarig till Hamnplan 5 i Visby sommaren 2027](https://haszno.com/hu/allasok/kulso/828118) – Skeppet i Visby Aktiebolag – Gotland · **72** · 🆕
 - [Städare/Lokalvårdare - Virent Örebro](https://haszno.com/hu/allasok/kulso/828125) – Virent Sverige AB – Örebro · **77** · 🆕
 - [MAX Hörby söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828126) – Max Burgers Aktiebolag – Hörby · **76** · 🆕
-- … 202 more, marked 🆕 in the company list (all parts)
+- … 201 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1316,9 +1316,9 @@ Haszno Score: **65**/100
 
 ## Aluh taxi AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Taxi förare söks omgånde, Bra lön / Tim lön/ hel / del tid](https://haszno.com/hu/allasok/kulso/681916) – Uppsala · **65**
+- [Taxi förare söks omgånde, Bra lön / Tim lön/ hel / del tid](https://haszno.com/hu/allasok/kulso/681916) – Uppsala · **63**
 
 ## Alvesta kommun (1)
 
@@ -4625,9 +4625,9 @@ Haszno Score: **72**/100
 
 ## Empir Industry AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Säljare &amp; affärsutvecklare – TRUE OT Backup för industrin](https://haszno.com/hu/allasok/kulso/681914) – Göteborg · **72**
+- [Säljare &amp; affärsutvecklare – TRUE OT Backup för industrin](https://haszno.com/hu/allasok/kulso/681914) – Göteborg · **70**
 
 ## Emploid AB (8)
 
@@ -4789,7 +4789,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Junior Strategy and Operations Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/816840) – Stockholm · **84** · 🆕
+- [Junior Strategy and Operations Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/816840) – Stockholm · **84**
 - [Implementation Lead \| Early Career Program](https://haszno.com/hu/allasok/kulso/813835) – Stockholm · **84**
 - [Corporate Finance Analyst \| Early Career Program](https://haszno.com/hu/allasok/kulso/812157) – Stockholm · **84**
 - [Packet Core Customer Support Engineer](https://haszno.com/hu/allasok/kulso/774440) – Stockholm · **86**
@@ -5515,9 +5515,9 @@ Haszno Score: **77**/100
 
 ## Focus lots &amp; Transport i Jönköping Kommanditbolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [CE Chaufförer sökes till Jönköping](https://haszno.com/hu/allasok/kulso/681915) – Jönköping · **64**
+- [CE Chaufförer sökes till Jönköping](https://haszno.com/hu/allasok/kulso/681915) – Jönköping · **62**
 
 ## FolCon AB (1)
 

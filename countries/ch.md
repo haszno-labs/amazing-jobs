@@ -120,9 +120,9 @@ Haszno Score: **77**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **78**
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **76**
 
 ## Eth (7)
 

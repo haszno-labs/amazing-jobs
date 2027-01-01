@@ -16,9 +16,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **71**
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **69**
 
 ## Arc'teryx (1)
 
@@ -110,6 +110,6 @@ Haszno Score: **70**/100
 
 ## YCP (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **70**
+- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **68**

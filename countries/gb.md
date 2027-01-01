@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,652 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,651 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1536,9 +1536,9 @@ Haszno Score: **75**/100
 
 ## Canadian Solar EMEA GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **81**
+- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **79**
 
 ## Candidate Source - TEAM (1)
 
@@ -1812,12 +1812,6 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Senior / Principal Product Manager (m/f/d) - US Marketplace Experience](https://haszno.com/hu/allasok/kulso/763092) – United Kingdom · **68**
-
-## Chubb (1)
-
-Haszno Score: **68**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **68**
 
 ## Churchill Howard Limited (1)
 
@@ -2524,12 +2518,12 @@ Haszno Score: **73**/100
 
 ## Dust (4)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Technical Solutions Engineer, Pre-Sales (UK)](https://haszno.com/hu/allasok/kulso/162201) – London · **87**
 - [Sales Manager, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162195) – London · **87**
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/162194) – London · **87**
-- [GTM Lead, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162192) – London · **84**
+- [GTM Lead, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162192) – London · **79**
 
 ## DXC Technology (1)
 
@@ -2545,9 +2539,9 @@ Haszno Score: **71**/100
 
 ## e-STORAGE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684513) – United Kingdom · **73**
+- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684513) – United Kingdom · **71**
 
 ## E.ON (1)
 
@@ -2814,9 +2808,9 @@ Haszno Score: **85**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **78**
+- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **76**
 
 ## Ema (2)
 
@@ -3245,9 +3239,9 @@ Haszno Score: **78**/100
 
 ## Fortis Hayes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Public Relations and Public Affairs](https://haszno.com/hu/allasok/kulso/684560) – United Kingdom · **65**
+- [Director of Public Relations and Public Affairs](https://haszno.com/hu/allasok/kulso/684560) – United Kingdom · **63**
 
 ## Fortune Brands Innovations Inc (1)
 
@@ -3471,8 +3465,8 @@ Haszno Score: **81**/100
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83**
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/693698) – UK Only · remote · **79**
-- [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – United Kingdom · remote · **83**
-- [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/688517) – United Kingdom · remote · **85**
+- [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – United Kingdom · remote · **81**
+- [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/688517) – United Kingdom · remote · **83**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/665657) – United Kingdom · remote · **81**
 - [Manager, Support Engineering (EMEA)](https://haszno.com/hu/allasok/kulso/665652) – United Kingdom · remote · **79**
 - [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – United Kingdom · **73**
@@ -4703,7 +4697,7 @@ Haszno Score: **84**/100
 Haszno Score: **72**/100
 
 - [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – United Kingdom · **77**
-- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **72**
+- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **70**
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **70**
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **70**
 
@@ -5111,9 +5105,9 @@ Haszno Score: **72**/100
 
 ## LT Selection (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Apprenticeship Tutor - Business Administrator Level 3 and Customer Service Speci](https://haszno.com/hu/allasok/kulso/684550) – United Kingdom · **65**
+- [Apprenticeship Tutor - Business Administrator Level 3 and Customer Service Speci](https://haszno.com/hu/allasok/kulso/684550) – United Kingdom · **63**
 
 ## Luma Education Recruitment Ltd (1)
 
@@ -7385,9 +7379,9 @@ Haszno Score: **75**/100
 
 ## Recruitee (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **72**
+- [Customer Success Engineer UK](https://haszno.com/hu/allasok/kulso/684523) – United Kingdom · **70**
 
 ## Recruitment Helpline (2)
 

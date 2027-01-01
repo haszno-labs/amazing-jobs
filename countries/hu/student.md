@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-613 open jobs · 138 companies · Haszno Score 79/100 · 🆕 36 new in 24 h
+609 open jobs · 137 companies · Haszno Score 79/100 · 🆕 36 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -154,12 +154,6 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **75**
-
-## Budapest Fovaros Kormanyhivatala (1)
-
-Haszno Score: **73**/100
-
-- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **73**
 
 ## Budapest Főváros XIII. kerületi Polgármesteri Hivatal (1)
 
@@ -316,12 +310,11 @@ Haszno Score: **80**/100
 
 - [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **80**
 
-## Egri Tankerületi Központ (2)
+## Egri Tankerületi Központ (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
 
 ## Érdi Tankerületi Központ (3)
 
@@ -406,15 +399,14 @@ Haszno Score: **80**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **80**
 
-## Győri Tankerületi Központ (5)
+## Győri Tankerületi Központ (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **77**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **72**
 
 ## Győrladaméri Kismanó Bölcsőde (1)
 
@@ -697,9 +689,9 @@ Haszno Score: **77**/100
 
 - [Gondozó, segédgondozó](https://haszno.com/hu/allasok/kulso/779497) – Budakeszi · **77**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (10)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (9)
 
-Haszno Score: **89**/100
+Haszno Score: **90**/100
 
 - [Mozdonyvezető-gyakornok](https://haszno.com/hu/allasok/kulso/827504) – Zalaegerszeg · **92**
 - [Működéstámogató](https://haszno.com/hu/allasok/kulso/827503) – Fót · **92**
@@ -710,7 +702,6 @@ Haszno Score: **89**/100
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **80**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 
@@ -977,9 +968,9 @@ Haszno Score: **76**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **86**
+- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **81**
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **81**
 
 ## Nemzeti Kommunikációs Hivatal (1)
@@ -1130,9 +1121,9 @@ Haszno Score: **83**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **73**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **70**
 
 ## Suzuki (1)
 

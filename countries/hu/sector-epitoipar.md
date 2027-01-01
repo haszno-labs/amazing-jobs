@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-307 open jobs · 207 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+305 open jobs · 206 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -326,12 +326,6 @@ Haszno Score: **80**/100
 
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **80**
 
-## Egri Tankerületi Központ (1)
-
-Haszno Score: **70**/100
-
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
-
 ## Ekisz Kft. (1)
 
 Haszno Score: **65**/100
@@ -493,12 +487,11 @@ Haszno Score: **73**/100
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Győr · **73**
 
-## Győri Tankerületi Központ (2)
+## Győri Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **72**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 
