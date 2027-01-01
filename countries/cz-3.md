@@ -351,13 +351,13 @@ Haszno Score: **63**/100
 
 ## Publicis Groupe (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **64**
 - [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **67**
 - [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **67**
-- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **74**
-- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **74**
+- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **71**
+- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **71**
 
 ## Půjčovna MARENT s. r. o. (1)
 
@@ -975,9 +975,9 @@ Haszno Score: **62**/100
 
 ## REMIVA, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Skladník/ce](https://haszno.com/hu/allasok/kulso/559932) – Chropyně · **70**
+- [Skladník/ce](https://haszno.com/hu/allasok/kulso/559932) – Chropyně · **67**
 
 ## REMONT-STAV INVEST s.r.o. (1)
 
@@ -2443,9 +2443,9 @@ Haszno Score: **74**/100
 
 ## Shenkal s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Obsluha v zařízeních rychlého občerstvení (m/ž)](https://haszno.com/hu/allasok/kulso/564147) – Frenštát pod Radhoštěm · **66**
+- [Obsluha v zařízeních rychlého občerstvení (m/ž)](https://haszno.com/hu/allasok/kulso/564147) – Frenštát pod Radhoštěm · **63**
 
 ## Shift Cargo s.r.o. (1)
 
@@ -2955,9 +2955,9 @@ Haszno Score: **66**/100
 
 ## SlidesLive (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Junior SDR na 20 h týdně – z domova, kdykoli, i na rodičovskou](https://haszno.com/hu/allasok/kulso/542140) – Czechia · remote · **66**
+- [Junior SDR na 20 h týdně – z domova, kdykoli, i na rodičovskou](https://haszno.com/hu/allasok/kulso/542140) – Czechia · remote · **61**
 
 ## Slinerenovation s.r.o. (1)
 
@@ -5111,9 +5111,9 @@ Haszno Score: **60**/100
 
 ## TED Work s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Obsluha strojů na výrobu a zpracování výrobků z plastu](https://haszno.com/hu/allasok/kulso/564242) – Zlín · **63**
+- [Obsluha strojů na výrobu a zpracování výrobků z plastu](https://haszno.com/hu/allasok/kulso/564242) – Zlín · **60**
 
 ## TEDOM a.s. (2)
 
@@ -6329,9 +6329,9 @@ Haszno Score: **64**/100
 
 ## uLékaře.cz s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **70**
+- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **65**
 - [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **77**
 
 ## ULLMANNA (1)
@@ -7598,9 +7598,9 @@ Haszno Score: **75**/100
 
 ## VŘÍDLO, výrobní družstvo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Účetní finanční m/ž](https://haszno.com/hu/allasok/kulso/558901) – Karlovy Vary · **65**
+- [Účetní finanční m/ž](https://haszno.com/hu/allasok/kulso/558901) – Karlovy Vary · **62**
 
 ## Vris s.r.o. (1)
 
@@ -9011,9 +9011,9 @@ Haszno Score: **46**/100
 
 ## Základní škola, Hradec Králové, tř. SNP 694 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/615041) – Hradec Králové · **65**
+- [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/615041) – Hradec Králové · **62**
 
 ## Základní škola, mateřská škola a dětské jesle Moudrá sova s.r.o. (2)
 

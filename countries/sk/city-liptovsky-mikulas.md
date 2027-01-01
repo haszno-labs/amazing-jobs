@@ -153,9 +153,9 @@ Haszno Score: **81**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Junior Nákupca / Nákupkyňa pre výrobu](https://haszno.com/hu/allasok/kulso/544412) – Liptovský Mikuláš · **64**
+- [Junior Nákupca / Nákupkyňa pre výrobu](https://haszno.com/hu/allasok/kulso/544412) – Liptovský Mikuláš · **59**
 - [ISO špecialista/ka systému kvality](https://haszno.com/hu/allasok/kulso/543744) – Liptovský Mikuláš · **73**
 
 ## Lynnfield s. r. o. (1)
@@ -209,9 +209,9 @@ Haszno Score: **81**/100
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Vedúci/a predajne - NEW YORKER - Liptovský Mikuláš (Stop Shop)](https://haszno.com/hu/allasok/kulso/582483) – Liptovský Mikuláš · **76**
+- [Vedúci/a predajne - NEW YORKER - Liptovský Mikuláš (Stop Shop)](https://haszno.com/hu/allasok/kulso/582483) – Liptovský Mikuláš · **71**
 
 ## Prima Slovakia s.r.o. (6)
 
@@ -258,9 +258,9 @@ Haszno Score: **80**/100
 
 ## Slovak Telekom, a.s. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Špecialista/ špecialistka na fixné siete a služby - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/592749) – Liptovský Mikuláš · **60**
+- [Špecialista/ špecialistka na fixné siete a služby - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/592749) – Liptovský Mikuláš · **55**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

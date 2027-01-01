@@ -57,10 +57,10 @@ Haszno Score: **71**/100
 
 ## Xinquan Slovakia Automotive Trim s. r. o. (7)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/574945) – K letisku, Barca · **69**
-- [Nástrojár/Nástrojárka](https://haszno.com/hu/allasok/kulso/574941) – K letisku, Barca · **62**
+- [Nástrojár/Nástrojárka](https://haszno.com/hu/allasok/kulso/574941) – K letisku, Barca · **57**
 - [Materiálový plánovač/Materiálová plánovačka](https://haszno.com/hu/allasok/kulso/574927) – K letisku, Barca · **73**
 - [Technik/Technička kvality](https://haszno.com/hu/allasok/kulso/574919) – K letisku, Barca · **71**
 - [Supervízor/Supervízorka výroby](https://haszno.com/hu/allasok/kulso/574907) – K letisku, Barca · **73**

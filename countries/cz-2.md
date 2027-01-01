@@ -1891,9 +1891,9 @@ Haszno Score: **64**/100
 
 ## Journi (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **63**
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **65**
 
 ## Jozef Sochuĺák Autodoprava (3)
 
@@ -4140,9 +4140,9 @@ Haszno Score: **69**/100
 
 ## LI GUO s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [POMOCNÍ KUCHAŘI](https://haszno.com/hu/allasok/kulso/615203) – Třebíč · **70**
+- [POMOCNÍ KUCHAŘI](https://haszno.com/hu/allasok/kulso/615203) – Třebíč · **67**
 
 ## LIBAN GROUP s.r.o. (1)
 
@@ -4247,9 +4247,9 @@ Haszno Score: **67**/100
 
 ## LINGUA UNIVERSAL soukromá základní škola a mateřská škola s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [učitelé na 1. stupni základních škol a učitelé v oblasti předškolní výchovy](https://haszno.com/hu/allasok/kulso/564270) – Litoměřice · **63**
+- [učitelé na 1. stupni základních škol a učitelé v oblasti předškolní výchovy](https://haszno.com/hu/allasok/kulso/564270) – Litoměřice · **60**
 
 ## LINK86 s.r.o. (1)
 
@@ -5095,8 +5095,8 @@ Haszno Score: **79**/100
 - [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **72**
 - [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **81**
 - [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **79**
-- [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **70**
-- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **72**
+- [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **65**
+- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **67**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **70**
 - [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **72**
 - [Projektant energetických staveb \| vhodné i pro absolventy](https://haszno.com/hu/allasok/kulso/545024) – Moravskoslezský kraj · **72**
@@ -5140,10 +5140,10 @@ Haszno Score: **79**/100
 - [Výrobní dělník/ce \| Krupka \| Až 15 000 Kč \| Pouze 7 směn měsíčně](https://haszno.com/hu/allasok/kulso/544582) – Krupka · **72**
 - [Operátor skladu - Letohrad - jen 2 směny a kariérní růst!](https://haszno.com/hu/allasok/kulso/544581) – Pardubický kraj · **72**
 - [Projektový manažer stavebních zakázek \| Ostrava](https://haszno.com/hu/allasok/kulso/544580) – Moravskoslezský kraj · **70**
-- [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **74**
+- [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **69**
 - [Vydělej si na Vánoce v tiskárně na Chodově! 200 Kč/hod](https://haszno.com/hu/allasok/kulso/544578) – Praha · **68**
 - [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **72**
-- [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **74**
+- [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **69**
 - [Specialista zákaznické podpory pro logistiku a výrobu](https://haszno.com/hu/allasok/kulso/544575) – Jihomoravský kraj · **70**
 - [PLC &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/544574) – Zlínský kraj · **79**
 - [Technický dozor investora \| Ostrava \| pozemní stavby](https://haszno.com/hu/allasok/kulso/544573) – Moravskoslezský kraj · **77**
@@ -9969,9 +9969,9 @@ Haszno Score: **67**/100
 
 ## Platinum Work s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Obsluha ostatních stacionárních strojů a zařízení](https://haszno.com/hu/allasok/kulso/559714) – Kdyně · **67**
+- [Obsluha ostatních stacionárních strojů a zařízení](https://haszno.com/hu/allasok/kulso/559714) – Kdyně · **64**
 
 ## Plavec Media (1)
 

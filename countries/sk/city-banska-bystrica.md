@@ -93,7 +93,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **69**/100
 
-- [Riaditeľ/ka odboru cestnej infraštruktúry](https://haszno.com/hu/allasok/kulso/587126) – Banská Bystrica · **67**
+- [Riaditeľ/ka odboru cestnej infraštruktúry](https://haszno.com/hu/allasok/kulso/587126) – Banská Bystrica · **62**
 - [Odborný/á referent/ka pre investície – pozemné stavby](https://haszno.com/hu/allasok/kulso/581842) – Banská Bystrica · **71**
 - [Odborný/á referent/ka pre investície - cyklodoprava](https://haszno.com/hu/allasok/kulso/581828) – Banská Bystrica · **71**
 - [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **70**
@@ -185,10 +185,10 @@ Haszno Score: **72**/100
 
 ## Cresto Safety s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **70**
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **70**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **65**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **65**
 
 ## CUS - Centrum účtovníkov Slovenska, s.r.o (1)
 
@@ -307,9 +307,9 @@ Haszno Score: **74**/100
 
 ## Fio banka, a. s., pobočka zahraničnej banky (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **77**
+- [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **72**
 
 ## Foodlovers s.r.o. (1)
 
@@ -844,9 +844,9 @@ Haszno Score: **81**/100
 
 ## Wesconi s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **66**
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **68**
 
 ## WOODCOTE GROUP a.s. (1)
 

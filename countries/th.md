@@ -1,17 +1,20 @@
 # Thailand – Thaiföld
 
-28 open jobs · 14 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+31 open jobs · 14 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Bjak – Thailand · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Bjak – Thailand · **80** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Bjak – Thailand · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Bjak – Thailand · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Bjak – Thailand · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Bjak – Thailand · **80** · 🆕
+- [CEO Office - AI Neobank App](https://haszno.com/hu/allasok/kulso/829038) – Bjak – Thailand · remote · **78** · 🆕
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/829041) – Bjak – Thailand · remote · **76** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Bjak – Thailand · **80** · 🆕
 - [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Welo Global – Thailand · **80** · 🆕
 - [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **73** · 🆕
@@ -28,10 +31,13 @@ Haszno Score: **80**/100
 
 - [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Thailand · remote · **80**
 
-## Bjak (12)
+## Bjak (15)
 
 Haszno Score: **76**/100
 
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/829041) – Thailand · remote · **76** · 🆕
+- [CEO Office - AI Neobank App](https://haszno.com/hu/allasok/kulso/829038) – Thailand · remote · **78** · 🆕
+- [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Thailand · remote · **76** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Thailand · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Thailand · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Thailand · **80** · 🆕

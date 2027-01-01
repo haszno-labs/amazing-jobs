@@ -10,15 +10,15 @@
 
 ## Aiducation International (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Board Member for Enterprise Risk, Internal Audit and Legal](https://haszno.com/hu/allasok/kulso/657418) – Kenya · **63**
+- [Board Member for Enterprise Risk, Internal Audit and Legal](https://haszno.com/hu/allasok/kulso/657418) – Kenya · **65**
 
 ## BRAC INTERNATIONAL (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – Kenya · **63**
+- [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – Kenya · **65**
 
 ## Career Directions Limited (CDL) (1)
 

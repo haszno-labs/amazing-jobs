@@ -55,9 +55,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **56**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **58**
 
 ## Dr. Paws (1)
 

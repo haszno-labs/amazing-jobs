@@ -160,6 +160,6 @@ Haszno Score: **69**/100
 
 ## WHC Slovakia s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **72**
+- [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **67**

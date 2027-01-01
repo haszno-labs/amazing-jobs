@@ -49,9 +49,9 @@ Haszno Score: **77**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **66**
+- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **61**
 - [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **73**
 
 ## Duna Electronics, s.r.o. (2)
@@ -161,9 +161,9 @@ Haszno Score: **81**/100
 
 ## STEELTEC s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **68**
+- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **65**
 
 ## Tatra banka, a.s. (2)
 
@@ -174,9 +174,9 @@ Haszno Score: **80**/100
 
 ## TAURIS, a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Komárno skrátený 5 hod. úväzok](https://haszno.com/hu/allasok/kulso/574800) – Komárno · **81**
+- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Komárno skrátený 5 hod. úväzok](https://haszno.com/hu/allasok/kulso/574800) – Komárno · **76**
 
 ## TEDi Betriebs s.r.o. (1)
 

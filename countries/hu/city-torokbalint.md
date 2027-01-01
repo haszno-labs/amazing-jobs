@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-22 open jobs · 11 companies · Haszno Score 74/100
+23 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **75**/100
 
 ## Trend Butor Studio Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78**
+- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **76**
 
 ## WHC Diák Iskolaszövetkezet (1)
 
@@ -52,10 +52,11 @@ Haszno Score: **90**/100
 
 - [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
 
-## wherewework Jobs (5)
+## wherewework Jobs (6)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Telefonos Értékesítő (TeleSales)](https://haszno.com/hu/allasok/kulso/829252) – Törökbálint · **82**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **75**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **73**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**

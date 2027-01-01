@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+72 open jobs · 51 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
 - [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
-- [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
 
 ## AgileEngine (1)
 
@@ -67,15 +66,15 @@ Haszno Score: **70**/100
 
 ## Caylent (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **64**
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **66**
 
 ## Codekeeper (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **77**
+- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **75**
 
 ## CommandLink (1)
 
@@ -85,9 +84,9 @@ Haszno Score: **75**/100
 
 ## CommIT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **75**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/793664) – Argentina · **77**
 
 ## Community Sports Partners (1)
 
@@ -186,9 +185,9 @@ Haszno Score: **75**/100
 
 ## Mize (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Argentina · **75** · 🆕
+- [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Argentina · **70**
 
 ## Pomelo (1)
 
@@ -204,9 +203,9 @@ Haszno Score: **68**/100
 
 ## R/GA Careers Page (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **63**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **65**
 
 ## RAB2B (1)
 
@@ -268,11 +267,11 @@ Haszno Score: **77**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **68**
-- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **68**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **68**
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **70**
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
 ## Syneos Health India Private Limited (3)
 

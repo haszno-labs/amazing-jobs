@@ -1,12 +1,19 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,474 open jobs · 1,267 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+3,476 open jobs · 1,267 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Global Talent Co. (2)
+
+Haszno Score: **71**/100
+
+- [German-Speaking Telesales Agent](https://haszno.com/hu/allasok/kulso/454871) – Hungary, Romania, Türkiye · remote · **73**
+- [German-Speaking Customer Service Agent](https://haszno.com/hu/allasok/kulso/399305) – remote · **68**
 
 ## The Guestbook (1)
 
@@ -422,9 +429,9 @@ Haszno Score: **80**/100
 
 ## Upway (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Customer Care - Bike Expert (Freelance)](https://haszno.com/hu/allasok/kulso/762741) – remote · **67**
+- [Customer Care - Bike Expert (Freelance)](https://haszno.com/hu/allasok/kulso/762741) – remote · **64**
 
 ## UserGems 💎 (1)
 
@@ -877,9 +884,9 @@ Haszno Score: **72**/100
 
 ## Weflow (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **72**
+- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**
 
 ## Weiler Consult GmbH (1)
 
@@ -912,7 +919,7 @@ Haszno Score: **78**/100
 - [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
 - [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
 - [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
-- [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **74**
+- [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **71**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **78**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
@@ -1134,9 +1141,9 @@ Haszno Score: **67**/100
 
 ## Xsolla (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **76**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **78**
 
 ## XTEL (4)
 

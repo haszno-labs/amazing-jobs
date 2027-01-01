@@ -52,9 +52,9 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **78**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **75**
 
 ## Mikro Roll Kft. (1)
 

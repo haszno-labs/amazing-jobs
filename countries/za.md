@@ -18,9 +18,9 @@ Haszno Score: **65**/100
 
 ## 2U (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **73**
+- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **75**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -48,12 +48,12 @@ Haszno Score: **70**/100
 
 ## Codekeeper (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **77**
-- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **77**
-- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **77**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **77**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **75**
+- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **75**
+- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **75**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **75**
 
 ## Cognisys (1)
 

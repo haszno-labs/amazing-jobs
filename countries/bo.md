@@ -30,6 +30,6 @@ Haszno Score: **70**/100
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **68**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **70**

@@ -37,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **67**
+- [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **62**
 
 ## M Trading Slovakia, s.r.o. (2)
 

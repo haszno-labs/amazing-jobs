@@ -223,10 +223,10 @@ Haszno Score: **80**/100
 
 ## COOP Jednota (2)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
 - [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/772027) – Bratislava · **66**
-- [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/574775) – Bratislava · **57**
+- [Predavač/ka – na úseku pekárenských výrobkov (Bratislava-Bajkalská)](https://haszno.com/hu/allasok/kulso/574775) – Bratislava · **52**
 
 ## Cortizo Slovakia, a.s. (1)
 
@@ -242,10 +242,10 @@ Haszno Score: **72**/100
 
 ## Cresto Safety s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **70**
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **70**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **65**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **65**
 
 ## Daejung Europe s.r.o. (2)
 
@@ -406,9 +406,9 @@ Haszno Score: **71**/100
 
 ## FACH centrum Košice, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – Rastislavova, Košice · **73**
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – Rastislavova, Košice · **75**
 
 ## Fagor Ederlan Slovensko, a.s. (1)
 
@@ -550,9 +550,9 @@ Haszno Score: **68**/100
 
 ## GoodWill Recruitment, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [CNC operátor (m/ž) – sústruh, fréza, brúska na guľato](https://haszno.com/hu/allasok/kulso/591919) – Prešov · **73**
+- [CNC operátor (m/ž) – sústruh, fréza, brúska na guľato](https://haszno.com/hu/allasok/kulso/591919) – Prešov · **68**
 - [Team Leader CNC výroby – frézovanie a programovanie (m,ž)](https://haszno.com/hu/allasok/kulso/566268) – Košice · **79**
 
 ## Goron, s.r.o. (1)
@@ -598,9 +598,9 @@ Haszno Score: **74**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **70**
+- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **65**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
@@ -691,7 +691,7 @@ Haszno Score: **78**/100
 - [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80**
 - [Staň sa kľúčovou postavou automobilového sveta v Košiciach! Operátor/operátorka výroby!](https://haszno.com/hu/allasok/kulso/576655) – Košice pri letisku, Košice · **78**
 - [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **74**
-- [Operátor/ka CNC strojov – Všetko ťa naučíme (bez programovania + voľné víkendy)](https://haszno.com/hu/allasok/kulso/566247) – Prešov · **81**
+- [Operátor/ka CNC strojov – Všetko ťa naučíme (bez programovania + voľné víkendy)](https://haszno.com/hu/allasok/kulso/566247) – Prešov · **76**
 - [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **68**
 - [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **77**
 - [Forklift (VZV) Operator in Trnava – Earn Up to €1,625/Month + Signing Bonus!](https://haszno.com/hu/allasok/kulso/548258) – Trnava · **66**
@@ -885,9 +885,9 @@ Haszno Score: **75**/100
 
 ## Ľubomír Kočiš - výroba nábytku (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **68**
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **70**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -1745,9 +1745,9 @@ Haszno Score: **69**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **61**
+- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **56**
 
 ## Unomedical s.r.o. (2)
 

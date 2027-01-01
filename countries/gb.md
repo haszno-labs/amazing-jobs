@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,692 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
+4,693 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/828097) – Dataiku – London, England, UK · **76** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/827327) – Driftrock – United Kingdom · **73** · 🆕
@@ -15,6 +15,7 @@
 - [VP Sales and Growth](https://haszno.com/hu/allasok/kulso/827348) – Harris – United Kingdom · **77** · 🆕
 - [Enterprise Account Executive (UK, Remote)](https://haszno.com/hu/allasok/kulso/827397) – Intel 471 – United Kingdom · **70** · 🆕
 - [Senior Staff Product Manager](https://haszno.com/hu/allasok/kulso/827411) – GE Vernova – United Kingdom · **80** · 🆕
+- [Commercial Counsel, EMEA](https://haszno.com/hu/allasok/kulso/828753) – Cresta – United Kingdom · remote · **80** · 🆕
 - [Online Law Tutor](https://haszno.com/hu/allasok/kulso/827445) – FairTutors – United Kingdom · **73** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822541) – Bjak – United Kingdom · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822556) – Bjak – United Kingdom · **80** · 🆕
@@ -47,8 +48,7 @@
 - [Account Executive - UK&amp;I (Majors)](https://haszno.com/hu/allasok/kulso/817751) – Cyera – United Kingdom · **77** · 🆕
 - [Korean Interpreter Remote Opportunity](https://haszno.com/hu/allasok/kulso/817749) – ContactLink Solutions – United Kingdom · **75** · 🆕
 - [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812695) – Kaluza – Bristol, England, UK · **76** · 🆕
-- [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812693) – Kaluza – Edinburgh, Scotland, UK · **76** · 🆕
-- … 14 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -97,7 +97,7 @@ Haszno Score: **87**/100
 - [Engineering Lead - Security](https://haszno.com/hu/allasok/kulso/162181) – London · **87**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/162178) – London · remote · **85**
 - [Senior Product Manager (Platform &amp; Developer Experience)](https://haszno.com/hu/allasok/kulso/162177) – London · remote · **87**
-- [Sales Director](https://haszno.com/hu/allasok/kulso/162176) – London · **83**
+- [Sales Director](https://haszno.com/hu/allasok/kulso/162176) – London · **80**
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/162175) – London · **79**
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/162173) – London · remote · **83**
 - [Senior Legal Operations Manager](https://haszno.com/hu/allasok/kulso/162170) – London · **83**
@@ -217,12 +217,12 @@ Haszno Score: **66**/100
 
 ## ACS Recruitment Solutions Ltd (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Purchasing &amp; Inventory Co-ordinator](https://haszno.com/hu/allasok/kulso/618152) – Oakham · **86**
 - [Auditor](https://haszno.com/hu/allasok/kulso/617721) – Whitehaven · **84**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/565465) – New Works · **83**
-- [Production Manager](https://haszno.com/hu/allasok/kulso/556112) – Peterborough · **74**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/556112) – Peterborough · **69**
 
 ## AD Finance (1)
 
@@ -514,13 +514,13 @@ Haszno Score: **78**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **78**
+- [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **75**
 
 ## All Care (GB) Ltd. (18)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **81**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **88**
@@ -531,15 +531,15 @@ Haszno Score: **84**/100
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/608651) – Basingstoke · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608646) – Basingstoke · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **80**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **80**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **80**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **83**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **75**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **75**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **75**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **78**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **78**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **78**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **88**
 - [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/541701) – Horsham · **83**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/541701) – Horsham · **78**
 
 ## Alliance Homes Group (1)
 
@@ -710,7 +710,7 @@ Haszno Score: **72**/100
 - [Business Development Manager - Red Hat](https://haszno.com/hu/allasok/kulso/611303) – Bracknell · **73**
 - [Business Development Manager - Nutanix](https://haszno.com/hu/allasok/kulso/611301) – Bracknell · **71**
 - [Driver LCV B](https://haszno.com/hu/allasok/kulso/608649) – Milton Keynes · **76**
-- [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608645) – Slough · **71**
+- [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608645) – Slough · **66**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/608644) – London · **78**
 - [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/608643) – Shustoke, Coleshill · **71**
 - [Recovery Worker](https://haszno.com/hu/allasok/kulso/608642) – London · **69**
@@ -727,8 +727,8 @@ Haszno Score: **72**/100
 - [Threat Intelligence Specialist](https://haszno.com/hu/allasok/kulso/607764) – London · **78**
 - [Class 1 ADR Driver - Cylinders](https://haszno.com/hu/allasok/kulso/607763) – Port Talbot · **80**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/549114) – Leominster · **71**
-- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549113) – Norwich · **73**
-- [CSE Specialist Engineer](https://haszno.com/hu/allasok/kulso/544285) – London · **71**
+- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549113) – Norwich · **68**
+- [CSE Specialist Engineer](https://haszno.com/hu/allasok/kulso/544285) – London · **66**
 
 ## Arco Recruitment Ltd (1)
 
@@ -791,12 +791,12 @@ Haszno Score: **76**/100
 - [Trading Assistant - Poultry](https://haszno.com/hu/allasok/kulso/565971) – Leeds · **70**
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/560268) – Basildon · **75**
 - [Service Colleague](https://haszno.com/hu/allasok/kulso/560267) – Didcot · **73**
-- [Online Manager](https://haszno.com/hu/allasok/kulso/560266) – Canterbury · **70**
+- [Online Manager](https://haszno.com/hu/allasok/kulso/560266) – Canterbury · **65**
 - [Foodhall Manager](https://haszno.com/hu/allasok/kulso/560265) – Gravesend · **75**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/556787) – Reading · **75**
 - [Ambient Manager](https://haszno.com/hu/allasok/kulso/556786) – Reading · **75**
 - [Online Manager](https://haszno.com/hu/allasok/kulso/556785) – Bexleyheath · **75**
-- [Foodhall Manager](https://haszno.com/hu/allasok/kulso/556784) – Crawley · **70**
+- [Foodhall Manager](https://haszno.com/hu/allasok/kulso/556784) – Crawley · **65**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/556780) – Eastbourne · **75**
 - [Assistant Merchandiser](https://haszno.com/hu/allasok/kulso/556779) – Lutterworth · **73**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/556777) – Bexleyheath · **75**
@@ -828,9 +828,9 @@ Haszno Score: **69**/100
 
 ## ASOS.com (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – London, England, UK · **71**
+- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – London, England, UK · **66**
 
 ## Aspire People Limited (10)
 
@@ -883,10 +883,10 @@ Haszno Score: **71**/100
 
 ## Atkinson Moss (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Facilities Administrator](https://haszno.com/hu/allasok/kulso/651005) – Norwich · **78**
-- [Graduate](https://haszno.com/hu/allasok/kulso/557296) – Norwich · **62**
+- [Graduate](https://haszno.com/hu/allasok/kulso/557296) – Norwich · **57**
 - [Assistant Operations Finance Business Partner](https://haszno.com/hu/allasok/kulso/557025) – Norwich · **67**
 - [Sales &amp; Account Executive](https://haszno.com/hu/allasok/kulso/556895) – Diss · **73**
 
@@ -948,9 +948,9 @@ Haszno Score: **71**/100
 
 ## Axon (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/508429) – United Kingdom · remote · **71**
+- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/508429) – United Kingdom · remote · **68**
 
 ## Axon Moore Group Ltd (3)
 
@@ -1057,7 +1057,7 @@ Haszno Score: **75**/100
 - [Head of Maintenance - Care Home](https://haszno.com/hu/allasok/kulso/560272) – Andover · **75**
 - [Registered Nurse RGN - Bank - Care Home](https://haszno.com/hu/allasok/kulso/560271) – Salisbury · **73**
 - [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/560270) – Crawley · **73**
-- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555126) – Epsom · **73**
+- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555126) – Epsom · **68**
 - [Kitchen Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555124) – Oxted · **70**
 - [Registered Nurse RMN/RNLD - Hospital/Complex Care](https://haszno.com/hu/allasok/kulso/555123) – Hull · **35**
 - [Senior Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555122) – Oxted · **75**
@@ -1067,10 +1067,10 @@ Haszno Score: **75**/100
 
 ## Barclays (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/682458) – Glasgow, Scotland, UK · **73**
-- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **71**
+- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **66**
 
 ## Baxter Story (8)
 
@@ -1124,7 +1124,7 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Temporary Customer Administrator](https://haszno.com/hu/allasok/kulso/787598) – Abingdon · **73**
-- [Logistics (Temp to Permanent)](https://haszno.com/hu/allasok/kulso/787595) – Abingdon · **76**
+- [Logistics (Temp to Permanent)](https://haszno.com/hu/allasok/kulso/787595) – Abingdon · **73**
 - [Temporary Cleaner (6am - 2pm)](https://haszno.com/hu/allasok/kulso/785810) – Witney · **76**
 - [Temporary Lab Operations Assistant](https://haszno.com/hu/allasok/kulso/785808) – Abingdon · **80**
 - [Packer Mon- Thur](https://haszno.com/hu/allasok/kulso/565206) – Leighton Buzzard · **67**
@@ -1462,15 +1462,15 @@ Haszno Score: **69**/100
 
 ## Brook Street (8)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Part time Temporary Cleaners x 2](https://haszno.com/hu/allasok/kulso/785809) – Perth · **76**
 - [Senior Support Worker - Children's Residential](https://haszno.com/hu/allasok/kulso/556778) – Pontypool · **75**
 - [Call Handler](https://haszno.com/hu/allasok/kulso/556776) – Northampton · **71**
-- [Admin Officer - Leicester Crown Court](https://haszno.com/hu/allasok/kulso/556775) – Leicester · **68**
+- [Admin Officer - Leicester Crown Court](https://haszno.com/hu/allasok/kulso/556775) – Leicester · **63**
 - [Telesales Executive](https://haszno.com/hu/allasok/kulso/556774) – Newtownabbey · **75**
-- [Admin Assistant - Barnstaple Probation Office](https://haszno.com/hu/allasok/kulso/556773) – Exeter · **70**
-- [Part time Admin Officer - Bradford Combined Court Centre](https://haszno.com/hu/allasok/kulso/556772) – Bradford · **70**
+- [Admin Assistant - Barnstaple Probation Office](https://haszno.com/hu/allasok/kulso/556773) – Exeter · **65**
+- [Part time Admin Officer - Bradford Combined Court Centre](https://haszno.com/hu/allasok/kulso/556772) – Bradford · **65**
 - [Support Worker - Residential Family Assessment Centre](https://haszno.com/hu/allasok/kulso/556771) – Northampton · **75**
 
 ## Brown &amp; Brown (Europe) (1)
@@ -1487,15 +1487,15 @@ Haszno Score: **69**/100
 
 ## BT Group (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Service Technical Director (UK Wide, United Kingdom)](https://haszno.com/hu/allasok/kulso/752273) – United Kingdom · **83**
+- [Service Technical Director (UK Wide, United Kingdom)](https://haszno.com/hu/allasok/kulso/752273) – United Kingdom · **81**
 
 ## Buckinghamshire Council (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Member Liaison Officers](https://haszno.com/hu/allasok/kulso/544917) – Aylesbury · **76**
+- [Member Liaison Officers](https://haszno.com/hu/allasok/kulso/544917) – Aylesbury · **73**
 
 ## Bucks and Berks Recruitment (2)
 
@@ -1538,15 +1538,15 @@ Haszno Score: **75**/100
 
 ## Cambridge Spark (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Client Director](https://haszno.com/hu/allasok/kulso/609463) – United Kingdom · **68**
+- [Client Director](https://haszno.com/hu/allasok/kulso/609463) – United Kingdom · **65**
 
 ## Canadian Solar EMEA GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **78**
+- [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – United Kingdom · **81**
 
 ## Candidate Source - TEAM (1)
 
@@ -1647,11 +1647,11 @@ Haszno Score: **78**/100
 
 ## Cater Link Limited (10)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Caterlink - Catering Assistant Temp Contract covering Long Term Sick](https://haszno.com/hu/allasok/kulso/820617) – Rochester · **81**
 - [Caterlink - Catering Assistant covering LTS on a Temp Basis](https://haszno.com/hu/allasok/kulso/820616) – Dover · **81**
-- [Caterlink - Catering Manager covering Long Term Sick on a Temp Contract](https://haszno.com/hu/allasok/kulso/787594) – Wingham · **86**
+- [Caterlink - Catering Manager covering Long Term Sick on a Temp Contract](https://haszno.com/hu/allasok/kulso/787594) – Wingham · **83**
 - [Caterlink - Chef Manager](https://haszno.com/hu/allasok/kulso/618228) – Runcorn · **86**
 - [Caterlink - Chef Manager](https://haszno.com/hu/allasok/kulso/618227) – Mansfield · **86**
 - [Caterlink - Catering Assistant](https://haszno.com/hu/allasok/kulso/618226) – Alcester · **84**
@@ -1702,7 +1702,7 @@ Haszno Score: **82**/100
 Haszno Score: **71**/100
 
 - [Casual Domestic Assistant](https://haszno.com/hu/allasok/kulso/820663) – London · **69**
-- [Casual Care Assistant](https://haszno.com/hu/allasok/kulso/820555) – Richmond · **74** · 🆕
+- [Casual Care Assistant](https://haszno.com/hu/allasok/kulso/820555) – Richmond · **74**
 - [Casual Care Assistant](https://haszno.com/hu/allasok/kulso/787288) – North London · **69**
 
 ## Centre People Appointments (2)
@@ -1841,9 +1841,9 @@ Haszno Score: **73**/100
 
 ## CIPS (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Field Marketing Experts](https://haszno.com/hu/allasok/kulso/545596) – Bridgend · **74**
+- [Field Marketing Experts](https://haszno.com/hu/allasok/kulso/545596) – Bridgend · **71**
 
 ## Circle Recruitment (1)
 
@@ -1865,18 +1865,18 @@ Haszno Score: **75**/100
 
 ## City and County Healthcare Group Ltd (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Business Manager](https://haszno.com/hu/allasok/kulso/808277) – United Kingdom · **83**
+- [Business Manager](https://haszno.com/hu/allasok/kulso/808277) – United Kingdom · **78**
 
 ## City Plumbing (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [3.5t Driver](https://haszno.com/hu/allasok/kulso/612797) – Aylesford · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/607751) – Dover · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/565847) – Reading · **75**
-- [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/560262) – Reading · **75**
+- [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/560262) – Reading · **70**
 
 ## Claires Court (1)
 
@@ -1914,10 +1914,10 @@ Haszno Score: **72**/100
 
 ## ClickHouse (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **75**
-- [Enterprise Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535036) – UK Only · remote · **75**
+- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **73**
+- [Enterprise Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535036) – UK Only · remote · **73**
 
 ## Clio (1)
 
@@ -2058,9 +2058,9 @@ Haszno Score: **76**/100
 
 ## CommIT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Director of Product Marketing](https://haszno.com/hu/allasok/kulso/782983) – United Kingdom · **75**
+- [Director of Product Marketing](https://haszno.com/hu/allasok/kulso/782983) – United Kingdom · **77**
 
 ## Communicate Recruitment Solutions LTD (1)
 
@@ -2158,9 +2158,9 @@ Haszno Score: **79**/100
 
 ## Corrigan Bentley (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Road Freight Operation (Full Loads) - Feltham - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549311) – Feltham · **70**
+- [Road Freight Operation (Full Loads) - Feltham - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549311) – Feltham · **67**
 - [Air Export Operations - Global Freight Forwarder - Feltham](https://haszno.com/hu/allasok/kulso/544471) – Ashford · **67**
 
 ## Corus Consultancy (2)
@@ -2172,7 +2172,7 @@ Haszno Score: **75**/100
 
 ## Costa Coffee (22)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **78**
 - [Barista Maestro Lincoln Valentine](https://haszno.com/hu/allasok/kulso/621649) – Lincoln · **80**
@@ -2184,12 +2184,12 @@ Haszno Score: **76**/100
 - [Barista/Team member](https://haszno.com/hu/allasok/kulso/606223) – Bristol · **73**
 - [Barista](https://haszno.com/hu/allasok/kulso/606222) – Aylesbury · **78**
 - [Store Manager - St Albans St Peters](https://haszno.com/hu/allasok/kulso/555118) – St. Albans · **75**
-- [Barista Maestro](https://haszno.com/hu/allasok/kulso/554409) – Lichfield · **70**
-- [Barista Maestro](https://haszno.com/hu/allasok/kulso/554408) – Bishop's Stortford · **70**
+- [Barista Maestro](https://haszno.com/hu/allasok/kulso/554409) – Lichfield · **65**
+- [Barista Maestro](https://haszno.com/hu/allasok/kulso/554408) – Bishop's Stortford · **65**
 - [Barista](https://haszno.com/hu/allasok/kulso/544493) – Gloucester · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/544475) – Gwent · **73**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/544293) – Dundee · **75**
-- [Part Time Barista 15 hour contract weekends](https://haszno.com/hu/allasok/kulso/544061) – Aberdeen · **73**
+- [Part Time Barista 15 hour contract weekends](https://haszno.com/hu/allasok/kulso/544061) – Aberdeen · **68**
 - [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **80**
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **78**
 - [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **78**
@@ -2258,10 +2258,11 @@ Haszno Score: **66**/100
 
 - [Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/619576) – London, England, UK · **66**
 
-## Cresta (1)
+## Cresta (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
+- [Commercial Counsel, EMEA](https://haszno.com/hu/allasok/kulso/828753) – United Kingdom · remote · **80** · 🆕
 - [Strategic Sales Director, EMEA](https://haszno.com/hu/allasok/kulso/741804) – United Kingdom · remote · **84**
 
 ## Crimson Education (1)
@@ -2422,14 +2423,14 @@ Haszno Score: **77**/100
 
 ## Dee Set (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Retail Merchandiser PT Netherfield, Nottingham](https://haszno.com/hu/allasok/kulso/621660) – Nottingham · **78**
 - [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **71**
 - [Retail Merchandiser PT Birkenhead](https://haszno.com/hu/allasok/kulso/613807) – Birkenhead · **76**
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **73**
-- [Retail Merchandiser PT Bishop Auckland](https://haszno.com/hu/allasok/kulso/565962) – Bishop Auckland · **68**
-- [Retail Merchandiser PT Aintree](https://haszno.com/hu/allasok/kulso/560276) – Liverpool · **68**
+- [Retail Merchandiser PT Bishop Auckland](https://haszno.com/hu/allasok/kulso/565962) – Bishop Auckland · **63**
+- [Retail Merchandiser PT Aintree](https://haszno.com/hu/allasok/kulso/560276) – Liverpool · **63**
 - [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **74**
 - [Retail Merchandiser PT Fox Valley, Sheffield](https://haszno.com/hu/allasok/kulso/548824) – Sheffield · **74**
 
@@ -2583,9 +2584,9 @@ Haszno Score: **69**/100
 
 ## East Lancashire Hospitals NHS Trust (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [OneLSC Director of Technology &amp; Service Delivery](https://haszno.com/hu/allasok/kulso/545798) – United Kingdom · **72**
+- [OneLSC Director of Technology &amp; Service Delivery](https://haszno.com/hu/allasok/kulso/545798) – United Kingdom · **69**
 
 ## Eaton Syalon (1)
 
@@ -2968,7 +2969,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **60**/100
 
-- [Penetration Tester / Red Team Operator (Remote, up to $80/hr)](https://haszno.com/hu/allasok/kulso/813013) – United Kingdom · **60** · 🆕
+- [Penetration Tester / Red Team Operator (Remote, up to $80/hr)](https://haszno.com/hu/allasok/kulso/813013) – United Kingdom · **60**
 
 ## Everflame Heating Ltd (1)
 
@@ -3050,9 +3051,9 @@ Haszno Score: **68**/100
 
 ## Farmfoods (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Retail Supervisor - Full Time](https://haszno.com/hu/allasok/kulso/548626) – Bury · **78**
+- [Retail Supervisor - Full Time](https://haszno.com/hu/allasok/kulso/548626) – Bury · **75**
 
 ## Farrer Barnes Limited (1)
 
@@ -3071,9 +3072,9 @@ Haszno Score: **75**/100
 
 ## Feedzai (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **69**
+- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **66**
 
 ## Fieldfisher (3)
 
@@ -3118,28 +3119,28 @@ Haszno Score: **74**/100
 
 ## FindCore (20)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Buyer – Manufacturing](https://haszno.com/hu/allasok/kulso/671836) – Yapton · **78**
-- [Automotive Sales Executive (Motor / Car)](https://haszno.com/hu/allasok/kulso/671835) – Gateshead · **76**
-- [Telesales Executive](https://haszno.com/hu/allasok/kulso/671834) – Luton · **76**
-- [Sales Manager – Hospitality / Retail](https://haszno.com/hu/allasok/kulso/671833) – Ash Vale · **78**
-- [Trade Sales Executive](https://haszno.com/hu/allasok/kulso/671832) – Hayle · **78**
-- [Sales Account Manager (Lighting / Furniture / Interiors)](https://haszno.com/hu/allasok/kulso/671831) – Edinburgh · **78**
-- [Sales Manager - Parcels / Pallets (Logistics)](https://haszno.com/hu/allasok/kulso/671830) – Newark · **78**
-- [Sales Manager – Telecoms / IT](https://haszno.com/hu/allasok/kulso/671829) – Kilmarnock · **78**
-- [Purchasing Manager (Manufacturing)](https://haszno.com/hu/allasok/kulso/671828) – Liverpool · **80**
-- [Sales Account Manager - Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/671827) – Leicester · **80**
-- [Business Development Manager (Field Sales)](https://haszno.com/hu/allasok/kulso/671826) – Derry · **78**
-- [Key Account Manager – Logistics](https://haszno.com/hu/allasok/kulso/671825) – Tamworth · **76**
-- [Business Development Manager – Packaging](https://haszno.com/hu/allasok/kulso/671824) – Nantwich · **78**
-- [Sales Account Manager](https://haszno.com/hu/allasok/kulso/671823) – Hook · **78**
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/671822) – Hook · **78**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/671821) – Craigavon · **78**
-- [Executive Assistant – AI](https://haszno.com/hu/allasok/kulso/671820) – Henley-in-Arden · **80**
-- [Personal Assistant to CEO](https://haszno.com/hu/allasok/kulso/671819) – Henley-in-Arden · **80**
-- [Transport Manager](https://haszno.com/hu/allasok/kulso/671818) – Newark · **78**
-- [Procurement Relationship Manager](https://haszno.com/hu/allasok/kulso/671817) – Craigavon · **78**
+- [Senior Buyer – Manufacturing](https://haszno.com/hu/allasok/kulso/671836) – Yapton · **80**
+- [Automotive Sales Executive (Motor / Car)](https://haszno.com/hu/allasok/kulso/671835) – Gateshead · **78**
+- [Telesales Executive](https://haszno.com/hu/allasok/kulso/671834) – Luton · **78**
+- [Sales Manager – Hospitality / Retail](https://haszno.com/hu/allasok/kulso/671833) – Ash Vale · **80**
+- [Trade Sales Executive](https://haszno.com/hu/allasok/kulso/671832) – Hayle · **80**
+- [Sales Account Manager (Lighting / Furniture / Interiors)](https://haszno.com/hu/allasok/kulso/671831) – Edinburgh · **80**
+- [Sales Manager - Parcels / Pallets (Logistics)](https://haszno.com/hu/allasok/kulso/671830) – Newark · **80**
+- [Sales Manager – Telecoms / IT](https://haszno.com/hu/allasok/kulso/671829) – Kilmarnock · **80**
+- [Purchasing Manager (Manufacturing)](https://haszno.com/hu/allasok/kulso/671828) – Liverpool · **82**
+- [Sales Account Manager - Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/671827) – Leicester · **82**
+- [Business Development Manager (Field Sales)](https://haszno.com/hu/allasok/kulso/671826) – Derry · **80**
+- [Key Account Manager – Logistics](https://haszno.com/hu/allasok/kulso/671825) – Tamworth · **78**
+- [Business Development Manager – Packaging](https://haszno.com/hu/allasok/kulso/671824) – Nantwich · **80**
+- [Sales Account Manager](https://haszno.com/hu/allasok/kulso/671823) – Hook · **80**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/671822) – Hook · **80**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/671821) – Craigavon · **80**
+- [Executive Assistant – AI](https://haszno.com/hu/allasok/kulso/671820) – Henley-in-Arden · **82**
+- [Personal Assistant to CEO](https://haszno.com/hu/allasok/kulso/671819) – Henley-in-Arden · **82**
+- [Transport Manager](https://haszno.com/hu/allasok/kulso/671818) – Newark · **80**
+- [Procurement Relationship Manager](https://haszno.com/hu/allasok/kulso/671817) – Craigavon · **80**
 
 ## FindTutors (2)
 
@@ -3168,11 +3169,11 @@ Haszno Score: **73**/100
 
 ## First Recruitment Services (3)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Exams Manager](https://haszno.com/hu/allasok/kulso/565830) – East Grinstead · **66**
+- [Exams Manager](https://haszno.com/hu/allasok/kulso/565830) – East Grinstead · **61**
 - [Bar Staff](https://haszno.com/hu/allasok/kulso/565328) – Brighton · **73**
-- [Buyer](https://haszno.com/hu/allasok/kulso/565224) – Haywards Heath · **68**
+- [Buyer](https://haszno.com/hu/allasok/kulso/565224) – Haywards Heath · **63**
 
 ## First Response Group (1)
 
@@ -3209,9 +3210,9 @@ Haszno Score: **74**/100
 
 ## Five Guys (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Microsoft 365 &amp; Security Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/671837) – London · **69**
+- [Microsoft 365 &amp; Security Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/671837) – London · **71**
 
 ## Five9 (12)
 
@@ -3663,7 +3664,7 @@ Haszno Score: **78**/100
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/554550) – Northampton · **77**
 - [Warehouse Trainer](https://haszno.com/hu/allasok/kulso/554549) – Runcorn · **79**
 - [Warehouse Operative](https://haszno.com/hu/allasok/kulso/549312) – Corby · **72**
-- [Warehouse Operative Nights](https://haszno.com/hu/allasok/kulso/549310) – Corby · **80**
+- [Warehouse Operative Nights](https://haszno.com/hu/allasok/kulso/549310) – Corby · **77**
 
 ## H&amp;L Motors (2)
 
@@ -3935,7 +3936,7 @@ Haszno Score: **83**/100
 - [Electrical Estimator](https://haszno.com/hu/allasok/kulso/566059) – Birmingham · **79**
 - [Scala Developer](https://haszno.com/hu/allasok/kulso/565968) – London · **81**
 - [Teaching Assistant](https://haszno.com/hu/allasok/kulso/565840) – Leamington Spa · **81**
-- [Global Medical Information Officer](https://haszno.com/hu/allasok/kulso/565837) – London · **78**
+- [Global Medical Information Officer](https://haszno.com/hu/allasok/kulso/565837) – London · **73**
 - [EYFS Teaching Assistant](https://haszno.com/hu/allasok/kulso/565713) – Warwick · **81**
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/565581) – Knaresborough · **81**
 - [Primary Supply Teacher, Wirral](https://haszno.com/hu/allasok/kulso/565472) – Birkenhead · **79**
@@ -3975,7 +3976,7 @@ Haszno Score: **83**/100
 - [SEMH Teacher](https://haszno.com/hu/allasok/kulso/555134) – Merseyside · **81**
 - [Audit Partner](https://haszno.com/hu/allasok/kulso/554978) – Manchester · **81**
 - [Transaction management / Relationship Support](https://haszno.com/hu/allasok/kulso/554703) – London · **81**
-- [Project Accountant](https://haszno.com/hu/allasok/kulso/554553) – Lincolnshire · **74**
+- [Project Accountant](https://haszno.com/hu/allasok/kulso/554553) – Lincolnshire · **69**
 
 ## HB Partners Ltd (1)
 
@@ -4493,7 +4494,7 @@ Haszno Score: **75**/100
 - [Market Research Field Interviewer Paid per Shift Car Required](https://haszno.com/hu/allasok/kulso/617059) – Doncaster · **71**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/617058) – Aberdeenshire · **76**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544055) – Birmingham · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544054) – Manchester · **71**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544054) – Manchester · **66**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544053) – Cromarty · **76**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544052) – Hemel Hempstead · **76**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544051) – Wrexham · **76**
@@ -4745,12 +4746,12 @@ Haszno Score: **84**/100
 
 ## Kainos (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – United Kingdom · **75**
-- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **70**
+- [Solution Architect (Defence)](https://haszno.com/hu/allasok/kulso/783835) – United Kingdom · **77**
+- [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **72**
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **70**
-- [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **68**
+- [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **70**
 
 ## Kaluza (2)
 
@@ -4803,9 +4804,9 @@ Haszno Score: **79**/100
 
 ## Kent County Council (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Independent Reviewing Officer](https://haszno.com/hu/allasok/kulso/545107) – Canterbury · **76**
+- [Independent Reviewing Officer](https://haszno.com/hu/allasok/kulso/545107) – Canterbury · **73**
 
 ## Kenton Black Finance (1)
 
@@ -4815,10 +4816,10 @@ Haszno Score: **66**/100
 
 ## Keoghs LLP (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Assistant File Handler](https://haszno.com/hu/allasok/kulso/613214) – Bristol · **74**
-- [Motor Claims Handler](https://haszno.com/hu/allasok/kulso/554688) – Lostock · **64**
+- [Motor Claims Handler](https://haszno.com/hu/allasok/kulso/554688) – Lostock · **59**
 
 ## Kevin Theobald Recruitment Agency (1)
 
@@ -4828,9 +4829,9 @@ Haszno Score: **68**/100
 
 ## Keyfactor, Inc. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **84**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **86**
 
 ## Keyline Care Supported Living (3)
 
@@ -4950,12 +4951,12 @@ Haszno Score: **77**/100
 
 ## Lancaster University (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Digital Media Engineers](https://haszno.com/hu/allasok/kulso/545799) – Lancaster · remote · **76**
-- [Admissions Operations Officer](https://haszno.com/hu/allasok/kulso/545582) – Lancaster · **78**
-- [Administrator - Student Mental Health Service](https://haszno.com/hu/allasok/kulso/545578) – Lancaster · **72**
-- [Student Programmes Coordinator](https://haszno.com/hu/allasok/kulso/545353) – Lancaster · **76**
+- [Digital Media Engineers](https://haszno.com/hu/allasok/kulso/545799) – Lancaster · remote · **74**
+- [Admissions Operations Officer](https://haszno.com/hu/allasok/kulso/545582) – Lancaster · **76**
+- [Administrator - Student Mental Health Service](https://haszno.com/hu/allasok/kulso/545578) – Lancaster · **70**
+- [Student Programmes Coordinator](https://haszno.com/hu/allasok/kulso/545353) – Lancaster · **74**
 
 ## Language Matters (1)
 
@@ -5091,9 +5092,9 @@ Haszno Score: **71**/100
 
 ## Limbic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Supervising Psychotherapist (UK)](https://haszno.com/hu/allasok/kulso/674885) – United Kingdom · remote · **73**
+- [Supervising Psychotherapist (UK)](https://haszno.com/hu/allasok/kulso/674885) – United Kingdom · remote · **75**
 
 ## LINKIN LTD T/A Sheridan Parker (2)
 
@@ -5554,7 +5555,7 @@ Haszno Score: **81**/100
 
 ## Michael Page Business Support (13)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/787291) – Crawley · **71**
 - [Temporary Operations Administrator](https://haszno.com/hu/allasok/kulso/785820) – Leatherhead · **78**
@@ -5568,7 +5569,7 @@ Haszno Score: **72**/100
 - [Assistant Merchandiser](https://haszno.com/hu/allasok/kulso/557190) – Leeds · **71**
 - [Employment Support Team Manager](https://haszno.com/hu/allasok/kulso/557187) – Hastings · **71**
 - [Customer Experience Advisor](https://haszno.com/hu/allasok/kulso/555674) – Leeds · **71**
-- [Customer Service Advisor - 3 months - £20ph](https://haszno.com/hu/allasok/kulso/554399) – Leek · **66**
+- [Customer Service Advisor - 3 months - £20ph](https://haszno.com/hu/allasok/kulso/554399) – Leek · **61**
 
 ## Michael Page Engineering &amp; Manufacturing (2)
 
@@ -5874,8 +5875,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Seasonal Ecologist - 6 months fixed term](https://haszno.com/hu/allasok/kulso/820557) – Birmingham · **74** · 🆕
-- [Seasonal Ecological Clerk of Works - 6 months fixed term](https://haszno.com/hu/allasok/kulso/820556) – Birmingham · **74** · 🆕
+- [Seasonal Ecologist - 6 months fixed term](https://haszno.com/hu/allasok/kulso/820557) – Birmingham · **74**
+- [Seasonal Ecological Clerk of Works - 6 months fixed term](https://haszno.com/hu/allasok/kulso/820556) – Birmingham · **74**
 
 ## Mozilla (6)
 
@@ -5915,9 +5916,9 @@ Haszno Score: **75**/100
 
 ## MRI Software (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **63**
+- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **65**
 
 ## MTrec Recruitment (4)
 
@@ -6059,9 +6060,9 @@ Haszno Score: **71**/100
 
 ## NewDay (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – London Area, United Kingdom · **66**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – London Area, United Kingdom · **68**
 
 ## Newforma (1)
 
@@ -6094,10 +6095,10 @@ Haszno Score: **86**/100
 
 ## NG Bailey (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Mechanical Supervisor](https://haszno.com/hu/allasok/kulso/556668) – London · **71**
-- [Project Engineer - Electrical or Mechanical Building Services](https://haszno.com/hu/allasok/kulso/555343) – Sheffield · **75**
+- [Mechanical Supervisor](https://haszno.com/hu/allasok/kulso/556668) – London · **66**
+- [Project Engineer - Electrical or Mechanical Building Services](https://haszno.com/hu/allasok/kulso/555343) – Sheffield · **70**
 - [Operations Director](https://haszno.com/hu/allasok/kulso/550109) – Bristol · **73**
 - [Principal Town Planner - Town Planning Infrastructure Planning](https://haszno.com/hu/allasok/kulso/550067) – Stowmarket · **73**
 
@@ -6305,11 +6306,11 @@ Haszno Score: **76**/100
 - [Temporary Business Support Administrator](https://haszno.com/hu/allasok/kulso/820563) – Sheffield · **73**
 - [EA to Cheif Digital &amp; Information Officer! TEMP ONGOING](https://haszno.com/hu/allasok/kulso/820559) – London · **82**
 - [Temp Ad-hoc Receptionist - Adult DBS Required!](https://haszno.com/hu/allasok/kulso/820558) – Kingston Upon Thames · **82**
-- [Temporary Reception &amp; Administration Opportunities - Glasgow](https://haszno.com/hu/allasok/kulso/820554) – Glasgow · **78** · 🆕
-- [Temporary Reception &amp; Administration Opportunities - Stirling](https://haszno.com/hu/allasok/kulso/820553) – Stirling · **78** · 🆕
-- [Temporary Receptionist/Administrator](https://haszno.com/hu/allasok/kulso/820552) – Aberdeen · **80** · 🆕
-- [Temporary Document Controller](https://haszno.com/hu/allasok/kulso/820551) – Aberdeen · **76** · 🆕
-- [Temporary Document Controller- Remote](https://haszno.com/hu/allasok/kulso/820550) – Aberdeen · **76** · 🆕
+- [Temporary Reception &amp; Administration Opportunities - Glasgow](https://haszno.com/hu/allasok/kulso/820554) – Glasgow · **78**
+- [Temporary Reception &amp; Administration Opportunities - Stirling](https://haszno.com/hu/allasok/kulso/820553) – Stirling · **78**
+- [Temporary Receptionist/Administrator](https://haszno.com/hu/allasok/kulso/820552) – Aberdeen · **80**
+- [Temporary Document Controller](https://haszno.com/hu/allasok/kulso/820551) – Aberdeen · **76**
+- [Temporary Document Controller- Remote](https://haszno.com/hu/allasok/kulso/820550) – Aberdeen · **76**
 - [Senior Buying Admin Assistant - temporary](https://haszno.com/hu/allasok/kulso/806093) – London · **73**
 - [Operations Executive - FMCG 3 months temp](https://haszno.com/hu/allasok/kulso/805956) – London · **73**
 - [Branch Administrator \| Meopham \| Temp to Perm \| Start ASAP](https://haszno.com/hu/allasok/kulso/805954) – Kent · **75**
@@ -6369,13 +6370,13 @@ Haszno Score: **75**/100
 
 ## Oliver Bonas (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Store Manager](https://haszno.com/hu/allasok/kulso/621741) – London · **76**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/621740) – London · **76**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/621739) – Plymouth · **76**
 - [Assistant Store Manager Maternity Cover 10-12 months](https://haszno.com/hu/allasok/kulso/621738) – London · **76**
-- [Sustainability Coordinator](https://haszno.com/hu/allasok/kulso/544911) – Surbiton · remote · **75**
+- [Sustainability Coordinator](https://haszno.com/hu/allasok/kulso/544911) – Surbiton · remote · **70**
 
 ## Oliver Valves (1)
 
@@ -6454,21 +6455,21 @@ Haszno Score: **57**/100
 
 ## Outsource UK (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Lead EC&amp;I Engineer](https://haszno.com/hu/allasok/kulso/617494) – Bristol · **80**
+- [Lead EC&amp;I Engineer](https://haszno.com/hu/allasok/kulso/617494) – Bristol · **77**
 
 ## Owen Thomas \| B Corp™ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Founding AI Engineer - Python, LLM's, Model Fine-Tuning &amp; Evaluation \| DeepTech × Enterprise SaaS Start-up \| Circa £150k Base, 1-2% equity \| London, Hybrid (Flexible)](https://haszno.com/hu/allasok/kulso/610164) – London Area, United Kingdom · **77**
+- [Founding AI Engineer - Python, LLM's, Model Fine-Tuning &amp; Evaluation \| DeepTech × Enterprise SaaS Start-up \| Circa £150k Base, 1-2% equity \| London, Hybrid (Flexible)](https://haszno.com/hu/allasok/kulso/610164) – London Area, United Kingdom · **74**
 
 ## Oxford University Hospitals NHS Foundation Trust (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Assistant Pathway Co-ordinator](https://haszno.com/hu/allasok/kulso/544674) – Oxford · **74**
+- [Assistant Pathway Co-ordinator](https://haszno.com/hu/allasok/kulso/544674) – Oxford · **71**
 
 ## Page Group (3)
 
@@ -6622,7 +6623,7 @@ Haszno Score: **84**/100
 - [Senior Geoenvironmental Consultant](https://haszno.com/hu/allasok/kulso/557307) – St. Albans · **83**
 - [Graduate Geotechnical Engineer - Mining](https://haszno.com/hu/allasok/kulso/556897) – London · **81**
 - [Senior Geoenvironmental Consultant](https://haszno.com/hu/allasok/kulso/556793) – Manchester · **81**
-- [Graduate Acoustic Consultant](https://haszno.com/hu/allasok/kulso/556781) – Liverpool · **76**
+- [Graduate Acoustic Consultant](https://haszno.com/hu/allasok/kulso/556781) – Liverpool · **71**
 - [Senior Acoustic Consultant](https://haszno.com/hu/allasok/kulso/556655) – London · **81**
 - [Senior Quantity Surveyor](https://haszno.com/hu/allasok/kulso/556532) – Preston · **87**
 - [Town Planner](https://haszno.com/hu/allasok/kulso/556520) – Swindon · **83**
@@ -6792,10 +6793,10 @@ Haszno Score: **70**/100
 
 ## Ping Identity (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – United Kingdom · remote · **78**
-- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **82**
+- [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – United Kingdom · remote · **76**
+- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **80**
 
 ## Pioneer Selection Ltd (15)
 
@@ -6846,9 +6847,9 @@ Haszno Score: **66**/100
 
 ## Platinum Resourcing (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Procurement and Contracts Specialist – Temporary](https://haszno.com/hu/allasok/kulso/787593) – Wooburn Green · **71**
+- [Procurement and Contracts Specialist – Temporary](https://haszno.com/hu/allasok/kulso/787593) – Wooburn Green · **68**
 
 ## Plus One Recruitment (8)
 
@@ -7043,10 +7044,10 @@ Haszno Score: **71**/100
 
 ## Prosci (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Client Operations Coordinator, UK](https://haszno.com/hu/allasok/kulso/671137) – United Kingdom · **66**
-- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **66**
+- [Client Operations Coordinator, UK](https://haszno.com/hu/allasok/kulso/671137) – United Kingdom · **68**
+- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **68**
 
 ## Prospero Teaching (25)
 
@@ -7175,9 +7176,9 @@ Haszno Score: **73**/100
 
 ## Quadmark (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Learning Content Lead (AI)](https://haszno.com/hu/allasok/kulso/671122) – United Kingdom · **66**
+- [Learning Content Lead (AI)](https://haszno.com/hu/allasok/kulso/671122) – United Kingdom · **68**
 
 ## QUALITEACH EDUCATION GROUP LTD (8)
 
@@ -7249,9 +7250,9 @@ Haszno Score: **76**/100
 
 ## Radley James (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/663825) – London Area, United Kingdom · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/663825) – London Area, United Kingdom · **68**
 
 ## Randox Laboratories (16)
 
@@ -7398,9 +7399,9 @@ Haszno Score: **78**/100
 
 ## Reach plc (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior AWS Platform Engineer](https://haszno.com/hu/allasok/kulso/670993) – United Kingdom · **71**
+- [Senior AWS Platform Engineer](https://haszno.com/hu/allasok/kulso/670993) – United Kingdom · **73**
 
 ## React Recruitment Limited (1)
 

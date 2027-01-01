@@ -1,6 +1,6 @@
 # Bernolákovo · Slovakia – Szlovákia
 
-16 open jobs · 13 companies · Haszno Score 72/100
+16 open jobs · 13 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **69**/100
 
 ## Geis SK s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Dispečer/ka - pobočka Bratislava (Bernolákovo - logistický park VGP)](https://haszno.com/hu/allasok/kulso/574492) – Bernolákovo · **82**
+- [Dispečer/ka - pobočka Bratislava (Bernolákovo - logistický park VGP)](https://haszno.com/hu/allasok/kulso/574492) – Bernolákovo · **77**
 
 ## HERZ, spol. s r.o. (1)
 

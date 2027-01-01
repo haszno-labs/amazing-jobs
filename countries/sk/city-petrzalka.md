@@ -58,9 +58,9 @@ Haszno Score: **78**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **77**
+- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **72**
 
 ## Baobab services (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **59**/100
 
 ## Bilingválne gymnázium C. S. LEWISA (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/579222) – Haanova 28, Petržalka · **66**
+- [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/579222) – Haanova 28, Petržalka · **61**
 
 ## Boataround.com, a.s. (1)
 
@@ -181,9 +181,9 @@ Haszno Score: **82**/100
 
 ## GQsystems, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **77**
+- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **74**
 
 ## GYNEKOLOGIA (1)
 
@@ -224,19 +224,19 @@ Haszno Score: **66**/100
 
 ## Insignia Lifestyle Services s. r. o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Junior Back Office Manager (mixed shifts - 15 shifts per month)](https://haszno.com/hu/allasok/kulso/609114) – Digital Park, Einsteinova, Petržalka · **80**
 - [Relationship Manager - banking](https://haszno.com/hu/allasok/kulso/578878) – Digital Park, Einsteinova, Petržalka · **76**
 - [Senior Travel Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/578333) – Digital Park I, Petržalka · **82**
-- [Treasury Manager](https://haszno.com/hu/allasok/kulso/574842) – Digital Park, Einsteinova, Petržalka · **75**
+- [Treasury Manager](https://haszno.com/hu/allasok/kulso/574842) – Digital Park, Einsteinova, Petržalka · **70**
 - [Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/555896) – Digital Park I, Petržalka · **79**
 
 ## Invest Ness s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **57**
+- [Kozmetička – špecialistka na analýzu pleti a modernú prístrojovú kozmetiku \| 1 300 – 2 200 €](https://haszno.com/hu/allasok/kulso/587957) – Vienna Gate, Kopčianska, Petržalka · **52**
 
 ## JG INVEST s. r. o. (1)
 
@@ -359,9 +359,9 @@ Haszno Score: **76**/100
 
 ## ORION TRADE s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **78**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/609069) – OC Danubia, Panónska cesta, Petržalka · **73**
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 

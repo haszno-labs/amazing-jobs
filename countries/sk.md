@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,876 open jobs · 3,741 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+10,879 open jobs · 3,743 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,262)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,263)
 
 ## By city – Települések szerint
 
@@ -25,8 +25,8 @@
 | [Košický kraj](sk/city-kosicky-kraj.md) | 131 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 120 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 111 | 1 |
+| [Poprad](sk/city-poprad.md) | 106 | 2 |
 | [Zvolen](sk/city-zvolen.md) | 106 |  |
-| [Poprad](sk/city-poprad.md) | 104 |  |
 | [Piešťany](sk/city-piestany.md) | 101 |  |
 | [Ružinov](sk/city-ruzinov.md) | 100 | 2 |
 | [Levice](sk/city-levice.md) | 98 |  |
@@ -105,7 +105,7 @@
 | [Partizánske](sk/city-partizanske.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,731 | 11 |
+| [Other places – Többi település](sk/city-other.md) | 1,732 | 12 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 1 |
 
 ## By sector – Szakterület szerint
@@ -113,9 +113,9 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 378 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,827 | 10 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,829 | 12 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,108 | 3 |
-| [Marketing](sk/sector-marketing.md) | 889 | 1 |
+| [Marketing](sk/sector-marketing.md) | 890 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 731 | 3 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 572 | 1 |
 | [IT](sk/sector-it.md) | 543 | 1 |
@@ -135,13 +135,16 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
 - [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
+- [Chladiar/chladiarka, Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/828111) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
+- [Obchodný/á manažér/manažérka](https://haszno.com/hu/allasok/kulso/828110) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
+- [Vedúci / vedúca technickej prípravy výroby – modulárne drevostavby](https://haszno.com/hu/allasok/kulso/828109) – Ark - SHELTER invest, s.r.o. – Vysoká nad Kysucou 1287, Vysoká nad Kysucou · **77** · 🆕
 - [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF – ZF Slovakia Šahy, Šahy · **78** · 🆕
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76** · 🆕
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76** · 🆕

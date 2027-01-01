@@ -134,10 +134,10 @@ Haszno Score: **79**/100
 
 ## B. Braun Medical s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – Dolný Kubín · **82**
-- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **77**
+- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **72**
 - [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **81**
 - [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **81**
 
@@ -944,9 +944,9 @@ Haszno Score: **68**/100
 
 ## Studienka (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Profesionálny náhradný rodič - CDR Bratislava - Rontgenova](https://haszno.com/hu/allasok/kulso/588365) – Bratislava · **64**
+- [Profesionálny náhradný rodič - CDR Bratislava - Rontgenova](https://haszno.com/hu/allasok/kulso/588365) – Bratislava · **59**
 
 ## Súkromná stredná odborná škola automobilová Duálna akadémia, Jána Jonáša 5, Bratislava (1)
 

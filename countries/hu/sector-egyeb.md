@@ -25,9 +25,9 @@ Haszno Score: **75**/100
 
 ## Acronis (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **72**
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **75**
 
 ## Action Gérontologique (3)
 
@@ -70,9 +70,9 @@ Haszno Score: **80**/100
 
 ## Baker McKenzie (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Part-time Internship](https://haszno.com/hu/allasok/kulso/659253) – Budapest · **70**
+- [Part-time Internship](https://haszno.com/hu/allasok/kulso/659253) – Budapest · **72**
 
 ## Banab s.r.o. (1)
 
@@ -337,9 +337,9 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **71**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
 
 ## Groupama (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **73**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **68**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **70**
 
 ## Győri Tankerületi Központ (1)
 
@@ -367,9 +367,9 @@ Haszno Score: **77**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **80**
 
 ## Hotel Ozon Kft. (1)
 
@@ -469,9 +469,9 @@ Haszno Score: **79**/100
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **70**
+- [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **72**
 
 ## Medical Egeszsegcentrum Kft. (3)
 
@@ -489,9 +489,9 @@ Haszno Score: **76**/100
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **77**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **79**
 
 ## Mind-Diák Iskolaszövetkezet (6)
 
@@ -514,9 +514,9 @@ Haszno Score: **74**/100
 
 ## Monori Polgármesteri Hivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monor · **78**
+- [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monor · **80**
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (1)
 
@@ -545,15 +545,15 @@ Haszno Score: **75**/100
 
 ## NTU International A/S (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **67**
+- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **69**
 
 ## Nyíregyházi Tankerületi Központ (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **68**
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **70**
 
 ## Oberbank (1)
 
@@ -623,9 +623,9 @@ Haszno Score: **77**/100
 
 ## Ruby (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **66**
+- [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **68**
 
 ## Schaeffler (1)
 
@@ -635,10 +635,10 @@ Haszno Score: **80**/100
 
 ## Schmitt + Meissner GmbH (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **73**
-- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **73**
+- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **75**
+- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **75**
 
 ## SCHOTT (1)
 
@@ -746,9 +746,9 @@ Haszno Score: **83**/100
 
 ## UNION Vienna Insurance Group Biztosító Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
+- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **80**
 
 ## WHC Diák Iskolaszövetkezet (8)
 

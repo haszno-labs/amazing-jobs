@@ -24,9 +24,9 @@ Haszno Score: **68**/100
 
 ## AlfaPro spol. s r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Sales &amp; Partner Manager – IT služby (B2B)](https://haszno.com/hu/allasok/kulso/574830) – Bratislavský kraj · **68**
+- [Sales &amp; Partner Manager – IT služby (B2B)](https://haszno.com/hu/allasok/kulso/574830) – Bratislavský kraj · **63**
 
 ## All in One Solutions, s. r. o. (1)
 

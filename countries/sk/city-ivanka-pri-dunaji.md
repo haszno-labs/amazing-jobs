@@ -12,12 +12,12 @@ Haszno Score: **70**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (7)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/787243) – Ivanka pri Dunaji · **66**
 - [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **52**
-- [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **61**
-- [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **61**
+- [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **56**
+- [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **56**
 - [Vedúci zmeny - oddelenie mäsa (m/ž)](https://haszno.com/hu/allasok/kulso/576762) – Ivanka pri Dunaji · **61**
 - [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/574785) – Ivanka pri Dunaji · **52**
 - [Senior Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/566313) – Ivanka pri Dunaji · **61**
@@ -42,9 +42,9 @@ Haszno Score: **62**/100
 
 ## Orange Slovensko, a.s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **64**
+- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **59**
 
 ## PRO Business Solutions s.r.o. (1)
 

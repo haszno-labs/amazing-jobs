@@ -96,9 +96,9 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **62**
+- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **57**
 
 ## Lyreco CE, SE (1)
 
@@ -151,9 +151,9 @@ Haszno Score: **79**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **72**
+- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **67**
 
 ## Personálna agentúra WORK s.r.o. (1)
 

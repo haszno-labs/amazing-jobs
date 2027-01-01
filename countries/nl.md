@@ -16,9 +16,9 @@
 
 ## ABN AMRO Bank N.V. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **78**
 
 ## Akodomus B.V. (4)
 
@@ -37,10 +37,10 @@ Haszno Score: **65**/100
 
 ## Alfa1 Group (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **66**
-- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **66**
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **68**
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **68**
 
 ## Algolia (1)
 
@@ -241,10 +241,10 @@ Haszno Score: **62**/100
 
 ## ING Group (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Internship in Private Banking](https://haszno.com/hu/allasok/kulso/784952) – Netherlands · **72**
-- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **58**
+- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **53**
 
 ## International Comprehensive Care Association (1)
 
@@ -293,9 +293,9 @@ Haszno Score: **69**/100
 
 ## Keolis Nederland B.V. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **63**
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **65**
 
 ## Kong Inc. (1)
 

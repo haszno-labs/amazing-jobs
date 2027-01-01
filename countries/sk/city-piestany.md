@@ -318,7 +318,7 @@ Haszno Score: **69**/100
 
 - [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76**
 - [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
-- [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **60**
+- [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **55**
 - [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **62**
 - [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **65**
 - [Pracuj vo Vrbovom a jedz za 0,50 €! Mzda 1 350 € + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/585619) – Piešťany · **71**

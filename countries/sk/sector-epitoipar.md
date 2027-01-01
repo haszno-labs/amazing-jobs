@@ -204,10 +204,10 @@ Haszno Score: **71**/100
 
 ## FIRE PREVENTION s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **74**
-- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **74**
+- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **69**
+- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **69**
 
 ## GOLEM TECH,s.r.o. (2)
 
@@ -236,9 +236,9 @@ Haszno Score: **72**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **76**
+- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **74**
 
 ## IVAR SK, spol. s r.o. (1)
 
@@ -268,9 +268,9 @@ Haszno Score: **72**/100
 
 ## KONE (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **67**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **69**
 
 ## KRAJSPOL SK, s.r.o. (1)
 

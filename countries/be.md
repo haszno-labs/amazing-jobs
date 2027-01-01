@@ -43,12 +43,12 @@ Haszno Score: **59**/100
 
 ## Altia (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73**
-- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **66**
-- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **66**
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **66**
+- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **75**
+- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
+- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **68**
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **68**
 
 ## ARHS (1)
 
@@ -104,7 +104,7 @@ Haszno Score: **71**/100
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **71**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **71**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **71**
-- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **66**
+- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **61**
 - [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **66**
 - [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **66**
 - [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **66**
@@ -146,7 +146,7 @@ Haszno Score: **74**/100
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **75**
-- [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **71**
+- [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **66**
 - [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78**
 - [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **73**
@@ -159,9 +159,9 @@ Haszno Score: **74**/100
 
 ## EMW, Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **71**
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **73**
 
 ## Esko (1)
 
@@ -171,9 +171,9 @@ Haszno Score: **70**/100
 
 ## Flosum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **72**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **70**
 
 ## Fusion Consulting (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **70**/100
 
 ## imec (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **66**
+- [Engineering Automation &amp; AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/671699) – Leuven, Flemish Region, Belgium · **68**
 
 ## iTutorOnline (5)
 
@@ -230,7 +230,7 @@ Haszno Score: **73**/100
 - [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/670659) – Belgia · **74**
 - [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/670658) – Belgia · **74**
 - [Associate Director, Clinical Development &amp; Research](https://haszno.com/hu/allasok/kulso/670657) – Belgia · **76**
-- [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **74**
+- [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **69**
 - [Senior Manager, Model-Informed Design (MID) Team Lead](https://haszno.com/hu/allasok/kulso/670655) – Belgia · **76**
 - [EHS Staff Expert Project Safety](https://haszno.com/hu/allasok/kulso/670654) – Belgia · **74**
 - [Senior Scientist - AI Solutions](https://haszno.com/hu/allasok/kulso/670652) – Belgia · **74**
@@ -247,7 +247,7 @@ Haszno Score: **73**/100
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
-- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **68**
+- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **63**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **73**
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **71**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **68**
@@ -279,9 +279,9 @@ Haszno Score: **75**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **82**
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **80**
 
 ## Plasmidsaurus (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,692 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
+4,693 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -655,9 +655,9 @@ Haszno Score: **76**/100
 
 ## Runware (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **66**
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **68**
 
 ## Rutherford Briant (2)
 
@@ -917,10 +917,10 @@ Haszno Score: **79**/100
 
 ## Skanska UK PLC (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Electrical Team Leader](https://haszno.com/hu/allasok/kulso/544681) – Sutton-in-Ashfield · **84**
-- [Painter and Decorator](https://haszno.com/hu/allasok/kulso/544679) – Sutton-in-Ashfield · **84**
+- [Electrical Team Leader](https://haszno.com/hu/allasok/kulso/544681) – Sutton-in-Ashfield · **82**
+- [Painter and Decorator](https://haszno.com/hu/allasok/kulso/544679) – Sutton-in-Ashfield · **82**
 
 ## Skyblue Solutions (2)
 
@@ -1223,15 +1223,15 @@ Haszno Score: **73**/100
 
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **68**
-- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **68**
-- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **68**
-- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **68**
-- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **68**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **68**
-- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **68**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **70**
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **70**
+- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **70**
+- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **70**
+- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
+- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **70**
 
 ## Swoogo (2)
 
@@ -1315,9 +1315,9 @@ Haszno Score: **73**/100
 
 ## Taxandadvise (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Client Manager / Accountant](https://haszno.com/hu/allasok/kulso/549309) – London · **61**
+- [Client Manager / Accountant](https://haszno.com/hu/allasok/kulso/549309) – London · **58**
 
 ## Taylor Rose Recruitment Ltd (4)
 
@@ -1363,9 +1363,9 @@ Haszno Score: **74**/100
 
 ## Teleport (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **82**
+- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **84**
 
 ## Telespazio (6)
 
@@ -1407,15 +1407,15 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **84**
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **81**
 
 ## The Ardonagh Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **68**
+- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **65**
 
 ## The Big Table (8)
 
@@ -1553,9 +1553,9 @@ Haszno Score: **69**/100
 
 ## The National Farmers Union Mutual Insurance Society Limited (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Digital Product Owner](https://haszno.com/hu/allasok/kulso/545105) – Stratford-upon-Avon · remote · **86**
+- [Digital Product Owner](https://haszno.com/hu/allasok/kulso/545105) – Stratford-upon-Avon · remote · **83**
 
 ## The One Group (1)
 
@@ -1918,7 +1918,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – United Kingdom · **77** · 🆕
+- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – United Kingdom · **77**
 - [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **77**
 
 ## TSL Lighting (2)
@@ -1937,15 +1937,15 @@ Haszno Score: **74**/100
 
 ## Turning Point (8)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **69**
-- [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **71**
+- [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **66**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **73**
-- [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **70**
+- [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **65**
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **68**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **70**
-- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **73**
+- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **68**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **75**
 
 ## TutorSpace GmbH (1)
@@ -2004,9 +2004,9 @@ Haszno Score: **72**/100
 
 ## University of Oxford (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Postdoctoral Research Associate in Cell Biology](https://haszno.com/hu/allasok/kulso/544914) – Oxford · **76**
+- [Postdoctoral Research Associate in Cell Biology](https://haszno.com/hu/allasok/kulso/544914) – Oxford · **73**
 
 ## University Of Southampton Students Union (1)
 
@@ -2044,9 +2044,9 @@ Haszno Score: **65**/100
 
 ## Vantage Point Global (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Agentic Engineer \| Belfast \| Graduate to Mid-Level (0-5 years experience)](https://haszno.com/hu/allasok/kulso/673604) – Belfast, Northern Ireland, UK · **66**
+- [Agentic Engineer \| Belfast \| Graduate to Mid-Level (0-5 years experience)](https://haszno.com/hu/allasok/kulso/673604) – Belfast, Northern Ireland, UK · **68**
 
 ## Veeva Systems (1)
 
@@ -2056,9 +2056,9 @@ Haszno Score: **73**/100
 
 ## Vendavo (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **72**
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **74**
 
 ## Venn Group (4)
 
@@ -2253,9 +2253,9 @@ Haszno Score: **79**/100
 
 ## watchTowr (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **65**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **63**
 
 ## Wax Lyrical (1)
 
@@ -2293,17 +2293,17 @@ Haszno Score: **73**/100
 
 ## Wells &amp; Co. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805828) – Belfast · **76**
+- [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805828) – Belfast · **71**
 
 ## Welo Global (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Hydrus - Session Director - English (British) - V2](https://haszno.com/hu/allasok/kulso/817721) – United Kingdom · **80** · 🆕
-- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **74**
-- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **74**
+- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **71**
+- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **71**
 
 ## Wesleyan (2)
 
@@ -2314,9 +2314,9 @@ Haszno Score: **70**/100
 
 ## West Air Ltd (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Air Conditioning Service Engineer](https://haszno.com/hu/allasok/kulso/562729) – Stevenage · **71**
+- [Air Conditioning Service Engineer](https://haszno.com/hu/allasok/kulso/562729) – Stevenage · **66**
 
 ## WHITAKER SMITH RECRUITMENT LTD (1)
 
@@ -2362,14 +2362,14 @@ Haszno Score: **78**/100
 
 ## WINGSTOP UK&amp;I (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **73**
-- [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **70**
+- [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **65**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **73**
-- [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **73**
+- [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **68**
 
 ## Wise Monkey Recruitment ltd (1)
 
@@ -2433,9 +2433,9 @@ Haszno Score: **74**/100
 
 ## WNS Global Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **70**
+- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **72**
 
 ## Wolseley (3)
 
@@ -2502,9 +2502,9 @@ Haszno Score: **73**/100
 
 ## WSP Africa (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **66**
+- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **68**
 
 ## WTW (1)
 
@@ -2544,9 +2544,9 @@ Haszno Score: **79**/100
 
 ## Xsolla (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **76**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **78**
 
 ## Yolk Recruitment Ltd (18)
 

@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-152 open jobs · 98 companies · Haszno Score 72/100
+152 open jobs · 98 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,10 +100,10 @@ Haszno Score: **76**/100
 
 ## EXIsport, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **75**
-- [Brigáda pre študentov – EXIsport Trečín](https://haszno.com/hu/allasok/kulso/592007) – Trenčín · **75**
+- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **70**
+- [Brigáda pre študentov – EXIsport Trečín](https://haszno.com/hu/allasok/kulso/592007) – Trenčín · **70**
 
 ## Famivel, s. r. o. (11)
 
@@ -275,10 +275,10 @@ Haszno Score: **70**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Technológ/ Technologička – strojárska výroba](https://haszno.com/hu/allasok/kulso/544191) – Trenčín · **60**
-- [Vývojár/Vývojárka softvéru (C++ Programátor/Programátorka)](https://haszno.com/hu/allasok/kulso/544172) – Trenčín · **67**
+- [Vývojár/Vývojárka softvéru (C++ Programátor/Programátorka)](https://haszno.com/hu/allasok/kulso/544172) – Trenčín · **62**
 - [Personálny konzultant Trenčín](https://haszno.com/hu/allasok/kulso/542899) – Trenčín · **73**
 
 ## M&amp;M Personal s. r. o. (1)
@@ -567,11 +567,11 @@ Haszno Score: **75**/100
 
 ## Vaillant Industrial Slovakia s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **79**
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **79**
-- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **74**
+- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **69**
 
 ## VALAKO s.r.o. (1)
 

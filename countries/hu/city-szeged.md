@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-46 open jobs · 39 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+47 open jobs · 40 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,9 +16,9 @@ Haszno Score: **75**/100
 
 ## Antikvárium.hu Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **72**
+- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **74**
 
 ## Bafu Kft. (1)
 
@@ -43,6 +43,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **73**
+
+## BYD (1)
+
+Haszno Score: **75**/100
+
+- [Employee Relations Manager – Hungary Plant](https://haszno.com/hu/allasok/kulso/829256) – Szeged · **75**
 
 ## BYD Hungary (1)
 
@@ -72,9 +78,9 @@ Haszno Score: **88**/100
 
 ## DEKRA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **70**
+- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **72**
 
 ## Friss Kertesz Kft. (1)
 

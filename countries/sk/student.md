@@ -141,9 +141,9 @@ Haszno Score: **70**/100
 
 ## Beauty Shop s.r.o. - PUPA MILANO (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Predajca/predajkyňa kozmetiky - 20 hodín týždenne OC Mlyny Nitra](https://haszno.com/hu/allasok/kulso/579399) – Nitra · **74**
+- [Predajca/predajkyňa kozmetiky - 20 hodín týždenne OC Mlyny Nitra](https://haszno.com/hu/allasok/kulso/579399) – Nitra · **69**
 
 ## Beiersdorf Slovakia, s.r.o. (1)
 
@@ -265,9 +265,9 @@ Haszno Score: **75**/100
 
 ## COFIDIS SA, pobočka zahraničnej banky (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Brigádnik/Brigádnička na recepcii](https://haszno.com/hu/allasok/kulso/552584) – Bratislava · **79**
+- [Brigádnik/Brigádnička na recepcii](https://haszno.com/hu/allasok/kulso/552584) – Bratislava · **76**
 
 ## Copy.sk, s.r.o. (1)
 
@@ -353,9 +353,9 @@ Haszno Score: **77**/100
 
 ## Delia potraviny, s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Hľadáme práve teba milý predavač/ka, potraviny v BA](https://haszno.com/hu/allasok/kulso/566278) – Bratislava · **71**
+- [Hľadáme práve teba milý predavač/ka, potraviny v BA](https://haszno.com/hu/allasok/kulso/566278) – Bratislava · **66**
 
 ## DenTintin s.r.o. (1)
 
@@ -500,11 +500,11 @@ Haszno Score: **79**/100
 
 ## EXIsport, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Brigáda pre študentov – EXIsport B. Bystrica](https://haszno.com/hu/allasok/kulso/807358) – Banská Bystrica · **84**
 - [Brigáda pre študentov – EXIsport Michalovce](https://haszno.com/hu/allasok/kulso/594781) – Michalovce · **70**
-- [Brigáda pre študentov – EXIsport Trečín](https://haszno.com/hu/allasok/kulso/592007) – Trenčín · **75**
+- [Brigáda pre študentov – EXIsport Trečín](https://haszno.com/hu/allasok/kulso/592007) – Trenčín · **70**
 
 ## Famivel, s. r. o. (1)
 
@@ -550,9 +550,9 @@ Haszno Score: **80**/100
 
 ## GaMa Bratislava, s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Brigáda pre študenta elektrotechniky](https://haszno.com/hu/allasok/kulso/592049) – Bratislava · **65**
+- [Brigáda pre študenta elektrotechniky](https://haszno.com/hu/allasok/kulso/592049) – Bratislava · **60**
 
 ## Gazda Košice s. r. o. (1)
 
@@ -622,7 +622,7 @@ Haszno Score: **64**/100
 
 ## INDEX NOSLUŠ s.r.o. (14)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – Most pri Bratislave · **80**
 - [Brigáda na balenie\: Voľné víkendy a nástup ihneď (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/778102) – Liptovský Mikuláš, okres Liptovský Mikuláš · **80**
@@ -631,7 +631,7 @@ Haszno Score: **77**/100
 - [Hľadáme parťáka/parťáčku za pokladňu v Banskej Bystrici! (Dlhodobá brigáda)](https://haszno.com/hu/allasok/kulso/772015) – Banská Bystrica · **80**
 - [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – Nitra · **80**
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **80**
-- [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **70**
+- [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **65**
 - [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **72**
 - [Brigáda - pomocné práce v sklade záhradníctva v Nitra-Lužianky!](https://haszno.com/hu/allasok/kulso/575177) – Horákova, Lužianky · **70**
 - [Hľadáme detailistov \| Kontrola kvality Košice \| Mzda 6,30€/hod. (m,ž)](https://haszno.com/hu/allasok/kulso/575081) – Košice · **70**
@@ -683,10 +683,10 @@ Haszno Score: **77**/100
 
 ## Kaufland Slovenská republika v.o.s. (4)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **72**
-- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **60**
+- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **67**
+- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **55**
 - [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **64**
 - [Brigádnik - študent (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544843) – Stará Ľubovňa · **69**
 
@@ -716,9 +716,9 @@ Haszno Score: **71**/100
 
 ## KN ZDRAVO s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Pracovníčka/pracovník kompletizácie a balenia krabičkovej stravy](https://haszno.com/hu/allasok/kulso/585477) – Teplého 13, Košice · **63**
+- [Pracovníčka/pracovník kompletizácie a balenia krabičkovej stravy](https://haszno.com/hu/allasok/kulso/585477) – Teplého 13, Košice · **58**
 
 ## KONE Business Services (1)
 
@@ -728,9 +728,9 @@ Haszno Score: **66**/100
 
 ## KOVOBEL, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **65**
+- [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **60**
 
 ## KRONOSPAN, s.r.o. (1)
 
@@ -876,10 +876,10 @@ Haszno Score: **79**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
 - [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **52**
-- [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **61**
+- [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **56**
 
 ## Mgr. Peter Prezbruch, advokát (1)
 
@@ -910,14 +910,14 @@ Haszno Score: **71**/100
 
 ## Modivo Slovakia, s. r. o. (6)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Príležitosť pre študentov (m/ž)\: Asistent predaja v HalfPrice Avion](https://haszno.com/hu/allasok/kulso/594992) – Bratislava · **62**
 - [Brigáda v predajni obuvi CCC Trenčín- ranné, poobedné a víkendové zmeny](https://haszno.com/hu/allasok/kulso/592489) – Trenčín · **60**
 - [Príležitosť pre študentov (m/ž) Asistent predaja v HalfPrice Bory Mall](https://haszno.com/hu/allasok/kulso/592353) – Bratislava · **62**
 - [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **69**
-- [Brigáda v predajni obuvi E-OBUV BRATISLAVA EUROVEA](https://haszno.com/hu/allasok/kulso/574678) – Bratislava · **66**
+- [Brigáda v predajni obuvi E-OBUV BRATISLAVA EUROVEA](https://haszno.com/hu/allasok/kulso/574678) – Bratislava · **61**
 
 ## MOZOLANI TRAININGS , s. r. o. (1)
 
@@ -1000,10 +1000,10 @@ Haszno Score: **69**/100
 
 ## Orange Slovensko, a.s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
 - [Brigáda - Administratívna podpora (m/ž)](https://haszno.com/hu/allasok/kulso/579247) – Bratislava · **69**
-- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **64**
+- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **59**
 
 ## Orech Group s.r.o. (1)
 
@@ -1293,9 +1293,9 @@ Haszno Score: **77**/100
 
 ## Starbucks (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **68**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **63**
 
 ## startsro s.r.o (1)
 
@@ -1355,11 +1355,11 @@ Haszno Score: **57**/100
 
 ## Tatry mountain resorts, a.s. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Brigáda pre GASTRO Vodný park Bešeňová](https://haszno.com/hu/allasok/kulso/772033) – Vodný park Bešeňová, Bešeňová · **84**
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **72**
-- [Brigáda - Koordinátor/ koordinátorka housekeepingu na zastupovanie](https://haszno.com/hu/allasok/kulso/588489) – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **77**
+- [Brigáda - Koordinátor/ koordinátorka housekeepingu na zastupovanie](https://haszno.com/hu/allasok/kulso/588489) – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **72**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **73**
 - [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **79**
 - [Zimná Brigáda\: Masér/ka – horský Hotel SRDIEČKO](https://haszno.com/hu/allasok/kulso/575364) – Brezno · **79**
@@ -1488,10 +1488,10 @@ Haszno Score: **74**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Brigádnik/Brigádnička pre Obchodnú sieť Leasing](https://haszno.com/hu/allasok/kulso/576756) – Bratislava · **75**
-- [Brigádnik/Brigádnička na odd. Finančné analýzy](https://haszno.com/hu/allasok/kulso/574776) – Bratislava · **72**
+- [Brigádnik/Brigádnička na odd. Finančné analýzy](https://haszno.com/hu/allasok/kulso/574776) – Bratislava · **67**
 
 ## Všeobecná zdravotná poisťovňa, a. s. (1)
 
@@ -1501,15 +1501,15 @@ Haszno Score: **71**/100
 
 ## Wesconi s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **66**
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **68**
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Brigáda pre študenta/ku do Wolt Market Bratislava](https://haszno.com/hu/allasok/kulso/581950) – Bratislava · **68**
+- [Brigáda pre študenta/ku do Wolt Market Bratislava](https://haszno.com/hu/allasok/kulso/581950) – Bratislava · **63**
 
 ## Wood &amp; Company, a.s. (1)
 

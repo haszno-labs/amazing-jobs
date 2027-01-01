@@ -1,15 +1,13 @@
 # Türkiye – Törökország
 
-27 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+27 open jobs · 20 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – QNB Türkiye – Istanbul, Türkiye · **61** · 🆕
 - [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Simplyright GmbH – Turkey · **85** · 🆕
-- [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Kurmay Yayın Grubu – Ankara, Türkiye · **69** · 🆕
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Simplyright GmbH – Turkey · **85** · 🆕
 
 ## AZURREO (1)
 
@@ -76,7 +74,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Ankara, Türkiye · **69** · 🆕
+- [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Ankara, Türkiye · **69**
 
 ## Manay CPA Inc. (1)
 
@@ -108,7 +106,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Turkey · **85** · 🆕
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Turkey · **85**
 - [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Turkey · **85** · 🆕
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **80**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **78**

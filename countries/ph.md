@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-209 open jobs · 109 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+209 open jobs · 109 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Brixio – Philippines · **70** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Bjak – Philippines · **80** · 🆕
@@ -17,7 +17,6 @@
 - [Apparel Designer (Tech Packs)](https://haszno.com/hu/allasok/kulso/824301) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Social Media Virtual Assistant](https://haszno.com/hu/allasok/kulso/817653) – Toplent – Philippines · **73** · 🆕
 - [Strike Credentialing Specialist](https://haszno.com/hu/allasok/kulso/817664) – The People Avenue – Philippines · **70** · 🆕
-- [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Peak Support – Philippines · **73** · 🆕
 
 ## 8x8 (1)
 
@@ -174,9 +173,9 @@ Haszno Score: **80**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **77**
+- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **75**
 
 ## Cognizant (2)
 
@@ -230,10 +229,10 @@ Haszno Score: **63**/100
 
 ## ESC Corporation (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **66**
-- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **66**
+- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **68**
+- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **68**
 
 ## Evernest (4)
 
@@ -300,9 +299,9 @@ Haszno Score: **65**/100
 
 ## Hireframe (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **63**
+- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **65**
 
 ## Horizon Advisors (1)
 
@@ -330,15 +329,15 @@ Haszno Score: **70**/100
 
 ## Karbon (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Philippines · remote · **62**
+- [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Philippines · remote · **64**
 
 ## Keystone Bookkeepers (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **63**
+- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **65**
 
 ## Kinsta (2)
 
@@ -349,11 +348,11 @@ Haszno Score: **79**/100
 
 ## LEVEL (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Full-time Sales Consultant](https://haszno.com/hu/allasok/kulso/798448) – Philippines · **73**
-- [Executive Assistant to the CEO](https://haszno.com/hu/allasok/kulso/747729) – Philippines · **68**
-- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **66**
+- [Full-time Sales Consultant](https://haszno.com/hu/allasok/kulso/798448) – Philippines · **75**
+- [Executive Assistant to the CEO](https://haszno.com/hu/allasok/kulso/747729) – Philippines · **70**
+- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **68**
 
 ## Level 9 Virtual (1)
 
@@ -456,7 +455,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Philippines · **73** · 🆕
+- [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://haszno.com/hu/allasok/kulso/813029) – Philippines · **73**
 - [Healthcare Customer Support Representative \| Philippines](https://haszno.com/hu/allasok/kulso/808289) – Philippines · **73**
 
 ## Pemo (1)
@@ -581,9 +580,9 @@ Haszno Score: **70**/100
 
 ## Simplex Health (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **63**
+- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **65**
 
 ## SmartScale360 (1)
 
@@ -627,13 +626,13 @@ Haszno Score: **71**/100
 
 ## Staffing for Doctors (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [RCM Specialist - Behavioral Health - Medi-Cal PREFERRED](https://haszno.com/hu/allasok/kulso/793702) – Philippines · **75**
-- [Medical Administrative Assistant - Cardiovascular](https://haszno.com/hu/allasok/kulso/793576) – Philippines · **75**
-- [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **68**
-- [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **68**
-- [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **68**
+- [RCM Specialist - Behavioral Health - Medi-Cal PREFERRED](https://haszno.com/hu/allasok/kulso/793702) – Philippines · **77**
+- [Medical Administrative Assistant - Cardiovascular](https://haszno.com/hu/allasok/kulso/793576) – Philippines · **77**
+- [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **70**
+- [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **70**
+- [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **70**
 
 ## STAFFVIRTUAL (1)
 
@@ -741,9 +740,9 @@ Haszno Score: **65**/100
 
 ## Who Gives A Crap (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **64**
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **66**
 
 ## WilsonHCG EMEA Ltd (2)
 
@@ -754,11 +753,11 @@ Haszno Score: **78**/100
 
 ## Winning Assistants (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **75**
-- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **75**
-- [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **68**
+- [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **77**
+- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **77**
+- [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **70**
 
 ## WRS Health (2)
 
@@ -769,6 +768,6 @@ Haszno Score: **75**/100
 
 ## XTRM (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – Philippines · **63**
+- [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – Philippines · **65**

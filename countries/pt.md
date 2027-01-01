@@ -23,12 +23,12 @@ Haszno Score: **73**/100
 
 ## Adentis Portugal (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **69**
-- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **69**
-- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **69**
-- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **71**
+- [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **71**
+- [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **71**
+- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **71**
+- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **73**
 
 ## Air Apps (1)
 
@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **71**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **73**
 
 ## Binance (1)
 
@@ -125,15 +125,15 @@ Haszno Score: **68**/100
 
 ## EDP S.A. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
-- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
+- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **61**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
-- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **73**
+- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **68**
 
 ## Ergomed (1)
 
@@ -175,22 +175,22 @@ Haszno Score: **69**/100
 
 ## Gopuff (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **69**
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **68**
 
 ## Guesty (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **66**
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **68**
 
 ## ICON (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **70**
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **68**
 
 ## Imaginary Cloud (1)
 
@@ -200,10 +200,10 @@ Haszno Score: **70**/100
 
 ## Inetum (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817380) – Lisbon, Portugal · **82**
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **82**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817380) – Lisbon, Portugal · **80**
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **80**
 
 ## Kairos Labs (1)
 
@@ -227,16 +227,16 @@ Haszno Score: **72**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **75**
 
 ## NOS (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74**
-- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74**
+- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **72**
+- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **72**
 
 ## Okendo (1)
 

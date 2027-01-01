@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Customer Service World k. s. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **63**
+- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **58**
 
 ## DanubePay, a. s. (1)
 
@@ -139,9 +139,9 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **71**
+- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **66**
 
 ## NATEK SLOVAKIA, s.r.o. (2)
 
@@ -234,6 +234,6 @@ Haszno Score: **85**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **74**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **69**

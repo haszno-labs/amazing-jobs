@@ -49,7 +49,7 @@ Haszno Score: **75**/100
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **73**
 - [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **75**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **73**
-- [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **66**
+- [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **61**
 - [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **68**
 
 ## ArcelorMittal (5)
@@ -96,7 +96,7 @@ Haszno Score: **69**/100
 - [Gestionnaire Applications Informatiques Caisses &amp; Magasins…](https://haszno.com/hu/allasok/kulso/549079) – Luxemburg · **71**
 - [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **69**
 - [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **64**
-- [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **64**
+- [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **59**
 
 ## Canonical (1)
 
@@ -106,10 +106,10 @@ Haszno Score: **79**/100
 
 ## ClimateCamp (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **76**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **76**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78**
 
 ## Deloitte (1)
 
@@ -138,10 +138,10 @@ Haszno Score: **74**/100
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **77**
 - [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **68**
-- [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **68**
+- [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **63**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **73**
 - [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **75**
-- [INTERSHIP Reward Europe](https://haszno.com/hu/allasok/kulso/557071) – Luxemburg · **70**
+- [INTERSHIP Reward Europe](https://haszno.com/hu/allasok/kulso/557071) – Luxemburg · **65**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **75**
 - [Travel Market Controlling Specialist (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/556966) – Luxemburg · **73**
 - [INTERNSHIP eCommerce Channel Development (D2C) (Starting…](https://haszno.com/hu/allasok/kulso/556965) – Luxemburg · **73**

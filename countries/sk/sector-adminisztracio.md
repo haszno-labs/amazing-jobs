@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -279,9 +279,9 @@ Haszno Score: **68**/100
 
 ## CALZEDONIA SLOVAK s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [INTIMISSIMI \| Asistent/ka predaja - Mlyny Nitra \| Plný úväzok alebo Skrátený úväzok 30/20 hodín týždenne!](https://haszno.com/hu/allasok/kulso/588313) – Mlyny, Štefánikova trieda, Nitra · **72**
+- [INTIMISSIMI \| Asistent/ka predaja - Mlyny Nitra \| Plný úväzok alebo Skrátený úväzok 30/20 hodín týždenne!](https://haszno.com/hu/allasok/kulso/588313) – Mlyny, Štefánikova trieda, Nitra · **67**
 - [TEZENIS \| Asistent/ka predaja -Avion \| Plný úväzok](https://haszno.com/hu/allasok/kulso/588120) – AVION Shopping Park, Ivanská cesta, Bratislava · **77**
 
 ## Cambridge International School (1)
@@ -292,9 +292,9 @@ Haszno Score: **69**/100
 
 ## CARD CASINO s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Administratívna podpora / Účtovník-čka](https://haszno.com/hu/allasok/kulso/567177) – Card Casino, Krajinská cesta, Šamorín · **79**
+- [Administratívna podpora / Účtovník-čka](https://haszno.com/hu/allasok/kulso/567177) – Card Casino, Krajinská cesta, Šamorín · **74**
 
 ## Cargomind (Slovakia) s.r.o. (1)
 
@@ -500,9 +500,9 @@ Haszno Score: **71**/100
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **71**
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **68**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (4)
 
@@ -641,9 +641,9 @@ Haszno Score: **72**/100
 
 ## EUROGASTROP, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Administratívny pracovník – fakturácia a zákaznícky servis](https://haszno.com/hu/allasok/kulso/584459) – Kapušany · **72**
+- [Administratívny pracovník – fakturácia a zákaznícky servis](https://haszno.com/hu/allasok/kulso/584459) – Kapušany · **67**
 
 ## EUROPALT, spol. s r.o. (1)
 
@@ -659,21 +659,21 @@ Haszno Score: **76**/100
 
 ## Evo Spedition SK s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Asistent/ka riaditeľa – Executive Assistant &amp; Business Support Specialist](https://haszno.com/hu/allasok/kulso/575732) – Rustaveliho 10a, Bratislava · **66**
+- [Asistent/ka riaditeľa – Executive Assistant &amp; Business Support Specialist](https://haszno.com/hu/allasok/kulso/575732) – Rustaveliho 10a, Bratislava · **61**
 
 ## EXACT Invest s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **71**
+- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **66**
 
 ## EXIsport, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **75**
+- [EXIsport - Asistent/ka predaja (OC Laugaricio, Trenčín)](https://haszno.com/hu/allasok/kulso/592008) – Trenčín · **70**
 
 ## Expat experts s.r.o. (1)
 
@@ -763,11 +763,11 @@ Haszno Score: **72**/100
 
 ## Frasers Group (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Asistent/ka Predaja na skrátený úväzok 35 hod./týž – Sports Direct - Bratlislava - Slovakia](https://haszno.com/hu/allasok/kulso/720885) – Bratislava · **67**
-- [Asistent predaja na čiastočný úväzok 10-35 hod/týždeň - Bratislava](https://haszno.com/hu/allasok/kulso/720881) – Bratislava · **67**
-- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **67**
+- [Asistent/ka Predaja na skrátený úväzok 35 hod./týž – Sports Direct - Bratlislava - Slovakia](https://haszno.com/hu/allasok/kulso/720885) – Bratislava · **69**
+- [Asistent predaja na čiastočný úväzok 10-35 hod/týždeň - Bratislava](https://haszno.com/hu/allasok/kulso/720881) – Bratislava · **69**
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **69**
 
 ## Fronius Österreich (1)
 
@@ -881,9 +881,9 @@ Haszno Score: **86**/100
 
 ## GQsystems, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **77**
+- [Administratívna podpora kancelárie](https://haszno.com/hu/allasok/kulso/566273) – Krasovského, Petržalka · **74**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -917,9 +917,9 @@ Haszno Score: **77**/100
 
 ## H&amp;O Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **64**
+- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **59**
 
 ## HAGARD\: HAL, spol. s r.o. (1)
 
@@ -980,9 +980,9 @@ Haszno Score: **71**/100
 
 ## HORNBACH BAUMARKT CS (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – Ružinov · **66** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – Ružinov · **68** · 🆕
 
 ## Hornooravská nemocnica s poliklinikou Trstená (1)
 
@@ -1749,9 +1749,9 @@ Haszno Score: **59**/100
 
 ## Oerlikon Balzers Coating Slovakia s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [General Assistant/Recruiter](https://haszno.com/hu/allasok/kulso/594516) – Priemyselný park Veľka Ida, E571, Veľká Ida · **62**
+- [General Assistant/Recruiter](https://haszno.com/hu/allasok/kulso/594516) – Priemyselný park Veľka Ida, E571, Veľká Ida · **57**
 
 ## Omnicom Media Group, s.r.o. (1)
 
@@ -2192,9 +2192,9 @@ Haszno Score: **75**/100
 
 ## Slovenské národné divadlo (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Hľadáme nových kolegov/kolegyne na pozíciu Referent/ka nákupu a verejného obstarávania!](https://haszno.com/hu/allasok/kulso/587974) – Pribinova 17, Bratislava · **67**
+- [Hľadáme nových kolegov/kolegyne na pozíciu Referent/ka nákupu a verejného obstarávania!](https://haszno.com/hu/allasok/kulso/587974) – Pribinova 17, Bratislava · **62**
 - [Hľadáme posilu do HR tímu SND – staňte sa súčasťou Slovenského národného divadla](https://haszno.com/hu/allasok/kulso/556343) – Pribinova, Bratislava · **71**
 
 ## Slovenský pozemkový fond (1)
@@ -2402,9 +2402,9 @@ Haszno Score: **71**/100
 
 ## Technická univerzita v Košiciach, OJ\: ŠDaJ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Referent prevádzky ž/m](https://haszno.com/hu/allasok/kulso/588118) – Jedlíkova, Košice · **65**
+- [Referent prevádzky ž/m](https://haszno.com/hu/allasok/kulso/588118) – Jedlíkova, Košice · **60**
 
 ## Technický skúšobný ústav Piešťany, a. s. (1)
 
@@ -2436,7 +2436,7 @@ Haszno Score: **69**/100
 - [Asistent predaja zákazníkom pre supermarket Bzovická - skrátený úväzok 30hod/týždeň](https://haszno.com/hu/allasok/kulso/584251) – Bratislava · **72**
 - [Asistent/ka Predaja Zákazníkom - skrátený úväzok 30 hod/týž. pre Tesco Myjava](https://haszno.com/hu/allasok/kulso/574711) – Myjava · **69**
 - [Asistent/ka predaja zákazníkom pre Tesco Supermatket Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/574627) – Chorvátsky Grob · **69**
-- [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/557516) – Bardejov · **64**
+- [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/557516) – Bardejov · **59**
 - [Asistent/ka](https://haszno.com/hu/allasok/kulso/556486) – Bratislava · **64**
 - [Asistent/Ka Predaja Zákazníkom -skrátený úväzok 30 hod/týž. pre Tesco Poprad Fórum ( zastupovanie počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/548423) – Poprad · **69**
 - [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod.týž. pre Tesco Smižany](https://haszno.com/hu/allasok/kulso/548422) – Smižany · **69**
@@ -2485,15 +2485,15 @@ Haszno Score: **68**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **64**
+- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **59**
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Administratívna pracovníčka - Nitra](https://haszno.com/hu/allasok/kulso/567105) – Nitra · **76**
+- [Administratívna pracovníčka - Nitra](https://haszno.com/hu/allasok/kulso/567105) – Nitra · **71**
 
 ## TRINITY HOTELS, s.r.o. (1)
 

@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Houzz – Israel · **73** · 🆕
+- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Houzz – Israel · **75** · 🆕
 
 ## Copyleaks (1)
 
@@ -28,15 +28,15 @@ Haszno Score: **66**/100
 
 ## Houzz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Israel · **73** · 🆕
+- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Israel · **75** · 🆕
 
 ## LightForce (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **63**
+- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **65**
 
 ## Nebius (1)
 
@@ -58,16 +58,16 @@ Haszno Score: **65**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **73**
+- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **71**
 
 ## Sweetcarolinatravels (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **68**
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **68**
+- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **70**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **70**
 
 ## team.blue (1)
 

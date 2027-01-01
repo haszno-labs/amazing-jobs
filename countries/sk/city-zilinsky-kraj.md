@@ -145,9 +145,9 @@ Haszno Score: **79**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **76**
+- [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **74**
 
 ## Lekárne Dr.Max (2)
 
@@ -158,11 +158,11 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Žilinský kraj · **72**
 - [Obchodný manažér/Obchodná manažérka (B2B)](https://haszno.com/hu/allasok/kulso/544173) – Žilinský kraj · **62**
-- [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **65**
+- [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **60**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543535) – Žilinský kraj · **71**
 - [Obchodný zástupca/Obchodná zástupkyňa pre Žilinský kraj](https://haszno.com/hu/allasok/kulso/543306) – Žilinský kraj · **71**
 
@@ -256,9 +256,9 @@ Haszno Score: **73**/100
 
 ## TAURIS, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Obchodný zástupca/ zástupkyňa Retail - Gastro (Región okr.\: LM, NO, DK, RK, TS)](https://haszno.com/hu/allasok/kulso/609178) – Žilinský kraj · **84**
+- [Obchodný zástupca/ zástupkyňa Retail - Gastro (Región okr.\: LM, NO, DK, RK, TS)](https://haszno.com/hu/allasok/kulso/609178) – Žilinský kraj · **79**
 
 ## TECH-MASTERS Slovakia s.r.o. (1)
 

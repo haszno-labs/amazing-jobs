@@ -24,9 +24,9 @@ Haszno Score: **69**/100
 
 ## Autocentrum AAA Auto a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555482) – Nové Zámky · **69**
+- [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555482) – Nové Zámky · **64**
 
 ## Brantner Nové Zámky s.r.o. (1)
 

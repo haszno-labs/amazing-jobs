@@ -69,9 +69,9 @@ Haszno Score: **65**/100
 
 ## H&amp;O Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **64**
+- [Staňte sa kľúčovým hráčom v oblasti koordinácie a reportingu](https://haszno.com/hu/allasok/kulso/582388) – Devínska Nová Ves · **59**
 
 ## HECHT SK, spol. s r.o. (2)
 

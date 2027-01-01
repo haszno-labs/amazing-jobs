@@ -1,13 +1,8 @@
 # Tatabánya · Hungary – Magyarország
 
-24 open jobs · 23 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+24 open jobs · 23 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Raktárvezető](https://haszno.com/hu/allasok/kulso/813680) – Inter Cars Hungaria Kft. – Tatabánya · **83** · 🆕
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/813809) – Vikom Trans Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto (1)
 
@@ -43,7 +38,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Raktárvezető](https://haszno.com/hu/allasok/kulso/813680) – Tatabánya · **83** · 🆕
+- [Raktárvezető](https://haszno.com/hu/allasok/kulso/813680) – Tatabánya · **83**
 
 ## K H Bank Zrt. (1)
 
@@ -59,9 +54,9 @@ Haszno Score: **73**/100
 
 ## Lipoti Sutoipari Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **71**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
 ## Medicare Zrt. (1)
 
@@ -89,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **83**
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **81**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -146,4 +141,4 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/813809) – Tatabánya · **78** · 🆕
+- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/813809) – Tatabánya · **78**

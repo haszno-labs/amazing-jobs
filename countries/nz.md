@@ -26,9 +26,9 @@ Haszno Score: **71**/100
 
 ## Everlab (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **63**
+- [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **65**
 
 ## Getaway Travel Agency (1)
 
@@ -50,9 +50,9 @@ Haszno Score: **73**/100
 
 ## HighlightTA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **69**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **71**
 
 ## Livestock Improvement Corporation (LIC) (1)
 

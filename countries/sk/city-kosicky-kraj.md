@@ -102,9 +102,9 @@ Haszno Score: **81**/100
 
 ## Delirest Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Hľadáme manažéra/manažérku pre riadenie siete firemných reštaurácií v Košiciach a okolí – Skvelá príležitosť pre skúsených lídrov!](https://haszno.com/hu/allasok/kulso/592009) – Košický kraj · **69**
+- [Hľadáme manažéra/manažérku pre riadenie siete firemných reštaurácií v Košiciach a okolí – Skvelá príležitosť pre skúsených lídrov!](https://haszno.com/hu/allasok/kulso/592009) – Košický kraj · **64**
 
 ## DigitalFox s. r. o. (1)
 
@@ -502,10 +502,10 @@ Haszno Score: **76**/100
 
 ## SYNERGIE (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78**
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **66**
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **61**
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **69**
 
 ## Talent Solutions, s.r.o. (1)

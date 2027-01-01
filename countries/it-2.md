@@ -1,10 +1,16 @@
 # Italy – Olaszország
 
-4,493 open jobs · 1,139 companies · Haszno Score 66/100 · 🆕 33 new in 24 h
+4,496 open jobs · 1,139 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
+
+## Orienta Filiale di Legnago (1)
+
+Haszno Score: **56**/100
+
+- [OPERAIO/A ADDETTO/A ALLA SALDOBRASATURA](https://haszno.com/hu/allasok/kulso/621530) – Legnago (VR) · **56**
 
 ## Orienta Filiale di Mantova (7)
 
@@ -281,7 +287,7 @@ Haszno Score: **65**/100
 - [ADDETTO/A PULIZIE - CAT. PROTETTE](https://haszno.com/hu/allasok/kulso/610902) – Arcole (VR) · **64**
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/610901) – Oppeano (VR) · **64**
 - [IMPIEGATO/A COMMERCIALE](https://haszno.com/hu/allasok/kulso/610900) – Italia · **64**
-- [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/545163) – Colognola ai Colli (VR) · **56**
+- [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/545163) – Colognola ai Colli (VR) · **51**
 
 ## Orienta Filiale di Santa Croce Sull'Arno (1)
 
@@ -1510,9 +1516,9 @@ Haszno Score: **66**/100
 
 ## Randstad Inhouse - Alessandria (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Operaio di produzione](https://haszno.com/hu/allasok/kulso/616114) – provincia di Alessandria · **69**
+- [Operaio di produzione](https://haszno.com/hu/allasok/kulso/616114) – provincia di Alessandria · **64**
 
 ## Randstad Inhouse - Bologna Caterpillar (1)
 
@@ -1688,9 +1694,9 @@ Haszno Score: **61**/100
 
 ## Randstad Talent Selection Alessandria Technical (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [MANUTENTORE ELETTRICO F/M/NB](https://haszno.com/hu/allasok/kulso/618275) – provincia di Alessandria · **59**
+- [MANUTENTORE ELETTRICO F/M/NB](https://haszno.com/hu/allasok/kulso/618275) – provincia di Alessandria · **54**
 
 ## Randstad Talent Selection Catania (1)
 
@@ -2441,10 +2447,10 @@ Haszno Score: **67**/100
 
 ## Staff S.p.A. Filiale di Reggio Emilia (4)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [ADDETTO/A ALLE PULIZIE CIVILI SAN GIACOMO MN](https://haszno.com/hu/allasok/kulso/620003) – San Giacomo delle Segnate (MN) · **55**
-- [ADDETTA/O PULIZIE REGGIO EMILIA](https://haszno.com/hu/allasok/kulso/617591) – Bergamo (BG) · **60**
+- [ADDETTA/O PULIZIE REGGIO EMILIA](https://haszno.com/hu/allasok/kulso/617591) – Bergamo (BG) · **55**
 - [ADDETTO/A ALLE PULIZIE BORGO TOSSIGNANO (BO)](https://haszno.com/hu/allasok/kulso/611116) – Borgo Tossignano (BO) · **60**
 - [ADDETTA/O PULIZIE REGGIO EMILIA](https://haszno.com/hu/allasok/kulso/611001) – Reggio Emilia (RE) · **60**
 
@@ -2635,10 +2641,10 @@ Haszno Score: **62**/100
 
 ## Synergie Filiale di Busto Arsizio (3)
 
-Haszno Score: **56**/100
+Haszno Score: **55**/100
 
 - [IMPIEGATO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/616438) – Busto Arsizio (VA) · **60**
-- [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **52**
+- [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **47**
 - [ADDETTO / A VENDITE - PANIFICIO](https://haszno.com/hu/allasok/kulso/556762) – Busto Arsizio (VA) · **57**
 
 ## Synergie Filiale di Cantù (1)

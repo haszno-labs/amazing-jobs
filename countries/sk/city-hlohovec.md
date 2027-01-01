@@ -157,9 +157,9 @@ Haszno Score: **69**/100
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **81**
+- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **76**
 
 ## TRIGO Slovakia, s.r.o. (1)
 

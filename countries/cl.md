@@ -1,6 +1,6 @@
 # Chile
 
-29 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,11 +58,11 @@ Haszno Score: **70**/100
 
 ## Imagemaker (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **66**
-- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **66**
-- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **66**
+- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **68**
+- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **68**
+- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **68**
 
 ## Kibernum (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **69**/100
 
 ## Learntastic (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **66**
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **68**
 
 ## Logística S.A. (1)
 

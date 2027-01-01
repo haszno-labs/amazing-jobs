@@ -1,12 +1,12 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-205 open jobs · 95 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+205 open jobs · 95 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
-- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Pannon Work Iskolaszövetkezet – Sárvár · **85** · 🆕
+- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Pannon Work Iskolaszövetkezet – Sárvár · **83** · 🆕
 - [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Mads Marton Aron Iskolaszövetkezet – Sopron · **85** · 🆕
@@ -29,7 +29,6 @@
 - [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
 - [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/813790) – Elevenpark Kft. – Budapest · **83** · 🆕
-- [Recepciós / Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/813650) – Ban Ugyvedi Iroda – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -73,9 +72,9 @@ Haszno Score: **78**/100
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **64**
+- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **66**
 
 ## Arrabona Burger Kft. (1)
 
@@ -106,7 +105,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Recepciós / Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/813650) – Budapest · **78** · 🆕
+- [Recepciós / Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/813650) – Budapest · **78**
 
 ## Bud Security Kft. (1)
 
@@ -195,9 +194,9 @@ Haszno Score: **70**/100
 
 ## Eu Jobs Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **65**/100
 
-- [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Hungary · **73**
+- [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Hungary · **65**
 
 ## Fmmd Kft. (5)
 
@@ -357,9 +356,9 @@ Haszno Score: **78**/100
 
 ## Közbeszerzési és Ellátási Főigazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [felszolgáló](https://haszno.com/hu/allasok/kulso/686373) – Budapest · **75**
+- [felszolgáló](https://haszno.com/hu/allasok/kulso/686373) – Budapest · **77**
 
 ## Mads Marton Aron Iskolaszövetkezet (39)
 
@@ -419,9 +418,9 @@ Haszno Score: **77**/100
 
 ## Marriott International (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **71**
+- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **73**
 
 ## McDonald's (1)
 
@@ -543,15 +542,15 @@ Haszno Score: **78**/100
 
 ## Pannon Hotel Menedzsment Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **71**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **73**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Sárvár · **85** · 🆕
+- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Sárvár · **83** · 🆕
 
 ## Predor Systems Kft. (1)
 
@@ -628,9 +627,9 @@ Haszno Score: **76**/100
 
 ## Soroksári Buci Pékség (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **69**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **71**
 
 ## Ssp Hungary Kft. (1)
 

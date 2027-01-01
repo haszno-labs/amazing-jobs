@@ -910,9 +910,9 @@ Haszno Score: **70**/100
 
 ## AIM (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/544142) – Praha · **64**
+- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/544142) – Praha · **59**
 
 ## Air Dispatch (CLC) s.r.o. (1)
 
@@ -2124,9 +2124,9 @@ Haszno Score: **60**/100
 
 ## AUTO DOBROVOLNÝ V.M. s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Asistent/ka prodeje vozů (m/ž)](https://haszno.com/hu/allasok/kulso/653525) – Velké Meziříčí · **80**
+- [Asistent/ka prodeje vozů (m/ž)](https://haszno.com/hu/allasok/kulso/653525) – Velké Meziříčí · **77**
 
 ## auto I.S.R. a.s. (1)
 
@@ -3885,10 +3885,10 @@ Haszno Score: **63**/100
 
 ## CentralWork Slovakia, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Nový rok, nová práca! Pridaj sa k nám do skladu s oblečením v Prahe, mzda až 40.000Kč (Skladník/vodič VZV)](https://haszno.com/hu/allasok/kulso/639176) – Praha · **80**
-- [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **73**
+- [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **68**
 
 ## CENTROM z. s. (2)
 
@@ -5823,9 +5823,9 @@ Haszno Score: **75**/100
 
 ## Digital Solutions, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [DevOps Engineer (medior) - CI/CD, monitoring, security a podpora vývoje](https://haszno.com/hu/allasok/kulso/545237) – Pardubice · **65**
+- [DevOps Engineer (medior) - CI/CD, monitoring, security a podpora vývoje](https://haszno.com/hu/allasok/kulso/545237) – Pardubice · **60**
 
 ## Digitoo (2)
 
@@ -6331,9 +6331,9 @@ Haszno Score: **56**/100
 
 ## Domov pro seniory Strážnice, příspěvková organizace (1)
 
-Haszno Score: **58**/100
+Haszno Score: **55**/100
 
-- [všeobecná sestra bez odborného dohledu](https://haszno.com/hu/allasok/kulso/562524) – Strážnice · **58**
+- [všeobecná sestra bez odborného dohledu](https://haszno.com/hu/allasok/kulso/562524) – Strážnice · **55**
 
 ## Domov se zvláštním režimem Krásná Lípa (1)
 
@@ -7454,9 +7454,9 @@ Haszno Score: **67**/100
 
 ## ENERGIE Holding a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Dispečer energetických zařízení](https://haszno.com/hu/allasok/kulso/615144) – Louny · **70**
+- [Dispečer energetických zařízení](https://haszno.com/hu/allasok/kulso/615144) – Louny · **67**
 
 ## Energo IPT s.r.o. (1)
 
@@ -9105,11 +9105,11 @@ Haszno Score: **63**/100
 
 ## GARRNER Systems s.r.o. (3)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Pracovník na úklid v prostoru divadla ( m/ž )](https://haszno.com/hu/allasok/kulso/564886) – Jihlava · **60**
-- [Úklidový pracovník](https://haszno.com/hu/allasok/kulso/564837) – Bělá pod Bezdězem · **65**
-- [Úklidoví pracovníci](https://haszno.com/hu/allasok/kulso/559790) – Praha · **69**
+- [Pracovník na úklid v prostoru divadla ( m/ž )](https://haszno.com/hu/allasok/kulso/564886) – Jihlava · **58**
+- [Úklidový pracovník](https://haszno.com/hu/allasok/kulso/564837) – Bělá pod Bezdězem · **63**
+- [Úklidoví pracovníci](https://haszno.com/hu/allasok/kulso/559790) – Praha · **67**
 
 ## Gartner Bohemia s.r.o. (1)
 
@@ -10136,10 +10136,10 @@ Haszno Score: **56**/100
 
 ## Hewlett Packard Enterprise (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **77**
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **77**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **75**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **75**
 
 ## HFJ s.r.o. (1)
 
@@ -10303,11 +10303,11 @@ Haszno Score: **80**/100
 - [Vedoucí elektroúdržby - 1 směna, 13. plat](https://haszno.com/hu/allasok/kulso/547107) – Jihlava · **81**
 - [Hlavní účetní (m/ž) - měsíční bonusy, půlroční odměny](https://haszno.com/hu/allasok/kulso/547106) – Jihlava · **81**
 - [Zkušební technik / COP technik (m/ž)](https://haszno.com/hu/allasok/kulso/547104) – Brandýs nad Labem-Stará Boleslav · **72**
-- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **70**
-- [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **72**
-- [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **70**
-- [Kontrolor/ka kvality \| až 43 000 Kč mzda \| až 28 volných dní](https://haszno.com/hu/allasok/kulso/547088) – Novosedly, Břeclav - Novosedly · **72**
-- [Svářeč CO₂ 40.000 Kč/měs.](https://haszno.com/hu/allasok/kulso/547084) – Vysoké Mýto · **70**
+- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **65**
+- [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **67**
+- [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **65**
+- [Kontrolor/ka kvality \| až 43 000 Kč mzda \| až 28 volných dní](https://haszno.com/hu/allasok/kulso/547088) – Novosedly, Břeclav - Novosedly · **67**
+- [Svářeč CO₂ 40.000 Kč/měs.](https://haszno.com/hu/allasok/kulso/547084) – Vysoké Mýto · **65**
 - [Strojní zámečník](https://haszno.com/hu/allasok/kulso/546907) – Kolín, Okres Kolín · **72**
 - [Mistr výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/546906) – Louny, Okres Louny · **70**
 - [Projektant/ka pozemních staveb pro oceněnou projekční kancelář](https://haszno.com/hu/allasok/kulso/546903) – Brno · **72**
@@ -10319,7 +10319,7 @@ Haszno Score: **80**/100
 - [Brigáda ve skladu zásilek Nové Modlany u Teplic - ranní s.](https://haszno.com/hu/allasok/kulso/546893) – Nové Modlany, Krupka · **70**
 - [Svářecí inženýr](https://haszno.com/hu/allasok/kulso/546892) – Plzeňský kraj · **70**
 - [Vedoucí skladu](https://haszno.com/hu/allasok/kulso/546891) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **72**
-- [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **72**
+- [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **67**
 - [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **72**
 - [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **72**
 - [Technik chladících okruhů / Pájení](https://haszno.com/hu/allasok/kulso/546708) – Hostomice, Okres Příbram · **70**
@@ -10331,9 +10331,9 @@ Haszno Score: **80**/100
 - [Řidič VZV (Ž/M)](https://haszno.com/hu/allasok/kulso/546693) – Olomoucký kraj · **70**
 - [Strojní zámečník](https://haszno.com/hu/allasok/kulso/546692) – Vysoké Mýto · **70**
 - [Specialista výroby skelných vláken](https://haszno.com/hu/allasok/kulso/546691) – Litomyšl · **70**
-- [PLC Specialista - Výroba bezpečnostních pásů (m/ž)](https://haszno.com/hu/allasok/kulso/546690) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **77**
+- [PLC Specialista - Výroba bezpečnostních pásů (m/ž)](https://haszno.com/hu/allasok/kulso/546690) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **72**
 - [️ Montážní mechanik CNC strojů (m/ž) \| 1 směna \| Bonus 40 000 Kč️](https://haszno.com/hu/allasok/kulso/546684) – Kroměříž · **77**
-- [Projektový manažer (M/Ž)](https://haszno.com/hu/allasok/kulso/546530) – Hradec Králové, Královéhradecký kraj · **77**
+- [Projektový manažer (M/Ž)](https://haszno.com/hu/allasok/kulso/546530) – Hradec Králové, Královéhradecký kraj · **72**
 - [Elektromechanik (m/ž) – dvousměnný provoz, příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546529) – Přerov · **75**
 - [Brusič (m/ž) \| 1 směna \| 40 000 Kč za nástup](https://haszno.com/hu/allasok/kulso/546528) – Hulín · **77**
 - [CNC operátor/ka – pouze 1 směna + 40 000 Kč na start!](https://haszno.com/hu/allasok/kulso/546527) – Kroměříž · **77**
@@ -10375,7 +10375,7 @@ Haszno Score: **80**/100
 - [Vedoucí výroby (ž/m)](https://haszno.com/hu/allasok/kulso/546340) – Cheb · **79**
 - [Produktový technolog / Produktová technoložka](https://haszno.com/hu/allasok/kulso/546339) – Liberecký kraj · **81**
 - [Operátor/ka CNC ️\| náb. příspěvek 50 000 Kč \| mzda až 48 400 Kč](https://haszno.com/hu/allasok/kulso/546338) – Jihlava, Okres Jihlava · **79**
-- [Operátor/ka výroby Brno Slatina](https://haszno.com/hu/allasok/kulso/546337) – Brno · **74**
+- [Operátor/ka výroby Brno Slatina](https://haszno.com/hu/allasok/kulso/546337) – Brno · **69**
 - [Stavbyvedoucí mostních staveb – Plzeň](https://haszno.com/hu/allasok/kulso/546336) – Plzeňský kraj · **83**
 - [Hledáme operátory výroby na Žateckou pr. zónu.](https://haszno.com/hu/allasok/kulso/546335) – Chomutov · **77**
 - [Оператор логістики зарплата від 33 000 Kč](https://haszno.com/hu/allasok/kulso/546334) – Rakovník · **83**

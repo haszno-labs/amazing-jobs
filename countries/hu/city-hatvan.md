@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-29 open jobs · 8 companies · Haszno Score 82/100
+30 open jobs · 8 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,9 +44,9 @@ Haszno Score: **84**/100
 
 ## Lkh Leoni Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **66**
+- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **69**
 
 ## Medical Egeszsegcentrum Kft. (8)
 
@@ -67,8 +67,9 @@ Haszno Score: **80**/100
 
 - [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **80**
 
-## wherewework Jobs (1)
+## wherewework Jobs (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
+- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/829254) – Hatvan · **84**
 - [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **77**

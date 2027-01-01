@@ -735,11 +735,11 @@ Haszno Score: **63**/100
 
 ## Reģ. Nr. 90000024332 (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Apkopējs](https://haszno.com/hu/allasok/kulso/614935) – Olaine · **64**
-- [Metodiķis](https://haszno.com/hu/allasok/kulso/589548) – Olaine · **61**
-- [Ceļu būvinženieris](https://haszno.com/hu/allasok/kulso/589345) – Olaine · **61**
+- [Apkopējs](https://haszno.com/hu/allasok/kulso/614935) – Olaine · **62**
+- [Metodiķis](https://haszno.com/hu/allasok/kulso/589548) – Olaine · **59**
+- [Ceļu būvinženieris](https://haszno.com/hu/allasok/kulso/589345) – Olaine · **59**
 
 ## Reģ. Nr. 90000024455 (4)
 
@@ -810,9 +810,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000032077 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Inspektors](https://haszno.com/hu/allasok/kulso/781763) – Rīga · **64**
+- [Inspektors](https://haszno.com/hu/allasok/kulso/781763) – Rīga · **59**
 
 ## Reģ. Nr. 90000035590 (3)
 
@@ -1081,9 +1081,9 @@ Haszno Score: **64**/100
 
 ## Reģ. Nr. 90000068801 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Juriskonsults](https://haszno.com/hu/allasok/kulso/589490) – Rīga · **59**
+- [Juriskonsults](https://haszno.com/hu/allasok/kulso/589490) – Rīga · **56**
 
 ## Reģ. Nr. 90000068977 (19)
 
@@ -1458,9 +1458,9 @@ Haszno Score: **56**/100
 
 ## Reģ. Nr. 90002065000 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Fotogrammetrists](https://haszno.com/hu/allasok/kulso/781792) – Rīga · **62**
+- [Fotogrammetrists](https://haszno.com/hu/allasok/kulso/781792) – Rīga · **57**
 
 ## Reģ. Nr. 90002124925 (1)
 

@@ -12,9 +12,9 @@ Haszno Score: **66**/100
 
 ## Keeal (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development &amp; Community Manager – Bangladesh](https://haszno.com/hu/allasok/kulso/666534) – Bangladesh · **63**
+- [Business Development &amp; Community Manager – Bangladesh](https://haszno.com/hu/allasok/kulso/666534) – Bangladesh · **65**
 
 ## Mindrift (1)
 

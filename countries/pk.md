@@ -28,9 +28,9 @@ Haszno Score: **65**/100
 
 ## AutoLeap (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **63**
+- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **65**
 
 ## B2B Realty (3)
 
@@ -82,9 +82,9 @@ Haszno Score: **80**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **72**
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **70**
 
 ## Mashreq (2)
 
@@ -101,9 +101,9 @@ Haszno Score: **70**/100
 
 ## Mohsyn (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **63**
+- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **65**
 
 ## Motive (4)
 

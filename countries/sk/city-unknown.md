@@ -36,9 +36,9 @@ Haszno Score: **57**/100
 
 ## AGEL a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **70**
+- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **65**
 
 ## AGEL SK a.s. (1)
 
@@ -328,16 +328,16 @@ Haszno Score: **76**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **75**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **75**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **70**
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **71**
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **68**
 
 ## DOBRÉ REALITY s. r. o. (1)
 
@@ -394,9 +394,9 @@ Haszno Score: **63**/100
 
 ## EKOfarma Salatín s. r. o. (1)
 
-Haszno Score: **44**/100
+Haszno Score: **39**/100
 
-- [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **44**
+- [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **39**
 
 ## EM CARD a.s. (1)
 
@@ -706,9 +706,9 @@ Haszno Score: **59**/100
 
 ## KOVOBEL, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **65**
+- [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **60**
 
 ## Laboratoires Didier, UAB (1)
 
@@ -1225,10 +1225,10 @@ Haszno Score: **69**/100
 
 ## Seasons s.r.o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
 - [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz) 130€deň](https://haszno.com/hu/allasok/kulso/805701) – Slovakia · **70**
-- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz)](https://haszno.com/hu/allasok/kulso/592010) – Slovakia · **61**
+- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz)](https://haszno.com/hu/allasok/kulso/592010) – Slovakia · **56**
 
 ## SERIO s.r.o. (2)
 
@@ -1444,13 +1444,13 @@ Haszno Score: **68**/100
 
 ## UNIQA Group Services (9)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**
 - [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **57**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **57**
-- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **61**
+- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **56**
 - [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **57**
 - [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **61**
 - [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **61**
@@ -1551,9 +1551,9 @@ Haszno Score: **58**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **74**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **69**
 
 ## XENEX, s.r.o. (1)
 
@@ -1563,9 +1563,9 @@ Haszno Score: **73**/100
 
 ## XXXLutz (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **59**
+- [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **54**
 
 ## Zberné suroviny Žilina a.s. (1)
 

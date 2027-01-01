@@ -6,9 +6,9 @@
 
 ## A-Centrum (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Hlavný kuchár,ka](https://haszno.com/hu/allasok/kulso/575011) – Brnianska 4, Malacky · **64**
+- [Hlavný kuchár,ka](https://haszno.com/hu/allasok/kulso/575011) – Brnianska 4, Malacky · **59**
 
 ## Adriána Hmiráková (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **76**/100
 
 ## Šalátovo Hormi s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **57**
+- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **52**
 
 ## Snop Automotive Malacky, a. s. (1)
 

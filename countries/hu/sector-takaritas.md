@@ -17,9 +17,9 @@ Haszno Score: **90**/100
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **75**
+- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **70**
 
 ## B N Magyarország Kft. (2)
 
@@ -83,9 +83,9 @@ Haszno Score: **79**/100
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **68**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **70**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -169,10 +169,10 @@ Haszno Score: **80**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **81**
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **78**
+- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **78**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **75**
 
 ## Raben Trans European Hungary Kft. (1)
 

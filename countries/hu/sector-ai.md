@@ -1,15 +1,14 @@
 # AI – MI · Hungary – Magyarország
 
-55 open jobs · 37 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+55 open jobs · 37 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Bosch Hungary – Budapest · **76** · 🆕
 - [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
-- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/813740) – Ujhaz – Budapest · **70** · 🆕
 
 ## Axelera AI (1)
 
@@ -115,9 +114,9 @@ Haszno Score: **72**/100
 
 ## Idak Food Group AG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **63**
+- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **65**
 
 ## Jobot (1)
 
@@ -145,9 +144,9 @@ Haszno Score: **76**/100
 
 ## McKinsey &amp; Company (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **68**
+- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **70**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -173,9 +172,9 @@ Haszno Score: **73**/100
 
 ## Rogue Credit Union (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **66**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **68**
 
 ## SAP (9)
 
@@ -186,7 +185,7 @@ Haszno Score: **73**/100
 - [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **71**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **73**
-- [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **71**
+- [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **69**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **69**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **71**
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **69**
@@ -219,7 +218,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/813740) – Budapest · **70** · 🆕
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/813740) – Budapest · **70**
 
 ## Vat Vakuumventile AG (1)
 

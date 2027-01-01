@@ -61,17 +61,17 @@ Haszno Score: **70**/100
 
 ## Deutsche Bahn (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **67**
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **73**
+- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **69**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **75**
 
 ## DS Smith (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **80**
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **82**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **78**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -131,15 +131,15 @@ Haszno Score: **73**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **68**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **70**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **78**
+- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **80**
 
 ## Győri Tankerületi Központ (3)
 
@@ -296,9 +296,9 @@ Haszno Score: **86**/100
 
 ## Unix Auto Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **81**
+- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **78**
 
 ## WHC Diák Iskolaszövetkezet (6)
 

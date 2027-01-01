@@ -107,9 +107,9 @@ Haszno Score: **73**/100
 
 ## Code Compass 🧭 (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/787077) – Kreuzlingen, Thurgau, Switzerland · remote · **76**
+- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/787077) – Kreuzlingen, Thurgau, Switzerland · remote · **74**
 
 ## Daheim bleiben AG (2)
 
@@ -258,7 +258,7 @@ Haszno Score: **72**/100
 - [Head of R&amp;D Quality &amp; Compliance](https://haszno.com/hu/allasok/kulso/620206) – Elvetia · **73**
 - [SHE-Beauftragter (m/w/d)](https://haszno.com/hu/allasok/kulso/620205) – Elvetia · **71**
 - [PAT Lab Scientist (Process Analytical Technology) – 2 year…](https://haszno.com/hu/allasok/kulso/618012) – Elvetia · **71**
-- [Performance Excellence Delivery Lead](https://haszno.com/hu/allasok/kulso/616082) – Elvetia · **73**
+- [Performance Excellence Delivery Lead](https://haszno.com/hu/allasok/kulso/616082) – Elvetia · **68**
 - [Head of Customer Experience &amp; Design](https://haszno.com/hu/allasok/kulso/616081) – Elvetia · **71**
 - [Head of Data Products &amp; Management, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614337) – Elvetia · **71**
 - [Head of Data Science &amp; ML Engineering](https://haszno.com/hu/allasok/kulso/614335) – Elvetia · **71**
@@ -412,7 +412,7 @@ Haszno Score: **65**/100
 
 ## UBS (28)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – Elvetia · **80**
 - [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – Elvetia · **76**
@@ -424,13 +424,13 @@ Haszno Score: **72**/100
 - [Privatkundenberater/in Affluent Rapperswil, 80 - 100%](https://haszno.com/hu/allasok/kulso/633442) – Elvetia · **69**
 - [Privatkundenberater/in Retail, Dietikon (80 - 100%)](https://haszno.com/hu/allasok/kulso/633441) – Elvetia · **74**
 - [Real Estate Business Operations &amp; ESG Support (12-month…](https://haszno.com/hu/allasok/kulso/633440) – Elvetia · **76**
-- [Associate Program - Client Advisor Wealth Management team…](https://haszno.com/hu/allasok/kulso/621314) – Elvetia · **73**
+- [Associate Program - Client Advisor Wealth Management team…](https://haszno.com/hu/allasok/kulso/621314) – Elvetia · **68**
 - [Lawyer - Litigation Fact Finding Unit](https://haszno.com/hu/allasok/kulso/620204) – Elvetia · **66**
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/620203) – Elvetia · **68**
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/620202) – Elvetia · **73**
 - [Emerging Markets Portfolio Manager – Fixed Income](https://haszno.com/hu/allasok/kulso/614336) – Elvetia · **66**
 - [Real Estate Portfolio Management Support (12-month contract)](https://haszno.com/hu/allasok/kulso/614324) – Elvetia · **68**
-- [Client Manager Digital Banking Support Basel, 60-100%](https://haszno.com/hu/allasok/kulso/608969) – Elvetia · **69**
+- [Client Manager Digital Banking Support Basel, 60-100%](https://haszno.com/hu/allasok/kulso/608969) – Elvetia · **64**
 - [Client Service Advisor Affluent, Bern, Basel oder Brugg 80…](https://haszno.com/hu/allasok/kulso/549279) – Elvetia · **71**
 - [Client Advisor Global Window Gstaad (WM Bern)](https://haszno.com/hu/allasok/kulso/549277) – Elvetia · **66**
 - [Client Advisor Global Window St. Moritz (WM Ostschweiz)](https://haszno.com/hu/allasok/kulso/549101) – Elvetia · **71**

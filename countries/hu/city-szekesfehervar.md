@@ -12,9 +12,9 @@
 
 ## A Credit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **76**
+- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **73**
 
 ## Agromilk Co. ltd. (1)
 
@@ -42,10 +42,10 @@ Haszno Score: **75**/100
 
 ## ASSA ABLOY Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **78**
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **71**
+- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **80**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **73**
 
 ## Axial Kft. (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **75**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Székesfehérvár · **77**
+- [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Székesfehérvár · **75**
 
 ## GRUNDFOS (1)
 
@@ -155,9 +155,9 @@ Haszno Score: **81**/100
 
 ## Inovance Technology Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **71**
+- [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **73**
 
 ## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
 
@@ -216,9 +216,9 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **81**
+- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **78**
 
 ## Medicare Zrt. (2)
 
@@ -257,22 +257,22 @@ Haszno Score: **78**/100
 
 ## Otp Bank Nyrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **85**
+- [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **88**
 
 ## Ozon Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83**
-- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **69**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **86**
+- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **72**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **80**
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **78**
 
 ## Pannonjob Kft. (10)
 

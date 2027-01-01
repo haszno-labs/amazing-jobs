@@ -82,9 +82,9 @@ Haszno Score: **70**/100
 
 ## TR, part of the Trifast plc group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **74**
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **76**
 
 ## Trenkwalder (1)
 

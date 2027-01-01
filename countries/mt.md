@@ -1,6 +1,6 @@
 # Malta – Málta
 
-6 open jobs · 5 companies · Haszno Score 72/100
+6 open jobs · 5 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **81**/100
 
 ## PlayersBest (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **70**
+- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **65**
 
 ## Reģ. Nr. 40900027426 (1)
 

@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-30 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+30 open jobs · 20 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,12 +35,12 @@ Haszno Score: **78**/100
 
 ## CEVA Logistics (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Ocean Operation Supervisor](https://haszno.com/hu/allasok/kulso/686421) – Vecsés · **67**
-- [Logistics Operations Professional Hungary](https://haszno.com/hu/allasok/kulso/674190) – Vecsés · **71**
-- [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **71**
-- [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **71**
+- [Ocean Operation Supervisor](https://haszno.com/hu/allasok/kulso/686421) – Vecsés · **69**
+- [Logistics Operations Professional Hungary](https://haszno.com/hu/allasok/kulso/674190) – Vecsés · **73**
+- [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **73**
+- [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **73**
 
 ## Cityfood Magyarország Kft. (1)
 
@@ -99,15 +99,15 @@ Haszno Score: **87**/100
 
 ## Novotransz Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **71**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **73**
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **83**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **80**
 
 ## Trenkwalder (3)
 

@@ -1,8 +1,12 @@
 # Norway – Norvégia
 
-15 open jobs · 8 companies · Haszno Score 70/100
+16 open jobs · 9 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Strategic Account Executive, Defence - Nordics &amp; Baltics](https://haszno.com/hu/allasok/kulso/828755) – Axon – Norway · remote · **80** · 🆕
 
 ## Accenture Nordics (1)
 
@@ -21,6 +25,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **78**
+
+## Axon (1)
+
+Haszno Score: **80**/100
+
+- [Strategic Account Executive, Defence - Nordics &amp; Baltics](https://haszno.com/hu/allasok/kulso/828755) – Norway · remote · **80** · 🆕
 
 ## dell (1)
 

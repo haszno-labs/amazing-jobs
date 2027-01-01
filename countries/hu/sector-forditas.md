@@ -60,9 +60,9 @@ Haszno Score: **28**/100
 
 ## IFF (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Accounts Payable Analyst, EAME (Turkish speaker)](https://haszno.com/hu/allasok/kulso/810698) – Budapest · **78**
+- [Accounts Payable Analyst, EAME (Turkish speaker)](https://haszno.com/hu/allasok/kulso/810698) – Budapest · **80**
 
 ## INFUSE (1)
 

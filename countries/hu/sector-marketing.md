@@ -1,17 +1,15 @@
 # Marketing · Hungary – Magyarország
 
-157 open jobs · 107 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – DEPT® – Budapest · **82** · 🆕
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
 - [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
 - [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/813765) – Szazdivat Kft. – Isaszeg · **78** · 🆕
-- [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/813768) – Tooltechnic System Kft. – Budapest · **78** · 🆕
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/810169) – Sandoz Hungária – Budapest · **82** · 🆕
-- [UX Designer - Experienced](https://haszno.com/hu/allasok/kulso/813743) – VOIS – Budapest · **75** · 🆕
 
 ## 4flow (1)
 
@@ -21,9 +19,9 @@ Haszno Score: **78**/100
 
 ## ADAMA Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **85**
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **83**
 
 ## Agroinform Media Kft. (1)
 
@@ -77,9 +75,9 @@ Haszno Score: **87**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **69**
+- [Senior Manager—Marketing (all genders)](https://haszno.com/hu/allasok/kulso/703482) – Budapest · remote · **71**
 
 ## Canonical (1)
 
@@ -102,9 +100,9 @@ Haszno Score: **86**/100
 
 ## Chicago House Athletic Club (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **66**
+- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **68**
 
 ## Cib Bank Zrt. (1)
 
@@ -130,10 +128,11 @@ Haszno Score: **73**/100
 
 - [Marketing Trainee (Milumil, Milupa)](https://haszno.com/hu/allasok/kulso/794274) – Budapest · **73**
 
-## DEPT® (16)
+## DEPT® (17)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – Budapest · **82** · 🆕
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **73**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **77**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
@@ -171,9 +170,9 @@ Haszno Score: **68**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **66**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **69**
 
 ## Építő Simon Kft. (1)
 
@@ -226,9 +225,9 @@ Haszno Score: **69**/100
 
 ## Fressnapf Deutschland (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Expert Communication and Change - 12-month fixed-term contract](https://haszno.com/hu/allasok/kulso/791047) – Budapest · **80**
+- [Expert Communication and Change - 12-month fixed-term contract](https://haszno.com/hu/allasok/kulso/791047) – Budapest · **78**
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
@@ -244,10 +243,10 @@ Haszno Score: **85**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **69**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **73**
+- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **67**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **71**
 
 ## Hanza Team Kft. (1)
 
@@ -287,9 +286,9 @@ Haszno Score: **70**/100
 
 ## Hungaropharma Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **69**
+- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **72**
 
 ## Infineon Technologies Bipolaris Kft. (1)
 
@@ -337,9 +336,9 @@ Haszno Score: **75**/100
 
 ## Keskeny és Tarsai Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **69**
+- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **72**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -349,9 +348,9 @@ Haszno Score: **73**/100
 
 ## Larkin Lane Films Budapest Kft. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **82**
+- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **79**
 
 ## LastPass (3)
 
@@ -369,15 +368,15 @@ Haszno Score: **73**/100
 
 ## Lipoti Sutoipari Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **71**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
 ## Luxoya Paris Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **66**
+- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **69**
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
@@ -498,9 +497,9 @@ Haszno Score: **73**/100
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [social media manager](https://haszno.com/hu/allasok/kulso/674194) – Budapest · **70**
+- [social media manager](https://haszno.com/hu/allasok/kulso/674194) – Budapest · **72**
 
 ## Otp Bank Nyrt. (1)
 
@@ -591,15 +590,15 @@ Haszno Score: **80**/100
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **66**
+- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **69**
 
 ## Sandoz Hungária (2)
 
 Haszno Score: **79**/100
 
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/810169) – Budapest · **82** · 🆕
+- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/810169) – Budapest · **82**
 - [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **75**
 
 ## Superz Perfume Kft. (1)
@@ -637,7 +636,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/813768) – Budapest · **78** · 🆕
+- [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/813768) – Budapest · **78**
 
 ## TransPerfect (1)
 
@@ -667,7 +666,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [UX Designer - Experienced](https://haszno.com/hu/allasok/kulso/813743) – Budapest · **75** · 🆕
+- [UX Designer - Experienced](https://haszno.com/hu/allasok/kulso/813743) – Budapest · **75**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

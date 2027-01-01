@@ -64,9 +64,9 @@ Haszno Score: **74**/100
 
 ## Freudenberg Filtration Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **68**
+- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **70**
 
 ## Greatech Mechatronics (Slovakia) s.r.o. (2)
 
@@ -161,9 +161,9 @@ Haszno Score: **75**/100
 
 ## Neumann Consulting s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **62**
+- [EMEA Materials Manager (supply assurance)](https://haszno.com/hu/allasok/kulso/596057) – Nové Mesto nad Váhom · **57**
 - [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **67**
 
 ## NT Automation s.r.o. (1)

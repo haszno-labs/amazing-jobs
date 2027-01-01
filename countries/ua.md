@@ -1,14 +1,14 @@
 # Ukraine – Ukrajna
 
-22 open jobs · 17 companies · Haszno Score 72/100
+22 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Alcor (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **65**
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **63**
 
 ## Belkins (1)
 
@@ -100,10 +100,10 @@ Haszno Score: **72**/100
 
 ## Tieto (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **71**
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **71**
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **73**
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **73**
 
 ## Valtech (1)
 

@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-12 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+12 open jobs · 8 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **70**/100
 
 ## HyperHug (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **69**
+- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **66**
 
 ## Mayflower (1)
 
@@ -56,6 +56,6 @@ Haszno Score: **70**/100
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **76**
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **71**

@@ -97,14 +97,14 @@ Haszno Score: **84**/100
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Debrecen · **84**
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84**
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Debrecen · **88**
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Debrecen · **84**
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Debrecen · **88**
 - [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **78**
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **68**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **70**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **75**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **66**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **69**
 
 ## Derek Bt. (1)
 
@@ -203,9 +203,9 @@ Haszno Score: **73**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **83**
+- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **80**
 
 ## EUTALENTS (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **78**/100
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **74**
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **76**
 
 ## Haema Plasma Kft. (1)
 
@@ -257,9 +257,9 @@ Haszno Score: **73**/100
 
 ## Keri Pharma Hungary Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Üzemeltetési és Flotta Koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/241723) – Debrecen · **66**
+- [Üzemeltetési és Flotta Koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/241723) – Debrecen · **69**
 
 ## Landewyck Magyarország Kft. (1)
 
@@ -399,9 +399,9 @@ Haszno Score: **72**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **90**
+- [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **88**
 
 ## Reformatus Szeretetszolgalat (1)
 
@@ -452,9 +452,9 @@ Haszno Score: **70**/100
 
 ## Strama-MPS (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **68**
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **70**
 
 ## T-Mobile (1)
 

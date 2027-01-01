@@ -13,10 +13,10 @@ Haszno Score: **72**/100
 
 ## ABBYY (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **76**
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **91**
 
 ## ACCA Careers (1)
 
@@ -114,9 +114,9 @@ Haszno Score: **84**/100
 
 ## Givaudan (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Regulatory Science Manager Feed (m/f/d)](https://haszno.com/hu/allasok/kulso/764414) – Budapest · **80**
+- [Senior Regulatory Science Manager Feed (m/f/d)](https://haszno.com/hu/allasok/kulso/764414) – Budapest · **82**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
@@ -183,15 +183,15 @@ Haszno Score: **78**/100
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **66**
+- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **69**
 
 ## Merkbau Zrt. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **63**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **65**
 
 ## Metro Kereskedelmi Kft. (1)
 

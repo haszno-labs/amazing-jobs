@@ -44,9 +44,9 @@ Haszno Score: **62**/100
 
 ## Čerpacie stanice OMV Slovensko (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
+- [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **59**
 
 ## Člen koncernu AGROFERT (1)
 

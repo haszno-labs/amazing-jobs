@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 22 companies · Haszno Score 78/100
+34 open jobs · 22 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **70**/100
 
 ## IdomSoft Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84**
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **79**
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **70**
 
 ## Lanzs Kft. (4)
@@ -98,9 +98,9 @@ Haszno Score: **75**/100
 
 ## Nyíregyházi Tankerületi Központ (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **68**
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **70**
 
 ## Nyirsegviz Zrt. (2)
 
@@ -118,9 +118,9 @@ Haszno Score: **80**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **90**
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
 
 ## Raiffeisen Bank Zrt. (3)
 

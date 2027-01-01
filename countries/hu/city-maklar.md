@@ -26,9 +26,9 @@ Haszno Score: **86**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **70**
+- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **68**
 
 ## Humán Centrum Kft. (2)
 

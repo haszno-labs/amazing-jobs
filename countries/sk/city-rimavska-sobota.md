@@ -68,9 +68,9 @@ Haszno Score: **79**/100
 
 ## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **68**
+- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **63**
 - [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **69**
 
 ## NAY a.s. (1)
@@ -87,9 +87,9 @@ Haszno Score: **56**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **76**
+- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **71**
 
 ## reflexGroup Rimavská Sobota k. s. (6)
 

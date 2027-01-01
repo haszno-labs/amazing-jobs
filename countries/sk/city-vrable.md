@@ -113,9 +113,9 @@ Haszno Score: **70**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/576454) – Vráble · **81**
+- [Senior Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/576454) – Vráble · **76**
 
 ## QLF Slovakia s. r. o. (1)
 

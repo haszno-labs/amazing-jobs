@@ -48,9 +48,9 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Békéscsaba · **88**
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/769795) – Békéscsaba · **85**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

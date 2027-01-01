@@ -1,6 +1,6 @@
 # Salgótarján · Hungary – Magyarország
 
-26 open jobs · 13 companies · Haszno Score 80/100
+26 open jobs · 13 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,15 +24,15 @@ Haszno Score: **84**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **75**
+- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **71**
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **78**
+- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **75**
 
 ## Meh Zrt. (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **78**/100
 
 ## Orszagos Rendor Fokapitanysag (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **62**
+- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **58**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 

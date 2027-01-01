@@ -62,9 +62,9 @@ Haszno Score: **72**/100
 
 ## Mäsokombinát Púchov, a.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **76**
+- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **71**
 
 ## PIMA, s.r.o. (1)
 

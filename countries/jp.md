@@ -64,7 +64,7 @@ Haszno Score: **81**/100
 
 ## Bjak (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Japan · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Japan · **80** · 🆕
@@ -74,7 +74,7 @@ Haszno Score: **80**/100
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Japan · **80** · 🆕
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Japan · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Japan · **80** · 🆕
-- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
+- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **71**
 
 ## Celebal Technologies (3)
 

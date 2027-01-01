@@ -1,20 +1,19 @@
 # Egypt – Egyiptom
 
-27 open jobs · 21 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
+27 open jobs · 21 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – COGNNA – Egypt · **54** · 🆕
 - [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Future Group – Egypt · **78** · 🆕
-- [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Abbott – Egypt · **77** · 🆕
 
 ## Abbott (1)
 
 Haszno Score: **77**/100
 
-- [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Egypt · **77** · 🆕
+- [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Egypt · **77**
 
 ## Borders &amp; Gates (1)
 
@@ -113,9 +112,9 @@ Haszno Score: **65**/100
 
 ## RE Partners (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **65**
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **63**
 
 ## Rebootmonkey (1)
 
@@ -138,6 +137,6 @@ Haszno Score: **77**/100
 
 ## webook.com (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **63**
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **65**

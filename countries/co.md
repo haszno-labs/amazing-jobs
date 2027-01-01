@@ -53,9 +53,9 @@ Haszno Score: **74**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **77**
+- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **75**
 
 ## Conduent (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **77**/100
 
 ## GoFasti (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – Colombia · **73**
+- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – Colombia · **75**
 
 ## Growth Acceleration Partners (1)
 
@@ -185,9 +185,9 @@ Haszno Score: **64**/100
 
 ## Mercy Corps (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
+- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **63**
 
 ## Mindrift (5)
 
@@ -207,21 +207,21 @@ Haszno Score: **70**/100
 
 ## NTT DATA (13)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **72**
-- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **72**
-- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **72**
-- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **72**
-- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **72**
-- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **72**
-- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **72**
-- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **72**
-- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **72**
-- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **72**
-- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **72**
-- [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **72**
-- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **72**
+- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **70**
+- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **70**
+- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **70**
+- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **70**
+- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **70**
+- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **70**
+- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **70**
+- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **70**
+- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **70**
+- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **70**
+- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **70**
+- [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **70**
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **70**
 
 ## Okendo (1)
 
@@ -262,12 +262,12 @@ Haszno Score: **75**/100
 
 ## Siigo (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **73**
-- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **68**
-- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **68**
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **66**
+- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **75**
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **70**
+- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **70**
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **68**
 
 ## SnappyCX (1)
 
@@ -307,11 +307,11 @@ Haszno Score: **73**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **68**
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **68**
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **68**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **70**
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **70**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **70**
 
 ## TaskUs (1)
 
@@ -321,16 +321,16 @@ Haszno Score: **65**/100
 
 ## TeamTalent (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **53**
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **55**
 
 ## teleperformance.com (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **75**
-- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **75**
+- [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – Colombia · **77**
+- [Customer Expert – Trilingual (Portuguese – English) - Work Form Home](https://haszno.com/hu/allasok/kulso/788425) – Colombia · **77**
 
 ## TGP (1)
 
@@ -346,16 +346,16 @@ Haszno Score: **65**/100
 
 ## The Intern Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **63**
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **65**
 
 ## The Ward Law Group (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **66**
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **66**
+- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **68**
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **68**
 
 ## Tradeview Markets (1)
 

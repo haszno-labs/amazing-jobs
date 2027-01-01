@@ -49,10 +49,10 @@ Haszno Score: **76**/100
 
 ## Kaposvári Tankerületi Központ (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [jogi ügyintéző](https://haszno.com/hu/allasok/kulso/671718) – Kaposvár · **71**
-- [osztályvezető](https://haszno.com/hu/allasok/kulso/671716) – Kaposvár · **71**
+- [jogi ügyintéző](https://haszno.com/hu/allasok/kulso/671718) – Kaposvár · **73**
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/671716) – Kaposvár · **73**
 
 ## Kfc (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-173 open jobs · 101 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+174 open jobs · 101 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,9 +176,9 @@ Haszno Score: **75**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **66**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **69**
 
 ## Diaverum Hungary Kft. (1)
 
@@ -188,9 +188,9 @@ Haszno Score: **82**/100
 
 ## Dombovari Szent Lukacs Kórház (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **71**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **73**
 
 ## Dovex Kft. (2)
 
@@ -289,9 +289,9 @@ Haszno Score: **73**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Klinikseelsorger\:in im Klinikum Wels-Grieskirchen](https://haszno.com/hu/allasok/kulso/783360) – Dömös · **74**
+- [Klinikseelsorger\:in im Klinikum Wels-Grieskirchen](https://haszno.com/hu/allasok/kulso/783360) – Dömös · **69**
 
 ## Katolikus Szeretetszolgálat (1)
 
@@ -453,9 +453,9 @@ Haszno Score: **78**/100
 
 ## Orszagos Rendor Fokapitanysag (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **62**
+- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **58**
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -531,7 +531,7 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **86**
-- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **68**
+- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **70**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Tolna · **66**
 
@@ -660,10 +660,10 @@ Haszno Score: **67**/100
 
 ## Vision Recruitment Kft. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
-- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **63**
+- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **75**
+- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **66**
 
 ## W Hotels (1)
 
@@ -677,10 +677,11 @@ Haszno Score: **88**/100
 
 - [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – Jobaháza · **88**
 
-## wherewework Jobs (1)
+## wherewework Jobs (2)
 
 Haszno Score: **84**/100
 
+- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/829258) – Budapest · **84**
 - [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – Budapest · **84** · 🆕
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)

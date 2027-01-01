@@ -57,9 +57,9 @@ Haszno Score: **70**/100
 
 ## HELLA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Skladový/-á špecialista/-ka](https://haszno.com/hu/allasok/kulso/567290) – Bánovce nad Bebravou · **71**
+- [Skladový/-á špecialista/-ka](https://haszno.com/hu/allasok/kulso/567290) – Bánovce nad Bebravou · **66**
 
 ## Hörmann Automotive Slovakia s.r.o. (4)
 
@@ -90,9 +90,9 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
-- [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **60**
+- [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **55**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **67**
 
 ## MAN Components s.r.o. (1)

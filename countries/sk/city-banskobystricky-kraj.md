@@ -73,9 +73,9 @@ Haszno Score: **77**/100
 
 ## INCAR, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **74**
+- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **69**
 
 ## ISMONT, s.r.o. (2)
 
@@ -92,9 +92,9 @@ Haszno Score: **82**/100
 
 ## JEDEN RODIČ, n.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior sociálna/y pracovníčka/ík, Case manažér/ka oblasť BB, BŠ, BR, DT, KA, LC, PT, RA, RS, VK, ZV, ZC, ZH](https://haszno.com/hu/allasok/kulso/574925) – Banskobystrický kraj · **69**
+- [Senior sociálna/y pracovníčka/ík, Case manažér/ka oblasť BB, BŠ, BR, DT, KA, LC, PT, RA, RS, VK, ZV, ZC, ZH](https://haszno.com/hu/allasok/kulso/574925) – Banskobystrický kraj · **64**
 
 ## JOBPOINT, spol. s r.o. (1)
 

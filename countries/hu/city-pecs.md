@@ -166,9 +166,9 @@ Haszno Score: **70**/100
 
 ## Multi Alarm Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **76**
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78**
 
 ## Novochem Agro Kft. (1)
 
@@ -178,9 +178,9 @@ Haszno Score: **69**/100
 
 ## Otp Bank Nyrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **71**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **74**
 
 ## Padthaiwokbar Kft. (2)
 

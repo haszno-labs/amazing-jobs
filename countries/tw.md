@@ -1,6 +1,6 @@
 # Taiwan – Tajvan
 
-14 open jobs · 7 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+14 open jobs · 7 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,9 +40,9 @@ Haszno Score: **70**/100
 
 ## Houzz (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **59**
+- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **61**
 
 ## Lyte (1)
 
@@ -52,10 +52,10 @@ Haszno Score: **65**/100
 
 ## Molex (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671702) – Xinyi District, Taipei City, Taiwan · **67**
-- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **67**
+- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671702) – Xinyi District, Taipei City, Taiwan · **69**
+- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **69**
 
 ## Salesforce (1)
 

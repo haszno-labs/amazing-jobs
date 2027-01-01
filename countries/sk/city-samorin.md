@@ -25,9 +25,9 @@ Haszno Score: **78**/100
 
 ## CARD CASINO s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Administratívna podpora / Účtovník-čka](https://haszno.com/hu/allasok/kulso/567177) – Card Casino, Krajinská cesta, Šamorín · **79**
+- [Administratívna podpora / Účtovník-čka](https://haszno.com/hu/allasok/kulso/567177) – Card Casino, Krajinská cesta, Šamorín · **74**
 
 ## CBG MR, spol. s r.o. (7)
 
@@ -79,9 +79,9 @@ Haszno Score: **66**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **60**
+- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **55**
 
 ## Lekárne Dr.Max (1)
 

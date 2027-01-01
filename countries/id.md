@@ -55,9 +55,9 @@ Haszno Score: **77**/100
 
 ## Maker Lab (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **66**
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **68**
 
 ## NOUS AI, Inc. (1)
 

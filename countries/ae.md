@@ -17,9 +17,9 @@ Haszno Score: **75**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
 
 ## Binance (1)
 
@@ -29,9 +29,9 @@ Haszno Score: **84**/100
 
 ## BlackStone eIT (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **68**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **71**
 
 ## Brain Co. (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **70**/100
 
 ## Dalil Information Technology \| UAE (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **64**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **66**
 
 ## DataRobot (1)
 
@@ -141,9 +141,9 @@ Haszno Score: **75**/100
 
 ## GEC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – United Arab Emirates · **73**
+- [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – United Arab Emirates · **75**
 
 ## Instructure (1)
 

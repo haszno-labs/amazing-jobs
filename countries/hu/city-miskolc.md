@@ -1,15 +1,15 @@
 # Miskolc · Hungary – Magyarország
 
-83 open jobs · 32 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+84 open jobs · 32 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/823406) – Elis Hungary Kft. – Miskolc · **78** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -86,17 +86,17 @@ Haszno Score: **70**/100
 
 ## Continental Dohanyipari Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **71**
+- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **73**
 
 ## Dauch (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **78**
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **82**
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **73**
+- [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **76**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **80**
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **71**
 
 ## Deichmann (1)
 
@@ -114,7 +114,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/823406) – Miskolc · **78** · 🆕
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/823406) – Miskolc · **78**
 
 ## ÉSZAK-KELET FLÓRA Kft. (2)
 
@@ -131,13 +131,13 @@ Haszno Score: **78**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **78**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **76**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **76**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **76**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **80**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **80**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
 
 ## Hell Energy Magyarország Kft. (1)
 
@@ -166,10 +166,10 @@ Haszno Score: **73**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **78**
-- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **80**
+- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **78**
 
 ## Kfc (1)
 
@@ -242,10 +242,11 @@ Haszno Score: **86**/100
 
 - [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86**
 
-## wherewework Jobs (7)
+## wherewework Jobs (8)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84** · 🆕
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **77**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **77**

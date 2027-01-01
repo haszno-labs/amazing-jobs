@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T11:11:26.244Z</updated>
+  <updated>2027-01-01T13:11:23.201Z</updated>
   <entry>
     <title>Développeur Full Stack – Harris</title>
     <id>https://haszno.com/hu/allasok/kulso/827295</id>
@@ -53,6 +53,14 @@
     <published>2027-01-01T07:09:16.000Z</published>
     <updated>2027-01-01T07:09:16.000Z</updated>
     <summary>Canada · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Accountant – Launchpad Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/829015</id>
+    <link href="https://haszno.com/hu/allasok/kulso/829015"/>
+    <published>2027-01-01T06:16:45.000Z</published>
+    <updated>2027-01-01T06:16:45.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Client Service Representative - Remote – American Income Life Insurance Company</title>
@@ -339,8 +347,8 @@
     <id>https://haszno.com/hu/allasok/kulso/802645</id>
     <link href="https://haszno.com/hu/allasok/kulso/802645"/>
     <published>2026-12-31T01:00:13.000Z</published>
-    <updated>2026-12-31T01:00:13.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
+    <updated>2027-01-01T13:11:23.201Z</updated>
+    <summary>Canada · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Head of Customer Success (US) – TradeBeyond</title>
@@ -363,16 +371,16 @@
     <id>https://haszno.com/hu/allasok/kulso/804295</id>
     <link href="https://haszno.com/hu/allasok/kulso/804295"/>
     <published>2026-12-30T21:42:48.000Z</published>
-    <updated>2026-12-30T21:42:48.000Z</updated>
-    <summary>remote · Haszno Score 74/100</summary>
+    <updated>2027-01-01T13:11:23.201Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Field Marketing Manager – HighlightTA</title>
     <id>https://haszno.com/hu/allasok/kulso/804302</id>
     <link href="https://haszno.com/hu/allasok/kulso/804302"/>
     <published>2026-12-30T21:41:50.000Z</published>
-    <updated>2026-12-30T21:41:50.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2027-01-01T13:11:23.201Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Senior Data Analyst (SQL, Power BI, Looker) – NearSource Technologies</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T19:50:21.000Z</published>
     <updated>2026-12-30T19:50:21.000Z</updated>
     <summary>remote · Haszno Score 88/100</summary>
-  </entry>
-  <entry>
-    <title>Care Coach Bilingual - ASG (Remote, New Brunswick, CA) – Foundever</title>
-    <id>https://haszno.com/hu/allasok/kulso/798426</id>
-    <link href="https://haszno.com/hu/allasok/kulso/798426"/>
-    <published>2026-12-30T19:38:10.000Z</published>
-    <updated>2026-12-30T19:38:10.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
 </feed>

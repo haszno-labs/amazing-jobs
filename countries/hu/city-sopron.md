@@ -84,9 +84,9 @@ Haszno Score: **70**/100
 
 ## Unix Auto Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **88**
+- [Alkatrész Kiszállító (Sopron)](https://haszno.com/hu/allasok/kulso/794431) – Sopron · **85**
 
 ## Velux Magyarország Lkr Kft. (2)
 

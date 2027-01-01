@@ -68,9 +68,9 @@ Haszno Score: **79**/100
 
 ## KOVOBEL, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/609173) – Železničná 1418/164, Senica · **80**
+- [Skladník](https://haszno.com/hu/allasok/kulso/609173) – Železničná 1418/164, Senica · **75**
 
 ## Lekárne Dr.Max (1)
 

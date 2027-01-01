@@ -64,8 +64,8 @@ Haszno Score: **71**/100
 
 ## WebEngage (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager- Arabic Speaker](https://haszno.com/hu/allasok/kulso/657494) – Saudi Arabia · **73**
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/657488) – Saudi Arabia · **73**
-- [Strategic Account Manager - KSA](https://haszno.com/hu/allasok/kulso/657487) – Saudi Arabia · **73**
+- [Customer Success Manager- Arabic Speaker](https://haszno.com/hu/allasok/kulso/657494) – Saudi Arabia · **75**
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/657488) – Saudi Arabia · **75**
+- [Strategic Account Manager - KSA](https://haszno.com/hu/allasok/kulso/657487) – Saudi Arabia · **75**

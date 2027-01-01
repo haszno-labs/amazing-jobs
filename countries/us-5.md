@@ -1,10 +1,46 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 487 new in 24 h
+10,923 open jobs · 7,798 companies · Haszno Score 71/100 · 🆕 462 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · **Z**
+[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Y](us-4.md) · **Y–Z**
+
+## Yubico (6)
+
+Haszno Score: **78**/100
+
+- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/788534) – United States · **77**
+- [Corporate Counsel, Commercial (Technology)](https://haszno.com/hu/allasok/kulso/771601) – United States · **77**
+- [Pricing &amp; Packaging Director](https://haszno.com/hu/allasok/kulso/771600) – United States · **77**
+- [Mid Market Account Executive](https://haszno.com/hu/allasok/kulso/751220) – United States · remote · **84**
+- [Commercial Named Account Executive](https://haszno.com/hu/allasok/kulso/642879) – United States · remote · **77**
+- [Enterprise Account Director, Central](https://haszno.com/hu/allasok/kulso/642865) – United States · remote · **75**
+
+## Yuri Johnson (1)
+
+Haszno Score: **69**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/784482) – Ada, MN · **69**
+
+## Z-Base Farms Inc. (2)
+
+Haszno Score: **73**/100
+
+- [Farmworkers, Farm, Ranch and Aquacultural Animals](https://haszno.com/hu/allasok/kulso/703883) – Paris, MO · **70**
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/698818) – Paris, MO · **75**
+
+## Z's Lawn and Landscape (1)
+
+Haszno Score: **68**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/703704) – Grand Coteau, LA · **68**
+
+## Z's Orchard, LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/699752) – Palisade, CO · **77**
 
 ## Zacate Granja, LLC (1)
 
@@ -50,11 +86,11 @@ Haszno Score: **78**/100
 
 ## Zayo Group (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [ILA Construction Project Manager](https://haszno.com/hu/allasok/kulso/782881) – United States · **73**
 - [Senior Account Manager - SLED](https://haszno.com/hu/allasok/kulso/747723) – United States · **68**
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/675583) – United States · **68**
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/675583) – United States · **66**
 
 ## Zeezenia Farm LLC (1)
 
@@ -76,9 +112,9 @@ Haszno Score: **79**/100
 
 ## Zepho (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Social Media &amp; Community Intern](https://haszno.com/hu/allasok/kulso/666518) – United States · **63**
+- [Social Media &amp; Community Intern](https://haszno.com/hu/allasok/kulso/666518) – United States · **65**
 
 ## Zilliz (1)
 
@@ -190,9 +226,9 @@ Haszno Score: **78**/100
 
 ## Zoom Video Communications (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Head of Product and Technology Finance](https://haszno.com/hu/allasok/kulso/666383) – United States · **63**
+- [Head of Product and Technology Finance](https://haszno.com/hu/allasok/kulso/666383) – United States · **65**
 
 ## ZRH Farms, LLC (1)
 

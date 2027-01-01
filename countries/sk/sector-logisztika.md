@@ -213,9 +213,9 @@ Haszno Score: **79**/100
 
 ## EXACT Invest s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – Chocholná - Velčice · **66**
+- [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – Chocholná - Velčice · **61**
 
 ## FARGUELL Nitra s.r.o. (2)
 
@@ -232,9 +232,9 @@ Haszno Score: **75**/100
 
 ## Geis SK s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Dispečer/ka - pobočka Bratislava (Bernolákovo - logistický park VGP)](https://haszno.com/hu/allasok/kulso/574492) – Bernolákovo · **82**
+- [Dispečer/ka - pobočka Bratislava (Bernolákovo - logistický park VGP)](https://haszno.com/hu/allasok/kulso/574492) – Bernolákovo · **77**
 
 ## GIB EnergyX Slovakia s.r.o. (1)
 
@@ -438,9 +438,9 @@ Haszno Score: **75**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **68**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **70**
 
 ## OPmobility (1)
 
@@ -606,9 +606,9 @@ Haszno Score: **79**/100
 
 ## TLS Logistics, s.r.o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
-- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **52**
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **54**
 - [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
 
 ## TN logistica SK, s.r.o. (1)
@@ -665,9 +665,9 @@ Haszno Score: **77**/100
 
 ## Wesconi s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **66**
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **68**
 
 ## WHC Slovakia s.r.o. (1)
 
