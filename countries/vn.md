@@ -1,11 +1,12 @@
 # Vietnam – Vietnám
 
-25 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+26 open jobs · 16 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Reviver Global – Vietnam · **70** · 🆕
 - [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Second Talent – Vietnam · **70** · 🆕
 - [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/831871) – AsiaLocalize – Vietnam · **77** · 🆕
 - [Lead Engineer (Vietnam)](https://haszno.com/hu/allasok/kulso/828997) – Bjak – Vietnam · remote · **76** · 🆕
@@ -101,6 +102,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Vietnam · **70**
+
+## Reviver Global (1)
+
+Haszno Score: **70**/100
+
+- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Vietnam · **70** · 🆕
 
 ## Second Talent (1)
 

@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+33 open jobs · 16 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Useware Systems GmbH – Thailand · **78** · 🆕
 - [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 - [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Bjak – Thailand · **80** · 🆕
@@ -60,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Freightos (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **68**
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **70**
 
 ## GE Vernova (1)
 
@@ -117,6 +118,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **68**
+
+## Useware Systems GmbH (1)
+
+Haszno Score: **78**/100
+
+- [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Thailand · **78** · 🆕
 
 ## Welo Global (2)
 

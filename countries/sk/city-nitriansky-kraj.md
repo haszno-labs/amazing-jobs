@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-143 open jobs · 94 companies · Haszno Score 73/100
+143 open jobs · 94 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Železničná spoločnosť Slovensko, a.s. – Nitriansky kraj · **86** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -613,6 +617,6 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/585635) – Nitriansky kraj · **81**
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Nitriansky kraj · **86** · 🆕

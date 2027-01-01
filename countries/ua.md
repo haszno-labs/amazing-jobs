@@ -1,8 +1,12 @@
 # Ukraine – Ukrajna
 
-19 open jobs · 14 companies · Haszno Score 73/100
+20 open jobs · 15 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/836362) – Reface – Ukraine · **70** · 🆕
 
 ## Alcor (1)
 
@@ -78,6 +82,12 @@ Haszno Score: **82**/100
 Haszno Score: **66**/100
 
 - [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **66**
+
+## Reface (1)
+
+Haszno Score: **70**/100
+
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/836362) – Ukraine · **70** · 🆕
 
 ## Sigma Software (2)
 

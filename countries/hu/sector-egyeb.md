@@ -207,7 +207,7 @@ Haszno Score: **78**/100
 
 ## Decathlon (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Dunakeszi · **80**
 - [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80**
@@ -215,7 +215,7 @@ Haszno Score: **80**/100
 - [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Budapest · **82**
 - [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82**
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **72**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Deutsche Telekom (1)

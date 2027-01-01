@@ -171,9 +171,9 @@ Haszno Score: **65**/100
 
 ## Dreher Sorgyarak Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **73**
+- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **68**
 
 ## E Hungary Zrt. (1)
 

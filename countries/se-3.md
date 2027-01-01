@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
+9,774 open jobs · 2,379 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -620,6 +620,13 @@ Haszno Score: **83**/100
 - [Operations Manager till Nice Garden](https://haszno.com/hu/allasok/kulso/761155) – Malmö · **84**
 - [B2B-säljare](https://haszno.com/hu/allasok/kulso/754090) – Stockholm · **82**
 - [Butikschef](https://haszno.com/hu/allasok/kulso/634715) – Göteborg · **77**
+
+## Rederi Mälarstaden AB (2)
+
+Haszno Score: **78**/100
+
+- [Befälhavare klass VI &amp; eller VII, inre fart 2027](https://haszno.com/hu/allasok/kulso/835486) – Västerås · **78** · 🆕
+- [Fartygsmaskinist, maskinbefäl](https://haszno.com/hu/allasok/kulso/835485) – Västerås · **78** · 🆕
 
 ## Redfield Aktiebolag (1)
 
@@ -2783,6 +2790,12 @@ Haszno Score: **62**/100
 
 - [Säsongsarbetare kyrkogård 2027](https://haszno.com/hu/allasok/kulso/701352) – Hallsberg · **62**
 
+## Skönhetsgruppen of Sweden AB (1)
+
+Haszno Score: **77**/100
+
+- [Konsult Sjuksköterska, tandläkare, läkare Sökes till Skönhetsklinik](https://haszno.com/hu/allasok/kulso/835484) – Sundbyberg · **77** · 🆕
+
 ## Skövde kommun (13)
 
 Haszno Score: **72**/100
@@ -4241,6 +4254,12 @@ Haszno Score: **69**/100
 - [Enhetschef för framtidens LSS](https://haszno.com/hu/allasok/kulso/758263) – Svedala · **74**
 - [Familjebehandlare](https://haszno.com/hu/allasok/kulso/615863) – Svedala · **67**
 - [Resurspedagog till Roslättskolan](https://haszno.com/hu/allasok/kulso/615618) – Svedala · **67**
+
+## Svedberga Plantskola AB (1)
+
+Haszno Score: **77**/100
+
+- [B2B-säljare inom trädgård och anläggning Vadstena](https://haszno.com/hu/allasok/kulso/835487) – Vadstena · **77** · 🆕
 
 ## Svenljunga kommun (2)
 
@@ -6145,22 +6164,3 @@ Haszno Score: **70**/100
 - [Enhetschef till Utbildningskontoret](https://haszno.com/hu/allasok/kulso/789298) – Värmdö · **76**
 - [Kyrkskolan söker engagerade timvikarier (F–6, resursstöd och fritidshem)](https://haszno.com/hu/allasok/kulso/700179) – Värmdö · **66**
 - [Timvikarie, pedagogiskt arbete på Ösbyskolan](https://haszno.com/hu/allasok/kulso/615623) – Värmdö · **69**
-
-## Värnamo kommun (8)
-
-Haszno Score: **73**/100
-
-- [Timvikarier till måltidsservice](https://haszno.com/hu/allasok/kulso/818531) – Värnamo · **74** · 🆕
-- [Timvikare till Borbacka, Gällaryd och Tånnö skola](https://haszno.com/hu/allasok/kulso/789257) – Värnamo · **74**
-- [Aktivitetssamordnare till omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/772237) – Värnamo · **74**
-- [Brandmästare med inriktning Kompetenssamordning](https://haszno.com/hu/allasok/kulso/764539) – Värnamo · **74**
-- [Brandingenjör/Brandmästare](https://haszno.com/hu/allasok/kulso/764538) – Värnamo · **74**
-- [Socialsekreterare vuxensektionen](https://haszno.com/hu/allasok/kulso/752582) – Värnamo · **74**
-- [Undersköterska till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/701033) – Värnamo · **69**
-- [Sjuksköterskor till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/700939) – Värnamo · **69**
-
-## Varner Brand Stores AB (1)
-
-Haszno Score: **77**/100
-
-- [Butikssäljare deltid ca 8h/veckan - Levi's Uppsala Gränbystaden](https://haszno.com/hu/allasok/kulso/755689) – Uppsala · **77**

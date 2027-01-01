@@ -1,11 +1,13 @@
 # Argentina – Argentína
 
-69 open jobs · 51 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Marketing Lead - B2B SaaS Content &amp; Growth Manager](https://haszno.com/hu/allasok/kulso/836322) – Listo – Argentina · **70** · 🆕
+- [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Motorola Solutions – Argentina · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
@@ -159,6 +161,12 @@ Haszno Score: **75**/100
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/798305) – Argentina · **75**
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/788547) – Argentina · **75**
 
+## Listo (1)
+
+Haszno Score: **70**/100
+
+- [Marketing Lead - B2B SaaS Content &amp; Growth Manager](https://haszno.com/hu/allasok/kulso/836322) – Argentina · **70** · 🆕
+
 ## Lux Decor Collection (1)
 
 Haszno Score: **77**/100
@@ -185,6 +193,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Argentina · **70**
+
+## Motorola Solutions (1)
+
+Haszno Score: **77**/100
+
+- [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Argentina · **77** · 🆕
 
 ## Pomelo (1)
 
@@ -283,9 +297,9 @@ Haszno Score: **70**/100
 
 ## Teleperformance (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **65**
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **68**
 
 ## Toplent (1)
 

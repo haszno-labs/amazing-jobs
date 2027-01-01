@@ -1,8 +1,14 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-153 open jobs · 94 companies · Haszno Score 72/100
+153 open jobs · 94 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/835481) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835480) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -615,11 +621,11 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/585637) – Bratislavský kraj · **81**
-- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/557497) – Bratislavský kraj · **81**
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557496) – Bratislavský kraj · **81**
+- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/835481) – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835480) – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Bratislavský kraj · **86** · 🆕
 
 ## ZUKAMAL s.r.o. (1)
 

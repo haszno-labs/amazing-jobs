@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-355 open jobs · 212 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+354 open jobs · 211 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
@@ -13,7 +13,6 @@
 - [Pénzügyi tanácsadó - Nagycenk](https://haszno.com/hu/allasok/kulso/832511) – Mbh Bank Nyrt. – Nagycenk · **85** · 🆕
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/832658) – Knapp Hungary Kft. – Nemesvamos · **78** · 🆕
 - [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
-- [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 
 ## ABBYY (15)
 
@@ -57,9 +56,9 @@ Haszno Score: **82**/100
 
 ## adm Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **75**
 
 ## ALDI (1)
 
@@ -242,12 +241,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Country Commercial Analytics Specialist](https://haszno.com/hu/allasok/kulso/319234) – Hungary · remote · **77**
-
-## Computacenter (1)
-
-Haszno Score: **70**/100
-
-- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Budapest Metropolitan Area · **70**
 
 ## Computacenter Services Kft. (4)
 
@@ -1240,7 +1233,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – Budapest · **84** · 🆕
+- [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – Budapest · **84**
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **82**
 
 ## teraleads (1)

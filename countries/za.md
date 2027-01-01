@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-39 open jobs · 22 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+40 open jobs · 23 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Social Media Specialist](https://haszno.com/hu/allasok/kulso/836330) – Purpleglow – South Africa · **70** · 🆕
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/831937) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Sr Solution Consultant](https://haszno.com/hu/allasok/kulso/827338) – ACI Worldwide – South Africa · **75** · 🆕
@@ -122,6 +123,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **73**
+
+## Purpleglow (1)
+
+Haszno Score: **70**/100
+
+- [Social Media Specialist](https://haszno.com/hu/allasok/kulso/836330) – South Africa · **70** · 🆕
 
 ## ReWorks Solutions (8)
 

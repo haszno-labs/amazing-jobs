@@ -137,9 +137,9 @@ Haszno Score: **80**/100
 
 ## Lifelancer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **73**
 
 ## McKinsey &amp; Company (1)
 

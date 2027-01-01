@@ -1,14 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Železničná spoločnosť Slovensko, a.s. – Nitriansky kraj · **86** · 🆕
 - [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Healthy 33 s. r. o. – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 - [Zapisovač/ka lekcií v lyžiarskej škole (booker)](https://haszno.com/hu/allasok/kulso/834857) – 4K Sport s. r. o. – Orava Snow, Dancer, Oravská Lesná · **71** · 🆕
 - [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – WHC Slovakia s.r.o. – Trnava · **84** · 🆕

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-575 open jobs · 360 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+574 open jobs · 360 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
@@ -23,7 +23,6 @@
 - [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Cembra Money Bank AG – Hungary · **75** · 🆕
 - [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – KPMG – Hungary · **69** · 🆕
 - [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Obi Hungary Retail Kft. – Budaörs · **81** · 🆕
-- [Terméktámogató és partnerkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/823338) – E Educatio Zrt. – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -254,9 +253,9 @@ Haszno Score: **74**/100
 - [Brewing &amp; Utility Manager](https://haszno.com/hu/allasok/kulso/769741) – Bocs · **83**
 - [Recruitment Consultant (part-time, fixed term)](https://haszno.com/hu/allasok/kulso/507788) – Hungary · **65**
 
-## Bosch (12)
+## Bosch (11)
 
-Haszno Score: **88**/100
+Haszno Score: **89**/100
 
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **90**
 - [Analízis Gyakornok](https://haszno.com/hu/allasok/kulso/599241) – Budapest · **90**
@@ -265,7 +264,6 @@ Haszno Score: **88**/100
 - [Projektmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599215) – Maklár · **84**
 - [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **88**
 - [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **88**
-- [Trainee for Competitor analysis](https://haszno.com/hu/allasok/kulso/599190) – Budapest · **80**
 - [Lab Digitalization Team Lead](https://haszno.com/hu/allasok/kulso/599189) – Budapest · **92**
 - [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/599187) – Miskolc · **92**
 - [eAxle Transmission Validation Team Leader](https://haszno.com/hu/allasok/kulso/599181) – Budapest · **92**
@@ -422,9 +420,9 @@ Haszno Score: **83**/100
 
 ## Credipass Magyarország (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **72**
+- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **67**
 
 ## Cushman Wakefield Kft. (3)
 
@@ -579,7 +577,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Terméktámogató és partnerkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/823338) – Budapest · **78** · 🆕
+- [Terméktámogató és partnerkapcsolati menedzser](https://haszno.com/hu/allasok/kulso/823338) – Budapest · **78**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -1092,9 +1090,9 @@ Haszno Score: **73**/100
 
 ## Kelly Services, Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Account Support Coordinator](https://haszno.com/hu/allasok/kulso/264039) – Hungary · remote · **79**
+- [Account Support Coordinator](https://haszno.com/hu/allasok/kulso/264039) – Hungary · remote · **75**
 
 ## Keskeny és Tarsai Kft. (1)
 
@@ -2021,9 +2019,9 @@ Haszno Score: **83**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **71**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **66**
 
 ## Stag Hotels Hungary Kft. (1)
 
@@ -2095,9 +2093,9 @@ Haszno Score: **70**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **59**
 
 ## Thermo Fisher Scientific (2)
 

@@ -6327,6 +6327,12 @@ Haszno Score: **78**/100
 
 - [KUKA Slovakia hľadá kolegu/kolegyňu na pozíciu - Technický/á asistent/ka na oddelení dokumentácie](https://haszno.com/hu/allasok/kulso/554642) – Dubnica nad Váhom · **78**
 
+## KUKLOVSKÝ s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – Malacky · **69** · 🆕
+
 ## KUMAT spol. s r.o. (1)
 
 Haszno Score: **68**/100

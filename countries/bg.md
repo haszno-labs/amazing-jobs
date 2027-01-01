@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-955 open jobs · 380 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+956 open jobs · 380 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – FICO – Bulgaria · **77** · 🆕
 - [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – DXC Technology – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -184,10 +185,11 @@ Haszno Score: **60**/100
 
 - [Mobile Veterinarian (m/f/d) – Relocation to Germany!](https://haszno.com/hu/allasok/kulso/550165) – Bulgaria · **60**
 
-## FICO (1)
+## FICO (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – Bulgaria · **77** · 🆕
 - [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **72**
 
 ## GoDaddy (3)

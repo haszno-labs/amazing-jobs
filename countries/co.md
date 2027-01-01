@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-98 open jobs · 52 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
+98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,21 +200,21 @@ Haszno Score: **70**/100
 
 ## NTT DATA (13)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **70**
-- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **70**
-- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **70**
-- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **70**
-- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **70**
-- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **70**
-- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **70**
-- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **70**
-- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **70**
-- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **70**
-- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **70**
-- [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **70**
-- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **70**
+- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **72**
+- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **72**
+- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **72**
+- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **72**
+- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **72**
+- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **72**
+- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **72**
+- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **72**
+- [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **72**
+- [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **72**
+- [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **72**
+- [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **72**
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **72**
 
 ## Okendo (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **71**/100
 
 ## SnappyCX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **65**
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **63**
 
 ## Stefanini (1)
 

@@ -10215,7 +10215,7 @@ Haszno Score: **80**/100
 - [️ CNC brusič/ka - až 65 000, náborový příspěvek](https://haszno.com/hu/allasok/kulso/771884) – Velké Meziříčí · **86**
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – Hulín, Okres Kroměříž · **84**
 - [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – Brno · **86**
-- [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – Velké Meziříčí · **76**
+- [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – Velké Meziříčí · **71**
 - [PŘÍPRAVÁŘ STAVEB - až 80 000 Kč fix, skvělá firma](https://haszno.com/hu/allasok/kulso/741141) – Středočeský kraj · **86**
 - [Stavbyvedoucí fix až 80 000 Kč + stabilní firma](https://haszno.com/hu/allasok/kulso/741140) – Český Brod, Praha · **86**
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – Jihlava · **86**

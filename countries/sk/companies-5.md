@@ -513,10 +513,11 @@ Haszno Score: **66**/100
 
 - [Club Ambassador – Bratislava, Slovakia](https://haszno.com/hu/allasok/kulso/707182) – Bratislava · **66**
 
-## WHC Slovakia s.r.o. (20)
+## WHC Slovakia s.r.o. (21)
 
 Haszno Score: **80**/100
 
+- [Skladník/čka – na Retráku (W1), mzda 1644€ + príplatky, nástup do kmeňa.](https://haszno.com/hu/allasok/kulso/835482) – Trnava · **86** · 🆕
 - [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – Trnava · **84** · 🆕
 - [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88** · 🆕
 - [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – Trnava · **86** · 🆕
@@ -1228,13 +1229,13 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/585637) – Bratislavský kraj · **81**
-- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/585635) – Nitriansky kraj · **81**
-- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/557497) – Bratislavský kraj · **81**
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557496) – Bratislavský kraj · **81**
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **81**
+- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/835481) – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835480) – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Nové Zámky · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Nitriansky kraj · **86** · 🆕
 
 ## Železničné opravovne a strojárne Zvolen, a.s. (1)
 

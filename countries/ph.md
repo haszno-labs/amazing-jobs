@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-204 open jobs · 104 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+208 open jobs · 108 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – RCM Staff LLC – Philippines · **78** · 🆕
+- [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
+- [Learning and Development Specialist](https://haszno.com/hu/allasok/kulso/836294) – HRTx, Inc. – Philippines · **78** · 🆕
+- [Recruitment &amp; Client Support Virtual Assistant (NDIS/ Aged Care)](https://haszno.com/hu/allasok/kulso/836319) – Outsourced Staff – Philippines · **70** · 🆕
 - [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Remote Employee PH – Philippines · **70** · 🆕
 - [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Stranger Soccer – Philippines · **75** · 🆕
 - [Japanese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/831823) – AsiaLocalize – Philippines · **77** · 🆕
@@ -303,6 +307,12 @@ Haszno Score: **65**/100
 
 - [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Philippines · **65**
 
+## HRTx, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Learning and Development Specialist](https://haszno.com/hu/allasok/kulso/836294) – Philippines · **78** · 🆕
+
 ## Inizio Medical (1)
 
 Haszno Score: **75**/100
@@ -385,6 +395,12 @@ Haszno Score: **82**/100
 
 - [Intake Associate - Philippines](https://haszno.com/hu/allasok/kulso/795538) – Philippines · remote · **82**
 
+## Mira Staffing (1)
+
+Haszno Score: **70**/100
+
+- [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Philippines · **70** · 🆕
+
 ## NOUS AI, Inc. (1)
 
 Haszno Score: **83**/100
@@ -414,6 +430,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **65**
+
+## Outsourced Staff (1)
+
+Haszno Score: **70**/100
+
+- [Recruitment &amp; Client Support Virtual Assistant (NDIS/ Aged Care)](https://haszno.com/hu/allasok/kulso/836319) – Philippines · **70** · 🆕
 
 ## OutsourcedIn (1)
 
@@ -500,6 +522,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Technical and Customer Support Specialist](https://haszno.com/hu/allasok/kulso/788548) – Philippines · **70**
+
+## RCM Staff LLC (1)
+
+Haszno Score: **78**/100
+
+- [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – Philippines · **78** · 🆕
 
 ## RecruitNest Consulting (1)
 

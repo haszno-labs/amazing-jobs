@@ -1,11 +1,13 @@
 # Peru
 
-97 open jobs · 21 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+99 open jobs · 21 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [R.E.M.O.T.O. Asesor Telefónico/Horario Fijo/Descanso Fijo Domingos - Pagos Puntu](https://haszno.com/hu/allasok/kulso/836247) – MDY – Peru · **75** · 🆕
+- [Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/836283) – MDY – Peru · **75** · 🆕
 - [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Konecta Brasil – Peru · **77** · 🆕
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
@@ -120,10 +122,12 @@ Haszno Score: **72**/100
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **70**
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **70**
 
-## MDY (21)
+## MDY (23)
 
 Haszno Score: **73**/100
 
+- [Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/836283) – Peru · **75** · 🆕
+- [R.E.M.O.T.O. Asesor Telefónico/Horario Fijo/Descanso Fijo Domingos - Pagos Puntu](https://haszno.com/hu/allasok/kulso/836247) – Peru · **75** · 🆕
 - [Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa](https://haszno.com/hu/allasok/kulso/822588) – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Excelentes comisiones - Arequi](https://haszno.com/hu/allasok/kulso/817636) – Peru · **75**
 - [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – Peru · **75**
@@ -144,7 +148,7 @@ Haszno Score: **73**/100
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – Peru · **70**
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **70**
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **70**
-- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **70**
+- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **68**
 
 ## Mindrift (6)
 
@@ -185,9 +189,9 @@ Haszno Score: **80**/100
 
 ## Perform (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **71**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **66**
 
 ## SGS (1)
 

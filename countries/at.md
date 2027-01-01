@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-367 open jobs · 52 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+368 open jobs · 53 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **88** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
@@ -166,6 +167,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Obchodný reprezentant / Obchodná reprezentantka pre Rakúsko](https://haszno.com/hu/allasok/kulso/579278) – Bratislavský kraj, Rakúsko · **76**
+
+## Experts Inside AG (1)
+
+Haszno Score: **88**/100
+
+- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Austria · **88** · 🆕
 
 ## FILAS Group s.r.o. (2)
 
@@ -466,7 +473,7 @@ Haszno Score: **75**/100
 - [Verkäufer Allrounder (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/683118) – Austria · **74**
 - [Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683115) – Austria · **74**
 - [Abteilungsleitung Obst &amp; Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683114) – Austria · **74**
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **78**
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **76**
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76**

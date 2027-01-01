@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7304,10 +7304,10 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/585637) – Bratislavský kraj · **81**
-- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/585635) – Nitriansky kraj · **81**
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Nitriansky kraj · **86** · 🆕
 
 ## ZEM DETÍ-KOŠICE n.o. (2)
 

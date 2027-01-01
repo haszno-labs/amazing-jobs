@@ -1,11 +1,12 @@
 # China – Kína
 
-109 open jobs · 58 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+110 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – Bjak – China · remote · **76** · 🆕
@@ -36,10 +37,11 @@ Haszno Score: **74**/100
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77**
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 
-## AbbVie (4)
+## AbbVie (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [District Manager](https://haszno.com/hu/allasok/kulso/836313) – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77**
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **72**

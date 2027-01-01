@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-55 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+54 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,12 +161,11 @@ Haszno Score: **77**/100
 
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Ireland · **77**
 
-## OpenText (2)
+## OpenText (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **62**
 
 ## Reddit (1)
 
@@ -244,9 +243,9 @@ Haszno Score: **72**/100
 
 ## Workday (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **66**
+- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **69**
 
 ## Wrike (1)
 

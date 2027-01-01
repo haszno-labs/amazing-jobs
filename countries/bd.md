@@ -1,8 +1,12 @@
 # Bangladesh – Banglades
 
-3 open jobs · 3 companies · Haszno Score 69/100
+4 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Motion Designer](https://haszno.com/hu/allasok/kulso/836328) – TygrLabs Ltd – Bangladesh · **78** · 🆕
 
 ## DataCrunch (1)
 
@@ -21,3 +25,9 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802644) – Bangladesh · **77**
+
+## TygrLabs Ltd (1)
+
+Haszno Score: **78**/100
+
+- [Motion Designer](https://haszno.com/hu/allasok/kulso/836328) – Bangladesh · **78** · 🆕

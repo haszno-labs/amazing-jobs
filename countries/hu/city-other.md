@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,039 open jobs
+1,038 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -291,7 +291,7 @@
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **79**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77**
 
-## Budapest Metropolitan Area (10)
+## Budapest Metropolitan Area (9)
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59**
 - [Senior Finance Engineer](https://haszno.com/hu/allasok/kulso/807180) – Camunda – Budapest Metropolitan Area · remote · **76**
@@ -302,7 +302,6 @@
 - [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **73**
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **73**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **72**
-- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **70**
 
 ## Budapest V. (3)
 
@@ -1379,7 +1378,7 @@
 
 ## Mórahalom (2)
 
-- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
+- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80**
 - [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Trenkwalder – Morahalom · **77**
 
 ## Mosonmagyaróvár (12)

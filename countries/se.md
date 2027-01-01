@@ -1,13 +1,17 @@
 # Sweden – Svédország
 
-9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
+9,774 open jobs · 2,379 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (241)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (231)
 
+- [Konsult Sjuksköterska, tandläkare, läkare Sökes till Skönhetsklinik](https://haszno.com/hu/allasok/kulso/835484) – Skönhetsgruppen of Sweden AB – Sundbyberg · **77** · 🆕
+- [Befälhavare klass VI &amp; eller VII, inre fart 2027](https://haszno.com/hu/allasok/kulso/835486) – Rederi Mälarstaden AB – Västerås · **78** · 🆕
+- [Fartygsmaskinist, maskinbefäl](https://haszno.com/hu/allasok/kulso/835485) – Rederi Mälarstaden AB – Västerås · **78** · 🆕
+- [B2B-säljare inom trädgård och anläggning Vadstena](https://haszno.com/hu/allasok/kulso/835487) – Svedberga Plantskola AB – Vadstena · **77** · 🆕
 - [Personlig Assistent centralt Åmål](https://haszno.com/hu/allasok/kulso/834866) – Hemmalaget Assistans Aktiebolag – Åmål · **72** · 🆕
 - [Elevassistent, anpassad grundskola Ersboda](https://haszno.com/hu/allasok/kulso/834867) – Umeå kommun – Umeå · **76** · 🆕
 - [Säljare i butik / Leverans och installation](https://haszno.com/hu/allasok/kulso/832689) – Hagbergs &amp; Edfors AB – Sollefteå · **70** · 🆕
@@ -44,11 +48,7 @@
 - [Enhetschef till Falcks Ambulansverksamhet i Skåne](https://haszno.com/hu/allasok/kulso/828122) – Falck Ambulans AB – Lund · **77** · 🆕
 - [Restaurangbiträde, Burger King Borlänge](https://haszno.com/hu/allasok/kulso/828121) – B.King Group AB – Borlänge · **78** · 🆕
 - [Självständig Säljkonsult – Distans \| Independent Sales Consultant](https://haszno.com/hu/allasok/kulso/828120) – Global Crowdproject AB – Sweden · **72** · 🆕
-- [Independent Sales Consultant \| Självständig Säljkonsult – Distans](https://haszno.com/hu/allasok/kulso/828119) – Global Crowdproject AB – Sweden · **76** · 🆕
-- [Operativ butiksansvarig till Hamnplan 5 i Visby sommaren 2027](https://haszno.com/hu/allasok/kulso/828118) – Skeppet i Visby Aktiebolag – Gotland · **72** · 🆕
-- [Städare/Lokalvårdare - Virent Örebro](https://haszno.com/hu/allasok/kulso/828125) – Virent Sverige AB – Örebro · **77** · 🆕
-- [MAX Hörby söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828126) – Max Burgers Aktiebolag – Hörby · **76** · 🆕
-- … 201 more, marked 🆕 in the company list (all parts)
+- … 191 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1395,10 +1395,10 @@ Haszno Score: **81**/100
 
 ## Amerikanska Gymnasiet i Sverige AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Lärarvikarie i spanska](https://haszno.com/hu/allasok/kulso/745580) – Göteborg · **80**
-- [Lärare i svenska](https://haszno.com/hu/allasok/kulso/681912) – Stockholm · **75**
+- [Lärare i svenska](https://haszno.com/hu/allasok/kulso/681912) – Stockholm · **73**
 
 ## Amore Fantasia Helsingborg AB (1)
 

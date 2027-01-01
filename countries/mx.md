@@ -1,12 +1,14 @@
 # Mexico – Mexikó
 
-160 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+162 open jobs · 101 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
-- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **75** · 🆕
+- [Design Engineer (React &amp; TypeScript) - México Only](https://haszno.com/hu/allasok/kulso/836269) – DaCodes – Mexico · **73** · 🆕
+- [Accounts Payable Manager](https://haszno.com/hu/allasok/kulso/836367) – GES – Mexico · **70** · 🆕
+- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **73** · 🆕
 - [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Concentrix – Costa Rica, Mexico, Nicaragua · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/831853) – Infios – Mexico · **75** · 🆕
 - [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – TripleTen – Mexico · **75** · 🆕
@@ -170,11 +172,12 @@ Haszno Score: **65**/100
 
 - [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **65**
 
-## DaCodes (1)
+## DaCodes (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – Mexico · **75** · 🆕
+- [Design Engineer (React &amp; TypeScript) - México Only](https://haszno.com/hu/allasok/kulso/836269) – Mexico · **73** · 🆕
+- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – Mexico · **73** · 🆕
 
 ## Dandy (2)
 
@@ -239,6 +242,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **73**
+
+## GES (1)
+
+Haszno Score: **70**/100
+
+- [Accounts Payable Manager](https://haszno.com/hu/allasok/kulso/836367) – Mexico · **70** · 🆕
 
 ## Grupak (1)
 
@@ -416,9 +425,9 @@ Haszno Score: **77**/100
 
 ## NTT DATA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **70**
+- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **72**
 
 ## Pactiv Evergreen (1)
 

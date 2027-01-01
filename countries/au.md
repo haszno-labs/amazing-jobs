@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-110 open jobs · 59 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+112 open jobs · 61 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
+- [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – clockOn.io – Australia · **70** · 🆕
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **76** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Bjak – Australia · **80** · 🆕
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Bjak – Australia · **80** · 🆕
@@ -108,6 +110,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – Australia · remote · **78**
+
+## clockOn.io (1)
+
+Haszno Score: **70**/100
+
+- [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – Australia · **70** · 🆕
 
 ## Commvault (1)
 
@@ -280,6 +288,12 @@ Haszno Score: **68**/100
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
 - [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
+
+## MATTR (1)
+
+Haszno Score: **70**/100
+
+- [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – Australia · **70** · 🆕
 
 ## MedHealth (1)
 

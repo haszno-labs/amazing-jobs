@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-312 open jobs · 232 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+310 open jobs · 230 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,12 +89,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Nyíregyháza · **73**
-
-## Ayvens (1)
-
-Haszno Score: **61**/100
-
-- [SME Account Referent](https://haszno.com/hu/allasok/kulso/591640) – Budapest · **61**
 
 ## Bajai Szakképzési Centrum (2)
 
@@ -498,9 +492,9 @@ Haszno Score: **78**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **68**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **70**
 
 ## GE HealthCare (1)
 
@@ -1428,12 +1422,6 @@ Haszno Score: **88**/100
 Haszno Score: **75**/100
 
 - [Irodai adminisztrátor-kismama (WHC071529)](https://haszno.com/hu/allasok/kulso/813111) – Zalaegerszeg · **75**
-
-## wherewework Jobs (1)
-
-Haszno Score: **72**/100
-
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **72**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

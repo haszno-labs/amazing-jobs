@@ -6,36 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–N](companies.md) · **N–Z**
 
-## Nyergesújfalu Város Önkormányzata (1)
-
-Haszno Score: **80**/100
-
-- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **80**
-
-## Nyir Lift Kft. (1)
-
-Haszno Score: **75**/100
-
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **75**
-
-## Nyirbatori Polgarmesteri Hivatal (1)
-
-Haszno Score: **78**/100
-
-- [Költségvetési-pénzügyi koordinációs ügyintéző](https://haszno.com/hu/allasok/kulso/803272) – Nyirbator · **78**
-
-## NYÍRBOGÁTI MŰVELŐDÉSI HÁZ (1)
-
-Haszno Score: **73**/100
-
-- [Igazgató (intézményvezető)](https://haszno.com/hu/allasok/kulso/830974) – Nyírbogát · **73**
-
-## Nyíregyházi Tankerületi Központ (1)
-
-Haszno Score: **70**/100
-
-- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **70**
-
 ## Nyiri Ugyvedi Iroda (1)
 
 Haszno Score: **70**/100
@@ -1056,9 +1026,9 @@ Haszno Score: **77**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **70**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **65**
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **72**
 
 ## Quickborn Consulting Hungary Kft. (1)
@@ -1170,7 +1140,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Mórahalom · **80** · 🆕
+- [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Mórahalom · **80**
 - [Project Portfolio Support Coordinator Assistant](https://haszno.com/hu/allasok/kulso/796406) – Budapest · **82**
 - [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/796401) – Alsónémedi · **80**
 - [Data Intelligence Specialist](https://haszno.com/hu/allasok/kulso/781253) – Budapest · **82**
@@ -2207,10 +2177,10 @@ Haszno Score: **73**/100
 
 ## St Trinity Property Group (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **69**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **71**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **64**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **66**
 
 ## Stadler Magyarország Kft. (2)
 
@@ -2644,8 +2614,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **83**/100
 
-- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82** · 🆕
-- [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – Budapest · **84** · 🆕
+- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82**
+- [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – Budapest · **84**
 - [Senior D365FO Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/796404) – Budapest · **84**
 - [Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/795736) – Budapest · **82**
 - [System Architect Salesforce (gn)](https://haszno.com/hu/allasok/kulso/788142) – Budapest · **84**
@@ -2950,9 +2920,9 @@ Haszno Score: **70**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **59**
 
 ## The St Regis Budapest Hotel (3)
 
@@ -3514,9 +3484,9 @@ Haszno Score: **62**/100
 
 ## Utopia Design (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **60**
+- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **55**
 
 ## Uvaterv Zrt. (1)
 
@@ -4102,7 +4072,7 @@ Haszno Score: **79**/100
 - [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **71**
 - [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **73**
 
-## wherewework Jobs (31)
+## wherewework Jobs (30)
 
 Haszno Score: **78**/100
 
@@ -4136,7 +4106,6 @@ Haszno Score: **78**/100
 - [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **77**
 - [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **77**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **72**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

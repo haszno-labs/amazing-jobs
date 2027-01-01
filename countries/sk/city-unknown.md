@@ -1091,10 +1091,10 @@ Haszno Score: **73**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **73**
-- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **75**
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **70**
 
 ## PROPLUSCO spol. s r. o. (1)
 

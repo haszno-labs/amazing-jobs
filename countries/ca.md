@@ -1,11 +1,18 @@
 # Canada – Kanada
 
-393 open jobs · 236 companies · Haszno Score 71/100 · 🆕 26 new in 24 h
+400 open jobs · 240 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Sales Representative Agent - Remote](https://haszno.com/hu/allasok/kulso/836242) – American Income Life Insurance Company – Canada · **75** · 🆕
+- [Senior Sales Engineer (Canada)](https://haszno.com/hu/allasok/kulso/836315) – D3 Security – Canada · **70** · 🆕
+- [Vice-président(e) exécutif(ve) (VPE)](https://haszno.com/hu/allasok/kulso/836368) – Harris Global Business Services Inc. – Canada · **83** · 🆕
+- [Product Owner](https://haszno.com/hu/allasok/kulso/836381) – Jonas Software – Canada · **80** · 🆕
+- [Software Engineer (December 2026 Grads)](https://haszno.com/hu/allasok/kulso/836400) – DraftKings Inc. – Canada · **83** · 🆕
+- [Campus Team Leader Pool 2027-2028](https://haszno.com/hu/allasok/kulso/836415) – Catholic Christian Outreach – Canada · **70** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/836421) – Savi Security, Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 - [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Instacart – Canada · remote · **80** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
 - [VP, Architecture](https://haszno.com/hu/allasok/kulso/833553) – D2L – Canada · remote · **76** · 🆕
@@ -15,7 +22,7 @@
 - [Paid Social Strategist, Ecommerce](https://haszno.com/hu/allasok/kulso/831800) – Sweat Pants Agency – Canada · **75** · 🆕
 - [Head of Technology and AI](https://haszno.com/hu/allasok/kulso/831812) – Aequilibrium – Canada · **75** · 🆕
 - [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/833573) – Mozilla – Canada · remote · **80** · 🆕
-- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – American Income Life Insurance Company – Canada · **73** · 🆕
+- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – American Income Life Insurance Company – Canada · **75** · 🆕
 - [Business Development Representative, DBX Agent Cloud](https://haszno.com/hu/allasok/kulso/833585) – Dropbox – Canada · remote · **82** · 🆕
 - [Senior Growth Manager, Demand](https://haszno.com/hu/allasok/kulso/833595) – Liftoff – Canada · remote · **80** · 🆕
 - [Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/833597) – Brafton – Canada · remote · **80** · 🆕
@@ -26,7 +33,7 @@
 - [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Newfold Digital – Canada · **77** · 🆕
 - [Sr. Product Manager, IT Digital &amp; eCommerce](https://haszno.com/hu/allasok/kulso/827447) – Envista – Canada · **73** · 🆕
 - [Accountant](https://haszno.com/hu/allasok/kulso/829015) – Launchpad Technologies – Canada · remote · **71** · 🆕
-- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – American Income Life Insurance Company – Canada · **73** · 🆕
+- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – American Income Life Insurance Company – Canada · **75** · 🆕
 - [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Resolv.Global – Canada · **70** · 🆕
 - [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Phoenix – Canada · **70** · 🆕
 - [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Vision33 – Canada · **70** · 🆕
@@ -102,12 +109,13 @@ Haszno Score: **65**/100
 
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **65**
 
-## American Income Life Insurance Company (2)
+## American Income Life Insurance Company (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – Canada · **73** · 🆕
-- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – Canada · **73** · 🆕
+- [Sales Representative Agent - Remote](https://haszno.com/hu/allasok/kulso/836242) – Canada · **75** · 🆕
+- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – Canada · **75** · 🆕
+- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – Canada · **75** · 🆕
 
 ## AmerisourceBergen (3)
 
@@ -279,6 +287,12 @@ Haszno Score: **70**/100
 
 - [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Canada · **70**
 
+## Catholic Christian Outreach (1)
+
+Haszno Score: **70**/100
+
+- [Campus Team Leader Pool 2027-2028](https://haszno.com/hu/allasok/kulso/836415) – Canada · **70** · 🆕
+
 ## CBI Home Health (1)
 
 Haszno Score: **63**/100
@@ -401,6 +415,12 @@ Haszno Score: **75**/100
 - [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – Canada · remote · **73**
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – Canada · remote · **73**
 
+## D3 Security (1)
+
+Haszno Score: **70**/100
+
+- [Senior Sales Engineer (Canada)](https://haszno.com/hu/allasok/kulso/836315) – Canada · **70** · 🆕
+
 ## Deloitte (2)
 
 Haszno Score: **74**/100
@@ -414,6 +434,12 @@ Haszno Score: **72**/100
 
 - [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Canada · **75**
 - [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **68**
+
+## DraftKings Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Software Engineer (December 2026 Grads)](https://haszno.com/hu/allasok/kulso/836400) – Canada · **83** · 🆕
 
 ## Draganfly Innovations, Inc. (1)
 
@@ -629,11 +655,12 @@ Haszno Score: **74**/100
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **72**
 - [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **70**
 
-## Harris Global Business Services Inc. (1)
+## Harris Global Business Services Inc. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
-- [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Canada · **73**
+- [Vice-président(e) exécutif(ve) (VPE)](https://haszno.com/hu/allasok/kulso/836368) – Canada · **83** · 🆕
+- [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Canada · **76**
 
 ## HDEnergy (1)
 
@@ -780,10 +807,11 @@ Haszno Score: **69**/100
 - [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Canada · remote · **69**
 - [Staff Product Manager, Fintech New Bets](https://haszno.com/hu/allasok/kulso/602422) – Canada · remote · **69**
 
-## Jonas Software (1)
+## Jonas Software (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Product Owner](https://haszno.com/hu/allasok/kulso/836381) – Canada · **80** · 🆕
 - [Head of Product](https://haszno.com/hu/allasok/kulso/670971) – Canada · **73**
 
 ## Kake (1)
@@ -1217,6 +1245,12 @@ Haszno Score: **76**/100
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/814726) – Canada · remote · **78**
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77**
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **70**
+
+## Savi Security, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Product Designer](https://haszno.com/hu/allasok/kulso/836421) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 
 ## Scopely (1)
 

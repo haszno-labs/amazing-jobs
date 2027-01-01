@@ -1,11 +1,22 @@
 # India
 
-336 open jobs · 228 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+347 open jobs · 234 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – adm Group – India · **75** · 🆕
+- [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – Freightos – India · **75** · 🆕
+- [AI Operations Associate](https://haszno.com/hu/allasok/kulso/836279) – Wintermeyer Ventures – India · **80** · 🆕
+- [Trainer - Human Resources (Freelance)](https://haszno.com/hu/allasok/kulso/836302) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
+- [Trainer - Cyber Security (Freelance)](https://haszno.com/hu/allasok/kulso/836300) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
+- [Trainer - Power BI (Freelance)](https://haszno.com/hu/allasok/kulso/836299) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
+- [Trainer - Procurement (Freelance)](https://haszno.com/hu/allasok/kulso/836298) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/836337) – Asset Bridge – India · **73** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – GitLab – India · **80** · 🆕
+- [Measurement Technician](https://haszno.com/hu/allasok/kulso/836358) – Porch Group – India · **75** · 🆕
+- [HubSpot Business Analyst](https://haszno.com/hu/allasok/kulso/836431) – Scale IR – India · **70** · 🆕
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
 - [AI/ML Engineer II](https://haszno.com/hu/allasok/kulso/831814) – Astreya – India · **73** · 🆕
@@ -59,6 +70,12 @@ Haszno Score: **73**/100
 
 - [AI Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/777957) – India · **73**
 
+## adm Group (1)
+
+Haszno Score: **75**/100
+
+- [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – India · **75** · 🆕
+
 ## Agilent Technologies (2)
 
 Haszno Score: **71**/100
@@ -109,6 +126,12 @@ Haszno Score: **73**/100
 Haszno Score: **54**/100
 
 - [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **54**
+
+## Asset Bridge (1)
+
+Haszno Score: **73**/100
+
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/836337) – India · **73** · 🆕
 
 ## Assurant (3)
 
@@ -167,6 +190,15 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior Sigma Consultant](https://haszno.com/hu/allasok/kulso/752314) – India · **70**
+
+## Blue Ocean Corporation India PVT LTD (4)
+
+Haszno Score: **81**/100
+
+- [Trainer - Human Resources (Freelance)](https://haszno.com/hu/allasok/kulso/836302) – India · **81** · 🆕
+- [Trainer - Cyber Security (Freelance)](https://haszno.com/hu/allasok/kulso/836300) – India · **81** · 🆕
+- [Trainer - Power BI (Freelance)](https://haszno.com/hu/allasok/kulso/836299) – India · **81** · 🆕
+- [Trainer - Procurement (Freelance)](https://haszno.com/hu/allasok/kulso/836298) – India · **81** · 🆕
 
 ## BNP Paribas (1)
 
@@ -562,11 +594,12 @@ Haszno Score: **76**/100
 - [Agentic AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/796268) – Kanpur, Uttar Pradesh, India · remote · **76**
 - [AI Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/783433) – Bhopal, Madhya Pradesh, India · remote · **76**
 
-## Freightos (1)
+## Freightos (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **68**
+- [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – India · **75** · 🆕
+- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **70**
 
 ## GE HealthCare (1)
 
@@ -580,10 +613,11 @@ Haszno Score: **68**/100
 
 - [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **68**
 
-## GitLab (1)
+## GitLab (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – India · **80** · 🆕
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **74**
 
 ## Give (1)
@@ -900,9 +934,9 @@ Haszno Score: **68**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **73**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **68**
 
 ## MSD (1)
 
@@ -1052,6 +1086,12 @@ Haszno Score: **78**/100
 
 - [Sales Support Specialist Full Time &amp; Temp](https://haszno.com/hu/allasok/kulso/808329) – India · **78**
 
+## Porch Group (1)
+
+Haszno Score: **75**/100
+
+- [Measurement Technician](https://haszno.com/hu/allasok/kulso/836358) – India · **75** · 🆕
+
 ## Precision AQ (1)
 
 Haszno Score: **75**/100
@@ -1170,6 +1210,12 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **71**
+
+## Scale IR (1)
+
+Haszno Score: **70**/100
+
+- [HubSpot Business Analyst](https://haszno.com/hu/allasok/kulso/836431) – India · **70** · 🆕
 
 ## Seisiunanalytics (1)
 
@@ -1464,6 +1510,12 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [Punjabi to English Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/808245) – India · **80**
+
+## Wintermeyer Ventures (1)
+
+Haszno Score: **80**/100
+
+- [AI Operations Associate](https://haszno.com/hu/allasok/kulso/836279) – India · **80** · 🆕
 
 ## World Business Lenders (1)
 

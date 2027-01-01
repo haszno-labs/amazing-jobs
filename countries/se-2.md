@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
+9,774 open jobs · 2,379 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -728,20 +728,20 @@ Haszno Score: **71**/100
 
 Haszno Score: **79**/100
 
-- [Resande socionom - Barn &amp; unga – Upptäck Sverige och utvecklas som konsult!](https://haszno.com/hu/allasok/kulso/816839) – Stockholm · **80** · 🆕
-- [Resande sjuksköterska – Upptäck Sverige, utvecklas med hög ersättning](https://haszno.com/hu/allasok/kulso/816838) – Stockholm · **82** · 🆕
-- [Sjuksköterska inom hematologi och njurmedicin i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/816837) – Örnsköldsvik · **80** · 🆕
-- [Specialistläkare inom radiologi i Göteborg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816836) – Göteborg · **80** · 🆕
-- [Specialistläkare i allmänmedicin i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816835) – Sundsvall · **78** · 🆕
-- [Sjuksköterska inom onkologisk vård i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816834) – Sundsvall · **80** · 🆕
-- [Intensivvårdssjuksköterska i Växjö konsultuppdrag](https://haszno.com/hu/allasok/kulso/816833) – Växjö · **78** · 🆕
-- [Sjuksköterska till ortopedi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816832) – Gotland · **80** · 🆕
-- [Anestesisjuksköterska i Ljungby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816831) – Ljungby · **78** · 🆕
-- [Sjuksköterska inom kirurgi och urologi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816830) – Gotland · **78** · 🆕
-- [Sjuksköterska inom medicinsk akutvård i Halmstad konsultuppdrag](https://haszno.com/hu/allasok/kulso/816829) – Halmstad · **78** · 🆕
-- [Sjuksköterska till akutmottagning i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816828) – Varberg · **80** · 🆕
-- [Specialistläkare inom ögonsjukdomar i Örebro konsultuppdrag](https://haszno.com/hu/allasok/kulso/816827) – Örebro · **78** · 🆕
-- [Sjuksköterska inom kirurgisk vård i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816826) – Varberg · **80** · 🆕
+- [Resande socionom - Barn &amp; unga – Upptäck Sverige och utvecklas som konsult!](https://haszno.com/hu/allasok/kulso/816839) – Stockholm · **80**
+- [Resande sjuksköterska – Upptäck Sverige, utvecklas med hög ersättning](https://haszno.com/hu/allasok/kulso/816838) – Stockholm · **82**
+- [Sjuksköterska inom hematologi och njurmedicin i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/816837) – Örnsköldsvik · **80**
+- [Specialistläkare inom radiologi i Göteborg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816836) – Göteborg · **80**
+- [Specialistläkare i allmänmedicin i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816835) – Sundsvall · **78**
+- [Sjuksköterska inom onkologisk vård i Sundsvall konsultuppdrag](https://haszno.com/hu/allasok/kulso/816834) – Sundsvall · **80**
+- [Intensivvårdssjuksköterska i Växjö konsultuppdrag](https://haszno.com/hu/allasok/kulso/816833) – Växjö · **78**
+- [Sjuksköterska till ortopedi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816832) – Gotland · **80**
+- [Anestesisjuksköterska i Ljungby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816831) – Ljungby · **78**
+- [Sjuksköterska inom kirurgi och urologi i Visby konsultuppdrag](https://haszno.com/hu/allasok/kulso/816830) – Gotland · **78**
+- [Sjuksköterska inom medicinsk akutvård i Halmstad konsultuppdrag](https://haszno.com/hu/allasok/kulso/816829) – Halmstad · **78**
+- [Sjuksköterska till akutmottagning i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816828) – Varberg · **80**
+- [Specialistläkare inom ögonsjukdomar i Örebro konsultuppdrag](https://haszno.com/hu/allasok/kulso/816827) – Örebro · **78**
+- [Sjuksköterska inom kirurgisk vård i Varberg konsultuppdrag](https://haszno.com/hu/allasok/kulso/816826) – Varberg · **80**
 - [Sjuksköterska till barnakutmottagning i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809041) – Uppsala · **78**
 - [Intensivvårdssjuksköterska i Uppsala – konsultuppdrag](https://haszno.com/hu/allasok/kulso/809039) – Uppsala · **78**
 
@@ -4931,7 +4931,7 @@ Haszno Score: **79**/100
 - [Kvalitetsingenjör – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763309) – Örebro · **84**
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/763308) – Stockholm · **84**
 - [Produktionsledare – Livsmedelsindustrin](https://haszno.com/hu/allasok/kulso/763307) – Örebro · **84**
-- [Delprojektledare – Integration och verifiering (I&amp;V)](https://haszno.com/hu/allasok/kulso/681913) – Göteborg · **79**
+- [Delprojektledare – Integration och verifiering (I&amp;V)](https://haszno.com/hu/allasok/kulso/681913) – Göteborg · **77**
 - [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **77**
 - [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **77**
 - [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **77**

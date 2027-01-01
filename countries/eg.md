@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-29 open jobs · 21 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+30 open jobs · 22 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Team Coordinator](https://haszno.com/hu/allasok/kulso/836256) – TSMG – Egypt · **80** · 🆕
 - [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – COGNNA – Egypt · **73** · 🆕
 - [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – COGNNA – Egypt · **54** · 🆕
 
@@ -136,6 +137,12 @@ Haszno Score: **78**/100
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/830442) – Qesm El Maadi, Cairo, Egypt · **80**
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **80**
 - [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **73**
+
+## TSMG (1)
+
+Haszno Score: **80**/100
+
+- [Team Coordinator](https://haszno.com/hu/allasok/kulso/836256) – Egypt · **80** · 🆕
 
 ## webook.com (1)
 

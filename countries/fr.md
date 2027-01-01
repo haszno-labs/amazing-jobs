@@ -1,11 +1,12 @@
 # France – Franciaország
 
-743 open jobs · 77 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+744 open jobs · 78 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Business Development Manager Networks](https://haszno.com/hu/allasok/kulso/836379) – Topcon Positioning Systems – France · **75** · 🆕
 - [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – Advanced Instruments, LLC – France · **81** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
 - [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -1099,6 +1100,12 @@ Haszno Score: **73**/100
 
 - [Systems Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798423) – France · **73**
 - [Mechanical Engineer - Innovation Team (M/F)](https://haszno.com/hu/allasok/kulso/798420) – France · **73**
+
+## Topcon Positioning Systems (1)
+
+Haszno Score: **75**/100
+
+- [Business Development Manager Networks](https://haszno.com/hu/allasok/kulso/836379) – France · **75** · 🆕
 
 ## Tusclasesparticulares (1)
 

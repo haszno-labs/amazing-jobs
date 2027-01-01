@@ -1,11 +1,12 @@
 # Finland – Finnország
 
-5 open jobs · 4 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [PÄÄSUUNNITTELIJA (VOIMAJOHDOT), DESPRO ENGINEERING](https://haszno.com/hu/allasok/kulso/836248) – Porkkana ja Keppi Oy – Finland · **78** · 🆕
 - [Staff Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824056) – Mozilla – Finland · remote · **82** · 🆕
 
 ## Mozilla (2)
@@ -20,6 +21,12 @@ Haszno Score: **83**/100
 Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/810182) – Espoo, Uusimaa, Finland · remote · **69**
+
+## Porkkana ja Keppi Oy (1)
+
+Haszno Score: **78**/100
+
+- [PÄÄSUUNNITTELIJA (VOIMAJOHDOT), DESPRO ENGINEERING](https://haszno.com/hu/allasok/kulso/836248) – Finland · **78** · 🆕
 
 ## Welo Global (1)
 

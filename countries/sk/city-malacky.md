@@ -1,8 +1,12 @@
 # Malacky · Slovakia – Szlovákia
 
-68 open jobs · 42 companies · Haszno Score 72/100
+69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – KUKLOVSKÝ s. r. o. – Malacky · **69** · 🆕
 
 ## A-Centrum (1)
 
@@ -134,6 +138,12 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Pracovník prevádzky (m/ž) - obchodný dom v Malackách](https://haszno.com/hu/allasok/kulso/774106) – Malacky · **78**
+
+## KUKLOVSKÝ s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – Malacky · **69** · 🆕
 
 ## Lepšia Práca (1)
 

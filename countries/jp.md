@@ -124,9 +124,9 @@ Haszno Score: **77**/100
 
 ## Freightos (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **68**
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **70**
 
 ## FunkyCorp (2)
 

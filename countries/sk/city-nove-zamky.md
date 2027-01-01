@@ -1,8 +1,12 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-63 open jobs · 50 companies · Haszno Score 73/100
+63 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Železničná spoločnosť Slovensko, a.s. – Nové Zámky · **86** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -313,6 +317,6 @@ Haszno Score: **73**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **81**
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Nové Zámky · **86** · 🆕

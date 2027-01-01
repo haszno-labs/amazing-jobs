@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -247,12 +247,11 @@ Haszno Score: **85**/100
 
 - [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Budapest · **85**
 
-## Grafton Recruitment (2)
+## Grafton Recruitment (1)
 
 Haszno Score: **69**/100
 
 - [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **69**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **68**
 
 ## Hanza Team Kft. (1)
 
@@ -322,9 +321,9 @@ Haszno Score: **76**/100
 
 ## Janus Henderson Investors (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Junior Proposal Writer](https://haszno.com/hu/allasok/kulso/753145) – Budapest · **84**
+- [Junior Proposal Writer](https://haszno.com/hu/allasok/kulso/753145) – Budapest · **79**
 - [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **79**
 - [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **79**
 

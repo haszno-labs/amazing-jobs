@@ -663,9 +663,9 @@ Haszno Score: **73**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **69**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **64**
 
 ## Swiss Medical Services Kft. (1)
 

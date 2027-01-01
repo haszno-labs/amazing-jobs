@@ -1,11 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-284 open jobs · 151 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+285 open jobs · 151 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Skladník/čka – na Retráku (W1), mzda 1644€ + príplatky, nástup do kmeňa.](https://haszno.com/hu/allasok/kulso/835482) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
 - [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – WHC Slovakia s.r.o. – Trnava · **84** · 🆕
 - [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – WHC Slovakia s.r.o. – Trnava · **88** · 🆕
 - [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
@@ -970,10 +971,11 @@ Haszno Score: **68**/100
 
 - [Vodič nákladného vozidla](https://haszno.com/hu/allasok/kulso/588373) – Trnava · **68**
 
-## WHC Slovakia s.r.o. (12)
+## WHC Slovakia s.r.o. (13)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Skladník/čka – na Retráku (W1), mzda 1644€ + príplatky, nástup do kmeňa.](https://haszno.com/hu/allasok/kulso/835482) – Trnava · **86** · 🆕
 - [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – Trnava · **84** · 🆕
 - [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88** · 🆕
 - [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – Trnava · **86** · 🆕

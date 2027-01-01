@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,736 open jobs · 3,714 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
+10,738 open jobs · 3,715 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,263)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,262)
 
 ## By city – Települések szerint
 
@@ -14,13 +14,13 @@
 | [Bratislava](sk/city-bratislava.md) | 2,558 | 17 |
 | [Košice](sk/city-kosice.md) | 535 | 1 |
 | [Nitra](sk/city-nitra.md) | 369 | 1 |
-| [Trnava](sk/city-trnava.md) | 284 | 5 |
+| [Trnava](sk/city-trnava.md) | 285 | 6 |
 | [Žilina](sk/city-zilina.md) | 276 |  |
 | [Prešov](sk/city-presov.md) | 197 | 1 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 196 | 1 |
-| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 153 |  |
+| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 153 | 3 |
 | [Trenčín](sk/city-trencin.md) | 150 |  |
-| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 143 |  |
+| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 143 | 1 |
 | [Petržalka](sk/city-petrzalka.md) | 132 | 1 |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 130 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 120 |  |
@@ -38,9 +38,9 @@
 | [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 |  |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 74 |  |
-| [Malacky](sk/city-malacky.md) | 68 |  |
+| [Malacky](sk/city-malacky.md) | 69 | 1 |
 | [Žilinský kraj](sk/city-zilinsky-kraj.md) | 68 |  |
-| [Nové Zámky](sk/city-nove-zamky.md) | 63 |  |
+| [Nové Zámky](sk/city-nove-zamky.md) | 63 | 1 |
 | [Prievidza](sk/city-prievidza.md) | 59 |  |
 | [Sereď](sk/city-sered.md) | 54 |  |
 | [Šaca](sk/city-saca.md) | 52 |  |
@@ -112,9 +112,9 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,763 | 17 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,763 | 19 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,088 | 3 |
-| [Marketing](sk/sector-marketing.md) | 882 | 11 |
+| [Marketing](sk/sector-marketing.md) | 884 | 16 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 | 6 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 1 |
 | [IT](sk/sector-it.md) | 539 | 4 |
@@ -134,7 +134,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (52)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (59)
 
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
@@ -150,6 +150,13 @@
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
 - [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
+- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – KUKLOVSKÝ s. r. o. – Malacky · **69** · 🆕
+- [Skladník/čka – na Retráku (W1), mzda 1644€ + príplatky, nástup do kmeňa.](https://haszno.com/hu/allasok/kulso/835482) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
+- [Rušňovodič/Rušňovodička s praxou pre celé Slovensko s náborovým príspevkom 4000€](https://haszno.com/hu/allasok/kulso/835481) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Bratislavu s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835480) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Železničná spoločnosť Slovensko, a.s. – Nové Zámky · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Bratislava](https://haszno.com/hu/allasok/kulso/835478) – Železničná spoločnosť Slovensko, a.s. – Bratislavský kraj · **86** · 🆕
+- [Vlakvedúci/Vlakvedúca pre lokalitu Nové Zámky](https://haszno.com/hu/allasok/kulso/835477) – Železničná spoločnosť Slovensko, a.s. – Nitriansky kraj · **86** · 🆕
 - [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Healthy 33 s. r. o. – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 - [Zapisovač/ka lekcií v lyžiarskej škole (booker)](https://haszno.com/hu/allasok/kulso/834857) – 4K Sport s. r. o. – Orava Snow, Dancer, Oravská Lesná · **71** · 🆕
 - [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
@@ -169,11 +176,4 @@
 - [Samostatný elektrotechnik prevádzky VVN (m/ž) - Nitra](https://haszno.com/hu/allasok/kulso/829911) – Západoslovenská energetika, a.s. – Nitra · **84** · 🆕
 - [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/829910) – Západoslovenská energetika, a.s. – Bratislava · **84** · 🆕
 - [Chladiar/chladiarka, Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/828111) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
-- [Obchodný/á manažér/manažérka](https://haszno.com/hu/allasok/kulso/828110) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
-- [Vedúci / vedúca technickej prípravy výroby – modulárne drevostavby](https://haszno.com/hu/allasok/kulso/828109) – Ark - SHELTER invest, s.r.o. – Vysoká nad Kysucou 1287, Vysoká nad Kysucou · **77** · 🆕
-- [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF – ZF Slovakia Šahy, Šahy · **78** · 🆕
-- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76** · 🆕
-- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76** · 🆕
-- [Operátor výroby na zváracej linke -S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826893) – ZF – ZF Slovakia Šahy, Šahy · **76** · 🆕
-- [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/826892) – ZF – Levice-Géňa · **76** · 🆕
-- … 12 more, marked 🆕 in [the company list](sk/companies.md)
+- … 19 more, marked 🆕 in [the company list](sk/companies.md)

@@ -1,8 +1,12 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 10 companies · Haszno Score 71/100
+20 open jobs · 10 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Clinical Research Associate - Entry (Home-Based)](https://haszno.com/hu/allasok/kulso/836347) – medpace – New Zealand · **73** · 🆕
 
 ## Bring On Monday (1)
 
@@ -49,11 +53,12 @@ Haszno Score: **71**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **71**
 
-## medpace (1)
+## medpace (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **70**
+- [Clinical Research Associate - Entry (Home-Based)](https://haszno.com/hu/allasok/kulso/836347) – New Zealand · **73** · 🆕
+- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **73**
 
 ## Stroke Aotearoa (1)
 

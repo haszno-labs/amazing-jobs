@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-28 open jobs · 20 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+27 open jobs · 19 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,9 +129,3 @@ Haszno Score: **89**/100
 
 - [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – Vecsés · **90**
 - [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – Vecsés · **88**
-
-## wherewework Jobs (1)
-
-Haszno Score: **72**/100
-
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **72**

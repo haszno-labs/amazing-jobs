@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-99 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
+100 open jobs · 54 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
 - [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Bjak – Singapore · remote · **76** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Bjak – Singapore · **80** · 🆕
@@ -325,6 +326,12 @@ Haszno Score: **76**/100
 
 - [Programmatic Sales Manager, SEA](https://haszno.com/hu/allasok/kulso/790319) – Singapore · remote · **78**
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **73**
+
+## Talent Titans Pte Ltd (1)
+
+Haszno Score: **78**/100
+
+- [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Singapore · **78** · 🆕
 
 ## Temasek (1)
 

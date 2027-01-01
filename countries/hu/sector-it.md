@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 228 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+370 open jobs · 228 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,7 +192,7 @@ Haszno Score: **73**/100
 
 - [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **73**
 
-## Bosch (16)
+## Bosch (15)
 
 Haszno Score: **87**/100
 
@@ -204,7 +204,6 @@ Haszno Score: **87**/100
 - [SAP Key User - eBike terület (Fizikai Logisztikai terület)](https://haszno.com/hu/allasok/kulso/599220) – Miskolc · **88**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **88**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599199) – Maklár · **88**
-- [Data Engineer gyakornok](https://haszno.com/hu/allasok/kulso/599195) – Budapest · **80**
 - [Backend development és QA support gyakornok](https://haszno.com/hu/allasok/kulso/599186) – Budapest · **92**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599174) – Maklár · **92**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **90**

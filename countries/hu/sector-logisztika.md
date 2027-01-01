@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-365 open jobs · 231 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
+365 open jobs · 231 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85** · 🆕
@@ -20,7 +20,6 @@
 - [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
-- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -721,9 +720,9 @@ Haszno Score: **72**/100
 
 ## Kifli.hu (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **64**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **59**
 
 ## knuspr (1)
 
@@ -1297,7 +1296,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82** · 🆕
+- [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82**
 - [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **80**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)

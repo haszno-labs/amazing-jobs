@@ -843,9 +843,9 @@ Haszno Score: **66**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **70**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **65**
 
 ## Rába Automotive Holding Plc. (1)
 
@@ -1083,9 +1083,9 @@ Haszno Score: **85**/100
 
 ## Utopia Design (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **60**
+- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **55**
 
 ## Vat Vakuumventile AG (6)
 

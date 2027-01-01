@@ -75,9 +75,9 @@ Haszno Score: **61**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **66**
 
 ## Cloudbeds (1)
 

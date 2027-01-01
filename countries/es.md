@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+239 open jobs · 114 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
 - [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – ModSquad – Spain · **78** · 🆕
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
@@ -51,6 +52,12 @@ Haszno Score: **81**/100
 Haszno Score: **80**/100
 
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80**
+
+## Allot (1)
+
+Haszno Score: **70**/100
+
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Spain · **70** · 🆕
 
 ## Alvarez &amp; Marsal (1)
 
@@ -560,9 +567,9 @@ Haszno Score: **69**/100
 
 ## Santander (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **71**
+- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **66**
 
 ## SCI Serviclients (2)
 

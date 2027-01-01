@@ -1,11 +1,13 @@
 # Brazil – Brazília
 
-319 open jobs · 199 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+321 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
+- [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 - [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – BEON.tech – Brazil · **70** · 🆕
@@ -361,6 +363,12 @@ Haszno Score: **72**/100
 - [\[Performance\] Especialista de Inteligência de Negócios](https://haszno.com/hu/allasok/kulso/771677) – Brazil · **75**
 - [\[Tecnologia\] Designer de Produto Senior](https://haszno.com/hu/allasok/kulso/631234) – Brazil · **68**
 - [\[Fiscal\] Analista Fiscal Pleno](https://haszno.com/hu/allasok/kulso/631198) – Brazil · **68**
+
+## COPASTUR VIAGENS E TURISMO (1)
+
+Haszno Score: **70**/100
+
+- [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – Brazil · **70** · 🆕
 
 ## Crowdstrike (1)
 
@@ -921,12 +929,18 @@ Haszno Score: **70**/100
 
 - [DBA Architect - Oracle to PostgreSQL ( 102 )](https://haszno.com/hu/allasok/kulso/812965) – Brazil · **70**
 
-## Perform (2)
+## Parade (1)
 
 Haszno Score: **70**/100
 
+- [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Brazil · **70** · 🆕
+
+## Perform (2)
+
+Haszno Score: **68**/100
+
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – São Paulo, Brazil · remote · **71**
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **69**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **64**
 
 ## PERSEUS TECNOLOGIA DA INFORMACAO S.A. (1)
 

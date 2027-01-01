@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-660 open jobs · 100 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+662 open jobs · 102 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
+- [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
 - [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Palo Alto Networks – Poland · **80** · 🆕
@@ -142,6 +144,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Obsługa Klienta z Językiem Niemieckim](https://haszno.com/hu/allasok/kulso/808156) – Poland · **70**
+
+## Arrow Electronics, Inc. (1)
+
+Haszno Score: **88**/100
+
+- [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Poland · **88** · 🆕
 
 ## Atos (1)
 
@@ -322,6 +330,12 @@ Haszno Score: **74**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **70**
+
+## GE HealthCare (1)
+
+Haszno Score: **80**/100
+
+- [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – Poland · **80** · 🆕
 
 ## GitLab (4)
 

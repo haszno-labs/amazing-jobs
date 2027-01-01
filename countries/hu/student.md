@@ -51,9 +51,9 @@ Haszno Score: **77**/100
 
 ## adm Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **75**
 
 ## Álmosdi Közös Önkormányzati Hivatal (1)
 

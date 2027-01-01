@@ -1,11 +1,15 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 18 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+32 open jobs · 20 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/836307) – Leading Edge – Pakistan · **70** · 🆕
+- [Director Marketing](https://haszno.com/hu/allasok/kulso/836418) – Kamayi – Pakistan · **73** · 🆕
+- [Accountant](https://haszno.com/hu/allasok/kulso/836424) – Kamayi – Pakistan · **73** · 🆕
+- [Admin Officer](https://haszno.com/hu/allasok/kulso/836420) – Kamayi – Pakistan · **73** · 🆕
 - [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Abyss Solutions – Pakistan · **70** · 🆕
 
 ## Abyss Solutions (1)
@@ -78,6 +82,20 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/798442) – Pakistan · **80**
+
+## Kamayi (3)
+
+Haszno Score: **73**/100
+
+- [Accountant](https://haszno.com/hu/allasok/kulso/836424) – Pakistan · **73** · 🆕
+- [Admin Officer](https://haszno.com/hu/allasok/kulso/836420) – Pakistan · **73** · 🆕
+- [Director Marketing](https://haszno.com/hu/allasok/kulso/836418) – Pakistan · **73** · 🆕
+
+## Leading Edge (1)
+
+Haszno Score: **70**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/836307) – Pakistan · **70** · 🆕
 
 ## Lux Decor Collection (1)
 

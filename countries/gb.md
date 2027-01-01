@@ -1,13 +1,17 @@
 # United Kingdom – Egyesült Királyság
 
-4,651 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,655 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
 
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/836273) – HSP Group – United Kingdom · **80** · 🆕
+- [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – Honeywell International Inc. – United Kingdom · **81** · 🆕
+- [Custom Layout Engineer (Graduate)](https://haszno.com/hu/allasok/kulso/836329) – Analogue Insight – United Kingdom · **75** · 🆕
+- [Digital Signage Business Development Manager](https://haszno.com/hu/allasok/kulso/836432) – Pyramid Resource Solutions – United Kingdom · **70** · 🆕
 - [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – Samsara – United Kingdom · **77** · 🆕
 - [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – Sygnia Consulting Ltd. – United Kingdom · **81** · 🆕
 - [Remote GCSE/A level Computer Science Tutor](https://haszno.com/hu/allasok/kulso/831793) – FairTutors – United Kingdom · **75** · 🆕
@@ -44,11 +48,7 @@
 - [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – Kong Inc. – United Kingdom · **75** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – Bjak – United Kingdom · **80** · 🆕
 - [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – Corilus – United Kingdom · **70** · 🆕
-- [Consulting Industry Partner - Public Services (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/822676) – Atos – United Kingdom · **77** · 🆕
-- [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – Sysco – United Kingdom · **70** · 🆕
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/822690) – Bjak – United Kingdom · **80** · 🆕
-- [Market Operations Manager (UK)](https://haszno.com/hu/allasok/kulso/822692) – Game Lounge – United Kingdom · **70** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -525,16 +525,16 @@ Haszno Score: **75**/100
 
 ## All Care (GB) Ltd. (11)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **81**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/608655) – Aldershot · **88**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/608655) – Aldershot · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608654) – Fleet · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/608653) – Hook · **88**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/608653) – Hook · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608652) – Farnborough · **83**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/608651) – Basingstoke · **83**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **88**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608646) – Basingstoke · **83**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **88**
 - [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **83**
@@ -649,6 +649,12 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – United Kingdom · **71**
+
+## Analogue Insight (1)
+
+Haszno Score: **75**/100
+
+- [Custom Layout Engineer (Graduate)](https://haszno.com/hu/allasok/kulso/836329) – United Kingdom · **75** · 🆕
 
 ## Anderson Recruitment Ltd (2)
 
@@ -4122,6 +4128,12 @@ Haszno Score: **75**/100
 - [Move On Domestic Abuse Practitioner - Safe Accommodation Services](https://haszno.com/hu/allasok/kulso/613769) – Stoke-on-Trent · **74**
 - [Move On Support Officer](https://haszno.com/hu/allasok/kulso/613691) – Stoke-on-Trent · **74**
 
+## Honeywell International Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – United Kingdom · **81** · 🆕
+
 ## Horizon3.ai (1)
 
 Haszno Score: **82**/100
@@ -4198,6 +4210,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Interim HR Manager](https://haszno.com/hu/allasok/kulso/614307) – Kilmarnock · **73**
+
+## HSP Group (1)
+
+Haszno Score: **80**/100
+
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/836273) – United Kingdom · **80** · 🆕
 
 ## Hubert Zandberg Interiors Limited (1)
 
@@ -7091,6 +7109,12 @@ Haszno Score: **75**/100
 
 - [Recruitment Consultant Temp Desk](https://haszno.com/hu/allasok/kulso/820549) – Chelmsford · **74**
 - [Laboratory Assistant (Entry Level)](https://haszno.com/hu/allasok/kulso/612691) – Witham · **76**
+
+## Pyramid Resource Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Digital Signage Business Development Manager](https://haszno.com/hu/allasok/kulso/836432) – United Kingdom · **70** · 🆕
 
 ## QA (1)
 

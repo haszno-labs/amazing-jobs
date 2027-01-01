@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-253 open jobs · 35 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+254 open jobs · 36 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Graphic designer and more - Freelance](https://haszno.com/hu/allasok/kulso/836321) – Visiva – Switzerland · **70** · 🆕
 - [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Expleo Technology – Switzerland · **70** · 🆕
 - [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Eth – Zurich · **75** · 🆕
 - [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Eth – Zurich · **75** · 🆕
@@ -437,6 +438,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Fully, Valais, Switzerland · remote · **75**
+
+## Visiva (1)
+
+Haszno Score: **70**/100
+
+- [Graphic designer and more - Freelance](https://haszno.com/hu/allasok/kulso/836321) – Switzerland · **70** · 🆕
 
 ## Workiva (1)
 

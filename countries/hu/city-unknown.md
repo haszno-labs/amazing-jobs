@@ -43,9 +43,9 @@ Haszno Score: **70**/100
 
 ## adm Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **75**
 
 ## Adverteyes (2)
 
@@ -783,9 +783,9 @@ Haszno Score: **62**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **68**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **70**
 
 ## GE HealthCare (2)
 
@@ -1125,9 +1125,9 @@ Haszno Score: **70**/100
 
 ## Kelly Services, Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Account Support Coordinator](https://haszno.com/hu/allasok/kulso/264039) – Hungary · remote · **79**
+- [Account Support Coordinator](https://haszno.com/hu/allasok/kulso/264039) – Hungary · remote · **75**
 
 ## KFS GROUP (1)
 
@@ -1269,12 +1269,12 @@ Haszno Score: **70**/100
 
 ## Lifelancer (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3308) – Hungary · remote · **73**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3300) – Hungary · remote · **73**
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/2293) – Hungary · remote · **73**
-- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **73**
 - [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/2271) – Hungary · remote · **76**
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
 
@@ -1952,10 +1952,10 @@ Haszno Score: **73**/100
 
 ## St Trinity Property Group (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **69**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **71**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **64**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **66**
 
 ## Stanley Black &amp; Decker (1)
 
@@ -2212,9 +2212,9 @@ Haszno Score: **62**/100
 
 ## Utopia Design (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **60**
+- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **55**
 
 ## Varda Drink Zrt. (1)
 
