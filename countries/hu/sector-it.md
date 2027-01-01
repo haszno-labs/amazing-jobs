@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 230 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
 - [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
@@ -17,6 +17,7 @@
 - [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Irems Hungary Kft. – Hungary · **70** · 🆕
 - [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
 - [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Kong – Hungary · remote · **80** · 🆕
+- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Lupus Consulting Zrt. – Hungary · remote · **86** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -655,9 +656,9 @@ Haszno Score: **78**/100
 
 ## Hungarocontrol Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [IT biztonsági szakértő GRC területre](https://haszno.com/hu/allasok/kulso/507649) – Budapest · **86**
+- [IT biztonsági szakértő GRC területre](https://haszno.com/hu/allasok/kulso/507649) – Budapest · **83**
 - [System Engineer / Rendszermérnök](https://haszno.com/hu/allasok/kulso/307835) – Budapest · **78**
 
 ## IDBC Group (1)
@@ -736,6 +737,12 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **68**
+
+## Jobgether (1)
+
+Haszno Score: **74**/100
+
+- [Data Architect](https://haszno.com/hu/allasok/kulso/829931) – Hungary · **74**
 
 ## Karrier Hungária (1)
 
@@ -828,10 +835,11 @@ Haszno Score: **76**/100
 
 - [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/678624) – Budapest · **76**
 
-## Lupus Consulting Zrt. (3)
+## Lupus Consulting Zrt. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Hungary · remote · **86** · 🆕
 - [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **81**
 - [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **81**
 - [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **81**
@@ -928,15 +936,14 @@ Haszno Score: **90**/100
 
 - [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **90**
 
-## MOL Group (5)
+## MOL Group (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – Budapest · **82** · 🆕
 - [Group DS Business Compliance Data Analyst Intern](https://haszno.com/hu/allasok/kulso/794281) – Budapest · **82**
 - [Senior Infastructure Architect - End user computing and enterprise infrasructure (laptop, mobile) O365](https://haszno.com/hu/allasok/kulso/710595) – Budapest · **75**
 - [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **73**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **70**
 
 ## MONTANA Tudásmenedzsment Kft. (1)
 
@@ -1534,9 +1541,9 @@ Haszno Score: **84**/100
 
 ## Zocks (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **69**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **64**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **71**
 
 ## Zollner Kft. (1)

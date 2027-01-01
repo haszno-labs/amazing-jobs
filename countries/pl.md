@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-694 open jobs · 100 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+690 open jobs · 100 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Bjak – Poland · **80** · 🆕
@@ -24,7 +24,6 @@
 - [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/816843) – LPP – Polonia · **76** · 🆕
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/815595) – Lux Med – Polonia · **78** · 🆕
 - [Product Manager (Smart Invest)](https://haszno.com/hu/allasok/kulso/817718) – XTB – Poland · **73** · 🆕
-- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **73** · 🆕
 
 ## 360dialog (3)
 
@@ -163,9 +162,9 @@ Haszno Score: **80**/100
 
 ## AutoStore (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – Poland · **65**
+- [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – Poland · **63**
 
 ## Banyan Software (1)
 
@@ -575,7 +574,7 @@ Haszno Score: **71**/100
 - [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **71**
 - [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **71**
 
-## Lux Med (118)
+## Lux Med (114)
 
 Haszno Score: **72**/100
 
@@ -670,10 +669,6 @@ Haszno Score: **72**/100
 - [Pielęgniarz / Pielęgniarka na oddziale](https://haszno.com/hu/allasok/kulso/612228) – Polonia · **74**
 - [Pielęgniarz / Pielęgniarka](https://haszno.com/hu/allasok/kulso/612226) – Polonia · **72**
 - [Pielęgniarz / Pielęgniarka](https://haszno.com/hu/allasok/kulso/612225) – Polonia · **72**
-- [Platform Engineer - API Management](https://haszno.com/hu/allasok/kulso/611149) – Polonia · **69**
-- [Asystent / Asystentka Dyrektora Pionu Szpitali Warszawa](https://haszno.com/hu/allasok/kulso/611148) – Polonia · **69**
-- [Specjalista / Specjalistka ds. BHP](https://haszno.com/hu/allasok/kulso/611055) – Polonia · **69**
-- [Platform Engineer - Monitoring and Observability](https://haszno.com/hu/allasok/kulso/611051) – Polonia · **69**
 - [Kierownik / Kierowniczka Medyczna (Lekarz / Lekarka)](https://haszno.com/hu/allasok/kulso/557462) – Polonia · **73**
 - [Przedstawiciel / Przedstawicielka Handlowa Wsparcia…](https://haszno.com/hu/allasok/kulso/556961) – Polonia · **69**
 - [Asystent / Asystentka Dyrektora Centrum Medycznego](https://haszno.com/hu/allasok/kulso/556960) – Polonia · **71**
@@ -823,7 +818,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – Poland · **73** · 🆕
+- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – Poland · **73**
 - [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **68**
 
 ## Össur (1)
@@ -1027,7 +1022,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **71**/100
 
-- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **72**
+- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **70**
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **72**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **70**
 

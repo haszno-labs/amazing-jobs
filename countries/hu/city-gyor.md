@@ -37,9 +37,9 @@ Haszno Score: **70**/100
 
 ## Ceres Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **73**
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **71**
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 

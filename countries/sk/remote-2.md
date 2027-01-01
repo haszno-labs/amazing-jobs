@@ -1,12 +1,42 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,262 open jobs · 1,231 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
+3,269 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Vega (1)
+
+Haszno Score: **73**/100
+
+- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **73**
+
+## Velixo (1)
+
+Haszno Score: **72**/100
+
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **72**
+
+## Velsera (1)
+
+Haszno Score: **69**/100
+
+- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
+
+## Vencomatic Group (1)
+
+Haszno Score: **69**/100
+
+- [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **69**
+
+## Vendasta (1)
+
+Haszno Score: **76**/100
+
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 
@@ -506,7 +536,7 @@ Haszno Score: **70**/100
 - [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **70**
 - [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **70**
 
-## Xperteez Technology (5)
+## Xperteez Technology (4)
 
 Haszno Score: **67**/100
 
@@ -514,7 +544,6 @@ Haszno Score: **67**/100
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **67**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **64**
-- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 
 ## Xsolla (1)
 

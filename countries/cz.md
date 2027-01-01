@@ -8719,9 +8719,9 @@ Haszno Score: **60**/100
 
 ## Fourtly (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Back office manager pro Fourtly](https://haszno.com/hu/allasok/kulso/544124) – Praha · **64**
+- [Back office manager pro Fourtly](https://haszno.com/hu/allasok/kulso/544124) – Praha · **60**
 
 ## FOVY s.r.o. (3)
 

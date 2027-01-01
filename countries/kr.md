@@ -11,7 +11,7 @@
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – Bjak – South Korea · **80** · 🆕
 - [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – Bjak – South Korea · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – Bjak – South Korea · **80** · 🆕
-- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **73** · 🆕
+- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **75** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
 
 ## Aghanim (1)
@@ -139,9 +139,9 @@ Haszno Score: **73**/100
 
 ## SiTime (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – South Korea · **73** · 🆕
+- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – South Korea · **75** · 🆕
 
 ## Toss (2)
 

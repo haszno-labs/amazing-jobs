@@ -1,10 +1,10 @@
 # Peru
 
-96 open jobs · 21 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+96 open jobs · 21 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – MDY – Peru · **75** · 🆕
 - [Gana excelentes comisiones/Cross Selling A.T.C/ R.E.M.O.T.O - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/817626) – MDY – Peru · **75** · 🆕
 - [Trabaja desde C.A.S.A/Asesor Crosseling/Full Time/Excelentes comisiones - Arequi](https://haszno.com/hu/allasok/kulso/817636) – MDY – Peru · **75** · 🆕
-- [Freelance de Reclutamiento/ Perfiles Industria/ Remoto](https://haszno.com/hu/allasok/kulso/812923) – Sodexo Canada Ltd – Peru · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -201,7 +200,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Freelance de Reclutamiento/ Perfiles Industria/ Remoto](https://haszno.com/hu/allasok/kulso/812923) – Peru · **81** · 🆕
+- [Freelance de Reclutamiento/ Perfiles Industria/ Remoto](https://haszno.com/hu/allasok/kulso/812923) – Peru · **81**
 - [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/771703) – Peru · **81**
 
 ## TRUSTCORP SAC (2)

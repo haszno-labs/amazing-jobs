@@ -321,9 +321,9 @@ Haszno Score: **83**/100
 
 ## Supratec Membrane Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **73**
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **71**
 
 ## Teya (2)
 

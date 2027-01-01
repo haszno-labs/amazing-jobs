@@ -1,15 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-174 open jobs · 101 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+174 open jobs · 101 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Bosch Hungary – Budapest · **80** · 🆕
 - [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – wherewework Jobs – Budapest · **84** · 🆕
-- [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Diaverum Hungary Kft. – Budapest · **82** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -39,9 +38,9 @@ Haszno Score: **78**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **75**
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
@@ -184,7 +183,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Budapest · **82** · 🆕
+- [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Budapest · **82**
 
 ## Dombovari Szent Lukacs Kórház (1)
 
@@ -194,9 +193,9 @@ Haszno Score: **73**/100
 
 ## Dovex Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **81**
+- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **78**
 - [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **70**
 
 ## Egis Pharmaceuticals PLC (1)
@@ -562,9 +561,9 @@ Haszno Score: **76**/100
 
 ## Sobi (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
 
 ## Suvoda (1)
 

@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-357 open jobs · 215 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+357 open jobs · 215 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
 - [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 - [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Chart Industries, Inc. – Budapest · **88** · 🆕
@@ -214,10 +215,11 @@ Haszno Score: **86**/100
 
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **86**
 
-## Chart Industries, Inc. (2)
+## Chart Industries, Inc. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
+- [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Budapest · **88** · 🆕
 - [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Budapest · **88** · 🆕
 - [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **79**
 
@@ -922,9 +924,9 @@ Haszno Score: **83**/100
 - [Vevő folyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761002) – Budapest · **83**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761000) – Budapest · **83**
 
-## MOL Group (7)
+## MOL Group (6)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [CES Szenior kontrolling szakértő](https://haszno.com/hu/allasok/kulso/829779) – Budapest · **84**
 - [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **75**
@@ -932,7 +934,6 @@ Haszno Score: **76**/100
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **75**
 - [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **77**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **75**
-- [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **70**
 
 ## Mol Nyrt. (1)
 
@@ -1175,12 +1176,12 @@ Haszno Score: **79**/100
 
 ## SAP (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Machine Learning Engineer - Cloud ERP Core Finance team](https://haszno.com/hu/allasok/kulso/817378) – Budapest · **82**
 - [Application Engineer - Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/641732) – Budapest · **71**
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – Budapest · **71**
-- [AI Finance Engineer](https://haszno.com/hu/allasok/kulso/611980) – Budapest · **71**
+- [AI Finance Engineer](https://haszno.com/hu/allasok/kulso/611980) – Budapest · **66**
 
 ## Schaeffler (1)
 
@@ -1408,9 +1409,9 @@ Haszno Score: **76**/100
 
 ## Volta Energy Solutions Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **73**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **69**
 
 ## WHC Ltd (1)
 

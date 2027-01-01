@@ -1386,9 +1386,9 @@ Haszno Score: **73**/100
 
 ## Grow2FIT (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72**
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **70**
 
 ## HAINBUCH Slovakia s. r. o. (1)
 

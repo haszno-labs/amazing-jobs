@@ -1,6 +1,6 @@
 # Belgium
 
-252 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+251 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,9 +134,9 @@ Haszno Score: **62**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **62**
 
-## Elia Group (17)
+## Elia Group (16)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80**
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
@@ -146,7 +146,6 @@ Haszno Score: **74**/100
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **75**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **66**
-- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78**
 - [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **73**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **73**

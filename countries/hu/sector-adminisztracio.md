@@ -1,18 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-311 open jobs · 231 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+312 open jobs · 231 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **80** · 🆕
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Street Kitchen Kft. – Hungary · **75** · 🆕
-- [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Fovarosi Csatornazasi Muvek Zrt. – Budapest · **81** · 🆕
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -196,16 +192,17 @@ Haszno Score: **83**/100
 
 ## Bosch (3)
 
-Haszno Score: **93**/100
+Haszno Score: **92**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **95**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **92**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599185) – Budapest · **92**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **92**
 
-## Bosch Hungary (1)
+## Bosch Hungary (2)
 
 Haszno Score: **80**/100
 
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/829925) – Vecsés · **80**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **80** · 🆕
 
 ## BT Group (1)
@@ -478,7 +475,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **81**/100
 
-- [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Budapest · **81** · 🆕
+- [HR-generalista (határozott idő)](https://haszno.com/hu/allasok/kulso/813722) – Budapest · **81**
 
 ## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
 
@@ -548,10 +545,10 @@ Haszno Score: **77**/100
 
 ## Hankook Tire Magyarország Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Szálló Management Asszisztens](https://haszno.com/hu/allasok/kulso/475703) – Racalmas · **78**
-- [HR asszisztens](https://haszno.com/hu/allasok/kulso/248560) – Racalmas · **73**
+- [HR asszisztens](https://haszno.com/hu/allasok/kulso/248560) – Racalmas · **69**
 
 ## Hc Linear Kft. (1)
 
@@ -833,9 +830,9 @@ Haszno Score: **75**/100
 
 ## Mbm Auto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kárügyintéző](https://haszno.com/hu/allasok/kulso/515973) – Szirmabesenyo · **78**
+- [Kárügyintéző](https://haszno.com/hu/allasok/kulso/515973) – Szirmabesenyo · **75**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -873,8 +870,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85** · 🆕
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85** · 🆕
+- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85**
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85**
 - [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Hungary · **77**
 - [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Hungary · **77**
 - [HR kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/789201) – Budapest VIII. · **86**
@@ -1215,7 +1212,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Hungary · **75** · 🆕
+- [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/813646) – Hungary · **75**
 
 ## Sugo Food Kft. (1)
 
@@ -1353,9 +1350,9 @@ Haszno Score: **72**/100
 
 ## Uni Smart Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **76**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **74**
 
 ## UNIQA Biztosító (1)
 

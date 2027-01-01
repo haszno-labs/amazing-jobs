@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-399 open jobs · 239 companies · Haszno Score 71/100 · 🆕 26 new in 24 h
+399 open jobs · 239 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Harris – Canada · **77** · 🆕
 - [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – M3C Recrutement Inc. – Canada · **78** · 🆕
@@ -31,7 +31,6 @@
 - [Canadian Commercial Manager](https://haszno.com/hu/allasok/kulso/817778) – Sipcam Agro USA – Canada · **70** · 🆕
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
 - [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Appfire – Canada · remote · **78** · 🆕
-- [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
 
 ## 3Y Health (3)
 
@@ -1151,9 +1150,9 @@ Haszno Score: **70**/100
 
 ## Postmedia Network Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Canada · **73**
+- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Canada · **71**
 
 ## Prince Rupert Port Authority (1)
 
@@ -1163,9 +1162,9 @@ Haszno Score: **70**/100
 
 ## PSP Investments \| Investissements PSP (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Ingénieur(e) senior en IA appliquée](https://haszno.com/hu/allasok/kulso/751470) – Montreal, Quebec, Canada · **72**
+- [Ingénieur(e) senior en IA appliquée](https://haszno.com/hu/allasok/kulso/751470) – Montreal, Quebec, Canada · **67**
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – Montreal, Quebec, Canada · **67**
 
 ## Q4 Inc. (1)
@@ -1208,7 +1207,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Canada · **70** · 🆕
+- [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Canada · **70**
 
 ## Rush Street Interactive (1)
 
@@ -1218,9 +1217,9 @@ Haszno Score: **71**/100
 
 ## Sadie (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **66**
+- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **61**
 
 ## Samsara (4)
 
@@ -1245,9 +1244,9 @@ Haszno Score: **69**/100
 
 ## Seequent (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Vancouver, British Columbia, Canada · **77**
+- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Vancouver, British Columbia, Canada · **72**
 
 ## Shopify (1)
 

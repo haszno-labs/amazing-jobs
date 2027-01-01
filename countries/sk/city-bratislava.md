@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,549 open jobs · 989 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+2,548 open jobs · 989 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7404,7 +7404,7 @@ Haszno Score: **74**/100
 
 - [Šofér/ka limuzíny / Preprava osôb / Výlety v rámci EU](https://haszno.com/hu/allasok/kulso/579056) – Bratislava · **74**
 
-## Západoslovenská energetika, a.s. (16)
+## Západoslovenská energetika, a.s. (15)
 
 Haszno Score: **79**/100
 
@@ -7414,7 +7414,6 @@ Haszno Score: **79**/100
 - [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **79**
 - [Samostatný elektrotechnik prevádzky VN, NN (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/588192) – Bratislava · **75**
 - [Poradca pre predaj a obsluhu zákazníkov (m/ž) – Bratislava](https://haszno.com/hu/allasok/kulso/585469) – Bratislava · **81**
-- [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/579269) – Bratislava · **70**
 - [Vedúci tímu Account Managerov a Key Account Managerov (m/ž) - Bratislava (celé Slovensko)](https://haszno.com/hu/allasok/kulso/578300) – Bratislava · **82**
 - [Technický dozor investora junior (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/575366) – Bratislava · **81**
 - [Technický dozor investora senior (m/ž) Bratislava](https://haszno.com/hu/allasok/kulso/575365) – Bratislava · **81**

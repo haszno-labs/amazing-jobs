@@ -76,9 +76,9 @@ Haszno Score: **75**/100
 
 ## ByteDance (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **70**
+- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **65**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **63**
 
 ## Canonical (1)

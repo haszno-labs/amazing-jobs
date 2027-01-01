@@ -395,10 +395,10 @@ Haszno Score: **67**/100
 
 ## Qest technologies s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **77**
-- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **80**
+- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **77**
 
 ## QING DAO YU YANG s.r.o. (1)
 
@@ -4749,9 +4749,9 @@ Haszno Score: **75**/100
 
 ## T-Mobile Czech Republic a.s. - Partner (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Obchodní specialista pro optický internet](https://haszno.com/hu/allasok/kulso/545252) – Praha · **70**
+- [Obchodní specialista pro optický internet](https://haszno.com/hu/allasok/kulso/545252) – Praha · **67**
 
 ## T-Mobile Czech Republic a.s.; Slovak Telekom a.s. (7)
 
@@ -6329,10 +6329,10 @@ Haszno Score: **71**/100
 
 ## Unique People spółka z ograniczoną odpowiedzialnością (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Specialista zákaznické podpory (CZ / SK)](https://haszno.com/hu/allasok/kulso/545232) – Praha · **60**
-- [Operations Manager / Site Lead – buduj s námi novou pobočku CCIG \| \[Praha / Brno / Ostrava](https://haszno.com/hu/allasok/kulso/544123) – Praha · **69**
+- [Operations Manager / Site Lead – buduj s námi novou pobočku CCIG \| \[Praha / Brno / Ostrava](https://haszno.com/hu/allasok/kulso/544123) – Praha · **65**
 
 ## UNIRON s.r.o. (2)
 

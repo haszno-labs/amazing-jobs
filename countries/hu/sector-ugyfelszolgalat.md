@@ -337,9 +337,9 @@ Haszno Score: **73**/100
 
 ## Leadec Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **76**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **74**
 
 ## Lvc Diamond Kft. (1)
 
@@ -481,10 +481,10 @@ Haszno Score: **77**/100
 
 ## One Magyarország Zrt. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – Hungary · **75**
-- [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/254497) – Budapest · **73**
+- [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/254497) – Budapest · **69**
 
 ## Optesz Opus Zrt. (4)
 

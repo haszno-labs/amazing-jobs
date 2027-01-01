@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-258 open jobs · 175 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+255 open jobs · 175 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -367,10 +367,10 @@ Haszno Score: **78**/100
 
 ## Freudenberg Sealing Technologies Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Kecskemét · **80**
-- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **78**
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **76**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
@@ -673,9 +673,9 @@ Haszno Score: **81**/100
 
 - [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81**
 
-## MOL Group (10)
+## MOL Group (7)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – Budapest · **80**
 - [Drilling and Workover Engineer](https://haszno.com/hu/allasok/kulso/748521) – Budapest · **75**
@@ -684,9 +684,6 @@ Haszno Score: **75**/100
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **77**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **75**
 - [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **77**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **70**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **70**
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **72**
 
 ## Mol Nyrt. (1)
 

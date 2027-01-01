@@ -17,7 +17,7 @@
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/829041) – Bjak – Thailand · remote · **76** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Bjak – Thailand · **80** · 🆕
 - [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Welo Global – Thailand · **80** · 🆕
-- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **73** · 🆕
+- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **75** · 🆕
 
 ## AIA Thailand (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **78**/100
 
 ## SiTime (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – Thailand · **73** · 🆕
+- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – Thailand · **75** · 🆕
 
 ## Strada Inc. (1)
 

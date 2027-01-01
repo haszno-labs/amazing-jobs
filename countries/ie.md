@@ -1,10 +1,10 @@
 # Ireland – Írország
 
-56 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+54 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Bjak – Ireland · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Bjak – Ireland · **80** · 🆕
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
-- [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -50,7 +49,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Ireland · **75** · 🆕
+- [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Ireland · **75**
 
 ## Astronomer (1)
 
@@ -104,12 +103,6 @@ Haszno Score: **73**/100
 
 - [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **73**
 
-## Dun &amp; Bradstreet (1)
-
-Haszno Score: **65**/100
-
-- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **65**
-
 ## Ecolab Inc. (1)
 
 Haszno Score: **83**/100
@@ -161,13 +154,12 @@ Haszno Score: **77**/100
 
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/798307) – Ireland · **77**
 
-## OpenText (3)
+## OpenText (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **62**
 
 ## Reddit (1)
 

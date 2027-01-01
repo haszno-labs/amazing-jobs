@@ -1,15 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – DEPT® – Budapest · **82** · 🆕
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
 - [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
-- [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/813765) – Szazdivat Kft. – Isaszeg · **78** · 🆕
 
 ## 4flow (1)
 
@@ -542,9 +541,9 @@ Haszno Score: **75**/100
 
 ## Radelit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **78**
+- [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **75**
 
 ## Raiffeisen Bank Zrt. (2)
 
@@ -597,10 +596,10 @@ Haszno Score: **69**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/829927) – Budapest · **82**
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/810169) – Budapest · **82**
-- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **75**
 
 ## Superz Perfume Kft. (1)
 
@@ -612,7 +611,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/813765) – Isaszeg · **78** · 🆕
+- [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/813765) – Isaszeg · **78**
 
 ## Tattooed Budapest (1)
 

@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,034 open jobs · 343 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,033 open jobs · 343 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1886,14 +1886,13 @@ Haszno Score: **56**/100
 
 - [Hooldusinsener (madal- ja keskpinge elektriseadmed, MP/KP)](https://haszno.com/hu/allasok/kulso/592189) – Estonia · **56**
 
-## SEB (13)
+## SEB (12)
 
 Haszno Score: **54**/100
 
 - [Maakler SEB Marketsi osakonda \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/612254) – Estonia · **51**
 - [Lead Site Reliability Engineer (Middleware) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611861) – Estonia · **51**
 - [IT Security Engineer (Privileged Access Management) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611200) – Estonia · **51**
-- [Senior Project Manager at Portfolio Governance Office, Project Management team \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611199) – Estonia · **51**
 - [Business Developer in Digital Channels Tribe \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611040) – Estonia · **56**
 - [IT Service Continuity &amp; Disaster Recovery Manager \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592459) – Estonia · **51**
 - [Enterprise Architect in Product Development &amp; Technology \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592260) – Estonia · **56**

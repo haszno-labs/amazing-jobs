@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,650 open jobs · 1,088 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,647 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -251,7 +251,7 @@ Haszno Score: **77**/100
 - [Seasonal Production Operatives](https://haszno.com/hu/allasok/kulso/805955) – Frinton-on-Sea · **79**
 - [Housing Officer (Temp)](https://haszno.com/hu/allasok/kulso/805953) – South East London · **73**
 - [Student Hub Assistant](https://haszno.com/hu/allasok/kulso/787605) – Uxbridge · **73**
-- [Learning Support Student Practitioner](https://haszno.com/hu/allasok/kulso/787589) – South East London · **76**
+- [Learning Support Student Practitioner](https://haszno.com/hu/allasok/kulso/787589) – South East London · **73**
 - [Student Hub Admin](https://haszno.com/hu/allasok/kulso/787582) – London · **77**
 - [Customer Contact Repairs Advisor (temp\: South-East London)](https://haszno.com/hu/allasok/kulso/785826) – South East London · **74**
 - [Finance Assistant - Temporary](https://haszno.com/hu/allasok/kulso/785817) – Hull · **80**
@@ -670,7 +670,7 @@ Haszno Score: **64**/100
 
 - [An Opening for a Proactive Team Assistant in Private Equity](https://haszno.com/hu/allasok/kulso/565055) – London · **64**
 
-## Appcastenterprise (44)
+## Appcastenterprise (43)
 
 Haszno Score: **72**/100
 
@@ -690,7 +690,6 @@ Haszno Score: **72**/100
 - [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616481) – Derby · **71**
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/616480) – Bolton · **71**
 - [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/611314) – Basingstoke · **71**
-- [Senior Vice President, Supervision and Conduct Controls Group Lead](https://haszno.com/hu/allasok/kulso/611313) – Greater Manchester · **71**
 - [Sales Operations Executive](https://haszno.com/hu/allasok/kulso/611312) – Birchwood · **71**
 - [Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/611311) – Salthouse · **71**
 - [NVIDIA Solution &amp; Architecture Manager Europe](https://haszno.com/hu/allasok/kulso/611310) – Basingstoke · **71**
@@ -1537,13 +1536,12 @@ Haszno Score: **83**/100
 - [Head of Commercial Strategy - Music](https://haszno.com/hu/allasok/kulso/613315) – London · **82**
 - [Service Advisor](https://haszno.com/hu/allasok/kulso/612010) – Trowbridge · **84**
 
-## Canonical (3)
+## Canonical (2)
 
-Haszno Score: **82**/100
+Haszno Score: **88**/100
 
 - [Tax Senior Associate](https://haszno.com/hu/allasok/kulso/330626) – Home based - EMEA · remote · **89**
 - [Security Governance, Risk and Compliance (GRC) Manager](https://haszno.com/hu/allasok/kulso/99012) – Home based - EMEA; Office Based - London, UK · remote · **87**
-- [Financial Planning &amp; Analysis Manager](https://haszno.com/hu/allasok/kulso/44051) – Home Based - Americas; Home based - EMEA; Office Based - London, UK · remote · **70**
 
 ## Capgemini (5)
 
@@ -1945,7 +1943,7 @@ Haszno Score: **78**/100
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611916) – Caversham · **78**
 - [Mobile Funeral Arranger](https://haszno.com/hu/allasok/kulso/611915) – Southampton · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611914) – Great Tey · **80**
-- [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611913) – Hull · **73**
+- [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611913) – Hull · **68**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611912) – Bideford · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611911) – Leamington Spa · **78**
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611910) – Weymouth · **78**
@@ -2399,7 +2397,7 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Retail Merchandiser PT Netherfield, Nottingham](https://haszno.com/hu/allasok/kulso/621660) – Nottingham · **78**
-- [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **71**
+- [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **66**
 - [Retail Merchandiser PT Birkenhead](https://haszno.com/hu/allasok/kulso/613807) – Birkenhead · **76**
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **73**
 - [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **74**
@@ -3206,9 +3204,9 @@ Haszno Score: **84**/100
 
 ## Flat Fee Recruiter (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Test Job Biscuit Sales Manager](https://haszno.com/hu/allasok/kulso/612584) – Leeds · **66**
+- [Test Job Biscuit Sales Manager](https://haszno.com/hu/allasok/kulso/612584) – Leeds · **61**
 
 ## Flex (1)
 
@@ -6278,7 +6276,7 @@ Haszno Score: **76**/100
 - [Temporary Reception &amp; Administrative Roles - Stirling](https://haszno.com/hu/allasok/kulso/805907) – Stirling · **75**
 - [Temporary Receptionist/Administrator](https://haszno.com/hu/allasok/kulso/805906) – Aberdeen · **75**
 - [Temp to Perm Administrator \| Meopham \| Start ASAP](https://haszno.com/hu/allasok/kulso/805825) – Kent · **75**
-- [Temporary Finance Assistant](https://haszno.com/hu/allasok/kulso/787590) – Chelmsford · **76**
+- [Temporary Finance Assistant](https://haszno.com/hu/allasok/kulso/787590) – Chelmsford · **73**
 - [Temporary Office Manager](https://haszno.com/hu/allasok/kulso/787286) – London · **75**
 - [Temporary Receptionist - Ipswich](https://haszno.com/hu/allasok/kulso/787282) – Ipswich · **77**
 - [Temporary Talent Acquisition/Recruitment Consultant](https://haszno.com/hu/allasok/kulso/787275) – Manchester · **73**
@@ -6413,12 +6411,6 @@ Haszno Score: **57**/100
 Haszno Score: **77**/100
 
 - [Lead EC&amp;I Engineer](https://haszno.com/hu/allasok/kulso/617494) – Bristol · **77**
-
-## Owen Thomas \| B Corp™ (1)
-
-Haszno Score: **69**/100
-
-- [Founding AI Engineer - Python, LLM's, Model Fine-Tuning &amp; Evaluation \| DeepTech × Enterprise SaaS Start-up \| Circa £150k Base, 1-2% equity \| London, Hybrid (Flexible)](https://haszno.com/hu/allasok/kulso/610164) – London Area, United Kingdom · **69**
 
 ## Oxford University Hospitals NHS Foundation Trust (1)
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,479 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
+4,477 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -521,7 +521,7 @@ Haszno Score: **71**/100
 - [Impiegato di magazzino (M/F)](https://haszno.com/hu/allasok/kulso/616116) – provincia di Brescia · **74**
 - [Meccanico/a Mezzi Pesanti](https://haszno.com/hu/allasok/kulso/616108) – provincia di Pordenone · **72**
 - [Operatore addetto pala meccanica](https://haszno.com/hu/allasok/kulso/616008) – provincia di Teramo · **74**
-- [OPERAI CON SELEZIONE LIVELLO F1](https://haszno.com/hu/allasok/kulso/614287) – provincia di Venezia · **57**
+- [OPERAI CON SELEZIONE LIVELLO F1](https://haszno.com/hu/allasok/kulso/614287) – provincia di Venezia · **52**
 - [Disegnatore Progettista Meccanico](https://haszno.com/hu/allasok/kulso/614286) – provincia di Biella · **74**
 - [Addetto/a caffetteria e banco](https://haszno.com/hu/allasok/kulso/614285) – provincia di Udine · **72**
 - [Addetta Vendite - L68](https://haszno.com/hu/allasok/kulso/614284) – provincia di Udine · **72**
@@ -3023,14 +3023,14 @@ Haszno Score: **69**/100
 
 ## Gi Group SpA Filiale di Ancona (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [OTTICO/A CON ABILITAZIONE\_SIENA](https://haszno.com/hu/allasok/kulso/805685) – provincia di Siena · **66**
 - [Referente Reparto Pescheria\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805672) – provincia di Ancona · **76**
 - [Referente Reparto Ortofrutta\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805671) – provincia di Ancona · **76**
 - [Referente Reparto Macelleria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805670) – provincia di Ancona · **76**
 - [Referente Reparto Gastronomia/Salumeria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805669) – provincia di Ancona · **76**
-- [ADDETTO\\A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/614006) – provincia di Ancona · **61**
+- [ADDETTO\\A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/614006) – provincia di Ancona · **56**
 
 ## Gi Group SpA Filiale di Atessa (1)
 
@@ -5171,12 +5171,11 @@ Haszno Score: **64**/100
 
 - [Gara Temp ANAS 2027](https://haszno.com/hu/allasok/kulso/759512) – provincia di Genova · **64**
 
-## Manpower GENOVA Sanvincenzo (HUB) (3)
+## Manpower GENOVA Sanvincenzo (HUB) (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
 - [Tirocinio addetto vendita supermercato](https://haszno.com/hu/allasok/kulso/618654) – provincia di Genova · **70**
-- [Magazziniere](https://haszno.com/hu/allasok/kulso/611099) – provincia di Genova · **63**
 - [Magazziniere junior](https://haszno.com/hu/allasok/kulso/555284) – provincia di Genova · **65**
 
 ## Manpower GROSSETO Ferrucci (2)
@@ -5251,11 +5250,11 @@ Haszno Score: **71**/100
 
 ## Manpower MANTOVA (HUB) (3)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [AUTISTA patente C e CQC](https://haszno.com/hu/allasok/kulso/638774) – provincia di Mantova · **72**
 - [Addetto/a al confezionamento alimentare part-time](https://haszno.com/hu/allasok/kulso/638772) – provincia di Mantova · **72**
-- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **55**
+- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **50**
 
 ## Manpower MERATE Prinetti (4)
 
@@ -5348,7 +5347,7 @@ Haszno Score: **67**/100
 
 - [Addetto/a al magazzino](https://haszno.com/hu/allasok/kulso/618649) – provincia di Padova · **67**
 
-## Manpower MONTECCHIO MAGGIORE STAZI (13)
+## Manpower MONTECCHIO MAGGIORE STAZI (12)
 
 Haszno Score: **63**/100
 
@@ -5362,7 +5361,6 @@ Haszno Score: **63**/100
 - [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/612461) – provincia di Vicenza · **62**
 - [SALDATORE](https://haszno.com/hu/allasok/kulso/612080) – provincia di Vicenza · **72**
 - [AUTISTA PATENTE CQC](https://haszno.com/hu/allasok/kulso/611835) – provincia di Vicenza · **62**
-- [ADDETTA/O CABLAGGIO QUADRI ELETTRICI](https://haszno.com/hu/allasok/kulso/611224) – provincia di Vicenza · **57**
 - [UFFICIO TECNICO ELETTRICO](https://haszno.com/hu/allasok/kulso/611222) – provincia di Vicenza · **62**
 - [TECNICO COMMERCIALE](https://haszno.com/hu/allasok/kulso/611182) – provincia di Vicenza · **64**
 
@@ -5554,9 +5552,9 @@ Haszno Score: **68**/100
 
 ## Manpower PINEROLO Engeneering (1)
 
-Haszno Score: **52**/100
+Haszno Score: **47**/100
 
-- [ADDETTI/E MONTAGGIO](https://haszno.com/hu/allasok/kulso/612560) – provincia di Torino · **52**
+- [ADDETTI/E MONTAGGIO](https://haszno.com/hu/allasok/kulso/612560) – provincia di Torino · **47**
 
 ## Manpower PISTOIA GALVANI (1)
 
@@ -6853,3 +6851,16 @@ Haszno Score: **59**/100
 - [IMPIEGATO/A LOGISTICO/A E SPEDIZIONI](https://haszno.com/hu/allasok/kulso/552526) – Pegognaga (MN) · **59**
 - [ADDETTA/O VENDITE](https://haszno.com/hu/allasok/kulso/552525) – Mantova (MN) · **61**
 - [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/552367) – Mantova (MN) · **59**
+
+## Orienta Filiale di Mestre (8)
+
+Haszno Score: **63**/100
+
+- [BARISTA \| BANCONISTA](https://haszno.com/hu/allasok/kulso/565916) – Padova (PD) · **63**
+- [AUTISTA C/E CQC](https://haszno.com/hu/allasok/kulso/565774) – Campolongo Maggiore (VE) · **63**
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/565773) – Verona (VR) · **63**
+- [AUTISTA PATENTE C + CQC PER SERVIZI DI BONIFICA AMBIENTALE](https://haszno.com/hu/allasok/kulso/549225) – Venezia (VE) · **63**
+- [IMPIEGATO/A UFFICIO TECNICO – PROGRAMMAZIONE CAD/CAM E SVILUPPATORE](https://haszno.com/hu/allasok/kulso/548664) – Cona (VE) · **63**
+- [OPERATORE AEROPORTUALE](https://haszno.com/hu/allasok/kulso/548462) – Quinto di Treviso (TV) · **61**
+- [EDUCATORE \| EDUCATRICE PER LA PRIMA INFANZIA](https://haszno.com/hu/allasok/kulso/548460) – Udine (UD) · **61**
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548283) – Venezia (VE) · **63**

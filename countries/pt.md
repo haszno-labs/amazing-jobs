@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-74 open jobs · 44 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+75 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -184,6 +184,12 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **68**
+
+## Hitachi Digital Services (1)
+
+Haszno Score: **71**/100
+
+- [Senior AI Engineer (1036466)](https://haszno.com/hu/allasok/kulso/830447) – Lisbon, Portugal · **71**
 
 ## ICON (1)
 

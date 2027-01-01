@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-27 open jobs · 21 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+28 open jobs · 21 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,10 +128,11 @@ Haszno Score: **65**/100
 
 - [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **65**
 
-## TP (2)
+## TP (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/830442) – Qesm El Maadi, Cairo, Egypt · **80**
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **80**
 - [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **73**
 

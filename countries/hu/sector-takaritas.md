@@ -23,9 +23,9 @@ Haszno Score: **70**/100
 
 ## B N Magyarország Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **70**
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **68**
 - [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **76**
 
 ## B+N Referencia Zrt. (2)

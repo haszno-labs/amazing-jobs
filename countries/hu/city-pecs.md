@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Aprocikk Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **73**
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **71**
 
 ## Ballia Kft. (1)
 

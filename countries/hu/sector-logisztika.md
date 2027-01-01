@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-361 open jobs · 227 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+360 open jobs · 227 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
@@ -12,8 +12,6 @@
 - [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
-- [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Street Kitchen Kft. – Hungary · **75** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -56,7 +54,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Tiszaújváros · **85** · 🆕
+- [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Tiszaújváros · **85**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
 
@@ -153,9 +151,9 @@ Haszno Score: **78**/100
 
 ## Biofilter Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **73**
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **71**
 
 ## Bkk Zrt. (1)
 
@@ -522,9 +520,9 @@ Haszno Score: **70**/100
 
 ## Granit Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Beszerzési munkatárs](https://haszno.com/hu/allasok/kulso/507716) – Budapest · **78**
+- [Beszerzési munkatárs](https://haszno.com/hu/allasok/kulso/507716) – Budapest · **75**
 
 ## Grantool Kft. (1)
 
@@ -903,13 +901,12 @@ Haszno Score: **77**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/787143) – Körmend · **77**
 
-## MOL Group (4)
+## MOL Group (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **77**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **68**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
 
 ## Momax (1)
@@ -1174,9 +1171,9 @@ Haszno Score: **83**/100
 
 ## Sika (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Biatorbágy · **75**
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Biatorbágy · **70**
 
 ## Smoking Acc International Kft. (1)
 
@@ -1248,7 +1245,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Hungary · **75** · 🆕
+- [Termelési és Logisztikai Manager](https://haszno.com/hu/allasok/kulso/813718) – Hungary · **75**
 
 ## Sulco Magyarország Kft. (1)
 
@@ -1336,7 +1333,7 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
-- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **72**
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **62**
 
@@ -1426,9 +1423,9 @@ Haszno Score: **76**/100
 
 ## Wewalka Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **69**
 
 ## WHC Diák Iskolaszövetkezet (10)
 

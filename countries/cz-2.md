@@ -185,9 +185,9 @@ Haszno Score: **69**/100
 
 ## HTG medical (1)
 
-Haszno Score: **56**/100
+Haszno Score: **52**/100
 
-- [Obchodník/ce pro nemocnice (JIP) \| celá ČR \| provize bez stropu](https://haszno.com/hu/allasok/kulso/544125) – Praha · **56**
+- [Obchodník/ce pro nemocnice (JIP) \| celá ČR \| provize bez stropu](https://haszno.com/hu/allasok/kulso/544125) – Praha · **52**
 
 ## HTM Sport s.r.o. (2)
 
@@ -1550,9 +1550,9 @@ Haszno Score: **72**/100
 
 ## Jimmy Technologies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **71**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
 

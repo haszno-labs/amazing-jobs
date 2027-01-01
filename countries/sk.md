@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,715 open jobs · 3,708 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+10,714 open jobs · 3,708 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,262)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,269)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,549 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,548 | 7 |
 | [Košice](sk/city-kosice.md) | 535 | 1 |
 | [Nitra](sk/city-nitra.md) | 369 | 1 |
 | [Trnava](sk/city-trnava.md) | 280 | 1 |
@@ -112,7 +112,7 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 366 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,761 | 14 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,760 | 14 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,087 | 3 |
 | [Marketing](sk/sector-marketing.md) | 872 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 722 | 4 |

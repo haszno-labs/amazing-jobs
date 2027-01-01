@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-241 open jobs · 112 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+242 open jobs · 113 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
 - [(fluent Ukrainian) DevOps Engineer (Spain, remote)](https://haszno.com/hu/allasok/kulso/827393) – SupportYourApp – Spain · **77** · 🆕
 - [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Anyone AI – Spain · **80** · 🆕
@@ -16,7 +17,6 @@
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Bjak – Spain · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Bjak – Spain · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822710) – Bjak – Spain · **80** · 🆕
-- [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Twtspain – Spain · **77** · 🆕
 
 ## 011h (1)
 
@@ -131,10 +131,10 @@ Haszno Score: **68**/100
 
 ## Client Server (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **71**
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **71**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **66**
 
 ## COMEXI GROUP (1)
 
@@ -408,6 +408,12 @@ Haszno Score: **75**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Spain · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **72**
+
+## Minsait (1)
+
+Haszno Score: **69**/100
+
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Madrid, Community of Madrid, Spain · **69** · 🆕
 
 ## Moniepoint (1)
 
@@ -737,7 +743,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Spain · **77** · 🆕
+- [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Spain · **77**
 - [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Spain · **77**
 - [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
 

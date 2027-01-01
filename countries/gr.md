@@ -23,9 +23,9 @@ Haszno Score: **82**/100
 
 ## Brazino777 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **68**
+- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **66**
 
 ## Capture One (2)
 

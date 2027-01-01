@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,650 open jobs · 1,088 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,647 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -707,7 +707,7 @@ Haszno Score: **74**/100
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
-- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **72**
+- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **70**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **72**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **72**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **70**
@@ -2026,10 +2026,10 @@ Haszno Score: **75**/100
 
 ## Uxbridge Employment Agency (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Temporary Laboratory Product Development Assistant](https://haszno.com/hu/allasok/kulso/787608) – Hayes · **71**
-- [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/774159) – Uxbridge · **72**
+- [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/774159) – Uxbridge · **69**
 - [Temporary Reception cover](https://haszno.com/hu/allasok/kulso/734013) – City of London · **72**
 
 ## Vanden Recycling (1)

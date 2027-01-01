@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-208 open jobs · 115 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+208 open jobs · 115 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -531,12 +531,6 @@ Haszno Score: **89**/100
 - [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
 - [Client Delivery Intern](https://haszno.com/hu/allasok/kulso/707612) – Budapest XIII. kerület · **90**
 
-## MVM (1)
-
-Haszno Score: **68**/100
-
-- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **68**
-
 ## Nestlé (1)
 
 Haszno Score: **75**/100
@@ -626,6 +620,12 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **68**
+
+## SAP (1)
+
+Haszno Score: **80**/100
+
+- [Development Expert](https://haszno.com/hu/allasok/kulso/829930) – Budapest · **80**
 
 ## Schaeffler (1)
 

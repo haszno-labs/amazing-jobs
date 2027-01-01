@@ -73,9 +73,9 @@ Haszno Score: **70**/100
 
 ## Shiji Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **65**
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **63**
 
 ## Shippit (1)
 

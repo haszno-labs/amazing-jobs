@@ -16,9 +16,9 @@ Haszno Score: **69**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Hungary · **72**
+- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Hungary · **70**
 
 ## Berettyóújfalui Tankerületi Központ (3)
 
@@ -57,9 +57,9 @@ Haszno Score: **73**/100
 
 ## Brit Magyar Oktatasert Alapítvány (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **73**
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **71**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 

@@ -26,9 +26,9 @@ Haszno Score: **71**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **75**
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -269,9 +269,9 @@ Haszno Score: **78**/100
 
 ## Leadec Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **76**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **74**
 
 ## Lvc Diamond Kft. (1)
 

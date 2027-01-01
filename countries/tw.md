@@ -46,9 +46,9 @@ Haszno Score: **61**/100
 
 ## Lyte (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Taiwan · **65**
+- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Taiwan · **63**
 
 ## Molex (2)
 

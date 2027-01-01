@@ -1,10 +1,10 @@
 # India
 
-340 open jobs · 231 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+340 open jobs · 231 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – BrowserStack – India · **75** · 🆕
 - [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – A10 Networks – India · **73** · 🆕
@@ -28,8 +28,6 @@
 - [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – ZUUZ – Hyderabad, Telangana, India · **73** · 🆕
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
 - [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
-- [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – BrowserStack – India · **75** · 🆕
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Atidan Technologies – Mumbai, Maharashtra, India · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -73,10 +71,10 @@ Haszno Score: **73**/100
 
 ## Agilent Technologies (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [SLIMS Technical Consultant](https://haszno.com/hu/allasok/kulso/763148) – India · **77**
-- [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – India · **72**
+- [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – India · **70**
 
 ## AHEAD (2)
 
@@ -134,7 +132,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Mumbai, Maharashtra, India · **73** · 🆕
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/811486) – Mumbai, Maharashtra, India · **73**
 
 ## Attain (1)
 
@@ -185,7 +183,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – India · **75** · 🆕
-- [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **75** · 🆕
+- [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **75**
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **75**
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **70**
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **68**
@@ -1056,9 +1054,9 @@ Haszno Score: **65**/100
 
 ## Plan A Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **68**
+- [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **66**
 
 ## Plex (1)
 

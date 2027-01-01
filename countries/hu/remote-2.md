@@ -1,12 +1,28 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,475 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+3,483 open jobs · 1,267 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Emmes Company, LLC (4)
+
+Haszno Score: **81**/100
+
+- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **81**
+- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **81**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **81**
+
+## The Flex (2)
+
+Haszno Score: **66**/100
+
+- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **66**
+- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **66**
 
 ## The Global Talent Co. (2)
 
@@ -485,10 +501,12 @@ Haszno Score: **73**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **74**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **70**
 
-## Valsoft Corporation (2)
+## Valsoft Corporation (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/830330) – remote · **79** · 🆕
+- [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/830324) – remote · **79** · 🆕
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **81**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **72**
 
@@ -1129,7 +1147,7 @@ Haszno Score: **70**/100
 - [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **70**
 - [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **70**
 
-## Xperteez Technology (5)
+## Xperteez Technology (4)
 
 Haszno Score: **67**/100
 
@@ -1137,7 +1155,6 @@ Haszno Score: **67**/100
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **67**
 - [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **65**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **64**
-- [Explosives &amp; Energetic Materials Expert for AI Safety Audit \| Remote - Full Time](https://haszno.com/hu/allasok/kulso/2296) – remote · **67**
 
 ## Xsolla (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 421 new in 24 h
+10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 399 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (421)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (399)
 
 - [Financial Analyst Intern](https://haszno.com/hu/allasok/kulso/827279) – Avary.ai – United States · **70** · 🆕
 - [Claims Adjuster - General Liability \| Jurisdiction\: All States \| Licensing\: Home](https://haszno.com/hu/allasok/kulso/827281) – Sedgwick – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – S&amp;P Global – United States · **78** · 🆕
 - [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – Blue Cross &amp; Blue Shield of Rhode Island – United States · **73** · 🆕
 - [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – Evolent – United States · **73** · 🆕
-- … 381 more, marked 🆕 in the company list (all parts)
+- … 359 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -1661,12 +1661,12 @@ Haszno Score: **75**/100
 
 ## Alkami Technology, Inc. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Sr. Strategic Account Executive](https://haszno.com/hu/allasok/kulso/827398) – United States · **85** · 🆕
 - [Enterprise Account Executive, Credit Unions (MANTL)](https://haszno.com/hu/allasok/kulso/684519) – United States · **80**
 - [Sr Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684512) – United States · **80**
-- [VP Customer Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/680145) – United States · **80**
+- [VP Customer Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/680145) – United States · **78**
 - [Principal Automation Engineer, Technical Success](https://haszno.com/hu/allasok/kulso/671141) – United States · **78**
 
 ## ALL ABOUT IRRIGATION &amp; LANDSCAPE SERVICES, INC. (1)
@@ -1899,9 +1899,9 @@ Haszno Score: **70**/100
 
 ## Altius Search Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Large Ticket - Credit Analyst - Equipment Finance](https://haszno.com/hu/allasok/kulso/680156) – United States · **65**
+- [Large Ticket - Credit Analyst - Equipment Finance](https://haszno.com/hu/allasok/kulso/680156) – United States · **63**
 
 ## Altman Specialty Plants, LLC (5)
 
@@ -2037,9 +2037,9 @@ Haszno Score: **71**/100
 
 ## American Family Insurance (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Insurance Agent - Morton, IL](https://haszno.com/hu/allasok/kulso/680142) – United States · **65**
+- [Insurance Agent - Morton, IL](https://haszno.com/hu/allasok/kulso/680142) – United States · **63**
 
 ## American Fidelity (1)
 
@@ -2137,7 +2137,7 @@ Haszno Score: **73**/100
 
 - [Sr. Manager, CRM Product Management](https://haszno.com/hu/allasok/kulso/812970) – United States · **77**
 - [Instrument Product Manager - Animal Health](https://haszno.com/hu/allasok/kulso/793704) – United States · **77**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/680160) – United States · **72**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/680160) – United States · **70**
 - [Orthopedic Product Management - Animal Health](https://haszno.com/hu/allasok/kulso/637972) – United States · **70**
 - [Principal Engineer, Network Security Engineering](https://haszno.com/hu/allasok/kulso/637965) – United States · **70**
 
@@ -2883,7 +2883,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **88**/100
 
-- [Sales Enablement Manager](https://haszno.com/hu/allasok/kulso/812932) – United States · **88** · 🆕
+- [Sales Enablement Manager](https://haszno.com/hu/allasok/kulso/812932) – United States · **88**
 
 ## Artall Farms LLC (1)
 
@@ -2935,9 +2935,9 @@ Haszno Score: **74**/100
 
 ## Asahi Kasei (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Medical Director, Global Drug Safety and Pharmacovigilance](https://haszno.com/hu/allasok/kulso/680136) – United States · **65**
+- [Medical Director, Global Drug Safety and Pharmacovigilance](https://haszno.com/hu/allasok/kulso/680136) – United States · **63**
 
 ## Asana (2)
 
@@ -4768,10 +4768,10 @@ Haszno Score: **65**/100
 
 ## BGE, Inc. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Bridge &amp; Structures Practice Leader – Florida \| Remote](https://haszno.com/hu/allasok/kulso/679555) – United States · remote · **81**
-- [Water Facilities Technical Leader (Pump Stations/Hydraulics/W/WW Conveyance/Piping Design)](https://haszno.com/hu/allasok/kulso/679552) – United States · remote · **79**
+- [Bridge &amp; Structures Practice Leader – Florida \| Remote](https://haszno.com/hu/allasok/kulso/679555) – United States · remote · **79**
+- [Water Facilities Technical Leader (Pump Stations/Hydraulics/W/WW Conveyance/Piping Design)](https://haszno.com/hu/allasok/kulso/679552) – United States · remote · **77**
 
 ## BH Landscaping, Inc. (1)
 
@@ -6043,9 +6043,9 @@ Haszno Score: **74**/100
 
 ## Boomerang Health Care (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Revenue Cycle Management, Healthcare](https://haszno.com/hu/allasok/kulso/680166) – United States · **65**
+- [Director of Revenue Cycle Management, Healthcare](https://haszno.com/hu/allasok/kulso/680166) – United States · **63**
 
 ## Boostlingo (1)
 
@@ -10114,9 +10114,9 @@ Haszno Score: **76**/100
 
 ## Constellation Payments (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director of Engineering](https://haszno.com/hu/allasok/kulso/680129) – United States · **65**
+- [Director of Engineering](https://haszno.com/hu/allasok/kulso/680129) – United States · **63**
 
 ## Constructive Dialogue Institute (3)
 
@@ -10449,7 +10449,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **78**/100
 
-- [Senior Technical Account Manager](https://haszno.com/hu/allasok/kulso/812911) – United States · **78** · 🆕
+- [Senior Technical Account Manager](https://haszno.com/hu/allasok/kulso/812911) – United States · **78**
 
 ## Cory Christman (1)
 
@@ -11693,7 +11693,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise Account Executive (AWS Ecosystem)](https://haszno.com/hu/allasok/kulso/812941) – United States · **70** · 🆕
+- [Enterprise Account Executive (AWS Ecosystem)](https://haszno.com/hu/allasok/kulso/812941) – United States · **70**
 
 ## DataGrail (2)
 

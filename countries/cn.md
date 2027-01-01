@@ -386,9 +386,9 @@ Haszno Score: **68**/100
 
 ## 泰康养老保险股份有限公司 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [AI 应用开发工程师-校招](https://haszno.com/hu/allasok/kulso/751461) – Beijing, China · **59**
+- [AI 应用开发工程师-校招](https://haszno.com/hu/allasok/kulso/751461) – Beijing, China · **54**
 
 ## 福州呈元网络技术有限公司 (1)
 

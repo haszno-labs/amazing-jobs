@@ -1,20 +1,15 @@
 # Brazil – Brazília
 
-318 open jobs · 197 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
+318 open jobs · 197 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
 - [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **77** · 🆕
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Hello Sunshine Travels – Brazil · **73** · 🆕
-- [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Bemol – Brazil · **70** · 🆕
-- [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Stefanini – Brazil · **67** · 🆕
-- [Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)](https://haszno.com/hu/allasok/kulso/812921) – Zallpy Software LTDA – Brazil · **75** · 🆕
-- [Hitss \| Desenvolvedor Full stack (.Net e Angular)](https://haszno.com/hu/allasok/kulso/812925) – Hitss Brasil – Brazil · **73** · 🆕
-- [Analista de Governança e Arquitetura de Segurança Sênior](https://haszno.com/hu/allasok/kulso/812929) – Stefanini Cyber – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -193,7 +188,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Brazil · **70** · 🆕
+- [BEMOL SERVIÇOS FINANCEIROS \| Trainee de Cobrança](https://haszno.com/hu/allasok/kulso/812918) – Brazil · **70**
 
 ## Ben Fatto (2)
 
@@ -476,10 +471,10 @@ Haszno Score: **69**/100
 
 ## EY (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Cybersecurity Engineer (São Paulo JK, SP, BR, 04543-011)](https://haszno.com/hu/allasok/kulso/783769) – Brazil · **77**
-- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **76**
+- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **71**
 
 ## Fatorial Investimentos AAI (1)
 
@@ -617,7 +612,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Hitss \| Desenvolvedor Full stack (.Net e Angular)](https://haszno.com/hu/allasok/kulso/812925) – Brazil · **73** · 🆕
+- [Hitss \| Desenvolvedor Full stack (.Net e Angular)](https://haszno.com/hu/allasok/kulso/812925) – Brazil · **73**
 - [22731-Analista Desenvolvedor (Kotlin)](https://haszno.com/hu/allasok/kulso/808302) – Brazil · **73**
 
 ## Hopper (1)
@@ -970,11 +965,11 @@ Haszno Score: **70**/100
 
 ## Quality Digital (4)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [AGILISTA](https://haszno.com/hu/allasok/kulso/788433) – Brazil · **75**
 - [5528389 - ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA P/ PESSOAS COM DEFICIÊNCIA](https://haszno.com/hu/allasok/kulso/783722) – Brazil · **65**
-- [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **60**
+- [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **58**
 - [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **58**
 
 ## Quartile (1)
@@ -1095,14 +1090,14 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Brazil · **67** · 🆕
+- [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Brazil · **67**
 - [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Brazil · **77**
 
 ## Stefanini Cyber (2)
 
 Haszno Score: **73**/100
 
-- [Analista de Governança e Arquitetura de Segurança Sênior](https://haszno.com/hu/allasok/kulso/812929) – Brazil · **73** · 🆕
+- [Analista de Governança e Arquitetura de Segurança Sênior](https://haszno.com/hu/allasok/kulso/812929) – Brazil · **73**
 - [Analista de Segurança Ofensiva (Pentester) Sênior](https://haszno.com/hu/allasok/kulso/808281) – Brazil · **73**
 
 ## Stellar Cyber (1)
@@ -1300,7 +1295,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)](https://haszno.com/hu/allasok/kulso/812921) – Brazil · **75** · 🆕
+- [Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)](https://haszno.com/hu/allasok/kulso/812921) – Brazil · **75**
 - [Senior Quality Assurance Analyst/Automation](https://haszno.com/hu/allasok/kulso/798413) – Brazil · **75**
 - [Pessoa Desenvolvedora Back-end Java Sênior](https://haszno.com/hu/allasok/kulso/784227) – Brazil · **75**
 - [SR FullStack Node.js/React](https://haszno.com/hu/allasok/kulso/771683) – Brazil · **75**
