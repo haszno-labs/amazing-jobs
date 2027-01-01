@@ -1096,10 +1096,10 @@ Haszno Score: **59**/100
 
 ## EY (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Receptionist - Intern](https://haszno.com/hu/allasok/kulso/788585) – Bratislava · **82**
-- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **79**
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **75**
 
 ## EY – Ernst &amp; Young (13)
@@ -1922,9 +1922,9 @@ Haszno Score: **68**/100
 
 ## Frequentis (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **73**
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **68**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (9)
 
@@ -3710,8 +3710,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **66**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/788584) – Ružinov · **66**
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/788581) – Ružinov · **66**
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – Ružinov · **66** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – Ružinov · **66** · 🆕
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
@@ -4798,12 +4798,13 @@ Haszno Score: **79**/100
 - [Tlačiar/výroba etikiet - prevádzka Trebatice](https://haszno.com/hu/allasok/kulso/556045) – Trebatice · **79**
 - [Operátor,-ka vo výrobe/ sekač,-ka etikiet](https://haszno.com/hu/allasok/kulso/556038) – Družstevná 549/7, Trebatice · **79**
 
-## IQVIA (2)
+## IQVIA (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **80**
-- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
+- [International Project Support Coordinator](https://haszno.com/hu/allasok/kulso/821781) – Bratislava · **82**
+- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **78**
+- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **71**
 
 ## IRDistribution, a. s. (1)
 
@@ -4871,9 +4872,9 @@ Haszno Score: **80**/100
 
 ## iSTYLE Slovakia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **73**
+- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **68**
 
 ## IT - svet mladých, o.z. (6)
 
@@ -6156,11 +6157,11 @@ Haszno Score: **71**/100
 
 ## KONE (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **69**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **80**
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **72**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **67**
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **75**
 
 ## KONE Business Services (7)
@@ -6801,9 +6802,9 @@ Haszno Score: **78**/100
 
 ## Legend (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **71**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **69**
 
 ## Legendhotels Slovakia, s.r.o. (3)

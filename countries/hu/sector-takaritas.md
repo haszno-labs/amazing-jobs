@@ -1,8 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-56 open jobs · 38 companies · Haszno Score 79/100
+58 open jobs · 39 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Accor (1)
 
@@ -32,9 +37,9 @@ Haszno Score: **81**/100
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **78**
+- [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbágy · **73**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -71,10 +76,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **85**
+- [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **80**
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **78**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **78**
-- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **75**
+- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **80**
 
 ## Debreceni Javítóintézet (1)
 
@@ -131,6 +136,13 @@ Haszno Score: **78**/100
 
 - [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
+## Mads Marton Aron Iskolaszövetkezet (2)
+
+Haszno Score: **85**/100
+
+- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85** · 🆕
+- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85** · 🆕
+
 ## Mav Palyamukodtetesi Zrt. (1)
 
 Haszno Score: **78**/100
@@ -164,9 +176,9 @@ Haszno Score: **80**/100
 
 ## Raben Trans European Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Facility manager](https://haszno.com/hu/allasok/kulso/740956) – Dunaharaszti · **83**
+- [Facility manager](https://haszno.com/hu/allasok/kulso/740956) – Dunaharaszti · **78**
 
 ## River Times Catering Kft (1)
 

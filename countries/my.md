@@ -1,13 +1,19 @@
 # Malaysia – Malajzia
 
-25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+31 open jobs · 22 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Bjak – Malaysia · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Bjak – Malaysia · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Bjak – Malaysia · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822597) – Bjak – Malaysia · **80** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Bjak – Malaysia · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Bjak – Malaysia · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Bjak – Malaysia · **80** · 🆕
 - [Financial Crime Compliance Manager - Remote, Malaysia](https://haszno.com/hu/allasok/kulso/813101) – AML RightSource – Malaysia · **70** · 🆕
-- [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Welo Global – Malaysia · remote · **63** · 🆕
 
 ## AML RightSource (1)
 
@@ -27,10 +33,17 @@ Haszno Score: **84**/100
 
 - [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **84**
 
-## BJAK (2)
+## Bjak (9)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Malaysia · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Malaysia · **80** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Malaysia · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822597) – Malaysia · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Malaysia · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Malaysia · **80** · 🆕
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Malaysia · **80** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **73**
 
@@ -102,9 +115,9 @@ Haszno Score: **73**/100
 
 ## Pavebank (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **76**
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **78**
 
 ## PRISM (1)
 
@@ -125,12 +138,6 @@ Haszno Score: **65**/100
 
 - [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **65**
 
-## TP-Link USA Corporation (1)
-
-Haszno Score: **65**/100
-
-- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **65**
-
 ## U Mobile (1)
 
 Haszno Score: **68**/100
@@ -141,7 +148,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **63**/100
 
-- [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Malaysia · remote · **63** · 🆕
+- [Ads Quality Rater - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/809977) – Malaysia · remote · **63**
 
 ## Write Edge (1)
 

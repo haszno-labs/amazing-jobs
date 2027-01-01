@@ -1,24 +1,10 @@
 # Italy – Olaszország
 
-4,460 open jobs · 1,138 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,460 open jobs · 1,138 companies · Haszno Score 66/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Mirandola (9)
-
-Haszno Score: **61**/100
-
-- [OPERAIO/A TESSILE](https://haszno.com/hu/allasok/kulso/787557) – Carpi (MO) · **66**
-- [OPERAIO/A REPARTO THT](https://haszno.com/hu/allasok/kulso/787556) – Mirandola (MO) · **66**
-- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/618874) – Mirandola (MO) · **64**
-- [ADDETTO/A PULIZIE PART-TIME](https://haszno.com/hu/allasok/kulso/549980) – Modena (MO) · **59**
-- [OPERAIO/A CNC JUNIOR](https://haszno.com/hu/allasok/kulso/549979) – Reggiolo (RE) · **61**
-- [ADDETTO/A ASSEMBLAGGIO SCHEDE ELETTRONICHE THT](https://haszno.com/hu/allasok/kulso/549978) – Mirandola (MO) · **61**
-- [OPERATORE/TRICE CNC CONOSCENZA AUTOCAD](https://haszno.com/hu/allasok/kulso/549977) – Reggiolo (RE) · **56**
-- [OPERAIO/A CHIMICO JUNIOR](https://haszno.com/hu/allasok/kulso/549976) – Revere (MN) · **56**
-- [ADDETTO/A AL TAGLIO TESSUTI](https://haszno.com/hu/allasok/kulso/549804) – Carpi (MO) · **56**
 
 ## Orienta Filiale di Modena (3)
 
@@ -2441,7 +2427,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **88**/100
 
-- [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Italy · **88** · 🆕
+- [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Italy · **88**
 
 ## Synergie Filiale di Alba (1)
 

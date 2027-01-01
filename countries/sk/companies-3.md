@@ -509,6 +509,12 @@ Haszno Score: **70**/100
 - [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **73**
 - [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Kechnec · **73**
 
+## Magna International (1)
+
+Haszno Score: **78**/100
+
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78** · 🆕
+
 ## MAGNA, občianske združenie (2)
 
 Haszno Score: **64**/100
@@ -2868,9 +2874,9 @@ Haszno Score: **68**/100
 
 ## Multitude (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/720879) – Bratislava · remote · **75**
+- [Senior IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/720879) – Bratislava · remote · **70**
 
 ## Murexin s.r.o. (2)
 
@@ -4176,7 +4182,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84**
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **79**
 - [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **77**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **64**
@@ -5349,6 +5355,12 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Technik v automobilovom priemysle](https://haszno.com/hu/allasok/kulso/575100) – Košice · **72**
+
+## Playson (1)
+
+Haszno Score: **82**/100
+
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82** · 🆕
 
 ## PLAYSYSTEM SPORT s. r. o. (1)
 

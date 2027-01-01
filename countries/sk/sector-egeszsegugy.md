@@ -484,9 +484,9 @@ Haszno Score: **71**/100
 
 ## IQVIA (1)
 
-Haszno Score: **78**/100
+Haszno Score: **71**/100
 
-- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
+- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **71**
 
 ## KAMIMEDICAL, s.r.o. (1)
 

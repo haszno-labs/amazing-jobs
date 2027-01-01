@@ -1,19 +1,19 @@
 # Finland – Finnország
 
-5 open jobs · 4 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+5 open jobs · 4 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/809733) – Mozilla – Finland · remote · **84** · 🆕
+- [Staff Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824056) – Mozilla – Finland · remote · **82** · 🆕
 
 ## Mozilla (2)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
-- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/809733) – Finland · remote · **84** · 🆕
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602962) – Finland · **70**
+- [Staff Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824056) – Finland · remote · **82** · 🆕
+- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/809733) – Finland · remote · **84**
 
 ## Norrin (1)
 

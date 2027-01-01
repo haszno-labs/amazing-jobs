@@ -1,8 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-542 open jobs · 250 companies · Haszno Score 72/100
+543 open jobs · 251 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -588,9 +592,9 @@ Haszno Score: **77**/100
 
 ## EY (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **79**
 
 ## EY – Ernst &amp; Young (10)
 
@@ -628,9 +632,9 @@ Haszno Score: **67**/100
 
 ## Frequentis (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **73**
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **68**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (4)
 
@@ -1076,9 +1080,9 @@ Haszno Score: **83**/100
 
 ## Multitude (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/720879) – Bratislava · remote · **75**
+- [Senior IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/720879) – Bratislava · remote · **70**
 
 ## N I K É , spol. s r.o. (1)
 
@@ -1221,6 +1225,12 @@ Haszno Score: **82**/100
 
 - [IT Manažér/ka](https://haszno.com/hu/allasok/kulso/585262) – Nitra · **81**
 - [NEW IT Riaditeľ/Riaditeľka](https://haszno.com/hu/allasok/kulso/574660) – Bratislava · **83**
+
+## Playson (1)
+
+Haszno Score: **82**/100
+
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82** · 🆕
 
 ## Porsche Werkzeugbau s. r. o. (2)
 

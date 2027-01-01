@@ -1,6 +1,6 @@
 # Stará Turá · Slovakia – Szlovákia
 
-22 open jobs · 9 companies · Haszno Score 71/100
+23 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,6 +17,12 @@ Haszno Score: **79**/100
 
 - [Špecialista oddelenia (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/576567) – Stará Turá · **79**
 - [Obchodný pracovník (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/575182) – Stará Turá · **79**
+
+## BizLink Group (1)
+
+Haszno Score: **76**/100
+
+- [IT Service Desk Team Leader - Europe ( Ilava)](https://haszno.com/hu/allasok/kulso/821782) – Stará Turá · **76**
 
 ## BizLink Industry Slovakia spol. s r. o. (2)
 

@@ -1,8 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-33 open jobs · 12 companies · Haszno Score 74/100
+33 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822665) – Bjak – Hong Kong · **80** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -10,29 +14,29 @@ Haszno Score: **60**/100
 
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **60**
 
-## Binance (4)
+## Binance (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **82**
 - [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **75**
-- [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **75**
 
-## BJAK (11)
+## Bjak (12)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **80**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822665) – Hong Kong · **80** · 🆕
+- [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **75**
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – Hong Kong SAR China · remote · **80**
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **71**
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **71**
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **76**
-- [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **76**
-- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **76**
-- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – Hong Kong SAR China · remote · **76**
-- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – Hong Kong SAR China · remote · **76**
-- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – Hong Kong SAR China · remote · **76**
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **71**
+- [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **71**
+- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **71**
+- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – Hong Kong SAR China · remote · **71**
+- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – Hong Kong SAR China · remote · **71**
+- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – Hong Kong SAR China · remote · **71**
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – Hong Kong SAR China · remote · **80**
 
 ## Comply365 (1)
@@ -70,7 +74,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **79**
-- [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **79**
+- [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **74**
 - [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **76**
 - [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **74**
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **78**

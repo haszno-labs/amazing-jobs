@@ -1,12 +1,8 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-36 open jobs · 19 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+36 open jobs · 19 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
 
 ## Anton Paar (1)
 
@@ -136,5 +132,5 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/819872) – Zalaegerszeg · **84**
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80** · 🆕
+- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**

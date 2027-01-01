@@ -1,11 +1,22 @@
 # Australia – Ausztrália
 
-105 open jobs · 62 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+109 open jobs · 58 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Bjak – Australia · **80** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Bjak – Australia · **80** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Bjak – Australia · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Bjak – Australia · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Bjak – Australia · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Bjak – Australia · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Bjak – Australia · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822649) – Bjak – Australia · **80** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Bjak – Australia · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Bjak – Australia · **80** · 🆕
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Bjak – Australia · **80** · 🆕
 - [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Smartsheet – Australia · remote · **80** · 🆕
 - [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – HB Travels – Australia · **73** · 🆕
 - [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Getaway Travel Agency – Australia · **77** · 🆕
@@ -29,13 +40,12 @@ Haszno Score: **75**/100
 
 - [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **75**
 
-## Alimentiv (3)
+## Alimentiv (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Clinical Operations Lead (Australia)](https://haszno.com/hu/allasok/kulso/790483) – Australia · remote · **83**
 - [Clinical Operations Lead (Maternity Cover )](https://haszno.com/hu/allasok/kulso/790482) – Australia · remote · **83**
-- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **76**
 
 ## Anteris Technologies (1)
 
@@ -49,49 +59,46 @@ Haszno Score: **63**/100
 
 - [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Australia · **63**
 
-## Armada (3)
-
-Haszno Score: **74**/100
-
-- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **73**
-- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **73**
-- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **75**
-
 ## AsiaLocalize (1)
 
 Haszno Score: **70**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
 
-## BJAK (13)
+## Bjak (24)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Australia · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822649) – Australia · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Australia · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Australia · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Australia · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Australia · **80** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Australia · **80** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Australia · **80** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Australia · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **71**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **71**
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78**
-- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78**
-- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **78**
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **78**
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **78**
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **78**
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **73**
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **73**
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **73**
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **73**
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **73**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **73**
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **71**
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **71**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **71**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **71**
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **71**
 
-## Braze (1)
-
-Haszno Score: **68**/100
-
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **68**
-
 ## CAI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **71**
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **69**
 
 ## Canibuild Au Pty Ltd (1)
 
@@ -153,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82**
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **77**
 
 ## FICO (1)
 
@@ -285,9 +292,9 @@ Haszno Score: **65**/100
 
 ## Merit Medical Systems, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **73**
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **71**
 
 ## nemetschek (1)
 
@@ -309,9 +316,9 @@ Haszno Score: **75**/100
 
 ## Permhunt (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Australia · **70**
+- [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Australia · **68**
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **68**
 
 ## Pont3 Pty Ltd (1)
@@ -328,21 +335,15 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83**
+- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **78**
 
 ## Scyne Advisory (1)
 
 Haszno Score: **64**/100
 
 - [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **64**
-
-## Shura (1)
-
-Haszno Score: **65**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
 
 ## Smartsheet (1)
 
@@ -361,12 +362,6 @@ Haszno Score: **65**/100
 Haszno Score: **63**/100
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **63**
-
-## St Trinity \| Liviti (1)
-
-Haszno Score: **68**/100
-
-- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
 
 ## StackAdapt (2)
 
@@ -408,10 +403,10 @@ Haszno Score: **64**/100
 
 ## Welo Global (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [MSR Project - Chinese Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/790302) – Australia · remote · **81**
-- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **76**
+- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **74**
 
 ## Zone &amp;\#038; Co (1)
 

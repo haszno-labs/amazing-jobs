@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-22 open jobs · 12 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+21 open jobs · 12 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,7 +36,7 @@ Haszno Score: **77**/100
 
 - [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – New Zealand · **77** · 🆕
 
-## Halter (8)
+## Halter (7)
 
 Haszno Score: **73**/100
 
@@ -47,7 +47,6 @@ Haszno Score: **73**/100
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **71**
 - [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **71**
 - [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **71**
-- [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **69**
 
 ## HighlightTA (1)
 

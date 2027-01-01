@@ -1,14 +1,15 @@
 # Colombia – Kolumbia
 
-100 open jobs · 55 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
+101 open jobs · 55 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Applaudo – Colombia · **77** · 🆕
+- [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Hook + Ladder Digital – Colombia · **70** · 🆕
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Check Point Software – Colombia · **77** · 🆕
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Getaway Travel Agency – Colombia · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
-- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -23,10 +24,11 @@ Haszno Score: **70**/100
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67**
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **72**
 
-## Applaudo (2)
+## Applaudo (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Colombia · **77** · 🆕
 - [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **72**
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
 
@@ -42,11 +44,12 @@ Haszno Score: **65**/100
 
 - [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Colombia · **65**
 
-## Check Point Software (1)
+## Check Point Software (2)
 
-Haszno Score: **68**/100
+Haszno Score: **74**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **68**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77** · 🆕
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
 
 ## Codekeeper (1)
 
@@ -116,14 +119,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – Colombia · **73** · 🆕
-
-## Gorilla Logic (2)
-
-Haszno Score: **68**/100
-
-- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **68**
-- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **68**
+- [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – Colombia · **73**
 
 ## Growth Acceleration Partners (1)
 
@@ -137,6 +133,12 @@ Haszno Score: **71**/100
 
 - [Junior Social Media Video Editor](https://haszno.com/hu/allasok/kulso/783753) – Colombia · **73**
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **68**
+
+## Hook + Ladder Digital (1)
+
+Haszno Score: **70**/100
+
+- [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Colombia · **70** · 🆕
 
 ## HOTELES DECAMERON COLOMBIA S. A. S. (1)
 
@@ -191,7 +193,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Colombia · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Colombia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
@@ -350,9 +352,9 @@ Haszno Score: **63**/100
 
 ## The Ward Law Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **68**
+- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **66**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **66**
 
 ## Tradeview Markets (1)

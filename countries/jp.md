@@ -1,13 +1,21 @@
 # Japan – Japán
 
-44 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+53 open jobs · 32 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Bjak – Japan · **80** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Bjak – Japan · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Bjak – Japan · **80** · 🆕
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822551) – Bjak – Japan · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822660) – Bjak – Japan · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Bjak – Japan · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Bjak – Japan · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Bjak – Japan · **80** · 🆕
+- [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Instructure – Japan · remote · **87** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Welo Global – Japan · remote · **81** · 🆕
-- [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -53,10 +61,18 @@ Haszno Score: **81**/100
 - [Compliance Lead, Japan](https://haszno.com/hu/allasok/kulso/790433) – Japan · remote · **82**
 - [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80**
 
-## BJAK (1)
+## Bjak (9)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Japan · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Japan · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Japan · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822660) – Japan · **80** · 🆕
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822551) – Japan · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Japan · **80** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Japan · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Japan · **80** · 🆕
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
 
 ## Celebal Technologies (3)
@@ -81,10 +97,10 @@ Haszno Score: **73**/100
 
 ## Colt Technology Services (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Customer Solution Team (CST) Manager](https://haszno.com/hu/allasok/kulso/781547) – Roppongi, Tokyo, Japan · remote · **82**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **80**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **75**
 
 ## Comet Plasma Control Technologies (1)
 
@@ -102,7 +118,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Japan · remote · **80** · 🆕
+- [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Japan · remote · **80**
 
 ## Deccan AI (1)
 
@@ -118,10 +134,10 @@ Haszno Score: **68**/100
 
 ## FunkyCorp (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
-- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
+- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **68**
 
 ## GitLab (2)
 
@@ -141,6 +157,12 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
+
+## Instructure (1)
+
+Haszno Score: **87**/100
+
+- [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Japan · remote · **87** · 🆕
 
 ## Keywords Studios Plc (6)
 

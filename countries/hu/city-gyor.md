@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 78/100
+70 open jobs · 49 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,9 +25,9 @@ Haszno Score: **76**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **73**
 
 ## Bennovum Kft. (1)
 
@@ -104,13 +104,6 @@ Haszno Score: **78**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/781585) – Győr · **78**
 
-## Flowtrio Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **76**
-- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **76**
-
 ## Grantool Kft. (1)
 
 Haszno Score: **70**/100
@@ -132,9 +125,9 @@ Haszno Score: **73**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Győr · **78**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Győr · **73**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -208,10 +201,10 @@ Haszno Score: **81**/100
 
 ## Matusz Vad Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **80**
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **84**
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **79**
 
 ## Medicare Zrt. (1)
 

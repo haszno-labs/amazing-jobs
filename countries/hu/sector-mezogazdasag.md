@@ -1,8 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 77/100
+30 open jobs · 25 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Elso Agrarbiztositasi Portal Kft. – Hungary · **70** · 🆕
 
 ## Agrargep (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **73**
+
+## Elso Agrarbiztositasi Portal Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Hungary · **70** · 🆕
 
 ## Faber Kft. (1)
 
@@ -54,9 +64,9 @@ Haszno Score: **73**/100
 
 ## Istroseed Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **70**
+- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **65**
 
 ## Kisalfoldi Mg Zrt. (1)
 
@@ -78,17 +88,17 @@ Haszno Score: **70**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
 
 ## Nyirsegviz Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **79**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
 
 ## Pest Megyei Kormányhivatal (2)
 

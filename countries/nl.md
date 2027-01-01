@@ -1,14 +1,19 @@
 # Netherlands – Hollandia
 
-183 open jobs · 71 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+185 open jobs · 70 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Bjak – Netherlands · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Bjak – Netherlands · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Bjak – Netherlands · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Bjak – Netherlands · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Bjak – Netherlands · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Bjak – Netherlands · **80** · 🆕
+- [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Samsara – Netherlands · remote · **80** · 🆕
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Grafana Labs – Netherlands · remote · **80** · 🆕
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – PSI CRO – Netherlands · **80** · 🆕
-- [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Wellspring – Netherlands · **73** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -69,31 +74,30 @@ Haszno Score: **75**/100
 
 - [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75**
 
-## Axon (1)
-
-Haszno Score: **70**/100
-
-- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **70**
-
 ## Beyond (1)
 
 Haszno Score: **70**/100
 
 - [Solutions Architect, Google Cloud](https://haszno.com/hu/allasok/kulso/784118) – Netherlands · **70**
 
-## BJAK (2)
+## Bjak (8)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Netherlands · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Netherlands · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Netherlands · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Netherlands · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Netherlands · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Netherlands · **80** · 🆕
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **69**
 
-## Chainguard (2)
+## Chainguard (1)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **73**
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
 ## commercetools (1)
 
@@ -182,16 +186,13 @@ Haszno Score: **65**/100
 
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **65**
 
-## GitLab (6)
+## GitLab (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **76**
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **73**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **74**
-- [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
-- [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 
 ## Grafana Labs (4)
 
@@ -396,7 +397,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – Netherlands · **80** · 🆕
+- [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – Netherlands · **80**
 
 ## Qargo (1)
 
@@ -437,10 +438,11 @@ Haszno Score: **70**/100
 - [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **68**
 - [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **73**
 
-## Samsara (1)
+## Samsara (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80** · 🆕
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
 
 ## Sopra Steria (2)
@@ -533,7 +535,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Netherlands · **73** · 🆕
+- [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Netherlands · **73**
 
 ## Welo Global (1)
 

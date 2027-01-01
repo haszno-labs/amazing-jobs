@@ -1,17 +1,23 @@
 # Singapore – Szingapúr
 
-92 open jobs · 53 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+97 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Bjak – Singapore · **80** · 🆕
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822605) – Bjak – Singapore · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Bjak – Singapore · **80** · 🆕
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Bjak – Singapore · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822706) – Bjak – Singapore · **80** · 🆕
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Codex Solutions – Singapore · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Codex Solutions – Singapore · **70** · 🆕
 - [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Codex Solutions – Singapore · **72** · 🆕
 - [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Codex Solutions – Singapore · **70** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Codex Solutions – Singapore · **70** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Codex Solutions – Singapore · **70** · 🆕
+- [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Arize AI – Singapore · remote · **76** · 🆕
 - [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – GovTech Singapore – Singapore · **66** · 🆕
 - [Senior Algorithm Application Engineer](https://haszno.com/hu/allasok/kulso/810181) – Remote People – Singapore · **75** · 🆕
 
@@ -27,11 +33,12 @@ Haszno Score: **60**/100
 
 - [AI Engineering Consultant (Based in Singapore)](https://haszno.com/hu/allasok/kulso/673598) – Singapore · **60**
 
-## Arize AI (1)
+## Arize AI (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Singapore · remote · **75**
+- [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Singapore · remote · **76** · 🆕
+- [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Singapore · remote · **78**
 
 ## AsiaLocalize (2)
 
@@ -47,15 +54,20 @@ Haszno Score: **82**/100
 - [Complaint Analysis Manager](https://haszno.com/hu/allasok/kulso/790432) – Singapore · remote · **82**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82**
 
-## BJAK (7)
+## Bjak (12)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822706) – Singapore · **80** · 🆕
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Singapore · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Singapore · **80** · 🆕
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822605) – Singapore · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Singapore · **80** · 🆕
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **73**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **71**
-- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **73**
+- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **71**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **69**
 
@@ -227,10 +239,10 @@ Haszno Score: **73**/100
 
 ## OKX (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
-- [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **73**
+- [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **68**
 - [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **66**
 
 ## Paddle (1)
@@ -259,9 +271,9 @@ Haszno Score: **71**/100
 
 ## Reddit (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **79**
+- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **77**
 
 ## Remote People (2)
 
@@ -327,19 +339,18 @@ Haszno Score: **82**/100
 
 ## TikTok (4)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **70**
+- [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **65**
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **63**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **63**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **63**
 
-## User Experience Researchers Pte Ltd (2)
+## User Experience Researchers Pte Ltd (1)
 
 Haszno Score: **76**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **76**
-- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **76**
 
 ## Vertis Digital (1)
 

@@ -3378,11 +3378,12 @@ Haszno Score: **62**/100
 
 - [Brand manager - Beauty segment](https://haszno.com/hu/allasok/kulso/591999) – Námestie Mateja Korvína 1, Bratislava · **62**
 
-## BizLink Group (1)
+## BizLink Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
-- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – Greater Trencin Area · **71** · 🆕
+- [IT Service Desk Team Leader - Europe ( Ilava)](https://haszno.com/hu/allasok/kulso/821782) – Stará Turá · **76**
+- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – Greater Trencin Area · **74**
 
 ## BizLink Industry Slovakia spol. s r. o. (5)
 
@@ -4622,9 +4623,9 @@ Haszno Score: **81**/100
 
 ## Ciklum (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **80**
+- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **75**
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **73**
 - [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **73**
 
@@ -5162,12 +5163,12 @@ Haszno Score: **79**/100
 
 ## Covestro (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78** · 🆕
-- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78** · 🆕
+- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78**
+- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78**
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **73**
-- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **78**
+- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **73**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
 
 ## Covestro (Slovakia) Services s. r. o. (13)
@@ -5602,9 +5603,9 @@ Haszno Score: **74**/100
 
 ## Dalux (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73**
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **68**
 
 ## DAMANY s.r.o. (1)
 
@@ -7049,10 +7050,11 @@ Haszno Score: **76**/100
 
 - [Hľadáme obchodníka. Nie na chvíľu, ale na roky. Stredné Slovensko](https://haszno.com/hu/allasok/kulso/576460) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **76**
 
-## DXC Technology (8)
+## DXC Technology (9)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82** · 🆕
 - [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **75**
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **75**
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80**

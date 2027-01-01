@@ -1,6 +1,6 @@
 # Veresegyház · Hungary – Magyarország
 
-20 open jobs · 10 companies · Haszno Score 80/100
+21 open jobs · 10 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,10 +37,11 @@ Haszno Score: **84**/100
 
 - [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Veresegyház · **84**
 
-## Mind-Diák Iskolaszövetkezet (7)
+## Mind-Diák Iskolaszövetkezet (8)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88**
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88**
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **73**

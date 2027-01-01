@@ -1,8 +1,12 @@
 # Szekszárd · Hungary – Magyarország
 
-15 open jobs · 14 companies · Haszno Score 76/100
+16 open jobs · 15 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Mads Marton Aron Iskolaszövetkezet – Szekszárd · **85** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -24,15 +28,21 @@ Haszno Score: **70**/100
 
 ## Interspar (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **68**
+- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **65**
 
 ## Kek Madar Alapítvány (1)
 
 Haszno Score: **73**/100
 
 - [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **73**
+
+## Mads Marton Aron Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85** · 🆕
 
 ## Magyar Posta Zrt. (1)
 
@@ -54,9 +64,9 @@ Haszno Score: **73**/100
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **78**
+- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **81**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 

@@ -1,8 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-728 open jobs · 379 companies · Haszno Score 73/100
+730 open jobs · 381 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -393,9 +398,9 @@ Haszno Score: **79**/100
 
 ## Ciklum (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **80**
+- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **75**
 - [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **73**
 
 ## Clarios (1)
@@ -567,6 +572,12 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Prijímací technik / prijímacia technička – motoservis](https://haszno.com/hu/allasok/kulso/578873) – Dlhá 393/1, Šamorín · **79**
+
+## DXC Technology (1)
+
+Haszno Score: **82**/100
+
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82** · 🆕
 
 ## Easy Check, s.r.o. (1)
 
@@ -1307,6 +1318,12 @@ Haszno Score: **70**/100
 - [Inžinier/ka systému kvality](https://haszno.com/hu/allasok/kulso/564295) – Kechnec · **73**
 - [Inžinier/ka procesnej kvality](https://haszno.com/hu/allasok/kulso/556478) – Kechnec · **71**
 - [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **73**
+
+## Magna International (1)
+
+Haszno Score: **78**/100
+
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78** · 🆕
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (2)
 

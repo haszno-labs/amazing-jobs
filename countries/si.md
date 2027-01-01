@@ -116,9 +116,9 @@ Haszno Score: **62**/100
 
 ## Celtra (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **73**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **68**
 
 ## Cinkarna Celje d.d. (6)
 

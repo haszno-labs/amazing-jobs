@@ -1,15 +1,18 @@
 # South Korea – Dél-Korea
 
-36 open jobs · 22 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+39 open jobs · 21 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – Bjak – South Korea · **80** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – Bjak – South Korea · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – Bjak – South Korea · **80** · 🆕
+- [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – Bjak – South Korea · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – Bjak – South Korea · **80** · 🆕
 - [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **73** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
-- [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – Welo Global – South Korea · remote · **61** · 🆕
-- [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
 
 ## Aghanim (1)
 
@@ -23,10 +26,15 @@ Haszno Score: **69**/100
 
 - [Generative AI Systems Developer](https://haszno.com/hu/allasok/kulso/815579) – Seoul, South Korea · **69**
 
-## BJAK (7)
+## Bjak (12)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – South Korea · **80** · 🆕
+- [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – South Korea · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – South Korea · **80** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – South Korea · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – South Korea · **80** · 🆕
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **71**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **73**
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **73**
@@ -45,7 +53,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – South Korea · **77** · 🆕
+- [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – South Korea · **77**
 
 ## Danaher (1)
 
@@ -107,9 +115,9 @@ Haszno Score: **70**/100
 
 ## ICEYE (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **78**
+- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **73**
 
 ## Inco Network (1)
 
@@ -129,13 +137,6 @@ Haszno Score: **73**/100
 
 - [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **73**
 
-## Precision Medicine Group (2)
-
-Haszno Score: **76**/100
-
-- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **76**
-- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **76**
-
 ## SiTime (1)
 
 Haszno Score: **73**/100
@@ -144,15 +145,15 @@ Haszno Score: **73**/100
 
 ## Toss (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Seoul, South Korea · **72**
-- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **72**
+- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **67**
 
 ## Welo Global (3)
 
 Haszno Score: **73**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81** · 🆕
-- [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61** · 🆕
+- [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61**
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **76**

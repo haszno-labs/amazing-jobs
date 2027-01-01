@@ -6,9 +6,9 @@
 
 ## FYUL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **75**
+- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **73**
 
 ## Reģ. Nr. 2919902697 (1)
 

@@ -1,21 +1,21 @@
 # Switzerland – Svájc
 
-248 open jobs · 36 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+255 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Expleo Technology – Switzerland · **70** · 🆕
+- [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Eth – Zurich · **75** · 🆕
+- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Eth – Zurich · **75** · 🆕
+- [Machine Learning Engineer\: Network Telemetry &amp; Path Prediction](https://haszno.com/hu/allasok/kulso/823290) – Eth – Zurich · **75** · 🆕
+- [Systems Engineering / Storage Engineer](https://haszno.com/hu/allasok/kulso/823294) – Eth – Zurich · **75** · 🆕
+- [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Eth – Zurich · **75** · 🆕
+- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Eth – Zurich · **75** · 🆕
+- [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Eth – Zurich · **75** · 🆕
 - [Assistant Procurement Manager - Rigid Packaging](https://haszno.com/hu/allasok/kulso/820604) – Nestlé – Elvetia · **78** · 🆕
 - [Teamleiter\:in Baustellensicherheit](https://haszno.com/hu/allasok/kulso/820648) – SBB CFF FFS – Elvetia · **76** · 🆕
-- [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
-- [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – baseVISION – Switzerland · **70** · 🆕
-- [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Nestlé – Elvetia · **78** · 🆕
-- [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Nestlé – Elvetia · **76** · 🆕
-- [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Nestlé – Elvetia · **76** · 🆕
-- [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – UBS – Elvetia · **76** · 🆕
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Nestlé – Elvetia · **76** · 🆕
-- [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
 
 ## ABB (20)
 
@@ -82,7 +82,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – Switzerland · **70** · 🆕
+- [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – Switzerland · **70**
 
 ## Bini's Travel (3)
 
@@ -117,6 +117,24 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **78**
+
+## Eth (7)
+
+Haszno Score: **75**/100
+
+- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Zurich · **75** · 🆕
+- [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Zurich · **75** · 🆕
+- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Zurich · **75** · 🆕
+- [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Zurich · **75** · 🆕
+- [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Zurich · **75** · 🆕
+- [Systems Engineering / Storage Engineer](https://haszno.com/hu/allasok/kulso/823294) – Zurich · **75** · 🆕
+- [Machine Learning Engineer\: Network Telemetry &amp; Path Prediction](https://haszno.com/hu/allasok/kulso/823290) – Zurich · **75** · 🆕
+
+## Expleo Technology (1)
+
+Haszno Score: **70**/100
+
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Switzerland · **70** · 🆕
 
 ## FOXJOBS AG (1)
 
@@ -156,17 +174,17 @@ Haszno Score: **66**/100
 
 ## Nestlé (36)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Assistant Procurement Manager - Rigid Packaging](https://haszno.com/hu/allasok/kulso/820604) – Elvetia · **78** · 🆕
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76** · 🆕
-- [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76** · 🆕
-- [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Elvetia · **76** · 🆕
-- [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Elvetia · **78** · 🆕
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76**
+- [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76**
+- [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Elvetia · **76**
+- [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Elvetia · **78**
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78**
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **74**
-- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
-- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
+- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **76**
+- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76**
 - [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **73**
 - [Chef de Partie](https://haszno.com/hu/allasok/kulso/617465) – Elvetia · **71**
 - [Crew Leiter/-in Special Products](https://haszno.com/hu/allasok/kulso/617460) – Elvetia · **73**
@@ -221,7 +239,7 @@ Haszno Score: **72**/100
 - [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **71**
 - [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **78**
 - [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **76**
-- [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **76**
+- [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **74**
 - [Global Insights Solution Manager - Account Insights](https://haszno.com/hu/allasok/kulso/633522) – Elvetia · **76**
 - [Congresses &amp; Events Manager](https://haszno.com/hu/allasok/kulso/633444) – Elvetia · **74**
 - [Global Strategic Insights Manager — Diagnostics Division](https://haszno.com/hu/allasok/kulso/633443) – Elvetia · **74**
@@ -301,7 +319,7 @@ Haszno Score: **72**/100
 - [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – Elvetia · **76**
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76**
 - [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76**
-- [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
+- [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **74**
 - [Teamleiter\:in Instandhaltung Anlagen](https://haszno.com/hu/allasok/kulso/633524) – Elvetia · **74**
 - [IAM Plattform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/633523) – Elvetia · **74**
 - [Leiter\:in Angebotsmanagement 80% in Stansstad](https://haszno.com/hu/allasok/kulso/621318) – Elvetia · **66**
@@ -385,8 +403,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – Elvetia · **80** · 🆕
-- [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – Elvetia · **76** · 🆕
+- [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – Elvetia · **80**
+- [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – Elvetia · **76**
 - [Proxy Voting - Securities Specialist (temp 6 months)](https://haszno.com/hu/allasok/kulso/710127) – Elvetia · **73**
 - [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/710126) – Elvetia · **73**
 - [Project Support – Fund Migration 80-100%- Temporary…](https://haszno.com/hu/allasok/kulso/710116) – Elvetia · **73**
@@ -420,17 +438,11 @@ Haszno Score: **65**/100
 
 - [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **65**
 
-## Veeam Software (1)
-
-Haszno Score: **73**/100
-
-- [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **73**
-
 ## Vertosoft (1)
 
 Haszno Score: **75**/100
 
-- [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Fully, Valais, Switzerland · remote · **75** · 🆕
+- [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Fully, Valais, Switzerland · remote · **75**
 
 ## Workiva (1)
 

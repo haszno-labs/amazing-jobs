@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,107 open jobs · 559 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,108 open jobs · 559 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1632,11 +1632,12 @@ Haszno Score: **71**/100
 - [Leader/-ka oddelenia SKI-SNOW-BIKE v INTERSPORT Avion Bratislava](https://haszno.com/hu/allasok/kulso/579312) – Bratislava · **68**
 - [Leader predaja v oddelení Outdoor + Running - INTERSPORT Avion – Pridaj sa k nám](https://haszno.com/hu/allasok/kulso/575057) – Bratislava · **73**
 
-## IQVIA (1)
+## IQVIA (2)
 
 Haszno Score: **80**/100
 
-- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **80**
+- [International Project Support Coordinator](https://haszno.com/hu/allasok/kulso/821781) – Bratislava · **82**
+- [IQVIA Biotech - Line Manager - Global Site Activation](https://haszno.com/hu/allasok/kulso/792448) – Bratislava · **78**
 
 ## IRON MOUNTAIN SLOVAKIA, s.r.o. (1)
 
@@ -1880,9 +1881,9 @@ Haszno Score: **69**/100
 
 ## Legend (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **71**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **69**
 
 ## Lekárne Dr.Max (1)
@@ -2998,10 +2999,10 @@ Haszno Score: **79**/100
 
 ## Siemens (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **78**
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **82**
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **77**
 - [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **78**
 
 ## Siemens Slovensko (12)
@@ -3651,10 +3652,10 @@ Haszno Score: **62**/100
 
 ## Vertiv (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Material Management Analyst](https://haszno.com/hu/allasok/kulso/792443) – Nové Mesto nad Váhom · **82**
-- [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **78**
+- [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **73**
 
 ## Vertiv Slovakia, a. s. (8)
 

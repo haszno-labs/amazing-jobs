@@ -3331,10 +3331,10 @@ Haszno Score: **83**/100
 
 ## Welo Global (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **81**
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **81**
 
 ## Westfield FC (1)
 

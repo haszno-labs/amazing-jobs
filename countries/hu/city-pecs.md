@@ -1,8 +1,18 @@
 # Pécs · Hungary – Magyarország
 
-60 open jobs · 42 companies · Haszno Score 78/100
+66 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **81** · 🆕
+- [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
+- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
+- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 
 ## Anitaliamo Kft. (1)
 
@@ -28,12 +38,6 @@ Haszno Score: **73**/100
 
 - [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **73**
 
-## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
-
-Haszno Score: **73**/100
-
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **73**
-
 ## Cnc Partner Kft. (1)
 
 Haszno Score: **73**/100
@@ -42,23 +46,24 @@ Haszno Score: **73**/100
 
 ## Concentrix (9)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/814931) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/814930) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
-- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **78**
-- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84**
+- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **73**
+- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **79**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **77**
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **77**
 
-## Csm Architect Szolgáltató és Tanacsado Kft. (1)
+## Csm Architect Szolgáltató és Tanacsado Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **78**
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Pécs · **81** · 🆕
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **81**
 
 ## Decathlon (4)
 
@@ -96,9 +101,9 @@ Haszno Score: **73**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **78**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **73**
 
 ## Harman Professional Kft. (1)
 
@@ -121,9 +126,25 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **78**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **83**
+
+## M Tech Forgacsolo Kft. (4)
+
+Haszno Score: **81**/100
+
+- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – Pécs · **81** · 🆕
+- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – Pécs · **81** · 🆕
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – Pécs · **81** · 🆕
+- [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – Pécs · **81** · 🆕
+
+## Mads Marton Aron Iskolaszövetkezet (2)
+
+Haszno Score: **85**/100
+
+- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Pécs · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Pécs · **85** · 🆕
 
 ## Magyar Allamkincstar (1)
 

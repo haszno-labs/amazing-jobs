@@ -12,9 +12,9 @@ Haszno Score: **85**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **80**
+- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **78**
 
 ## Lidl (1)
 

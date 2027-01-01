@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-959 open jobs · 380 companies · Haszno Score 59/100
+958 open jobs · 380 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,14 +10,13 @@ Haszno Score: **56**/100
 
 - [Хигиенист](https://haszno.com/hu/allasok/kulso/543188) – София · **56**
 
-## Appfire (4)
+## Appfire (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/766139) – Bulgaria · remote · **78**
 - [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78**
 - [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **73**
-- [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 
@@ -318,10 +317,10 @@ Haszno Score: **64**/100
 
 ## Smartsheet (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **78**
-- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **78**
+- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **76**
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **71**
 
 ## SoftwareOne (1)

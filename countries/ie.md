@@ -1,11 +1,17 @@
 # Ireland – Írország
 
-50 open jobs · 38 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+56 open jobs · 38 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Bjak – Ireland · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Bjak – Ireland · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Bjak – Ireland · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Bjak – Ireland · **80** · 🆕
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
 - [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
 - [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Freebird Club – Ireland · **70** · 🆕
@@ -18,16 +24,16 @@ Haszno Score: **65**/100
 
 ## Action1 (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **73**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **71**
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **71**
 
 ## AlertMedia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **76**
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **71**
 
 ## AlphaSense (1)
 
@@ -53,10 +59,16 @@ Haszno Score: **71**/100
 
 - [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **71**
 
-## BJAK (2)
+## Bjak (8)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Ireland · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Ireland · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Ireland · **80** · 🆕
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Ireland · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Ireland · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Ireland · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **76**
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **69**
 
@@ -160,9 +172,9 @@ Haszno Score: **68**/100
 
 ## Reddit (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **82**
+- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **80**
 
 ## Rise Technical Recruitment Limited (1)
 

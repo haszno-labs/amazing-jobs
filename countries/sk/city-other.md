@@ -764,7 +764,7 @@
 
 ## Greater Trencin Area (1)
 
-- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
+- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **74**
 
 ## Greater Zilina Area (1)
 
@@ -1811,7 +1811,7 @@
 ## Nitra Region (7)
 
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75**
-- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82**
+- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **77**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – UNIQA Group Services – Nitra Region · **84**
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **77**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **70**

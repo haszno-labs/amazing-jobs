@@ -1,11 +1,15 @@
 # Indonesia – Indonézia
 
-20 open jobs · 15 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+23 open jobs · 14 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Bjak – Indonesia · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Bjak – Indonesia · **80** · 🆕
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Bjak – Indonesia · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Bjak – Indonesia · **80** · 🆕
 - [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Lux Decor Collection – Indonesia · **77** · 🆕
 
 ## AccorHotel (1)
@@ -20,10 +24,14 @@ Haszno Score: **68**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **68**
 
-## BJAK (2)
+## Bjak (6)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Indonesia · **80** · 🆕
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Indonesia · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Indonesia · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Indonesia · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **73**
 
@@ -32,12 +40,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/780581) – Indonesia · remote · **73**
-
-## Codekeeper (1)
-
-Haszno Score: **70**/100
-
-- [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **70**
 
 ## Lifted (an Upwork Company) (1)
 

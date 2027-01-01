@@ -1,12 +1,8 @@
 # Croatia – Horvátország
 
-7 open jobs · 6 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808270) – Mindrift – Croatia · **77** · 🆕
 
 ## Canonical (1)
 
@@ -14,17 +10,11 @@ Haszno Score: **74**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Zagreb, Croatia · remote · **74**
 
-## Global App Testing (1)
-
-Haszno Score: **68**/100
-
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **68**
-
 ## Mindrift (2)
 
 Haszno Score: **75**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808270) – Croatia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808270) – Croatia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **72**
 
 ## SALAX, D.O.O. (1)
@@ -35,9 +25,9 @@ Haszno Score: **64**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **78**
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **80**
 
 ## Welo Global (1)
 

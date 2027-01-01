@@ -1,6 +1,6 @@
 # Ecuador
 
-8 open jobs · 5 companies · Haszno Score 74/100
+9 open jobs · 6 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **80**/100
 
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/785773) – Ecuador · remote · **80**
+
+## Blacksmith Agency (1)
+
+Haszno Score: **76**/100
+
+- [Senior AI Engineer (Remote, Guayaquil)](https://haszno.com/hu/allasok/kulso/821793) – Ecuador · remote · **76**
 
 ## Canonical (1)
 

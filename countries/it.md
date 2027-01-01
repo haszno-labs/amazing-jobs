@@ -1,15 +1,10 @@
 # Italy – Olaszország
 
-4,460 open jobs · 1,138 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,460 open jobs · 1,138 companies · Haszno Score 66/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Mindrift – Italy · **77** · 🆕
-- [Sponsor dedicated Sr CRA I Oncology - Home Based ITA](https://haszno.com/hu/allasok/kulso/808290) – Syneos Health India Private Limited – Italy · **88** · 🆕
 
 ## AB Lavoro (12)
 
@@ -4807,8 +4802,8 @@ Haszno Score: **71**/100
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **72**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **72**
-- [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **72**
-- [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **72**
+- [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **70**
+- [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **70**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **70**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **70**
 
@@ -6090,7 +6085,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Italy · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Italy · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **72**
@@ -6894,3 +6889,17 @@ Haszno Score: **67**/100
 Haszno Score: **62**/100
 
 - [Data Operator](https://haszno.com/hu/allasok/kulso/616100) – Parma (PR) · **62**
+
+## Orienta Filiale di Mirandola (9)
+
+Haszno Score: **61**/100
+
+- [OPERAIO/A TESSILE](https://haszno.com/hu/allasok/kulso/787557) – Carpi (MO) · **66**
+- [OPERAIO/A REPARTO THT](https://haszno.com/hu/allasok/kulso/787556) – Mirandola (MO) · **66**
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/618874) – Mirandola (MO) · **64**
+- [ADDETTO/A PULIZIE PART-TIME](https://haszno.com/hu/allasok/kulso/549980) – Modena (MO) · **59**
+- [OPERAIO/A CNC JUNIOR](https://haszno.com/hu/allasok/kulso/549979) – Reggiolo (RE) · **61**
+- [ADDETTO/A ASSEMBLAGGIO SCHEDE ELETTRONICHE THT](https://haszno.com/hu/allasok/kulso/549978) – Mirandola (MO) · **61**
+- [OPERATORE/TRICE CNC CONOSCENZA AUTOCAD](https://haszno.com/hu/allasok/kulso/549977) – Reggiolo (RE) · **56**
+- [OPERAIO/A CHIMICO JUNIOR](https://haszno.com/hu/allasok/kulso/549976) – Revere (MN) · **56**
+- [ADDETTO/A AL TAGLIO TESSUTI](https://haszno.com/hu/allasok/kulso/549804) – Carpi (MO) · **56**

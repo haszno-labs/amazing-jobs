@@ -1,12 +1,8 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-291 open jobs · 131 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+291 open jobs · 131 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Covestro – Bratislava · **78** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -136,7 +132,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78** · 🆕
+- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **71**
 
 ## Covestro (Slovakia) Services s. r. o. (3)

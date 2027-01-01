@@ -10,11 +10,17 @@ Haszno Score: **75**/100
 
 - [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **75**
 
+## Beck And Partners Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Termelésirányító (Kaposvár)](https://haszno.com/hu/allasok/kulso/823318) – Kaposvár · **85**
+
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **73**
 
 ## H&amp;M (1)
 
@@ -77,12 +83,6 @@ Haszno Score: **77**/100
 Haszno Score: **83**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Kaposvár · **83**
-
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **76**/100
-
-- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **76**
 
 ## Pepco Hungary Kft. (1)
 

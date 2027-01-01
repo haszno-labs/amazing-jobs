@@ -273,9 +273,9 @@ Haszno Score: **65**/100
 
 ## EY (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **79**
 
 ## EY – Ernst &amp; Young (3)
 
@@ -865,10 +865,10 @@ Haszno Score: **70**/100
 
 ## Siemens (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **78**
-- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **82**
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **77**
 
 ## Siemens Slovensko (18)
 

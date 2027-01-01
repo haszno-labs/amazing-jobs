@@ -268,9 +268,9 @@ Haszno Score: **72**/100
 
 ## KONE (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **72**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **67**
 
 ## KRAJSPOL SK, s.r.o. (1)
 

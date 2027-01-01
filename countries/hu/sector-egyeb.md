@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-203 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+204 open jobs · 115 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
 - [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
 
@@ -295,9 +296,9 @@ Haszno Score: **85**/100
 
 ## EPTA GROUP (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **76**
+- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **71**
 - [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **76**
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **76**
 - [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **71**
@@ -305,9 +306,9 @@ Haszno Score: **74**/100
 
 ## Everbridge (1)
 
-Haszno Score: **87**/100
+Haszno Score: **82**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **87**
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Hungary · remote · **82**
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
@@ -656,9 +657,9 @@ Haszno Score: **75**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **70**
 
 ## Smart Ingatlan (2)
 
@@ -666,6 +667,12 @@ Haszno Score: **70**/100
 
 - [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Budapest · **74**
 - [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **66**
+
+## Swibeco SA (1)
+
+Haszno Score: **73**/100
+
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73** · 🆕
 
 ## Syneos Health Commercial Solutions (1)
 

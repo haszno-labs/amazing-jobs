@@ -1,20 +1,16 @@
 # Argentina – Argentína
 
-70 open jobs · 50 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
 - [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
 - [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Mize – Argentina · **75** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Mindrift – Argentina · **77** · 🆕
-- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – MarketFully – Argentina · **75** · 🆕
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Lux Decor Collection – Argentina · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Mindrift – Argentina · **77** · 🆕
 
 ## AgileEngine (1)
 
@@ -60,9 +56,9 @@ Haszno Score: **70**/100
 
 ## Caylent (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **66**
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **64**
 
 ## Codekeeper (1)
 
@@ -160,35 +156,28 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **77** · 🆕
+- [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808275) – Argentina · **77**
 
 ## MarketFully (1)
 
 Haszno Score: **75**/100
 
-- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – Argentina · **75** · 🆕
+- [AI-First Statistician, Predictive Analytics (Contract)](https://haszno.com/hu/allasok/kulso/808268) – Argentina · **75**
 
 ## Mindrift (4)
 
 Haszno Score: **75**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Argentina · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Argentina · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Argentina · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Argentina · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
 
-## Mitto (1)
+## Mize (1)
 
-Haszno Score: **68**/100
-
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **68**
-
-## Mize (2)
-
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Customer Support Specialist - LATAM](https://haszno.com/hu/allasok/kulso/812992) – Argentina · **75** · 🆕
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **68**
 
 ## Pomelo (1)
 
@@ -244,9 +233,9 @@ Haszno Score: **68**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **76**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **78**
 
 ## Stefanini (1)
 
@@ -262,9 +251,9 @@ Haszno Score: **74**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **70**
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **68**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **68**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **68**
 

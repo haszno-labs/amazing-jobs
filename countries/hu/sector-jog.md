@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 52 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+66 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **65**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **65**
 
 ## Beck And Partners Kft. (1)
 
@@ -54,10 +54,10 @@ Haszno Score: **85**/100
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **73**
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **75**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **70**
 
 ## BlackRock (1)
 
@@ -77,12 +77,6 @@ Haszno Score: **85**/100
 
 - [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/599236) – Budapest · **93**
 - [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Budapest · **77**
-
-## Bosch Group (1)
-
-Haszno Score: **64**/100
-
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/603512) – Budapest, , Hungary · **64**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -149,9 +143,9 @@ Haszno Score: **81**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **67**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **62**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
@@ -274,9 +268,9 @@ Haszno Score: **70**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **78**
+- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **73**
 - [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **78**
 
 ## Unicredit Bank Zrt. (1)
@@ -299,9 +293,9 @@ Haszno Score: **75**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**
 
 ## VOIS (3)
 

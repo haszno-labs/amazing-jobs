@@ -1,8 +1,18 @@
 # Pakistan – Pakisztán
 
-30 open jobs · 19 companies · Haszno Score 70/100
+31 open jobs · 20 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Abyss Solutions – Pakistan · **70** · 🆕
+
+## Abyss Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Pakistan · **70** · 🆕
 
 ## AceCPAs (1)
 
@@ -18,9 +28,9 @@ Haszno Score: **65**/100
 
 ## AutoLeap (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **65**
+- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **63**
 
 ## B2B Realty (3)
 
@@ -52,9 +62,9 @@ Haszno Score: **66**/100
 
 ## Founder Institute (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **70**
+- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **65**
 
 ## HR Ways (3)
 
@@ -97,10 +107,10 @@ Haszno Score: **63**/100
 
 ## Motive (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77**
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **72**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **70**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **70**
 

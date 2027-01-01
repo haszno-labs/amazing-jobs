@@ -1,13 +1,8 @@
 # Serbia – Szerbia
 
-1,656 open jobs · 983 companies · Haszno Score 61/100 · 🆕 2 new in 24 h
+1,656 open jobs · 983 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Mindrift – Serbia · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Mindrift – Serbia · **77** · 🆕
 
 ## 3M STR (1)
 
@@ -3649,8 +3644,8 @@ Haszno Score: **59**/100
 
 Haszno Score: **76**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Serbia · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Serbia · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808207) – Serbia · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/802503) – Serbia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793567) – Serbia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **72**
 
@@ -4715,9 +4710,9 @@ Haszno Score: **56**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **79**
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **77**
 - [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **74**
 
 ## Predškolska ustanova Kreativna Kockica (1)
@@ -6387,9 +6382,9 @@ Haszno Score: **59**/100
 
 ## Welo Global (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Serbia · remote · **83**
+- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Serbia · remote · **81**
 
 ## Wersirius Robotics d.o.o. (1)
 

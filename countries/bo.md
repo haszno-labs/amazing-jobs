@@ -1,12 +1,8 @@
 # Bolivia – Bolívia
 
-10 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+10 open jobs · 4 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802508) – Mindrift – Bolivia · **77** · 🆕
 
 ## BairesDev (4)
 
@@ -23,7 +19,7 @@ Haszno Score: **76**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/802638) – Bolivia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802589) – Bolivia · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802508) – Bolivia · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802508) – Bolivia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738352) – Bolivia · **72**
 
 ## Neolytix (1)
@@ -34,6 +30,6 @@ Haszno Score: **70**/100
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **70**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671071) – Bolivia · **68**

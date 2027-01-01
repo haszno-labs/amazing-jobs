@@ -1,16 +1,17 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-164 open jobs · 111 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+165 open jobs · 110 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Swibeco SA – Hungary · **73** · 🆕
+- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Swibeco SA – Hungary · **73** · 🆕
+- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/814936) – NN – Budapest · **77** · 🆕
 - [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Optesz Opus Zrt. – Hungary · **77** · 🆕
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
-- [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Optesz Opus Zrt. – Miskolc · **85** · 🆕
-- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/813823) – Uni Smart Iskolaszövetkezet – Budapest · **81** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -99,9 +100,9 @@ Haszno Score: **81**/100
 
 ## Cityfood Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **73**
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **71**
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
@@ -111,9 +112,9 @@ Haszno Score: **78**/100
 
 ## Cognizant (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **67**
+- [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **72**
 - [French speaking eSignature Customer Support Representative](https://haszno.com/hu/allasok/kulso/400966) – Budapest · **72**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
@@ -124,13 +125,13 @@ Haszno Score: **75**/100
 
 ## Concentrix (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/814931) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/814930) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
-- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **78**
+- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **73**
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **76**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **77**
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
@@ -163,9 +164,9 @@ Haszno Score: **83**/100
 
 ## Doktor Domus Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **70**
+- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **65**
 
 ## Dreher Sorgyarak Zrt. (2)
 
@@ -188,15 +189,15 @@ Haszno Score: **78**/100
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **73**
 
 ## Eaton (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **72**
+- [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **67**
 
 ## EPTA GROUP (2)
 
@@ -227,9 +228,9 @@ Haszno Score: **83**/100
 
 ## Filtrona Filters Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **73**
 
 ## Flextronics International Kft. (1)
 
@@ -278,12 +279,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **70**
-
-## Griffsoft Zrt. (1)
-
-Haszno Score: **72**/100
-
-- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **72**
 
 ## Gws Szolgáltató Iskolaszövetkezet (2)
 
@@ -353,6 +348,13 @@ Haszno Score: **76**/100
 
 - [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **76**
 
+## Mads Marton Aron Iskolaszövetkezet (2)
+
+Haszno Score: **85**/100
+
+- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Budapest · **85** · 🆕
+- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Budapest · **85** · 🆕
+
 ## Magyar Posta Zrt. (2)
 
 Haszno Score: **79**/100
@@ -373,12 +375,6 @@ Haszno Score: **87**/100
 - [Customer Care Executive (25th January start)](https://haszno.com/hu/allasok/kulso/462227) – Budapest · **88**
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **86**
 - [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
-
-## Merck Life Science Kft. (1)
-
-Haszno Score: **65**/100
-
-- [IT Service Desk Agent with German](https://haszno.com/hu/allasok/kulso/601501) – Hungary · **65**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -456,9 +452,9 @@ Haszno Score: **70**/100
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78**
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **73**
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
@@ -495,7 +491,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85** · 🆕
+- [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85**
 - [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77** · 🆕
 - [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **80**
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **70**
@@ -548,17 +544,11 @@ Haszno Score: **71**/100
 
 - [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Százhalombatta · **71**
 
-## Rockwool Hungary Kft. (1)
+## Rosenberger Automotive Cabling Kft. (1)
 
 Haszno Score: **70**/100
 
-- [Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/366692) – Tapolca · **70**
-
-## Rosenberger Automotive Cabling Kft. (1)
-
-Haszno Score: **75**/100
-
-- [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Jászberény · **75**
+- [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Jászberény · **70**
 
 ## Sales Consulting (1)
 
@@ -583,6 +573,13 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Contractor- Travel and Customer Service Coordinator-Hungary](https://haszno.com/hu/allasok/kulso/442631) – Hungary · remote · **71**
+
+## Swibeco SA (2)
+
+Haszno Score: **73**/100
+
+- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73** · 🆕
+- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73** · 🆕
 
 ## The HEINEKEN Company (1)
 
@@ -611,12 +608,12 @@ Haszno Score: **73**/100
 
 ## Transcom Hungary Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **81**
-- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **81**
-- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **81**
-- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **81**
+- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **79**
+- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **79**
+- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **79**
+- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **79**
 
 ## Transcosmos Kft. (1)
 
@@ -634,7 +631,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/813823) – Budapest · **81** · 🆕
+- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/813823) – Budapest · **81**
 
 ## Unisys (2)
 
@@ -711,7 +708,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80** · 🆕
+- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80**
 
 ## Wise (1)
 

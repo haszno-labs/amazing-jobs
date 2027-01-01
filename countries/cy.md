@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-13 open jobs · 8 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+12 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,16 +16,15 @@ Haszno Score: **81**/100
 
 ## Foundever (1)
 
-Haszno Score: **75**/100
-
-- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **75**
-
-## HyperHug (2)
-
 Haszno Score: **70**/100
 
+- [Swedish Customer Advisor for a Telecommunications Provider - Cyprus (Remote, Cy](https://haszno.com/hu/allasok/kulso/752306) – Cyprus · **70**
+
+## HyperHug (1)
+
+Haszno Score: **69**/100
+
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **69**
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
 
 ## Mayflower (1)
 

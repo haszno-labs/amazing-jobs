@@ -1,14 +1,14 @@
 # Egypt – Egyiptom
 
-26 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+27 open jobs · 21 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – COGNNA – Egypt · **54** · 🆕
 - [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Future Group – Egypt · **78** · 🆕
 - [Sales Supervisor - Upper Egypt](https://haszno.com/hu/allasok/kulso/813069) – Abbott – Egypt · **77** · 🆕
-- [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – GamaLearn – Egypt · **70** · 🆕
 
 ## Abbott (1)
 
@@ -29,11 +29,12 @@ Haszno Score: **77**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/780579) – Cairo, Egypt · **78**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **76**
 
-## COGNNA (1)
+## COGNNA (2)
 
-Haszno Score: **70**/100
+Haszno Score: **64**/100
 
-- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **70**
+- [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – Egypt · **54** · 🆕
+- [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **73**
 
 ## Dawam Business Solutions (1)
 
@@ -71,7 +72,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – Egypt · **70** · 🆕
+- [Agentic AI Engineer (Egypt)](https://haszno.com/hu/allasok/kulso/808288) – Egypt · **70**
 
 ## HYPR Service (1)
 

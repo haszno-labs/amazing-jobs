@@ -1,13 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-511 open jobs · 256 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+511 open jobs · 256 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Sales Representative CZ/SK Vileda Professional ( F/M/D)](https://haszno.com/hu/allasok/kulso/812105) – Freudenberg Home and Cleaning Solutions – Slovakia · remote · **75** · 🆕
-- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – BizLink Group – Greater Trencin Area · **71** · 🆕
 
 ## 1.day s.r.o. (7)
 
@@ -233,9 +232,9 @@ Haszno Score: **78**/100
 
 ## BizLink Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – Greater Trencin Area · **71** · 🆕
+- [Jr. Account Manager](https://haszno.com/hu/allasok/kulso/805378) – Greater Trencin Area · **74**
 
 ## BL INT, s. r. o. (1)
 
@@ -400,9 +399,9 @@ Haszno Score: **59**/100
 
 ## Dalux (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73**
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **68**
 
 ## De Jong Slovakia, s. r. o. (1)
 
@@ -765,9 +764,9 @@ Haszno Score: **79**/100
 
 ## iSTYLE Slovakia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **73**
+- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **68**
 
 ## JAKAB Komárom, s. r. o. (1)
 
@@ -1667,9 +1666,9 @@ Haszno Score: **78**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – Nitra Region · **82**
+- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – Nitra Region · **77**
 
 ## UNITED BRANDS SLOVAKIA, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-48 open jobs · 36 companies · Haszno Score 74/100
+49 open jobs · 37 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Administrative Support Pharma (Bratislava)](https://haszno.com/hu/allasok/kulso/546750) – Einsteinova 33, Petržalka, Bratislava · **76**
+
+## BizLink Group (1)
+
+Haszno Score: **76**/100
+
+- [IT Service Desk Team Leader - Europe ( Ilava)](https://haszno.com/hu/allasok/kulso/821782) – Stará Turá · **76**
 
 ## ČSOB Finančná skupina (1)
 

@@ -1,13 +1,8 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+22 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808180) – Mindrift – Ukraine · **77** · 🆕
-- [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Description Ciklum – Ukraine · **77** · 🆕
 
 ## Alcor (1)
 
@@ -43,7 +38,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Ukraine · **77** · 🆕
+- [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Ukraine · **77**
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77**
 
 ## EverAI (1)
@@ -51,12 +46,6 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
-
-## Fluent Trade Technologies (1)
-
-Haszno Score: **71**/100
-
-- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **71**
 
 ## GT (1)
 
@@ -68,7 +57,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808180) – Ukraine · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808180) – Ukraine · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **72**
 
 ## Nextiva (2)

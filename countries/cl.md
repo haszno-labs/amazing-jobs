@@ -1,6 +1,6 @@
 # Chile
 
-27 open jobs · 17 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+28 open jobs · 17 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,10 +21,11 @@ Haszno Score: **73**/100
 - [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73**
 - [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73**
 
-## Blacksmith Agency (4)
+## Blacksmith Agency (5)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [AI Agent Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/821791) – Chile · remote · **76**
 - [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **74**
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **69**

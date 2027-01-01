@@ -1,8 +1,15 @@
 # Vietnam – Vietnám
 
-18 open jobs · 13 companies · Haszno Score 74/100
+22 open jobs · 13 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822596) – Bjak – Vietnam · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822645) – Bjak – Vietnam · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822656) – Bjak – Vietnam · **80** · 🆕
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/822680) – Bjak – Vietnam · **80** · 🆕
 
 ## Aghanim (1)
 
@@ -24,19 +31,23 @@ Haszno Score: **78**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **78**
+- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **73**
 - [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **73**
 
-## BJAK (5)
+## Bjak (9)
 
 Haszno Score: **77**/100
 
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/822680) – Vietnam · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822656) – Vietnam · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822645) – Vietnam · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822596) – Vietnam · **80** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – Vietnam · remote · **76**
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **78**
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **78**
-- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **76**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **73**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **73**
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **71**
 - [Business Unit Head, Vietnam](https://haszno.com/hu/allasok/kulso/737374) – Vietnam · remote · **76**
 
 ## Cosmox (1)
@@ -59,9 +70,9 @@ Haszno Score: **82**/100
 
 ## Hach (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Vietnam · **68**
+- [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Vietnam · **66**
 
 ## ITR VN (1)
 

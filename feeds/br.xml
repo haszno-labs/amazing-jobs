@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T23:11:26.973Z</updated>
+  <updated>2027-01-01T10:24:33.415Z</updated>
+  <entry>
+    <title>Senior Backend Software Engineer | CX Tech – Wellhub</title>
+    <id>https://haszno.com/hu/allasok/kulso/824297</id>
+    <link href="https://haszno.com/hu/allasok/kulso/824297"/>
+    <published>2027-01-01T01:27:35.000Z</published>
+    <updated>2027-01-01T01:27:35.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Arquiteto(a) de Soluções de Software – MJV INNOVATION</title>
     <id>https://haszno.com/hu/allasok/kulso/817609</id>
@@ -397,13 +405,5 @@
     <published>2026-12-30T13:41:21.000Z</published>
     <updated>2026-12-30T13:41:21.000Z</updated>
     <summary>Brazil · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Desenvolvedor(a) Mobile (Ionic/Angular) – MJV INNOVATION</title>
-    <id>https://haszno.com/hu/allasok/kulso/793700</id>
-    <link href="https://haszno.com/hu/allasok/kulso/793700"/>
-    <published>2026-12-30T13:15:49.000Z</published>
-    <updated>2026-12-31T23:11:26.973Z</updated>
-    <summary>Brazil · Haszno Score 75/100</summary>
   </entry>
 </feed>

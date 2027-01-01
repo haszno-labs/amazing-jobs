@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 22 companies · Haszno Score 77/100
+34 open jobs · 22 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **70**/100
 
 ## Nyir Lift Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **70**
+- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **75**
 
 ## Nyíregyházi Tankerületi Központ (1)
 
@@ -104,10 +104,10 @@ Haszno Score: **68**/100
 
 ## Nyirsegviz Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **79**
-- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **79**
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **81**
 
 ## Opus Titasz Zrt. (2)
 
@@ -124,11 +124,11 @@ Haszno Score: **90**/100
 
 ## Raiffeisen Bank Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **78**
 - [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **78**
-- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **80**
+- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **75**
 
 ## Real Fem Bt. (1)
 

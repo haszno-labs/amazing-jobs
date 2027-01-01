@@ -1,19 +1,12 @@
 # Greece – Görögország
 
-28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Welo Global – Greece · **80** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Mindrift – Greece · **77** · 🆕
-
-## 3Y Health (1)
-
-Haszno Score: **70**/100
-
-- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **70**
 
 ## Accenture Greece (1)
 
@@ -61,10 +54,10 @@ Haszno Score: **78**/100
 
 ## iKnowHow S.A. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **68**
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **68**
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **66**
 
 ## Keyvoto (3)
 
@@ -85,7 +78,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Greece · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808181) – Greece · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798358) – Greece · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/788403) – Greece · **77**
 

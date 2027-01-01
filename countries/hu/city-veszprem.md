@@ -126,16 +126,16 @@ Haszno Score: **86**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **85**
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **80**
 
 ## OPSWAT (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80**
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **69**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
 
 ## Orszagos Verellato Szolgalat (1)

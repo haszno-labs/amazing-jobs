@@ -1,11 +1,15 @@
 # Austria – Ausztria
 
-387 open jobs · 51 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+391 open jobs · 51 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Bjak – Austria · **80** · 🆕
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820586) – Voestalpine – Austria · **78** · 🆕
 - [Junior SAP Application Specialist (m/w/d) - befristet](https://haszno.com/hu/allasok/kulso/820590) – Voestalpine – Austria · **76** · 🆕
 - [Ferialjob Forschung Saison 2027](https://haszno.com/hu/allasok/kulso/820592) – Voestalpine – Austria · **76** · 🆕
@@ -74,12 +78,16 @@ Haszno Score: **86**/100
 
 - [Business Development Manager pre hotelierstvo a gastronómiu](https://haszno.com/hu/allasok/kulso/805813) – Rakúsko · **86**
 
-## BJAK (6)
+## Bjak (10)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Austria · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80** · 🆕
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80** · 🆕
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76**
-- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **76**
+- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **69**
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **71**
@@ -218,9 +226,9 @@ Haszno Score: **72**/100
 
 ## hello again GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **76**
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **74**
 
 ## Helvetia Insurance Austria (1)
 

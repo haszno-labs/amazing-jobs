@@ -1,22 +1,21 @@
 # Türkiye – Törökország
 
-26 open jobs · 19 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+27 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – QNB Türkiye – Istanbul, Türkiye · **61** · 🆕
 - [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Simplyright GmbH – Turkey · **85** · 🆕
 - [Yapay Zekâ Mühendisi](https://haszno.com/hu/allasok/kulso/810183) – Kurmay Yayın Grubu – Ankara, Türkiye · **69** · 🆕
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Simplyright GmbH – Turkey · **85** · 🆕
-- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – AZURREO – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Mindrift – Turkey · **77** · 🆕
 
 ## AZURREO (1)
 
 Haszno Score: **77**/100
 
-- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – Lebanon, Syrian Arab Republic, Turkey · **77** · 🆕
+- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – Lebanon, Syrian Arab Republic, Turkey · **77**
 
 ## Bentego (2)
 
@@ -63,9 +62,9 @@ Haszno Score: **78**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **75**
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **73**
 
 ## Kake (1)
 
@@ -89,9 +88,15 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Turkey · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
+
+## QNB Türkiye (1)
+
+Haszno Score: **61**/100
+
+- [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – Istanbul, Türkiye · **61** · 🆕
 
 ## Sezzle (1)
 

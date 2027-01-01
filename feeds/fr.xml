@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T03:11:14.010Z</updated>
+  <updated>2027-01-01T10:24:33.415Z</updated>
+  <entry>
+    <title>Field Product Specialist, Connectivity Expert – Advanced Instruments, LLC</title>
+    <id>https://haszno.com/hu/allasok/kulso/822603</id>
+    <link href="https://haszno.com/hu/allasok/kulso/822603"/>
+    <published>2027-01-01T04:00:26.000Z</published>
+    <updated>2027-01-01T04:00:26.000Z</updated>
+    <summary>France · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Leader technique Service Now (F/H) – Orange S.A. France</title>
     <id>https://haszno.com/hu/allasok/kulso/820597</id>
@@ -21,6 +29,14 @@
     <published>2027-01-01T01:23:53.000Z</published>
     <updated>2027-01-01T01:23:53.000Z</updated>
     <summary>Franta · Haszno Score 86/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer, Windows/Enterprise – Mozilla</title>
+    <id>https://haszno.com/hu/allasok/kulso/824058</id>
+    <link href="https://haszno.com/hu/allasok/kulso/824058"/>
+    <published>2027-01-01T01:16:40.000Z</published>
+    <updated>2027-01-01T01:16:40.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>Remote Travel Specialist – Hello Sunshine Travels</title>
@@ -389,21 +405,5 @@
     <published>2026-12-31T00:31:03.000Z</published>
     <updated>2026-12-31T00:31:03.000Z</updated>
     <summary>Franta · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Stage - Assistant Chef de Projet Art, Culture &amp; Patrimoine – LVMH Moët Hennessy Louis Vuitton SE</title>
-    <id>https://haszno.com/hu/allasok/kulso/805898</id>
-    <link href="https://haszno.com/hu/allasok/kulso/805898"/>
-    <published>2026-12-31T00:30:48.000Z</published>
-    <updated>2026-12-31T00:30:48.000Z</updated>
-    <summary>Franta · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Stage - Assistant Chef de projet Brand Content – LVMH Moët Hennessy Louis Vuitton SE</title>
-    <id>https://haszno.com/hu/allasok/kulso/818720</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818720"/>
-    <published>2026-12-31T00:30:33.000Z</published>
-    <updated>2026-12-31T00:30:33.000Z</updated>
-    <summary>Franta · Haszno Score 86/100</summary>
   </entry>
 </feed>

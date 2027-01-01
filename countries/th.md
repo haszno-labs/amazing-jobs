@@ -1,14 +1,20 @@
 # Thailand – Thaiföld
 
-21 open jobs · 14 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+28 open jobs · 14 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Bjak – Thailand · **80** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Bjak – Thailand · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Bjak – Thailand · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Bjak – Thailand · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Bjak – Thailand · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Bjak – Thailand · **80** · 🆕
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Bjak – Thailand · **80** · 🆕
 - [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Welo Global – Thailand · **80** · 🆕
 - [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **73** · 🆕
-- [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Welo Global – Thailand · remote · **63** · 🆕
 
 ## AIA Thailand (1)
 
@@ -22,12 +28,19 @@ Haszno Score: **80**/100
 
 - [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Thailand · remote · **80**
 
-## BJAK (5)
+## Bjak (12)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Thailand · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Thailand · **80** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Thailand · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Thailand · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Thailand · **80** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Thailand · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Thailand · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **71**
-- [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **76**
+- [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **71**
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **71**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **71**
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **69**
@@ -99,4 +112,4 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Thailand · **80** · 🆕
-- [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Thailand · remote · **63** · 🆕
+- [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Thailand · remote · **63**

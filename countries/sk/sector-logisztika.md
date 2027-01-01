@@ -1,13 +1,8 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-151 open jobs · 110 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+151 open jobs · 110 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Covestro – Bratislava · **78** · 🆕
-- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – ZF Group – Levice · **75** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -101,7 +96,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78** · 🆕
+- [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78**
 
 ## Covestro (Slovakia) Services s. r. o. (2)
 
@@ -449,9 +444,9 @@ Haszno Score: **68**/100
 
 ## OPmobility (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84**
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **79**
 
 ## ORION TRANS EUROPE s.r.o. (1)
 
@@ -708,4 +703,4 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – Levice · **75** · 🆕
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/805377) – Levice · **75**

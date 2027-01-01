@@ -1,19 +1,25 @@
 # China – Kína
 
-99 open jobs · 57 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+105 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – Bjak – China · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – Bjak – China · **80** · 🆕
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – Bjak – China · **80** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – Bjak – China · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – Bjak – China · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – Bjak – China · **80** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – Bjak – China · **80** · 🆕
 - [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – AsiaLocalize – China · **77** · 🆕
-- [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – 福州呈元网络技术有限公司 – Shanghai, China · **69** · 🆕
 
 ## ABB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77**
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **72**
 
 ## Abbott (3)
 
@@ -86,32 +92,39 @@ Haszno Score: **75**/100
 
 ## Bausch Health (1)
 
+Haszno Score: **70**/100
+
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **70**
+
+## Bjak (25)
+
 Haszno Score: **75**/100
 
-- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
-
-## BJAK (18)
-
-Haszno Score: **75**/100
-
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – China · **80** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – China · **80** · 🆕
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – China · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – China · **80** · 🆕
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **71**
-- [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76**
-- [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
-- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76**
+- [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **71**
+- [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **71**
+- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **71**
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **73**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **75**
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **71**
-- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **75**
-- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **75**
-- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **73**
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **73**
-- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **73**
-- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **75**
+- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **73**
+- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **73**
+- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **71**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **71**
+- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **71**
+- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **73**
 
 ## Bosch Group (1)
 
@@ -202,11 +215,11 @@ Haszno Score: **80**/100
 
 ## Deloitte (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Delivery Analyst / Consultant （GRC） - Cyber - Global Delivery Center - Chongqing](https://haszno.com/hu/allasok/kulso/806635) – Chongqing, China · **78**
 - [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **80**
-- [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **78**
+- [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **73**
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **71**
 
 ## Ergomed (1)
@@ -325,12 +338,11 @@ Haszno Score: **65**/100
 
 - [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **65**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **78**
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **73**
 
 ## 北京汽车研究总院有限公司 (1)
 
@@ -367,7 +379,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **69**/100
 
-- [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – Shanghai, China · **69** · 🆕
+- [AI Agent / Workflow 工程师](https://haszno.com/hu/allasok/kulso/806643) – Shanghai, China · **69**
 
 ## 立邦中国 (1)
 
@@ -383,9 +395,9 @@ Haszno Score: **60**/100
 
 ## 联创科技集团 (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [嵌入式软件开发工程师](https://haszno.com/hu/allasok/kulso/753712) – Shanghai, China · **67**
+- [嵌入式软件开发工程师](https://haszno.com/hu/allasok/kulso/753712) – Shanghai, China · **62**
 
 ## 阿尔特 (1)
 

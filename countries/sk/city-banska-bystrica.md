@@ -1,8 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-197 open jobs · 136 companies · Haszno Score 72/100
+198 open jobs · 136 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -248,10 +252,11 @@ Haszno Score: **66**/100
 
 - [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **66**
 
-## DXC Technology (4)
+## DXC Technology (5)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82** · 🆕
 - [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **75**
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **75**
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80**

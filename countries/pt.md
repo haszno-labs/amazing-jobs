@@ -1,14 +1,17 @@
 # Portugal – Portugália
 
-70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+74 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – SIXT – Portugal · **70** · 🆕
-- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – NOS – Portugalia · **74** · 🆕
-- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – NOS – Portugalia · **74** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Bjak – Portugal · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Bjak – Portugal · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Bjak – Portugal · **80** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Bjak – Portugal · **80** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Bjak – Portugal · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822644) – Bjak – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -43,10 +46,16 @@ Haszno Score: **84**/100
 
 - [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Portugal · remote · **84**
 
-## BJAK (1)
+## Bjak (7)
 
-Haszno Score: **69**/100
+Haszno Score: **78**/100
 
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822644) – Portugal · **80** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Portugal · **80** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Portugal · **80** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Portugal · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Portugal · **80** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Portugal · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **69**
 
 ## Canonical (1)
@@ -142,14 +151,13 @@ Haszno Score: **70**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **70**
 
-## Fusion Consulting (4)
+## Fusion Consulting (3)
 
 Haszno Score: **72**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **70**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **70**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **70**
 
 ## Fyld (1)
 
@@ -182,19 +190,18 @@ Haszno Score: **70**/100
 
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **70**
 
-## Inetum (3)
+## Inetum (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817380) – Lisbon, Portugal · **82**
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **82**
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **70**
 
 ## Kairos Labs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Portugal · **70**
+- [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Portugal · **65**
 
 ## Körber (1)
 
@@ -220,8 +227,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74** · 🆕
-- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74** · 🆕
+- [Network &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/805596) – Portugalia · **74**
+- [Técnico/a de Data Center Senior](https://haszno.com/hu/allasok/kulso/805595) – Portugalia · **74**
 
 ## Okendo (1)
 
@@ -252,7 +259,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – Portugal · **70** · 🆕
+- [Customer Service Agent English Speaker - Night Shift (m/f/d)](https://haszno.com/hu/allasok/kulso/808313) – Portugal · **70**
 
 ## Staq.io (1)
 

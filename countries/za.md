@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-36 open jobs · 22 companies · Haszno Score 74/100
+35 open jobs · 21 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,10 +51,10 @@ Haszno Score: **70**/100
 
 ## Exclusively Remote (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Renewal Manager (Property &amp; Casualty Insurance)](https://haszno.com/hu/allasok/kulso/783763) – South Africa · **75**
-- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **75**
+- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **70**
 - [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **75**
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**
 
@@ -114,12 +114,6 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **75**
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **70**
 
 ## ReWorks Solutions (5)
 

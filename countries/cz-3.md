@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## ProDomax s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [OPERÁTOR/KA ODDĚLENÍ NA POBOČCE, PŘEBÍRÁNÍ A ZASÍLÁNÍ BALÍKŮ](https://haszno.com/hu/allasok/kulso/561000) – Liberec · **64**
-
-## PRODOMOS s.r.o. (1)
-
-Haszno Score: **75**/100
-
-- [PRODEJCE NA PRODEJNĚ/ ADMINISTRATIVNÍ PRACOVNÍK (m/ž)](https://haszno.com/hu/allasok/kulso/783259) – Homole · **75**
 
 ## ProDomy.cz s.r.o. (1)
 
@@ -6179,9 +6167,9 @@ Haszno Score: **69**/100
 
 ## UDOL - uctodane.online (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Seniorní účetní (Pohoda, DPH) pro univerzitní skupinu NEWTON \| práce na dálku](https://haszno.com/hu/allasok/kulso/544135) – Praha · **66**
+- [Seniorní účetní (Pohoda, DPH) pro univerzitní skupinu NEWTON \| práce na dálku](https://haszno.com/hu/allasok/kulso/544135) – Praha · **62**
 
 ## ÚDRŽBA SILNIC Královéhradeckého kraje a.s. (9)
 

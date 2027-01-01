@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-170 open jobs · 18 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+170 open jobs · 18 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/820582) – Talent Quanta – Luxemburg · **78** · 🆕
 - [Media Relations Specialist](https://haszno.com/hu/allasok/kulso/820583) – Ferrero International S.A. – Luxemburg · **78** · 🆕
@@ -13,7 +13,6 @@
 - [Fractional COO](https://haszno.com/hu/allasok/kulso/820598) – RMT Labs – Luxemburg · remote · **76** · 🆕
 - [Fractional Chief AI Officer](https://haszno.com/hu/allasok/kulso/820603) – RMT Labs – Luxemburg · remote · **76** · 🆕
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Ferrero International S.A. – Luxemburg · **78** · 🆕
-- [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Cactus – Luxemburg · **76** · 🆕
 
 ## Amazon (33)
 
@@ -87,9 +86,9 @@ Haszno Score: **80**/100
 
 Haszno Score: **69**/100
 
-- [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Luxemburg · **76** · 🆕
+- [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Luxemburg · **76**
 - [Employé polyvalent pour notre magasin de Bereldange (m/f)](https://haszno.com/hu/allasok/kulso/772350) – Luxemburg · **72**
-- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **76**
+- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **74**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **64**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **71**
 - [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **69**

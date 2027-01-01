@@ -12,9 +12,9 @@ Haszno Score: **70**/100
 
 ## Databricks (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80**
+- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **78**
 
 ## If Insurance (1)
 

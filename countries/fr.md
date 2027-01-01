@@ -1,20 +1,20 @@
 # France – Franciaország
 
-758 open jobs · 81 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+756 open jobs · 80 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – Advanced Instruments, LLC – France · **81** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
 - [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
+- [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – Mozilla – France · remote · **82** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – Hello Sunshine Travels – France · **73** · 🆕
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
 - [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
 - [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
-- [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – Aday – France · **70** · 🆕
-- [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – Mozilla – France · remote · **82** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -32,7 +32,13 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – France · **70** · 🆕
+- [Chargé de veille médias (F/H) - CDD - 6h-11h - Lundi au Vendredi](https://haszno.com/hu/allasok/kulso/808283) – France · **70**
+
+## Advanced Instruments, LLC (1)
+
+Haszno Score: **81**/100
+
+- [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – France · **81** · 🆕
 
 ## Advanced Machine Intelligence (3)
 
@@ -130,7 +136,7 @@ Haszno Score: **71**/100
 - [Chargé de Surveillance - Tous genres](https://haszno.com/hu/allasok/kulso/820443) – Gentilly, Île-de-France, France · **74**
 - [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **67**
 
-## BJAK (1)
+## Bjak (1)
 
 Haszno Score: **78**/100
 
@@ -182,9 +188,9 @@ Haszno Score: **65**/100
 
 ## DSM (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **65**
+- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **63**
 
 ## Dust (8)
 
@@ -258,13 +264,12 @@ Haszno Score: **65**/100
 
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **65**
 
-## Grafana Labs (3)
+## Grafana Labs (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Strategic Channel Manager \| France \| Remote](https://haszno.com/hu/allasok/kulso/790101) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **73**
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **70**
 
 ## Groupe BBL (1)
 
@@ -296,18 +301,11 @@ Haszno Score: **55**/100
 
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **55**
 
-## Inato (2)
-
-Haszno Score: **69**/100
-
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **70**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **68**
-
 ## Infotel (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Ingénieur en intelligence artificielle (H/F)](https://haszno.com/hu/allasok/kulso/744907) – Brest, Brittany, France · **67**
+- [Ingénieur en intelligence artificielle (H/F)](https://haszno.com/hu/allasok/kulso/744907) – Brest, Brittany, France · **62**
 
 ## Intetics (1)
 
@@ -631,12 +629,6 @@ Haszno Score: **64**/100
 
 - [Ingénieur IA appliquée - Médisup PARIS, H/F](https://haszno.com/hu/allasok/kulso/744902) – Paris, Île-de-France, France · **64**
 
-## MEDvidi (1)
-
-Haszno Score: **68**/100
-
-- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **68**
-
 ## MERITIS (1)
 
 Haszno Score: **66**/100
@@ -655,11 +647,12 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (4)
+## Mozilla (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82** · 🆕
+- [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – France · remote · **82** · 🆕
+- [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82**
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **76**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
@@ -698,15 +691,15 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Franta · **76** · 🆕
-- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **76**
-- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **76**
-- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **78**
-- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Franta · **76**
-- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Franta · **78**
-- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Franta · **76**
-- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Franta · **76**
-- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Franta · **76**
-- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Franta · **76**
+- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **74**
+- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **74**
+- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **76**
+- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Franta · **74**
+- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Franta · **76**
+- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Franta · **74**
+- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Franta · **74**
+- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Franta · **74**
+- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Franta · **74**
 - [Ingénieur Infrastructures Data Center F/H](https://haszno.com/hu/allasok/kulso/652398) – Franta · **74**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/652397) – Franta · **74**
 - [Stage - Designer Graphique - Supports Visuels…](https://haszno.com/hu/allasok/kulso/652395) – Franta · **69**
@@ -884,7 +877,7 @@ Haszno Score: **70**/100
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/614151) – Franta · **66**
 - [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/614147) – Franta · **66**
 - [Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/614138) – Franta · **71**
-- [Stage de Recherche en Réseaux et Télécommunications F/H](https://haszno.com/hu/allasok/kulso/612932) – Franta · **74**
+- [Stage de Recherche en Réseaux et Télécommunications F/H](https://haszno.com/hu/allasok/kulso/612932) – Franta · **71**
 - [Stage - Ingénieur développeur – contrôleurs réseaux IP et…](https://haszno.com/hu/allasok/kulso/611153) – Franta · **74**
 - [Stage Data Scientist F/H -Traces synthétiques de mobilité…](https://haszno.com/hu/allasok/kulso/611145) – Franta · **74**
 - [Architecte IT IA Services Digitaux Grand Public F/H](https://haszno.com/hu/allasok/kulso/608859) – Franta · **74**
@@ -1060,9 +1053,9 @@ Haszno Score: **73**/100
 
 ## Semperis (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **78**
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **67**
 
 ## Skiill (2)
@@ -1163,7 +1156,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81** · 🆕
-- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81**
+- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **79**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **74**
 

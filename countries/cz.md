@@ -1,16 +1,14 @@
 # Czechia – Csehország
 
-7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Forward-Deployed Engineer pro AI transformaci firem](https://haszno.com/hu/allasok/kulso/816825) – Granotic – Czechia · remote · **74** · 🆕
-- [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – CliqSales – Czechia · remote · **69** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Harbor Compliance – Czechia · **70** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -2914,10 +2912,10 @@ Haszno Score: **63**/100
 
 ## BigHub s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Data Engineer / Data Engineering Lead](https://haszno.com/hu/allasok/kulso/544642) – Czechia · remote · **68**
-- [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/544133) – Praha · **77**
+- [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/544133) – Praha · **73**
 
 ## Bílek Filtry s.r.o. (1)
 
@@ -3194,9 +3192,9 @@ Haszno Score: **52**/100
 
 ## Bolt (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **71**
+- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **67**
 
 ## Bomba nebo nic s.r.o. (1)
 
@@ -4521,7 +4519,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **69**/100
 
-- [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – Czechia · remote · **69** · 🆕
+- [B2B obchodník / obchodnice pro zavádění AI do firem](https://haszno.com/hu/allasok/kulso/807301) – Czechia · remote · **69**
 
 ## Člověk zpět k člověku, z.s. (4)
 
@@ -9929,7 +9927,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Czechia · **70** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/808261) – Czechia · **70**
 
 ## Harika Catering s.r.o. (5)
 
@@ -10740,3 +10738,15 @@ Haszno Score: **72**/100
 Haszno Score: **60**/100
 
 - [kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/562982) – Sloup · **60**
+
+## Hotel Start Jičín, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [RECEPČNÍ M/Ž](https://haszno.com/hu/allasok/kulso/560711) – Jičín · **67**
+
+## HOTEL U HRADU s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Servírka / Číšník](https://haszno.com/hu/allasok/kulso/561818) – Mladá Boleslav · **64**

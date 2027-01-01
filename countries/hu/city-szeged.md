@@ -34,15 +34,15 @@ Haszno Score: **77**/100
 
 ## Bonafarm Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **73**
+- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
 
 ## Bonto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **78**
+- [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **73**
 
 ## BYD Hungary (1)
 
@@ -76,17 +76,17 @@ Haszno Score: **70**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **70**
 
+## Friss Kertesz Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Üzemvezető](https://haszno.com/hu/allasok/kulso/823420) – Szeged · **78**
+
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **81**/100
 
 - [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **81**
-
-## Griffsoft Zrt. (1)
-
-Haszno Score: **72**/100
-
-- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **72**
 
 ## Helo Kft. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **73**/100
 
 ## Home And People Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **73**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **76**
 
 ## Ingyen Energia Haz Kft. (1)
 
@@ -163,9 +163,9 @@ Haszno Score: **82**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **73**
+- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **78**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
@@ -223,10 +223,10 @@ Haszno Score: **73**/100
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81**
-- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **76**
+- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **76**
 
 ## WHC PERSONAL KFT. (4)
 

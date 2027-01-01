@@ -63,9 +63,9 @@ Haszno Score: **73**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **78**
+- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **75**
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
@@ -178,9 +178,9 @@ Haszno Score: **83**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **78**
 - [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **76**
 - [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **76**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **76**

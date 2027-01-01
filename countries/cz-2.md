@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,855 open jobs · 4,629 companies · Haszno Score 67/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Hotel Start Jičín, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [RECEPČNÍ M/Ž](https://haszno.com/hu/allasok/kulso/560711) – Jičín · **67**
-
-## HOTEL U HRADU s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Servírka / Číšník](https://haszno.com/hu/allasok/kulso/561818) – Mladá Boleslav · **64**
 
 ## Hotel U Zeleného stromu s.r.o. (1)
 
@@ -1800,9 +1788,9 @@ Haszno Score: **64**/100
 
 ## Journi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **65**
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **63**
 
 ## Jozef Sochuĺák Autodoprava (3)
 
@@ -2419,11 +2407,11 @@ Haszno Score: **58**/100
 
 ## Kentico Software (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Cloud Security Engineer.](https://haszno.com/hu/allasok/kulso/544872) – Praha · **64**
-- [Senior Software Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544137) – Brno · **69**
-- [Senior DevOps Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544136) – Brno · **69**
+- [Senior Software Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544137) – Brno · **65**
+- [Senior DevOps Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544136) – Brno · **65**
 
 ## KENTING SERVICE s.r.o. (2)
 
@@ -2541,9 +2529,9 @@ Haszno Score: **64**/100
 
 ## Kinsta (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Czechia · remote · **80**
+- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Czechia · remote · **78**
 
 ## kitikate s.r.o. (1)
 
@@ -10550,3 +10538,15 @@ Haszno Score: **73**/100
 
 - [Architekt – ArchViz &amp; interaktivní 3D prezentace](https://haszno.com/hu/allasok/kulso/544620) – Praha · **68**
 - [Senior SEO &amp; AI Search specialista (AEO/GEO)](https://haszno.com/hu/allasok/kulso/542153) – Praha · **77**
+
+## ProDomax s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [OPERÁTOR/KA ODDĚLENÍ NA POBOČCE, PŘEBÍRÁNÍ A ZASÍLÁNÍ BALÍKŮ](https://haszno.com/hu/allasok/kulso/561000) – Liberec · **64**
+
+## PRODOMOS s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [PRODEJCE NA PRODEJNĚ/ ADMINISTRATIVNÍ PRACOVNÍK (m/ž)](https://haszno.com/hu/allasok/kulso/783259) – Homole · **75**

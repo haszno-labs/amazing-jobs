@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-33 open jobs · 29 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+33 open jobs · 29 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – Talents Tide – United Arab Emirates · **70** · 🆕
-- [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – GEC – United Arab Emirates · **73** · 🆕
 
 ## AE Studio (1)
 
@@ -72,9 +71,9 @@ Haszno Score: **77**/100
 
 ## CPX (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **78**
+- [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **73**
 - [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **67**
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **67**
 - [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
@@ -105,9 +104,9 @@ Haszno Score: **82**/100
 
 ## Elite HR Consultancy (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/752429) – Abu Dhabi Emirate, United Arab Emirates · **71**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/752429) – Abu Dhabi Emirate, United Arab Emirates · **66**
 
 ## Emirates Airlines (1)
 
@@ -137,7 +136,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – United Arab Emirates · **73** · 🆕
+- [Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact](https://haszno.com/hu/allasok/kulso/808224) – United Arab Emirates · **73**
 
 ## Instructure (1)
 

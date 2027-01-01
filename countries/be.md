@@ -1,6 +1,6 @@
 # Belgium
 
-253 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+252 open jobs · 40 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,7 +39,7 @@ Haszno Score: **59**/100
 Haszno Score: **68**/100
 
 - [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **73**
-- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
+- [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **66**
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **66**
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **66**
 
@@ -262,12 +262,6 @@ Haszno Score: **76**/100
 
 - [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **76**
 
-## Mozilla (1)
-
-Haszno Score: **70**/100
-
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **70**
-
 ## Parexel (1)
 
 Haszno Score: **75**/100
@@ -282,9 +276,9 @@ Haszno Score: **82**/100
 
 ## Plasmidsaurus (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76**
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **78**
 
 ## Proximus (4)
 
@@ -436,15 +430,15 @@ Haszno Score: **73**/100
 
 ## UZ Leuven (9)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Jobstudent verpleegkundige doorheen het academiejaar](https://haszno.com/hu/allasok/kulso/710131) – Belgia · **73**
-- [Medisch laboratoriumtechnoloog - stamcelbloedbank en…](https://haszno.com/hu/allasok/kulso/670611) – Belgia · **76**
-- [Operationeel afdelingshoofd logistiek en mobiliteit](https://haszno.com/hu/allasok/kulso/670610) – Belgia · **76**
-- [Stafmedewerker genetische diagnostiek](https://haszno.com/hu/allasok/kulso/670609) – Belgia · **76**
-- [Adjunct-hoofdverpleegkundige voor de dagzalen oncologie](https://haszno.com/hu/allasok/kulso/670608) – Belgia · **76**
-- [IT-helpdeskmedewerker front end team - dienst IT](https://haszno.com/hu/allasok/kulso/670607) – Belgia · **76**
-- [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – Belgia · **76**
+- [Medisch laboratoriumtechnoloog - stamcelbloedbank en…](https://haszno.com/hu/allasok/kulso/670611) – Belgia · **74**
+- [Operationeel afdelingshoofd logistiek en mobiliteit](https://haszno.com/hu/allasok/kulso/670610) – Belgia · **74**
+- [Stafmedewerker genetische diagnostiek](https://haszno.com/hu/allasok/kulso/670609) – Belgia · **74**
+- [Adjunct-hoofdverpleegkundige voor de dagzalen oncologie](https://haszno.com/hu/allasok/kulso/670608) – Belgia · **74**
+- [IT-helpdeskmedewerker front end team - dienst IT](https://haszno.com/hu/allasok/kulso/670607) – Belgia · **74**
+- [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – Belgia · **74**
 - [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **74**
 - [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **71**
 
