@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,821 open jobs · 2,227 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,829 open jobs · 2,227 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7428,10 +7428,16 @@ Haszno Score: **73**/100
 
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **73**
 
-## ZF (8)
+## ZF (14)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
+- [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF Slovakia Šahy, Šahy · **78** · 🆕
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – Levice-Géňa · **76** · 🆕
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – Levice-Géňa · **76** · 🆕
+- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/826891) – Levice-Géňa · **78** · 🆕
+- [Obrábač kovov /samostatný zriaďovač - S NÁSTUPNÝM BONUSOM 500 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826889) – Levice-Géňa · **76** · 🆕
+- [Vedúci zmeny](https://haszno.com/hu/allasok/kulso/826888) – ZF Slovakia Šahy, Šahy · **76** · 🆕
 - [Vedúci tímu logistiky (m/f/d)](https://haszno.com/hu/allasok/kulso/595343) – Levice · **66**
 - [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **64**
 - [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **75**

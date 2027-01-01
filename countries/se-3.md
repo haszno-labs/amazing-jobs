@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,353 open jobs · 2,592 companies · Haszno Score 76/100 · 🆕 233 new in 24 h
+11,366 open jobs · 2,597 companies · Haszno Score 76/100 · 🆕 246 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -402,22 +402,22 @@ Haszno Score: **77**/100
 
 ## Novum Assistans AB (17)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Personlig Assistent i Luleå/Timvikarier](https://haszno.com/hu/allasok/kulso/784826) – Luleå · **84**
 - [Personlig assistent till kvinna i Skärholmen](https://haszno.com/hu/allasok/kulso/758116) – Stockholm · **84**
-- [Personlig assistent i Vännäs - timvikariat](https://haszno.com/hu/allasok/kulso/700221) – Vännäs · **77**
-- [Personlig assistent i Vännäs](https://haszno.com/hu/allasok/kulso/700220) – Vännäs · **77**
-- [Personlig assistent i Umeå](https://haszno.com/hu/allasok/kulso/700219) – Umeå · **77**
-- [Personlig assistent i Umeå - timvikariat](https://haszno.com/hu/allasok/kulso/700191) – Umeå · **77**
-- [Personlig assistent i Fjugesta](https://haszno.com/hu/allasok/kulso/700190) – Kumla · **77**
-- [Personlig assistent i Örebro, Fjugesta](https://haszno.com/hu/allasok/kulso/700189) – Örebro · **77**
-- [Personlig assistent i Fjugesta](https://haszno.com/hu/allasok/kulso/700188) – Lekeberg · **77**
-- [Nattvikarier sökes till 1,5-årig pojke i Göteborg!](https://haszno.com/hu/allasok/kulso/700187) – Göteborg · **77**
-- [Personlig assistent till en pojke i Göteborg](https://haszno.com/hu/allasok/kulso/700186) – Göteborg · **77**
-- [Personlig assistent i Piteå](https://haszno.com/hu/allasok/kulso/700184) – Piteå · **77**
-- [Personlig assistent i Luleå](https://haszno.com/hu/allasok/kulso/700182) – Luleå · **77**
-- [Personlig assistent till kvinna i 30-årsåldern i Umeå!](https://haszno.com/hu/allasok/kulso/700181) – Umeå · **77**
+- [Personlig assistent i Vännäs - timvikariat](https://haszno.com/hu/allasok/kulso/700221) – Vännäs · **74**
+- [Personlig assistent i Vännäs](https://haszno.com/hu/allasok/kulso/700220) – Vännäs · **74**
+- [Personlig assistent i Umeå](https://haszno.com/hu/allasok/kulso/700219) – Umeå · **74**
+- [Personlig assistent i Umeå - timvikariat](https://haszno.com/hu/allasok/kulso/700191) – Umeå · **74**
+- [Personlig assistent i Fjugesta](https://haszno.com/hu/allasok/kulso/700190) – Kumla · **74**
+- [Personlig assistent i Örebro, Fjugesta](https://haszno.com/hu/allasok/kulso/700189) – Örebro · **74**
+- [Personlig assistent i Fjugesta](https://haszno.com/hu/allasok/kulso/700188) – Lekeberg · **74**
+- [Nattvikarier sökes till 1,5-årig pojke i Göteborg!](https://haszno.com/hu/allasok/kulso/700187) – Göteborg · **74**
+- [Personlig assistent till en pojke i Göteborg](https://haszno.com/hu/allasok/kulso/700186) – Göteborg · **74**
+- [Personlig assistent i Piteå](https://haszno.com/hu/allasok/kulso/700184) – Piteå · **74**
+- [Personlig assistent i Luleå](https://haszno.com/hu/allasok/kulso/700182) – Luleå · **74**
+- [Personlig assistent till kvinna i 30-årsåldern i Umeå!](https://haszno.com/hu/allasok/kulso/700181) – Umeå · **74**
 - [Personlig assistenter sökes till 2-årig flicka i Kumla!](https://haszno.com/hu/allasok/kulso/605827) – Örebro · **82**
 - [Timvikarie sökes till flicka i Stockholm](https://haszno.com/hu/allasok/kulso/586630) – Stockholm · **82**
 - [Personlig assistent i Örebro!](https://haszno.com/hu/allasok/kulso/583930) – Örebro · **82**
@@ -536,6 +536,12 @@ Haszno Score: **67**/100
 Haszno Score: **68**/100
 
 - [Växthusodling 2027](https://haszno.com/hu/allasok/kulso/624435) – Linköping · **68**
+
+## Nya Skolan Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Legitimerad lärare slöjd, bild och musik - Nya Skolan Pettersberg](https://haszno.com/hu/allasok/kulso/826962) – Trollhättan · **77** · 🆕
 
 ## Nya Tag i Göteborg AB (1)
 
@@ -1365,12 +1371,12 @@ Haszno Score: **72**/100
 
 ## P94 Group AB (4)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Arbeta från en virtuell kontorsmiljö på Discord!](https://haszno.com/hu/allasok/kulso/700231) – Sweden · **60**
-- [Företagsbokare på distans – För dig som bor utomlands!](https://haszno.com/hu/allasok/kulso/700230) – Sweden · **63**
-- [Arbeta från hela världen som Mötesbokare!](https://haszno.com/hu/allasok/kulso/700229) – Sweden · **65**
-- [Börja arbeta hemifrån 2027!](https://haszno.com/hu/allasok/kulso/700227) – Sweden · **65**
+- [Företagsbokare på distans – För dig som bor utomlands!](https://haszno.com/hu/allasok/kulso/700230) – Sweden · **60**
+- [Arbeta från hela världen som Mötesbokare!](https://haszno.com/hu/allasok/kulso/700229) – Sweden · **62**
+- [Börja arbeta hemifrån 2027!](https://haszno.com/hu/allasok/kulso/700227) – Sweden · **62**
 
 ## Pågen Färskbröd AB (2)
 
@@ -4303,10 +4309,15 @@ Haszno Score: **82**/100
 
 - [Samvaro-vän\: skapa en varmare vardag för äldre i Stockholm](https://haszno.com/hu/allasok/kulso/759524) – Täby · **82**
 
-## Sanandum AB (32)
+## Sanandum AB (37)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Intensivvårdssjuksköterska sökes till intensivvård i Västerås sommar 2027](https://haszno.com/hu/allasok/kulso/826967) – Västerås · **82** · 🆕
+- [Sjuksköterska sökes till psykiatrisk akutmottagning i Västerås sommar 2027](https://haszno.com/hu/allasok/kulso/826966) – Västerås · **84** · 🆕
+- [Sjuksköterska sökes till närvård i Sala sommar 2027](https://haszno.com/hu/allasok/kulso/826965) – Sala · **84** · 🆕
+- [Barnsjuksköterska sökes till dagvård i Västerås sommar 2027](https://haszno.com/hu/allasok/kulso/826964) – Västerås · **84** · 🆕
+- [Sjuksköterska sökes till närakut och akutvård i Köping sommar 2027](https://haszno.com/hu/allasok/kulso/826963) – Köping · **84** · 🆕
 - [Sjuksköterska sökes till psykiatrisk akutvård i Hudiksvall jan–mar](https://haszno.com/hu/allasok/kulso/807907) – Hudiksvall · **84**
 - [Intensivvårdssjuksköterska sökes till brännskadevård i Uppsala jan–mar](https://haszno.com/hu/allasok/kulso/807906) – Uppsala · **84**
 - [Sjuksköterska sökes till barnakutmottagning i Uppsala mar–maj](https://haszno.com/hu/allasok/kulso/807905) – Uppsala · **84**
@@ -5863,9 +5874,9 @@ Haszno Score: **79**/100
 
 ## Staffanstorps kommun (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Sjuksköterska till sommaruppdrag inom hemsjukvården](https://haszno.com/hu/allasok/kulso/700419) – Staffanstorp · **70**
+- [Sjuksköterska till sommaruppdrag inom hemsjukvården](https://haszno.com/hu/allasok/kulso/700419) – Staffanstorp · **67**
 - [Timanställning Undersköterska / vårdbiträde](https://haszno.com/hu/allasok/kulso/700368) – Staffanstorp · **70**
 
 ## Standby Workteam AB (2)
@@ -6012,31 +6023,3 @@ Haszno Score: **71**/100
 - [Kontorskoordinator – med ansvar för lokalförsörjning och arbetsplatsservice](https://haszno.com/hu/allasok/kulso/775794) – Örebro · **76**
 - [Ekonom till SCB\:s statistik om utrikeshandel med tjänster](https://haszno.com/hu/allasok/kulso/608550) – Solna · **69**
 - [Ekonom till SCB\:s statistik om utrikeshandel med varor](https://haszno.com/hu/allasok/kulso/608549) – Solna · **69**
-
-## STB Stockholm AB (11)
-
-Haszno Score: **81**/100
-
-- [Extrajobb på lager - Örebro](https://haszno.com/hu/allasok/kulso/807886) – Örebro · **84**
-- [Extrajobb på lager - Karlstad](https://haszno.com/hu/allasok/kulso/807885) – Karlstad · **84**
-- [Extrajobb på lager - Sundsvall](https://haszno.com/hu/allasok/kulso/807884) – Sundsvall · **84**
-- [Extrajobb på lager - Norrköping](https://haszno.com/hu/allasok/kulso/753911) – Norrköping · **84**
-- [Extrajobb på lager - Västerås](https://haszno.com/hu/allasok/kulso/694362) – Västerås · **82**
-- [Butiksmedarbetare (extrajobb) - Malmö](https://haszno.com/hu/allasok/kulso/694361) – Malmö · **84**
-- [Butiksmedarbetare (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/694360) – Linköping · **82**
-- [Extrajobb inom kundservice - Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/608375) – Sweden · **72**
-- [Extrajobb som admin – Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/575514) – Sweden · **72**
-- [Extrajobb på lager - Uppsala](https://haszno.com/hu/allasok/kulso/575507) – Uppsala · **82**
-- [Lagerpersonal (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/575496) – Linköping · **82**
-
-## Stegeholmshälsan Aktiebolag (1)
-
-Haszno Score: **69**/100
-
-- [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Västervik · **69**
-
-## Stella Nova AB (1)
-
-Haszno Score: **67**/100
-
-- [Servitör/Servitris](https://haszno.com/hu/allasok/kulso/701805) – Karlstad · **67**

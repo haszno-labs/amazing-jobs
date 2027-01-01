@@ -1,14 +1,22 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,821 open jobs · 2,227 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,829 open jobs · 2,227 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **66** · 🆕
+- [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF – ZF Slovakia Šahy, Šahy · **78** · 🆕
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76** · 🆕
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76** · 🆕
+- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/826891) – ZF – Levice-Géňa · **78** · 🆕
+- [Obrábač kovov /samostatný zriaďovač - S NÁSTUPNÝM BONUSOM 500 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826889) – ZF – Levice-Géňa · **76** · 🆕
+- [Vedúci zmeny](https://haszno.com/hu/allasok/kulso/826888) – ZF – ZF Slovakia Šahy, Šahy · **76** · 🆕
+- [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Lidl Slovenská republika, s.r.o. – Bratislava · **74** · 🆕
+- [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/826885) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
 - [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
@@ -6225,10 +6233,11 @@ Haszno Score: **74**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **75**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **73**
 
-## INDEX NOSLUŠ s.r.o. (42)
+## INDEX NOSLUŠ s.r.o. (43)
 
 Haszno Score: **79**/100
 
+- [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/826885) – Nové Mesto nad Váhom · **82** · 🆕
 - [Super ponuka v Hamuliakove, v Lehniaciah alebo vo Štvrtku na Ostrove (obce) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/794601) – Most pri Bratislave · **80**
 - [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/792632) – Bratislava · **86**
 - [Nový rok za volantom? Hľadáme vodiča / vodičku VZV (m/ž) na sezónu v Poprade](https://haszno.com/hu/allasok/kulso/791215) – Poprad · **82**
@@ -7837,10 +7846,11 @@ Haszno Score: **82**/100
 
 - [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82**
 
-## Lidl Slovenská republika, s.r.o. (2)
+## Lidl Slovenská republika, s.r.o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
+- [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Bratislava · **74** · 🆕
 - [Senior nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/543528) – Bratislava · **69**
 - [Predavač - pokladník (m/ž), Karlova Ves a okolie, Bratislava](https://haszno.com/hu/allasok/kulso/543525) – Bratislava · **64**
 

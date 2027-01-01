@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,722 open jobs
+1,732 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1461,8 +1461,14 @@
 
 - [Samostatný/á účtovník/čka + mzdový/á a personálny/a účtovník/čka](https://haszno.com/hu/allasok/kulso/556044) – Plastmont-SK, s.r.o. – Plastmont, Družstevnícka, Levice-Bátovská · **62**
 
-## Levice-Géňa (2)
+## Levice-Géňa (8)
 
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76** · 🆕
+- [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76** · 🆕
+- [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/826892) – ZF – Levice-Géňa · **76** · 🆕
+- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/826891) – ZF – Levice-Géňa · **78** · 🆕
+- [Obrábač kovov /samostatný zriaďovač - S NÁSTUPNÝM BONUSOM 500 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826889) – ZF – Levice-Géňa · **76** · 🆕
+- [Mechanik elektrotechnických zariadení (m./ž.)](https://haszno.com/hu/allasok/kulso/826887) – ZF – Levice-Géňa · **78** · 🆕
 - [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – ZF – Levice-Géňa · **69**
 - [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – ZF – Levice-Géňa · **64**
 
@@ -2368,8 +2374,9 @@
 - [Čašník/ Servírka Poetree's Restaurant](https://haszno.com/hu/allasok/kulso/576371) – Grand Hotel Permon, s.r.o. – Grand hotel Permon, Pribylina-Podbanské · **81**
 - [Čašník/ Servírka, vedúci smeny reštaurácia](https://haszno.com/hu/allasok/kulso/576370) – Grand Hotel Permon, s.r.o. – Grand hotel Permon, Pribylina-Podbanské · **81**
 
-## Priemyselná (6)
+## Priemyselná (7)
 
+- [Pracovná príležitosť v Malackách - retrakár vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/826884) – INDEX NOSLUŠ s.r.o. – Priemyselná · **82** · 🆕
 - [Logistics Engineer / Change coordinator](https://haszno.com/hu/allasok/kulso/574503) – Inalfa Roof Systems Slovakia, s.r.o. – Priemyselná, Krakovany, Piešťany - Krakovany · **84**
 - [Pracovník na retraku vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/545974) – INDEX NOSLUŠ s.r.o. – Priemyselná · **77**
 - [Pracovník/čka kontroly kvality a expedície](https://haszno.com/hu/allasok/kulso/579326) – ALACO, s.r.o. – Alaco s.r.o., Priemyselná, Hliník nad Hronom - strojárne, Hliník nad Hronom · **75**
@@ -2532,8 +2539,11 @@
 
 - [Opatrovateľ/ka v špecializovanom zariadení](https://haszno.com/hu/allasok/kulso/566502) – Maják n.o. – Zdoba, Sady nad Torysou-Zdoba · **68**
 
-## Šahy (1)
+## Šahy (4)
 
+- [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF – ZF Slovakia Šahy, Šahy · **78** · 🆕
+- [Operátor výroby na zváracej linke -S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826893) – ZF – ZF Slovakia Šahy, Šahy · **76** · 🆕
+- [Vedúci zmeny](https://haszno.com/hu/allasok/kulso/826888) – ZF – ZF Slovakia Šahy, Šahy · **76** · 🆕
 - [Účtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/588319) – FRAGICSLOV s.r.o. – Bernecká, Homok, Šahy · **70**
 
 ## Šamorín-Čilistov (1)

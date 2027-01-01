@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-61 open jobs · 38 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+62 open jobs · 39 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,9 +94,9 @@ Haszno Score: **73**/100
 
 ## Fornetti Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **76**
+- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **74**
 
 ## Freudenberg Sealing Technologies Kft. (2)
 
@@ -259,6 +259,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **77**
+
+## WHC Senior (1)
+
+Haszno Score: **80**/100
+
+- [Kismama regisztráció (WHC071514)](https://haszno.com/hu/allasok/kulso/827509) – Kecskemét · **80**
 
 ## Yves Chantre Hungary Kft. (1)
 

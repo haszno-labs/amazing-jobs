@@ -215,10 +215,10 @@ Haszno Score: **75**/100
 
 ## Harris (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **72**
-- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **72**
+- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **70**
 
 ## HB Travels (1)
 

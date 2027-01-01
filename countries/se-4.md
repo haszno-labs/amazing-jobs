@@ -1,10 +1,38 @@
 # Sweden – Svédország
 
-11,353 open jobs · 2,592 companies · Haszno Score 76/100 · 🆕 233 new in 24 h
+11,366 open jobs · 2,597 companies · Haszno Score 76/100 · 🆕 246 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## STB Stockholm AB (11)
+
+Haszno Score: **81**/100
+
+- [Extrajobb på lager - Örebro](https://haszno.com/hu/allasok/kulso/807886) – Örebro · **84**
+- [Extrajobb på lager - Karlstad](https://haszno.com/hu/allasok/kulso/807885) – Karlstad · **84**
+- [Extrajobb på lager - Sundsvall](https://haszno.com/hu/allasok/kulso/807884) – Sundsvall · **84**
+- [Extrajobb på lager - Norrköping](https://haszno.com/hu/allasok/kulso/753911) – Norrköping · **84**
+- [Extrajobb på lager - Västerås](https://haszno.com/hu/allasok/kulso/694362) – Västerås · **82**
+- [Butiksmedarbetare (extrajobb) - Malmö](https://haszno.com/hu/allasok/kulso/694361) – Malmö · **84**
+- [Butiksmedarbetare (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/694360) – Linköping · **82**
+- [Extrajobb inom kundservice - Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/608375) – Sweden · **72**
+- [Extrajobb som admin – Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/575514) – Sweden · **72**
+- [Extrajobb på lager - Uppsala](https://haszno.com/hu/allasok/kulso/575507) – Uppsala · **82**
+- [Lagerpersonal (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/575496) – Linköping · **82**
+
+## Stegeholmshälsan Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Västervik · **69**
+
+## Stella Nova AB (1)
+
+Haszno Score: **67**/100
+
+- [Servitör/Servitris](https://haszno.com/hu/allasok/kulso/701805) – Karlstad · **67**
 
 ## Stella Rekrytering och Ledarskap AB (4)
 
@@ -582,9 +610,9 @@ Haszno Score: **64**/100
 
 ## Studieförb Bilda Mitt (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Fiollärare](https://haszno.com/hu/allasok/kulso/700223) – Nordanstig · **60**
+- [Fiollärare](https://haszno.com/hu/allasok/kulso/700223) – Nordanstig · **57**
 
 ## Studieförbundet Medborgarskolan (2)
 
@@ -2086,10 +2114,10 @@ Haszno Score: **79**/100
 
 ## Trelleborgs kommun (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Aktivitetsledare till Solsidan](https://haszno.com/hu/allasok/kulso/778312) – Trelleborg · **74**
-- [Renhållningsarbetare (timanställning)](https://haszno.com/hu/allasok/kulso/700185) – Trelleborg · **67**
+- [Renhållningsarbetare (timanställning)](https://haszno.com/hu/allasok/kulso/700185) – Trelleborg · **64**
 - [Undersköterska](https://haszno.com/hu/allasok/kulso/606254) – Trelleborg · **67**
 
 ## Trinax AB (2)
@@ -2928,7 +2956,7 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Enhetschef till Utbildningskontoret](https://haszno.com/hu/allasok/kulso/789298) – Värmdö · **76**
-- [Kyrkskolan söker engagerade timvikarier (F–6, resursstöd och fritidshem)](https://haszno.com/hu/allasok/kulso/700179) – Värmdö · **69**
+- [Kyrkskolan söker engagerade timvikarier (F–6, resursstöd och fritidshem)](https://haszno.com/hu/allasok/kulso/700179) – Värmdö · **66**
 - [Timvikarie, pedagogiskt arbete på Ösbyskolan](https://haszno.com/hu/allasok/kulso/615623) – Värmdö · **69**
 - [Lärare grundskola, årskurs 4-6, Trä- och metall slöjd](https://haszno.com/hu/allasok/kulso/610827) – Värmdö · **69**
 - [Vill du vara en del av Värmdös nya Familjevård?](https://haszno.com/hu/allasok/kulso/607576) – Värmdö · **69**
@@ -3779,10 +3807,11 @@ Haszno Score: **81**/100
 - [Butikssäljare deltid Volt ca. 75%, Örebro Marieberg Galleria](https://haszno.com/hu/allasok/kulso/778313) – Örebro · **82**
 - [Extrahjälp Volt Karlstad Mitt i City](https://haszno.com/hu/allasok/kulso/593840) – Karlstad · **80**
 
-## Volvo Business Services Aktiebolag (6)
+## Volvo Business Services Aktiebolag (7)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [Lead Power System &amp; Grid Compliance](https://haszno.com/hu/allasok/kulso/826968) – Göteborg · **66** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/792685) – Göteborg · **76**
 - [Senior Embedded Software Platform &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/634663) – Göteborg · **67**
 - [Gruppchef Produktionsteknik Volvo Bussar i Borås](https://haszno.com/hu/allasok/kulso/634661) – Borås · **69**

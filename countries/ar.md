@@ -1,11 +1,15 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
+- [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
+- [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Anyone AI – Argentina · **60** · 🆕
+- [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Anyone AI – Argentina · **80** · 🆕
 - [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
 - [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
@@ -23,6 +27,13 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **65**
+
+## Anyone AI (2)
+
+Haszno Score: **70**/100
+
+- [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Argentina · **60** · 🆕
+- [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Argentina · **80** · 🆕
 
 ## Areti Bank (1)
 
@@ -249,6 +260,12 @@ Haszno Score: **74**/100
 
 - [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **74**
 
+## SupportYourApp (1)
+
+Haszno Score: **77**/100
+
+- [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – Argentina · **77** · 🆕
+
 ## Sweetcarolinatravels (3)
 
 Haszno Score: **68**/100
@@ -257,10 +274,11 @@ Haszno Score: **68**/100
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **68**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **68**
 
-## Syneos Health India Private Limited (2)
+## Syneos Health India Private Limited (3)
 
 Haszno Score: **88**/100
 
+- [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Argentina · **88** · 🆕
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88**
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88**
 

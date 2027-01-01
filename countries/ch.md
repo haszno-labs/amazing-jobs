@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-255 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+261 open jobs · 37 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Expleo Technology – Switzerland · **70** · 🆕
 - [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Eth – Zurich · **75** · 🆕
@@ -14,6 +14,12 @@
 - [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Eth – Zurich · **75** · 🆕
 - [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Eth – Zurich · **75** · 🆕
 - [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Eth – Zurich · **75** · 🆕
+- [Fachführung Ressourcenplaner\:in](https://haszno.com/hu/allasok/kulso/826983) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [Mitarbeiter\:in Weichenmontage](https://haszno.com/hu/allasok/kulso/826985) – SBB CFF FFS – Elvetia · **74** · 🆕
+- [Junior Projektleiter\:in Technik Rollmaterialmodernisierung…](https://haszno.com/hu/allasok/kulso/826986) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [Automobilmechatroniker\:in für die Zugdiagnostik](https://haszno.com/hu/allasok/kulso/826987) – SBB CFF FFS – Elvetia · **74** · 🆕
+- [Metallbauer\:in / Schlosser\:in EFZ](https://haszno.com/hu/allasok/kulso/826988) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [Automatiker\:in 80–100 %](https://haszno.com/hu/allasok/kulso/826989) – SBB CFF FFS – Elvetia · **76** · 🆕
 - [Assistant Procurement Manager - Rigid Packaging](https://haszno.com/hu/allasok/kulso/820604) – Nestlé – Elvetia · **78** · 🆕
 - [Teamleiter\:in Baustellensicherheit](https://haszno.com/hu/allasok/kulso/820648) – SBB CFF FFS – Elvetia · **76** · 🆕
 
@@ -311,10 +317,16 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74**
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (50)
+## SBB CFF FFS (56)
 
 Haszno Score: **72**/100
 
+- [Automatiker\:in 80–100 %](https://haszno.com/hu/allasok/kulso/826989) – Elvetia · **76** · 🆕
+- [Metallbauer\:in / Schlosser\:in EFZ](https://haszno.com/hu/allasok/kulso/826988) – Elvetia · **76** · 🆕
+- [Automobilmechatroniker\:in für die Zugdiagnostik](https://haszno.com/hu/allasok/kulso/826987) – Elvetia · **74** · 🆕
+- [Junior Projektleiter\:in Technik Rollmaterialmodernisierung…](https://haszno.com/hu/allasok/kulso/826986) – Elvetia · **76** · 🆕
+- [Mitarbeiter\:in Weichenmontage](https://haszno.com/hu/allasok/kulso/826985) – Elvetia · **74** · 🆕
+- [Fachführung Ressourcenplaner\:in](https://haszno.com/hu/allasok/kulso/826983) – Elvetia · **76** · 🆕
 - [Teamleiter\:in Baustellensicherheit](https://haszno.com/hu/allasok/kulso/820648) – Elvetia · **76** · 🆕
 - [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – Elvetia · **76**
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76**

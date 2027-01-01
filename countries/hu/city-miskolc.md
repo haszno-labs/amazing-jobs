@@ -1,22 +1,21 @@
 # Miskolc · Hungary – Magyarország
 
-83 open jobs · 32 companies · Haszno Score 81/100 · 🆕 5 new in 24 h
+83 open jobs · 32 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/823406) – Elis Hungary Kft. – Miskolc · **78** · 🆕
-- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Auchan Mh Magyarország Kft. – Miskolc · **83** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
 Haszno Score: **83**/100
 
-- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Miskolc · **83** · 🆕
+- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Miskolc · **83**
 
 ## Avalon Park Kft. (1)
 

@@ -1,12 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+67 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Beck And Partners Kft. – Debrecen · **85** · 🆕
+- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/827280) – HSP Group – Hungary, Poland, Spain · **80** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -50,7 +50,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **85**/100
 
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Debrecen · **85** · 🆕
+- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Debrecen · **85**
 
 ## Bkk Zrt. (2)
 
@@ -134,10 +134,11 @@ Haszno Score: **86**/100
 
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/806008) – Székesfehérvár · remote · **86**
 
-## HSP Group (2)
+## HSP Group (3)
 
 Haszno Score: **81**/100
 
+- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/827280) – Hungary, Poland, Spain · **80** · 🆕
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **83**
 

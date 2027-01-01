@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-97 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
+98 open jobs · 53 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Bjak – Singapore · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822605) – Bjak – Singapore · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Bjak – Singapore · **80** · 🆕
@@ -159,11 +160,12 @@ Haszno Score: **70**/100
 
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **70**
 
-## FPT Asia Pacific Pte Ltd (1)
+## FPT Asia Pacific Pte Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **83**
+- [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – Singapore · **81** · 🆕
+- [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **81**
 
 ## GitLab (4)
 
@@ -293,9 +295,9 @@ Haszno Score: **67**/100
 
 ## Sea (3)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **61**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **66**
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **61**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66**
 

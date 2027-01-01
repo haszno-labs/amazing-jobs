@@ -82,10 +82,10 @@ Haszno Score: **75**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **80**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **80**
+- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **78**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **78**
 
 ## Samsonite Hungaria Kft. (1)
 

@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-574 open jobs · 361 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+576 open jobs · 362 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – foodora – Budapest · **78** · 🆕
+- [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Xerox – Budapest · **80** · 🆕
 - [Ellenálló Képességért Felelős Vezető (EKFV)](https://haszno.com/hu/allasok/kulso/823260) – Multiegis Kft. – Budapest · **78** · 🆕
 - [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Helbling Technik AG – Hungary · **75** · 🆕
 - [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Deloitte AG – Hungary · **75** · 🆕
@@ -28,7 +30,6 @@
 - [Recruitment consultant](https://haszno.com/hu/allasok/kulso/813725) – Manpower Kft. – Budapest · **78** · 🆕
 - [Senior OTC Product Manager](https://haszno.com/hu/allasok/kulso/813766) – Job Szemelyzeti Tanacsado Kft. – Hungary · **75** · 🆕
 - [Planning Supervisor](https://haszno.com/hu/allasok/kulso/813683) – Glaxosmithkline Biologicals Kft. – Gödöllő · **78** · 🆕
-- [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Otp Bank Nyrt. – Karcag · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -672,9 +673,9 @@ Haszno Score: **78**/100
 
 ## EWOR (2)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
-- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – Budapest, Hungary · remote · **93**
+- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – Budapest, Hungary · remote · **91**
 - [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535626) – Budapest, Hungary · remote · **86**
 
 ## Eximbank Zrt. (1)
@@ -725,12 +726,13 @@ Haszno Score: **75**/100
 
 - [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **75**
 
-## foodora (2)
+## foodora (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/810699) – Budapest · **78**
-- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **76**
+- [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – Budapest · **78** · 🆕
+- [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/810699) – Budapest · **80**
+- [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **78**
 
 ## Ford Magyarország (1)
 
@@ -1557,9 +1559,9 @@ Haszno Score: **69**/100
 
 ## NielsenIQ (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – Budapest · remote · **82**
+- [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – Budapest · remote · **77**
 - [Product Solutions Specialist](https://haszno.com/hu/allasok/kulso/599246) – Budapest · **88**
 - [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **92**
 
@@ -1629,7 +1631,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Karcag · **85** · 🆕
+- [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Karcag · **85**
 - [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **83**
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **83**
 - [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **81**
@@ -2382,6 +2384,12 @@ Haszno Score: **86**/100
 Haszno Score: **74**/100
 
 - [Specialist Portfolio Manager](https://haszno.com/hu/allasok/kulso/693663) – Budapest · **74**
+
+## Xerox (1)
+
+Haszno Score: **80**/100
+
+- [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Budapest · **80** · 🆕
 
 ## Yettel Hungary (3)
 

@@ -1,11 +1,14 @@
 # Peru
 
-94 open jobs · 21 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+97 open jobs · 22 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
+- [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
+- [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Anyone AI – Peru · **80** · 🆕
 - [Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa](https://haszno.com/hu/allasok/kulso/822588) – MDY – Peru · **75** · 🆕
 - [Ejecutivo de Contact Center / Part time (Remoto)](https://haszno.com/hu/allasok/kulso/822618) – Clinicainternacional – Peru · **70** · 🆕
 - [Trabaja R.E.M.O.T.O. solo A.T.C. Desde cualquier parte del Perú/ Sin Experiencia](https://haszno.com/hu/allasok/kulso/817610) – MDY – Peru · **75** · 🆕
@@ -26,6 +29,12 @@ Haszno Score: **81**/100
 Haszno Score: **63**/100
 
 - [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – Peru · **63**
+
+## Anyone AI (1)
+
+Haszno Score: **80**/100
+
+- [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Peru · **80** · 🆕
 
 ## ARCH LATAM (1)
 
@@ -102,10 +111,11 @@ Haszno Score: **70**/100
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **68**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **68**
 
-## Konecta Brasil (7)
+## Konecta Brasil (8)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Peru · **77** · 🆕
 - [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Peru · **77**
 - [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77**
 - [Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que](https://haszno.com/hu/allasok/kulso/771753) – Peru · **77**
@@ -157,10 +167,11 @@ Haszno Score: **75**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **72**
 
-## Partner Service SAC (20)
+## Partner Service SAC (21)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Peru · **75** · 🆕
 - [Trabajo Remoto/ Desde casa/ Asesores para Upgrade/ 6 Horas/ 8 Horas/ Ingreso fác](https://haszno.com/hu/allasok/kulso/812997) – Peru · **85** · 🆕
 - [¡Buscamos Asesores Y Teleoperadores Para Claro! ¡Elige Tu Horario De 6 U 8 Horas](https://haszno.com/hu/allasok/kulso/798431) – Peru · **85**
 - [Atención al cliente desde casa / Part time / Semi full o full time / Turno tarde](https://haszno.com/hu/allasok/kulso/788517) – Peru · **85**

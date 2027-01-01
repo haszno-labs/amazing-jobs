@@ -1,16 +1,16 @@
 # Vác · Hungary – Magyarország
 
-18 open jobs · 8 companies · Haszno Score 71/100
+19 open jobs · 8 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Action Gérontologique (3)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
-- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **53**
-- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **53**
+- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **72**
+- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **55**
+- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
@@ -21,11 +21,12 @@ Haszno Score: **80**/100
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **72**
 
-## Centre technique Municipal (1)
+## Centre technique Municipal (2)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Agent d'entretien d'équipements sportifs - CDD (H/F)](https://haszno.com/hu/allasok/kulso/771819) – Vác · **65**
+- [Agent de propreté des bâtiments - Hôtel de Ville - CDD (H/F)](https://haszno.com/hu/allasok/kulso/827485) – Vác · **68**
+- [Agent d'entretien d'équipements sportifs - CDD (H/F)](https://haszno.com/hu/allasok/kulso/771819) – Vác · **68**
 
 ## education (4)
 

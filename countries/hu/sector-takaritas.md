@@ -95,9 +95,9 @@ Haszno Score: **75**/100
 
 ## Dome Facility Services Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **76**
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **74**
 
 ## Festo (1)
 

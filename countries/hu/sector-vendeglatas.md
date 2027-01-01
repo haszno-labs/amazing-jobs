@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-204 open jobs · 94 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+205 open jobs · 95 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -119,6 +119,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Üzletvezető - Pultos](https://haszno.com/hu/allasok/kulso/650883) – Budapest · **73**
+
+## Centre technique Municipal (1)
+
+Haszno Score: **68**/100
+
+- [Agent de propreté des bâtiments - Hôtel de Ville - CDD (H/F)](https://haszno.com/hu/allasok/kulso/827485) – Vác · **68**
 
 ## Computacenter Services Kft. (1)
 

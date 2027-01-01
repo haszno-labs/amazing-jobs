@@ -1,11 +1,13 @@
 # Portugal – Portugália
 
-74 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+76 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Ayming – Portugal · **70** · 🆕
+- [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – SupportYourApp – Portugal · **77** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Bjak – Portugal · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Bjak – Portugal · **80** · 🆕
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Bjak – Portugal · **80** · 🆕
@@ -33,6 +35,12 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **75**
+
+## Ayming (1)
+
+Haszno Score: **70**/100
+
+- [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Portugal · **70** · 🆕
 
 ## Bain &amp; Company (1)
 
@@ -266,6 +274,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **65**
+
+## SupportYourApp (1)
+
+Haszno Score: **77**/100
+
+- [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – Portugal · **77** · 🆕
 
 ## TAP Air Portugal (4)
 

@@ -1,13 +1,12 @@
 # Békéscsaba · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+18 open jobs · 13 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Településtervező munkatárs](https://haszno.com/hu/allasok/kulso/823248) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Hirschmann Car Communication Kft. – Békéscsaba · **83** · 🆕
 
 ## Cool Airconditional Nyrt. (1)
 
@@ -19,14 +18,14 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Békéscsaba · **83** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Békéscsaba · **83**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **78**
 
 ## Hovany Csoport (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **73**
 - [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **65**
 
 ## Koros Plazma Kft. (1)

@@ -1,8 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-888 open jobs · 518 companies · Haszno Score 73/100
+889 open jobs · 518 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pracovná príležitosť v Malackách - retrakár vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/826884) – INDEX NOSLUŠ s.r.o. – Priemyselná · **82** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1238,10 +1242,11 @@ Haszno Score: **70**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **70**
 
-## INDEX NOSLUŠ s.r.o. (25)
+## INDEX NOSLUŠ s.r.o. (26)
 
 Haszno Score: **79**/100
 
+- [Pracovná príležitosť v Malackách - retrakár vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/826884) – Priemyselná · **82** · 🆕
 - [Skladník s VZV (m/ž) – Práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/779607) – Nitra · **84**
 - [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – Prešov · **84**
 - [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – Prešov · **86**

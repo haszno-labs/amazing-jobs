@@ -42,7 +42,7 @@ Haszno Score: **81**/100
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85**
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85**
 - [Projektiroda vezető](https://haszno.com/hu/allasok/kulso/760923) – Üllő · **85**
-- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **80**
+- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **78**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **83**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **78**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **78**

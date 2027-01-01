@@ -1,15 +1,17 @@
 # Sweden – Svédország
 
-11,353 open jobs · 2,592 companies · Haszno Score 76/100 · 🆕 233 new in 24 h
+11,366 open jobs · 2,597 companies · Haszno Score 76/100 · 🆕 246 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
 
-## Getdet AB (28)
+## Getdet AB (30)
 
 Haszno Score: **79**/100
 
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/826971) – Malmö · **80** · 🆕
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/826970) – Stockholm · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820571) – Örebro · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820570) – Uppsala · **80** · 🆕
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/820569) – Malmö · **80** · 🆕
@@ -1360,11 +1362,11 @@ Haszno Score: **80**/100
 
 ## Hjo kommun (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Rehabassistent](https://haszno.com/hu/allasok/kulso/700434) – Hjo · **67**
 - [Sjuksköterskeassistent](https://haszno.com/hu/allasok/kulso/700422) – Hjo · **67**
-- [Sjuksköterska sommarvikariat](https://haszno.com/hu/allasok/kulso/700418) – Hjo · **70**
+- [Sjuksköterska sommarvikariat](https://haszno.com/hu/allasok/kulso/700418) – Hjo · **67**
 
 ## HK Silvia AB (3)
 
@@ -2751,10 +2753,10 @@ Haszno Score: **80**/100
 
 ## Jobwise AB (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Produktionstekniker med fokus på projektledning till Tibnor](https://haszno.com/hu/allasok/kulso/758416) – Eskilstuna · **84**
-- [Lagermedarbetare med truckvana sökes för extrajobb i Spånga](https://haszno.com/hu/allasok/kulso/700226) – Stockholm · **77**
+- [Lagermedarbetare med truckvana sökes för extrajobb i Spånga](https://haszno.com/hu/allasok/kulso/700226) – Stockholm · **74**
 - [Elektriker inom Datacenter till El &amp; Ljusdesign](https://haszno.com/hu/allasok/kulso/615850) – Stockholm · **77**
 - [C-chaufförer för extraarbete i norra Stockholm!](https://haszno.com/hu/allasok/kulso/606653) – Stockholm · **82**
 - [C-chaufförer för extraarbete i södra Stockholm!](https://haszno.com/hu/allasok/kulso/606645) – Stockholm · **82**
@@ -3796,7 +3798,7 @@ Haszno Score: **72**/100
 - [Kriminalvårdare till Frivården Göteborg, semestervikariat](https://haszno.com/hu/allasok/kulso/700747) – Göteborg · **71**
 - [Lokalvårdare till anstalten Tidaholm - Semestervikariat](https://haszno.com/hu/allasok/kulso/700524) – Tidaholm · **71**
 - [Kriminalvårdare till anstalten Tidaholm (Semestervikariat)](https://haszno.com/hu/allasok/kulso/700490) – Tidaholm · **71**
-- [Kriminalvårdare till verksamhetsområde Saltvik, semestervikariat](https://haszno.com/hu/allasok/kulso/700417) – Härnösand · **74**
+- [Kriminalvårdare till verksamhetsområde Saltvik, semestervikariat](https://haszno.com/hu/allasok/kulso/700417) – Härnösand · **71**
 - [Förvaltningsledare till Kriminalvårdens Fastighetsavdelning](https://haszno.com/hu/allasok/kulso/683041) – Stockholm · **76**
 - [Chef till planeringssektionen för anstalt och häkte](https://haszno.com/hu/allasok/kulso/650909) – Norrköping · **74**
 - [Beslutsstöd till Frivården Södra Norrland](https://haszno.com/hu/allasok/kulso/650908) – Östersund · **74**
@@ -5106,9 +5108,9 @@ Haszno Score: **68**/100
 
 ## Loomis Sverige AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Värdetransportör Behov Göteborg](https://haszno.com/hu/allasok/kulso/700222) – Mölndal · **70**
+- [Värdetransportör Behov Göteborg](https://haszno.com/hu/allasok/kulso/700222) – Mölndal · **67**
 
 ## Löfgrens Bröd &amp; Fika AB (1)
 
@@ -5457,7 +5459,7 @@ Haszno Score: **71**/100
 - [Sommarjobb inom personlig assistans](https://haszno.com/hu/allasok/kulso/700530) – Malmö · **71**
 - [Sommarjobb inom socialpsykiatrin](https://haszno.com/hu/allasok/kulso/700529) – Malmö · **71**
 - [Sommarjobb inom socialpsykiatrin, stödhuset](https://haszno.com/hu/allasok/kulso/700528) – Malmö · **71**
-- [Bevattningspersonal till Kommunteknik - säsongen 2027](https://haszno.com/hu/allasok/kulso/700391) – Malmö · **74**
+- [Bevattningspersonal till Kommunteknik - säsongen 2027](https://haszno.com/hu/allasok/kulso/700391) – Malmö · **71**
 - [Stödassistenter LSS-boende](https://haszno.com/hu/allasok/kulso/641987) – Malmö · **74**
 - [Är du vår framtida utredare inom kontroll och rättssäkerhet?](https://haszno.com/hu/allasok/kulso/641972) – Malmö · **74**
 - [Senior socialsekreterare inom ekonomiskt bistånd](https://haszno.com/hu/allasok/kulso/640477) – Malmö · **69**
@@ -5775,6 +5777,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Erfaren serveringspersonal på DELTID till Meat On A Stick MOAS Stockholm!](https://haszno.com/hu/allasok/kulso/784858) – Stockholm · **77**
+
+## MECA Sweden AB (1)
+
+Haszno Score: **79**/100
+
+- [ÄR DU REDO FÖR NÄSTA STEG I DIN KARRIÄR SOM BILMEKANIKER?](https://haszno.com/hu/allasok/kulso/826969) – Östersund · **79** · 🆕
 
 ## Medfit AB (1)
 
@@ -6659,7 +6667,7 @@ Haszno Score: **82**/100
 - [Maskinoperatör!](https://haszno.com/hu/allasok/kulso/738646) – Jönköping · **84**
 - [Truckförare till logistikverksamhet!](https://haszno.com/hu/allasok/kulso/738645) – Vetlanda · **84**
 - [Vi söker produktionsmedarbetare!](https://haszno.com/hu/allasok/kulso/738644) – Vetlanda · **84**
-- [Maskinoperatörer på deltid till Halmstad](https://haszno.com/hu/allasok/kulso/700180) – Halmstad · **77**
+- [Maskinoperatörer på deltid till Halmstad](https://haszno.com/hu/allasok/kulso/700180) – Halmstad · **74**
 - [Kvalitetstekniker](https://haszno.com/hu/allasok/kulso/636511) – Uddevalla · **77**
 - [Vi söker truckförare!](https://haszno.com/hu/allasok/kulso/636253) – Skövde · **77**
 - [Vi söker elektronikmontörer till vår kund](https://haszno.com/hu/allasok/kulso/632788) – Göteborg · **77**

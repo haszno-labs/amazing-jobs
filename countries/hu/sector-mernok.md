@@ -774,9 +774,9 @@ Haszno Score: **78**/100
 
 ## Pannonjob Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Csongrad · **85**
+- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Csongrad · **83**
 
 ## Pc Trade Systems Kft. (1)
 

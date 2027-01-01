@@ -930,10 +930,11 @@ Haszno Score: **75**/100
 
 - [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
-## HSP Group (1)
+## HSP Group (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/827280) – Hungary, Poland, Spain · **80** · 🆕
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
 
 ## Huawei Technologies Hungary Kft. (1)
@@ -1598,7 +1599,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77** · 🆕
+- [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77**
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **70**
 
 ## Pack.com (1)
@@ -2068,7 +2069,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **83**/100
 
-- [Talent Acquisition Business Partner (Maternity Cover)](https://haszno.com/hu/allasok/kulso/810192) – Hungary · remote · **83** · 🆕
+- [Talent Acquisition Business Partner (Maternity Cover)](https://haszno.com/hu/allasok/kulso/810192) – Hungary · remote · **83**
 
 ## Telemedi (1)
 

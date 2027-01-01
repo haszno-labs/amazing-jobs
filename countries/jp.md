@@ -1,11 +1,12 @@
 # Japan – Japán
 
-53 open jobs · 32 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+54 open jobs · 33 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – GoGlobal – Japan · **70** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Bjak – Japan · **80** · 🆕
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Bjak – Japan · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Bjak – Japan · **80** · 🆕
@@ -145,6 +146,12 @@ Haszno Score: **78**/100
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
+
+## GoGlobal (1)
+
+Haszno Score: **70**/100
+
+- [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – Japan · **70** · 🆕
 
 ## Grafana Labs (1)
 

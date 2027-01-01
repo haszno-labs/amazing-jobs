@@ -1,12 +1,19 @@
 # Chile
 
-28 open jobs · 17 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+29 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Chemistry Expert - AI Trainer (Chile)](https://haszno.com/hu/allasok/kulso/827476) – Anyone AI – Chile · **60** · 🆕
 - [Ingeniero de IA Generativa](https://haszno.com/hu/allasok/kulso/811488) – Kibernum – Pudahuel, Santiago Metropolitan Region, Chile · **69** · 🆕
+
+## Anyone AI (1)
+
+Haszno Score: **60**/100
+
+- [Chemistry Expert - AI Trainer (Chile)](https://haszno.com/hu/allasok/kulso/827476) – Chile · **60** · 🆕
 
 ## BairesDev (1)
 

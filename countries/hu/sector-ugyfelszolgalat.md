@@ -1,17 +1,16 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-165 open jobs · 110 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+165 open jobs · 110 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Swibeco SA – Hungary · **73** · 🆕
 - [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Swibeco SA – Hungary · **73** · 🆕
 - [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/814936) – NN – Budapest · **77** · 🆕
-- [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Optesz Opus Zrt. – Hungary · **77** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -492,7 +491,7 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85**
-- [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77** · 🆕
+- [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77**
 - [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **80**
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **70**
 

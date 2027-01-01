@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-441 open jobs · 262 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+442 open jobs · 262 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Wolt – Budapest · **87** · 🆕
 - [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Swibeco SA – Hungary · **73** · 🆕
 - [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
@@ -20,8 +21,6 @@
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/813707) – Mercarius Kft. – Budapest · **81** · 🆕
 - [Területi értékesítő](https://haszno.com/hu/allasok/kulso/813708) – Makro Energy Kft. – Hungary · **70** · 🆕
 - [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Whc Holding Vagyonkezelo és Tanacsado Korlátolt Felelősségű Társaság – Cvdb · **78** · 🆕
-- [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Beck And Partners Kft. – Bekes · **85** · 🆕
-- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Auchan Mh Magyarország Kft. – Miskolc · **83** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -135,7 +134,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **82**/100
 
-- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Miskolc · **83** · 🆕
+- [Pénztár csapatvezető (Miskolc-Dél)](https://haszno.com/hu/allasok/kulso/823409) – Miskolc · **83**
 - [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Debrecen · **81**
 
 ## AutoZone (1)
@@ -179,7 +178,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Bekes · **85** · 🆕
+- [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Bekes · **85**
 - [Műszaki területi képviselő (Dél-Magyarország)](https://haszno.com/hu/allasok/kulso/781666) – Tolna · **85**
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **80**
 - [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/703603) – Salgótarján · **78**
@@ -1367,10 +1366,10 @@ Haszno Score: **74**/100
 
 ## Raiffeisen Bank Zrt. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **80**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **80**
+- [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **78**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **78**
 - [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **78**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **78**
 - [PROJEKTFINANSZÍROZÁSI ÜZLETKÖTŐ](https://haszno.com/hu/allasok/kulso/499253) – Budapest · **75**
@@ -1749,10 +1748,11 @@ Haszno Score: **73**/100
 
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (2)
+## Wolt (3)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Budapest · **87** · 🆕
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **80**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 

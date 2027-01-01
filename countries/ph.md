@@ -1,11 +1,12 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 108 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+209 open jobs · 109 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Brixio – Philippines · **70** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Bjak – Philippines · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Bjak – Philippines · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Bjak – Philippines · **80** · 🆕
@@ -133,6 +134,12 @@ Haszno Score: **79**/100
 
 - [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Philippines · **81**
 - [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Philippines · **76**
+
+## Brixio (1)
+
+Haszno Score: **70**/100
+
+- [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Philippines · **70** · 🆕
 
 ## CatalyzeX (1)
 
@@ -503,9 +510,9 @@ Haszno Score: **73**/100
 
 ## Quality Home Care\: Michigan Private Duty Aides (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Philippines · **65**
+- [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Philippines · **63**
 
 ## QuickTeam (1)
 

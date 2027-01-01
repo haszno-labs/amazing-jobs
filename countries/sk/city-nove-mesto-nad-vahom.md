@@ -1,8 +1,12 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-111 open jobs · 41 companies · Haszno Score 74/100
+112 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/826885) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
 
 ## AGRO TEAM, s.r.o. (2)
 
@@ -71,10 +75,11 @@ Haszno Score: **78**/100
 - [Projektový nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/585775) – Greatech Mechatronics s.r.o., Rybárska, Nové Mesto nad Váhom · **77**
 - [Montážny mechanik/mechanička s praxou](https://haszno.com/hu/allasok/kulso/552253) – Rybárska 4, Nové Mesto nad Váhom · **79**
 
-## INDEX NOSLUŠ s.r.o. (3)
+## INDEX NOSLUŠ s.r.o. (4)
 
 Haszno Score: **82**/100
 
+- [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/826885) – Nové Mesto nad Váhom · **82** · 🆕
 - [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/779606) – Nové Mesto nad Váhom · **88**
 - [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – Nové Mesto nad Váhom · **80**
 - [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/546381) – Nové Mesto nad Váhom · **77**

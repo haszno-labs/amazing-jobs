@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,932 open jobs · 559 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+1,933 open jobs · 560 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – SACHE VET S.R.L. – Tărtășești · **67** · 🆕
 - [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Lux Med – Romania · remote · **76** · 🆕
 - [Electrician](https://haszno.com/hu/allasok/kulso/818684) – SAMCOM MEAT S.R.L. – Botoșani · **67** · 🆕
 - [RECEPTIOER / RECEPTIONERA](https://haszno.com/hu/allasok/kulso/818685) – AQUA LIFE SWIMMING SRL – București · **76** · 🆕
@@ -29,9 +30,6 @@
 - [Consultant Vânzări Vodafone \| Fix + Bonusuri \| București](https://haszno.com/hu/allasok/kulso/818693) – ANHERO MANAGEMENT SRL – București · **79** · 🆕
 - [VESSEL OPERATION SUPPORT](https://haszno.com/hu/allasok/kulso/818694) – COSCO SHIPPING LINES (ROMANIA) CO. LTD. SRL – Constanța · **77** · 🆕
 - [Asistent Vânzări Full-time 8h - CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/818695) – MODIVO – Crevedia · **69** · 🆕
-- [Inginer / Maistru Instalare Conducte – Israel](https://haszno.com/hu/allasok/kulso/818696) – RAISSENSUN CONSULTING S.R.L. – București · **67** · 🆕
-- [Vânzător Cluj Napoca, Vaida Voievod (f/m)](https://haszno.com/hu/allasok/kulso/818697) – Sediul Regional Iernut – Cluj-Napoca · **74** · 🆕
-- [Vânzător Cluj Napoca, Republicii (f/m)](https://haszno.com/hu/allasok/kulso/818698) – Sediul Regional Iernut – Cluj-Napoca · **74** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2408,9 +2406,9 @@ Haszno Score: **75**/100
 
 ## Kärcher (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Process Quality Engineer](https://haszno.com/hu/allasok/kulso/613383) – Curtea de Argeș · **59**
+- [Process Quality Engineer](https://haszno.com/hu/allasok/kulso/613383) – Curtea de Argeș · **62**
 
 ## KÄRCHER GLOBAL SERVICES ROMANIA S.R.L. (1)
 
@@ -3479,7 +3477,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **67**/100
 
-- [Inginer / Maistru Instalare Conducte – Israel](https://haszno.com/hu/allasok/kulso/818696) – București · **67** · 🆕
+- [Inginer / Maistru Instalare Conducte – Israel](https://haszno.com/hu/allasok/kulso/818696) – București · **67**
 
 ## RCI EXPERT ADVISER (1)
 
@@ -3747,6 +3745,12 @@ Haszno Score: **76**/100
 
 - [Agent vanzari - Bihor, Cluj](https://haszno.com/hu/allasok/kulso/621556) – Cluj-Napoca · **76**
 
+## SACHE VET S.R.L. (1)
+
+Haszno Score: **67**/100
+
+- [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – Tărtășești · **67** · 🆕
+
 ## SAMCOM MEAT S.R.L. (7)
 
 Haszno Score: **68**/100
@@ -3896,8 +3900,8 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Adjunct Manager Magazin Târgu Mureș, Livezeni (f/m)](https://haszno.com/hu/allasok/kulso/818708) – Târgu Mureș · **74**
-- [Vânzător Cluj Napoca, Republicii (f/m)](https://haszno.com/hu/allasok/kulso/818698) – Cluj-Napoca · **74** · 🆕
-- [Vânzător Cluj Napoca, Vaida Voievod (f/m)](https://haszno.com/hu/allasok/kulso/818697) – Cluj-Napoca · **74** · 🆕
+- [Vânzător Cluj Napoca, Republicii (f/m)](https://haszno.com/hu/allasok/kulso/818698) – Cluj-Napoca · **74**
+- [Vânzător Cluj Napoca, Vaida Voievod (f/m)](https://haszno.com/hu/allasok/kulso/818697) – Cluj-Napoca · **74**
 - [Vânzător Borșa (f/m)](https://haszno.com/hu/allasok/kulso/772334) – Borșa (Maramures) · **74**
 
 ## Sediul Regional Lugoj (2)

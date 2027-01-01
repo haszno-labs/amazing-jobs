@@ -1,11 +1,12 @@
 # Malaysia – Malajzia
 
-31 open jobs · 22 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+32 open jobs · 23 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Vectra Search Pte. Ltd. – Malaysia · **78** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Bjak – Malaysia · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Bjak – Malaysia · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Bjak – Malaysia · **80** · 🆕
@@ -143,6 +144,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **68**
+
+## Vectra Search Pte. Ltd. (1)
+
+Haszno Score: **78**/100
+
+- [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Malaysia · **78** · 🆕
 
 ## Welo Global (1)
 

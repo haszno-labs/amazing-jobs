@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,682 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 48 new in 24 h
+4,691 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 55 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1215,11 +1215,17 @@ Haszno Score: **68**/100
 
 - [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **68**
 
+## Sweat Pants Agency (1)
+
+Haszno Score: **73**/100
+
+- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/827332) – United Kingdom · **73** · 🆕
+
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **70**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **68**
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **70**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **68**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **68**

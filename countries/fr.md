@@ -1,10 +1,10 @@
 # France – Franciaország
 
-756 open jobs · 80 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+756 open jobs · 80 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – Advanced Instruments, LLC – France · **81** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
@@ -14,7 +14,6 @@
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
 - [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – Welo Global – France · remote · **81** · 🆕
-- [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – Filigran – France · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -227,7 +226,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – France · remote · **80** · 🆕
+- [Staff Software Engineer, AI – Post-Training, Inference &amp; Full-Stack (Model Efficiency, XTM One)](https://haszno.com/hu/allasok/kulso/814481) – France · remote · **80**
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/766143) – France · remote · **78**
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **71**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
@@ -297,9 +296,9 @@ Haszno Score: **73**/100
 
 ## Hubency (1)
 
-Haszno Score: **55**/100
+Haszno Score: **53**/100
 
-- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **55**
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **53**
 
 ## Infotel (1)
 

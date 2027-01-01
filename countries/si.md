@@ -1,8 +1,13 @@
 # Slovenia – Szlovénia
 
-951 open jobs · 138 companies · Haszno Score 62/100
+953 open jobs · 138 companies · Haszno Score 62/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [PRODAJALCI (m/ž) na različnih lokacijah po Sloveniji](https://haszno.com/hu/allasok/kulso/826883) – Poslovni sistem Mercator d.o.o. – Bohinj, Britof, Cerklje na Gorenjskem, Domžale, Kamnik, Kisovec, Kranj, Kranjska Gora, Ljubljana, Mengeš, Naklo, Podbrdo, Podnart, Preddvor, Trzin, Visoko · **66** · 🆕
+- [SAMOSTOJNI MESAR (m/ž) v Osrednji Sloveniji](https://haszno.com/hu/allasok/kulso/826882) – Poslovni sistem Mercator d.o.o. – Ljubljana · **66** · 🆕
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -820,10 +825,12 @@ Haszno Score: **56**/100
 
 - [Delavec za prašno barvanje (m/ž)](https://haszno.com/hu/allasok/kulso/541916) – Britof, Kranj · **56**
 
-## Poslovni sistem Mercator d.o.o. (28)
+## Poslovni sistem Mercator d.o.o. (30)
 
 Haszno Score: **65**/100
 
+- [PRODAJALCI (m/ž) na različnih lokacijah po Sloveniji](https://haszno.com/hu/allasok/kulso/826883) – Bohinj, Britof, Cerklje na Gorenjskem, Domžale, Kamnik, Kisovec, Kranj, Kranjska Gora, Ljubljana, Mengeš, Naklo, Podbrdo, Podnart, Preddvor, Trzin, Visoko · **66** · 🆕
+- [SAMOSTOJNI MESAR (m/ž) v Osrednji Sloveniji](https://haszno.com/hu/allasok/kulso/826882) – Ljubljana · **66** · 🆕
 - [PRODAJALCI (m/ž) na Savinjskem](https://haszno.com/hu/allasok/kulso/786504) – Celje, Loče, Slovenske Konjice · **66**
 - [PRODAJALCI (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/786503) – Hrastnik, Kisovec · **66**
 - [BLAGOVNI MANIPULANT (m/ž) v Kranju](https://haszno.com/hu/allasok/kulso/772012) – Kranj · **66**

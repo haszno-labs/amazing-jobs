@@ -95,9 +95,9 @@ Haszno Score: **72**/100
 
 ## Mindrift (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **72**
+- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **70**
 
 ## Mohsyn (1)
 

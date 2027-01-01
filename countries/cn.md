@@ -1,11 +1,13 @@
 # China – Kína
 
-105 open jobs · 57 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+107 open jobs · 58 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
+- [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – GE Vernova – China · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – Bjak – China · **80** · 🆕
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – Bjak – China · **80** · 🆕
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – Bjak – China · **80** · 🆕
@@ -246,10 +248,11 @@ Haszno Score: **73**/100
 
 - [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **73**
 
-## GE Vernova (1)
+## GE Vernova (2)
 
 Haszno Score: **80**/100
 
+- [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – China · **80** · 🆕
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80**
 
 ## Gilead Sciences (1)
@@ -263,6 +266,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70**
+
+## Grifols (1)
+
+Haszno Score: **73**/100
+
+- [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – China · **73** · 🆕
 
 ## Kirin (1)
 

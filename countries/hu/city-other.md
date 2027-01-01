@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,001 open jobs
+1,004 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -160,7 +160,7 @@
 
 ## Bekes (1)
 
-- [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Beck And Partners Kft. – Bekes · **85** · 🆕
+- [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Beck And Partners Kft. – Bekes · **85**
 
 ## Beled (1)
 
@@ -407,8 +407,9 @@
 
 - [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Poland and Central-Eastern Europe – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **70**
 
-## Cegléd (7)
+## Cegléd (8)
 
+- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/779481) – Bardi Auto – Cegléd · **84**
 - [Kommunikációs specialista (f/m/div)](https://haszno.com/hu/allasok/kulso/750179) – Infineon Technologies Bipolaris Kft. – Cegléd · **73**
 - [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **76**
@@ -469,9 +470,9 @@
 
 - [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/823419) – Vestfrost Zrt. – Csongrad · **78** · 🆕
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/823419) – Vestfrost Zrt. – Csongrad · **78**
 - [Épületgépészeti kivitelezésben több éves gyakorlattal rendelkező szakemberek](https://haszno.com/hu/allasok/kulso/750261) – Techno Construct Építőipari Fejleszto és Kivitelezo Kft. – Csongrad · **73**
-- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Pannonjob Kft. – Csongrad · **85**
+- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Pannonjob Kft. – Csongrad · **83**
 - [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Alsó-Tisza-vidéki Vízügyi Igazgatóság – Csongrád · **70**
 - [Gyártástechnológus](https://haszno.com/hu/allasok/kulso/484162) – Gestamen Kutatas Fejlesztes Zrt. – Csongrad · **75**
 
@@ -533,7 +534,7 @@
 ## Dombovar (3)
 
 - [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/794400) – Vertikal Group Nyrt. – Dombovar · **78**
-- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **70**
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **68**
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **71**
 
 ## Dorog (7)
@@ -586,7 +587,7 @@
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70**
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **73**
 - [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **76**
-- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **73**
+- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **70**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – MŰISZ Iskolaszövetkezet – Dunakeszi · **85**
 - [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Tuttnauer Kft. – Dunakeszi · **70**
 
@@ -700,7 +701,7 @@
 
 ## Felsozsolca (1)
 
-- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Mikratherm Pro Kft. – Felsozsolca · **73**
+- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Mikratherm Pro Kft. – Felsozsolca · **71**
 
 ## Fertöd (2)
 
@@ -721,8 +722,9 @@
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/813810) – Delivery Hero Hungary Kft. – Foodora · **81** · 🆕
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/794386) – Delivery Hero Hungary Kft. – Foodora · **81**
 
-## Fót (5)
+## Fót (6)
 
+- [Működéstámogató](https://haszno.com/hu/allasok/kulso/827503) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Fót · **92**
 - [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Lpp Hungary Kft. – Fót · **85**
 - [Fót, Móricz Zsigmond utca - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/761032) – Rossmann HU – Fót · **82**
 - [HUB Lead - Logistics](https://haszno.com/hu/allasok/kulso/660584) – Foxpost Kft. – Fót · **81**
@@ -912,7 +914,7 @@
 
 ## Hódmezővásárhely (1)
 
-- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **73**
+- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **71**
 
 ## Hungary - Budapest (11)
 
@@ -1053,7 +1055,7 @@
 
 ## Karcag (1)
 
-- [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Otp Bank Nyrt. – Karcag · **85** · 🆕
+- [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Otp Bank Nyrt. – Karcag · **85**
 
 ## Kerekegyháza (2)
 
@@ -1202,8 +1204,9 @@
 
 - [Team leader material planning](https://haszno.com/hu/allasok/kulso/375287) – Kromberg és Schubert Kft. – Lebeny · **70**
 
-## Lenti (5)
+## Lenti (6)
 
+- [Szaunamester (WHC071367)](https://haszno.com/hu/allasok/kulso/827510) – WHC Senior – Lenti · **80**
 - [Felszolgáló diákmunka (WHC023659)](https://haszno.com/hu/allasok/kulso/821238) – WHC Diák Iskolaszövetkezet – Lenti · **88**
 - [Fagyiárus diákmunka (WHC023658)](https://haszno.com/hu/allasok/kulso/821236) – WHC Diák Iskolaszövetkezet – Lenti · **88**
 - [Felszolgáló, ételkiadó nyugdíjas munka (WHC071336)](https://haszno.com/hu/allasok/kulso/814967) – WHC Senior – Lenti · **80**
@@ -1644,7 +1647,7 @@
 
 ## Radockolked (1)
 
-- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Agroradoc Kft. – Radockolked · **78**
+- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Agroradoc Kft. – Radockolked · **75**
 
 ## Recruitment (9)
 

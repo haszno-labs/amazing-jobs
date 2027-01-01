@@ -42,9 +42,9 @@ Haszno Score: **78**/100
 
 ## foodora (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **73**
+- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **75**
 
 ## GE HealthCare (1)
 

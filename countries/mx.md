@@ -1,11 +1,16 @@
 # Mexico – Mexikó
 
-160 open jobs · 101 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+165 open jobs · 103 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Salesloft – Mexico · **75** · 🆕
+- [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Samsara – Mexico · **77** · 🆕
+- [HR Service Partner - Americas](https://haszno.com/hu/allasok/kulso/827380) – Veralto – Mexico · **75** · 🆕
+- [Cybersecurity Analyst (Mexico)](https://haszno.com/hu/allasok/kulso/827401) – DYOPATH – Mexico · **75** · 🆕
+- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – SmartHire – Mexico · **70** · 🆕
 - [Backend Product Software Engineer](https://haszno.com/hu/allasok/kulso/824298) – Dropbox – Mexico · remote · **80** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Samsara – Mexico · **77** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Samsara – Mexico · **77** · 🆕
@@ -215,11 +220,12 @@ Haszno Score: **79**/100
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80**
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
 
-## DYOPATH (1)
+## DYOPATH (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **65**
+- [Cybersecurity Analyst (Mexico)](https://haszno.com/hu/allasok/kulso/827401) – Mexico · **75** · 🆕
+- [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **68**
 
 ## Elekta (1)
 
@@ -492,10 +498,17 @@ Haszno Score: **75**/100
 - [Crea Experiencias de Viaje](https://haszno.com/hu/allasok/kulso/784108) – Mexico · **75**
 - [Creador de Viajes y Aventuras a la Medida](https://haszno.com/hu/allasok/kulso/784096) – Mexico · **75**
 
-## Samsara (11)
+## Salesloft (1)
 
 Haszno Score: **75**/100
 
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Mexico · **75** · 🆕
+
+## Samsara (12)
+
+Haszno Score: **75**/100
+
+- [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Mexico · **77** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Mexico · **77** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Mexico · **77** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Mexico · remote · **80**
@@ -514,6 +527,12 @@ Haszno Score: **75**/100
 
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Mexico · **75**
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Mexico · **75**
+
+## SmartHire (1)
+
+Haszno Score: **70**/100
+
+- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – Mexico · **70** · 🆕
 
 ## Smile Train (3)
 
@@ -546,10 +565,10 @@ Haszno Score: **73**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **73**
-- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **73**
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **75**
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **75**
 
 ## Sweat Pants Agency (1)
 
@@ -610,11 +629,12 @@ Haszno Score: **75**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/793659) – Mexico · **75**
 
-## Veralto (1)
+## Veralto (2)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
-- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **63**
+- [HR Service Partner - Americas](https://haszno.com/hu/allasok/kulso/827380) – Mexico · **75** · 🆕
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **68**
 
 ## Virtual Construction Assistants (2)
 

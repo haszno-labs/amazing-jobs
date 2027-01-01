@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,475 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+3,474 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Global Talent Co. (2)
-
-Haszno Score: **71**/100
-
-- [German-Speaking Telesales Agent](https://haszno.com/hu/allasok/kulso/454871) – Hungary, Romania, Türkiye · remote · **73**
-- [German-Speaking Customer Service Agent](https://haszno.com/hu/allasok/kulso/399305) – remote · **68**
 
 ## The Guestbook (1)
 
@@ -114,9 +107,9 @@ Haszno Score: **77**/100
 
 ## Topcon Positioning Systems (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Business Development Manager Construction – Mass Distribution](https://haszno.com/hu/allasok/kulso/442703) – remote · **66**
+- [Business Development Manager Construction – Mass Distribution](https://haszno.com/hu/allasok/kulso/442703) – remote · **69**
 
 ## topi (1)
 
@@ -807,9 +800,9 @@ Haszno Score: **70**/100
 
 ## VORKIS knows what employer wants (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/2217) – remote · **69**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/2217) – remote · **72**
 
 ## Voyis (1)
 
@@ -1237,9 +1230,9 @@ Haszno Score: **73**/100
 
 ## ZBD (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **73**
+- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **70**
 
 ## Zencoder (1)
 

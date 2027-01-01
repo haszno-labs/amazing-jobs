@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-172 open jobs · 101 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+173 open jobs · 101 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,9 +57,9 @@ Haszno Score: **78**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Dombovar · **70**
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Dombovar · **68**
 
 ## Beck And Partners Kft. (1)
 
@@ -616,10 +616,11 @@ Haszno Score: **77**/100
 
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **77**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (4)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Rehabilitációs tanácsadó – megváltozott munkaképességű (II. ker.)](https://haszno.com/hu/allasok/kulso/827567) – Budapest · **81**
 - [Szociális ápoló és gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/817808) – Budapest · **78**
 - [Szociális gondozó-ápoló (X. ker., Lakóotthon)](https://haszno.com/hu/allasok/kulso/817807) – Budapest · **78**
 - [Szociális gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/806074) – Budapest · **78**

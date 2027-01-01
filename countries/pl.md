@@ -184,9 +184,9 @@ Haszno Score: **80**/100
 
 ## Booksy (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Poland · **68**
+- [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Poland · **66**
 - [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Poland · **68**
 
 ## Boosta (1)

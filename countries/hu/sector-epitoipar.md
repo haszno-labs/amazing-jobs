@@ -522,9 +522,9 @@ Haszno Score: **70**/100
 
 ## Hovany Csoport (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **73**
 
 ## Howmet Aerospace (1)
 
@@ -786,9 +786,9 @@ Haszno Score: **79**/100
 
 ## Mikratherm Pro Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Felsozsolca · **73**
+- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Felsozsolca · **71**
 
 ## Minczer Laszlo Ferenc (1)
 

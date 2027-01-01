@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-300 open jobs · 178 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+300 open jobs · 178 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
@@ -20,8 +20,6 @@
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/813798) – Dometic Zrt. – Jászberény · **81** · 🆕
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/813720) – Hajdu Zrt. – Teglas · **78** · 🆕
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813638) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Hirschmann Car Communication Kft. – Békéscsaba · **83** · 🆕
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/823419) – Vestfrost Zrt. – Csongrad · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -55,9 +53,9 @@ Haszno Score: **80**/100
 
 ## Agroradoc Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **78**
+- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **75**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
 
@@ -411,9 +409,9 @@ Haszno Score: **73**/100
 
 ## Fornetti Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **76**
+- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **74**
 
 ## FrieslandCampina (1)
 
@@ -504,7 +502,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Békéscsaba · **83** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/823390) – Békéscsaba · **83**
 
 ## Hovany Csoport (1)
 
@@ -1136,7 +1134,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/823419) – Csongrad · **78** · 🆕
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/823419) – Csongrad · **78**
 
 ## VT METAL KFT. (1)
 

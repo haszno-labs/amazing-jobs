@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-36 open jobs · 19 companies · Haszno Score 78/100
+37 open jobs · 20 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,6 +74,12 @@ Haszno Score: **82**/100
 Haszno Score: **75**/100
 
 - [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **75**
+
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
+
+Haszno Score: **92**/100
+
+- [Mozdonyvezető-gyakornok](https://haszno.com/hu/allasok/kulso/827504) – Zalaegerszeg · **92**
 
 ## Media Markt Magyarország Kft. (1)
 

@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-358 open jobs · 226 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+361 open jobs · 227 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,9 +141,9 @@ Haszno Score: **81**/100
 
 ## Ba Ha Ma S Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Dunakeszi · **73**
+- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Dunakeszi · **70**
 
 ## Barbo Cattle Kft. (1)
 
@@ -819,10 +819,11 @@ Haszno Score: **80**/100
 - [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/650854) – Budapest · **79**
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **80**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **90**/100
+Haszno Score: **91**/100
 
+- [Mozdonyvezető-gyakornok](https://haszno.com/hu/allasok/kulso/827504) – Zalaegerszeg · **92**
 - [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – Herceghalom · **90**
 
 ## Mav Palyamukodtetesi Zrt. (2)
@@ -1314,6 +1315,12 @@ Haszno Score: **82**/100
 - [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Budaörs · **85**
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **78**
 
+## Tesco Magyarország (1)
+
+Haszno Score: **76**/100
+
+- [Senior Buying Associate](https://haszno.com/hu/allasok/kulso/827052) – Budapest · remote · **76**
+
 ## TESCO STORES SR, a.s. (2)
 
 Haszno Score: **72**/100
@@ -1410,9 +1417,9 @@ Haszno Score: **92**/100
 
 ## Villeroy Boch Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Hódmezővásárhely · **73**
+- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Hódmezővásárhely · **71**
 
 ## Vitra Factory Kft. (1)
 
@@ -1453,10 +1460,11 @@ Haszno Score: **77**/100
 
 - [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **77**
 
-## WHC PERSONAL KFT. (2)
+## WHC PERSONAL KFT. (3)
 
 Haszno Score: **89**/100
 
+- [Raktári munkatárs (WHC014217)](https://haszno.com/hu/allasok/kulso/827486) – Budapest IX. kerület · **88**
 - [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90**
 - [Anyagmozgató (WHC013857)](https://haszno.com/hu/allasok/kulso/814963) – Pécs · **88**
 

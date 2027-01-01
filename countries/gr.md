@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Pro4ia – Greece · **70** · 🆕
 - [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Welo Global – Greece · **80** · 🆕
 
 ## Accenture Greece (1)
@@ -54,9 +55,9 @@ Haszno Score: **78**/100
 
 ## iKnowHow S.A. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **68**
+- [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **66**
 - [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **66**
 
 ## Keyvoto (3)
@@ -89,6 +90,12 @@ Haszno Score: **73**/100
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **78**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
+
+## Pro4ia (1)
+
+Haszno Score: **70**/100
+
+- [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Greece · **70** · 🆕
 
 ## PSI CRO (1)
 

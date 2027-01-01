@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-375 open jobs · 229 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+376 open jobs · 230 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
 - [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Ey Ernst Young AG – Hungary · **75** · 🆕
 - [Business Analyst / Consultant in Cyber Security, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823291) – Deloitte AG – Hungary · **75** · 🆕
 - [Solution Architect IAM Full-time/Part-time](https://haszno.com/hu/allasok/kulso/823292) – Helvetia – Versicherungen · **73** · 🆕
@@ -506,9 +507,9 @@ Haszno Score: **78**/100
 
 ## EWOR (1)
 
-Haszno Score: **93**/100
+Haszno Score: **91**/100
 
-- [Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685159) – Budapest, Hungary · remote · **93**
+- [Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685159) – Budapest, Hungary · remote · **91**
 
 ## Excis Compliance Hungary Kft. (1)
 
@@ -680,6 +681,12 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Senior Engineering Services Center Consultant](https://haszno.com/hu/allasok/kulso/1945) – Hungary · remote · **70**
+
+## Infineon Technologies (1)
+
+Haszno Score: **75**/100
+
+- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Cegléd · **75** · 🆕
 
 ## Innovative Software Solutions Kft. (2)
 
@@ -873,9 +880,9 @@ Haszno Score: **77**/100
 
 ## MAVIR ZRt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Microsoft technológiai munkatárs](https://haszno.com/hu/allasok/kulso/678623) – Budapest · **78**
+- [Microsoft technológiai munkatárs](https://haszno.com/hu/allasok/kulso/678623) – Budapest · **76**
 - [IT Működéstámogatási gyakornok](https://haszno.com/hu/allasok/kulso/471664) – Budapest · **81**
 
 ## Mbh Bank Nyrt. (1)
@@ -1140,12 +1147,12 @@ Haszno Score: **84**/100
 
 ## Rossmann Magyarország Kft. (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **85**
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85**
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85**
-- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **80**
+- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **78**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **83**
 
 ## SaaS Global (1)

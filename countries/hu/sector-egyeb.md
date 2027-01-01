@@ -1,13 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-204 open jobs · 115 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+208 open jobs · 115 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
+- [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Prodiák Iskolaszövetkezet – Budapest XVIII. kerület · **92** · 🆕
 - [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -30,11 +31,11 @@ Haszno Score: **72**/100
 
 ## Action Gérontologique (3)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
-- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **53**
-- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **53**
+- [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **72**
+- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **55**
+- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
 
 ## Adecco Kft. (1)
 
@@ -167,9 +168,9 @@ Haszno Score: **71**/100
 
 ## Centre technique Municipal (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Agent d'entretien d'équipements sportifs - CDD (H/F)](https://haszno.com/hu/allasok/kulso/771819) – Vác · **65**
+- [Agent d'entretien d'équipements sportifs - CDD (H/F)](https://haszno.com/hu/allasok/kulso/771819) – Vác · **68**
 
 ## Commsignia (1)
 
@@ -447,10 +448,11 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **70**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
 
 Haszno Score: **89**/100
 
+- [Működéstámogató](https://haszno.com/hu/allasok/kulso/827503) – Fót · **92**
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
@@ -579,10 +581,11 @@ Haszno Score: **77**/100
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/585361) – Maďarsko · **77**
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/548209) – Maďarsko · **77**
 
-## Prodiák Iskolaszövetkezet (1)
+## Prodiák Iskolaszövetkezet (2)
 
-Haszno Score: **90**/100
+Haszno Score: **91**/100
 
+- [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Budapest XVIII. kerület · **92** · 🆕
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90**
 
 ## Puppetworks Budapest Produkcios Kft. (2)
@@ -770,10 +773,12 @@ Haszno Score: **86**/100
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 - [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **88**
 
-## WHC Senior (1)
+## WHC Senior (3)
 
 Haszno Score: **80**/100
 
+- [Szaunamester (WHC071367)](https://haszno.com/hu/allasok/kulso/827510) – Lenti · **80**
+- [Kismama regisztráció (WHC071514)](https://haszno.com/hu/allasok/kulso/827509) – Kecskemét · **80**
 - [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80**
 
 ## wherewework Jobs (2)

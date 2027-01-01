@@ -19,10 +19,10 @@ Haszno Score: **81**/100
 
 ## Abbott (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67**
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **72**
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **70**
 
 ## Applaudo (3)
 

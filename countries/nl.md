@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-185 open jobs · 70 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+185 open jobs · 70 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Bjak – Netherlands · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Bjak – Netherlands · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Bjak – Netherlands · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Bjak – Netherlands · **80** · 🆕
 - [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Samsara – Netherlands · remote · **80** · 🆕
-- [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Grafana Labs – Netherlands · remote · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -198,7 +197,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80** · 🆕
+- [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80**
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **73**

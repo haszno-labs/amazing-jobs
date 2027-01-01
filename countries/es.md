@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-241 open jobs · 111 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+244 open jobs · 114 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
+- [(fluent Ukrainian) DevOps Engineer (Spain, remote)](https://haszno.com/hu/allasok/kulso/827393) – SupportYourApp – Spain · **77** · 🆕
+- [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Anyone AI – Spain · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Bjak – Spain · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Bjak – Spain · **80** · 🆕
 - [Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless](https://haszno.com/hu/allasok/kulso/822632) – TECDATA ENGINEERING – Spain · **80** · 🆕
@@ -62,6 +65,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **74**
+
+## Anyone AI (1)
+
+Haszno Score: **80**/100
+
+- [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Spain · **80** · 🆕
 
 ## Arsys (1)
 
@@ -150,9 +159,9 @@ Haszno Score: **68**/100
 
 ## Crowdstrike (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Spain · **72**
+- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Spain · **70**
 
 ## CTI (1)
 
@@ -242,6 +251,12 @@ Haszno Score: **78**/100
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78**
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80**
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **75**
+
+## Fresenius Group (1)
+
+Haszno Score: **70**/100
+
+- [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Spain · **70** · 🆕
 
 ## Fusion Consulting (3)
 
@@ -665,6 +680,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Senior Digital Forensics &amp; Incident Response Engineer (Microsoft Security)](https://haszno.com/hu/allasok/kulso/783007) – Spain · **70**
+
+## SupportYourApp (1)
+
+Haszno Score: **77**/100
+
+- [(fluent Ukrainian) DevOps Engineer (Spain, remote)](https://haszno.com/hu/allasok/kulso/827393) – Spain · **77** · 🆕
 
 ## Sweetcarolinatravels (3)
 

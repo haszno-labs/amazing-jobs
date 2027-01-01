@@ -586,9 +586,9 @@ Haszno Score: **65**/100
 
 ## GSK (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Gerente de Políticas e Novos Modelos Comerciais](https://haszno.com/hu/allasok/kulso/675692) – Brazil · **72**
+- [Gerente de Políticas e Novos Modelos Comerciais](https://haszno.com/hu/allasok/kulso/675692) – Brazil · **70**
 - [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – Brazil · **70**
 
 ## Hand Talk (3)

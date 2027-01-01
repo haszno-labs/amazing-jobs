@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-33 open jobs · 29 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/827432) – Bybit – United Arab Emirates · **80** · 🆕
 - [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – Talents Tide – United Arab Emirates · **70** · 🆕
 
 ## AE Studio (1)
@@ -44,6 +45,12 @@ Haszno Score: **73**/100
 
 - [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – United Arab Emirates · **73**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **73**
+
+## Bybit (1)
+
+Haszno Score: **80**/100
+
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/827432) – United Arab Emirates · **80** · 🆕
 
 ## ByteDance (1)
 
@@ -110,9 +117,9 @@ Haszno Score: **66**/100
 
 ## Emirates Airlines (1)
 
-Haszno Score: **52**/100
+Haszno Score: **55**/100
 
-- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **52**
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **55**
 
 ## ExtraHop (1)
 

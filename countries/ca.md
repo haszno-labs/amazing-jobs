@@ -1,11 +1,17 @@
 # Canada – Kanada
 
-396 open jobs · 238 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+402 open jobs · 241 companies · Haszno Score 71/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Harris – Canada · **77** · 🆕
+- [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – M3C Recrutement Inc. – Canada · **78** · 🆕
+- [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – TELUS – Canada · **73** · 🆕
+- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/827388) – Thrive – Canada · **70** · 🆕
+- [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Newfold Digital – Canada · **77** · 🆕
+- [Sr. Product Manager, IT Digital &amp; eCommerce](https://haszno.com/hu/allasok/kulso/827447) – Envista – Canada · **73** · 🆕
 - [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – American Income Life Insurance Company – Canada · **73** · 🆕
 - [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Resolv.Global – Canada · **70** · 🆕
 - [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Phoenix – Canada · **70** · 🆕
@@ -235,9 +241,9 @@ Haszno Score: **75**/100
 
 ## BTA Design Services (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **65**
+- [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **63**
 
 ## CAA Club Group (1)
 
@@ -476,6 +482,12 @@ Haszno Score: **81**/100
 
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **81**
 
+## Envista (1)
+
+Haszno Score: **73**/100
+
+- [Sr. Product Manager, IT Digital &amp; eCommerce](https://haszno.com/hu/allasok/kulso/827447) – Canada · **73** · 🆕
+
 ## Estoras Group of Companies (3)
 
 Haszno Score: **68**/100
@@ -635,10 +647,11 @@ Haszno Score: **73**/100
 - [Senior Security Engineer (Application Security)](https://haszno.com/hu/allasok/kulso/752269) – Canada · **73**
 - [Customer Support Representative (Eastern Time)](https://haszno.com/hu/allasok/kulso/752264) – Canada · **73**
 
-## Harris (3)
+## Harris (4)
 
 Haszno Score: **75**/100
 
+- [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Canada · **77** · 🆕
 - [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Canada · **77**
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **77**
 - [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **70**
@@ -878,6 +891,12 @@ Haszno Score: **66**/100
 
 - [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **66**
 
+## M3C Recrutement Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – Canada · **78** · 🆕
+
 ## MaintainX (1)
 
 Haszno Score: **73**/100
@@ -1033,12 +1052,13 @@ Haszno Score: **69**/100
 
 - [L3 Technical Support Engineer - Enterprise Networking &amp; AV Solution](https://haszno.com/hu/allasok/kulso/630765) – Canada · remote · **69**
 
-## Newfold Digital (2)
+## Newfold Digital (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **78**
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **68**
+- [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Canada · **77** · 🆕
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **80**
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **70**
 
 ## Newfoundland Capital Corporation Limited (1)
 
@@ -1164,9 +1184,9 @@ Haszno Score: **70**/100
 
 ## Q4 Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **73**
+- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **71**
 
 ## Qualus (1)
 
@@ -1340,10 +1360,11 @@ Haszno Score: **73**/100
 
 - [SaaS Implementation - Business Change Consultant (Variable Ops Experience Required)](https://haszno.com/hu/allasok/kulso/630761) – Canada · remote · **73**
 
-## TELUS (1)
+## TELUS (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – Canada · **73** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **68**
 
 ## Tenable (1)
@@ -1389,6 +1410,12 @@ Haszno Score: **75**/100
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **75**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **73**
+
+## Thrive (1)
+
+Haszno Score: **70**/100
+
+- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/827388) – Canada · **70** · 🆕
 
 ## Thumbtack (1)
 
@@ -1568,11 +1595,11 @@ Haszno Score: **71**/100
 
 ## WSP in Canada (3)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/728437) – Toronto, Ontario, Canada · remote · **67**
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **72**
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **72**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **67**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **67**
 
 ## Yaqeen Institute (1)
 
