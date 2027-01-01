@@ -1,6 +1,6 @@
 # Vác · Hungary – Magyarország
 
-19 open jobs · 8 companies · Haszno Score 70/100
+17 open jobs · 8 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,14 +12,12 @@ Haszno Score: **61**/100
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **55**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
 
-## Bernath Kalman Reformatus Gimnazium (4)
+## Bernath Kalman Reformatus Gimnazium (2)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
 - [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **74**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **67**
 
 ## Centre technique Municipal (2)
 

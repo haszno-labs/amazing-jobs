@@ -486,7 +486,7 @@ Haszno Score: **71**/100
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Dąbrówka…](https://haszno.com/hu/allasok/kulso/621977) – Polonia · **71**
 - [Database Administrator / Database Automation and IaC](https://haszno.com/hu/allasok/kulso/621974) – Polonia · **71**
 - [Network Engineer / Network Automation and IaC](https://haszno.com/hu/allasok/kulso/621973) – Polonia · **71**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Retail Park /…](https://haszno.com/hu/allasok/kulso/621972) – Polonia · **66**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / Retail Park /…](https://haszno.com/hu/allasok/kulso/621972) – Polonia · **61**
 - [Senior iOS Engineer (Product)](https://haszno.com/hu/allasok/kulso/621971) – Polonia · **71**
 - [PO Lidera – Liderki Zmiany / Sinsay / Retail Park / Racibórz](https://haszno.com/hu/allasok/kulso/621970) – Polonia · **71**
 - [Database Administrator / Database Automation and…](https://haszno.com/hu/allasok/kulso/621969) – Polonia · **71**

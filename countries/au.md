@@ -68,7 +68,7 @@ Haszno Score: **70**/100
 
 ## Bjak (24)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80** · 🆕
@@ -92,8 +92,8 @@ Haszno Score: **76**/100
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **71**
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **71**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **71**
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **71**
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **71**
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **69**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **69**
 
 ## CAI (1)
 
@@ -198,7 +198,7 @@ Haszno Score: **76**/100
 
 ## Halter (13)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Australia · remote · **76**
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Australia · remote · **76**
@@ -206,7 +206,7 @@ Haszno Score: **74**/100
 - [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76**
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **76**
-- [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78**
+- [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **73**
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **73**
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **71**
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **71**

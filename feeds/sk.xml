@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T16:11:24.312Z</updated>
+  <updated>2027-01-01T19:11:26.457Z</updated>
   <entry>
     <title>ELT Consultant – Macmillan Education</title>
     <id>https://haszno.com/hu/allasok/kulso/830973</id>
@@ -117,6 +117,30 @@
     <published>2027-01-01T03:26:37.113Z</published>
     <updated>2027-01-01T13:11:23.201Z</updated>
     <summary>Ružinov · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy – Talent Solutions, s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/832684</id>
+    <link href="https://haszno.com/hu/allasok/kulso/832684"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Bratislava · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Workplace Mobile Engineer – Microsoft Intune – Talent Solutions, s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/832683</id>
+    <link href="https://haszno.com/hu/allasok/kulso/832683"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Remote work · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia – Unilabs Slovensko, s. r. o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/832682</id>
+    <link href="https://haszno.com/hu/allasok/kulso/832682"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Stropkov · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Chyžná chyžný s praxou – Zerrenpach s.r.o.</title>
@@ -381,29 +405,5 @@
     <published>2026-12-31T00:00:00.000Z</published>
     <updated>2026-12-31T00:00:00.000Z</updated>
     <summary>Todos Lamač - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Odborný referent pre opravné prostriedky, oddelenie daňového konania Nitra – Finančné riaditeľstvo SR</title>
-    <id>https://haszno.com/hu/allasok/kulso/818527</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818527"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Nitra · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Závozník/Závozníčka - TPP – Bidfood Slovakia s. r. o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/818526</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818526"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Prešov · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Vedúci/vedúca čerpacej stanice – PSS Slovakia s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/818525</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818525"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Shell, Štrba · Haszno Score 77/100</summary>
   </entry>
 </feed>

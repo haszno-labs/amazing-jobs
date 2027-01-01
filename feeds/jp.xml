@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/jp.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T17:11:25.835Z</updated>
+  <updated>2027-01-01T19:11:26.457Z</updated>
+  <entry>
+    <title>Account Manager, Japan – StackAdapt</title>
+    <id>https://haszno.com/hu/allasok/kulso/833598</id>
+    <link href="https://haszno.com/hu/allasok/kulso/833598"/>
+    <published>2027-01-01T10:12:23.000Z</published>
+    <updated>2027-01-01T10:12:23.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Principal Solutions Architect, Japan – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/833601</id>
+    <link href="https://haszno.com/hu/allasok/kulso/833601"/>
+    <published>2027-01-01T09:38:08.000Z</published>
+    <updated>2027-01-01T09:38:08.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
+  </entry>
   <entry>
     <title>Payroll Specialist (Japan) – GoGlobal</title>
     <id>https://haszno.com/hu/allasok/kulso/827317</id>
@@ -299,8 +315,8 @@
     <id>https://haszno.com/hu/allasok/kulso/737370</id>
     <link href="https://haszno.com/hu/allasok/kulso/737370"/>
     <published>2026-12-27T08:33:11.000Z</published>
-    <updated>2026-12-27T08:33:11.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
+    <updated>2027-01-01T19:11:26.457Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Senior Sales Manager AMEA – Freightos</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:09:47.000Z</published>
     <updated>2026-12-30T05:11:34.813Z</updated>
     <summary>Japan · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Customer Success Architect, Japan – GitLab</title>
-    <id>https://haszno.com/hu/allasok/kulso/602411</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602411"/>
-    <published>2026-12-22T02:37:20.000Z</published>
-    <updated>2026-12-22T02:37:20.000Z</updated>
-    <summary>remote · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Localization Quality Controller - Korean - Project-based Freelance Position – FunkyCorp</title>
-    <id>https://haszno.com/hu/allasok/kulso/573522</id>
-    <link href="https://haszno.com/hu/allasok/kulso/573522"/>
-    <published>2026-12-21T05:47:13.000Z</published>
-    <updated>2026-12-21T05:47:13.000Z</updated>
-    <summary>Japan · Haszno Score 73/100</summary>
   </entry>
 </feed>

@@ -6,6 +6,14 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Volvo Group Slovakia, s.r.o. (3)
+
+Haszno Score: **80**/100
+
+- [Prijímacia technička /Prijímací technik, servis Malacky](https://haszno.com/hu/allasok/kulso/633607) – Malacky · **82**
+- [Prijímacia technička /Prijímací technik, servis Topoľčany](https://haszno.com/hu/allasok/kulso/582328) – Topoľčany · **79**
+- [Skladníčka / Skladník servis Malacky](https://haszno.com/hu/allasok/kulso/581826) – Malacky · **79**
+
 ## VOLZ Filters SK s. r. o. (2)
 
 Haszno Score: **69**/100
@@ -412,10 +420,10 @@ Haszno Score: **65**/100
 
 ## Welo Global (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **81**
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **81**
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **76**
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **56**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **56**
 

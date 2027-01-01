@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-84 open jobs · 32 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+83 open jobs · 31 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -226,12 +226,6 @@ Haszno Score: **73**/100
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **75**
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **75**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **70**
-
-## Tudatos Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **73**
 
 ## WHC PERSONAL KFT. (1)
 

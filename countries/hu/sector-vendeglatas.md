@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-211 open jobs · 99 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
+210 open jobs · 98 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -552,12 +552,6 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Buk · **78**
-
-## Onobar Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **68**
 
 ## Padthaiwokbar Kft. (6)
 

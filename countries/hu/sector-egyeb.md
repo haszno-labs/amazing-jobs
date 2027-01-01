@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-212 open jobs · 119 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+211 open jobs · 118 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -674,12 +674,6 @@ Haszno Score: **75**/100
 
 - [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **75**
 
-## Sensirion AG (1)
-
-Haszno Score: **65**/100
-
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
-
 ## Smart Ingatlan (2)
 
 Haszno Score: **70**/100
@@ -737,9 +731,9 @@ Haszno Score: **67**/100
 
 ## Thermo Fisher Scientific (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72**
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **67**
 
 ## Tiszamenti Regionális Vízművek (1)
 

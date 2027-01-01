@@ -89,10 +89,10 @@ Haszno Score: **71**/100
 
 ## AIR (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Consultor(a) GRC/IRM](https://haszno.com/hu/allasok/kulso/808150) – Brazil · **77**
-- [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **72**
+- [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **70**
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **70**
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **70**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **70**

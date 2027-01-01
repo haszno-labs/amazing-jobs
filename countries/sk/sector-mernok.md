@@ -1,13 +1,14 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-722 open jobs · 378 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+723 open jobs · 378 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
 - [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
+- [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/832682) – Unilabs Slovensko, s. r. o. – Stropkov · **76** · 🆕
 - [Samostatný elektrotechnik prevádzky VVN (m/ž) - Nitra](https://haszno.com/hu/allasok/kulso/829911) – Západoslovenská energetika, a.s. – Nitra · **84** · 🆕
 - [Mechanik elektrotechnických zariadení (m./ž.)](https://haszno.com/hu/allasok/kulso/826887) – ZF – Levice-Géňa · **78** · 🆕
 
@@ -2332,10 +2333,11 @@ Haszno Score: **71**/100
 - [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **71**
 - [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **71**
 
-## Unilabs Slovensko, s. r. o. (4)
+## Unilabs Slovensko, s. r. o. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/832682) – Stropkov · **76** · 🆕
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/795748) – Dúbravka · **72**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Bratislava-Dúbravka 1187/, Bratislava · **78**
 - [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/587873) – Stropkov · **67**

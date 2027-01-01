@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,556 open jobs · 993 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
+2,557 open jobs · 993 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
@@ -14,6 +14,7 @@
 - [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
 - [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
+- [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
 - [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/829910) – Západoslovenská energetika, a.s. – Bratislava · **84** · 🆕
 - [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Lidl Slovenská republika, s.r.o. – Bratislava · **74** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
@@ -6552,10 +6553,11 @@ Haszno Score: **64**/100
 
 - [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **64**
 
-## Talent Solutions, s.r.o. (22)
+## Talent Solutions, s.r.o. (23)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Bratislava · **88** · 🆕
 - [Obsluha elektrického vozíka vo výrobe \| Mzda od 1 200€ + bonusy + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/641143) – Bratislava · **84**
 - [Architektúra a stavebné projektovanie v Revite \| Medzinárodné projekty, odmena až 3 000 €](https://haszno.com/hu/allasok/kulso/641142) – Bratislava · **84**
 - [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/641141) – Bratislava · **84**

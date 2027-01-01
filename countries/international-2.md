@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,012 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 81 new in 24 h
+5,014 open jobs · 1,590 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,10 +98,11 @@ Haszno Score: **78**/100
 - [Senior Account Executive Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/150617) – remote · **72**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
-## Nebius (82)
+## Nebius (83)
 
 Haszno Score: **79**/100
 
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/833600) – remote · **85** · 🆕
 - [Growth Marketing Manager, AI Inference](https://haszno.com/hu/allasok/kulso/829275) – remote · **85** · 🆕
 - [Senior Software Engineer in Hardware Infrastructure Observability](https://haszno.com/hu/allasok/kulso/825425) – remote · **85** · 🆕
 - [Software Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/824822) – remote · **85** · 🆕
@@ -559,19 +560,19 @@ Haszno Score: **74**/100
 
 ## OnHires (11)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Sales operational manager](https://haszno.com/hu/allasok/kulso/256472) – remote · **71**
-- [HR Director (Head of People)](https://haszno.com/hu/allasok/kulso/256429) – remote · **71**
-- [Legal &amp; Compliance Officer](https://haszno.com/hu/allasok/kulso/256422) – remote · **71**
-- [Head of Payments (High-Risk PSP) – Europe](https://haszno.com/hu/allasok/kulso/256419) – remote · **73**
-- [Lead Networking Architect (AI SuperNIC) – Europe / Israel / US (Remote Possible)](https://haszno.com/hu/allasok/kulso/256414) – remote · **73**
-- [Banking Lawyer](https://haszno.com/hu/allasok/kulso/256409) – remote · **69**
-- [Founding Fullstack Engineer (Product Focus)](https://haszno.com/hu/allasok/kulso/256396) – remote · **71**
-- [Principal Fullstack Engineer (AI &amp; Data Platform)](https://haszno.com/hu/allasok/kulso/256386) – remote · **69**
-- [Product Owner / Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/256385) – remote · **69**
-- [Payments Account Manager (PSP / High-Risk Payments)](https://haszno.com/hu/allasok/kulso/256381) – remote · **71**
-- [(Corporate / SaaS / Contract Law)](https://haszno.com/hu/allasok/kulso/248840) – remote · **71**
+- [Sales operational manager](https://haszno.com/hu/allasok/kulso/256472) – remote · **74**
+- [HR Director (Head of People)](https://haszno.com/hu/allasok/kulso/256429) – remote · **74**
+- [Legal &amp; Compliance Officer](https://haszno.com/hu/allasok/kulso/256422) – remote · **74**
+- [Head of Payments (High-Risk PSP) – Europe](https://haszno.com/hu/allasok/kulso/256419) – remote · **76**
+- [Lead Networking Architect (AI SuperNIC) – Europe / Israel / US (Remote Possible)](https://haszno.com/hu/allasok/kulso/256414) – remote · **76**
+- [Banking Lawyer](https://haszno.com/hu/allasok/kulso/256409) – remote · **72**
+- [Founding Fullstack Engineer (Product Focus)](https://haszno.com/hu/allasok/kulso/256396) – remote · **74**
+- [Principal Fullstack Engineer (AI &amp; Data Platform)](https://haszno.com/hu/allasok/kulso/256386) – remote · **72**
+- [Product Owner / Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/256385) – remote · **72**
+- [Payments Account Manager (PSP / High-Risk Payments)](https://haszno.com/hu/allasok/kulso/256381) – remote · **74**
+- [(Corporate / SaaS / Contract Law)](https://haszno.com/hu/allasok/kulso/248840) – remote · **74**
 
 ## OnTheGoSystems (2)
 
@@ -1808,9 +1809,9 @@ Haszno Score: **74**/100
 
 - [Senior Front-End Developer](https://haszno.com/hu/allasok/kulso/795758) – remote · **74**
 
-## Respond.io (12)
+## Respond.io (10)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Customer Onboarding Specialist - EMEA](https://haszno.com/hu/allasok/kulso/830328) – remote · **83** · 🆕
 - [Account Executive (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632247) – remote · **81**
@@ -1819,11 +1820,9 @@ Haszno Score: **78**/100
 - [Customer Onboarding Specialist (EMEA - German speaker)](https://haszno.com/hu/allasok/kulso/625030) – remote · **81**
 - [Customer Onboarding Specialist (EU - Spanish/Italian speaker)](https://haszno.com/hu/allasok/kulso/611608) – remote · **81**
 - [Account Executive (EU)](https://haszno.com/hu/allasok/kulso/444223) – remote · **78**
-- [Business Development Representative (EU)](https://haszno.com/hu/allasok/kulso/444132) – remote · **75**
 - [Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/406645) – remote · **76**
 - [Sales Development Representative (EU)](https://haszno.com/hu/allasok/kulso/368746) – remote · **75**
 - [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/368738) – remote · **76**
-- [Business Development Representative (German Speaker)](https://haszno.com/hu/allasok/kulso/1723) – remote · **71**
 
 ## RevenueBase Inc (2)
 
@@ -2071,10 +2070,11 @@ Haszno Score: **80**/100
 - [User Acquisition Manager (Meta &amp; SnapChat)](https://haszno.com/hu/allasok/kulso/602032) – remote · **80**
 - [Senior User Acquisition Manager, Paid Social Ads](https://haszno.com/hu/allasok/kulso/602026) – remote · **80**
 
-## Rush Street Interactive (3)
+## Rush Street Interactive (4)
 
 Haszno Score: **77**/100
 
+- [Principal Engineer, AI Agents, Harnesses and Applied AI](https://haszno.com/hu/allasok/kulso/833556) – Canada, United States · remote · **78** · 🆕
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/790369) – Canada, United States · remote · **80**
 - [Digital Media Specialist](https://haszno.com/hu/allasok/kulso/766415) – Canada, United States · remote · **78**
 - [Senior Product Analyst, Digital Measurement](https://haszno.com/hu/allasok/kulso/642843) – Canada, United States · remote · **73**
@@ -2402,9 +2402,9 @@ Haszno Score: **72**/100
 
 ## Serve Robotics (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sr. Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/742047) – Canada, United States · remote · **75**
+- [Sr. Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/742047) – Canada, United States · remote · **70**
 
 ## Servebolt.com (1)
 
@@ -2692,9 +2692,9 @@ Haszno Score: **71**/100
 
 ## Sofueled (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Front End Developer \| Remote](https://haszno.com/hu/allasok/kulso/622667) – remote · **74**
+- [Front End Developer \| Remote](https://haszno.com/hu/allasok/kulso/622667) – remote · **71**
 
 ## Solenis (1)
 
@@ -2887,6 +2887,12 @@ Haszno Score: **70**/100
 
 - [(Philippines) Bilingual SSDI Attorney (U.S. Bar Licensed)](https://haszno.com/hu/allasok/kulso/67228) – remote · **70**
 
+## Standard Template Labs (1)
+
+Haszno Score: **75**/100
+
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/833306) – Germany, United Kingdom · remote · **75** · 🆕
+
 ## Stape (1)
 
 Haszno Score: **70**/100
@@ -3074,10 +3080,11 @@ Haszno Score: **76**/100
 - [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **78**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **73**
 
-## Superside (4)
+## Superside (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Creative Technologist](https://haszno.com/hu/allasok/kulso/833587) – remote · **81** · 🆕
 - [Lead Creative](https://haszno.com/hu/allasok/kulso/665893) – remote · **74**
 - [Conceptual Copywriter](https://haszno.com/hu/allasok/kulso/572624) – remote · **74**
 - [Account Director](https://haszno.com/hu/allasok/kulso/572622) – remote · **74**
@@ -4129,9 +4136,9 @@ Haszno Score: **72**/100
 
 ## UpGuard (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/665661) – Germany, Ireland, United Kingdom · remote · **72**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/665661) – Germany, Ireland, United Kingdom · remote · **67**
 
 ## Uptech Solution PTE Ltd (1)
 
@@ -4240,9 +4247,9 @@ Haszno Score: **67**/100
 
 ## Vantage Point (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **67**
+- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **69**
 
 ## Vantive Health LLC (1)
 
@@ -4510,7 +4517,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [3D Environment Artist (Middle/Middle+)](https://haszno.com/hu/allasok/kulso/817824) – remote · **77** · 🆕
+- [3D Environment Artist (Middle/Middle+)](https://haszno.com/hu/allasok/kulso/817824) – remote · **77**
 - [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/791803) – remote · **77**
 - [3D Artist](https://haszno.com/hu/allasok/kulso/86636) – remote · **68**
 
@@ -5302,6 +5309,12 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/565017) – Nemecko, Rakúsko, Francúzsko · **74**
+
+## ZymoChem (1)
+
+Haszno Score: **76**/100
+
+- [Sales Director, European Region](https://haszno.com/hu/allasok/kulso/832695) – remote · **76** · 🆕
 
 ## Zscaler (5)
 

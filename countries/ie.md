@@ -73,9 +73,9 @@ Haszno Score: **78**/100
 
 ## Blackline Systems Inc (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **73**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **71**
 
 ## ClickUp (3)
 
@@ -225,9 +225,9 @@ Haszno Score: **74**/100
 
 ## Trolley (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74**
+- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **69**
 
 ## Twilio (2)
 

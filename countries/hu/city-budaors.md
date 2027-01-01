@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+49 open jobs · 32 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,12 +19,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Pénzügyi-számviteli asszisztens](https://haszno.com/hu/allasok/kulso/803266) – Budaörs · **78**
-
-## Auchan Mh Magyarország Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **64**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 

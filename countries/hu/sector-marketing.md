@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-161 open jobs · 109 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+159 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,12 +28,6 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Újságíró-szerkesztő – mezőgazdaság, erdészet, vadászat](https://haszno.com/hu/allasok/kulso/650832) – Budapest · **78**
-
-## Alveola Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **64**
 
 ## AsiaLocalize (1)
 
@@ -656,12 +650,6 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [SEO Specialist](https://haszno.com/hu/allasok/kulso/1680) – Hungary · remote · **72**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **65**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

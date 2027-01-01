@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-370 open jobs · 233 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
+365 open jobs · 231 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -588,12 +588,6 @@ Haszno Score: **61**/100
 
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/218883) – Hungary · **61**
 
-## Henkel Magyarország Operations Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Raw Material Planner (m/f)](https://haszno.com/hu/allasok/kulso/409341) – Budapest · **65**
-
 ## Hill International Kft. (1)
 
 Haszno Score: **70**/100
@@ -671,12 +665,11 @@ Haszno Score: **80**/100
 
 - [Eladó munkatárs (Konyhabútor, Hálószobabútor, Lámpa és tárolás osztály, Önkiszolgáló raktár) - Budaörs](https://haszno.com/hu/allasok/kulso/779487) – Budaörs · **80**
 
-## Inter Cars Hungaria Kft. (3)
+## Inter Cars Hungaria Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Raktárvezető](https://haszno.com/hu/allasok/kulso/813680) – Tatabánya · **83**
-- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/619760) – Nagykanizsa · **71**
 - [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **73**
 
 ## Intersnack Magyarország Kft. (1)
@@ -1168,12 +1161,6 @@ Haszno Score: **86**/100
 - [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/577411) – Budapest FC · **88**
 - [Fleet Team Leader Biatorbágy](https://haszno.com/hu/allasok/kulso/577410) – Biatorbagy FC · **88**
 
-## Roland Divathaz Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Raktáros / Áruösszekészítő / Komissiózó](https://haszno.com/hu/allasok/kulso/619755) – Budapest · **68**
-
 ## Rossmann HU (1)
 
 Haszno Score: **77**/100
@@ -1375,16 +1362,14 @@ Haszno Score: **73**/100
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **73**
 
-## Trenkwalder (6)
+## Trenkwalder (4)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Kallo · **77** · 🆕
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Turkeve · **77** · 🆕
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **65**
-- [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **57**
 
 ## Trivium Packaging (1)
 

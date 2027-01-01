@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-619 open jobs · 140 companies · Haszno Score 79/100 · 🆕 36 new in 24 h
+615 open jobs · 139 companies · Haszno Score 79/100 · 🆕 36 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -358,17 +358,16 @@ Haszno Score: **72**/100
 
 ## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **78**
+- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **73**
 
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (3)
+## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
 Haszno Score: **81**/100
 
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **83**
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **78**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **78**
 
 ## Furge Diak Iskolaszövetkezet (7)
 
@@ -738,7 +737,7 @@ Haszno Score: **75**/100
 
 - [nappali ellátás szakmai vezető](https://haszno.com/hu/allasok/kulso/754809) – Mezőcsát · **75**
 
-## Mind-Diák Iskolaszövetkezet (152)
+## Mind-Diák Iskolaszövetkezet (151)
 
 Haszno Score: **80**/100
 
@@ -800,7 +799,6 @@ Haszno Score: **80**/100
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Budapest XVII. · **80**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Budapest XVIII. · **78**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
-- [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **65**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/605825) – Budapest XIII. · **78**
 - [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Budapest XI. · **82**
 - [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Budapest XI. · **82**
@@ -1131,12 +1129,6 @@ Haszno Score: **80**/100
 
 - [Mérőeszköz-technikus (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761033) – Lukácsháza · **80**
 
-## Sensirion AG (1)
-
-Haszno Score: **65**/100
-
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
-
 ## SRM Digital Limited (1)
 
 Haszno Score: **83**/100
@@ -1259,7 +1251,7 @@ Haszno Score: **80**/100
 
 - [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **80**
 
-## Tudatos Diak Iskolaszövetkezet (9)
+## Tudatos Diak Iskolaszövetkezet (8)
 
 Haszno Score: **80**/100
 
@@ -1271,7 +1263,6 @@ Haszno Score: **80**/100
 - [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77**
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Budapest · **85**
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Hungary · **72**
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **73**
 
 ## Újpetre Község Önkormányzata (1)
 

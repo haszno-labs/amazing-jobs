@@ -1,30 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,266 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+3,264 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Velsera (1)
-
-Haszno Score: **69**/100
-
-- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
-
-## Vencomatic Group (1)
-
-Haszno Score: **69**/100
-
-- [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **69**
-
-## Vendasta (1)
-
-Haszno Score: **76**/100
-
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 
@@ -161,7 +143,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [3D Environment Artist (Middle/Middle+)](https://haszno.com/hu/allasok/kulso/817824) – remote · **77** · 🆕
+- [3D Environment Artist (Middle/Middle+)](https://haszno.com/hu/allasok/kulso/817824) – remote · **77**
 - [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/791803) – remote · **77**
 - [3D Artist](https://haszno.com/hu/allasok/kulso/86636) – remote · **68**
 
@@ -653,6 +635,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Product Manager (Ecommerce Apps)](https://haszno.com/hu/allasok/kulso/63546) – remote · **71**
+
+## ZymoChem (1)
+
+Haszno Score: **76**/100
+
+- [Sales Director, European Region](https://haszno.com/hu/allasok/kulso/832695) – remote · **76** · 🆕
 
 ## Zscaler (3)
 

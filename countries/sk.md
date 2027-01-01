@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,724 open jobs · 3,712 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+10,727 open jobs · 3,712 companies · Haszno Score 73/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,266)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,264)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,556 | 13 |
+| [Bratislava](sk/city-bratislava.md) | 2,557 | 14 |
 | [Košice](sk/city-kosice.md) | 535 | 1 |
 | [Nitra](sk/city-nitra.md) | 369 | 1 |
 | [Trnava](sk/city-trnava.md) | 280 | 1 |
@@ -104,8 +104,8 @@
 | [Partizánske](sk/city-partizanske.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,728 | 13 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 370 | 1 |
+| [Other places – Többi település](sk/city-other.md) | 1,729 | 14 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 371 | 2 |
 
 ## By sector – Szakterület szerint
 
@@ -115,9 +115,9 @@
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,760 | 14 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,088 | 3 |
 | [Marketing](sk/sector-marketing.md) | 881 | 10 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 722 | 4 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 723 | 5 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 1 |
-| [IT](sk/sector-it.md) | 537 | 2 |
+| [IT](sk/sector-it.md) | 539 | 4 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 479 | 3 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 284 |  |
@@ -134,7 +134,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
@@ -150,6 +150,9 @@
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
 - [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
+- [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
+- [Workplace Mobile Engineer – Microsoft Intune](https://haszno.com/hu/allasok/kulso/832683) – Talent Solutions, s.r.o. – Remote work · **88** · 🆕
+- [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/832682) – Unilabs Slovensko, s. r. o. – Stropkov · **76** · 🆕
 - [Chyžná chyžný s praxou](https://haszno.com/hu/allasok/kulso/829913) – Zerrenpach s.r.o. – Látky Zerrenpach, Látky · **82** · 🆕
 - [Obchodný zástupca / obchodná zástupkyňa pre IT služby a softvérové riešenia (B2B)](https://haszno.com/hu/allasok/kulso/829912) – PROSIMSI s. r. o. – Košice · **73** · 🆕
 - [Samostatný elektrotechnik prevádzky VVN (m/ž) - Nitra](https://haszno.com/hu/allasok/kulso/829911) – Západoslovenská energetika, a.s. – Nitra · **84** · 🆕
@@ -173,4 +176,4 @@
 - [Customs &amp; Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/820512) – GoodWill Recruitment, s.r.o. – Košice region · **88** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/820510) – Slovenské elektrárne, a.s. – Bratislava · **84** · 🆕
-- [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/820509) – Slovenské elektrárne, a.s. – Bratislava · **86** · 🆕
+- … 1 more, marked 🆕 in [the company list](sk/companies.md)

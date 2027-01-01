@@ -1,11 +1,13 @@
 # Japan – Japán
 
-52 open jobs · 31 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+54 open jobs · 33 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Account Manager, Japan](https://haszno.com/hu/allasok/kulso/833598) – StackAdapt – Japan · remote · **78** · 🆕
+- [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Nebius – Japan · remote · **83** · 🆕
 - [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – GoGlobal – Japan · **70** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822525) – Bjak – Japan · **80** · 🆕
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Bjak – Japan · **80** · 🆕
@@ -141,9 +143,9 @@ Haszno Score: **71**/100
 
 ## GitLab (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
+- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **76**
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
 
 ## GoGlobal (1)
@@ -175,6 +177,12 @@ Haszno Score: **85**/100
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85**
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85**
 
+## Nebius (1)
+
+Haszno Score: **83**/100
+
+- [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Japan · remote · **83** · 🆕
+
 ## One World Global Services (1)
 
 Haszno Score: **70**/100
@@ -186,6 +194,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71**
+
+## StackAdapt (1)
+
+Haszno Score: **78**/100
+
+- [Account Manager, Japan](https://haszno.com/hu/allasok/kulso/833598) – Japan · remote · **78** · 🆕
 
 ## Twilio (1)
 

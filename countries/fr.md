@@ -1,6 +1,6 @@
 # France – Franciaország
 
-755 open jobs · 80 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+754 open jobs · 79 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,21 +136,15 @@ Haszno Score: **71**/100
 
 ## Bjak (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78**
+- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **76**
 
 ## Cloudbeds (1)
 
 Haszno Score: **76**/100
 
 - [Sales Manager - France](https://haszno.com/hu/allasok/kulso/790118) – France · remote · **76**
-
-## Codex (1)
-
-Haszno Score: **62**/100
-
-- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **62**
 
 ## Coexya (1)
 
@@ -647,12 +641,12 @@ Haszno Score: **76**/100
 
 ## Mozilla (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – France · remote · **82** · 🆕
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82**
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
-- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **76**
+- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **71**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
 
 ## Nabla (6)
@@ -1033,11 +1027,11 @@ Haszno Score: **78**/100
 
 ## Samsara (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/770414) – France · remote · **80**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **72**
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **72**
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **70**
 
 ## SEIDOR (4)
 

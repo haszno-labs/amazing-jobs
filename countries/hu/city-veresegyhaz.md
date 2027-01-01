@@ -16,9 +16,9 @@ Haszno Score: **78**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **85**
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **80**
 
 ## Ge Vernova Hungary Kft. (3)
 

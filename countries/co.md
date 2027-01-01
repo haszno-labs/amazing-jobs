@@ -309,9 +309,9 @@ Haszno Score: **70**/100
 
 ## TaskUs (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **65**
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **63**
 
 ## TeamTalent (1)
 

@@ -1,12 +1,14 @@
 # IT · Slovakia – Szlovákia
 
-537 open jobs · 250 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+539 open jobs · 250 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
+- [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
+- [Workplace Mobile Engineer – Microsoft Intune](https://haszno.com/hu/allasok/kulso/832683) – Talent Solutions, s.r.o. – Remote work · **88** · 🆕
 - [Obchodný zástupca / obchodná zástupkyňa pre IT služby a softvérové riešenia (B2B)](https://haszno.com/hu/allasok/kulso/829912) – PROSIMSI s. r. o. – Košice · **73** · 🆕
 
 ## 91 s.r.o. (1)
@@ -1555,10 +1557,12 @@ Haszno Score: **81**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/576429) – Bottova 2a, Bratislava · **81**
 
-## Talent Solutions, s.r.o. (5)
+## Talent Solutions, s.r.o. (7)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Bratislava · **88** · 🆕
+- [Workplace Mobile Engineer – Microsoft Intune](https://haszno.com/hu/allasok/kulso/832683) – Remote work · **88** · 🆕
 - [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Bratislava · **86**
 - [Penetration Tester – Full Environment Testing](https://haszno.com/hu/allasok/kulso/592612) – District Nitra · **74**
 - [Lead Java Developer (Spring Boot, React)](https://haszno.com/hu/allasok/kulso/588029) – Bratislava · **75**

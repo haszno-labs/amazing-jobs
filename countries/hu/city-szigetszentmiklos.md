@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 76/100
+18 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,12 +85,6 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **76**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **65**
 
 ## WHC Reloc (1)
 

@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-58 open jobs · 39 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+57 open jobs · 38 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,12 +110,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **78**
-
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
-
-Haszno Score: **78**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **78**
 
 ## Hungarocontrol Zrt. (1)
 

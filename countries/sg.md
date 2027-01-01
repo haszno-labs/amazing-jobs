@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-100 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
+99 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,10 +65,10 @@ Haszno Score: **75**/100
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Singapore · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822605) – Singapore · **80** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Singapore · **80** · 🆕
-- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
+- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **75**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **71**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **73**
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **71**
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **69**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **71**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **69**
@@ -170,10 +170,10 @@ Haszno Score: **81**/100
 
 ## GitLab (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Director of Success Architects](https://haszno.com/hu/allasok/kulso/790484) – Singapore · remote · **81**
-- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83**
+- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **78**
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **76**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **76**
 
@@ -240,13 +240,12 @@ Haszno Score: **73**/100
 
 - [Principal Manager, Data Platform](https://haszno.com/hu/allasok/kulso/784194) – Singapore · **73**
 
-## OKX (3)
+## OKX (2)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
 - [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **68**
-- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **61**
 
 ## Paddle (1)
 

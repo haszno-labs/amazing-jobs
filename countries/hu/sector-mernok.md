@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-264 open jobs · 179 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+262 open jobs · 178 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,13 +25,6 @@
 - [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Mind-Diák Iskolaszövetkezet – Fuzesgyarmat · **85** · 🆕
-
-## Adecco Kft. (2)
-
-Haszno Score: **65**/100
-
-- [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Hungary · **65**
-- [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Hungary · **65**
 
 ## Affidea SA (1)
 

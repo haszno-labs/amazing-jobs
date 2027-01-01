@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-92 open jobs · 60 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+91 open jobs · 60 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,9 +59,9 @@ Haszno Score: **75**/100
 
 ## ASSA ABLOY Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **80**
+- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **75**
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **73**
 
 ## Axial Kft. (1)
@@ -290,12 +290,11 @@ Haszno Score: **88**/100
 
 - [Vállalati ügyfélkapcsolati tanácsadó Székesfehérvár Vállalati Business Centrum](https://haszno.com/hu/allasok/kulso/794424) – Székesfehérvár · **88**
 
-## Ozon Kft. (2)
+## Ozon Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **84**/100
 
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **84**
-- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **67**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 231 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+371 open jobs · 228 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -240,11 +240,10 @@ Haszno Score: **73**/100
 - [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/693666) – Budapest · remote · **74**
 - [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **74**
 
-## Capgemini Magyarország Kft. (2)
+## Capgemini Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/234184) – Budapest · **67**
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/234183) – Budapest · **72**
 
 ## CapsLock (1)
@@ -580,10 +579,10 @@ Haszno Score: **73**/100
 
 ## Fusion Consulting (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/770888) – Hungary · remote · **80**
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **80**
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **75**
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Budapest · **75**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **80**
 - [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **80**
@@ -733,12 +732,6 @@ Haszno Score: **70**/100
 
 - [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **70**
 
-## Job Szemelyzeti Tanacsado Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **63**
-
 ## Jobgether (1)
 
 Haszno Score: **74**/100
@@ -844,12 +837,6 @@ Haszno Score: **82**/100
 - [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **81**
 - [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **81**
 - [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **81**
-
-## Luware AG (1)
-
-Haszno Score: **60**/100
-
-- [Senior Software Engineer AI Services](https://haszno.com/hu/allasok/kulso/619693) – Hungary · **60**
 
 ## Magnum Icc Hungary Supply Kft. (1)
 
@@ -986,12 +973,6 @@ Haszno Score: **87**/100
 Haszno Score: **77**/100
 
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **77**
-
-## Mylife Diabetes Care AG (1)
-
-Haszno Score: **60**/100
-
-- [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Hungary · **60**
 
 ## Nagarro (9)
 
@@ -1389,13 +1370,12 @@ Haszno Score: **71**/100
 - [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **71**
 - [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **73**
 
-## Trenkwalder (3)
+## Trenkwalder (2)
 
-Haszno Score: **70**/100
+Haszno Score: **77**/100
 
 - [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Jaszarokszallas · **77** · 🆕
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Debrecen · **77**
-- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Hungary · **57**
 
 ## Trenkwalder Hungary (1)
 
@@ -1436,12 +1416,11 @@ Haszno Score: **79**/100
 
 - [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **79**
 
-## Unix Auto Kft. (2)
+## Unix Auto Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Budapest · **80**
-- [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **73**
 
 ## Valeo (1)
 
@@ -1523,9 +1502,9 @@ Haszno Score: **80**/100
 
 ## x1F (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78**
+- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **73**
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **71**
 
 ## Yettel Hungary (1)

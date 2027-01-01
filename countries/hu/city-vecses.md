@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-31 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+28 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,14 +114,6 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **80**
-
-## Trenkwalder (3)
-
-Haszno Score: **65**/100
-
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **65**
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **65**
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **65**
 
 ## UPS (3)
 

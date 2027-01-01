@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,657 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
+4,656 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2105,12 +2105,6 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Head of Economic Crime Risk Analytics](https://haszno.com/hu/allasok/kulso/565459) – Milton Keynes · **68**
-
-## ConnexAI (1)
-
-Haszno Score: **61**/100
-
-- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **61**
 
 ## Consortium Professional Recruitment (1)
 
@@ -4914,11 +4908,11 @@ Haszno Score: **62**/100
 
 ## Laminar Projects (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Sales Development Representative (Graduate/Junior) - 4 Day Week + Remote](https://haszno.com/hu/allasok/kulso/696085) – United Kingdom · remote · **76**
 - [Senior Sales Development Representative - 4 Day Week + Remote](https://haszno.com/hu/allasok/kulso/696083) – United Kingdom · remote · **76**
-- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **78**
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **73**
 
 ## Lancaster University (4)
 

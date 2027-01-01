@@ -1,12 +1,8 @@
 # Education – Oktatás · Hungary – Magyarország
 
-76 open jobs · 54 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+72 open jobs · 52 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Raiffeisenlandesbank Niederösterreich-Wien AG – Und · **77** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -28,14 +24,12 @@ Haszno Score: **63**/100
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **63**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **63**
 
-## Bernath Kalman Reformatus Gimnazium (4)
+## Bernath Kalman Reformatus Gimnazium (2)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
 - [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **74**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **67**
 
 ## Bobita Varazspalota (1)
 
@@ -193,12 +187,6 @@ Haszno Score: **76**/100
 - [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **76**
 - [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **76**
 
-## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
-
-Haszno Score: **68**/100
-
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **68**
-
 ## intellect (1)
 
 Haszno Score: **78**/100
@@ -229,17 +217,11 @@ Haszno Score: **85**/100
 
 - [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **85**
 
-## Kucko (1)
-
-Haszno Score: **60**/100
-
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **60**
-
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **75**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
@@ -257,7 +239,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Und · **77** · 🆕
+- [Lehre zur Bankkauffrau/Bankkaufmann (m/w/d)](https://haszno.com/hu/allasok/kulso/814939) – Und · **77**
 
 ## Reformatus Szeretetszolgalat (1)
 

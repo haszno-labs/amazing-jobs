@@ -54,9 +54,9 @@ Haszno Score: **76**/100
 
 ## Cloudbeds (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Thailand · remote · **76**
+- [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Thailand · remote · **71**
 - [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **69**
 - [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **71**
 

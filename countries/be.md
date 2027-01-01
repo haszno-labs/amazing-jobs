@@ -281,9 +281,9 @@ Haszno Score: **80**/100
 
 ## Plasmidsaurus (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **78**
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **73**
 
 ## Proximus (4)
 
@@ -296,9 +296,9 @@ Haszno Score: **69**/100
 
 ## Regnology (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **72**
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **70**
 
 ## RMT Labs (16)
 

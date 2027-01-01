@@ -1,6 +1,6 @@
 # China – Kína
 
-112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+111 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,8 +123,8 @@ Haszno Score: **75**/100
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – China · **80** · 🆕
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
-- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
-- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
+- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **75**
+- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **75**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **71**
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **71**
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **71**
@@ -132,8 +132,8 @@ Haszno Score: **75**/100
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **71**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **73**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **73**
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **75**
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **71**
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **73**
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **69**
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **73**
 - [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **73**
 - [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **71**
@@ -180,13 +180,12 @@ Haszno Score: **70**/100
 
 - [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **70**
 
-## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
+## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
-- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **60**
 
 ## Coherent Corp. (1)
 

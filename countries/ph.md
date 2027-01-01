@@ -125,7 +125,7 @@ Haszno Score: **77**/100
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Philippines · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80** · 🆕
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **71**
-- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **71**
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **69**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
@@ -487,10 +487,10 @@ Haszno Score: **65**/100
 
 ## Plan Left (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Director of Client Services](https://haszno.com/hu/allasok/kulso/798326) – Philippines · **73**
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **68**
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **66**
 
 ## PlanetArt (1)
 
@@ -696,10 +696,10 @@ Haszno Score: **70**/100
 
 ## Thumbtack (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **84**
-- [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82**
+- [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **77**
 
 ## Toplent (1)
 

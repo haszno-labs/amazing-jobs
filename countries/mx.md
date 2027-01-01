@@ -506,7 +506,7 @@ Haszno Score: **75**/100
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **75**
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **73**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **75**
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **72**
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **70**
 
 ## Sezzle (2)
 

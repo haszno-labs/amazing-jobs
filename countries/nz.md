@@ -42,7 +42,7 @@ Haszno Score: **73**/100
 
 - [Enterprise Performance Manager (Southland / Otago)](https://haszno.com/hu/allasok/kulso/790306) – New Zealand · remote · **76**
 - [Territory Manager (Northland)](https://haszno.com/hu/allasok/kulso/790305) – New Zealand · remote · **76**
-- [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76**
+- [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **71**
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **73**
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **71**
 - [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **71**

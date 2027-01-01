@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-320 open jobs · 187 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+317 open jobs · 186 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,16 +41,15 @@ Haszno Score: **77**/100
 - [Quality Assurance Officer](https://haszno.com/hu/allasok/kulso/789193) – Budapest · **71**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **82**
 
-## Adecco Kft. (6)
+## Adecco Kft. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/832559) – Nagyigmand · **85** · 🆕
 - [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **80**
 - [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **70**
 - [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **78**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **78**
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **65**
 
 ## Aero Space Power Kft. (2)
 
@@ -370,12 +369,6 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Operátor/Betanított munkatárs (Marcali, főállás)](https://haszno.com/hu/allasok/kulso/781669) – Marcali · **78**
-
-## Ereco Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Nehézgép-kezelő](https://haszno.com/hu/allasok/kulso/619754) – Budapest · **68**
 
 ## Eszo Kft. (2)
 
@@ -1113,9 +1106,9 @@ Haszno Score: **76**/100
 
 - [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **76**
 
-## Trenkwalder (20)
+## Trenkwalder (19)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Mateszalka · **77** · 🆕
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Szolnok · **77** · 🆕
@@ -1136,7 +1129,6 @@ Haszno Score: **70**/100
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **70**
 - [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Kallo · **70**
 - [Daraboló - Kálló](https://haszno.com/hu/allasok/kulso/619757) – Kallo · **70**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **57**
 
 ## Trimetrik Kft. (2)
 

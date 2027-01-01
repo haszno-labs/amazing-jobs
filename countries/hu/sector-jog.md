@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 51 companies · Haszno Score 76/100
+66 open jobs · 50 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,12 +86,6 @@ Haszno Score: **79**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760789) – Budapest · remote · **79**
 
-## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
-
-Haszno Score: **64**/100
-
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **64**
-
 ## Dynata (2)
 
 Haszno Score: **82**/100
@@ -107,10 +101,10 @@ Haszno Score: **78**/100
 
 ## GE Vernova (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Commercial Counsel — GE Vernova Legal Center of Efficiency](https://haszno.com/hu/allasok/kulso/795731) – Budapest · **83**
-- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **85**
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **80**
 
 ## Givaudan (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-174 open jobs · 101 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+171 open jobs · 99 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -223,23 +223,17 @@ Haszno Score: **72**/100
 
 - [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **72**
 
-## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
-
-Haszno Score: **71**/100
-
-- [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Budapest · **71**
-
 ## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **78**
+- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **73**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **83**
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **78**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
 
 ## Goodwill Pharma Nyrt. (1)
@@ -483,13 +477,12 @@ Haszno Score: **74**/100
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **74**
 - [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **69**
 
-## Precision Medicine Group (3)
+## Precision Medicine Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375727) – Hungary · remote · **78**
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156392) – Hungary · remote · **74**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156314) – Hungary · remote · **69**
 
 ## Profession Services (1)
 
@@ -539,12 +532,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **73**
-
-## Semmelweis Egyetem Neurologiai Klinika (1)
-
-Haszno Score: **68**/100
-
-- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **68**
 
 ## Semmelweis University (2)
 

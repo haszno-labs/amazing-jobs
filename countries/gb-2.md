@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,657 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
+4,656 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -709,8 +709,8 @@ Haszno Score: **74**/100
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **70**
-- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **72**
-- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **72**
+- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **70**
+- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **70**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **70**
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **70**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **70**
@@ -1187,9 +1187,9 @@ Haszno Score: **77**/100
 
 ## Summit &amp; Shore Recruitment Ltd (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **84**
+- [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **81**
 - [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **86**
 
 ## Supabase (1)
@@ -1236,9 +1236,9 @@ Haszno Score: **70**/100
 
 ## Swoogo (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **71**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
 
 ## Sygnia Consulting Ltd. (2)

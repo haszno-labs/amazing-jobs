@@ -172,13 +172,13 @@ Haszno Score: **75**/100
 
 ## Airbus (39)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Operator-Montaj-Keelbeam](https://haszno.com/hu/allasok/kulso/816851) – Brașov · **72** · 🆕
 - [Montator subansamble Process Line](https://haszno.com/hu/allasok/kulso/816850) – Brașov · **72** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/710178) – București · **80**
-- [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/710177) – Brașov · **74**
-- [Installation and Commissioning Engineer](https://haszno.com/hu/allasok/kulso/710176) – București · **78**
+- [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/710177) – Brașov · **69**
+- [Installation and Commissioning Engineer](https://haszno.com/hu/allasok/kulso/710176) – București · **73**
 - [Practicant - 6 month determined](https://haszno.com/hu/allasok/kulso/710175) – Brașov · **74**
 - [IT Project Manager \[Engineering Delivery Manager\]](https://haszno.com/hu/allasok/kulso/710173) – București · **78**
 - [Montator subansamble Long Parts](https://haszno.com/hu/allasok/kulso/710171) – Brașov · **72**

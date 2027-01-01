@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-71 open jobs · 50 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
 - [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Anyone AI – Argentina · **60** · 🆕
@@ -44,6 +45,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
+
+## BigID (1)
+
+Haszno Score: **76**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – Argentina · remote · **76** · 🆕
 
 ## Bolder Apps (1)
 

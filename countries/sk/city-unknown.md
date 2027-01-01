@@ -1337,6 +1337,12 @@ Haszno Score: **77**/100
 - [Projektant pozemních staveb](https://haszno.com/hu/allasok/kulso/581749) – K Papírně 172, Plzeň 4-Bukovec · **77**
 - [Projektant ústředního vytápění](https://haszno.com/hu/allasok/kulso/581748) – K Papírně 172, Plzeň 4-Bukovec · **77**
 
+## Talent Solutions, s.r.o. (1)
+
+Haszno Score: **88**/100
+
+- [Workplace Mobile Engineer – Microsoft Intune](https://haszno.com/hu/allasok/kulso/832683) – Remote work · **88** · 🆕
+
 ## teamative a.s. (2)
 
 Haszno Score: **73**/100
@@ -1512,10 +1518,10 @@ Haszno Score: **66**/100
 
 ## Welo Global (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **81**
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **81**
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **76**
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **56**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **56**
 

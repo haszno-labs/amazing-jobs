@@ -1,10 +1,10 @@
 # India
 
-347 open jobs · 236 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
+347 open jobs · 236 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
@@ -33,9 +33,6 @@
 - [Adobe Journey Optimizer](https://haszno.com/hu/allasok/kulso/817771) – ConnexR Solutions – India · **73** · 🆕
 - [Power BI Developer / BI Engineer](https://haszno.com/hu/allasok/kulso/817792) – DMI – India · **75** · 🆕
 - [Payroll Administrator](https://haszno.com/hu/allasok/kulso/817795) – DMI – India · **75** · 🆕
-- [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – ZUUZ – Hyderabad, Telangana, India · **73** · 🆕
-- [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
-- [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – UPS – Chennai, Tamil Nadu, India · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -358,9 +355,9 @@ Haszno Score: **75**/100
 
 ## Cornerstone OnDemand (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **66**
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **61**
 
 ## Crowdstrike (1)
 
@@ -1431,8 +1428,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – Chennai, Tamil Nadu, India · **80** · 🆕
-- [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – Chennai, Tamil Nadu, India · **80** · 🆕
+- [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/814949) – Chennai, Tamil Nadu, India · **80**
+- [Senior AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsox](https://haszno.com/hu/allasok/kulso/814948) – Chennai, Tamil Nadu, India · **80**
 - [Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx](https://haszno.com/hu/allasok/kulso/790520) – Chennai, Tamil Nadu, India · **80**
 
 ## UST (3)
@@ -1562,4 +1559,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – Hyderabad, Telangana, India · **73** · 🆕
+- [Artificial Intelligence Specialist](https://haszno.com/hu/allasok/kulso/814950) – Hyderabad, Telangana, India · **73**

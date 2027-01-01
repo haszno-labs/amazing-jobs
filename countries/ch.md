@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-255 open jobs · 35 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+253 open jobs · 35 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -236,7 +236,7 @@ Haszno Score: **80**/100
 
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – Switzerland · **80**
 
-## Roche (68)
+## Roche (67)
 
 Haszno Score: **72**/100
 
@@ -252,7 +252,6 @@ Haszno Score: **72**/100
 - [Lead Lab Manager – Infrastructure &amp; Operations - IHB](https://haszno.com/hu/allasok/kulso/621319) – Elvetia · **73**
 - [Senior Counsel, Patent Litigation, Global Legal Pharma](https://haszno.com/hu/allasok/kulso/621316) – Elvetia · **71**
 - [Head of TechOps GMP Compliance](https://haszno.com/hu/allasok/kulso/621313) – Elvetia · **73**
-- [Head of Digital Portfolio &amp; Value Management – Group Finance](https://haszno.com/hu/allasok/kulso/620208) – Elvetia · **66**
 - [Head of Process, Data, Reporting &amp; Analytics Governance](https://haszno.com/hu/allasok/kulso/620207) – Elvetia · **71**
 - [Head of R&amp;D Quality &amp; Compliance](https://haszno.com/hu/allasok/kulso/620206) – Elvetia · **73**
 - [SHE-Beauftragter (m/w/d)](https://haszno.com/hu/allasok/kulso/620205) – Elvetia · **71**
@@ -382,11 +381,10 @@ Haszno Score: **89**/100
 
 - [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **89**
 
-## Sika (4)
+## Sika (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Supply Chain Manager SSC](https://haszno.com/hu/allasok/kulso/620199) – Elvetia · **66**
 - [International Traineeship Program - Procurement &amp; SCM -…](https://haszno.com/hu/allasok/kulso/617685) – Elvetia · **68**
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **74**
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **71**

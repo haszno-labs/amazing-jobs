@@ -84,7 +84,7 @@ Haszno Score: **75**/100
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80** · 🆕
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76**
+- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **74**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **69**
@@ -396,8 +396,8 @@ Haszno Score: **83**/100
 - [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Austria · **84**
 - [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Austria · **86**
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84**
-- [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **84**
-- [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **86**
+- [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **81**
+- [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **83**
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **86**
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **84**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
