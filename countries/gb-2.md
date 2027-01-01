@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,691 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 55 new in 24 h
+4,692 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1226,7 +1226,7 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **68**
-- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **70**
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **68**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **68**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **68**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **68**
@@ -1707,11 +1707,11 @@ Haszno Score: **82**/100
 
 ## TJX (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **72**
-- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **72**
+- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **70**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
 
 ## TLTP Education (7)

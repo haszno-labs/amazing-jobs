@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-165 open jobs · 103 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+165 open jobs · 103 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Salesloft – Mexico · **75** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Samsara – Mexico · **77** · 🆕
@@ -18,8 +18,6 @@
 - [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Toplent – Mexico · **73** · 🆕
 - [Sr Backend Data Engineer \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/813007) – GSB Solutions – Mexico · **73** · 🆕
 - [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/813035) – Lux Decor Collection – Mexico · **77** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Trimble – Mexico · **77** · 🆕
-- [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – SOTI – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -229,9 +227,9 @@ Haszno Score: **72**/100
 
 ## Elekta (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **65**
+- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **63**
 
 ## Evernest (5)
 
@@ -553,15 +551,15 @@ Haszno Score: **70**/100
 
 ## SOL SER SISTEM (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **65**
+- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **63**
 
 ## SOTI (1)
 
 Haszno Score: **73**/100
 
-- [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – Mexico · **73** · 🆕
+- [Sales Development Representative – Enterprise Outbound (LATAM)](https://haszno.com/hu/allasok/kulso/813095) – Mexico · **73**
 
 ## SupportYourApp (2)
 
@@ -605,7 +603,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Mexico · **77** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Mexico · **77**
 
 ## Truelogic (5)
 
@@ -685,9 +683,9 @@ Haszno Score: **65**/100
 
 ## Zulay Kitchen (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70**
+- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **68**
 
 ## Zurich Insurance (1)
 

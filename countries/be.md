@@ -1,6 +1,6 @@
 # Belgium
 
-259 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+254 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -214,7 +214,7 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (39)
+## Janssen Pharmaceutica (34)
 
 Haszno Score: **73**/100
 
@@ -233,12 +233,9 @@ Haszno Score: **73**/100
 - [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **74**
 - [Senior Manager, Model-Informed Design (MID) Team Lead](https://haszno.com/hu/allasok/kulso/670655) – Belgia · **76**
 - [EHS Staff Expert Project Safety](https://haszno.com/hu/allasok/kulso/670654) – Belgia · **74**
-- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/670653) – Belgia · **76**
 - [Senior Scientist - AI Solutions](https://haszno.com/hu/allasok/kulso/670652) – Belgia · **74**
-- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/670651) – Belgia · **74**
 - [Manager, QC Operations (eLIMS CoE)](https://haszno.com/hu/allasok/kulso/670650) – Belgia · **76**
 - [Self-Driving Labs Engineer - Automation &amp; Systems…](https://haszno.com/hu/allasok/kulso/670649) – Belgia · **74**
-- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/670648) – Belgia · remote · **74**
 - [Senior ML Engineer, Biologics Discovery - BE](https://haszno.com/hu/allasok/kulso/670646) – Belgia · **69**
 - [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/670643) – Belgia · **69**
 - [Technical Fellow](https://haszno.com/hu/allasok/kulso/621332) – Belgia · **71**
@@ -249,10 +246,8 @@ Haszno Score: **73**/100
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **68**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **66**
-- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **68**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **71**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **68**
-- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **73**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **73**
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **71**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **68**

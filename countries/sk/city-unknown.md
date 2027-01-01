@@ -1066,9 +1066,9 @@ Haszno Score: **62**/100
 
 ## Precision for Medicine (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **65**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **60**
 
 ## Premedix (1)
 

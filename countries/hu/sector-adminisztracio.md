@@ -121,9 +121,9 @@ Haszno Score: **70**/100
 
 ## Balogh Teszta Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Tiszakecske · **73**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Tiszakecske · **71**
 
 ## Bardi Auto (3)
 
@@ -1379,11 +1379,11 @@ Haszno Score: **69**/100
 
 ## Veolia (3)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
 - [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **88**
-- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **90**
 
 ## Veresegyházi Polgármesteri Hivatal (1)
 

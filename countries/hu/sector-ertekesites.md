@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-442 open jobs · 262 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+441 open jobs · 262 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1748,12 +1748,11 @@ Haszno Score: **73**/100
 
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (3)
+## Wolt (2)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Budapest · **87** · 🆕
-- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **80**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 
 ## World Express Freight Kft. (1)

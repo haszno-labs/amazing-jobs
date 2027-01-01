@@ -80,9 +80,9 @@ Haszno Score: **73**/100
 
 ## ClickUp (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **82**
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80**
 - [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **71**
 - [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **71**
 
@@ -125,9 +125,9 @@ Haszno Score: **78**/100
 
 ## Fivetran (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
+- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **88**
 
 ## Freebird Club (1)
 
@@ -208,10 +208,10 @@ Haszno Score: **66**/100
 
 ## The Clorox Company (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – Dublin, County Dublin, Ireland · **72** · 🆕
-- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **72**
+- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **67**
 
 ## The Portfolio Group (1)
 

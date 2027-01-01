@@ -1382,9 +1382,9 @@ Haszno Score: **76**/100
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **73**
 - [Údržbár hotela /technik hotela](https://haszno.com/hu/allasok/kulso/548418) – Látky · **79**
 
-## ZF (22)
+## ZF (21)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Zriaďovač - S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826896) – ZF Slovakia Šahy, Šahy · **78** · 🆕
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – Levice-Géňa · **76** · 🆕
@@ -1403,7 +1403,6 @@ Haszno Score: **72**/100
 - [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **75**
 - [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **62**
 - [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **77**
-- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – Levice-Géňa · **64**
 - [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – Levice-Géňa · **69**
 - [Operátor logistiky - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566427) – Levice · **67**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **71**

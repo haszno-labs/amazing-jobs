@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,894 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 514 new in 24 h
+10,893 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 487 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,7 +144,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Executive Director, Large Case Underwriting](https://haszno.com/hu/allasok/kulso/813088) – United States · **75** · 🆕
+- [Executive Director, Large Case Underwriting](https://haszno.com/hu/allasok/kulso/813088) – United States · **75**
 
 ## Reithoffer Shows, Inc. (1)
 
@@ -1198,9 +1198,9 @@ Haszno Score: **64**/100
 
 ## Rochester Regional Health (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Manager, Governance, Risk &amp; Compliance](https://haszno.com/hu/allasok/kulso/675640) – United States · **70**
+- [Manager, Governance, Risk &amp; Compliance](https://haszno.com/hu/allasok/kulso/675640) – United States · **68**
 - [Billing Compliance Auditor - Senior](https://haszno.com/hu/allasok/kulso/609589) – United States · **68**
 
 ## Rock Bottom Farms, Inc. (1)
@@ -2370,7 +2370,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **72**/100
 
-- [Patient Access Specialist (Differential Waiver)](https://haszno.com/hu/allasok/kulso/813107) – United States · **75** · 🆕
+- [Patient Access Specialist (Differential Waiver)](https://haszno.com/hu/allasok/kulso/813107) – United States · **75**
 - [RN Patient Safety Analyst](https://haszno.com/hu/allasok/kulso/647823) – United States · **68**
 
 ## Sanofi (1)
@@ -2781,9 +2781,9 @@ Haszno Score: **74**/100
 
 ## Scope (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Regional Account Manager - North Florida](https://haszno.com/hu/allasok/kulso/675665) – United States · **65**
+- [Regional Account Manager - North Florida](https://haszno.com/hu/allasok/kulso/675665) – United States · **63**
 
 ## Scopely (5)
 
@@ -4354,16 +4354,16 @@ Haszno Score: **65**/100
 
 ## Soluna (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/680067) – United States · **68**
-- [Vice President of Engineering](https://haszno.com/hu/allasok/kulso/675636) – United States · **68**
+- [Vice President of Engineering](https://haszno.com/hu/allasok/kulso/675636) – United States · **66**
 
 ## SOLV Energy (2)
 
 Haszno Score: **71**/100
 
-- [Business Development Coordinator](https://haszno.com/hu/allasok/kulso/813087) – United States · **73** · 🆕
+- [Business Development Coordinator](https://haszno.com/hu/allasok/kulso/813087) – United States · **73**
 - [HV Project Manager](https://haszno.com/hu/allasok/kulso/747747) – United States · **68**
 
 ## Somerset Straw Farm LLC (1)
@@ -4415,7 +4415,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Product Manager, Sophia Learning](https://haszno.com/hu/allasok/kulso/813094) – United States · **70** · 🆕
+- [Sr. Product Manager, Sophia Learning](https://haszno.com/hu/allasok/kulso/813094) – United States · **70**
 
 ## Sopra Steria (2)
 
@@ -5135,7 +5135,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Principal Architect- Enterprise Architecture](https://haszno.com/hu/allasok/kulso/813083) – United States · **78** · 🆕
+- [Principal Architect- Enterprise Architecture](https://haszno.com/hu/allasok/kulso/813083) – United States · **78**
 - [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **71**
 - [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **71**
 
@@ -5200,12 +5200,11 @@ Haszno Score: **65**/100
 
 - [General laborer](https://haszno.com/hu/allasok/kulso/704501) – Westbury, NY · **65**
 
-## State Street Investment Management (2)
+## State Street Investment Management (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [AI Engineer – Agentic Systems, Officer - State Street Investment Management](https://haszno.com/hu/allasok/kulso/827064) – Boston, MA · **78**
-- [AI Engineer – Agentic Systems, Officer - State Street Investment Management](https://haszno.com/hu/allasok/kulso/661754) – Boston, MA · **71**
 
 ## StateLine Cooperative (1)
 
@@ -6079,9 +6078,9 @@ Haszno Score: **72**/100
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675658) – United States · **70**
+- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675658) – United States · **68**
 
 ## SweetCreek Farm Market LLC (1)
 
@@ -8683,7 +8682,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Dedicated Consultant - Civil Engineer](https://haszno.com/hu/allasok/kulso/813076) – United States · **77** · 🆕
+- [Dedicated Consultant - Civil Engineer](https://haszno.com/hu/allasok/kulso/813076) – United States · **77**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/684440) – United States · **72**
 
 ## Trinity Contracting Company (1)
@@ -9700,9 +9699,9 @@ Haszno Score: **70**/100
 
 ## UW Health (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Registry Oncology Data Specialist](https://haszno.com/hu/allasok/kulso/675663) – United States · **65**
+- [Registry Oncology Data Specialist](https://haszno.com/hu/allasok/kulso/675663) – United States · **63**
 
 ## Vacation Rental Brands, LLC (1)
 
@@ -11287,7 +11286,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Customer Service Specialist - NAM, multiple shifts available!](https://haszno.com/hu/allasok/kulso/813091) – United States · **73** · 🆕
+- [Customer Service Specialist - NAM, multiple shifts available!](https://haszno.com/hu/allasok/kulso/813091) – United States · **73**
 - [Client Management](https://haszno.com/hu/allasok/kulso/813009) – United States · **73** · 🆕
 - [Sr. Strategic Sales Manager- Kentucky - Missouri](https://haszno.com/hu/allasok/kulso/783035) – United States · **73**
 
@@ -12590,3 +12589,9 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/703704) – Grand Coteau, LA · **68**
+
+## Z's Orchard, LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/699752) – Palisade, CO · **77**

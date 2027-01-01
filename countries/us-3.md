@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,894 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 514 new in 24 h
+10,893 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 487 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8158,7 +8158,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Senior Financial Analyst, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/813082) – United States · **70** · 🆕
+- [Senior Financial Analyst, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/813082) – United States · **70**
 
 ## Olympic Plumbing Technology (1)
 
@@ -9526,9 +9526,9 @@ Haszno Score: **76**/100
 
 ## PDQ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sales Engineer, Team Lead](https://haszno.com/hu/allasok/kulso/675656) – United States · **65**
+- [Sales Engineer, Team Lead](https://haszno.com/hu/allasok/kulso/675656) – United States · **63**
 
 ## Peabody Farms (1)
 
@@ -11022,9 +11022,9 @@ Haszno Score: **72**/100
 
 ## Prointegrate (10)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Venture Capital Attorney](https://haszno.com/hu/allasok/kulso/675660) – United States · **72**
+- [Venture Capital Attorney](https://haszno.com/hu/allasok/kulso/675660) – United States · **70**
 - [Strategic Project Lead, AI Coding &amp; Evaluations](https://haszno.com/hu/allasok/kulso/675592) – United States · **72**
 - [Autodesk Fusion CAM Expert](https://haszno.com/hu/allasok/kulso/675571) – United States · **72**
 - [Full Stack Developer](https://haszno.com/hu/allasok/kulso/670986) – United States · **70**
@@ -11055,10 +11055,10 @@ Haszno Score: **68**/100
 
 ## ProMedica (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Pharmacy Prior Authorization and Billing Specialist- Remote](https://haszno.com/hu/allasok/kulso/808304) – United States · **73**
-- [ITS Epic Pharmacist Analyst II - Remote](https://haszno.com/hu/allasok/kulso/675666) – United States · **68**
+- [ITS Epic Pharmacist Analyst II - Remote](https://haszno.com/hu/allasok/kulso/675666) – United States · **66**
 
 ## Promise Land Farms (1)
 
@@ -11312,7 +11312,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Product Technician Specialist](https://haszno.com/hu/allasok/kulso/813099) – United States · **70** · 🆕
+- [Product Technician Specialist](https://haszno.com/hu/allasok/kulso/813099) – United States · **70**
 
 ## Pure PM (1)
 
@@ -11387,7 +11387,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Specialist, Cash Posting](https://haszno.com/hu/allasok/kulso/813092) – United States · **75** · 🆕
+- [Specialist, Cash Posting](https://haszno.com/hu/allasok/kulso/813092) – United States · **75**
 - [EO, Patient Account Resolution Specialist](https://haszno.com/hu/allasok/kulso/793647) – United States · **75**
 - [Team Lead, Coding](https://haszno.com/hu/allasok/kulso/788487) – United States · **75**
 - [Specialist, Medicare](https://haszno.com/hu/allasok/kulso/784070) – United States · **75**

@@ -188,10 +188,10 @@ Haszno Score: **72**/100
 
 ## Deloitte (5)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
-- [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **80**
+- [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **75**
 - [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **52**
 - [Manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576366) – Bratislava · **61**
 - [Senior manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576354) – Bratislava · **61**
@@ -607,9 +607,9 @@ Haszno Score: **52**/100
 
 ## Precision for Medicine (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **65**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **60**
 
 ## Prima banka Slovensko, a.s. (28)
 

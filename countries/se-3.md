@@ -1756,7 +1756,7 @@ Haszno Score: **82**/100
 - [Teknisk Projektsäljare till Univox](https://haszno.com/hu/allasok/kulso/758287) – Stockholm · **84**
 - [Ekonomiassistent inom kundreskontra till kommunal verksamhet i Göteborg](https://haszno.com/hu/allasok/kulso/755577) – Göteborg · **84**
 - [Arbetsledare inom lager och logistik till Revent International](https://haszno.com/hu/allasok/kulso/754220) – Stockholm · **84**
-- [Butiksmedarbetare inom arbetskläder till Ahlsell](https://haszno.com/hu/allasok/kulso/700173) – Stockholm · **77**
+- [Butiksmedarbetare inom arbetskläder till Ahlsell](https://haszno.com/hu/allasok/kulso/700173) – Stockholm · **74**
 - [Bolagscontroller](https://haszno.com/hu/allasok/kulso/615625) – Göteborg · **77**
 - [Finsktalande IT-supportmedarbetare till företag i centrala Stockholm!](https://haszno.com/hu/allasok/kulso/615591) – Stockholm · **77**
 - [Teknisk innesäljare med praktiskt ansvar till Logicsystem](https://haszno.com/hu/allasok/kulso/607148) – Borås · **77**
@@ -5021,9 +5021,9 @@ Haszno Score: **74**/100
 
 ## Skåne Fastighetsrenovering AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Erfaren byggnadsplåtslagare sökes takrenoveringar i Skåne](https://haszno.com/hu/allasok/kulso/674257) – Svedala · **77**
+- [Erfaren byggnadsplåtslagare sökes takrenoveringar i Skåne](https://haszno.com/hu/allasok/kulso/674257) – Svedala · **75**
 
 ## Skånsk Bingo AB (1)
 
@@ -5754,10 +5754,10 @@ Haszno Score: **72**/100
 
 ## Splendor Plant Aktiebolag (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Säsongsmedarbetare orderplock](https://haszno.com/hu/allasok/kulso/700432) – Höganäs · **67**
-- [Säsongsmedarbetare odling](https://haszno.com/hu/allasok/kulso/700389) – Höganäs · **70**
+- [Säsongsmedarbetare odling](https://haszno.com/hu/allasok/kulso/700389) – Höganäs · **67**
 
 ## Spobik AB (1)
 

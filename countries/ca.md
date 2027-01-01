@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-402 open jobs · 241 companies · Haszno Score 71/100 · 🆕 27 new in 24 h
+403 open jobs · 242 companies · Haszno Score 71/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -590,9 +590,9 @@ Haszno Score: **80**/100
 
 ## Geseron Employment Consulting Ltd. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **73**
+- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **71**
 
 ## GitLab (1)
 
@@ -1110,9 +1110,9 @@ Haszno Score: **73**/100
 
 ## OpenText (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **72**
+- [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **67**
 
 ## OurRitual (1)
 
@@ -1346,6 +1346,12 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **66**
+
+## Syndesus, Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Staff / Principal Software Engineer, Customer-Facing Production Agentic AI (Remote)](https://haszno.com/hu/allasok/kulso/828094) – Vancouver, British Columbia, Canada · remote · **81**
 
 ## Tailscale (2)
 

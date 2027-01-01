@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,732 open jobs
+1,731 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1461,7 +1461,7 @@
 
 - [Samostatný/á účtovník/čka + mzdový/á a personálny/a účtovník/čka](https://haszno.com/hu/allasok/kulso/556044) – Plastmont-SK, s.r.o. – Plastmont, Družstevnícka, Levice-Bátovská · **62**
 
-## Levice-Géňa (8)
+## Levice-Géňa (7)
 
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76** · 🆕
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76** · 🆕
@@ -1470,7 +1470,6 @@
 - [Obrábač kovov /samostatný zriaďovač - S NÁSTUPNÝM BONUSOM 500 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826889) – ZF – Levice-Géňa · **76** · 🆕
 - [Mechanik elektrotechnických zariadení (m./ž.)](https://haszno.com/hu/allasok/kulso/826887) – ZF – Levice-Géňa · **78** · 🆕
 - [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – ZF – Levice-Géňa · **69**
-- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – ZF – Levice-Géňa · **64**
 
 ## Levoča (8)
 
@@ -1816,7 +1815,7 @@
 
 ## Nitra Region (7)
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75**
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **70**
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **77**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – UNIQA Group Services – Nitra Region · **84**
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **77**

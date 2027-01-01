@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-157 open jobs · 107 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+157 open jobs · 107 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
 - [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Tudatos Diak Iskolaszövetkezet – Veszprém · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/813768) – Tooltechnic System Kft. – Budapest · **78** · 🆕
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/810169) – Sandoz Hungária – Budapest · **82** · 🆕
 - [UX Designer - Experienced](https://haszno.com/hu/allasok/kulso/813743) – VOIS – Budapest · **75** · 🆕
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## 4flow (1)
 
@@ -233,9 +232,9 @@ Haszno Score: **80**/100
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **76**
 
 ## Furge Diak Iskolaszövetkezet (1)
 
@@ -415,7 +414,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77** · 🆕
+- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77**
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **79**
 
@@ -629,10 +628,10 @@ Haszno Score: **75**/100
 
 ## Tesco Global Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Budaörs · **85**
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **80**
 
 ## Tooltechnic System Kft. (1)
 

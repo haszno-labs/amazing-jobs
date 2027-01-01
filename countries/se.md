@@ -1093,9 +1093,9 @@ Haszno Score: **77**/100
 
 ## Aleris Sjukvård AB (12)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Jobba extra som sjuksköterska hos ASIH Botkyrka/Huddinge](https://haszno.com/hu/allasok/kulso/700177) – Botkyrka · **77**
+- [Jobba extra som sjuksköterska hos ASIH Botkyrka/Huddinge](https://haszno.com/hu/allasok/kulso/700177) – Botkyrka · **74**
 - [Sjuksköterskor sökes för extraarbete till Aleris Rehab Station](https://haszno.com/hu/allasok/kulso/634731) – Solna · **82**
 - [Anestesisjuksköterska till operation och postop](https://haszno.com/hu/allasok/kulso/632671) – Umeå · **77**
 - [Aleris Rehab Station söker Underläkare](https://haszno.com/hu/allasok/kulso/632527) – Solna · **77**
@@ -4007,7 +4007,7 @@ Haszno Score: **80**/100
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701596) – Härjedalen · **79**
 - [Fältassistenter för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701595) – Filipstad · **79**
 - [Vägansvarig för sommarvikariat till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/701594) – Ludvika · **79**
-- [Rektor](https://haszno.com/hu/allasok/kulso/674256) – Gävle · **84**
+- [Rektor](https://haszno.com/hu/allasok/kulso/674256) – Gävle · **82**
 - [Rektor Affärsgymnasiet i Gävle](https://haszno.com/hu/allasok/kulso/673044) – Gävle · **82**
 - [Rektor till liten byskola som drivs av en ideell förening](https://haszno.com/hu/allasok/kulso/638851) – Laholm · **77**
 - [Frukostvärd Quality Hotel Statt i Hudiksvall](https://haszno.com/hu/allasok/kulso/632574) – Hudiksvall · **77**
@@ -5944,7 +5944,7 @@ Haszno Score: **81**/100
 - [Bistromedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/700526) – Västerås · **79**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/700525) – Västerås · **79**
 - [Sommarjobb i Göteborg – bli en del av First Camps Guest Service!](https://haszno.com/hu/allasok/kulso/700438) – Göteborg · **79**
-- [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/700382) – Höganäs · **82**
+- [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/700382) – Höganäs · **79**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/700380) – Höganäs · **82**
 - [Bistromedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/700378) – Höganäs · **82**
 - [Vaktmästare till First Camp](https://haszno.com/hu/allasok/kulso/634751) – Malmö · **82**

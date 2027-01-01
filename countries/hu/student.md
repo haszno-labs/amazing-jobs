@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-614 open jobs · 139 companies · Haszno Score 79/100 · 🆕 45 new in 24 h
+614 open jobs · 139 companies · Haszno Score 79/100 · 🆕 44 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Pannon Work Iskolaszövetkezet – Sárvár · **85** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Mind-Diák Iskolaszövetkezet – Fuzesgyarmat · **85** · 🆕
@@ -46,7 +46,7 @@
 - [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## Abai Fórum Étterem (1)
 
@@ -748,7 +748,7 @@ Haszno Score: **80**/100
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85** · 🆕
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77** · 🆕
+- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77**
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85** · 🆕
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813638) – Hungary · **77** · 🆕
 - [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/804968) – Budapest XXII. · **82**

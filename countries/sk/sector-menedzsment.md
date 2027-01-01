@@ -568,9 +568,9 @@ Haszno Score: **79**/100
 
 ## Canonical (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **76**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **74**
 - [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **72**
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **70**
@@ -904,9 +904,9 @@ Haszno Score: **59**/100
 
 ## DP World (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **82**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **77**
 
 ## DRAFTCOM s.r.o. (1)
 
@@ -1789,11 +1789,11 @@ Haszno Score: **74**/100
 
 ## KONE (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **69**
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **80**
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **75**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **73**
 
 ## KONE Business Services (5)
 

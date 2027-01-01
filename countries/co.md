@@ -99,9 +99,9 @@ Haszno Score: **70**/100
 
 ## First Line Software (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **65**
+- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **63**
 
 ## Gesthion Organizacional S.A.S. (1)
 

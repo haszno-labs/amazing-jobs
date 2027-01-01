@@ -140,11 +140,11 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **66**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **66**
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **71**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **66**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -530,7 +530,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **88**
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **86**
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **68**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Tolna · **66**

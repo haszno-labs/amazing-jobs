@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-261 open jobs · 37 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+260 open jobs · 37 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -317,7 +317,7 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74**
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (56)
+## SBB CFF FFS (55)
 
 Haszno Score: **72**/100
 
@@ -352,7 +352,6 @@ Haszno Score: **72**/100
 - [Quereinstieg Sicherheitswärter\:in / Sicherheitschef\:in](https://haszno.com/hu/allasok/kulso/617459) – Elvetia · **71**
 - [Quereinstieg in den Polizeiberuf - Ausbildung als…](https://haszno.com/hu/allasok/kulso/617400) – Elvetia · **71**
 - [Quereinstieg Sicherheitswärter\:in / Sicherheitschef\:in](https://haszno.com/hu/allasok/kulso/617388) – Elvetia · **71**
-- [Automatiker\:in 80–100 %](https://haszno.com/hu/allasok/kulso/617384) – Elvetia · **71**
 - [Quereinstieg Lokführer\:in Kategorie B100 Cargo](https://haszno.com/hu/allasok/kulso/617307) – Elvetia · **73**
 - [Projektleiter\:in Bahntechnik Schwerpunkt Niederspannung und…](https://haszno.com/hu/allasok/kulso/616087) – Elvetia · **71**
 - [Quereinstieg Lokführer\:in Rangier Bern](https://haszno.com/hu/allasok/kulso/616086) – Elvetia · **73**

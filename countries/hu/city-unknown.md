@@ -421,7 +421,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Hungary · **77** · 🆕
+- [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Hungary · **77**
 - [Kisvállalati területi vezető (Észak-Nyugati Régió)](https://haszno.com/hu/allasok/kulso/781728) – Hungary · **77**
 
 ## Cielo (1)
@@ -930,11 +930,10 @@ Haszno Score: **75**/100
 
 - [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
-## HSP Group (2)
+## HSP Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/827280) – Hungary, Poland, Spain · **80** · 🆕
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
 
 ## Huawei Technologies Hungary Kft. (1)
@@ -1424,7 +1423,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77** · 🆕
+- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813638) – Hungary · **77** · 🆕
 - [HR kontrolling gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/794480) – Hungary · **77**
 - [Adatrögzítő - diákmunka](https://haszno.com/hu/allasok/kulso/794408) – Hungary · **77**
@@ -2177,7 +2176,7 @@ Haszno Score: **65**/100
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **64**
 - [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **62**
-- [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **64**
+- [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **62**
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **62**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **62**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Hungary · **62**

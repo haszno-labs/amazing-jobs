@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,933 open jobs · 560 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+1,933 open jobs · 560 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – SACHE VET S.R.L. – Tărtășești · **67** · 🆕
 - [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Lux Med – Romania · remote · **76** · 🆕
@@ -27,9 +27,6 @@
 - [Accounts Receivable with Spanish](https://haszno.com/hu/allasok/kulso/815599) – Bunge Romania – București · **69** · 🆕
 - [Fotograf – IRIS STUDIO](https://haszno.com/hu/allasok/kulso/815601) – IRIS PHOTO STUDIO S.R.L. – București · **70** · 🆕
 - [Buyer (Farma) – Fixed-Term](https://haszno.com/hu/allasok/kulso/815602) – Biofarm – București · **73** · 🆕
-- [Consultant Vânzări Vodafone \| Fix + Bonusuri \| București](https://haszno.com/hu/allasok/kulso/818693) – ANHERO MANAGEMENT SRL – București · **79** · 🆕
-- [VESSEL OPERATION SUPPORT](https://haszno.com/hu/allasok/kulso/818694) – COSCO SHIPPING LINES (ROMANIA) CO. LTD. SRL – Constanța · **77** · 🆕
-- [Asistent Vânzări Full-time 8h - CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/818695) – MODIVO – Crevedia · **69** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -390,7 +387,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Consultant Vânzări Vodafone \| Fix + Bonusuri \| București](https://haszno.com/hu/allasok/kulso/818693) – București · **79** · 🆕
+- [Consultant Vânzări Vodafone \| Fix + Bonusuri \| București](https://haszno.com/hu/allasok/kulso/818693) – București · **79**
 
 ## ANYOLI LAND SRL (1)
 
@@ -1067,7 +1064,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [VESSEL OPERATION SUPPORT](https://haszno.com/hu/allasok/kulso/818694) – Constanța · **77** · 🆕
+- [VESSEL OPERATION SUPPORT](https://haszno.com/hu/allasok/kulso/818694) – Constanța · **77**
 
 ## CREPERIA FOOD S.R.L. (1)
 
@@ -1685,9 +1682,9 @@ Haszno Score: **70**/100
 
 ## ERGO HUMAN RESOURCES SRL (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Manager Achiziții – limba maghiară](https://haszno.com/hu/allasok/kulso/680711) – Cluj-Napoca · **72**
+- [Manager Achiziții – limba maghiară](https://haszno.com/hu/allasok/kulso/680711) – Cluj-Napoca · **70**
 
 ## Ericsson (6)
 
@@ -2800,10 +2797,10 @@ Haszno Score: **72**/100
 
 ## Masabi (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [AI Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/776552) – Romania · remote · **78**
-- [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Romania · remote · **78**
+- [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Romania · remote · **76**
 
 ## MATECO S.R.L. (1)
 
@@ -2947,7 +2944,7 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Visual Merchandiser CCC Iulius Mall Timisoara (F/M/D)](https://haszno.com/hu/allasok/kulso/818714) – Timișoara · **78**
-- [Asistent Vânzări Full-time 8h - CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/818695) – Crevedia · **69** · 🆕
+- [Asistent Vânzări Full-time 8h - CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/818695) – Crevedia · **69**
 - [Asistent Vânzări CCC - Auchan Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633330) – București · **64**
 - [Asistent Vânzări CCC - M-park Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633328) – București · **64**
 - [Asistent Vânzări (part-time 4h) - CCC Shopping City Timisoara (F/M/D)](https://haszno.com/hu/allasok/kulso/619972) – Timișoara · **67**

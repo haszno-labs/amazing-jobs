@@ -124,9 +124,9 @@ Haszno Score: **73**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **78**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **73**
 
 ## BIOCODEX (2)
 

@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-109 open jobs · 58 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+109 open jobs · 58 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,9 +166,9 @@ Haszno Score: **77**/100
 
 ## FICO (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **72**
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **70**
 
 ## FullStory (1)
 
@@ -416,7 +416,7 @@ Haszno Score: **71**/100
 
 ## Zscaler (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **80**
-- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **80**
+- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **78**

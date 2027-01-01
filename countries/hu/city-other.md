@@ -540,7 +540,7 @@
 ## Dorog (7)
 
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/781625) – Hosszu Szivar Bt. – Dorog · **78**
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88**
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **86**
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Veolia – Dorog · **75**
 - [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Richter Gedeon Nyrt. – Dorog · **86**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Veolia – Dorog · **82**
@@ -1947,7 +1947,7 @@
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/813713) – Trenkwalder – Tiszakecske · **77** · 🆕
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Duna Aszfalt Zrt. – Tiszakecske · **78**
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **73**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **71**
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/507606) – Melon Hr Technology Kft. – Tiszakecske · **83**
 - [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – K H Bank Zrt. – Tiszakecske · **75**
 

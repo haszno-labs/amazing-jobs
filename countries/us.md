@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,894 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 514 new in 24 h
+10,893 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 487 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (514)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (487)
 
 - [Financial Analyst Intern](https://haszno.com/hu/allasok/kulso/827279) – Avary.ai – United States · **70** · 🆕
 - [Claims Adjuster - General Liability \| Jurisdiction\: All States \| Licensing\: Home](https://haszno.com/hu/allasok/kulso/827281) – Sedgwick – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – S&amp;P Global – United States · **78** · 🆕
 - [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – Blue Cross &amp; Blue Shield of Rhode Island – United States · **73** · 🆕
 - [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – Evolent – United States · **73** · 🆕
-- … 474 more, marked 🆕 in the company list (all parts)
+- … 447 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -905,7 +905,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [AHHS Director of Digital Marketing](https://haszno.com/hu/allasok/kulso/813084) – United States · **70** · 🆕
+- [AHHS Director of Digital Marketing](https://haszno.com/hu/allasok/kulso/813084) – United States · **70**
 
 ## Ace Netting, LLC. (1)
 
@@ -1357,7 +1357,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Customer Service MSO Advocate](https://haszno.com/hu/allasok/kulso/813079) – United States · **70** · 🆕
+- [Sr. Customer Service MSO Advocate](https://haszno.com/hu/allasok/kulso/813079) – United States · **70**
 
 ## Agland Co Op - Mt (1)
 
@@ -1418,9 +1418,9 @@ Haszno Score: **77**/100
 
 ## AHA Consulting Engineers (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Electrical Engineer, Mission Critical / Hyperscale Data Ctr](https://haszno.com/hu/allasok/kulso/675659) – United States · **65**
+- [Sr. Electrical Engineer, Mission Critical / Hyperscale Data Ctr](https://haszno.com/hu/allasok/kulso/675659) – United States · **63**
 
 ## AHEAD (2)
 
@@ -2391,7 +2391,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Data Engineer - Data Bricks](https://haszno.com/hu/allasok/kulso/813098) – United States · **70** · 🆕
+- [Data Engineer - Data Bricks](https://haszno.com/hu/allasok/kulso/813098) – United States · **70**
 
 ## Angela Ganter LLC (1)
 
@@ -2725,7 +2725,7 @@ Haszno Score: **70**/100
 
 - [Senior Manager, Total Rewards](https://haszno.com/hu/allasok/kulso/802667) – United States · **75**
 - [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/700883) – Dillon, MT · **67**
-- [Payroll Accountant](https://haszno.com/hu/allasok/kulso/675661) – United States · **70**
+- [Payroll Accountant](https://haszno.com/hu/allasok/kulso/675661) – United States · **68**
 - [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/626997) – United States · **68**
 
 ## Arch Frink LLC (1)
@@ -6449,7 +6449,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **70**/100
 
-- [Medical Coding Auditor](https://haszno.com/hu/allasok/kulso/813097) – United States · **70** · 🆕
+- [Medical Coding Auditor](https://haszno.com/hu/allasok/kulso/813097) – United States · **70**
 
 ## Bravium Consulting (4)
 
@@ -7800,7 +7800,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [2027 Summer Internship Program - Quality and Performance Outcomes](https://haszno.com/hu/allasok/kulso/813077) – United States · **77** · 🆕
+- [2027 Summer Internship Program - Quality and Performance Outcomes](https://haszno.com/hu/allasok/kulso/813077) – United States · **77**
 - [2027 Summer Internship Program - Configuration and Automation](https://haszno.com/hu/allasok/kulso/813054) – United States · **77** · 🆕
 - [2027 Summer Internship Program - IT Encounter modernization and Automation](https://haszno.com/hu/allasok/kulso/783787) – United States · **77**
 - [2027 Summer Internship Program - Accounting](https://haszno.com/hu/allasok/kulso/783063) – United States · **77**
@@ -8395,9 +8395,9 @@ Haszno Score: **63**/100
 
 ## Cerity Partners Management LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Wealth Management Operations Associate](https://haszno.com/hu/allasok/kulso/675634) – United States · **73**
+- [Senior Wealth Management Operations Associate](https://haszno.com/hu/allasok/kulso/675634) – United States · **71**
 
 ## CertiK (3)
 
@@ -10191,11 +10191,11 @@ Haszno Score: **65**/100
 
 ## Constructive Dialogue Institute (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Director of Partnerships](https://haszno.com/hu/allasok/kulso/680117) – United States · **68**
-- [Senior Director of Partnerships](https://haszno.com/hu/allasok/kulso/675647) – United States · **68**
-- [Partnerships Development Rep](https://haszno.com/hu/allasok/kulso/675638) – United States · **68**
+- [Senior Director of Partnerships](https://haszno.com/hu/allasok/kulso/675647) – United States · **66**
+- [Partnerships Development Rep](https://haszno.com/hu/allasok/kulso/675638) – United States · **66**
 
 ## Consumer Edge (1)
 
@@ -10475,7 +10475,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/813081) – United States · **77** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/813081) – United States · **77**
 - [Commercial Product Owner](https://haszno.com/hu/allasok/kulso/675746) – United States · **70**
 - [Product Manager, Salesforce](https://haszno.com/hu/allasok/kulso/671082) – United States · **70**
 - [Mid-Market Field Sales Executive](https://haszno.com/hu/allasok/kulso/670951) – United States · **70**
@@ -10498,7 +10498,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Value Based Care Performance Specialist - Remote](https://haszno.com/hu/allasok/kulso/813102) – United States · **77** · 🆕
+- [Value Based Care Performance Specialist - Remote](https://haszno.com/hu/allasok/kulso/813102) – United States · **77**
 - [Bilingual/ Spanish Speaking Patient Communications Representative](https://haszno.com/hu/allasok/kulso/812957) – United States · **77** · 🆕
 - [Director, Business Development](https://haszno.com/hu/allasok/kulso/788423) – United States · **77**
 - [Client Analyst](https://haszno.com/hu/allasok/kulso/777877) – United States · **77**

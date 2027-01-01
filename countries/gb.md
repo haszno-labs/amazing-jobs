@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,691 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 55 new in 24 h
+4,692 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
 
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/828097) – Dataiku – London, England, UK · **76** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/827327) – Driftrock – United Kingdom · **73** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/827332) – Sweat Pants Agency – United Kingdom · **73** · 🆕
 - [Online Dylexia Assessor](https://haszno.com/hu/allasok/kulso/827334) – FairTutors – United Kingdom · **73** · 🆕
@@ -47,8 +48,7 @@
 - [Korean Interpreter Remote Opportunity](https://haszno.com/hu/allasok/kulso/817749) – ContactLink Solutions – United Kingdom · **75** · 🆕
 - [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812695) – Kaluza – Bristol, England, UK · **76** · 🆕
 - [Software Engineer\: Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/812693) – Kaluza – Edinburgh, Scotland, UK · **76** · 🆕
-- [Drama Students and Graduates](https://haszno.com/hu/allasok/kulso/820548) – Tradewind Recruitment – Swindon · **80** · 🆕
-- … 15 more, marked 🆕 in the company list (all parts)
+- … 14 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -84,7 +84,7 @@ Haszno Score: **82**/100
 
 ## 9fin (15)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Leveraged Finance Reporter FTC](https://haszno.com/hu/allasok/kulso/648587) – London · **98**
 - [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **96**
@@ -93,7 +93,7 @@ Haszno Score: **88**/100
 - [Director of Engineering - Customer Workflows](https://haszno.com/hu/allasok/kulso/339018) – London · **87**
 - [Director of Engineering - Product Foundations](https://haszno.com/hu/allasok/kulso/339017) – London · remote · **87**
 - [Client Onboarding Manager-FTC](https://haszno.com/hu/allasok/kulso/298215) – London · **87**
-- [Senior Credit Analyst](https://haszno.com/hu/allasok/kulso/259431) – London · **93**
+- [Senior Credit Analyst](https://haszno.com/hu/allasok/kulso/259431) – London · **89**
 - [Engineering Lead - Security](https://haszno.com/hu/allasok/kulso/162181) – London · **87**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/162178) – London · remote · **85**
 - [Senior Product Manager (Platform &amp; Developer Experience)](https://haszno.com/hu/allasok/kulso/162177) – London · remote · **87**
@@ -1587,9 +1587,9 @@ Haszno Score: **75**/100
 
 ## Capita (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Revenues Officer](https://haszno.com/hu/allasok/kulso/675645) – United Kingdom · **65**
+- [Revenues Officer](https://haszno.com/hu/allasok/kulso/675645) – United Kingdom · **63**
 
 ## Capital City College Group (3)
 
@@ -2359,6 +2359,12 @@ Haszno Score: **69**/100
 
 - [Enterprise Account Executive - Public Sector](https://haszno.com/hu/allasok/kulso/537342) – United Kingdom · remote · **69**
 
+## Dataiku (1)
+
+Haszno Score: **76**/100
+
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/828097) – London, England, UK · **76** · 🆕
+
 ## DataX Connect (1)
 
 Haszno Score: **68**/100
@@ -2944,9 +2950,9 @@ Haszno Score: **83**/100
 
 ## Esko (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/755380) – Bristol, England, UK · remote · **78**
+- [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/755380) – Bristol, England, UK · remote · **73**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686342) – London, England, UK · remote · **71**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686341) – Cannock Wood, England, UK · remote · **71**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Bristol, England, UK · remote · **71**
@@ -5811,7 +5817,7 @@ Haszno Score: **75**/100
 - [Temporary Internal Recruiter](https://haszno.com/hu/allasok/kulso/805831) – Woking · **75**
 - [Temporary Administrator](https://haszno.com/hu/allasok/kulso/787610) – Tadworth · **71**
 - [Temporary Sales Administration Manager](https://haszno.com/hu/allasok/kulso/787597) – London · **71**
-- [Sales and Billings Manager - Temp-perm](https://haszno.com/hu/allasok/kulso/787596) – Northampton · **78**
+- [Sales and Billings Manager - Temp-perm](https://haszno.com/hu/allasok/kulso/787596) – Northampton · **75**
 - [Customer Journey &amp; Strategy Lead](https://haszno.com/hu/allasok/kulso/618541) – London · **76**
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613972) – Buckinghamshire · **74**
 - [Senior Production &amp; Production Engineer Positions](https://haszno.com/hu/allasok/kulso/613803) – Oxfordshire · **76**
@@ -6297,8 +6303,8 @@ Haszno Score: **76**/100
 - [Administrator/PA - Temp-Perm - High Wycombe](https://haszno.com/hu/allasok/kulso/820624) – High Wycombe · **75**
 - [Temporary Receptionist - Newcastle- 30 Hours Per Week](https://haszno.com/hu/allasok/kulso/820621) – Newcastle Upon Tyne · **77**
 - [Temporary Business Support Administrator](https://haszno.com/hu/allasok/kulso/820563) – Sheffield · **73**
-- [EA to Cheif Digital &amp; Information Officer! TEMP ONGOING](https://haszno.com/hu/allasok/kulso/820559) – London · **82** · 🆕
-- [Temp Ad-hoc Receptionist - Adult DBS Required!](https://haszno.com/hu/allasok/kulso/820558) – Kingston Upon Thames · **82** · 🆕
+- [EA to Cheif Digital &amp; Information Officer! TEMP ONGOING](https://haszno.com/hu/allasok/kulso/820559) – London · **82**
+- [Temp Ad-hoc Receptionist - Adult DBS Required!](https://haszno.com/hu/allasok/kulso/820558) – Kingston Upon Thames · **82**
 - [Temporary Reception &amp; Administration Opportunities - Glasgow](https://haszno.com/hu/allasok/kulso/820554) – Glasgow · **78** · 🆕
 - [Temporary Reception &amp; Administration Opportunities - Stirling](https://haszno.com/hu/allasok/kulso/820553) – Stirling · **78** · 🆕
 - [Temporary Receptionist/Administrator](https://haszno.com/hu/allasok/kulso/820552) – Aberdeen · **80** · 🆕

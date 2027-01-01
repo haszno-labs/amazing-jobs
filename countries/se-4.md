@@ -534,10 +534,10 @@ Haszno Score: **80**/100
 - [Returmottagare på heltid sökes](https://haszno.com/hu/allasok/kulso/759581) – Göteborg · **84**
 - [Samordnare sökes till Transportenheten på SSAM i Växjö!](https://haszno.com/hu/allasok/kulso/758219) – Växjö · **84**
 - [Kundmottagare/Verkstadsmedarbetare till Ramirent i Västerås](https://haszno.com/hu/allasok/kulso/752545) – Västerås · **84**
-- [Sommarjobb som Skiftgående Laborant – Tillsammans för en Grönare Framtid!](https://haszno.com/hu/allasok/kulso/700387) – Norrköping · **82**
-- [Labbtekniker till Lantmännen i Norrköping – Sommarjobb 2027](https://haszno.com/hu/allasok/kulso/700386) – Norrköping · **82**
-- [Sommarjobba som fältoperatör sommaren 2027!](https://haszno.com/hu/allasok/kulso/700383) – Norrköping · **82**
-- [Sommarjobb som Fältoperatör – Tillsammans för en Grönare Framtid!](https://haszno.com/hu/allasok/kulso/700381) – Norrköping · **82**
+- [Sommarjobb som Skiftgående Laborant – Tillsammans för en Grönare Framtid!](https://haszno.com/hu/allasok/kulso/700387) – Norrköping · **79**
+- [Labbtekniker till Lantmännen i Norrköping – Sommarjobb 2027](https://haszno.com/hu/allasok/kulso/700386) – Norrköping · **79**
+- [Sommarjobba som fältoperatör sommaren 2027!](https://haszno.com/hu/allasok/kulso/700383) – Norrköping · **79**
+- [Sommarjobb som Fältoperatör – Tillsammans för en Grönare Framtid!](https://haszno.com/hu/allasok/kulso/700381) – Norrköping · **79**
 - [Returmottagare till Ramirent i Linköping](https://haszno.com/hu/allasok/kulso/640360) – Linköping · **82**
 - [Vaktmästare sökes till Skånemejerier i Malmö!](https://haszno.com/hu/allasok/kulso/640358) – Malmö · **82**
 - [Vill du jobba extra på kvällar? Vi söker terminalarbetare i Helsingborg!](https://haszno.com/hu/allasok/kulso/639074) – Helsingborg · **77**
@@ -2719,9 +2719,9 @@ Haszno Score: **82**/100
 
 ## Vaccinova AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Sjuksköterska för vaccination - Skellefteå](https://haszno.com/hu/allasok/kulso/700174) – Skellefteå · **68**
+- [Sjuksköterska för vaccination - Skellefteå](https://haszno.com/hu/allasok/kulso/700174) – Skellefteå · **65**
 
 ## Vaccinspecialisten Sverige AB (14)
 
@@ -3785,9 +3785,9 @@ Haszno Score: **79**/100
 
 ## Vivbon AB (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **79**
+- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **77**
 
 ## Vivida Assistans AB (6)
 
@@ -4375,6 +4375,6 @@ Haszno Score: **67**/100
 
 ## Zscaler (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Sales Account Executive, Public Sector](https://haszno.com/hu/allasok/kulso/679335) – Sweden · remote · **85**
+- [Sales Account Executive, Public Sector](https://haszno.com/hu/allasok/kulso/679335) – Sweden · remote · **83**

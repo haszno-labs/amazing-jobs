@@ -256,9 +256,9 @@ Haszno Score: **82**/100
 
 ## Citibank (Switzerland) AG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – India · **73**
+- [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – India · **71**
 
 ## Civica (1)
 
@@ -1451,11 +1451,11 @@ Haszno Score: **80**/100
 
 ## UST (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior AI Engineer I](https://haszno.com/hu/allasok/kulso/816147) – Trivandrum, Kerala, India · **74**
-- [ML Engineer](https://haszno.com/hu/allasok/kulso/805610) – Noida, Uttar Pradesh, India · **74**
-- [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://haszno.com/hu/allasok/kulso/673599) – Kochi, Kerala, India · **65**
+- [Senior AI Engineer I](https://haszno.com/hu/allasok/kulso/816147) – Trivandrum, Kerala, India · **76**
+- [ML Engineer](https://haszno.com/hu/allasok/kulso/805610) – Noida, Uttar Pradesh, India · **76**
+- [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://haszno.com/hu/allasok/kulso/673599) – Kochi, Kerala, India · **67**
 
 ## Valocity (1)
 

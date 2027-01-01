@@ -6,10 +6,10 @@
 
 ## Danfoss (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Vrbové · **82**
-- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
+- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **77**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## INDEX NOSLUŠ s.r.o. (1)

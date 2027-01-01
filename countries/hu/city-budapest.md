@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,703 open jobs · 713 companies · Haszno Score 78/100 · 🆕 64 new in 24 h
+1,702 open jobs · 713 companies · Haszno Score 78/100 · 🆕 64 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -855,13 +855,13 @@ Haszno Score: **70**/100
 
 ## Ceva Santé Animale (8)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/745763) – Budapest · **73**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **66**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **66**
-- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **69**
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **71**
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **64**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **66**
 - [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **73**
 - [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **73**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **75**
@@ -1907,9 +1907,9 @@ Haszno Score: **73**/100
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **76**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
@@ -4204,9 +4204,9 @@ Haszno Score: **66**/100
 
 ## SaaS Global (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **86**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **83**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
@@ -5222,12 +5222,11 @@ Haszno Score: **77**/100
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **75**
 - [Contracts Oversight Manager](https://haszno.com/hu/allasok/kulso/587240) – Budapest · **75**
 
-## Wolt (5)
+## Wolt (4)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Budapest · **87** · 🆕
-- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **80**
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**

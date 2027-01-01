@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Mindrift (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/675668) – Nigeria · **72**
+- [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/675668) – Nigeria · **70**
 
 ## Moniepoint (1)
 

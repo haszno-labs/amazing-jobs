@@ -1,10 +1,10 @@
 # Malaysia – Malajzia
 
-32 open jobs · 23 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+32 open jobs · 23 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Vectra Search Pte. Ltd. – Malaysia · **78** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Bjak – Malaysia · **80** · 🆕
@@ -14,13 +14,12 @@
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Bjak – Malaysia · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Bjak – Malaysia · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Bjak – Malaysia · **80** · 🆕
-- [Financial Crime Compliance Manager - Remote, Malaysia](https://haszno.com/hu/allasok/kulso/813101) – AML RightSource – Malaysia · **70** · 🆕
 
 ## AML RightSource (1)
 
 Haszno Score: **70**/100
 
-- [Financial Crime Compliance Manager - Remote, Malaysia](https://haszno.com/hu/allasok/kulso/813101) – Malaysia · **70** · 🆕
+- [Financial Crime Compliance Manager - Remote, Malaysia](https://haszno.com/hu/allasok/kulso/813101) – Malaysia · **70**
 
 ## Berlitz (1)
 

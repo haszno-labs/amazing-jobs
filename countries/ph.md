@@ -224,9 +224,9 @@ Haszno Score: **78**/100
 
 ## Deluxe (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **65**
+- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **63**
 
 ## ESC Corporation (2)
 

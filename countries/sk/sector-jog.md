@@ -47,9 +47,9 @@ Haszno Score: **72**/100
 
 ## Canonical (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79**
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **74**
 
 ## Deloitte (2)
 

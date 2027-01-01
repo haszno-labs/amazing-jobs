@@ -179,12 +179,12 @@ Haszno Score: **75**/100
 
 ## Tesco Global Zrt. (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/803233) – Budaörs · **85**
 - [Szakmai gyakorlat- Beszerzés terület](https://haszno.com/hu/allasok/kulso/794428) – Budaörs · **85**
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **78**
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **80**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
 
 ## Tesco Magyarország (1)
@@ -201,13 +201,13 @@ Haszno Score: **66**/100
 
 ## Veolia (5)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **90**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **90**
-- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **90**
 
 ## Veolia ￨ Hungary (1)
 

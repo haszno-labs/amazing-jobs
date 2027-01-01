@@ -1,6 +1,6 @@
 # Taiwan – Tajvan
 
-14 open jobs · 7 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+14 open jobs · 7 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,9 +40,9 @@ Haszno Score: **70**/100
 
 ## Houzz (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **61**
+- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **59**
 
 ## Lyte (1)
 

@@ -2909,9 +2909,9 @@ Haszno Score: **79**/100
 
 ## Mühlbauer Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75**
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **70**
 
 ## MWS Casting s.r.o. (1)
 
@@ -5724,9 +5724,9 @@ Haszno Score: **70**/100
 
 ## Precision for Medicine (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **65**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **60**
 
 ## Predajno-servisná sieť a importér Škoda Auto (7)
 

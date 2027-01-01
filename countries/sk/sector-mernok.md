@@ -456,9 +456,9 @@ Haszno Score: **72**/100
 
 ## Danfoss (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
+- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **77**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **75**
 
 ## Danfoss Power Solutions a.s. (4)
@@ -876,9 +876,9 @@ Haszno Score: **76**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **68**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **71**
 
 ## GoodWill Recruitment, s.r.o. (12)
 
@@ -1628,9 +1628,9 @@ Haszno Score: **71**/100
 
 ## Mühlbauer Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75**
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **70**
 
 ## NAFTA a.s. (1)
 

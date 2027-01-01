@@ -247,10 +247,10 @@ Haszno Score: **73**/100
 
 ## DP World (2)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **82**
-- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **82**
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **77**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **77**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 

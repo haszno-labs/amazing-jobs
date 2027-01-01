@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,388 open jobs · 865 companies · Haszno Score 75/100 · 🆕 191 new in 24 h
+2,386 open jobs · 865 companies · Haszno Score 75/100 · 🆕 190 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (191)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (190)
 
 - [Product Manager, Agent Platform](https://haszno.com/hu/allasok/kulso/827069) – 0G – Remote, Remote · **75** · 🆕
 - [Enterprise Account Executive, DACH (Munich)](https://haszno.com/hu/allasok/kulso/827072) – LangChain – Germany · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Servicetechniker Flurförderzeuge (m/w/d) Region Lennestadt,…](https://haszno.com/hu/allasok/kulso/820652) – Jungheinrich – Germania · **76** · 🆕
 - [Head of Travel Advisory &amp; Community DACH](https://haszno.com/hu/allasok/kulso/824057) – TripActions – Germany · remote · **78** · 🆕
 - [Founding Account Executive (DACH)](https://haszno.com/hu/allasok/kulso/822323) – Condukt – Germany · **76** · 🆕
-- … 151 more, marked 🆕 in the company list (all parts)
+- … 150 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -3158,7 +3158,7 @@ Haszno Score: **73**/100
 - [Práca v sklade so záhradnými potrebami. Základy nemčiny alebo angličtiny! Mzda až 2720€ mesiac + príplatky. Možnosť záloh! Januárový nástup!](https://haszno.com/hu/allasok/kulso/548189) – Nemecko · **73**
 - [Práca v sklade so záhradnými potrebami v Nemecku. Základy nemčiny alebo angličtiny! Mzda až 2720€ mesiac + príplatky. Možnosť záloh! Januárový nástup!](https://haszno.com/hu/allasok/kulso/547678) – Nemecko, Zahraničie - ostatné · **73**
 
-## Jungheinrich (39)
+## Jungheinrich (37)
 
 Haszno Score: **71**/100
 
@@ -3170,7 +3170,6 @@ Haszno Score: **71**/100
 - [Servicetechniker Flurförderzeuge (m/w/d) Region Wiesbaden,…](https://haszno.com/hu/allasok/kulso/618088) – Germania · **71**
 - [Servicetechniker Flurförderzeuge (m/w/d) - Region Lörrach](https://haszno.com/hu/allasok/kulso/618029) – Germania · **71**
 - [Servicetechniker Flurförderzeuge (m/w/d) - Region Rastatt](https://haszno.com/hu/allasok/kulso/618028) – Germania · **71**
-- [Talent Acquisition Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/618026) – Germania · **71**
 - [Servicetechniker Flurförderzeuge (m/w/d) - Region Naumburg,…](https://haszno.com/hu/allasok/kulso/617536) – Germania · **71**
 - [Servicetechniker Flurförderzeuge (m/w/d) Region Rodgau,…](https://haszno.com/hu/allasok/kulso/617467) – Germania · **71**
 - [Ausbildung Industriemechaniker 2027 (m/w/d)](https://haszno.com/hu/allasok/kulso/617385) – Germania · **71**
@@ -3186,7 +3185,6 @@ Haszno Score: **71**/100
 - [Senior Functional Safety Engineer (m/w/d) Elektrische…](https://haszno.com/hu/allasok/kulso/616147) – Germania · **66**
 - [Entwicklungsingenieur (m/w/d) Elektrotechnik /…](https://haszno.com/hu/allasok/kulso/616145) – Germania · **66**
 - [Manager (m/w/d) Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/611057) – Germania · **74**
-- [Mitarbeiter Vertriebsinnendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/611052) – Germania · **74**
 - [AI Platform &amp; Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/610963) – Germania · **69**
 - [Global Portfolio Manager Digital Products (m/w/d) -…](https://haszno.com/hu/allasok/kulso/608998) – Germania · **74**
 - [Systemingenieur / Systems Engineer (m/w/d) –…](https://haszno.com/hu/allasok/kulso/555049) – Germania · **71**
@@ -4726,7 +4724,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/813089) – Germany · **77** · 🆕
+- [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/813089) – Germany · **77**
 
 ## PPA CONTROLL, a.s. (2)
 
@@ -5243,9 +5241,9 @@ Haszno Score: **66**/100
 
 ## SCAILE TECHNOLOGIES GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Founder in Residence (m/w/d)\: Build your own business inside scaile](https://haszno.com/hu/allasok/kulso/675355) – Munich · **72**
+- [Founder in Residence (m/w/d)\: Build your own business inside scaile](https://haszno.com/hu/allasok/kulso/675355) – Munich · **70**
 
 ## SCHAEFER GmbH (2)
 
@@ -6388,7 +6386,7 @@ Haszno Score: **74**/100
 
 ## virtual7 GmbH (25)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)](https://haszno.com/hu/allasok/kulso/822330) – Homeoffice, Remote · **86** · 🆕
 - [Senior GCA Infrastructure Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/822329) – Homeoffice, Remote · **86** · 🆕
@@ -6407,12 +6405,12 @@ Haszno Score: **82**/100
 - [Senior Oracle Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/788164) – Homeoffice, Remote · **84**
 - [AI Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/788163) – Homeoffice, Remote · **84**
 - [Strategic Account Manager Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/771404) – Homeoffice, Remote · **84**
+- [(Senior) Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747408) – Hamburg, Hamburg, Deutschland · **84**
 - [Cloud Platform Engineer - Betrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/731952) – Homeoffice, Remote · **81**
 - [Senior GCA Infrastructure Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643166) – Homeoffice, Remote · **79**
 - [Senior DevSecOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643165) – Nürnberg, Mittelfranken, Bayern, Deutschland · **77**
 - [Data Analytics Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643164) – Homeoffice, Remote · **77**
 - [(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/643163) – Karlsruhe, Baden-Württemberg, Deutschland · **77**
-- [(Senior) Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/643162) – Hamburg, Hamburg, Deutschland · **77**
 - [Senior Cloud Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/626668) – Homeoffice, Remote · **77**
 - [Senior Network Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/626666) – Homeoffice, Remote · **77**
 

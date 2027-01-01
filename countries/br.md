@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-323 open jobs · 199 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
+323 open jobs · 199 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
 - [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **75** · 🆕
@@ -21,8 +21,6 @@
 - [CAS \| Especialista de Engenharia de IA](https://haszno.com/hu/allasok/kulso/812982) – Sicredi – Brazil · **75** · 🆕
 - [Engenheiro(a) de Software Full Stack Pleno (Segurança de Aplicação)](https://haszno.com/hu/allasok/kulso/812988) – Asaas – Brazil · **73** · 🆕
 - [Estágio em RH](https://haszno.com/hu/allasok/kulso/813066) – Humanize Consultoria – Brazil · **70** · 🆕
-- [Analista Jurídico com conhecimento em Python (Cadastro/Revisão de IA) - SEM OAB](https://haszno.com/hu/allasok/kulso/813080) – LBCA - Lee, Brock, Camargo Advogados – Brazil · **73** · 🆕
-- [Lead Finance Specialist - Project Finance (Taubaté/SP)](https://haszno.com/hu/allasok/kulso/813090) – GE Vernova – Brazil · **80** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -459,9 +457,9 @@ Haszno Score: **71**/100
 
 ## Enterprise Software Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Brazil · **65**
+- [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Brazil · **63**
 
 ## EPI-USE (1)
 
@@ -480,7 +478,7 @@ Haszno Score: **65**/100
 Haszno Score: **67**/100
 
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Brazil · **68**
-- [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **68**
+- [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **66**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **66**
 
 ## EY (2)
@@ -535,7 +533,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **80**/100
 
-- [Lead Finance Specialist - Project Finance (Taubaté/SP)](https://haszno.com/hu/allasok/kulso/813090) – Brazil · **80** · 🆕
+- [Lead Finance Specialist - Project Finance (Taubaté/SP)](https://haszno.com/hu/allasok/kulso/813090) – Brazil · **80**
 
 ## GitLab (3)
 
@@ -721,7 +719,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **71**/100
 
-- [Analista Jurídico com conhecimento em Python (Cadastro/Revisão de IA) - SEM OAB](https://haszno.com/hu/allasok/kulso/813080) – Brazil · **73** · 🆕
+- [Analista Jurídico com conhecimento em Python (Cadastro/Revisão de IA) - SEM OAB](https://haszno.com/hu/allasok/kulso/813080) – Brazil · **73**
 - [Analista Jurídico (Cadastro) - SEM OAB](https://haszno.com/hu/allasok/kulso/812963) – Brazil · **73** · 🆕
 - [Analista Jurídico Mediação / Administrativo - SEM OAB](https://haszno.com/hu/allasok/kulso/671104) – Brazil · **66**
 
@@ -1091,9 +1089,9 @@ Haszno Score: **70**/100
 
 ## Starian (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Brazil · **70**
+- [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Brazil · **68**
 - [Pessoa Assistente de Customer Success (Remoto) - Afirmativa para PcD - 7872](https://haszno.com/hu/allasok/kulso/631210) – Brazil · **68**
 
 ## Starta (1)

@@ -262,9 +262,9 @@ Haszno Score: **81**/100
 
 ## Canonical (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **76**
 
 ## Carmeuse Slovakia, s.r.o. (2)
 
@@ -657,9 +657,9 @@ Haszno Score: **62**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **68**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **71**
 
 ## GOLDEN ROYAL Group, s.r.o. (2)
 

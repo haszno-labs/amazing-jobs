@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,894 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 514 new in 24 h
+10,893 open jobs · 7,795 companies · Haszno Score 72/100 · 🆕 487 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · **Z**
-
-## Z's Orchard, LLC (1)
-
-Haszno Score: **77**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/699752) – Palisade, CO · **77**
 
 ## Zacate Granja, LLC (1)
 
@@ -190,7 +184,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Head of Online FP&amp;A](https://haszno.com/hu/allasok/kulso/813073) – United States · **83** · 🆕
+- [Head of Online FP&amp;A](https://haszno.com/hu/allasok/kulso/813073) – United States · **83**
 - [Tax Transactions &amp; Controversy Lead](https://haszno.com/hu/allasok/kulso/626970) – United States · **76**
 - [Renewal Operations Manager](https://haszno.com/hu/allasok/kulso/609582) – United States · **76**
 

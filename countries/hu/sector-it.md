@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-376 open jobs · 230 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+376 open jobs · 230 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
 - [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Ey Ernst Young AG – Hungary · **75** · 🆕
@@ -17,7 +17,6 @@
 - [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
 - [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Kong – Hungary · remote · **80** · 🆕
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/813739) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Cib Bank Zrt. – Hungary · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -256,7 +255,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Hungary · **77** · 🆕
+- [IT Belső ellenőr](https://haszno.com/hu/allasok/kulso/813661) – Hungary · **77**
 
 ## Civil Rendszertechnika Kft. (1)
 
@@ -1157,9 +1156,9 @@ Haszno Score: **83**/100
 
 ## SaaS Global (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **86**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **83**
 
 ## SAP (1)
 

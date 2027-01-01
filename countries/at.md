@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-391 open jobs · 51 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+391 open jobs · 51 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
@@ -26,7 +26,6 @@
 - [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Red Bull GmbH – Austria · **84** · 🆕
 - [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – SPAR Österreich – Austria · **76** · 🆕
 - [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Red Bull GmbH – Austria · **86** · 🆕
-- [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Nachhilfeunterricht – Austria · **77** · 🆕
 
 ## A1 Telekom Austria (12)
 
@@ -290,7 +289,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Austria · **77** · 🆕
+- [Quereinsteiger für Online-Unterricht (m/w/d)](https://haszno.com/hu/allasok/kulso/813096) – Austria · **77**
 - [Online-Nachhilfe geben\: Nebenjob im Homeoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/802532) – Austria · **77**
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Austria · **72**
 

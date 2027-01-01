@@ -331,9 +331,9 @@ Haszno Score: **71**/100
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **73**
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **71**
 
 ## Tatabányai Tankerületi Központ (2)
 

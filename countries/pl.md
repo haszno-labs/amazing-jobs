@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-698 open jobs · 100 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+698 open jobs · 100 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Bjak – Poland · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Bjak – Poland · **80** · 🆕
@@ -24,7 +24,6 @@
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/815595) – Lux Med – Polonia · **78** · 🆕
 - [Product Manager (Smart Invest)](https://haszno.com/hu/allasok/kulso/817718) – XTB – Poland · **73** · 🆕
 - [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – OX Security – Poland · **75** · 🆕
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Trimble – Poland · **77** · 🆕
 
 ## 360dialog (3)
 
@@ -979,9 +978,9 @@ Haszno Score: **77**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Wrocław, Dolnośląskie, Poland · remote · **84**
+- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Wrocław, Dolnośląskie, Poland · remote · **79**
 
 ## Skillbourg (18)
 
@@ -1099,7 +1098,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Poland · **77** · 🆕
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/813071) – Poland · **77**
 
 ## Tus Media Poland (74)
 

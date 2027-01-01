@@ -1289,9 +1289,9 @@ Haszno Score: **72**/100
 
 ## Hero AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Inköpare - konsult 12 månader med start omgående](https://haszno.com/hu/allasok/kulso/700175) – Stockholm · **75**
+- [Inköpare - konsult 12 månader med start omgående](https://haszno.com/hu/allasok/kulso/700175) – Stockholm · **72**
 - [Ekonomichef till scaleup-bolag](https://haszno.com/hu/allasok/kulso/607825) – Stockholm · **75**
 
 ## Herrljunga kommun (1)
@@ -1550,9 +1550,9 @@ Haszno Score: **75**/100
 
 ## Höganäs kommun (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Parkarbetare säsong 2027](https://haszno.com/hu/allasok/kulso/700388) – Höganäs · **67**
+- [Parkarbetare säsong 2027](https://haszno.com/hu/allasok/kulso/700388) – Höganäs · **64**
 
 ## HÖGLANDSFÖRBUNDET (3)
 
@@ -3983,9 +3983,9 @@ Haszno Score: **72**/100
 
 ## Kulturhuset Stadsteatern AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Parkteatern söker logistik och scentekniskt ansvariga](https://haszno.com/hu/allasok/kulso/700384) – Stockholm · **80**
+- [Parkteatern söker logistik och scentekniskt ansvariga](https://haszno.com/hu/allasok/kulso/700384) – Stockholm · **77**
 - [Kulturhuset Stadsteatern söker en belysningsmästare till Stora scenen](https://haszno.com/hu/allasok/kulso/610721) – Stockholm · **75**
 
 ## Kulturhuset Stories AB (2)
@@ -4677,9 +4677,9 @@ Haszno Score: **79**/100
 
 ## Lerums kommun (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Sommarjobb inom Stöd och omsorg](https://haszno.com/hu/allasok/kulso/700390) – Lerum · **74**
+- [Sommarjobb inom Stöd och omsorg](https://haszno.com/hu/allasok/kulso/700390) – Lerum · **71**
 - [Kanslichef](https://haszno.com/hu/allasok/kulso/634580) – Lerum · **69**
 - [Verksamhetschef till gymnasiet och vuxenutbildningen, Lerum](https://haszno.com/hu/allasok/kulso/610717) – Lerum · **69**
 - [Bemanningsplanerare - Vikariat](https://haszno.com/hu/allasok/kulso/608352) – Lerum · **69**
@@ -5623,11 +5623,11 @@ Haszno Score: **70**/100
 
 ## Marks kommun (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Stödpedagog till träffpunkten Vallmon i Kinna](https://haszno.com/hu/allasok/kulso/758268) – Mark · **76**
 - [Stödassistent till LSS-boendet Lunnaliden i Horred](https://haszno.com/hu/allasok/kulso/717288) – Mark · **76**
-- [Tim.-/Sommarvikarie inom vård och omsorg 2027](https://haszno.com/hu/allasok/kulso/700385) – Mark · **74**
+- [Tim.-/Sommarvikarie inom vård och omsorg 2027](https://haszno.com/hu/allasok/kulso/700385) – Mark · **71**
 - [Lärare 4.6, Tingvallaskolan](https://haszno.com/hu/allasok/kulso/634724) – Mark · **69**
 - [Specialistundersköterska till kortidsboendet Kinnaborg](https://haszno.com/hu/allasok/kulso/607881) – Mark · **69**
 

@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,878 open jobs · 3,741 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+10,876 open jobs · 3,741 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -24,7 +24,7 @@
 | [Petržalka](sk/city-petrzalka.md) | 133 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 131 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 120 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 112 | 1 |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 111 | 1 |
 | [Zvolen](sk/city-zvolen.md) | 106 |  |
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Piešťany](sk/city-piestany.md) | 101 |  |
@@ -105,7 +105,7 @@
 | [Partizánske](sk/city-partizanske.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,732 | 11 |
+| [Other places – Többi település](sk/city-other.md) | 1,731 | 11 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 1 |
 
 ## By sector – Szakterület szerint
@@ -113,7 +113,7 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 378 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,829 | 10 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,827 | 10 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,108 | 3 |
 | [Marketing](sk/sector-marketing.md) | 889 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 731 | 3 |

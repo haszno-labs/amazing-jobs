@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,515 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 182 new in 24 h
+4,513 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 179 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,703 | 64 |
+| [Budapest](hu/city-budapest.md) | 1,702 | 64 |
 | [Debrecen](hu/city-debrecen.md) | 112 | 3 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 86 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 83 | 4 |
@@ -46,16 +46,16 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
 | [Other places – Többi település](hu/city-other.md) | 1,004 | 33 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 643 | 48 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 642 | 45 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 614 | 45 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 614 | 44 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 576 | 24 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 442 | 15 |
-| [IT](hu/sector-it.md) | 376 | 12 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 441 | 15 |
+| [IT](hu/sector-it.md) | 376 | 11 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 361 | 17 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 355 | 10 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 311 | 9 |
@@ -66,16 +66,16 @@
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 205 | 24 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 173 | 4 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 165 | 5 |
-| [Marketing](hu/sector-marketing.md) | 157 | 7 |
+| [Marketing](hu/sector-marketing.md) | 157 | 6 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 76 | 1 |
-| [Legal – Jog](hu/sector-jog.md) | 67 | 1 |
+| [Legal – Jog](hu/sector-jog.md) | 66 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 58 | 2 |
 | [AI – MI](hu/sector-ai.md) | 55 | 4 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 43 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 30 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (182)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (179)
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Bosch Hungary – Budapest · **76** · 🆕
 - [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
@@ -83,7 +83,6 @@
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
 - [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Xerox – Budapest · **80** · 🆕
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Wolt – Budapest · **87** · 🆕
-- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/827280) – HSP Group – Hungary, Poland, Spain · **80** · 🆕
 - [Ellenálló Képességért Felelős Vezető (EKFV)](https://haszno.com/hu/allasok/kulso/823260) – Multiegis Kft. – Budapest · **78** · 🆕
 - [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Helbling Technik AG – Hungary · **75** · 🆕
 - [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Sensirion AG – Hungary · **77** · 🆕
@@ -117,4 +116,5 @@
 - [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Mind-Diák Iskolaszövetkezet – Fuzesgyarmat · **85** · 🆕
-- … 142 more, marked 🆕 in [the company list](hu/companies.md)
+- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- … 139 more, marked 🆕 in [the company list](hu/companies.md)

@@ -171,10 +171,10 @@ Haszno Score: **75**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/745763) – Budapest · **73**
-- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **69**
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **64**
 
 ## Cloud Network Technology Kft. (4)
 
