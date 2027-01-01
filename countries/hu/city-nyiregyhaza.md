@@ -1,8 +1,13 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 22 companies · Haszno Score 77/100
+36 open jobs · 23 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
+- [Prémium bankár - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832622) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
 
 ## Axpel Composite Hungary Kft. (1)
 
@@ -29,12 +34,19 @@ Haszno Score: **78**/100
 
 - [Kereskedelmi és számlázási ügyintéző](https://haszno.com/hu/allasok/kulso/781682) – Nyíregyháza · **78**
 
+## Erste Bank Hungary Zrt. (2)
+
+Haszno Score: **85**/100
+
+- [Prémium bankár - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832622) – Nyíregyháza · **85** · 🆕
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Nyíregyháza · **85** · 🆕
+
 ## Hubner H Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [AI koordinátor és IT adminisztrátor](https://haszno.com/hu/allasok/kulso/741002) – Nyíregyháza · **78**
-- [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **76**
+- [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **81**
 - [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **78**
 
 ## Huperion Kft. (1)
@@ -73,9 +85,9 @@ Haszno Score: **74**/100
 
 ## Minczer Laszlo Ferenc (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **65**
+- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -86,9 +98,9 @@ Haszno Score: **82**/100
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **70**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **75**
 
 ## Nyir Lift Kft. (1)
 

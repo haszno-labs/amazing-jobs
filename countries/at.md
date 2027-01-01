@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-376 open jobs · 52 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,14 +51,13 @@ Haszno Score: **69**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **69**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **69**
 
-## Andritz Group (15)
+## Andritz Group (14)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **76**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **71**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **71**
-- [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **61**
 - [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **66**
 - [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74**
 - [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74**

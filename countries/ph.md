@@ -402,9 +402,9 @@ Haszno Score: **83**/100
 
 ## Offshore 247 Pty Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **73**
+- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **71**
 
 ## Olivia Professional Solutions (1)
 

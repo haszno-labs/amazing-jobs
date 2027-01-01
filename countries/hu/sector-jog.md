@@ -1,12 +1,8 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 51 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+67 open jobs · 51 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/831531) – HSP Group – Hungary - Remote · **96** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -92,9 +88,9 @@ Haszno Score: **79**/100
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **69**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **64**
 
 ## Dynata (2)
 
@@ -138,7 +134,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **86**/100
 
-- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/831531) – Hungary - Remote · **96** · 🆕
+- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/831531) – Hungary - Remote · **96**
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **83**
 
@@ -175,16 +171,16 @@ Haszno Score: **64**/100
 
 ## Magyar Allami Operahaz (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **67**
+- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **62**
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **78**
-- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **78**
+- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **73**
+- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **73**
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
@@ -200,9 +196,9 @@ Haszno Score: **65**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **70**
 
 ## MOL Group (2)
 
@@ -239,9 +235,9 @@ Haszno Score: **75**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **72**
 
 ## Sci Halozat Zrt. (1)
 
@@ -269,10 +265,10 @@ Haszno Score: **70**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **73**
-- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **78**
+- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **73**
 
 ## Unicredit Bank Zrt. (1)
 
@@ -300,11 +296,11 @@ Haszno Score: **78**/100
 
 ## VOIS (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Legal Advisor (Contracting)](https://haszno.com/hu/allasok/kulso/816669) – Budapest · remote · **80**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **65**
 
 ## WHC Ltd (1)
 
@@ -326,6 +322,6 @@ Haszno Score: **80**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **67**

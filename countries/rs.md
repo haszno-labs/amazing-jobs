@@ -1194,9 +1194,9 @@ Haszno Score: **59**/100
 
 ## Canonical (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760808) – Belgrade, Serbia · remote · **79**
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760808) – Belgrade, Serbia · remote · **74**
 
 ## Cargo Jet Trans Logistics &amp; Consulting (1)
 
@@ -4862,10 +4862,10 @@ Haszno Score: **56**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **77**
-- [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **74**
+- [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **71**
 
 ## Predškolska ustanova Kreativna Kockica (1)
 

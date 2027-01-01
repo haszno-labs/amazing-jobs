@@ -1,11 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-208 open jobs · 115 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+212 open jobs · 119 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
+- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **85** · 🆕
+- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77** · 🆕
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 - [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
 - [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Prodiák Iskolaszövetkezet – Budapest XVIII. kerület · **92** · 🆕
@@ -227,6 +231,12 @@ Haszno Score: **84**/100
 
 - [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – Budapest · **84**
 
+## Dhl Supply Chain Magyarország Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Gyál · **85** · 🆕
+
 ## Diákmunka \| euDiákok Iskolaszövetkezet (24)
 
 Haszno Score: **69**/100
@@ -337,9 +347,9 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **71**
 
 ## Groupama (1)
 
@@ -427,6 +437,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **72**
+
+## Krka Magyarország Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
 
 ## Lidl (3)
 
@@ -660,9 +676,9 @@ Haszno Score: **75**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **70**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
 
 ## Smart Ingatlan (2)
 
@@ -688,6 +704,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Change &amp; Engagement Specialist](https://haszno.com/hu/allasok/kulso/787062) – Budapest · **73**
+
+## Szabadteri Neprajzi Muzeum (1)
+
+Haszno Score: **73**/100
+
+- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szentendre · **73** · 🆕
 
 ## T a M trans spedition, s.r.o. (1)
 
@@ -724,6 +746,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Vízmérő leolvasó](https://haszno.com/hu/allasok/kulso/761035) – Püspökladány · **75**
+
+## Trenkwalder (1)
+
+Haszno Score: **77**/100
+
+- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Mateszalka · **77** · 🆕
 
 ## TRIGO (1)
 

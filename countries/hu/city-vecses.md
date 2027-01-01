@@ -62,10 +62,10 @@ Haszno Score: **73**/100
 
 ## Fresh Corner Restaurants Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **73**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **73**
+- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **78**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **78**
 
 ## Kfc (1)
 
@@ -117,11 +117,11 @@ Haszno Score: **80**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **70**
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **70**
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **70**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **65**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **65**
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **65**
 
 ## UPS (3)
 

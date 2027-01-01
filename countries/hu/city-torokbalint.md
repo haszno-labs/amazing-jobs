@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-23 open jobs · 11 companies · Haszno Score 75/100
+23 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,21 +24,21 @@ Haszno Score: **76**/100
 
 ## Flamstop Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Műszaki-beszerzési koordinátor](https://haszno.com/hu/allasok/kulso/475768) – Törökbálint · **75**
+- [Műszaki-beszerzési koordinátor](https://haszno.com/hu/allasok/kulso/475768) – Törökbálint · **70**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Pályaorientációs tanácsadó](https://haszno.com/hu/allasok/kulso/601368) – Törökbálint · **70**
+- [Pályaorientációs tanácsadó](https://haszno.com/hu/allasok/kulso/601368) – Törökbálint · **65**
 
 ## Plantart Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Webshop munkatárs](https://haszno.com/hu/allasok/kulso/375393) – Törökbálint · **75**
+- [Webshop munkatárs](https://haszno.com/hu/allasok/kulso/375393) – Törökbálint · **70**
 
 ## Trend Butor Studio Kft. (1)
 
@@ -65,16 +65,16 @@ Haszno Score: **75**/100
 
 ## Yettel Hungary (8)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [People &amp; Organizational Transformation Senior Expert](https://haszno.com/hu/allasok/kulso/660396) – Törökbálint · **71**
 - [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **73**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **75**
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **71**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **67**
-- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **72**
-- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **72**
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**
+- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **67**
+- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **67**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **67**
 
 ## YIZUMI (1)
 

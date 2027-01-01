@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,658 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
+4,657 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -253,7 +253,7 @@ Haszno Score: **77**/100
 - [Student Hub Assistant](https://haszno.com/hu/allasok/kulso/787605) – Uxbridge · **73**
 - [Learning Support Student Practitioner](https://haszno.com/hu/allasok/kulso/787589) – South East London · **73**
 - [Student Hub Admin](https://haszno.com/hu/allasok/kulso/787582) – London · **77**
-- [Customer Contact Repairs Advisor (temp\: South-East London)](https://haszno.com/hu/allasok/kulso/785826) – South East London · **74**
+- [Customer Contact Repairs Advisor (temp\: South-East London)](https://haszno.com/hu/allasok/kulso/785826) – South East London · **71**
 - [Finance Assistant - Temporary](https://haszno.com/hu/allasok/kulso/785817) – Hull · **80**
 - [Housing Options Officer (temp\: Haywards Heath, Sussex)](https://haszno.com/hu/allasok/kulso/753944) – Haywards Heath · **74**
 - [Production Operative- Shifts](https://haszno.com/hu/allasok/kulso/633533) – Salford · **80**
@@ -756,7 +756,7 @@ Haszno Score: **71**/100
 - [Assistant Management Accountant](https://haszno.com/hu/allasok/kulso/622002) – Swindon · **72**
 - [Receptionist and Administrator](https://haszno.com/hu/allasok/kulso/565464) – Swindon · **69**
 
-## ASDA (33)
+## ASDA (32)
 
 Haszno Score: **76**/100
 
@@ -775,7 +775,6 @@ Haszno Score: **76**/100
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/617769) – Eastleigh · **78**
 - [Fresh Manager](https://haszno.com/hu/allasok/kulso/617764) – Birmingham · **78**
 - [Team Leader](https://haszno.com/hu/allasok/kulso/617761) – Belfast · **78**
-- [Service Colleague Express](https://haszno.com/hu/allasok/kulso/617760) – Stoke-on-Trent · **66**
 - [Optical Colleague](https://haszno.com/hu/allasok/kulso/613877) – Nottingham · **78**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/613876) – Merthyr Tydfil · **78**
 - [Express Deputy Site Manager](https://haszno.com/hu/allasok/kulso/613874) – Wigan · **78**
@@ -1089,9 +1088,9 @@ Haszno Score: **73**/100
 
 ## Benifex (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **65**
+- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **63**
 
 ## Bennett &amp; Game Recruitment (5)
 
@@ -2109,9 +2108,9 @@ Haszno Score: **68**/100
 
 ## ConnexAI (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **66**
+- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **61**
 
 ## Consortium Professional Recruitment (1)
 
@@ -5001,9 +5000,9 @@ Haszno Score: **78**/100
 
 ## LeTueLezioni (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **72**
+- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **70**
 
 ## LevertonHELM (1)
 
@@ -6043,9 +6042,9 @@ Haszno Score: **68**/100
 
 ## Newforma (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **65**
+- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **63**
 
 ## Newsweek (1)
 

@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+19 open jobs · 15 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,9 +46,9 @@ Haszno Score: **73**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Sopron Tesco](https://haszno.com/hu/allasok/kulso/546174) – Sopron · **70**
+- [Éttermi munkatárs - Sopron Tesco](https://haszno.com/hu/allasok/kulso/546174) – Sopron · **75**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -64,17 +64,17 @@ Haszno Score: **78**/100
 
 ## Soproni Vizmu Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **83**
+- [Gépészeti csoportvezető](https://haszno.com/hu/allasok/kulso/760823) – Sopron · **78**
 - [Rendszerüzemeltető mérnök (diszpécser)](https://haszno.com/hu/allasok/kulso/375420) – Sopron · **78**
 
 ## Tedi Arukereskedelmi Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **75**
-- [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **75**
+- [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **80**
+- [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **80**
 
 ## The HEINEKEN Company (1)
 

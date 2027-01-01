@@ -1,6 +1,6 @@
 # China – Kína
 
-113 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+112 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -182,11 +182,11 @@ Haszno Score: **70**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
-- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **65**
+- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **60**
 
 ## Coherent Corp. (1)
 
@@ -222,14 +222,13 @@ Haszno Score: **80**/100
 
 - [Enterprise Account Executive - China](https://haszno.com/hu/allasok/kulso/790317) – China · remote · **80**
 
-## Deloitte (4)
+## Deloitte (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Delivery Analyst / Consultant （GRC） - Cyber - Global Delivery Center - Chongqing](https://haszno.com/hu/allasok/kulso/806635) – Chongqing, China · **78**
 - [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **75**
 - [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **73**
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **66**
 
 ## Ergomed (1)
 
@@ -380,9 +379,9 @@ Haszno Score: **68**/100
 
 ## 国创中心 (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [质量助理工程师](https://haszno.com/hu/allasok/kulso/760804) – Beijing, China · **67**
+- [质量助理工程师](https://haszno.com/hu/allasok/kulso/760804) – Beijing, China · **62**
 
 ## 成都创信信息技术有限公司 (2)
 

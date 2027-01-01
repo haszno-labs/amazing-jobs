@@ -29,10 +29,10 @@ Haszno Score: **66**/100
 
 ## Capture One (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74**
-- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **74**
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **69**
 
 ## Deloitte (2)
 

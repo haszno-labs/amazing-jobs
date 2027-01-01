@@ -17,9 +17,9 @@ Haszno Score: **90**/100
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **70**
+- [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **65**
 
 ## B N Magyarország Kft. (2)
 
@@ -56,9 +56,9 @@ Haszno Score: **88**/100
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **81**
+- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **76**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -74,10 +74,10 @@ Haszno Score: **75**/100
 
 ## Civil Zrt. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Százhalombatta · **80**
-- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **78**
+- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **78**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **80**
 
@@ -107,15 +107,15 @@ Haszno Score: **73**/100
 
 ## Fmmd Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **83**
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/760984) – Budapest · **78**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **83**
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **78**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -169,10 +169,10 @@ Haszno Score: **80**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **78**
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **75**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **80**
 
 ## Raben Trans European Hungary Kft. (1)
 

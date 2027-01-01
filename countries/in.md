@@ -200,7 +200,7 @@ Haszno Score: **75**/100
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – India · **77** · 🆕
 - [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **77**
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **77**
-- [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **72**
+- [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **70**
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **70**
 
 ## Business Financial Group (1)
@@ -528,12 +528,12 @@ Haszno Score: **75**/100
 
 ## EXL (10)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **71**
 - [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **74**
-- [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **70**
-- [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **67**
+- [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **65**
+- [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **62**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **75**
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **66**
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **76**
@@ -1087,9 +1087,9 @@ Haszno Score: **71**/100
 
 ## Pixibo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – India · **65**
+- [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – India · **63**
 
 ## Plan A Technologies (1)
 
@@ -1149,9 +1149,9 @@ Haszno Score: **65**/100
 
 ## Rackspace US, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **73**
+- [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **71**
 
 ## Ralliant (1)
 

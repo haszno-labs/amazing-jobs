@@ -12,7 +12,7 @@ Haszno Score: **78**/100
 
 ## Cloud Network Technology Kft. (9)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85**
@@ -21,7 +21,7 @@ Haszno Score: **81**/100
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **80**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **80**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **80**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **75**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **80**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **75**
 
 ## Kfc (1)
@@ -39,10 +39,10 @@ Haszno Score: **80**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **78**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **78**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **83**
 
 ## Profession Hu Kft. (1)
 

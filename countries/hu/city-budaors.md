@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+50 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Auchan Mh Magyarország Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **69**
+- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **64**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
@@ -47,9 +47,9 @@ Haszno Score: **82**/100
 
 ## Extor Energy Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78**
+- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **73**
 
 ## Extor Holding Kft. (1)
 
@@ -59,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **76**
 
 ## IKEA (2)
 
@@ -97,9 +97,9 @@ Haszno Score: **75**/100
 
 ## Lagermax Hungaria Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **75**
+- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **70**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -115,11 +115,11 @@ Haszno Score: **78**/100
 
 ## Melon Hr Technology Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **83**
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **83**
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **83**
+- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **78**
 
 ## Mercarius Kft. (2)
 
@@ -130,9 +130,9 @@ Haszno Score: **80**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **70**
 
 ## METRO Magyarország (1)
 
@@ -167,15 +167,15 @@ Haszno Score: **81**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **80**
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **85**
 
 ## Tchibo Budapest Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budaörs · **75**
+- [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budaörs · **70**
 
 ## Tesco Global Zrt. (5)
 
@@ -217,8 +217,8 @@ Haszno Score: **75**/100
 
 ## Veolia Energia Magyarország Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **83**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **78**
 - [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **76**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**

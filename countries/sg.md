@@ -157,9 +157,9 @@ Haszno Score: **80**/100
 
 ## Forcepoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **70**
+- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **68**
 
 ## FPT Asia Pacific Pte Ltd (2)
 
@@ -242,11 +242,11 @@ Haszno Score: **73**/100
 
 ## OKX (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
 - [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **68**
-- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **66**
+- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **61**
 
 ## Paddle (1)
 

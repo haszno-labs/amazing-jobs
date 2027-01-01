@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 491 new in 24 h
+10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 470 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -154,10 +154,10 @@ Haszno Score: **69**/100
 
 ## Regard (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Executive Director - Ambulatory](https://haszno.com/hu/allasok/kulso/696316) – United States · remote · **73**
-- [Onboarding Project Manager - Acute Care](https://haszno.com/hu/allasok/kulso/684024) – United States · remote · **75**
+- [Onboarding Project Manager - Acute Care](https://haszno.com/hu/allasok/kulso/684024) – United States · remote · **73**
 
 ## RegEd (2)
 
@@ -370,8 +370,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Regional Sales Director - Central Region](https://haszno.com/hu/allasok/kulso/819668) – United States · remote · **74** · 🆕
-- [Senior Paid Media Specialist](https://haszno.com/hu/allasok/kulso/819664) – United States · remote · **78** · 🆕
+- [Regional Sales Director - Central Region](https://haszno.com/hu/allasok/kulso/819668) – United States · remote · **74**
+- [Senior Paid Media Specialist](https://haszno.com/hu/allasok/kulso/819664) – United States · remote · **78**
 - [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/737457) – United States · remote · **73**
 
 ## Revance (1)
@@ -442,9 +442,9 @@ Haszno Score: **73**/100
 
 ## REW Technology (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Network Domain Architect](https://haszno.com/hu/allasok/kulso/680015) – United States · **72**
+- [Network Domain Architect](https://haszno.com/hu/allasok/kulso/680015) – United States · **70**
 
 ## Rey Hernandez Racing Stable LLC (1)
 
@@ -798,10 +798,10 @@ Haszno Score: **65**/100
 
 ## Rippling (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Managed Payroll Lead](https://haszno.com/hu/allasok/kulso/793579) – United States · **73**
-- [Manager, Implementation (Global Payroll)](https://haszno.com/hu/allasok/kulso/680031) – United States · **68**
+- [Manager, Implementation (Global Payroll)](https://haszno.com/hu/allasok/kulso/680031) – United States · **66**
 
 ## Rippons Bros Seafood, Inc. (1)
 
@@ -1219,7 +1219,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Controller](https://haszno.com/hu/allasok/kulso/819655) – United States · remote · **80** · 🆕
+- [Controller](https://haszno.com/hu/allasok/kulso/819655) – United States · remote · **80**
 - [Developer Advocate](https://haszno.com/hu/allasok/kulso/799906) – United States · remote · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/799902) – United States · remote · **78**
 - [GTM Systems Engineer](https://haszno.com/hu/allasok/kulso/799897) – United States · remote · **80**
@@ -7850,9 +7850,9 @@ Haszno Score: **68**/100
 
 ## Tillster (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/684030) – United States · remote · **66**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/684030) – United States · remote · **64**
 
 ## Tilt (1)
 
@@ -8995,9 +8995,9 @@ Haszno Score: **63**/100
 
 ## Truemed (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Tech Lead / Manager - Merchant &amp; API](https://haszno.com/hu/allasok/kulso/684026) – United States · remote · **68**
+- [Tech Lead / Manager - Merchant &amp; API](https://haszno.com/hu/allasok/kulso/684026) – United States · remote · **66**
 
 ## Trump Vineyard Estates, LLC (2)
 
@@ -9202,12 +9202,12 @@ Haszno Score: **60**/100
 
 Haszno Score: **77**/100
 
-- [Health Coach](https://haszno.com/hu/allasok/kulso/819657) – United States · remote · **78** · 🆕
-- [Licensing &amp; Credentialing Coordinator Temp](https://haszno.com/hu/allasok/kulso/819654) – United States · remote · **80** · 🆕
-- [Manager, Clinical Stewardship Operations (RN)](https://haszno.com/hu/allasok/kulso/819653) – United States · remote · **78** · 🆕
-- [Nurse Practitioner- CA License](https://haszno.com/hu/allasok/kulso/819652) – United States · remote · **80** · 🆕
-- [Physician Assistant](https://haszno.com/hu/allasok/kulso/819650) – United States · remote · **80** · 🆕
-- [Principal Conversation &amp; Agentic Experience Architect](https://haszno.com/hu/allasok/kulso/819649) – United States · remote · **80** · 🆕
+- [Health Coach](https://haszno.com/hu/allasok/kulso/819657) – United States · remote · **78**
+- [Licensing &amp; Credentialing Coordinator Temp](https://haszno.com/hu/allasok/kulso/819654) – United States · remote · **80**
+- [Manager, Clinical Stewardship Operations (RN)](https://haszno.com/hu/allasok/kulso/819653) – United States · remote · **78**
+- [Nurse Practitioner- CA License](https://haszno.com/hu/allasok/kulso/819652) – United States · remote · **80**
+- [Physician Assistant](https://haszno.com/hu/allasok/kulso/819650) – United States · remote · **80**
+- [Principal Conversation &amp; Agentic Experience Architect](https://haszno.com/hu/allasok/kulso/819649) – United States · remote · **80**
 - [Bilingual Member Services Representative (English/Spanish)](https://haszno.com/hu/allasok/kulso/675109) – United States · remote · **75**
 - [Certified Medical Assistant - Temp](https://haszno.com/hu/allasok/kulso/675104) – United States · remote · **73**
 - [Client Growth &amp; Success, Senior Manager- Enterprise Accounts (Direct)](https://haszno.com/hu/allasok/kulso/675101) – United States · remote · **73**
@@ -9801,7 +9801,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Clinical Psychologist](https://haszno.com/hu/allasok/kulso/819662) – United States · remote · **77** · 🆕
+- [Clinical Psychologist](https://haszno.com/hu/allasok/kulso/819662) – United States · remote · **77**
 
 ## Valerie Health (1)
 
@@ -10031,10 +10031,10 @@ Haszno Score: **71**/100
 
 ## Velera (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **66**
-- [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **68**
+- [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **66**
 
 ## Velocity Vehicle Group (1)
 

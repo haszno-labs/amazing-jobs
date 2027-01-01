@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-242 open jobs · 114 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+241 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,12 +18,6 @@
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Bjak – Spain · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Bjak – Spain · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822710) – Bjak – Spain · **80** · 🆕
-
-## 011h (1)
-
-Haszno Score: **59**/100
-
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **59**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -114,9 +108,9 @@ Haszno Score: **70**/100
 
 ## Canonical (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760803) – Madrid, Community of Madrid, Spain · remote · **79**
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760803) – Madrid, Community of Madrid, Spain · remote · **74**
 
 ## Checkmarx (1)
 

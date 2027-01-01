@@ -135,10 +135,10 @@ Haszno Score: **59**/100
 
 ## DXC Technology (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – Bulgaria · **77** · 🆕
-- [Country Communications Associate Manager with English and French](https://haszno.com/hu/allasok/kulso/760801) – Sofia, Sofia City, Bulgaria · **78**
+- [Country Communications Associate Manager with English and French](https://haszno.com/hu/allasok/kulso/760801) – Sofia, Sofia City, Bulgaria · **73**
 
 ## Easttalents - Robert Geisthardt (4)
 

@@ -107,9 +107,9 @@ Haszno Score: **69**/100
 
 ## Aliare (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Brazil · **65**
+- [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Brazil · **63**
 
 ## Alimentiv (2)
 
@@ -604,7 +604,7 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **68**
-- [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **68**
+- [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **66**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **66**
 
 ## Hand Talk by Sorenson (1)

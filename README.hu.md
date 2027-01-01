@@ -4,12 +4,12 @@ A [Hasznón](https://haszno.com) nyitva lévő összes állás, országonként k
 
 **[Keresés az összes állás között a Hasznón →](https://haszno.com/hu/allasok)** · [English](README.md)
 
-**74 903 nyitott állás · 28 316 cég · 9486 távmunka · 🆕 1776 új az elmúlt 24 órában**
+**74 962 nyitott állás · 28 342 cég · 9485 távmunka · 🆕 1839 új az elmúlt 24 órában**
 
-Utolsó változás: 2027. január 1. 18:11 (Budapest)
+Utolsó változás: 2027. január 1. 19:11 (Budapest)
 
-**Magyarország:** [áttekintés](countries/hu.md) · [települések](countries/hu.md#by-city--települések-szerint) · [diákmunka](countries/hu/student.md) · [innen is végezhető távmunka](countries/hu/remote.md) (3478)  
-**Szlovákia:** [áttekintés](countries/sk.md) · [települések](countries/sk.md#by-city--települések-szerint) · [diákmunka](countries/sk/student.md) · [innen is végezhető távmunka](countries/sk/remote.md) (3264)
+**Magyarország:** [áttekintés](countries/hu.md) · [települések](countries/hu.md#by-city--települések-szerint) · [diákmunka](countries/hu/student.md) · [innen is végezhető távmunka](countries/hu/remote.md) (3479)  
+**Szlovákia:** [áttekintés](countries/sk.md) · [települések](countries/sk.md#by-city--települések-szerint) · [diákmunka](countries/sk/student.md) · [innen is végezhető távmunka](countries/sk/remote.md) (3266)
 
 ## Állások országonként
 
@@ -17,14 +17,14 @@ Az egyetlen országban meghirdetett állás annak az országnak az oldalán van,
 
 | Ország | Nyitott állás | 🆕 24 óra | Cég | Hírcsatorna |
 |---|--:|--:|--:|---|
-| [Magyarország](countries/hu.md) | 4526 | 121 | 1807 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml) |
+| [Magyarország](countries/hu.md) | 4616 | 207 | 1835 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml) |
 | [Szlovákia](countries/sk.md) | 10 724 | 38 | 3712 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml) |
-| [Egyesült Államok](countries/us.md) ([#–D](countries/us.md) · [D–K](countries/us-2.md) · [K–R](countries/us-3.md) · [R–Z](countries/us-4.md) · [Z](countries/us-5.md)) | 10 912 | 491 | 7799 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml) |
-| [Svédország](countries/se.md) ([1](countries/se.md) · [2](countries/se-2.md) · [3](countries/se-3.md) · [4](countries/se-4.md)) | 9759 | 236 | 2369 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
-| [Csehország](countries/cz.md) ([1](countries/cz.md) · [2](countries/cz-2.md) · [3](countries/cz-3.md)) | 7799 | 15 | 4615 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml) |
-| [Egyesült Királyság](countries/gb.md) ([#–R](countries/gb.md) · [R–Z](countries/gb-2.md)) | 4658 | 53 | 1091 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml) |
-| [Olaszország](countries/it.md) ([A–O](countries/it.md) · [O–W](countries/it-2.md)) | 4473 | 38 | 1136 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml) |
-| [Németország](countries/de.md) | 2325 | 173 | 844 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml) |
+| [Egyesült Államok](countries/us.md) ([#–D](countries/us.md) · [D–K](countries/us-2.md) · [K–R](countries/us-3.md) · [R–Z](countries/us-4.md) · [Z](countries/us-5.md)) | 10 912 | 470 | 7799 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml) |
+| [Svédország](countries/se.md) ([1](countries/se.md) · [2](countries/se-2.md) · [3](countries/se-3.md) · [4](countries/se-4.md)) | 9759 | 235 | 2369 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
+| [Csehország](countries/cz.md) ([1](countries/cz.md) · [2](countries/cz-2.md) · [3](countries/cz-3.md)) | 7798 | 15 | 4614 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml) |
+| [Egyesült Királyság](countries/gb.md) ([#–R](countries/gb.md) · [R–Z](countries/gb-2.md)) | 4657 | 53 | 1091 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml) |
+| [Olaszország](countries/it.md) ([A–O](countries/it.md) · [O–W](countries/it-2.md)) | 4467 | 38 | 1134 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml) |
+| [Németország](countries/de.md) | 2318 | 173 | 843 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml) |
 | [Románia](countries/ro.md) | 1907 | 19 | 558 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml) |
 | [Szerbia](countries/rs.md) | 1725 | 15 | 1006 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/rs.xml) |
 | [Észtország](countries/ee.md) | 1033 | 3 | 343 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ee.xml) |
@@ -32,19 +32,19 @@ Az egyetlen országban meghirdetett állás annak az országnak az oldalán van,
 | [Szlovénia](countries/si.md) | 923 | 2 | 138 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/si.xml) |
 | [Franciaország](countries/fr.md) | 755 | 7 | 80 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml) |
 | [Lettország](countries/lv.md) | 702 |  | 215 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml) |
-| [Lengyelország](countries/pl.md) | 690 | 20 | 102 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml) |
-| [Kanada](countries/ca.md) | 403 | 31 | 240 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml) |
-| [Ausztria](countries/at.md) | 376 | 21 | 52 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml) |
+| [Lengyelország](countries/pl.md) | 684 | 20 | 102 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml) |
+| [Kanada](countries/ca.md) | 403 | 30 | 240 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml) |
+| [Ausztria](countries/at.md) | 375 | 21 | 52 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml) |
 | [India](countries/in.md) | 347 | 30 | 236 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml) |
 | [Brazília](countries/br.md) | 323 | 9 | 202 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml) |
 | [Svájc](countries/ch.md) | 255 | 16 | 35 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ch.xml) |
-| [Belgium](countries/be.md) | 251 | 9 | 40 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml) |
-| [Spanyolország](countries/es.md) | 242 | 12 | 114 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml) |
+| [Belgium](countries/be.md) | 250 | 9 | 40 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml) |
+| [Spanyolország](countries/es.md) | 241 | 12 | 113 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml) |
 | [Fülöp-szigetek](countries/ph.md) | 210 | 14 | 109 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ph.xml) |
 | [Hollandia](countries/nl.md) | 184 | 7 | 70 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml) |
 | [Mexikó](countries/mx.md) | 167 | 15 | 101 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml) |
-| [Luxemburg](countries/lu.md) | 165 | 7 | 17 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lu.xml) |
-| [Kína](countries/cn.md) | 113 | 17 | 58 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml) |
+| [Luxemburg](countries/lu.md) | 164 | 7 | 17 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lu.xml) |
+| [Kína](countries/cn.md) | 112 | 17 | 58 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml) |
 | [Ausztrália](countries/au.md) | 110 | 16 | 59 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml) |
 | [Szingapúr](countries/sg.md) | 100 | 14 | 53 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml) |
 | [Kolumbia](countries/co.md) | 99 | 4 | 53 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/co.xml) |
@@ -95,9 +95,9 @@ Az egyetlen országban meghirdetett állás annak az országnak az oldalán van,
 | [Koszovó](countries/xk.md) | 2 | 2 | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/xk.xml) |
 | [Azerbajdzsán](countries/az.md) | 1 | 1 | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/az.xml) |
 | [Uruguay](countries/uy.md) | 1 |  | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/uy.xml) |
-| [Nemzetközi, több országban vagy világszerte](countries/international.md) ([1](countries/international.md) · [2](countries/international-2.md)) | 5011 | 80 | 1589 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml) |
-| [Ország nincs megadva](countries/no-country.md) | 1682 | 100 | 686 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml) |
-| **Összesen** | **74 903** | **1776** | **28 316** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
+| [Nemzetközi, több országban vagy világszerte](countries/international.md) ([1](countries/international.md) · [2](countries/international-2.md)) | 5012 | 81 | 1589 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml) |
+| [Ország nincs megadva](countries/no-country.md) | 1676 | 99 | 686 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml) |
+| **Összesen** | **74 962** | **1839** | **28 342** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
 
 ## Cégek a legtöbb nyitott állással
 
@@ -105,19 +105,19 @@ Haszno-pontszám (0–100): mennyi ellenőrizhető jel szól amellett, hogy a hi
 
 | # | Cég | Nyitott állás | Haszno-pontszám |
 |--:|---|--:|--:|
-| 1 | [Adecco Talent Attraction](countries/it.md) | 502 | 71 |
+| 1 | [Adecco Talent Attraction](countries/it.md) | 500 | 71 |
 | 2 | [Mercor](countries/international.md) | 420 | 64 |
 | 3 | [ManpowerGroup s.r.o.](countries/cz-2.md) | 295 | 79 |
 | 4 | [Reed](countries/gb-2.md) | 293 | 76 |
 | 5 | [Bjak](countries/de.md) | 290 | 77 |
 | 6 | [LVMH Moët Hennessy Louis Vuitton SE](countries/fr.md) | 270 | 82 |
 | 7 | [Canonical](countries/international.md) | 250 | 75 |
-| 8 | [micro1](countries/international.md) | 243 | 74 |
+| 8 | [micro1](countries/international.md) | 242 | 74 |
 | 9 | [Orange S.A. France](countries/fr.md) | 240 | 70 |
 | 10 | [Skillbourg](countries/no-country.md) | 234 | 75 |
 | 11 | [HOFMANN WIZARD s.r.o.](countries/cz.md) | 229 | 80 |
 | 12 | [Trenkwalder kadrovske storitve d.o.o.](countries/si.md) | 215 | 63 |
-| 13 | [Invisible Technologies](countries/international.md) | 187 | 48 |
+| 13 | [Invisible Technologies](countries/international.md) | 188 | 49 |
 | 14 | [Mindrift](countries/no-country.md) | 174 | 74 |
 | 15 | [Maid2Clean (West Lancs) Ltd](countries/gb.md) | 169 | 78 |
 | 16 | [Lugera &amp; Maklér spol.s r.o.](countries/sk/companies-3.md) | 167 | 70 |
@@ -126,24 +126,24 @@ Haszno-pontszám (0–100): mennyi ellenőrizhető jel szól amellett, hogy a hi
 | 19 | [Hays Specialist Recruitment Limited](countries/gb.md) | 152 | 84 |
 | 20 | [Mind-Diák Iskolaszövetkezet](countries/hu/companies.md) | 152 | 80 |
 | 21 | [AGEL SK a.s.](countries/sk/companies.md) | 149 | 79 |
-| 22 | [Deloitte](countries/no-country.md) | 148 | 72 |
-| 23 | [VÄSTRA GÖTALANDSREGIONEN](countries/se-4.md) | 145 | 74 |
+| 22 | [VÄSTRA GÖTALANDSREGIONEN](countries/se-4.md) | 145 | 74 |
+| 23 | [Deloitte](countries/no-country.md) | 140 | 73 |
 | 24 | [RMT Labs](countries/fr.md) | 139 | 71 |
 | 25 | [Boots.com](countries/gb.md) | 136 | 77 |
 | 26 | [Manuvia, a. s.](countries/sk/companies-3.md) | 135 | 73 |
 | 27 | [Randstad Divisione E-Search](countries/it-2.md) | 129 | 64 |
 | 28 | [SPAR Österreich](countries/at.md) | 129 | 75 |
-| 29 | [Nebius](countries/international-2.md) | 124 | 79 |
+| 29 | [Nebius](countries/international-2.md) | 123 | 79 |
 | 30 | [Synergie Sede](countries/it-2.md) | 121 | 64 |
 | 31 | [Lux Med](countries/pl.md) | 116 | 72 |
 | 32 | [AO Central](countries/us.md) | 114 | 70 |
 | 33 | [Welo Global](countries/international-2.md) | 113 | 73 |
-| 34 | [LPP](countries/pl.md) | 111 | 71 |
-| 35 | [ManpowerGroup Slovensko s.r.o.](countries/sk/companies-3.md) | 110 | 78 |
-| 36 | [TERNO real estate s.r.o.](countries/sk/companies-4.md) | 110 | 81 |
-| 37 | [PŘEDVÝBĚR.CZ a.s.](countries/cz-2.md) | 109 | 75 |
-| 38 | [Allianz](countries/de.md) | 106 | 73 |
-| 39 | [Viva Bemanning AB](countries/se-4.md) | 106 | 79 |
+| 34 | [ManpowerGroup Slovensko s.r.o.](countries/sk/companies-3.md) | 110 | 78 |
+| 35 | [TERNO real estate s.r.o.](countries/sk/companies-4.md) | 110 | 81 |
+| 36 | [PŘEDVÝBĚR.CZ a.s.](countries/cz-2.md) | 109 | 75 |
+| 37 | [LPP](countries/pl.md) | 106 | 71 |
+| 38 | [Viva Bemanning AB](countries/se-4.md) | 106 | 79 |
+| 39 | [Allianz](countries/de.md) | 105 | 73 |
 | 40 | [INDEX NOSLUŠ s.r.o.](countries/sk/companies-2.md) | 103 | 79 |
 | 41 | [REGION SKÅNE](countries/se-3.md) | 99 | 73 |
 | 42 | [BILLA s.r.o.](countries/sk/companies.md) | 98 | 77 |
@@ -185,26 +185,26 @@ Haszno-pontszám (0–100): mennyi ellenőrizhető jel szól amellett, hogy a hi
 | 78 | [Orienta Filiale di San Bonifacio](countries/it-2.md) | 63 | 65 |
 | 79 | [Protect Company SK, s.r.o.](countries/sk/companies-3.md) | 63 | 80 |
 | 80 | [Talent Solutions, s.r.o.](countries/sk/companies-4.md) | 63 | 79 |
-| 81 | [Kraftsam Rekrytering &amp; Bemanning AB](countries/se-2.md) | 62 | 80 |
-| 82 | [Rimi Eesti Food AS](countries/ee.md) | 62 | 71 |
-| 83 | [Allakando AB](countries/se.md) | 61 | 84 |
-| 84 | [Samsara](countries/us-4.md) | 61 | 75 |
-| 85 | [Bolt](countries/ee.md) | 60 | 57 |
-| 86 | [Selver AS](countries/ee.md) | 60 | 63 |
-| 87 | [Všeobecná úverová banka, a.s., Intesa Sanpaolo](countries/sk/companies-5.md) | 60 | 77 |
-| 88 | [STACKIT](countries/de.md) | 59 | 72 |
-| 89 | [Allegro](countries/pl.md) | 58 | 74 |
+| 81 | [Trenkwalder](countries/hu/companies-2.md) | 63 | 71 |
+| 82 | [Kraftsam Rekrytering &amp; Bemanning AB](countries/se-2.md) | 62 | 80 |
+| 83 | [Rimi Eesti Food AS](countries/ee.md) | 62 | 71 |
+| 84 | [Allakando AB](countries/se.md) | 61 | 84 |
+| 85 | [Samsara](countries/us-4.md) | 61 | 75 |
+| 86 | [Bolt](countries/ee.md) | 60 | 57 |
+| 87 | [Selver AS](countries/ee.md) | 60 | 63 |
+| 88 | [Všeobecná úverová banka, a.s., Intesa Sanpaolo](countries/sk/companies-5.md) | 60 | 77 |
+| 89 | [STACKIT](countries/de.md) | 59 | 72 |
 | 90 | [Perfect Group in Sweden AB](countries/se-2.md) | 58 | 81 |
-| 91 | [SIMACEK HS, spol. s r.o.](countries/cz-3.md) | 57 | 61 |
-| 92 | [TenneT](countries/no-country.md) | 57 | 62 |
-| 93 | [Wipro](countries/ro.md) | 57 | 73 |
-| 94 | [YCLA AB](countries/se-4.md) | 57 | 82 |
-| 95 | [PROPLUSCO spol. s r. o.](countries/sk/companies-3.md) | 55 | 72 |
-| 96 | [REGION VÄSTERNORRLAND](countries/se-3.md) | 55 | 73 |
-| 97 | [SBB CFF FFS](countries/ch.md) | 55 | 72 |
-| 98 | [Kriminalvården](countries/se-2.md) | 54 | 73 |
-| 99 | [Peab Sverige AB](countries/se-2.md) | 54 | 79 |
-| 100 | [Sopra Steria](countries/fr.md) | 53 | 71 |
+| 91 | [Allegro](countries/pl.md) | 57 | 74 |
+| 92 | [SIMACEK HS, spol. s r.o.](countries/cz-3.md) | 57 | 61 |
+| 93 | [TenneT](countries/no-country.md) | 57 | 62 |
+| 94 | [Wipro](countries/ro.md) | 57 | 73 |
+| 95 | [YCLA AB](countries/se-4.md) | 57 | 82 |
+| 96 | [PROPLUSCO spol. s r. o.](countries/sk/companies-3.md) | 55 | 72 |
+| 97 | [REGION VÄSTERNORRLAND](countries/se-3.md) | 55 | 73 |
+| 98 | [SBB CFF FFS](countries/ch.md) | 55 | 72 |
+| 99 | [Kriminalvården](countries/se-2.md) | 54 | 73 |
+| 100 | [Peab Sverige AB](countries/se-2.md) | 54 | 79 |
 
 ## Adatfájl
 

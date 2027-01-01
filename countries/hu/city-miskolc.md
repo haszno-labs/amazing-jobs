@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-84 open jobs · 32 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+84 open jobs · 32 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,10 +89,10 @@ Haszno Score: **73**/100
 
 ## Dauch (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **76**
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **80**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **75**
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **71**
 
 ## Deichmann (1)
@@ -150,10 +150,10 @@ Haszno Score: **81**/100
 
 ## Joyson Safety Systems Hungary Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **76**
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **73**
 
 ## JYSK (1)
 
@@ -209,9 +209,9 @@ Haszno Score: **85**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **80**
+- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **75**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
@@ -229,9 +229,9 @@ Haszno Score: **73**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **78**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **73**
 
 ## WHC PERSONAL KFT. (1)
 

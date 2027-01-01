@@ -1,14 +1,25 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 33 companies · Haszno Score 76/100
+46 open jobs · 35 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Bakony Ipari Keramia Kft. – Veszprém · **78** · 🆕
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 
 ## AmRest Holdings SE (1)
 
 Haszno Score: **66**/100
 
 - [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **66**
+
+## Bakony Ipari Keramia Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Veszprém · **78** · 🆕
 
 ## Bakonykarszt Zrt. (1)
 
@@ -30,9 +41,9 @@ Haszno Score: **73**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **83**
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **78**
 
 ## Commit Smart Kft. (1)
 
@@ -42,9 +53,9 @@ Haszno Score: **73**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **76**
+- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **81**
 
 ## Euronics Vorosko Kft. (1)
 
@@ -95,6 +106,12 @@ Haszno Score: **73**/100
 
 - [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
 
+## Krka Magyarország Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
+
 ## Lidl (1)
 
 Haszno Score: **77**/100
@@ -142,9 +159,9 @@ Haszno Score: **65**/100
 
 ## Persped Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Veszprém · **73**
+- [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Veszprém · **78**
 
 ## Praktiker (1)
 
@@ -190,9 +207,9 @@ Haszno Score: **80**/100
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **67**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **62**
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 

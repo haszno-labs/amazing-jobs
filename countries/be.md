@@ -1,6 +1,6 @@
 # Belgium
 
-251 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+250 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,7 +16,7 @@
 - [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – AB InBev – Belgia · **86** · 🆕
 - [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Syensqo – Belgia · **78** · 🆕
 
-## AB InBev (14)
+## AB InBev (13)
 
 Haszno Score: **80**/100
 
@@ -24,7 +24,6 @@ Haszno Score: **80**/100
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
-- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **69**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **74**
 - [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **76**
 - [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **81**

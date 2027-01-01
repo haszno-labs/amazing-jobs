@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,799 open jobs · 4,615 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5297,12 +5297,6 @@ Haszno Score: **64**/100
 Haszno Score: **67**/100
 
 - [uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/615141) – Seč · **67**
-
-## Deloitte (1)
-
-Haszno Score: **68**/100
-
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **68**
 
 ## Deloitte Advisory s.r.o. (1)
 

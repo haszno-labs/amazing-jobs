@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-76 open jobs · 54 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+76 open jobs · 54 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,12 +30,12 @@ Haszno Score: **63**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **79**
+- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **74**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **72**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **67**
 
 ## Bobita Varazspalota (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **70**/100
 
 ## Bone Teaching Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **75**
+- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **70**
 
 ## Bps Tanulok Egyesulete (1)
 
@@ -93,9 +93,9 @@ Haszno Score: **84**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **79**
 
 ## DATAPAO (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **76**/100
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **73**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **68**
 
 ## intellect (1)
 
@@ -231,9 +231,9 @@ Haszno Score: **85**/100
 
 ## Kucko (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **65**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **60**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
@@ -261,9 +261,9 @@ Haszno Score: **77**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **65**
+- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **70**
 
 ## RETAILORS (1)
 
@@ -280,9 +280,9 @@ Haszno Score: **70**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **80**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **75**
 
 ## Semmelweis Egyetem Szak és Tovabbkepzesi Központ (1)
 
@@ -319,9 +319,9 @@ Haszno Score: **83**/100
 
 ## Szent Istvan Gorogkatolikus Gyermekvedelmi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Deg · **70**
+- [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Deg · **65**
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 

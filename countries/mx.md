@@ -286,10 +286,10 @@ Haszno Score: **72**/100
 
 ## Housecall Pro (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Mexico · remote · **71**
-- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **73**
+- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **71**
 
 ## Hyre (1)
 

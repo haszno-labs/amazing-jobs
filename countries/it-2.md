@@ -1,20 +1,10 @@
 # Italy – Olaszország
 
-4,473 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 38 new in 24 h
+4,467 open jobs · 1,134 companies · Haszno Score 66/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Milano Giotto (5)
-
-Haszno Score: **63**/100
-
-- [TIROCINANTE AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/618197) – Pontecagnano Faiano (SA) · **64**
-- [IMPIEGATO/A CONTABILE](https://haszno.com/hu/allasok/kulso/618117) – Pontecagnano Faiano (SA) · **64**
-- [MAGAZZINIERE CON MULETTO - MILANO](https://haszno.com/hu/allasok/kulso/613854) – Milano (MI) · **60**
-- [STAGE HR AREA FORMAZIONE–POLITICHE ATTIVE](https://haszno.com/hu/allasok/kulso/613541) – Milano (MI) · **64**
-- [CAPOTURNO / RESPONSABILE DI LINEA](https://haszno.com/hu/allasok/kulso/557773) – San Marcellino (CE) · **63**
 
 ## Orienta Filiale di Milano Giotto HPA (33)
 
@@ -1444,13 +1434,6 @@ Haszno Score: **64**/100
 
 - [Impiegata Amministrativa m/f/nb](https://haszno.com/hu/allasok/kulso/565625) – provincia di Treviso · **64**
 
-## Randstad Filiale di Trieste (2)
-
-Haszno Score: **52**/100
-
-- [IMPIEGATO AMMINISTRATIVO LEGALE SETTORE PUBBLICO (M/F/NB)](https://haszno.com/hu/allasok/kulso/617660) – provincia di Trieste · **52**
-- [ADDETTO PULIZIE SANITARIE (M/F/NB)](https://haszno.com/hu/allasok/kulso/617607) – provincia di Trieste · **52**
-
 ## Randstad Filiale di Varese (1)
 
 Haszno Score: **66**/100
@@ -1904,12 +1887,6 @@ Haszno Score: **63**/100
 Haszno Score: **66**/100
 
 - [Tirocinio Addetto vendite Porta di Roma](https://haszno.com/hu/allasok/kulso/547821) – provincia di Roma · **66**
-
-## Randstad Unit Finance Bologna (1)
-
-Haszno Score: **59**/100
-
-- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/617326) – provincia di Bologna · **59**
 
 ## Randstad Unit Finance Milano (4)
 

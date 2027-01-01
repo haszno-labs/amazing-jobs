@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 236 new in 24 h
+9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 235 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2645,7 +2645,7 @@ Haszno Score: **72**/100
 - [Specialist informationssäkerhet](https://haszno.com/hu/allasok/kulso/610748) – Kungsbacka · **69**
 - [Utvecklingsledare inom digitalisering med fokus på AI](https://haszno.com/hu/allasok/kulso/610707) – Kungsbacka · **69**
 - [Skårbyskolan söker lärare i Ma och Idh](https://haszno.com/hu/allasok/kulso/610654) – Kungsbacka · **69**
-- [Timvikarier till biblioteken i Kungsbacka](https://haszno.com/hu/allasok/kulso/541235) – Kungsbacka · **69**
+- [Timvikarier till biblioteken i Kungsbacka](https://haszno.com/hu/allasok/kulso/541235) – Kungsbacka · **66**
 
 ## Kungshult Greentech AB (1)
 

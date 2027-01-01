@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 77/100
+19 open jobs · 15 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **75**/100
 
 ## Fiege (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **67**
+- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **62**
 
 ## Filtrona Filters Kft. (2)
 
@@ -88,9 +88,9 @@ Haszno Score: **76**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **70**
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **65**
 
 ## WHC Reloc (1)
 

@@ -1,8 +1,18 @@
 # Veresegyház · Hungary – Magyarország
 
-22 open jobs · 11 companies · Haszno Score 80/100
+23 open jobs · 12 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Apexhouse Kft. – Veresegyhaz · **78** · 🆕
+
+## Apexhouse Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Veresegyhaz · **78** · 🆕
 
 ## GE Vernova (1)
 

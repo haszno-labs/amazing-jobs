@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 236 new in 24 h
+9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 235 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (236)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (235)
 
 - [Prepp kock](https://haszno.com/hu/allasok/kulso/831018) – Happy Lamb Göteborg AB – Göteborg · **80** · 🆕
 - [Kock till Johanna &amp; Familj AB](https://haszno.com/hu/allasok/kulso/831017) – Johanna &amp; Familj AB – Helsingborg · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Sjuksköterska sökes till psykiatrisk akutmottagning i Västerås sommar 2027](https://haszno.com/hu/allasok/kulso/826966) – Sanandum AB – Västerås · **84** · 🆕
 - [Intensivvårdssjuksköterska sökes till intensivvård i Västerås sommar 2027](https://haszno.com/hu/allasok/kulso/826967) – Sanandum AB – Västerås · **82** · 🆕
 - [Lead Power System &amp; Grid Compliance](https://haszno.com/hu/allasok/kulso/826968) – Volvo Business Services Aktiebolag – Göteborg · **66** · 🆕
-- … 196 more, marked 🆕 in the company list (all parts)
+- … 195 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1033,7 +1033,7 @@ Haszno Score: **73**/100
 - [Alert Senior söker yrkeschaufför som gått i pension, Värmdö kommun](https://haszno.com/hu/allasok/kulso/541357) – Värmdö · **70**
 - [Alert Senior söker yrkeschaufför som gått i pension, Nacka kommun](https://haszno.com/hu/allasok/kulso/541342) – Stockholm · **70**
 - [Alert Senior söker person som gillar IT-tjänster, Nacka kommun](https://haszno.com/hu/allasok/kulso/541296) – Stockholm · **70**
-- [Alert Senior söker person som gillar IT-tjänster, Tyresö kommun](https://haszno.com/hu/allasok/kulso/541286) – Tyresö · **73**
+- [Alert Senior söker person som gillar IT-tjänster, Tyresö kommun](https://haszno.com/hu/allasok/kulso/541286) – Tyresö · **70**
 
 ## Aleva Sverige AB (6)
 
@@ -3286,10 +3286,10 @@ Haszno Score: **70**/100
 
 ## Cajam AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kolloledare](https://haszno.com/hu/allasok/kulso/541256) – Karlskrona · **78**
-- [Vaktmästare på kollo](https://haszno.com/hu/allasok/kulso/541253) – Karlskrona · **78**
+- [Kolloledare](https://haszno.com/hu/allasok/kulso/541256) – Karlskrona · **75**
+- [Vaktmästare på kollo](https://haszno.com/hu/allasok/kulso/541253) – Karlskrona · **75**
 
 ## Calderys Nordic AB (2)
 
@@ -3806,7 +3806,7 @@ Haszno Score: **75**/100
 
 ## COOR Service Management Aktiebolag (9)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Timanställda lokalvårdare till Karlskrona](https://haszno.com/hu/allasok/kulso/789265) – Karlskrona · **76**
 - [Lokalvårdare med driftledaransvar till Stenungsund](https://haszno.com/hu/allasok/kulso/744343) – Stenungsund · **76**
@@ -3816,7 +3816,7 @@ Haszno Score: **71**/100
 - [Kock till Telias huvudkontor i Solna](https://haszno.com/hu/allasok/kulso/615631) – Solna · **69**
 - [Receptionister till Coor i Ludvika – visstid på heltid och extra vid behov](https://haszno.com/hu/allasok/kulso/607411) – Ludvika · **74**
 - [HR Workforce Management Specialist till Solna](https://haszno.com/hu/allasok/kulso/542618) – Solna · **66**
-- [Timanställda lokalvårdare till Stockholm](https://haszno.com/hu/allasok/kulso/541260) – Stockholm · **69**
+- [Timanställda lokalvårdare till Stockholm](https://haszno.com/hu/allasok/kulso/541260) – Stockholm · **66**
 
 ## Corio AB (5)
 
@@ -6447,15 +6447,15 @@ Haszno Score: **72**/100
 
 ## God Assistans i Mitt AB (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Personlig assistent sökes till tonårskille på Kungsholmen](https://haszno.com/hu/allasok/kulso/779636) – Stockholm · **84**
 - [Personliga assistenter sökes till ung kille i Kista 25%](https://haszno.com/hu/allasok/kulso/638944) – Stockholm · **82**
 - [Deltidstjänst som personlig assistent norr om Åkersberga/Vallentuna](https://haszno.com/hu/allasok/kulso/608286) – Vallentuna · **82**
 - [Personlig assistent till 21 årig tjej i Solna/Sundbyberg på deltid](https://haszno.com/hu/allasok/kulso/577811) – Solna · **82**
 - [Personlig Assistent sökes till man i centrala Nyköping](https://haszno.com/hu/allasok/kulso/541407) – Nyköping · **74**
-- [Assistent sökes till man i Hägersten - Extra jobb](https://haszno.com/hu/allasok/kulso/541292) – Stockholm · **77**
-- [Personlig assistent sökes till aktiv kille i Nacka](https://haszno.com/hu/allasok/kulso/541265) – Nacka · **77**
+- [Assistent sökes till man i Hägersten - Extra jobb](https://haszno.com/hu/allasok/kulso/541292) – Stockholm · **74**
+- [Personlig assistent sökes till aktiv kille i Nacka](https://haszno.com/hu/allasok/kulso/541265) – Nacka · **74**
 
 ## God Assistans i Norr AB (6)
 

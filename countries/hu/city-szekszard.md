@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-16 open jobs · 15 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+17 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,11 +20,12 @@ Haszno Score: **78**/100
 
 - [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
 
-## Bhg Asz Kft. (1)
+## Bhg Asz Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **81**/100
 
-- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **70**
+- [CNC marós](https://haszno.com/hu/allasok/kulso/832635) – Szekszárd · **83**
+- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **78**
 
 ## Interspar (1)
 
@@ -52,9 +53,9 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **75**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **80**
 
 ## Mikro Roll Kft. (1)
 
@@ -76,9 +77,9 @@ Haszno Score: **77**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **75**
+- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **80**
 
 ## Raiffeisen Bank Zrt. (2)
 

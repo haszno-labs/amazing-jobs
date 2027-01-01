@@ -1,14 +1,24 @@
 # Kaposvár · Hungary – Magyarország
 
-19 open jobs · 17 companies · Haszno Score 77/100
+20 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Bemutatótermi értékesítő - Kaposvár](https://haszno.com/hu/allasok/kulso/832602) – Balint és Tarsai Kft. – Kaposvár · **81** · 🆕
 
 ## Adokontroll Bt. (1)
 
 Haszno Score: **75**/100
 
 - [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **75**
+
+## Balint és Tarsai Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Bemutatótermi értékesítő - Kaposvár](https://haszno.com/hu/allasok/kulso/832602) – Kaposvár · **81** · 🆕
 
 ## Beck And Partners Kft. (1)
 
@@ -56,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Kfc (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **67**
+- [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **72**
 
 ## Kite Zrt. (1)
 

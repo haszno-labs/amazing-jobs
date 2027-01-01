@@ -1,8 +1,12 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 79/100
+19 open jobs · 14 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Hrt Intertrans Kft. – Eger · **78** · 🆕
 
 ## Decathlon (2)
 
@@ -23,6 +27,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **73**
+
+## Hrt Intertrans Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Eger · **78** · 🆕
 
 ## Humán Centrum Kft. (2)
 

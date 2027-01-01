@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-690 open jobs · 102 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+684 open jobs · 102 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,7 +74,7 @@ Haszno Score: **76**/100
 
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **76**
 
-## Allegro (58)
+## Allegro (57)
 
 Haszno Score: **74**/100
 
@@ -103,7 +103,6 @@ Haszno Score: **74**/100
 - [Senior Software Engineer (Java/Kotlin) - AI Shopping…](https://haszno.com/hu/allasok/kulso/617622) – Polonia · **71**
 - [Senior Manager, CX Automation &amp; AI Hub Management](https://haszno.com/hu/allasok/kulso/617621) – Polonia · **77**
 - [Engineering Manager (JVM) - Campaigns](https://haszno.com/hu/allasok/kulso/617617) – Polonia · **73**
-- [Senior Value Proposition Specialist (Allegro Smart!)](https://haszno.com/hu/allasok/kulso/617615) – Polonia · **63**
 - [Senior Data Analyst (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/617300) – Polonia · **71**
 - [Manager, Brand Marketing (Electronics)](https://haszno.com/hu/allasok/kulso/614220) – Polonia · **73**
 - [Manager, Brand Marketing (Sport)](https://haszno.com/hu/allasok/kulso/614219) – Polonia · **73**
@@ -458,7 +457,7 @@ Haszno Score: **76**/100
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **78**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **73**
 
-## LPP (111)
+## LPP (106)
 
 Haszno Score: **71**/100
 
@@ -502,16 +501,11 @@ Haszno Score: **71**/100
 - [Sprzedawca – Sprzedawczyni / Warszawa](https://haszno.com/hu/allasok/kulso/618942) – Polonia · **71**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Korona…](https://haszno.com/hu/allasok/kulso/618941) – Polonia · **71**
 - [Junior Omnichannel Sales Specialist](https://haszno.com/hu/allasok/kulso/618939) – Polonia · **71**
-- [Lider – Liderka Zmiany / House / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618938) – Polonia · **61**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Retalia /…](https://haszno.com/hu/allasok/kulso/618937) – Polonia · **71**
-- [Sprzedawca – Sprzedawczyni 0,5/0,25 etatu / Sinsay / Park…](https://haszno.com/hu/allasok/kulso/618936) – Polonia · **61**
 - [PO Kierownika - Kierowniczki Salonu / Cropp / Bronowice /…](https://haszno.com/hu/allasok/kulso/618935) – Polonia · **71**
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Nowy Dwór…](https://haszno.com/hu/allasok/kulso/618934) – Polonia · **71**
-- [Kierownik – Kierowniczka Salonu / Sinsay / Dh Rolnik /…](https://haszno.com/hu/allasok/kulso/618167) – Polonia · **61**
 - [PO Dekoratora – Dekoratorki](https://haszno.com/hu/allasok/kulso/618166) – Polonia · **71**
-- [Lider – Liderka Zmiany / Sinsay / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618165) – Polonia · **61**
 - [Lider – Liderka Zmiany 0,50 etatu / Cropp / Promenada /…](https://haszno.com/hu/allasok/kulso/618164) – Polonia · **71**
-- [Sprzedawca – Sprzedawczyni 0,25 etatu / House / Galeria…](https://haszno.com/hu/allasok/kulso/618163) – Polonia · **61**
 - [Specjalista / Specjalistka ds. kadr](https://haszno.com/hu/allasok/kulso/618162) – Polonia · **71**
 - [Lider – Liderka Zmiany / Mohito / Pogoria / Dąbrowa Górnicza](https://haszno.com/hu/allasok/kulso/618161) – Polonia · **71**
 - [PO Kierownika - Kierowniczki Salonu / Sinsay / Galeria…](https://haszno.com/hu/allasok/kulso/618160) – Polonia · **71**

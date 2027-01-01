@@ -148,9 +148,9 @@ Haszno Score: **76**/100
 
 ## Codex (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **67**
+- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **62**
 
 ## Coexya (1)
 
@@ -230,7 +230,7 @@ Haszno Score: **74**/100
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **71**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
-- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **75**
+- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **72**
 
 ## Fusion Consulting (1)
 

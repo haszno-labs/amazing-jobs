@@ -1,14 +1,28 @@
 # Tatabánya · Hungary – Magyarország
 
-24 open jobs · 23 companies · Haszno Score 77/100
+29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Magyar Allamkincstar – Tatabánya · **85** · 🆕
+- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
+- [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Hora Hungary Kft. – Tatabánya · **81** · 🆕
+- [Eladó szaktanácsadó-Tatabánya (Tesco)](https://haszno.com/hu/allasok/kulso/832565) – BioTech Usa Kft – Tatabánya · **75** · 🆕
+- [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Motor Classic Zrt. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto (1)
 
 Haszno Score: **75**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
+
+## BioTech Usa Kft (1)
+
+Haszno Score: **75**/100
+
+- [Eladó szaktanácsadó-Tatabánya (Tesco)](https://haszno.com/hu/allasok/kulso/832565) – Tatabánya · **75** · 🆕
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -27,6 +41,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **70**
+
+## Hora Hungary Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Tatabánya · **81** · 🆕
 
 ## Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. (1)
 
@@ -58,6 +78,12 @@ Haszno Score: **73**/100
 
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **73**
 
+## Magyar Allamkincstar (1)
+
+Haszno Score: **85**/100
+
+- [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Tatabánya · **85** · 🆕
+
 ## Medicare Zrt. (1)
 
 Haszno Score: **83**/100
@@ -69,6 +95,12 @@ Haszno Score: **83**/100
 Haszno Score: **71**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **71**
+
+## Motor Classic Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Tatabánya · **78** · 🆕
 
 ## Nhsz Tatabanya Zrt. (1)
 
@@ -100,11 +132,12 @@ Haszno Score: **75**/100
 
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **75**
 
-## Tatabanya Eromu Kft. (1)
+## Tatabanya Eromu Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Villamosrendszer-üzemeltető](https://haszno.com/hu/allasok/kulso/781634) – Tatabánya · **78**
+- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabánya · **81** · 🆕
+- [Villamosrendszer-üzemeltető](https://haszno.com/hu/allasok/kulso/781634) – Tatabánya · **81**
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 

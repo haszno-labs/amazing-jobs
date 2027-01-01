@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-403 open jobs · 240 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
+403 open jobs · 240 companies · Haszno Score 71/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
 - [Sales Representative (Contract)](https://haszno.com/hu/allasok/kulso/831781) – Envista – Canada · **73** · 🆕
@@ -36,7 +36,6 @@
 - [Community Engagement Specialist (British Columbia) - Work from Anywhere in Canad](https://haszno.com/hu/allasok/kulso/817764) – Wood – Canada · **75** · 🆕
 - [Canadian Commercial Manager](https://haszno.com/hu/allasok/kulso/817778) – Sipcam Agro USA – Canada · **70** · 🆕
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
-- [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Appfire – Canada · remote · **78** · 🆕
 
 ## 3Y Health (3)
 
@@ -119,7 +118,7 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **70**
-- [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **72**
+- [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **70**
 - [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – Canada · **72**
 
 ## Anthropic (2)
@@ -167,7 +166,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Canada · remote · **78** · 🆕
+- [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Canada · remote · **78**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/642856) – Canada · remote · **69**
 - [Lead Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/642848) – Canada · remote · **71**
 - [Lead Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/642842) – Canada · remote · **73**
@@ -913,9 +912,9 @@ Haszno Score: **73**/100
 
 ## Masabi (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Canada · remote · **75**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Canada · remote · **73**
 
 ## MASV (2)
 

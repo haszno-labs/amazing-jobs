@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,011 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 80 new in 24 h
+5,012 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,7 +85,7 @@ Haszno Score: **78**/100
 - [(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)](https://haszno.com/hu/allasok/kulso/825399) – remote · **83** · 🆕
 - [(Senior) SAP IS-U / SAP S/4HANA Utilities Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/807168) – remote · **76**
 - [(Senior) Consultant SAP HCM](https://haszno.com/hu/allasok/kulso/786226) – remote · **85**
-- [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/680276) – remote · **83**
+- [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/680276) – remote · **81**
 - [SAP Logistik Consultant (m/w/d) SD/MM](https://haszno.com/hu/allasok/kulso/675761) – remote · **83**
 - [Senior SAP IS-U Consultant (m/w/d) Energiedatenmanagement – Aufbau eines neuen E](https://haszno.com/hu/allasok/kulso/654646) – remote · **76**
 - [SAP ABAP Lead Developer – Product Development (m/w/d)](https://haszno.com/hu/allasok/kulso/243359) – remote · **74**
@@ -230,9 +230,9 @@ Haszno Score: **72**/100
 
 ## NEXA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Associate Account Director, Europe &amp; UK](https://haszno.com/hu/allasok/kulso/509364) – remote · **75**
+- [Associate Account Director, Europe &amp; UK](https://haszno.com/hu/allasok/kulso/509364) – remote · **72**
 
 ## NEXA Talent (2)
 
@@ -1724,9 +1724,9 @@ Haszno Score: **66**/100
 
 ## Reinsurance Group of America (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Quality Assurance Specialist, Global Underwriting Philosophy (18 months, fixed t](https://haszno.com/hu/allasok/kulso/509321) – remote · **76**
+- [Quality Assurance Specialist, Global Underwriting Philosophy (18 months, fixed t](https://haszno.com/hu/allasok/kulso/509321) – remote · **73**
 
 ## REIZ TECH UAB (6)
 
@@ -1846,9 +1846,9 @@ Haszno Score: **72**/100
 
 ## Revercorp Nigeria Ltd (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Software Engineer (Mobile)](https://haszno.com/hu/allasok/kulso/678359) – remote · **79**
+- [Software Engineer (Mobile)](https://haszno.com/hu/allasok/kulso/678359) – remote · **81**
 
 ## Review-collect (1)
 
@@ -2710,9 +2710,9 @@ Haszno Score: **64**/100
 
 ## Solutions Metrix (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Creatio Europe](https://haszno.com/hu/allasok/kulso/678416) – remote · **75**
+- [Creatio Europe](https://haszno.com/hu/allasok/kulso/678416) – remote · **77**
 
 ## SORACOM (2)
 
@@ -3379,14 +3379,15 @@ Haszno Score: **72**/100
 
 - [Applied AI Engineer - Internal Tools (100% Remote)](https://haszno.com/hu/allasok/kulso/319242) – remote · **72**
 
-## TD SYNNEX (4)
+## TD SYNNEX (5)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **76**
-- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **74**
-- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **78**
-- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **71**
+- [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/832475) – remote · **84** · 🆕
+- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **78**
+- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **76**
+- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **80**
+- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **73**
 
 ## TE Connectivity (5)
 
@@ -3804,9 +3805,9 @@ Haszno Score: **69**/100
 
 ## TrafficGuard (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **69**
+- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **71**
 
 ## Translated Srl (1)
 

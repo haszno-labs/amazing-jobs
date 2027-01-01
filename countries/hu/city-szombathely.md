@@ -1,11 +1,16 @@
 # Szombathely · Hungary – Magyarország
 
-35 open jobs · 22 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
+- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
+- [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
+- [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Hora Hungary Kft. – Szombathely · **81** · 🆕
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Schaeffler – Szombathely · **82** · 🆕
 
 ## Aladdin Medical Kft. (1)
@@ -32,13 +37,17 @@ Haszno Score: **78**/100
 
 - [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **78**
 
-## Faerch Hungary Kft. (3)
+## Faerch Hungary Kft. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **76**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **76**
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **78**
+- [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Szombathely · **85** · 🆕
+- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Szombathely · **85** · 🆕
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Szombathely · **85** · 🆕
+- [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Szombathely · **85** · 🆕
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **83**
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **80**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
@@ -46,6 +55,12 @@ Haszno Score: **78**/100
 
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **78**
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
+
+## Hora Hungary Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Szombathely · **81** · 🆕
 
 ## Isi Automotive Hungary Kft. (1)
 
@@ -87,10 +102,10 @@ Haszno Score: **88**/100
 
 ## Schaeffler (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **82**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **77**
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **77**
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**
 
@@ -149,6 +164,6 @@ Haszno Score: **81**/100
 
 ## X Metal Sheet Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **70**
+- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **75**

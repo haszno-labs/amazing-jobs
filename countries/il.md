@@ -16,9 +16,9 @@ Haszno Score: **71**/100
 
 ## Copyleaks (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/760805) – Ramat Gan, Tel Aviv District, Israel · **71**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/760805) – Ramat Gan, Tel Aviv District, Israel · **66**
 
 ## DoiT International (1)
 

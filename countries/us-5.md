@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 491 new in 24 h
+10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 470 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -180,10 +180,10 @@ Haszno Score: **70**/100
 
 ## Zone &amp;\#038; Co (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Manager, ZoneProcure](https://haszno.com/hu/allasok/kulso/696315) – United States · remote · **75**
-- [Account Executive - Expansion](https://haszno.com/hu/allasok/kulso/684027) – United States · remote · **75**
+- [Account Executive - Expansion](https://haszno.com/hu/allasok/kulso/684027) – United States · remote · **73**
 
 ## Zoom Communications, Inc. (2)
 

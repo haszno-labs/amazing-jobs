@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 491 new in 24 h
+10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 470 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3691,9 +3691,9 @@ Haszno Score: **70**/100
 
 ## ManTech (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Intrusion Analyst](https://haszno.com/hu/allasok/kulso/680008) – United States · **68**
+- [Intrusion Analyst](https://haszno.com/hu/allasok/kulso/680008) – United States · **66**
 - [Senior Data Platform Engineer](https://haszno.com/hu/allasok/kulso/675575) – United States · **66**
 
 ## Manzana LLC (8)
@@ -4920,13 +4920,13 @@ Haszno Score: **67**/100
 
 ## Meter (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Sales, Channel - National Partners](https://haszno.com/hu/allasok/kulso/829013) – United States · remote · **78** · 🆕
 - [Fleet Partnerships](https://haszno.com/hu/allasok/kulso/829011) – United States · remote · **76** · 🆕
 - [Sales, Channel - Regional Partners (Southwest)](https://haszno.com/hu/allasok/kulso/829008) – United States · remote · **78** · 🆕
 - [Sales, Channel - Regional Partners (South Central)](https://haszno.com/hu/allasok/kulso/829005) – United States · remote · **78** · 🆕
-- [Sales, Channel - Regional Partners (Pacific Northwest)](https://haszno.com/hu/allasok/kulso/684023) – United States · remote · **73**
+- [Sales, Channel - Regional Partners (Pacific Northwest)](https://haszno.com/hu/allasok/kulso/684023) – United States · remote · **71**
 
 ## Metro Grounds Management, LLC (1)
 
@@ -5758,11 +5758,11 @@ Haszno Score: **77**/100
 
 ## Modivcare (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Vice President of Engineering](https://haszno.com/hu/allasok/kulso/812924) – United States · **73**
-- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/680034) – United States · **68**
-- [Clinical Quality Assurance Auditor](https://haszno.com/hu/allasok/kulso/680025) – United States · **68**
+- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/680034) – United States · **66**
+- [Clinical Quality Assurance Auditor](https://haszno.com/hu/allasok/kulso/680025) – United States · **66**
 - [Data Insights Analyst II](https://haszno.com/hu/allasok/kulso/675578) – United States · **66**
 
 ## Moffitt Cancer Center (1)
@@ -5811,8 +5811,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Community Supports Coordinator-Bay Area](https://haszno.com/hu/allasok/kulso/819667) – United States · remote · **80** · 🆕
-- [Community Supports Coordinator-Fresno or San Bernadino County](https://haszno.com/hu/allasok/kulso/819663) – United States · remote · **80** · 🆕
+- [Community Supports Coordinator-Bay Area](https://haszno.com/hu/allasok/kulso/819667) – United States · remote · **80**
+- [Community Supports Coordinator-Fresno or San Bernadino County](https://haszno.com/hu/allasok/kulso/819663) – United States · remote · **80**
 
 ## Moncrief Ranch LLC (1)
 
@@ -5907,9 +5907,9 @@ Haszno Score: **64**/100
 
 ## More Perfect Union Action (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Reporter](https://haszno.com/hu/allasok/kulso/680010) – United States · **65**
+- [Business Reporter](https://haszno.com/hu/allasok/kulso/680010) – United States · **63**
 
 ## Morfood, Inc. (1)
 
@@ -7453,7 +7453,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Provider Engagement](https://haszno.com/hu/allasok/kulso/819658) – United States · remote · **77** · 🆕
+- [Provider Engagement](https://haszno.com/hu/allasok/kulso/819658) – United States · remote · **77**
 
 ## Nooner Inc (1)
 
@@ -8095,8 +8095,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **76**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/819669) – United States · remote · **76** · 🆕
-- [Enterprise Account Executive, West](https://haszno.com/hu/allasok/kulso/819665) – United States · remote · **76** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/819669) – United States · remote · **76**
+- [Enterprise Account Executive, West](https://haszno.com/hu/allasok/kulso/819665) – United States · remote · **76**
 
 ## Oktopost (2)
 
@@ -8574,7 +8574,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **82**/100
 
-- [Bilingual Physician - Virtual Health Assessment](https://haszno.com/hu/allasok/kulso/819659) – United States · remote · **74** · 🆕
+- [Bilingual Physician - Virtual Health Assessment](https://haszno.com/hu/allasok/kulso/819659) – United States · remote · **74**
 - [Physician (Bilingual Spanish) - Virtual Urgent Care](https://haszno.com/hu/allasok/kulso/790481) – United States · remote · **84**
 - [Physician (Bilingual Spanish) - Virtual Urgent Care (Nights - 7 days on &amp; 7 days off)](https://haszno.com/hu/allasok/kulso/790480) – United States · remote · **84**
 - [Physician - Virtual Urgent Care (Part-Time)](https://haszno.com/hu/allasok/kulso/790468) – United States · remote · **84**

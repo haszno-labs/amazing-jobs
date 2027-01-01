@@ -122,9 +122,9 @@ Haszno Score: **69**/100
 
 ## Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [vágóhídi hatósági állatorvos](https://haszno.com/hu/allasok/kulso/723666) – Kisvárda · **85**
+- [vágóhídi hatósági állatorvos](https://haszno.com/hu/allasok/kulso/723666) – Kisvárda · **80**
 
 ## Szoza Plusz Kft. (1)
 

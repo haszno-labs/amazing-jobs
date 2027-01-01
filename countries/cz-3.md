@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,799 open jobs · 4,615 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3880,9 +3880,9 @@ Haszno Score: **64**/100
 
 ## STOCKED (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Vedoucí vývojového týmu (Python/Django &amp; AI agenti)](https://haszno.com/hu/allasok/kulso/544120) – Praha · **66**
+- [Vedoucí vývojového týmu (Python/Django &amp; AI agenti)](https://haszno.com/hu/allasok/kulso/544120) – Praha · **62**
 
 ## STOMAMED, s.r.o. (1)
 
